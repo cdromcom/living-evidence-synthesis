@@ -9997,3 +9997,11 @@ Liang, Lou, Thelwall, Xu, Zhou)" completed
   ⏵⏵ accept edits on (shift+tab to cycle)                                           
 
 
+
+## 2026-11-28 recovery after restart
+- batch04 (Bougie, Tyser) finished all 21 stages, $4.36. batch02 finished only Woelfle and Sarol; Bougie had no stages and Tyser stopped after recheck (rerun in batch04).
+- 972 original screenshots uploaded to Drive `SysRev LLMApp (LIVES)/06 Screenshots/<run>/<paper>/<kind>`; sheets built with `run_to_gsheet.py --link-images DIR --link-map JSON` (no resizing).
+- write_src.py keeps one job file per run and stage, so two papers of one run need `src_*_job.json` moved aside between invocations.
+- batch02: Bougie failed because picost was cut off by MAX_TOKENS and Tyser failed because adjudicate was cut off; both were rerun in batch04. Woelfle and Sarol finished in batch02 ($5.23). batch02 was completed for Bougie and Tyser on 2026-11-28 with the new `scripts/resume_subset.py` (prepare, then `lives_run.py --resume`, then merge): total $9.88 (cap raised from $12.00 to $13.50 with JP's approval for the last stage). The quality-signal rater setting differs inside batch02 (Woelfle and Sarol: Neon high with Sol fallback; Bougie and Tyser: Neon medium and Opus 5.5 medium with Sol deciding), because models.json was changed at 01:58 ET on 2026-11-28; JP chose to keep it mixed and label it (manifest about_note, ABOUT tab). verify_images scored 360 of 365 new screenshots (5 not scored, cause not checked). Screenshots for the batch02 sheets are linked from Drive 06 Screenshots/2026-11-27_batch02.
+- SRC pages written with `write_src.py` (Sol writes in batch mode, Neon judges), output in `pipeline/misc/src-test-2026-11-28/`: Bougie $0.213, Tyser $0.148, Woelfle $0.212, Sarol $0.158.
+- Documentation consistency pass (Welcome, Skill, Skill-controls, Tools-and-Models, Review-sheets-spec, Quality-signals-spec, scripts README): model roles now follow `config/models.json` (Sol drafts alone; Neon and Opus 5.5 rate quality signals with Sol adjudicating; Sonnet 5.5 adjudicates and settles vision disputes), screenshots are linked from Drive, and `06 Screenshots` is in the Drive folder list.

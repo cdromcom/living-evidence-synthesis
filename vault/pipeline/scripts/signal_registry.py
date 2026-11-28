@@ -15,7 +15,7 @@ SIGNAL_TAGS = {
     'baseline-adequacy': 'rigor/baseline-adequacy', 'human-baseline': 'rigor/human-baseline', 'train-dev-test': 'rigor/train-dev-test',
     'ablation-experiments': 'rigor/ablation-experiments', 'prompt-engineering': 'rigor/prompt-engineering', 'confidence-intervals': 'rigor/confidence-intervals',
     'chance-corrected-metrics': 'rigor/chance-corrected-metrics', 'multiple-comparisons': 'rigor/multiple-comparisons', 'data-leakage': 'rigor/data-leakage',
-    'statistical-power': 'rigor/statistical-power', 'sample-size-estimation': 'rigor/sample-size-estimation', 'study-type': 'rigor/study-type',
+    'statistical-power': 'rigor/statistical-power', 'study-type': 'rigor/study-type',
     'effect-size': 'transparency/effect-size', 'exact-p-values': 'transparency/exact-p-values', 'spin': 'integrity/spin',
     'registration': 'top/study-registration', 'protocol': 'top/study-protocol', 'ethical-approval': 'integrity/ethical-approval',
     'funding-disclosure': 'integrity/funding-disclosure', 'coi-disclosure': 'integrity/coi-disclosure', 'code-check': 'top/code-check', 'data-repo-check': 'top/repository-check',
@@ -25,10 +25,10 @@ TOOL_SIGNAL_TAGS = {'code-quality-fair': 'top/code-quality-fair', 'data-quality-
 # provenance item ids (provenance/store.py) that bear on each signal
 TOOL_CHECKS = {
     'registration': ['registration', 'links'], 'protocol': ['registration', 'links'], 'code-check': ['code-repo', 'links'], 'code-quality-fair': ['fair-code', 'code-repo'],
-    'data-repo-check': ['data-repo', 'links'], 'data-quality-fair': ['fair-data', 'data-repo'], 'funding-disclosure': ['funding-affiliations'], 'coi-disclosure': ['funding-affiliations'],
-    'statistic-accuracy': ['stat-checks'], 'reproducibility': ['code-repo', 'links'], 'prompt-engineering': ['links'],
+    'data-repo-check': ['data-repo', 'links'], 'data-quality-fair': ['fair-data', 'fair-data-github', 'data-repo'], 'funding-disclosure': ['funding-affiliations'], 'coi-disclosure': ['funding-affiliations'],
+    'statistic-accuracy': ['stat-checks'], 'ai-writing-check': ['ai-writing'], 'reproducibility': ['code-repo', 'links'], 'prompt-engineering': ['links'],
 }
-OPTIONAL_TAGS = {'rigor/statistical-power'}   # only written when the paper has a power analysis (Quality-signals-spec.md)
+OPTIONAL_TAGS = set()   # Sample Size Justification (rigor/statistical-power) is rated for every paper since 2026-11-28
 REQUIRED = sorted(set(SIGNAL_TAGS.values()) - OPTIONAL_TAGS)
 
 
@@ -40,7 +40,7 @@ def labels():
 def label_for(sig):
     if sig.startswith('tripod-'):
         import tripod_items; return tripod_items.label(sig)
-    return labels().get(sig) or {'data-repo-check': 'Dataset check', 'sample-size-estimation': 'Sample-size estimation', 'study-type': 'Study type'}.get(sig) or sig.replace('-', ' ').capitalize()
+    return labels().get(sig) or {'data-repo-check': 'Dataset check', 'study-type': 'Study type'}.get(sig) or sig.replace('-', ' ').capitalize()
 
 
 def vault_tags(citekey):

@@ -569,10 +569,10 @@ def assemble_page(citekey, inp, body_resolved, run_id, usd, doc, att_dir, out_di
     paper = X.load_paper(citekey); printed = printed_map(doc); extra = []; info = {'quality_export': bool(paper)}
     body_text = space_lists(body_resolved.strip())
     ground, grecs, gflags = build_grounding(body_text, doc, citekey, att_dir); extra += gflags; info['grounding'] = grecs
-    qa = tr = prov = ''
+    qa = tr = qsig = prov = ''
     keys = []
     if paper:
-        qa, k1 = X.quality_table(paper, printed); tr, k2 = X.tripod_table(paper, printed, len(k1) + 1); keys = k1 + k2
+        qa, k1 = X.quality_table(paper, printed); tr, k2 = X.tripod_table(paper, printed, len(k1) + 1); qsig, k3 = X.signals_table(paper, printed, k1, k2, len(k1) + len(k2) + 1); keys = k1 + k2 + k3
         prov = X.provenance_table(paper, keys, citekey, lambda rel: (VAULT / rel).exists())
         bad = []
         for k, sid in keys:
@@ -587,7 +587,7 @@ def assemble_page(citekey, inp, body_resolved, run_id, usd, doc, att_dir, out_di
     nflags = len(flags) + len(extra)
     top = f'> [!warning] Test page, not validated. {nflags} item(s) are flagged for a human to examine in `{citekey}.audit.json`. No person has read this page.\n'
     parts = [front_matter(citekey, inp['picost'], run_id, usd, prompt_id), '', top, props, body_text]
-    if paper: parts += ['', '---', '', qa, tr]
+    if paper: parts += ['', '---', '', qa, tr, qsig]
     parts += ['', '---', '', ground, prov, '', ai]
     page = '\n'.join(parts)
     res = K.embeds_resolve(page, [att_dir, out_dir]); info['embeds_resolved'] = [{'embed': n, 'found': f} for n, f in res]

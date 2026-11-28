@@ -7,6 +7,16 @@ Chronological log of all concrete changes (additions, deletions, edits) made to 
 
 ---
 
+## 2026-11-26 to 2026-11-28 — Model procedure in config, linked screenshots, SRC writer, subset resume
+
+Claude Sonnet 5.5 with JP. Working log: [[LOG]] (section "2026-11-28 recovery after restart").
+- Model roles are set in `pipeline/config/models.json`: Gemini 4 Neon extracts, GPT-6.2 Sol rechecks and drafts alone (no debate), Claude Sonnet 5.5 adjudicates, Neon and Claude Opus 5.5 rate quality signals with Sol adjudicating (JP, 2026-11-28). Decision models: Perplexity Decider 1.3, Liquid d1.2-ultra, Baseten bison-1 (shadow).
+- Screenshots are linked, not embedded: `run_to_gsheet.py --link-images DIR --link-map JSON`, files in the Drive folder `SysRev LLMApp (LIVES)/06 Screenshots/<run>/<paper>/<kind>/` (JP, 2026-11-27).
+- New scripts: `write_src.py` (SRC pages, batch mode) and `resume_subset.py` (rerun only some papers of a run). Runs: `2026-11-27_batch04` (Bougie, Tyser) finished, $4.36; `2026-11-27_batch02` finished Woelfle and Sarol ($5.23 on 2026-11-27) and was completed for Bougie and Tyser on 2026-11-28 with `resume_subset.py` (total $9.88; cap raised from $12.00 to $13.50 with JP's approval). Quality signals differ inside batch02: Woelfle and Sarol were rated by Neon (high) with Sol fallback, Bougie and Tyser by Neon (medium) and Opus 5.5 (medium) with Sol deciding disagreements, because models.json changed on 2026-11-28 (JP chose to keep this mixed and label it in the ABOUT tab).
+- Documentation pass: Welcome and the Skill files now describe this procedure; the older debate and three-rater text is marked as superseded.
+
+---
+
 ## 2026-11-23 to 2026-11-25 — Decision-model benchmark, pipeline v2, provenance, quality-signal tooling, web app changes
 
 Claude Opus 5.5 (early) and Claude Sonnet 5.5 (later), with subagents, in one Claude Code session with JP. Prompts: [[2026-11-24-session-prompt-log]]. Working log: [[LOG]] (section "2026-11-23 to 2026-11-25 session"). Remaining work: `pipeline/misc/evd-validation/TODO.md`.
