@@ -33,7 +33,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]
 
-### Limitation
+### Caveat
 
 GPT-4 often gave high confidence scores despite uneven error detection across papers and a tendency to miss ethical concerns and technical errors.
 

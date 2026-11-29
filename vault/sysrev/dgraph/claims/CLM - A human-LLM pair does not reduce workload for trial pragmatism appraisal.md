@@ -24,6 +24,10 @@ drafted_by: "sol (rewritten by Claude Sonnet 5.5 at JP's request)"
 checked_by: "scripts and decision models only; no human has read this page"
 ---
 
+## Description
+
+A human-LLM pair does not reduce workload for trial pragmatism appraisal.
+
 ### Key Papers Making This Claim
 
 > [!info] Papers

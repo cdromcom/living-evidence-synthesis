@@ -38,6 +38,8 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 ## Description
 
+Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B checked 112 pediatric surgery systematic reviews against PRISMA and agreed less with expert consensus than human rater 1 did (Cohen's kappa: 0.40-0.51 vs. 0.81).
+
 > "(1) Human Rater 1 0.81 (0.78–0.83) 2686/3024 (89%, 87%–90%)" (Woelfle et al., 2024, p. 5, Results)
 
 > [!grounding]- Grounding screenshot: quote, p. 5

@@ -38,6 +38,8 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 ## Description
 
+GPT-4 used 4-shot prompting to check biomedical citations from a corpus of 3063 with 5 retrieved sentences, scoring higher overall than MultiVerS (F1 score: 0.65 overall; 0.80 accurate; 0.09 not accurate; 0.48 irrelevant).
+
 > "GPT-4 ACC 0.80 N_ACC 0.09 0.65/0.45 IRR 0.48" (Sarol et al., 2024, p. 6, Results)
 
 > [!grounding]- Grounding screenshot: quote, p. 6

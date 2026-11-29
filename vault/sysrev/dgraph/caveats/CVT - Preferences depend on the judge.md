@@ -33,7 +33,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]
 
-### Limitation
+### Caveat
 
 Predictions of which review people will prefer may not generalize because different people can prefer different reviews.
 

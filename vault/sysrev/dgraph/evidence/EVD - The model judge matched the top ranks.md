@@ -37,6 +37,8 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 ## Description
 
+GPT-4 Turbo judging reviews of 150 OpenReview research reports ranked itself above humans, Claude 3 Opus, Gemini Pro (Bard), and Command R+ (Bradley-Terry scores: 0.179, 0.119, 0.000, -0.819, and -1.267).
+
 > "Inspired by autoevaluation we repeat our evaluation using GPT-4 for providing preferences. Figure 5 and in Table 2." (Tyser et al., 2024, p. 5, Results)
 
 > [!grounding]- Grounding screenshot: quote, p. 5

@@ -39,6 +39,8 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 ## Description
 
+GPT 3.5 paired with human rater 2 was the only pairing to significantly beat its human rater alone on PRECIS-2 ratings of 56 randomized trials from PragMeta (1 of 10 human–AI pairs).
+
 > "Only the combination of human rater 2 with GPT-3.5 led to signiﬁcantly more accurate responses than human rater 2 alone (1 of 10 possible humaneAI pairs, Table 3, Figure 2, Supplementary Table 2, Supplementary Figures 47-51)." (Woelfle et al., 2024, p. 8, Results)
 
 > [!grounding]- Grounding screenshot: quote, p. 8

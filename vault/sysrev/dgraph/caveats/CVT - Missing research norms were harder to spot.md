@@ -31,7 +31,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]
 
-### Limitation
+### Caveat
 
 GPT-4 struggled to identify when authors had not followed expected scientific norms.
 

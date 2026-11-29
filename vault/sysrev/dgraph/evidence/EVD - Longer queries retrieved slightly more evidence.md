@@ -38,6 +38,8 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 ## Description
 
+BM25 with MonoT5 retrieved evidence in PMC-OA biomedical research reports, with full-context queries ahead of annotated context and citance alone (recall at 20: 0.55 vs. 0.54 vs. 0.53; mean reciprocal rank: 0.33 vs. 0.31 vs. 0.32).
+
 > "Recall@20 0.54 0.53 0.55" (Sarol et al., 2024, p. 6, Results)
 
 > [!grounding]- Grounding screenshot: quote, p. 6

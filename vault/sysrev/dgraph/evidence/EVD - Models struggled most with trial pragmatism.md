@@ -38,6 +38,8 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 ## Description
 
+Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B rated 56 randomized trials from PragMeta with PRECIS-2 and agreed less with consensus than human rater 1 did (weighted Cohen's kappa: 0.01-0.12 vs. 0.57).
+
 > "(1) Human Rater 1 0.57 (0.48–0.65) 379/504 (75%, 70%–80%)" (Woelfle et al., 2024, p. 5, Results)
 
 > [!grounding]- Grounding screenshot: quote, p. 5

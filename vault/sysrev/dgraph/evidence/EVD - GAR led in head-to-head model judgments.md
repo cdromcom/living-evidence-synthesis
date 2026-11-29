@@ -38,6 +38,8 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 ## Description
 
+GAR reviewing 200 OpenReview research reports beat human reviewers and four AI systems in GPT-4 pairwise judgments (win rates: 0.56 vs. humans; 0.62 vs. AI-Scientist; 0.65 vs. ReviewerGPT; 0.77 vs. AI-Review; 0.80 vs. OpenReviewer).
+
 > "Figure 2: Win rates between six types of reviews (five LLM-generated and a human reviewer) based on GPT-4 preferences." (Bougie and Watanabe, 2024, p. 10, Results)
 
 > [!grounding]- Grounding screenshot: quote, p. 10

@@ -31,7 +31,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/sarolAssessingCitationIntegrity2024|Sarol et al. 2024]]
 
-### Limitation
+### Caveat
 
 GPT-3.5-turbo and GPT-4 were tested with only the top five retrieved sentences and slight variations on one hand-written prompt.
 

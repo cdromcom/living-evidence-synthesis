@@ -39,6 +39,8 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 ## Description
 
+GPT-4o led all tested GAR models in predicting acceptance at NeurIPS and ICLR, but a fixed cutoff lowered its scores and raised the others' (GPT-4o F1 score without vs. with cutoff: 0.71-0.73 vs. 0.68-0.71).
+
 > "While GPT-4o exhibits significantly higher F1-score scores (t-test p < 0.05), GPT-4o-mini achieves similar performance but with a lower inference time." (Bougie and Watanabe, 2024, p. 17, Results)
 
 > [!grounding]- Grounding screenshot: quote, p. 17

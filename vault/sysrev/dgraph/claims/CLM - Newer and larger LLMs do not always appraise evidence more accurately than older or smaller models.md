@@ -24,6 +24,10 @@ drafted_by: "sol (rewritten by Claude Sonnet 5.5 at JP's request)"
 checked_by: "scripts and decision models only; no human has read this page"
 ---
 
+## Description
+
+Newer and larger LLMs do not always appraise evidence more accurately than older or smaller models.
+
 ### Key Papers Making This Claim
 
 > [!info] Papers

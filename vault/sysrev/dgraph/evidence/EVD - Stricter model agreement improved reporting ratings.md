@@ -39,6 +39,8 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 ## Description
 
+Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B agreed more with consensus on PRISMA for 112 pediatric surgery systematic reviews when all 9 ratings matched vs. 5 (Cohen's kappa: 0.77 vs. 0.59; deferred: 74% vs. 4%).
+
 > "(3) Combined LLMs (consistent in 9/9) 0.77 (0.72–0.81) 679/776 (88%, 85%–90%) 2248/3024 (74%, 72%–77%)" (Woelfle et al., 2024, p. 7, Results)
 
 > [!grounding]- Grounding screenshot: quote, p. 7

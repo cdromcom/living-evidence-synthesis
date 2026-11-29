@@ -38,6 +38,8 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 ## Description
 
+GPT-4 Turbo judging reviews of 150 OpenReview research reports preferred human reviews to its own, but preferred its own to Claude 3 Opus, Command R+, and Gemini Pro (Bard) (own win rates: 40% vs. humans; 67%, 73%, and 80% vs. the models).
+
 > "Figure 5: Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on GPT 4 Turbo preferences." (Tyser et al., 2024, p. 5, Results)
 
 > [!grounding]- Grounding screenshot: quote, p. 5

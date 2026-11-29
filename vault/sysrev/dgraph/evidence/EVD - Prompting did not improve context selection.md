@@ -38,6 +38,8 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 ## Description
 
+GPT-3.5-turbo used 5-shot prompting to identify citation contexts in PMC-OA biomedical research reports but scored below the baseline that selected only the citation sentence (F1 score: 0.89 vs. 0.94).
+
 > "An additional experiment of 5-shot in-context learning with GPT-3.5-turbo also did not improve results over baseline (0.89 F1 score)." (Sarol et al., 2024, p. 6, Discussion)
 
 > [!grounding]- Grounding screenshot: quote, p. 6

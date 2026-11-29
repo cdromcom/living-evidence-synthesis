@@ -39,6 +39,8 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 ## Description
 
+MultiVerS checked biomedical citations better with gold evidence than top-20 retrieval, and improved with added gold context (F1 score, overall: 0.75 to 0.78; accurate: 0.79 to 0.80; not accurate: 0.52 to 0.57; irrelevant: 0.93 to 0.96).
+
 > "Oracle (gold citation + gold evidence) ACC 0.80 N_ACC 0.57 0.75/0.78 IRR 0.96" (Sarol et al., 2024, p. 6, Results)
 
 > [!grounding]- Grounding screenshot: quote, p. 6

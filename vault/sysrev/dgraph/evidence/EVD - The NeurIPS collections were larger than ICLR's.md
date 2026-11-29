@@ -35,6 +35,8 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 ## Description
 
+The open-review dataset contained more research reports per NeurIPS year than per ICLR year (NeurIPS 2023: 12,345; NeurIPS 2022: 10,411; ICLR 2024: 7,404; ICLR 2023: 4,955).
+
 > "NeurIPS 2023 12345" (Tyser et al., 2024, p. 10, Appendix B)
 
 > [!grounding]- Grounding screenshot: quote, p. 10

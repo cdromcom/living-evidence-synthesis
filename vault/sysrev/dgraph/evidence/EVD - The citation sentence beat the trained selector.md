@@ -38,6 +38,8 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 ## Description
 
+Fine-tuned PubMedBERT identified citation contexts in PMC-OA biomedical research reports but scored slightly below the baseline that selected only the citation sentence (F1 score: 0.93 vs. 0.94).
+
 > "Fine-tuned BERT model 0.97 0.90 0.93" (Sarol et al., 2024, p. 5, Results)
 
 > [!grounding]- Grounding screenshot: quote, p. 5

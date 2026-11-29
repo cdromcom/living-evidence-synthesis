@@ -33,7 +33,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a|Bougie and Watanabe 2024]]
 
-### Limitation
+### Caveat
 
 Historical human reviews can be superficial because reviewing is time-intensive and usually unpaid, limiting what GAR can learn from them.
 

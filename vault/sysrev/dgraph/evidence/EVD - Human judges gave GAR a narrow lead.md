@@ -38,6 +38,8 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 ## Description
 
+GAR reviewing 200 OpenReview research reports ranked just ahead of human reviewers and above four AI systems in pairwise judgments by 5 human experts (Bradley-Terry score: 0.143 vs. 0.112 for humans).
+
 > "Similarly with LLM preferences, GAR achieves a top score of 0.143, higher than the human reviewers." (Bougie and Watanabe, 2024, p. 11, Results)
 
 > [!grounding]- Grounding screenshot: quote, p. 11

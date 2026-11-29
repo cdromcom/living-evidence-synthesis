@@ -44,6 +44,8 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 ## Description
 
+Claude 2 processed all 112 pediatric surgery reviews and 56 PragMeta trials, but Claude 3 Opus, GPT-4, GPT 3.5, and Mixtral-8x22B had persistent failures (1-3.6% on affected tasks; up to 13% needed repeat prompts for some models).
+
 > "Mixtral-8x22B could persistently not process 1/112 publications (1%) for PRISMA and AMSTAR. Claude-3-Opus, GPT-3.5, and Mixtral-8x22B had to be reprompted several times for up to 13% of publications until success." (Woelfle et al., 2024, p. 8, Results)
 
 > [!grounding]- Grounding screenshot: quote, p. 8

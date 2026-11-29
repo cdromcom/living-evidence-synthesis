@@ -37,6 +37,8 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 ## Description
 
+GPT-4 matching summary points in reviews of research reports found more overlap between its own reviews and human reviews than between human reviews (means: 3.67 vs. 3.05 points; standard deviations: 1.58 vs. 1.56).
+
 > "The average overlap between human reviewers and the LLM is 3.67, with a standard deviation of 1.58, which is higher than the human-human average, suggesting that the LLM often aligns better with multiple points raised by human reviewers." (Tyser et al., 2024, p. 29, Appendix I)
 
 > [!grounding]- Grounding screenshot: quote, p. 29

@@ -37,6 +37,8 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 ## Description
 
+In blind review comparisons for 150 OpenReview research reports, experts ranked GPT-4 Turbo ahead of humans, Command R+, Claude 3 Opus, and Gemini Pro (Bard) (Bradley-Terry scores: 0.558 vs. 0.501, 0.277, 0.000, and -0.522).
+
 > "1 GPT-4 Turbo (April 9, 2024) 0.558" (Tyser et al., 2024, p. 5, Results)
 
 > [!grounding]- Grounding screenshot: quote, p. 5

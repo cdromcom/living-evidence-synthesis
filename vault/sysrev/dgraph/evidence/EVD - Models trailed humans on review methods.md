@@ -38,6 +38,8 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 ## Description
 
+Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B appraised 112 pediatric surgery systematic reviews with AMSTAR and agreed less with expert consensus than human rater 1 did (Cohen's kappa: 0.27-0.56 vs. 0.80).
+
 > "(1) Human Rater 1 0.80 (0.76–0.83) 1096/1232 (89%, 87%–91%)" (Woelfle et al., 2024, p. 5, Results)
 
 > [!grounding]- Grounding screenshot: quote, p. 5

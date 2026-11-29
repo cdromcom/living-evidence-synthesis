@@ -145,7 +145,7 @@ export function buildContributionFiles(input: ContributionInput): {
     }
     case "CVT": {
       filename = `CVT - ${fileTitle}.md`;
-      sections = `## Limitation\n\n${body}\n`;
+      sections = `## Caveat\n\n${body}\n`;
       if (quoteBlock) sections += `\n### Supporting Quote\n\n> [!info] Quotes\n${quoteBlock}\n`;
       if (edges.qualifies?.length) {
         sections += `\n### Applies To\n\n${linkList(edges.qualifies)}\n`;

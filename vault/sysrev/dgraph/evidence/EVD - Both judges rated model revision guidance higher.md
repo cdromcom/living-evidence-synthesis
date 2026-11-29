@@ -38,6 +38,8 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 ## Description
 
+GPT-4 reviews of a random 5% of conference research reports scored slightly higher than human reviews for guiding revisions with both judges (mean ratings on a 0-5 scale: 4.79 vs. 4.66 from experts; 4.27 vs. 4.14 from GPT-4).
+
 > "How well does the review guide the authors to improve the paper? 4.66±0.51 4.79±0.71 4.14±0.50 4.27±0.45" (Tyser et al., 2024, p. 14, Appendix E)
 
 > [!grounding]- Grounding screenshot: quote, p. 14

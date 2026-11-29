@@ -24,6 +24,10 @@ drafted_by: "sol (rewritten by Claude Sonnet 5.5 at JP's request)"
 checked_by: "scripts and decision models only; no human has read this page"
 ---
 
+## Description
+
+Current NLP models are not accurate enough for routine citation screening.
+
 ### Key Papers Making This Claim
 
 > [!info] Papers

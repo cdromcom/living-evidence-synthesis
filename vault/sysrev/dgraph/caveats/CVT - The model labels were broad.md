@@ -33,7 +33,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/sarolAssessingCitationIntegrity2024|Sarol et al. 2024]]
 
-### Limitation
+### Caveat
 
 The model evaluation used only three broad classes rather than testing whether models could distinguish specific citation errors.
 

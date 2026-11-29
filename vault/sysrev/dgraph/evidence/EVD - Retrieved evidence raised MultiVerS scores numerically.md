@@ -38,6 +38,8 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 ## Description
 
+MultiVerS checked biomedical citations from a corpus of 3063; 20 retrieved sentences did not significantly beat title and abstract (F1 score: 0.59 vs. 0.56; accurate 0.69 vs. 0.69; not accurate 0.43 vs. 0.38; irrelevant 0.42 vs. 0.20).
+
 > "Top 20 sentences ACC 0.69 N_ACC 0.43 0.59/0.52 IRR 0.42" (Sarol et al., 2024, p. 6, Results)
 
 > [!grounding]- Grounding screenshot: quote, p. 6

@@ -39,7 +39,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/woelfleBenchmarkingHumanAICollaboration2024|Woelfle et al. 2024]]
 
-### Limitation
+### Caveat
 
 Only Claude 3 Opus could process images, so the other models could miss evidence in flowcharts or tables presented as images.
 

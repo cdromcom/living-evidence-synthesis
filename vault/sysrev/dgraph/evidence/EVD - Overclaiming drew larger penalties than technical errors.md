@@ -37,6 +37,8 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 ## Description
 
+The model reviewing edited research reports penalized overclaiming most and technical errors least relative to the originals, though some edits left scores unchanged or raised them (mean changes: about -3.4 vs. -1.7 points).
+
 > "Figure 17: Average LLM review score penalty for different types of errors or shortcomings. The LLM review detects the different types of errors and markedly penalizes overclaiming." (Tyser et al., 2024, p. 16, Appendix G)
 
 > [!grounding]- Grounding screenshot: quote, p. 16

@@ -42,6 +42,8 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 ## Description
 
+Human raters, the screening benchmark, agreed more on citation context than on evidence or accuracy for 30 biomedical research reports (Cohen's kappa: context 0.96; evidence 0.20 to 0.37; accuracy 0.18 to 0.31 from phase one to two).
+
 > "Agreement was lower on evidence sentence and accuracy label annotations, although the agreement improved in the second phase to fair agreement levels (evidence sentence: 0.20 in the first phase to 0.37 in the second; accuracy labels: 0.18–0.31)." (Sarol et al., 2024, p. 5, Results)
 
 > [!grounding]- Grounding screenshot: quote, p. 5

@@ -38,6 +38,8 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 ## Description
 
+GPT-4 Turbo reviews ranked first overall but lost to human reviews when experts compared the two head-to-head (win rates: 27% vs. 73%).
+
 > "Figure 4: Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on human preferences." (Tyser et al., 2024, p. 4, Results)
 
 > [!grounding]- Grounding screenshot: quote, p. 4

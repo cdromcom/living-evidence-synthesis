@@ -36,6 +36,8 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 ## Description
 
+OpenReviewer reviews scored at the high end of the user feedback scale on Papers with Reviews, with no human review comparison (observed scores: 5-7 on a 1-7 scale).
+
 > "The scores range from 5 to 7, indicating that most reviews are rated very good to exceptional." (Tyser et al., 2024, p. 11, Appendix C)
 
 > [!grounding]- Grounding screenshot: quote, p. 11

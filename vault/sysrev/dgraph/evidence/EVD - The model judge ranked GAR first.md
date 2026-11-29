@@ -38,6 +38,8 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 ## Description
 
+GAR reviewing 200 OpenReview research reports ranked first ahead of human reviewers and four AI systems in pairwise judgments by GPT-4o, called GPT-4 in Table 1 (Bradley-Terry score: 0.684 vs. 0.523 for humans).
+
 > "GAR leads with a score of 0.684, outperforming the human reviewer at 0.523." (Bougie and Watanabe, 2024, p. 11, Results)
 
 > [!grounding]- Grounding screenshot: quote, p. 11

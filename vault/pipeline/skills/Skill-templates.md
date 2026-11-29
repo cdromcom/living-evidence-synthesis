@@ -86,6 +86,8 @@ nodeID: <UUIDv7 — generate with `python3 -c "import uuid; print(uuid.uuid7())"
 
 ## Description
 
+<the complete evidence statement, long form>
+
 > "<verbatim Description quote>" (<Author>, <year>, p. <N>)
 >
 > Grounding figure/table (if any): <one-line caption>
@@ -470,9 +472,9 @@ severity: <low | moderate | high>
 
 [[@<citekey>]]
 
-### Limitation
+### Caveat
 
-<one-paragraph summary of the methodological limitation>
+<the complete caveat in long form, one paragraph>
 
 ### Supporting Quote
 
@@ -745,3 +747,6 @@ This keeps a chain: vault state ← script run ← prompt ← user request. Futu
 - Web app (pull request 52): foldable callouts, spade grounding callout, quiet tables, full screen (click or Escape), copy and download as md, png and jpg, Grounding button, node-link tooltips.
 - **Question merging (JP, 2026-11-28).** Before `write_src.py` and `write_nodes.py` for a batch, run `python3 pipeline/scripts/question_merges.py RUN:PAPER ...` for the batch's papers (EmbeddingGemma 2 on the drafted QUE titles). It writes `pipeline/provenance/question-merges.json`: identical wording is approved automatically, cosine similarity 0.95 or more is `pending` until JP approves it (`--approve QM-nn`), 0.90 to 0.95 is listed as related and never merged. `node_names.node_stem()` gives every member of an approved group the canonical question's file name, so the SRC pages link to one page; `write_nodes.py` writes that page with every wording as an alias, each wording's quote and grounding screenshot under "Also stated as" (same paper) or "Also asked in" (another paper), and the claims of all members under Supported By. Show JP the exact wording of pending and related pairs before approving.
 - A question asked by two papers with the same wording has the same file name, so it is one QUE page (found when Bougie and Tyser were rebuilt: two shared questions). `write_nodes.py` keeps the first paper's page and adds the next paper to it (tag, Key Papers, "Also asked in <paper>" with its quote, grounding screenshot and Supported By). Run the papers of a batch in a fixed order; running the first paper again rewrites the page without the later paper, so run the later papers again after it.
+
+### Long form on the page (JP, 2026-11-29)
+EVD and CLM pages repeat the complete statement under the `## Description` heading (an EVD: statement first, then its quote and screenshot). A CVT page shows it under `### Caveat` (renamed from Limitation). The same statement is in `aliases`. `write_nodes.py` writes all three; the templates `T - Evidence`, `T - Claim` and `T - Caveat` show the layout.

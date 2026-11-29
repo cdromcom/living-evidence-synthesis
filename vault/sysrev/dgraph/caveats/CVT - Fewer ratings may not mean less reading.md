@@ -32,7 +32,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/woelfleBenchmarkingHumanAICollaboration2024|Woelfle et al. 2024]]
 
-### Limitation
+### Caveat
 
 Workload savings may be small if the second rater still needs to read items not assigned to them to understand the items they must assess.
 

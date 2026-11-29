@@ -38,6 +38,8 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 ## Description
 
+GPT-3.5-turbo-0613 used 4-shot prompting to check biomedical citations from a corpus of 3063 and did not differ significantly from MultiVerS (F1 score: 0.57 overall; 0.73 accurate; 0.05 not accurate; 0.34 irrelevant).
+
 > "GPT-3.5-turbo ACC 0.73 N_ACC 0.05 0.57/0.38 IRR 0.34" (Sarol et al., 2024, p. 6, Results)
 
 > [!grounding]- Grounding screenshot: quote, p. 6

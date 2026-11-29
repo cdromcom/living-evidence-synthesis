@@ -39,6 +39,8 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 ## Description
 
+Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B agreed more with consensus on PRECIS-2 for 56 randomized trials from PragMeta when all 9 ratings matched vs. 5 (weighted Cohen's kappa: 0.49 vs. 0.11; deferred: 88% vs. 18%).
+
 > "(3) Combined LLMs (consistent in 9/9) 0.49 (0.20–0.73) 49/62 (79%, 67%–89%) 442/504 (88%, 84%–91%)" (Woelfle et al., 2024, p. 7, Results)
 
 > [!grounding]- Grounding screenshot: quote, p. 7

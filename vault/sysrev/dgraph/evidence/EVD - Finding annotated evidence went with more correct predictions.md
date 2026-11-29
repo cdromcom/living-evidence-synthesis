@@ -37,6 +37,8 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 ## Description
 
+MultiVerS checked biomedical citations more accurately when its top-20 retriever found at least one human-annotated evidence sentence than when it found none (accuracy: 63% vs. 51%).
+
 > "Examining the model predictions, we find that in cases where some gold evidence sentences are retrieved by the sentence retriever, 63% of the predictions are correct." (Sarol et al., 2024, p. 7, Discussion)
 
 > [!grounding]- Grounding screenshot: quote, p. 7
