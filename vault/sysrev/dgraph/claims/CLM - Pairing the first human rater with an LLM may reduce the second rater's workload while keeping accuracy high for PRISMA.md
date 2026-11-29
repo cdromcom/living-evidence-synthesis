@@ -37,7 +37,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 >
 > "Pairing a ﬁrst human rater with an LLM as humaneAI collaboration may reduce workload for the second human rater for the assessment of reporting (PRISMA) and methodological rigor (AMSTAR) while maintaining very high accuracy but not for more complex tasks such as assessing pragmatism of clinical trials (PRE- CIS-2)." (Woelfle et al., 2024, p. 10, Conclusion)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 10
+> [!grounding]- Grounding screenshot: quote, p. 10
 > **Caption:** The quote from Woelfle et al., 2024, p. 10, Conclusion, highlighted on the page.
 >
 > ![[woelfleBenchmarkingHumanAICollaboration2024-clm-C-C4-quote.png]]

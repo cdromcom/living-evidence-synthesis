@@ -37,7 +37,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 >
 > "Individual LLMs performed significantly worse than humans for all three evidence appraisal tools. They generally performed best for reporting assessment with PRISMA, followed by the assessment of systematic review methodological rigor with AMSTAR. For the assessment of clinical trial pragmatism through PRECIS-2, the accuracy was poor and not useful in research practice." (Woelfle et al., 2024, p. 8, Discussion)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 8
+> [!grounding]- Grounding screenshot: quote, p. 8
 > **Caption:** The quote from Woelfle et al., 2024, p. 8, Discussion, highlighted on the page.
 >
 > ![[woelfleBenchmarkingHumanAICollaboration2024-clm-C-C1-quote.png]]

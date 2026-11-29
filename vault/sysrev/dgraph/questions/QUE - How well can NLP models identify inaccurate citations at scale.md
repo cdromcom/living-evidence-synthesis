@@ -34,7 +34,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 >
 > "In this article, we pose the question of whether natural language processing (NLP) techniques can help address the problem of inaccurate citations in a scalable manner." (Sarol et al., 2024, p. 2, Introduction)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 2
+> [!grounding]- Grounding screenshot: quote, p. 2
 > **Caption:** The quote from Sarol et al., 2024, p. 2, Introduction, highlighted on the page.
 >
 > ![[sarolAssessingCitationIntegrity2024-que-Q-Q2-quote.png]]

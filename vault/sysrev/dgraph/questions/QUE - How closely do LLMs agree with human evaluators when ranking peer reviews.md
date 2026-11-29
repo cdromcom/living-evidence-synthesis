@@ -34,7 +34,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 >
 > "Gathering human preference may be time-consuming; therefore, we also use an LLM to automatically evaluate reviews to increase sample efficiency while reducing bias." (Tyser et al., 2024, p. 1, Abstract)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 1
+> [!grounding]- Grounding screenshot: quote, p. 1
 > **Caption:** The quote from Tyser et al., 2024, p. 1, Abstract, highlighted on the page.
 >
 > ![[tyserAIDrivenReviewSystems2024-que-Q-Q2-quote.png]]

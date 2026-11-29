@@ -45,7 +45,7 @@ The LLMs may have seen the benchmark papers during training, which could skew th
 >
 > "Furthermore, we must question: Are we certain that these papers are not already part of the LLMs' training corpus?" (Bougie and Watanabe, 2024, p. 18, Discussion)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 18
+> [!grounding]- Grounding screenshot: quote, p. 18
 > **Caption:** The quote from Bougie and Watanabe, 2024, p. 18, Discussion, highlighted on the page.
 >
 > ![[bougieGenerativeAdversarialReviews2024a-cvt-V-V3-quote.png]]

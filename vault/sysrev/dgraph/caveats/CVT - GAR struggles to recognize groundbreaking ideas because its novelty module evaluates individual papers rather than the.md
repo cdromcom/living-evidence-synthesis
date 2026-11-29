@@ -43,7 +43,7 @@ GAR struggles to recognize groundbreaking ideas because its novelty module evalu
 >
 > "One remaining challenge is identifying genuinely groundbreaking or paradigm-shifting ideas." (Bougie and Watanabe, 2024, p. 17, Discussion)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 17
+> [!grounding]- Grounding screenshot: quote, p. 17
 > **Caption:** The quote from Bougie and Watanabe, 2024, p. 17, Discussion, highlighted on the page.
 >
 > ![[bougieGenerativeAdversarialReviews2024a-cvt-V-V1-quote.png]]

@@ -40,13 +40,13 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > "GPT-4 ACC 0.80 N_ACC 0.09 0.65/0.45 IRR 0.48" (Sarol et al., 2024, p. 6, Results)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 6
+> [!grounding]- Grounding screenshot: quote, p. 6
 > **Caption:** The quote from Sarol et al., 2024, p. 6, Results, highlighted on the page.
 >
 > ![[sarolAssessingCitationIntegrity2024-evd-E-F6-quote.png]]
 
 
-> [!grounding]- 🪏 Grounding screenshot: Table 4, p. 6
+> [!grounding]- Grounding screenshot: Table 4, p. 6
 > **Caption:** Table 4 of Sarol et al. 2024, the table that the numbers come from.
 >
 > ![[sarolAssessingCitationIntegrity2024-src-table4-p6.png]]

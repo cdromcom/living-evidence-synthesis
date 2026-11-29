@@ -37,7 +37,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > "NeurIPS 2023 12345" (Tyser et al., 2024, p. 10, Appendix B)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 10
+> [!grounding]- Grounding screenshot: quote, p. 10
 > **Caption:** The quote from Tyser et al., 2024, p. 10, Appendix B, highlighted on the page.
 >
 > ![[tyserAIDrivenReviewSystems2024-evd-E-F18-quote.png]]

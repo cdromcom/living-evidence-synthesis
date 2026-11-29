@@ -38,13 +38,13 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > "After adding guidelines for the area chair (P4), the recommendation score decreases to 4.61, indicating that this context makes the LLM more critical or stringent in its evaluations due to the knowledge of expected outcomes." (Tyser et al., 2024, p. 13, Appendix D)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 13
+> [!grounding]- Grounding screenshot: quote, p. 13
 > **Caption:** The quote from Tyser et al., 2024, p. 13, Appendix D, highlighted on the page.
 >
 > ![[tyserAIDrivenReviewSystems2024-evd-E-F5-quote.png]]
 
 
-> [!grounding]- 🪏 Grounding screenshot: Figure 14, p. 13
+> [!grounding]- Grounding screenshot: Figure 14, p. 13
 > **Caption:** Figure 14 of Tyser et al. 2024, the table that the numbers come from.
 >
 > ![[tyserAIDrivenReviewSystems2024-src-figure14-p13.png]]

@@ -40,13 +40,13 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > "Recall@20 0.54 0.53 0.55" (Sarol et al., 2024, p. 6, Results)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 6
+> [!grounding]- Grounding screenshot: quote, p. 6
 > **Caption:** The quote from Sarol et al., 2024, p. 6, Results, highlighted on the page.
 >
 > ![[sarolAssessingCitationIntegrity2024-evd-E-F3-quote.png]]
 
 
-> [!grounding]- 🪏 Grounding screenshot: Table 3, p. 6
+> [!grounding]- Grounding screenshot: Table 3, p. 6
 > **Caption:** Table 3 of Sarol et al. 2024, the table that the numbers come from.
 >
 > ![[sarolAssessingCitationIntegrity2024-src-table3-p6.png]]

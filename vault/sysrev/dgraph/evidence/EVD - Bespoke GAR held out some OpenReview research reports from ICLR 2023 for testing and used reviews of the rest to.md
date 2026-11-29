@@ -37,7 +37,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > "The remaining reviews (e.g., 2,797 for ICLR 23) in each dataset were utilized to initialize the memory module." (Bougie and Watanabe, 2024, p. 11, Results)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 11
+> [!grounding]- Grounding screenshot: quote, p. 11
 > **Caption:** The quote from Bougie and Watanabe, 2024, p. 11, Results, highlighted on the page.
 >
 > ![[bougieGenerativeAdversarialReviews2024a-evd-E-F20-quote.png]]

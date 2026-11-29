@@ -43,7 +43,7 @@ Historical human reviews can be superficial because reviewing is time-intensive 
 >
 > "However, given that peer reviewing is typically unpaid and time-intensive, this demanding role can sometimes lead to superficial assessments, potentially impacting the consistency and depth of reviews." (Bougie and Watanabe, 2024, p. 18, Discussion)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 18
+> [!grounding]- Grounding screenshot: quote, p. 18
 > **Caption:** The quote from Bougie and Watanabe, 2024, p. 18, Discussion, highlighted on the page.
 >
 > ![[bougieGenerativeAdversarialReviews2024a-cvt-V-V5-quote.png]]

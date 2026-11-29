@@ -41,7 +41,7 @@ GPT-4 struggled to identify when authors had not followed expected scientific no
 >
 > "Furthermore, the LLM performs well in detecting specific errors and shortcomings, such as overclaiming, but not others, such as detecting cases in which the authors needed to follow expected norms." (Tyser et al., 2024, p. 7, Section 6)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 7
+> [!grounding]- Grounding screenshot: quote, p. 7
 > **Caption:** The quote from Tyser et al., 2024, p. 7, Section 6, highlighted on the page.
 >
 > ![[tyserAIDrivenReviewSystems2024-cvt-V-V8-quote.png]]

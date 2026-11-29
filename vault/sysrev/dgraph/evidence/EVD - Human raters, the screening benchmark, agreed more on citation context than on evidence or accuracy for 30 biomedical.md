@@ -44,7 +44,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > "Agreement was lower on evidence sentence and accuracy label annotations, although the agreement improved in the second phase to fair agreement levels (evidence sentence: 0.20 in the first phase to 0.37 in the second; accuracy labels: 0.18–0.31)." (Sarol et al., 2024, p. 5, Results)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 5
+> [!grounding]- Grounding screenshot: quote, p. 5
 > **Caption:** The quote from Sarol et al., 2024, p. 5, Results, highlighted on the page.
 >
 > ![[sarolAssessingCitationIntegrity2024-evd-E-F10-quote.png]]

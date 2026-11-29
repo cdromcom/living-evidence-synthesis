@@ -39,7 +39,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > "Figure 17: Average LLM review score penalty for different types of errors or shortcomings. The LLM review detects the different types of errors and markedly penalizes overclaiming." (Tyser et al., 2024, p. 16, Appendix G)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 16
+> [!grounding]- Grounding screenshot: quote, p. 16
 > **Caption:** The quote from Tyser et al., 2024, p. 16, Appendix G, highlighted on the page.
 >
 > ![[tyserAIDrivenReviewSystems2024-evd-E-F13-quote.png]]

@@ -40,13 +40,13 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > "Figure 5: Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on GPT 4 Turbo preferences." (Tyser et al., 2024, p. 5, Results)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 5
+> [!grounding]- Grounding screenshot: quote, p. 5
 > **Caption:** The quote from Tyser et al., 2024, p. 5, Results, highlighted on the page.
 >
 > ![[tyserAIDrivenReviewSystems2024-evd-E-F4-quote.png]]
 
 
-> [!grounding]- 🪏 Grounding screenshot: Figure 5, p. 5
+> [!grounding]- Grounding screenshot: Figure 5, p. 5
 > **Caption:** Figure 5 of Tyser et al. 2024, the table that the numbers come from.
 >
 > ![[tyserAIDrivenReviewSystems2024-src-figure5-p5.png]]

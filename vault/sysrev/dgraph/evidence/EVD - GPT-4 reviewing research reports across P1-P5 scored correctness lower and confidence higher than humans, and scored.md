@@ -39,7 +39,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > "Figure 14 shows the average and standard deviation scores of the human reviewers and LLM review for paper correctness, technical novelty and significance, empirical novelty and significance, overall recommendation score, and confidence." (Tyser et al., 2024, p. 13, Appendix D)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 13
+> [!grounding]- Grounding screenshot: quote, p. 13
 > **Caption:** The quote from Tyser et al., 2024, p. 13, Appendix D, highlighted on the page.
 >
 > ![[tyserAIDrivenReviewSystems2024-evd-E-F6-quote.png]]

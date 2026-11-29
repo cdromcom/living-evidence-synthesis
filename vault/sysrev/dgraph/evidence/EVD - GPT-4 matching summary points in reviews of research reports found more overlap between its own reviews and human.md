@@ -39,7 +39,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > "The average overlap between human reviewers and the LLM is 3.67, with a standard deviation of 1.58, which is higher than the human-human average, suggesting that the LLM often aligns better with multiple points raised by human reviewers." (Tyser et al., 2024, p. 29, Appendix I)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 29
+> [!grounding]- Grounding screenshot: quote, p. 29
 > **Caption:** The quote from Tyser et al., 2024, p. 29, Appendix I, highlighted on the page.
 >
 > ![[tyserAIDrivenReviewSystems2024-evd-E-F15-quote.png]]

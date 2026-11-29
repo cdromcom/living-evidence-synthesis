@@ -41,7 +41,7 @@ GPT-3.5-turbo and GPT-4 were tested with only the top five retrieved sentences a
 >
 > "However, we only experimented with slight variations on a manual prompt and better prompting strategies, specifically focusing on NOT_ACCURATE, could yield better results." (Sarol et al., 2024, p. 7, Discussion)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 7
+> [!grounding]- Grounding screenshot: quote, p. 7
 > **Caption:** The quote from Sarol et al., 2024, p. 7, Discussion, highlighted on the page.
 >
 > ![[sarolAssessingCitationIntegrity2024-cvt-V-V5-quote.png]]

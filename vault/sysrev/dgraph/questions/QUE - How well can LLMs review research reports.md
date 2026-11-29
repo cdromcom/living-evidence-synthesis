@@ -36,7 +36,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 >
 > "In light of this, we introduce Generative Agent Reviewers (GAR), leveraging LLM-empowered agents to simulate faithful peer reviewers." (Bougie and Watanabe, 2024, p. 1, Abstract)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 1
+> [!grounding]- Grounding screenshot: quote, p. 1
 > **Caption:** The quote from Bougie and Watanabe, 2024, p. 1, Abstract, highlighted on the page.
 >
 > ![[bougieGenerativeAdversarialReviews2024a-que-Q-Q1-quote.png]]
@@ -86,7 +86,7 @@ None recorded. The extraction does not yet say whether an evidence item supports
 >
 > "Four evaluation methods: (i) Human evaluation; (ii) Automatic LLM evaluation; (iii) Automatic LLM prediction of human preferences; and (iv) Automatic discovery of LLM review limitations, using synthesis and analysis to map errors and shortcomings in LLM based reviewing." (Tyser et al., 2024, p. 2, Introduction)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 2
+> [!grounding]- Grounding screenshot: quote, p. 2
 > **Caption:** The quote from Tyser et al., 2024, p. 2, Introduction, highlighted on the page.
 >
 > ![[tyserAIDrivenReviewSystems2024-que-Q-Q6-quote.png]]

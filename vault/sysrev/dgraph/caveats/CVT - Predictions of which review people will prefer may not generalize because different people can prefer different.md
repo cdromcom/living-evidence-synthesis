@@ -43,7 +43,7 @@ Predictions of which review people will prefer may not generalize because differ
 >
 > "A problem with applying the prediction of human preferences to reviews is that different people may prefer different reviews." (Tyser et al., 2024, p. 7, Section 5)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 7
+> [!grounding]- Grounding screenshot: quote, p. 7
 > **Caption:** The quote from Tyser et al., 2024, p. 7, Section 5, highlighted on the page.
 >
 > ![[tyserAIDrivenReviewSystems2024-cvt-V-V2-quote.png]]

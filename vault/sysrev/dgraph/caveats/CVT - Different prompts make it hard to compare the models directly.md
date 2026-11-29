@@ -43,7 +43,7 @@ Different prompts make it hard to compare the models directly.
 >
 > "While differences in the prompts used complicate comparisons between individual LLMs, averaging their performance nevertheless gives a broad overview:" (Woelfle et al., 2024, p. 6, Results)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 6
+> [!grounding]- Grounding screenshot: quote, p. 6
 > **Caption:** The quote from Woelfle et al., 2024, p. 6, Results, highlighted on the page.
 >
 > ![[woelfleBenchmarkingHumanAICollaboration2024-cvt-V-V1-quote.png]]

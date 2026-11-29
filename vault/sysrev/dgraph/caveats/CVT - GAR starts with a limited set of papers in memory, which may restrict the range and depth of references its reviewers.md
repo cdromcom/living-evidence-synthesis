@@ -44,7 +44,7 @@ GAR starts with a limited set of papers in memory, which may restrict the range 
 >
 > "Currently, it is initialized with a limited set of papers, which may restrict the diversity and depth of contextual references available to reviewer agents." (Bougie and Watanabe, 2024, p. 18, Discussion)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 18
+> [!grounding]- Grounding screenshot: quote, p. 18
 > **Caption:** The quote from Bougie and Watanabe, 2024, p. 18, Discussion, highlighted on the page.
 >
 > ![[bougieGenerativeAdversarialReviews2024a-cvt-V-V4-quote.png]]

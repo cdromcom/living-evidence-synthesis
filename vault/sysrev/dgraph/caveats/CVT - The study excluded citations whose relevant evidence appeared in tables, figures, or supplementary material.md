@@ -46,7 +46,7 @@ The study excluded citations whose relevant evidence appeared in tables, figures
 >
 > "We excluded cases in which the relevant evidence was in tables/figures or in Supplementary Material, which is fairly common." (Sarol et al., 2024, p. 7, Discussion)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 7
+> [!grounding]- Grounding screenshot: quote, p. 7
 > **Caption:** The quote from Sarol et al., 2024, p. 7, Discussion, highlighted on the page.
 >
 > ![[sarolAssessingCitationIntegrity2024-cvt-V-V3-quote.png]]

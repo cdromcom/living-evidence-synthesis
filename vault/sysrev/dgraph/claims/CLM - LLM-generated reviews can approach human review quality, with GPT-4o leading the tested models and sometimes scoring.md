@@ -37,7 +37,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 >
 > "We developed an automated paper review framework, which demonstrates that LLMs, while still evolving, can provide review quality close to human standards. GPT-4o consistently produced the best results, occasionally reaching scores above human experts." (Bougie and Watanabe, 2024, p. 18, Discussion)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 18
+> [!grounding]- Grounding screenshot: quote, p. 18
 > **Caption:** The quote from Bougie and Watanabe, 2024, p. 18, Discussion, highlighted on the page.
 >
 > ![[bougieGenerativeAdversarialReviews2024a-clm-C-C2-quote.png]]

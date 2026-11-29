@@ -49,7 +49,7 @@ Because the consensus ratings were public, the authors could not rule out their 
 >
 > "Nevertheless, only prospective replication of these results with new human consensus datasets would eliminate the risk of train/test contamination." (Woelfle et al., 2024, p. 9, Discussion)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 9
+> [!grounding]- Grounding screenshot: quote, p. 9
 > **Caption:** The quote from Woelfle et al., 2024, p. 9, Discussion, highlighted on the page.
 >
 > ![[woelfleBenchmarkingHumanAICollaboration2024-cvt-V-V3-quote.png]]

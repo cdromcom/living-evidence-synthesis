@@ -37,7 +37,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > "A total of 3063 citation instances corresponding 3420 citation context sentences and 3791 evidence sentences were annotated (1.12 context and 1.24 evidence sentences per citation)." (Sarol et al., 2024, p. 5, Results)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 5
+> [!grounding]- Grounding screenshot: quote, p. 5
 > **Caption:** The quote from Sarol et al., 2024, p. 5, Results, highlighted on the page.
 >
 > ![[sarolAssessingCitationIntegrity2024-evd-E-F13-quote.png]]

@@ -39,7 +39,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > "22 papers that the LLM rejected with a score of at most 4 were accepted by the human reviewers with a score of at least 6." (Tyser et al., 2024, p. 14, Appendix E)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 14
+> [!grounding]- Grounding screenshot: quote, p. 14
 > **Caption:** The quote from Tyser et al., 2024, p. 14, Appendix E, highlighted on the page.
 >
 > ![[tyserAIDrivenReviewSystems2024-evd-E-F12-quote.png]]

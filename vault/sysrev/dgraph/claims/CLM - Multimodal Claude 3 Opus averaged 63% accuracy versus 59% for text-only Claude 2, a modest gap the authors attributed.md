@@ -37,7 +37,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 >
 > "However, the difference in average accuracy between Claude-3- Opus (multimodal, 63%) and Claude-2 (text-only, 59%) was not major, and only a part of this difference is due to multimodality of the input datadthe presumably bigger part is due to LLM-properties." (Woelfle et al., 2024, p. 9, Discussion)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 9
+> [!grounding]- Grounding screenshot: quote, p. 9
 > **Caption:** The quote from Woelfle et al., 2024, p. 9, Discussion, highlighted on the page.
 >
 > ![[woelfleBenchmarkingHumanAICollaboration2024-clm-C-C5-quote.png]]

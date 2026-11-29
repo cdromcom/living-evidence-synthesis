@@ -37,7 +37,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 >
 > "We then demonstrate the potential of generative reviewers to achieve human-level feedback and accurately predict acceptance outcomes." (Bougie and Watanabe, 2024, p. 19, Conclusion)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 19
+> [!grounding]- Grounding screenshot: quote, p. 19
 > **Caption:** The quote from Bougie and Watanabe, 2024, p. 19, Conclusion, highlighted on the page.
 >
 > ![[bougieGenerativeAdversarialReviews2024a-clm-C-C4-quote.png]]

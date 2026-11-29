@@ -50,7 +50,7 @@ The reference standard was consensus between only two experts per dataset, not a
 >
 > "Fifth, the presented datasets contain ratings from only two human experts, whereas a higher number would make the human consensus more robust and eventually" (Woelfle et al., 2024, p. 9, Discussion)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 9
+> [!grounding]- Grounding screenshot: quote, p. 9
 > **Caption:** The quote from Woelfle et al., 2024, p. 9, Discussion, highlighted on the page.
 >
 > ![[woelfleBenchmarkingHumanAICollaboration2024-cvt-V-V7-quote.png]]

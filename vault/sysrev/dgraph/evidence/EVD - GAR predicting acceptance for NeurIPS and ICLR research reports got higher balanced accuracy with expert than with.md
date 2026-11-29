@@ -39,13 +39,13 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > "Table 6: Performance for predicting the acceptance of manuscripts with varying levels of review expertise." (Bougie and Watanabe, 2024, p. 14, Results)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 14
+> [!grounding]- Grounding screenshot: quote, p. 14
 > **Caption:** The quote from Bougie and Watanabe, 2024, p. 14, Results, highlighted on the page.
 >
 > ![[bougieGenerativeAdversarialReviews2024a-evd-E-F12-quote.png]]
 
 
-> [!grounding]- 🪏 Grounding screenshot: Table 6, p. 14
+> [!grounding]- Grounding screenshot: Table 6, p. 14
 > **Caption:** Table 6 of Bougie and Watanabe 2024, the table that the numbers come from.
 >
 > ![[bougieGenerativeAdversarialReviews2024a-src-table6-p14.png]]

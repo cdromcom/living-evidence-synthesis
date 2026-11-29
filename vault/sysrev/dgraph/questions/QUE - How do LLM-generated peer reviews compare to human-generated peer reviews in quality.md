@@ -36,7 +36,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 >
 > "GAR is designed to address two key challenges in the peer review process: (1) providing researchers with early-stage, high-quality feedback across several aspects, such as novelty, significance, technical soundness, and clarity, and (2) predicting acceptance likelihood at major conferences." (Bougie and Watanabe, 2024, p. 2, Introduction)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 2
+> [!grounding]- Grounding screenshot: quote, p. 2
 > **Caption:** The quote from Bougie and Watanabe, 2024, p. 2, Introduction, highlighted on the page.
 >
 > ![[bougieGenerativeAdversarialReviews2024a-que-Q-Q3-quote.png]]
@@ -78,7 +78,7 @@ None recorded. The extraction does not yet say whether an evidence item supports
 >
 > "We evaluate the alignment of automatic paper reviews with human reviews using an arena of human preferences by pairwise comparisons." (Tyser et al., 2024, p. 1, Abstract)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 1
+> [!grounding]- Grounding screenshot: quote, p. 1
 > **Caption:** The quote from Tyser et al., 2024, p. 1, Abstract, highlighted on the page.
 >
 > ![[tyserAIDrivenReviewSystems2024-que-Q-Q1-quote.png]]

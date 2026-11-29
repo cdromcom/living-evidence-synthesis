@@ -37,7 +37,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > "On average, review articles had fewer citation errors than original articles (0.37 versus 0.4), although the difference was not statistically significant (Student's t-test, P = .095)." (Sarol et al., 2024, p. 5, Results)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 5
+> [!grounding]- Grounding screenshot: quote, p. 5
 > **Caption:** The quote from Sarol et al., 2024, p. 5, Results, highlighted on the page.
 >
 > ![[sarolAssessingCitationIntegrity2024-evd-E-F15-quote.png]]

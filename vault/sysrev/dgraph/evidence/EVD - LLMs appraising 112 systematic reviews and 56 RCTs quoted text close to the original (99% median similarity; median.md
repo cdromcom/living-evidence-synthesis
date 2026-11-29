@@ -40,7 +40,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > "The median quote similarity with the original full text was 99%, with some quotes slightly shortened (eg, removing references or brackets) or rephrased (Supplementary Table 3)." (Woelfle et al., 2024, p. 8, Results)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 8
+> [!grounding]- Grounding screenshot: quote, p. 8
 > **Caption:** The quote from Woelfle et al., 2024, p. 8, Results, highlighted on the page.
 >
 > ![[woelfleBenchmarkingHumanAICollaboration2024-evd-E-F18-quote.png]]

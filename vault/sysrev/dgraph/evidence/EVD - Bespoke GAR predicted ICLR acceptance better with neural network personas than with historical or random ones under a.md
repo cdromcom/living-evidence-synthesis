@@ -41,13 +41,13 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > "produce the most consistent results, achieving a 0.74 and 0.70 on ICLR 23, respectively." (Bougie and Watanabe, 2024, p. 12, Results)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 12
+> [!grounding]- Grounding screenshot: quote, p. 12
 > **Caption:** The quote from Bougie and Watanabe, 2024, p. 12, Results, highlighted on the page.
 >
 > ![[bougieGenerativeAdversarialReviews2024a-evd-E-F8-quote.png]]
 
 
-> [!grounding]- 🪏 Grounding screenshot: Table 4, p. 12
+> [!grounding]- Grounding screenshot: Table 4, p. 12
 > **Caption:** Table 4 of Bougie and Watanabe 2024, the table that the numbers come from.
 >
 > ![[bougieGenerativeAdversarialReviews2024a-src-table4-p12.png]]

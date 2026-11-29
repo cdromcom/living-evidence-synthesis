@@ -42,7 +42,7 @@ Even with all venue documents, GPT-4 gave higher confidence ratings more often t
 >
 > "GPT-4 P5 score distributions are similar to human scores for correctness, technical and empirical novelty, and significance; however, they are skewed to higher values compared with the human distributions for confidence." (Tyser et al., 2024, p. 36, Appendix L)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 36
+> [!grounding]- Grounding screenshot: quote, p. 36
 > **Caption:** The quote from Tyser et al., 2024, p. 36, Appendix L, highlighted on the page.
 >
 > ![[tyserAIDrivenReviewSystems2024-cvt-V-V5-quote.png]]

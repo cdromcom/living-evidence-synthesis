@@ -40,13 +40,13 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > "Similarly with LLM preferences, GAR achieves a top score of 0.143, higher than the human reviewers." (Bougie and Watanabe, 2024, p. 11, Results)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 11
+> [!grounding]- Grounding screenshot: quote, p. 11
 > **Caption:** The quote from Bougie and Watanabe, 2024, p. 11, Results, highlighted on the page.
 >
 > ![[bougieGenerativeAdversarialReviews2024a-evd-E-F3-quote.png]]
 
 
-> [!grounding]- 🪏 Grounding screenshot: Table 2, p. 11
+> [!grounding]- Grounding screenshot: Table 2, p. 11
 > **Caption:** Table 2 of Bougie and Watanabe 2024, the table that the numbers come from.
 >
 > ![[bougieGenerativeAdversarialReviews2024a-src-table2-p11.png]]

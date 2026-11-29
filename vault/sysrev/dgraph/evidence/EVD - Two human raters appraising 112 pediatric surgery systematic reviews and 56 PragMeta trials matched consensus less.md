@@ -46,7 +46,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > "Accuracies of human raters 1 and 2 were 89% and 90% for PRISMA, 89% and 89% for AMSTAR, and 75% and" (Woelfle et al., 2024, p. 5, Results)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 5
+> [!grounding]- Grounding screenshot: quote, p. 5
 > **Caption:** The quote from Woelfle et al., 2024, p. 5, Results, highlighted on the page.
 >
 > ![[woelfleBenchmarkingHumanAICollaboration2024-evd-E-F11-quote.png]]

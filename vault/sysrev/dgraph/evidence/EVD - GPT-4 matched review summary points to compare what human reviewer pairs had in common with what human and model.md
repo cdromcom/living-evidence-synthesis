@@ -40,7 +40,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > "The average weighted Jaccard similarity across all pairs is 0.214." (Tyser et al., 2024, p. 29, Appendix I)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 29
+> [!grounding]- Grounding screenshot: quote, p. 29
 > **Caption:** The quote from Tyser et al., 2024, p. 29, Appendix I, highlighted on the page.
 >
 > ![[tyserAIDrivenReviewSystems2024-evd-E-F16-quote.png]]

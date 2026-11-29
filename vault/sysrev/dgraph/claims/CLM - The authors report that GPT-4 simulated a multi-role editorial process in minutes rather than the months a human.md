@@ -37,7 +37,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 >
 > "The human editorial process is simulated given corresponding prompts described in Table 9 in the Appendix, reducing the editorial process time from human months to machine minutes." (Tyser et al., 2024, p. 30, Appendix J)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 30
+> [!grounding]- Grounding screenshot: quote, p. 30
 > **Caption:** The quote from Tyser et al., 2024, p. 30, Appendix J, highlighted on the page.
 >
 > ![[tyserAIDrivenReviewSystems2024-clm-C-C5-quote.png]]

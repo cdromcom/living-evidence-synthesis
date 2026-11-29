@@ -35,7 +35,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 >
 > "We construct a corpus and propose natural language processing (NLP) methods to identify such errors in biomedical publications." (Sarol et al., 2024, p. 1, Abstract)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 1
+> [!grounding]- Grounding screenshot: quote, p. 1
 > **Caption:** The quote from Sarol et al., 2024, p. 1, Abstract, highlighted on the page.
 >
 > ![[sarolAssessingCitationIntegrity2024-que-Q-Q1-quote.png]]
@@ -47,7 +47,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 >
 > "In this study, we aim to address this gap by developing an annotated corpus and NLP models toward automating citation integrity screening." (Sarol et al., 2024, p. 2, Introduction)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 2
+> [!grounding]- Grounding screenshot: quote, p. 2
 > **Caption:** The quote from Sarol et al., 2024, p. 2, Introduction, highlighted on the page.
 >
 > ![[sarolAssessingCitationIntegrity2024-que-Q-Q3-quote.png]]

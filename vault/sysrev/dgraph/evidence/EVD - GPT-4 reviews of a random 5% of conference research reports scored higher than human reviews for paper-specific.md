@@ -40,13 +40,13 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > "Does the review contain content specific to the paper? 4.53±0.79 4.68±0.82 4.97±0.16 4.95±0.22" (Tyser et al., 2024, p. 14, Appendix E)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 14
+> [!grounding]- Grounding screenshot: quote, p. 14
 > **Caption:** The quote from Tyser et al., 2024, p. 14, Appendix E, highlighted on the page.
 >
 > ![[tyserAIDrivenReviewSystems2024-evd-E-F11-quote.png]]
 
 
-> [!grounding]- 🪏 Grounding screenshot: Table 5, p. 14
+> [!grounding]- Grounding screenshot: Table 5, p. 14
 > **Caption:** Table 5 of Tyser et al. 2024, the table that the numbers come from.
 >
 > ![[tyserAIDrivenReviewSystems2024-src-table5-p14.png]]

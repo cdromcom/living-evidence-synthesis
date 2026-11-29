@@ -46,13 +46,13 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > "Mixtral-8x22B was the most affordable model with a median of $1.20 per 100 papers and GPT-4 the most expensive one with a median of $115.00." (Woelfle et al., 2024, p. 8, Results)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 8
+> [!grounding]- Grounding screenshot: quote, p. 8
 > **Caption:** The quote from Woelfle et al., 2024, p. 8, Results, highlighted on the page.
 >
 > ![[woelfleBenchmarkingHumanAICollaboration2024-evd-E-F16-quote.png]]
 
 
-> [!grounding]- 🪏 Grounding screenshot: Table 1, p. 3
+> [!grounding]- Grounding screenshot: Table 1, p. 3
 > **Caption:** Table 1 of Woelfle et al. 2024, the table that the numbers come from.
 >
 > ![[woelfleBenchmarkingHumanAICollaboration2024-src-table1-p3.png]]

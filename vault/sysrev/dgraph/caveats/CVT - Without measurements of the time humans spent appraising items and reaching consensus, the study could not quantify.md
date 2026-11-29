@@ -42,7 +42,7 @@ Without measurements of the time humans spent appraising items and reaching cons
 >
 > "Finally, the presented datasets do not contain information on how long it took the human raters to assess each publication and item individually and how long the consensus process took (''time on task''). This means the efficiency and potential time savings cannot be quantified." (Woelfle et al., 2024, p. 10, Discussion)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 10
+> [!grounding]- Grounding screenshot: quote, p. 10
 > **Caption:** The quote from Woelfle et al., 2024, p. 10, Discussion, highlighted on the page.
 >
 > ![[woelfleBenchmarkingHumanAICollaboration2024-cvt-V-V8-quote.png]]

@@ -46,7 +46,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > "In all cases, median agreements with human consensus and deferring fractions for individual publications and for individual items were very similar to the overall metrics (Supplementary Figures 1-51)." (Woelfle et al., 2024, p. 8, Results)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 8
+> [!grounding]- Grounding screenshot: quote, p. 8
 > **Caption:** The quote from Woelfle et al., 2024, p. 8, Results, highlighted on the page.
 >
 > ![[woelfleBenchmarkingHumanAICollaboration2024-evd-E-F19-quote.png]]

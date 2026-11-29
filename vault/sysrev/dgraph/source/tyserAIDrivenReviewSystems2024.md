@@ -134,7 +134,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 - [[sysrev/dgraph/evidence/EVD - In blind review comparisons for 150 OpenReview research reports, experts ranked GPT-4 Turbo ahead of humans, Command|EVD E-F1 - In blind review comparisons for 150 OpenReview research reports, experts ranked GPT-4 Turbo ahead of humans, Command R+, Claude 3 Opus, and Gemini Pro (Bard) (Bradley-Terry scores 0.558 vs. 0.501, 0.277, 0.000, and -0.522).]] **Design.** The authors randomly matched anonymous reviews of the same report and compared the preferences of expert and model judges.
 
-> [!grounding]- 🪏 Grounding screenshot: Table 1, p. None
+> [!grounding]- Grounding screenshot: Table 1, p. None
 > **Caption:** Human preference ranking of reviewers.
 >
 > **Cited by:** E-F1, E-F3
@@ -182,7 +182,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 - [[sysrev/dgraph/evidence/EVD - GPT-4 Turbo reviews ranked first overall but lost to human reviews when experts compared the two head-to-head (win|EVD E-F2 · Experts preferred human reviews head-to-head]]
 
-> [!grounding]- 🪏 Grounding screenshot: Figure 4, p. None
+> [!grounding]- Grounding screenshot: Figure 4, p. None
 > **Caption:** Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on hu- man preferences.
 >
 > **Cited by:** E-F2
@@ -195,7 +195,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 - [[sysrev/dgraph/evidence/EVD - GPT-4 Turbo judging reviews of 150 OpenReview research reports preferred human reviews to its own, but preferred its|EVD E-F4 · The model judge also preferred human reviews head-to-head]]
 
-> [!grounding]- 🪏 Grounding screenshot: Figure 5, p. None
+> [!grounding]- Grounding screenshot: Figure 5, p. None
 > **Caption:** Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on GPT 4 Turbo preferences.
 >
 > **Cited by:** E-F4
@@ -206,7 +206,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 - [[sysrev/dgraph/evidence/EVD - GPT-4 reviewing conference research reports scored them above humans with the first prompts, below humans after|EVD E-F5 · Venue documents moved scores toward human ratings]]
 
-> [!grounding]- 🪏 Grounding screenshot: Figure 14, p. None
+> [!grounding]- Grounding screenshot: Figure 14, p. None
 > **Caption:** Ablation of in-context LLM review scores: Average and standard deviation scores of the human reviewers and LLM review for paper correctness, technical novelty and significance, empirical novelty and significance ...
 >
 > **Cited by:** E-F5
@@ -217,7 +217,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 - [[sysrev/dgraph/evidence/EVD - GPT-4 reviewing conference research reports with all venue documents gave slightly lower recommendations but higher|EVD E-F7 · Model recommendations were lower, but confidence higher]]
 
-> [!grounding]- 🪏 Grounding screenshot: Figure 31, p. None
+> [!grounding]- Grounding screenshot: Figure 31, p. None
 > **Caption:** Comparison of score distributions of human reviews and GPT-4 with all documents (P5) for overall recommendation and confidence.
 >
 > **Cited by:** E-F7
@@ -228,7 +228,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 - [[sysrev/dgraph/evidence/EVD - GPT-4 reviews of a random 5% of conference research reports explained scores slightly less well than human reviews to|EVD E-F9 · Judges differed on which reviews explained scores better]]
 
-> [!grounding]- 🪏 Grounding screenshot: Table 5, p. None
+> [!grounding]- Grounding screenshot: Table 5, p. None
 > **Caption:** The human review evaluator evaluates human and P5 written reviews of papers.
 >
 > **Cited by:** E-F9, E-F10, E-F11
@@ -249,7 +249,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 - [[sysrev/dgraph/evidence/EVD - OpenReviewer reviews scored at the high end of the user feedback scale on Papers with Reviews, with no human review|EVD E-F17 · Submitted user ratings were all high]]
 
-> [!grounding]- 🪏 Grounding screenshot: Figure 10, p. None
+> [!grounding]- Grounding screenshot: Figure 10, p. None
 > **Caption:** User feedback: Histogram of the scores for the overall quality of the reviews.
 >
 > **Cited by:** E-F17
@@ -262,7 +262,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 - [[sysrev/dgraph/evidence/EVD - GPT-4 reviewing conference research reports with all venue documents scored correctness lower and novelty higher than|EVD E-F8 · The fully prompted model rated novelty higher]]
 
-> [!grounding]- 🪏 Grounding screenshot: Figure 30, p. None
+> [!grounding]- Grounding screenshot: Figure 30, p. None
 > **Caption:** Comparison of score distributions of human reviews and GPT-4 with all documents (P5) for correctness, technical and empirical novelty, and significance.
 >
 > **Cited by:** E-F8

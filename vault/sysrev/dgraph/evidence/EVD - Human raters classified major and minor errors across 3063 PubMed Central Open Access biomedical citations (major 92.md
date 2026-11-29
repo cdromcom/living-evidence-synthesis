@@ -37,13 +37,13 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > "ETIQUETTE 417 13.61" (Sarol et al., 2024, p. 5, Results)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 5
+> [!grounding]- Grounding screenshot: quote, p. 5
 > **Caption:** The quote from Sarol et al., 2024, p. 5, Results, highlighted on the page.
 >
 > ![[sarolAssessingCitationIntegrity2024-evd-E-F12-quote.png]]
 
 
-> [!grounding]- 🪏 Grounding screenshot: Table 1, p. 5
+> [!grounding]- Grounding screenshot: Table 1, p. 5
 > **Caption:** Table 1 of Sarol et al. 2024, the table that the numbers come from.
 >
 > ![[sarolAssessingCitationIntegrity2024-src-table1-p5.png]]

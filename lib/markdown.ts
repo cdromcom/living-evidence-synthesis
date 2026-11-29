@@ -54,8 +54,8 @@ const CALLOUT_ICONS: Record<string, string> = {
   quote: '<path d="M7 8.5c-1.7 0-3 1.3-3 3v1c0 1.7 1.3 3 3 3M7 8.5v7M17 8.5c-1.7 0-3 1.3-3 3v1c0 1.7 1.3 3 3 3M17 8.5v7"/>',
   abstract: '<path d="M6 4.5h9l3 3V19a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V5.5a1 1 0 0 1 1-1Z"/><path d="M8.5 9.5h7M8.5 13h7M8.5 16.5h4"/>',
   example: '<rect x="4" y="5.5" width="16" height="12" rx="1.5"/><path d="M4 9h16M9 9v8.5"/>',
-  // a spade (shovel) for "grounding": the screenshot dug out of the source paper
-  grounding: '<path d="M14.5 3.5l6 6M13 5l6 6-2.5 2.5-6-6z"/><path d="M11 8.5L4 15.5a2.1 2.1 0 0 0 0 3l1.5 1.5a2.1 2.1 0 0 0 3 0L15.5 13"/>',
+  // the pencil that Obsidian draws for these boxes (JP, 2026-11-29: no shovel)
+  grounding: '<path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/>',
 };
 
 function calloutIconSvg(type: string): string {
@@ -188,7 +188,7 @@ function transformCallouts(md: string): string {
     // Titles can carry inline markdown (e.g. `> [!success] **TL;DR**`) — parse
     // it instead of escaping, so it renders as `<strong>TL;DR</strong>`
     // rather than literal asterisks.
-    const titleHtml = title ? (marked.parseInline(title.replace(/^🪏\s*/, ""), { async: false }) as string) : ""; // the spade emoji is for Obsidian; the page draws its own icon
+    const titleHtml = title ? (marked.parseInline(title.replace(/^🪏\s*/, ""), { async: false }) as string) : ""; // older pages had an emoji in the title; the page draws its own icon
     const titleInner = `${calloutIconSvg(type)}<span>${type === "grounding" ? "" : escapeHtml(label) + (title ? ": " : "")}${titleHtml || (type === "grounding" ? escapeHtml(label) : "")}</span>`;
     // Obsidian's fold marker: `[!type]-` starts collapsed, `[!type]+` starts open, no marker is a plain box.
     // A foldable callout is a native <details>, so it opens and closes without script.

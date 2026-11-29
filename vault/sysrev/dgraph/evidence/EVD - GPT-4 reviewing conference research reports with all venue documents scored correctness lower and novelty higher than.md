@@ -39,13 +39,13 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > "Figure 30: Comparison of score distributions of human reviews and GPT-4 with all documents (P5) for correctness, technical and empirical novelty, and significance." (Tyser et al., 2024, p. 36, Appendix L)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 36
+> [!grounding]- Grounding screenshot: quote, p. 36
 > **Caption:** The quote from Tyser et al., 2024, p. 36, Appendix L, highlighted on the page.
 >
 > ![[tyserAIDrivenReviewSystems2024-evd-E-F8-quote.png]]
 
 
-> [!grounding]- 🪏 Grounding screenshot: Figure 30, p. 36
+> [!grounding]- Grounding screenshot: Figure 30, p. 36
 > **Caption:** Figure 30 of Tyser et al. 2024, the table that the numbers come from.
 >
 > ![[tyserAIDrivenReviewSystems2024-src-figure30-p36.png]]

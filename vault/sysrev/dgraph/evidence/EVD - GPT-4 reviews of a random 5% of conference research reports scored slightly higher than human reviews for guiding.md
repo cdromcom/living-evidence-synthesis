@@ -40,13 +40,13 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > "How well does the review guide the authors to improve the paper? 4.66±0.51 4.79±0.71 4.14±0.50 4.27±0.45" (Tyser et al., 2024, p. 14, Appendix E)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 14
+> [!grounding]- Grounding screenshot: quote, p. 14
 > **Caption:** The quote from Tyser et al., 2024, p. 14, Appendix E, highlighted on the page.
 >
 > ![[tyserAIDrivenReviewSystems2024-evd-E-F10-quote.png]]
 
 
-> [!grounding]- 🪏 Grounding screenshot: Table 5, p. 14
+> [!grounding]- Grounding screenshot: Table 5, p. 14
 > **Caption:** Table 5 of Tyser et al. 2024, the table that the numbers come from.
 >
 > ![[tyserAIDrivenReviewSystems2024-src-table5-p14.png]]

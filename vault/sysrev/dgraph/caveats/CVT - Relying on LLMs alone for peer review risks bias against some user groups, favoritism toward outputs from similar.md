@@ -45,7 +45,7 @@ Relying on LLMs alone for peer review risks bias against some user groups, favor
 >
 > "Problems with solely using LLMs include evaluation bias, the risk of LLMs favoring results from similar LLMs, potential bias against specific user groups, misinformation, and hallucinations." (Tyser et al., 2024, p. 42, Appendix Q)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 42
+> [!grounding]- Grounding screenshot: quote, p. 42
 > **Caption:** The quote from Tyser et al., 2024, p. 42, Appendix Q, highlighted on the page.
 >
 > ![[tyserAIDrivenReviewSystems2024-cvt-V-V7-quote.png]]

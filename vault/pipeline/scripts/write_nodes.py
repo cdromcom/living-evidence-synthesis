@@ -96,7 +96,7 @@ def crop(pdf, quote, kind, name, dry):
 
 
 def grounding(label, caption, img):
-    return ['', f'> [!grounding]- 🪏 Grounding screenshot: {label}', f'> **Caption:** {caption}', '>', f'> ![[{img}]]', '']
+    return ['', f'> [!grounding]- Grounding screenshot: {label}', f'> **Caption:** {caption}', '>', f'> ![[{img}]]', '']
 
 
 def table_grounding(ck, short, notes_nt):

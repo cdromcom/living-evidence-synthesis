@@ -37,7 +37,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 >
 > "As a demonstration, the proposed method has been applied to major machine learning conferences, showcasing its potential to provide human-like feedback and determine which papers meet the quality standards for publication." (Bougie and Watanabe, 2024, p. 17, Discussion)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 17
+> [!grounding]- Grounding screenshot: quote, p. 17
 > **Caption:** The quote from Bougie and Watanabe, 2024, p. 17, Discussion, highlighted on the page.
 >
 > ![[bougieGenerativeAdversarialReviews2024a-clm-C-C1-quote.png]]
