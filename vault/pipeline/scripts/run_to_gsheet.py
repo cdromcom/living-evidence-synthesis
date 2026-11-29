@@ -95,7 +95,7 @@ def about_models_and_tools(M):
     rows.append(('Python packages', f"Python {platform.python_version()}; " + '; '.join(dict.fromkeys(pk))))
     rows.append(('Table parsers (exploratory, tables only)', 'Marker (marker-pdf) and MinerU are being tested for reading table cells only, on the 27 seed papers, against PyMuPDF find_tables (results: pipeline/misc/evd-validation/table-parsers/RESULTS.md). They are installed in a separate virtual environment, run without any LLM mode, and are not part of the pipeline. PyMuPDF stays the tool for quote text, word boxes and page crops.'))
     rows.append(('LIVES style menu (Apps Script)', 'A menu called "LIVES style" is added to a sheet only after the script is pasted into that sheet (Extensions > Apps Script > paste pipeline/apps-script/LivesStyle.gs > Save > reload the sheet > allow once). A script belongs to one spreadsheet, so every newly uploaded review sheet needs it pasted again.'))
-    rows.append(('Other tools', 'PyMuPDF (reads PDF text, locates quotes, draws highlights, crops screenshots); Pillow (images); openpyxl (builds this workbook); requests (decision-model APIs); Google Drive and Google Sheets connectors (upload); Apps Script macros (pipeline/apps-script/LivesStyle.gs); git and the GitHub CLI (cdromcom/living-evidence-synthesis); Obsidian with the discourse-graph plugin (the vault); the LIVES web app on Vercel.'))
+    rows.append(('Other tools', 'PyMuPDF (reads PDF text, locates quotes, draws highlights, crops screenshots); Pillow (images); openpyxl (builds this workbook); requests (decision-model APIs); Google Drive and Google Sheets connectors (upload); Apps Script macros (pipeline/apps-script/LivesStyle.gs); git and the GitHub CLI (cdromcom/living-evidence-synthesis); Obsidian with the discourse-graph plugin (the vault); the LIVES web app on Vercel; citekey_resolver.py (finds each paper\'s vault citekey, DOI and arXiv id through the vault, arXiv, DataCite, OpenAlex and Crossref, and makes a new key with the vault convention for a paper the vault does not have); the provenance checks (OpenAlex with an API key, Crossref, OpenCitations, DOAJ, PubPeer, link checks) and Pangram (AI-writing check, once per paper).'))
     return rows
 
 
@@ -294,7 +294,7 @@ def _build(a, out, thumbs, scale, quality, drop, link_dir):
         for ck, p in M['papers'].items():
             pj_ = d / ck / 'picost.json'
             if p.get('failed') or not pj_.exists() or not (d / ck / 'quality_signals.json').exists(): continue
-            meta = json.load(open(pj_)).get('paper', {}); key = SRG.resolve_citekey(ck, meta.get('title', ''), meta.get('year', '')) or ck; E_ = store['papers'].get(key)
+            meta = json.load(open(pj_)).get('paper', {}); key = SRG.resolve_citekey(ck, meta.get('title', ''), meta.get('year', ''), meta.get('doi', ''), meta.get('authors', '')) or ck; E_ = store['papers'].get(key)
             if not E_: continue
             LQ = C.display(__import__('decision_models').MODELS['liquid'])   # one column per verifier, a number in each (JP, 2026-11-27); the headers name the models in use
             hdr = ['Kind', 'Signal or check', 'Result', 'Agreement or status', 'Summary', 'Neon rating', 'Neon quote', 'Neon locator', 'Neon screenshot (image)', 'Opus rating', 'Opus quote', 'Opus locator', 'Opus screenshot (image)', 'Sol rating (fallback or third rater)',

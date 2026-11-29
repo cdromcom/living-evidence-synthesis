@@ -638,6 +638,7 @@ def main():
     for k in keys:
         inp = load_inputs(a.run_id, k); ps = inp['picost']
         rs = {'citekey': given[k], 'how': 'given', 'evidence': 'passed with --citekey'} if k in given else CR.resolve(ps['paper'], k)   # vault source page by DOI or pattern, then OpenAlex and Crossref, then a new key made with the vault convention; a person only if there is no author, title or year (JP, 2026-11-28)
+        if not ps['paper'].get('doi') and (rs.get('meta') or {}).get('doi'): ps['paper']['doi'] = rs['meta']['doi']; ps['paper']['doi_source'] = f"citekey_resolver.py ({rs['how']})"   # a preprint has no DOI in the extraction: use the one found
         ck = rs['citekey'] or k; doc = fitz.open(inp['pdf']); P[k] = {'inp': inp, 'ck': ck, 'doc': doc, 'ck_res': rs}; print(f"{k}: citekey {ck} ({rs['how']}; {rs['evidence']})")
         if rs['citekey'] is None: unresolved.append((k, ps['paper'].get('title'), ps['paper'].get('authors'), ps['paper'].get('year'), rs['evidence']))
         elif ck not in store and not a.no_quality_ok: no_entry.append((k, ck))

@@ -8,10 +8,24 @@ import requests
 
 UA = {'User-Agent': 'provenance-check/1.0 (research tool)'}
 CACHE_DIR = Path(os.environ.get('LIVES_VAULT') or Path(__file__).resolve().parents[3]) / 'pipeline' / 'provenance' / 'cache'   # raw API responses, 30 days; not published
-CACHE_DAYS = 30
+CACHE_DAYS = 0 if os.environ.get('PROVENANCE_NO_CACHE') else 30   # PROVENANCE_NO_CACHE=1 forces every request to the network (a network check)
 MIN_GAP = 0.2  # seconds between network requests (5 a second)
 _lock = threading.Lock(); _last = [0.0]
 STATS = {'requests': 0, 'cache_hits': 0}
+
+
+def _oa_key():
+    """The OpenAlex API key from OPENALEX_API_KEY (loaded from ~/.config/lives-ai-raters/.env); never printed, cached or stored."""
+    if 'OPENALEX_API_KEY' not in os.environ:
+        p = Path.home() / '.config' / 'lives-ai-raters' / '.env'
+        if p.exists():
+            for line in p.read_text().splitlines():
+                if line.startswith('OPENALEX_API_KEY=') : os.environ['OPENALEX_API_KEY'] = line.split('=', 1)[1].strip().strip('"\'')
+    return os.environ.get('OPENALEX_API_KEY')
+
+
+def _scrub(u):
+    return re.sub(r'([?&])api_key=[^&]*&?', r'\1', u or '').rstrip('?&')
 
 
 def _throttle():
@@ -40,17 +54,18 @@ def fetch(method, url, retries=4, cache=True, headers=None, params=None, json_bo
             c = json.loads(path.read_text()); c['cached'] = True; STATS['cache_hits'] += 1; return c
         except (ValueError, OSError): pass
     res = {'status': None, 'text': '', 'final_url': url, 'redirects': [], 'sha256': None, 'error': None, 'cached': False, 'elapsed': 0.0, 'headers': {}}
-    t0 = time.time()
+    t0 = time.time(); call_params = params
+    if 'api.openalex.org' in url and _oa_key() and not (params or {}).get('api_key'): call_params = {**(params or {}), 'api_key': _oa_key()}   # added after the cache key was made, scrubbed from every stored URL
     for i in range(retries):
         _throttle()
         try:
-            r = requests.request(method, url, headers={**UA, **(headers or {})}, params=params, json=json_body, timeout=timeout,
+            r = requests.request(method, url, headers={**UA, **(headers or {})}, params=call_params, json=json_body, timeout=timeout,
                                  allow_redirects=allow_redirects, stream=no_body, **kw)
         except requests.RequestException as e:
             res['error'] = type(e).__name__ + ': ' + str(e)[:300]
             res['dns_failure'] = bool(re.search(r'NameResolutionError|gaierror|nodename nor servname|Name or service not known', repr(e)))
         else:
-            res.update(status=r.status_code, final_url=r.url, redirects=[h.url for h in r.history], error=None,
+            res.update(status=r.status_code, final_url=_scrub(r.url), redirects=[_scrub(h.url) for h in r.history], error=None,
                        text='' if (method == 'HEAD' or no_body) else r.text, headers={k.lower(): v for k, v in r.headers.items() if k.lower() in ('link', 'content-type', 'location')})
             if no_body: r.close(); res['text'] = ''   # status and redirects only; the body is never read
             else: res['sha256'] = hashlib.sha256(r.content).hexdigest()
