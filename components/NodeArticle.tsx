@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { enhanceMedia } from "./media-tools";
 
 const EXPAND_ICON =
   '<path d="M8 3H5a2 2 0 0 0-2 2v3M16 3h3a2 2 0 0 1 2 2v3M8 21H5a2 2 0 0 1-2-2v-3M16 21h3a2 2 0 0 0 2-2v-3"/>';
@@ -93,6 +94,12 @@ function wrapWithToolbar(block: HTMLDivElement) {
  */
 export default function NodeArticle({ html }: { html: string }) {
   const ref = useRef<HTMLElement>(null);
+
+  // Toolbars (full screen, copy, download, grounding screenshot) on tables and figures, and tooltips on node links.
+  useEffect(() => {
+    const el = ref.current;
+    return el ? enhanceMedia(el) : undefined;
+  }, [html]);
 
   useEffect(() => {
     const el = ref.current;
