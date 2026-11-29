@@ -1,0 +1,347 @@
+{
+ "model": "EmbeddingGemma 2",
+ "thresholds": {
+  "near": 0.95,
+  "related": 0.9
+ },
+ "papers": [
+  "2026-11-27_batch02:Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "2026-11-27_batch02:Sarol-et-al-2024-Assessing-citation-integrity",
+  "2026-11-27_batch02:Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "2026-11-27_batch04:Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua"
+ ],
+ "groups": [
+  {
+   "id": "QM-01",
+   "status": "approved",
+   "basis": "cosine similarity, EmbeddingGemma 2, minimum 0.953",
+   "members": [
+    {
+     "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+     "id": "Q-Q1",
+     "title": "How well can NLP models identify citation errors in biomedical research reports?"
+    },
+    {
+     "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+     "id": "Q-Q3",
+     "title": "How well can NLP models screen research reports for citation errors?"
+    }
+   ],
+   "canonical": {
+    "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+    "id": "Q-Q1"
+   },
+   "canonical_title": "How well can NLP models identify citation errors in biomedical research reports?",
+   "similarity_min": 0.953,
+   "approved_by": "JP"
+  },
+  {
+   "id": "QM-02",
+   "status": "approved",
+   "basis": "identical wording, EmbeddingGemma 2, minimum 1.004",
+   "members": [
+    {
+     "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+     "id": "Q-Q1",
+     "title": "How well can LLMs review research reports?"
+    },
+    {
+     "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+     "id": "Q-Q6",
+     "title": "How well can LLMs review research reports?"
+    }
+   ],
+   "canonical": {
+    "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+    "id": "Q-Q1"
+   },
+   "canonical_title": "How well can LLMs review research reports?",
+   "similarity_min": 1.004
+  },
+  {
+   "id": "QM-03",
+   "status": "approved",
+   "basis": "identical wording, EmbeddingGemma 2, minimum 1.005",
+   "members": [
+    {
+     "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+     "id": "Q-Q3",
+     "title": "How do LLM-generated peer reviews compare to human-generated peer reviews in quality?"
+    },
+    {
+     "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+     "id": "Q-Q1",
+     "title": "How do LLM-generated peer reviews compare to human-generated peer reviews in quality?"
+    }
+   ],
+   "canonical": {
+    "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+    "id": "Q-Q3"
+   },
+   "canonical_title": "How do LLM-generated peer reviews compare to human-generated peer reviews in quality?",
+   "similarity_min": 1.005
+  }
+ ],
+ "related_not_merged": [
+  {
+   "similarity": 0.943,
+   "a": {
+    "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+    "id": "Q-Q3",
+    "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"
+   },
+   "b": {
+    "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+    "id": "Q-Q4",
+    "title": "How accurately can LLMs evaluate research reports' methodological rigor?"
+   }
+  },
+  {
+   "similarity": 0.94,
+   "a": {
+    "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+    "id": "Q-Q3",
+    "title": "How do LLM-generated peer reviews compare to human-generated peer reviews in quality?"
+   },
+   "b": {
+    "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+    "id": "Q-Q5",
+    "title": "How consistent is LLM-generated peer-review feedback compared with feedback from human reviewers?"
+   }
+  },
+  {
+   "similarity": 0.94,
+   "a": {
+    "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+    "id": "Q-Q5",
+    "title": "How consistent is LLM-generated peer-review feedback compared with feedback from human reviewers?"
+   },
+   "b": {
+    "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+    "id": "Q-Q1",
+    "title": "How do LLM-generated peer reviews compare to human-generated peer reviews in quality?"
+   }
+  },
+  {
+   "similarity": 0.932,
+   "a": {
+    "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+    "id": "Q-Q1",
+    "title": "How well can NLP models identify citation errors in biomedical research reports?"
+   },
+   "b": {
+    "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+    "id": "Q-Q2",
+    "title": "How well can NLP models identify inaccurate citations at scale?"
+   }
+  },
+  {
+   "similarity": 0.931,
+   "a": {
+    "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+    "id": "Q-Q4",
+    "title": "How accurately can LLMs evaluate research reports' methodological rigor?"
+   },
+   "b": {
+    "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+    "id": "Q-Q1",
+    "title": "How well can LLMs review research reports?"
+   }
+  },
+  {
+   "similarity": 0.931,
+   "a": {
+    "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+    "id": "Q-Q4",
+    "title": "How accurately can LLMs evaluate research reports' methodological rigor?"
+   },
+   "b": {
+    "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+    "id": "Q-Q6",
+    "title": "How well can LLMs review research reports?"
+   }
+  },
+  {
+   "similarity": 0.929,
+   "a": {
+    "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+    "id": "Q-Q1",
+    "title": "How well can LLMs review research reports?"
+   },
+   "b": {
+    "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+    "id": "Q-Q4",
+    "title": "How well can LLMs identify errors in research reports?"
+   }
+  },
+  {
+   "similarity": 0.929,
+   "a": {
+    "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+    "id": "Q-Q4",
+    "title": "How well can LLMs identify errors in research reports?"
+   },
+   "b": {
+    "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+    "id": "Q-Q6",
+    "title": "How well can LLMs review research reports?"
+   }
+  },
+  {
+   "similarity": 0.923,
+   "a": {
+    "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+    "id": "Q-Q3",
+    "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"
+   },
+   "b": {
+    "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+    "id": "Q-Q1",
+    "title": "How well can LLMs review research reports?"
+   }
+  },
+  {
+   "similarity": 0.923,
+   "a": {
+    "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+    "id": "Q-Q3",
+    "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"
+   },
+   "b": {
+    "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+    "id": "Q-Q6",
+    "title": "How well can LLMs review research reports?"
+   }
+  },
+  {
+   "similarity": 0.919,
+   "a": {
+    "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+    "id": "Q-Q3",
+    "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"
+   },
+   "b": {
+    "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+    "id": "Q-Q4",
+    "title": "How well can LLMs identify errors in research reports?"
+   }
+  },
+  {
+   "similarity": 0.919,
+   "a": {
+    "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+    "id": "Q-Q2",
+    "title": "How well can NLP models identify inaccurate citations at scale?"
+   },
+   "b": {
+    "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+    "id": "Q-Q3",
+    "title": "How well can NLP models screen research reports for citation errors?"
+   }
+  },
+  {
+   "similarity": 0.912,
+   "a": {
+    "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+    "id": "Q-Q1",
+    "title": "How closely do LLM appraisals of research reports match human consensus?"
+   },
+   "b": {
+    "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+    "id": "Q-Q3",
+    "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"
+   }
+  },
+  {
+   "similarity": 0.912,
+   "a": {
+    "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+    "id": "Q-Q4",
+    "title": "How accurately can LLMs evaluate research reports' methodological rigor?"
+   },
+   "b": {
+    "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+    "id": "Q-Q4",
+    "title": "How well can LLMs identify errors in research reports?"
+   }
+  },
+  {
+   "similarity": 0.909,
+   "a": {
+    "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+    "id": "Q-Q1",
+    "title": "How well can NLP models identify citation errors in biomedical research reports?"
+   },
+   "b": {
+    "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+    "id": "Q-Q4",
+    "title": "How well can LLMs identify errors in research reports?"
+   }
+  },
+  {
+   "similarity": 0.908,
+   "a": {
+    "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+    "id": "Q-Q2",
+    "title": "How closely do LLMs agree with human evaluators when ranking peer reviews?"
+   },
+   "b": {
+    "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+    "id": "Q-Q5",
+    "title": "How closely do LLM review scores match human review scores?"
+   }
+  },
+  {
+   "similarity": 0.904,
+   "a": {
+    "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+    "id": "Q-Q3",
+    "title": "How well can NLP models screen research reports for citation errors?"
+   },
+   "b": {
+    "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+    "id": "Q-Q4",
+    "title": "How well can LLMs identify errors in research reports?"
+   }
+  },
+  {
+   "similarity": 0.904,
+   "a": {
+    "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+    "id": "Q-Q2",
+    "title": "How does reviewer expertise affect the quality of LLM-generated peer reviews?"
+   },
+   "b": {
+    "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+    "id": "Q-Q3",
+    "title": "How do LLM-generated peer reviews compare to human-generated peer reviews in quality?"
+   }
+  },
+  {
+   "similarity": 0.904,
+   "a": {
+    "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+    "id": "Q-Q2",
+    "title": "How does reviewer expertise affect the quality of LLM-generated peer reviews?"
+   },
+   "b": {
+    "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+    "id": "Q-Q1",
+    "title": "How do LLM-generated peer reviews compare to human-generated peer reviews in quality?"
+   }
+  },
+  {
+   "similarity": 0.9,
+   "a": {
+    "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+    "id": "Q-Q7",
+    "title": "Does combining multiple LLMs improve accuracy in evidence appraisal?"
+   },
+   "b": {
+    "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+    "id": "Q-Q8",
+    "title": "Can pairing a human rater with an LLM make evidence appraisal more efficient than using two human raters?"
+   }
+  }
+ ]
+}

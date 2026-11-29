@@ -4,7 +4,8 @@ must import node_stem() for the file name, so that a link on an SRC page and the
   node_stem(node)   'EVD - <title>' shortened so that the path sysrev/dgraph/<folder>/<stem>.md stays at 150 characters or less (Skill-references.md, Naming Conventions)
   node_link(node)   [[sysrev/dgraph/<folder>/<stem>|<TYPE> <id> - <full title>]]  (the vault's own form is [[<short filename>|<PREFIX> - <full title>]]; the draft id is added so a reader can tell which node is meant)
 A node is the dict of the drafts file: id, type (EVD, QUE, CLM, CVT) and statement, title or limitation."""
-import re
+import json, re
+from pathlib import Path
 FOLDER = {'EVD': 'evidence', 'QUE': 'questions', 'CLM': 'claims', 'CVT': 'caveats'}
 MAX_PATH = 150
 
@@ -17,7 +18,29 @@ def clean(t):
     return ' '.join(re.sub(r'[\\/:*?"<>|#^\[\]]', '', t).split())
 
 
+MERGES_FILE = Path(__file__).resolve().parents[1] / 'provenance' / 'question-merges.json'
+_merges = {}
+
+
+def merges():
+    """Approved question merges ({(paper, id): group}) from pipeline/provenance/question-merges.json (written by question_merges.py, approved by JP). A node that is a member of a group
+    gets the file name of the group's canonical question, so every SRC page that asks it links to the one page."""
+    if not _merges and MERGES_FILE.exists():
+        for g in json.loads(MERGES_FILE.read_text(encoding='utf-8')).get('groups', []):
+            if g.get('status') == 'approved':
+                for m in g['members']: _merges[(m['paper'], m['id'])] = g
+        _merges['_loaded'] = True
+    return _merges
+
+
+def group_of(n):
+    """The approved merge group of a QUE node that carries `_paper`, or None."""
+    return merges().get((n.get('_paper'), n['id'])) if n.get('type') == 'QUE' and n.get('_paper') else None
+
+
 def node_stem(n):
+    g = group_of(n)
+    if g: n = {'type': 'QUE', 'id': g['canonical']['id'], 'title': g['canonical_title']}   # a merged question is written under its canonical question's file name
     typ = n['type']; room = MAX_PATH - len(f'sysrev/dgraph/{FOLDER[typ]}/') - len('.md') - len(f'{typ} - ')
     t = clean(node_title(n))
     if len(t) > room: t = t[:room].rsplit(' ', 1)[0]
