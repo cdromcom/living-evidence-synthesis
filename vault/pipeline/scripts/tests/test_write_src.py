@@ -69,7 +69,7 @@ check('good page: no flag for a human to examine', flags == [], flags)
 check('the Summary has 100 to 125 words and no citation', v['summary']['ok'] and 100 <= v['summary']['words'] <= 125 and v['summary']['citations'] == 0, v['summary'])
 check('good page: every number found in the paper, the quote located on the cited page, the table matched', all(x['status'] == 'found_in_paper' for x in v['numbers']) and v['quotes'][0]['found'] and v['quotes'][0]['page_ok'] is True and v['tables'][0]['matched'] == v['tables'][0]['cells'] == 12, (v['numbers'], v['quotes'], v['tables']))
 check('good page: the three node ids are linked', v['links']['used'] == ['E-F1', 'Q-Q1', 'V-V1'] and not v['links']['unknown_ids'])
-check('node links become vault links with the type and the id', '[[sysrev/dgraph/evidence/EVD - Alpha reached 0.90 accuracy on PRISMA reviews|EVD E-F1 - Alpha reached 0.90 accuracy on PRISMA reviews.]]' in body and '[[sysrev/dgraph/questions/QUE - How accurate is Alpha|QUE Q-Q1 - How accurate is Alpha]]' in body)
+check('node links become vault links with the type and the id (an EVD is linked by its short headline)', '[[sysrev/dgraph/evidence/EVD - Design|EVD E-F1 - Alpha reached 0.90 accuracy on PRISMA reviews.]]' in body and '[[sysrev/dgraph/questions/QUE - How accurate is Alpha|QUE Q-Q1 - How accurate is Alpha]]' in body)
 check('a good page passes the style rules', v['style'] == [], v['style'])
 
 wrong = GOOD.replace('112 reviews in total', '121 reviews in total')
