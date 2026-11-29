@@ -1,0 +1,134 @@
+{
+ "label": "2026-11-28-april-pilot-papers",
+ "note": "older (April) nodes whose papers are only the four pilot papers; the new nodes of those papers replace them",
+ "pages": [
+  {
+   "file": "caveats/CVT - Appraisal benchmark had two raters and skewed PRECIS-2 data.md",
+   "sha256": "a258eccef56665d37644256649f7ae5c6b2bd6f6bf6b29eccc2acd3d4992e506"
+  },
+  {
+   "file": "caveats/CVT - Benchmark did not record human time on task.md",
+   "sha256": "e7dfb2c9260dc171871f68ddef4867e2db5e81fd9089b8417a52fb42a14f99f3"
+  },
+  {
+   "file": "caveats/CVT - GAR test papers may have been in LLM training data.md",
+   "sha256": "ff394b163805b9c7d6067d399ae8634b3c78a979a56e564e37d718a8efbd3876"
+  },
+  {
+   "file": "caveats/CVT - GPT-4 was both reviewer and judge in GAR preference ranking.md",
+   "sha256": "0e728ba977fe87d5a6ee2a4dd5858170d15970f8846054ddb88704b59c294519"
+  },
+  {
+   "file": "caveats/CVT - Low annotator agreement weakened citation accuracy labels.md",
+   "sha256": "5411d6828efe565818e9c128039292dbfe8159192b851b997bfb466a575885d1"
+  },
+  {
+   "file": "caveats/CVT - Most LLMs were text-only and blind to figures and tables.md",
+   "sha256": "4585b4486279f92799d1f6e69d581a99a99c07e397b25c6b2164dd1701d76231"
+  },
+  {
+   "file": "caveats/CVT - Public human consensus datasets raise training contamination concerns.md",
+   "sha256": "4951a9ddc709b6963474b84453d6ed0325dafaa334511db34d05a7fb7235e377"
+  },
+  {
+   "file": "caveats/CVT - Review alignment depends on venue guidelines and human bias.md",
+   "sha256": "4242e2a94fdd24ddc08005d518110a86757cd7f28f9b8004bbd7169d67ca7406"
+  },
+  {
+   "file": "caveats/CVT - Sarol et al. excluded evidence in tables and figures.md",
+   "sha256": "920253b902e675919f8d24caa5b4337ddc5217de788ad95d618f92c87189280d"
+  },
+  {
+   "file": "claims/CLM - Human-AI collaboration outperforms single LLMs and can match or exceed human raters.md",
+   "sha256": "79fa89b34b65be804ae9975e1c477fdbffcc88ea469bff00d668f9b8869f6827"
+  },
+  {
+   "file": "claims/CLM - LLM review agents with memory and personas can match or exceed humans.md",
+   "sha256": "ddb156990d89eb813293996dba39f72be21a322a207c19c26690625b2979163c"
+  },
+  {
+   "file": "claims/CLM - Quotation errors are subtle and currently hard for NLP models to catch.md",
+   "sha256": "e95b2c2385aa7f1c9b3628566f57ea69c07d26608cdf29fba89825a7651c44fc"
+  },
+  {
+   "file": "evidence/EVD - 39.18% of 3063 biomedical citations had accuracy errors.md",
+   "sha256": "b2e1b76bccb204887ec449bea910f2888c14beeb4ffceed4487a5b77cdf4ecf6"
+  },
+  {
+   "file": "evidence/EVD - Annotator agreement on citation labels was only kappa 0.18-0.31.md",
+   "sha256": "623638ab41f4acc2f5aef6951d3863c8d9fa30f706215de8f6758dbd01915045"
+  },
+  {
+   "file": "evidence/EVD - Combined LLMs reached 75-88% PRISMA accuracy while deferring 4-74%.md",
+   "sha256": "485f388fd432a4c506dd179a62405407763cdf78f1eb1904d2764e11faef4fce"
+  },
+  {
+   "file": "evidence/EVD - GAR beat human reviewers on preference 0.684 vs 0.523.md",
+   "sha256": "13e9fcc2a9aaaee6d19f73390c8c32c100a4a53aa80ff647dbccb4f790cc02d6"
+  },
+  {
+   "file": "evidence/EVD - GAR human-likeness 3.89-4.02 significantly beat all LLM baselines.md",
+   "sha256": "e400054673efeea28b9454c759626f805b81cf201027f373c2785b94250c7588"
+  },
+  {
+   "file": "evidence/EVD - GAR predicted ICLR acceptance at F1 0.66 significantly above human 0.49.md",
+   "sha256": "185a9bcb4caa9532978a3e8502fab6a873d01dcae7ea2c900ca543d18d188f12"
+  },
+  {
+   "file": "evidence/EVD - GPT-4 Turbo ranked first in human review preference.md",
+   "sha256": "8a956b3d6d3575821fcff2d6b898ced0cab20e97e7d793eae9c6e989e7430405"
+  },
+  {
+   "file": "evidence/EVD - GPT-4 citation F1 0.80 for accurate but 0.09 for inaccurate.md",
+   "sha256": "77044f93a2153bd9ab6278cb3784151a8aa9534b033a9b2c3adcca30c1d75cd2"
+  },
+  {
+   "file": "evidence/EVD - GPT-4 cost about 100x more than Mixtral-8x22B.md",
+   "sha256": "531021bac00dd71d4e4fb4d29cfddd4f61d31fd5180023f3d542c406261bbdcc"
+  },
+  {
+   "file": "evidence/EVD - Human agreement fell from 91% on PRISMA to 57% on PRECIS-2.md",
+   "sha256": "83e1217ef31e5958b9265692163abed6999114d8618e99a281e672b0db6595f5"
+  },
+  {
+   "file": "evidence/EVD - Human-AI collaboration reached up to 96% on PRISMA surpassing human raters.md",
+   "sha256": "36c9fb35366dd6848b8bf7aadca392215da5c4f4d5c95ed93efeb41e8da0fc3e"
+  },
+  {
+   "file": "evidence/EVD - LLM review scores exceeded humans without area-chair context but matched with it.md",
+   "sha256": "4689a2895ecf188cb5bcd6c0423ad2c94011b8083780493dd7c5da96007c7670"
+  },
+  {
+   "file": "evidence/EVD - LLM reviews scored like human reviews on all 3 criteria.md",
+   "sha256": "6462c598771c04e142a8bf2db81a9cc5004af643f14f2fecdba9c0295ec9b631"
+  },
+  {
+   "file": "evidence/EVD - LLM-extracted quotes had 99% median similarity to source.md",
+   "sha256": "66cc8c1f5af2fca88c11ced47b3dbe3b47272c33d87819144bf108626139c0ec"
+  },
+  {
+   "file": "evidence/EVD - MultiVerS reached micro-F1 0.59 on citation accuracy.md",
+   "sha256": "57217f56a9366317832d057130eb1f59cd2a88d8c654f35286a3ef4aab3c6615"
+  },
+  {
+   "file": "evidence/EVD - Single LLMs scored 63-70% on PRISMA and 53-74% on AMSTAR vs 89% for humans.md",
+   "sha256": "56386d3f3676801512f5132581d1654b4e373b506e9a8cf811d6815ce9e8f7ed"
+  },
+  {
+   "file": "questions/QUE - Can LLM agents simulate expert-quality peer review.md",
+   "sha256": "dcfd6f076600fc8bcf5e39832152223b3f00174b5ea344cca7637f851a663ba6"
+  },
+  {
+   "file": "questions/QUE - Can LLMs replace or augment raters on PRISMA AMSTAR PRECIS-2.md",
+   "sha256": "3726a7c42e4d699b3f6ceae3ae2a5a3bb9b73817555a1c253f85101b35206a3f"
+  },
+  {
+   "file": "questions/QUE - Can NLP models find citation errors in biomedical papers.md",
+   "sha256": "409c4f3c462265b1666d48d0fc72b14d72b9c0f0e8315fe76c37561514d070da"
+  },
+  {
+   "file": "questions/QUE - How do LLM reviews compare to human reviews in quality and alignment.md",
+   "sha256": "e35d9d19e7a929f2c869f7ba92bf25af83f4d85ae19408f1783ff6c1fa9f2eb1"
+  }
+ ]
+}

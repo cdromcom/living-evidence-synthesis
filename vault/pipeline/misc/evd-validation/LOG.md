@@ -427,3 +427,11 @@ Only EVD drafts carry a page, so the QUE, CLM and CVT pages showed no page after
 
 ## 2026-11-28 Sarol, Bougie and Tyser rebuilt in the new layout
 SRC pages regenerated offline from the saved answers (Sarol and Bougie run 2026-11-27_batch02, Tyser run 2026-11-27_batch04; old pages in `misc/src-before-layout-2026-11-28/`), node pages written (Sarol 28, Bougie 37, Tyser 38; with Woelfle 41 that is 144 nodes, 142 pages because two QUE questions are shared by Bougie and Tyser and merged into one page each). Printed page and section are on every quote.
+
+## 2026-11-28 archive prefix, quality-signal screenshots in the repo, question merging
+- Older SRC pages: the four older pilot pages in the repo (`@woelfle...`, `@sarol...`, `@bougie...`, `@tyser...`) were renamed `archive-@<citekey>.md`; the app build skips file names that start with "archive" and a link to one (older nodes link `[[source/@<citekey>]]`) opens the current page of the same citekey. The new pages took over the node IDs of the pages they replace (SRC-003, SRC-013, SRC-020, SRC-021). The other 23 older SRC pages stay until their new pages exist.
+- Quality-signal screenshots: all 431 are in `vault/pipeline/provenance/quality-signal-screenshots/<citekey>/` (282 added; 15 MB) with the provenance JSON. SRC pages link them as `/quality-signals/<citekey>/<file>` (the web app turned the wikilinks into plain text before). `scripts/sync-attachments.mjs` copies them to `public/quality-signals` at every build and dev start; the copy is gitignored.
+- Question merging: the 24 QUE titles of the four pilots were embedded with EmbeddingGemma 2 (`consolidate_questions.embed`, threshold 0.92). Pairs with the same wording (similarity 1.00): Bougie Q-Q1 with Tyser Q-Q6 and Bougie Q-Q3 with Tyser Q-Q1, already one page each. Other pairs are proposals for JP, not merged.
+
+## 2026-11-28 question merges wired into node_names and write_nodes
+`question_merges.py` (new), `pipeline/provenance/question-merges.json` (QM-01 Sarol Q-Q1 and Q-Q3 approved by JP, QM-02 and QM-03 identical wording), `node_names.group_of()`, `write_nodes.py` writes merged pages; 32 older April nodes of the pilot papers archived to `sysrev/dgraph/archive/2026-11-28-april-pilot-papers` (manifest.json). Pull request 55.
