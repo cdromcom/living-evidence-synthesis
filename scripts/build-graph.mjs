@@ -150,6 +150,8 @@ const titleToId = new Map(); // normalized filename -> id
 const realNameById = new Map(); // id -> "PREFIX - real title", for nodes whose filename had to drop characters
 // Every node's file name without the extension (for example "EVD - Full text scored worse than abstracts…"): the display name of a link that has no alias.
 const fileNameById = new Map();
+// id -> the node's `summary` property, shown as a tooltip on links to the node
+const summaryById = new Map();
 
 for (const cfg of TYPE_CONFIG) {
   const dir = path.join(VAULT, cfg.dir);
@@ -170,6 +172,7 @@ for (const cfg of TYPE_CONFIG) {
     });
     titleToId.set(filenameNoExt.trim().toLowerCase(), id);
     fileNameById.set(id, filenameNoExt);
+    if (typeof data?.summary === "string" && data.summary.trim()) summaryById.set(id, data.summary.trim());
     // Filenames can't hold characters Windows forbids (e.g. a question's "?"),
     // so such nodes keep their real title in frontmatter `title`. Also accept
     // wikilinks written with that real title.
@@ -371,7 +374,11 @@ function rewriteBody(body) {
     // ([[sysrev/dgraph/evidence/EVD - x]] shows "EVD - x"), whether or not the node has a separate frontmatter title.
     const bare = targetRaw.split("#")[0].split("/").pop();
     const label = (aliasRaw || (id && (realNameById.get(id) || fileNameById.get(id))) || bare).trim();
-    if (id) return `[${label}](/nodes/${id})`;
+    if (id) {
+      // A node's `summary` property (written by the pipeline) becomes the link's tooltip text.
+      const tip = summaryById.get(id);
+      return tip ? `[${label}](/nodes/${id} "${tip.replace(/"/g, "'").replace(/\s+/g, " ").slice(0, 320)}")` : `[${label}](/nodes/${id})`;
+    }
     return label; // broken link: render as plain text
   });
   return text;
