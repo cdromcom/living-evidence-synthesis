@@ -39,7 +39,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > "Examining the model predictions, we find that in cases where some gold evidence sentences are retrieved by the sentence retriever, 63% of the predictions are correct." (Sarol et al., 2024, p. 7, Discussion)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 7
+> [!grounding]- Grounding screenshot: quote, p. 7
 > **Caption:** The quote from Sarol et al., 2024, p. 7, Discussion, highlighted on the page.
 >
 > ![[sarolAssessingCitationIntegrity2024-evd-E-F9-quote.png]]

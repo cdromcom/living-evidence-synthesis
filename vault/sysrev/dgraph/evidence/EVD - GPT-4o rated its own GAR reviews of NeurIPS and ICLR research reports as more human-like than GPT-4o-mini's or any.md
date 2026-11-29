@@ -38,13 +38,13 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > "GPT-4o 3.91 ± 0.10 4.08 ± 0.10 4.11 ± 0.10" (Bougie and Watanabe, 2024, p. 16, Results)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 16
+> [!grounding]- Grounding screenshot: quote, p. 16
 > **Caption:** The quote from Bougie and Watanabe, 2024, p. 16, Results, highlighted on the page.
 >
 > ![[bougieGenerativeAdversarialReviews2024a-evd-E-F17-quote.png]]
 
 
-> [!grounding]- 🪏 Grounding screenshot: Table 8, p. 16
+> [!grounding]- Grounding screenshot: Table 8, p. 16
 > **Caption:** Table 8 of Bougie and Watanabe 2024, the table that the numbers come from.
 >
 > ![[bougieGenerativeAdversarialReviews2024a-src-table8-p16.png]]

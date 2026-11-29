@@ -37,7 +37,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 >
 > "LLM-generated reviews align well with human reviewers when evaluated by blind human evaluation and an automatic GPT-4 comparison." (Tyser et al., 2024, p. 7, Section 6)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 7
+> [!grounding]- Grounding screenshot: quote, p. 7
 > **Caption:** The quote from Tyser et al., 2024, p. 7, Section 6, highlighted on the page.
 >
 > ![[tyserAIDrivenReviewSystems2024-clm-C-C1-quote.png]]

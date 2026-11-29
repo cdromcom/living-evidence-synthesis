@@ -45,7 +45,7 @@ Results from older versions of the tools may only partly apply to PRISMA 2020 an
 >
 > "Third, 2 of the 3 tools used have seen updates in recent years: PRISMA 2020 [33] and AMSTAR-2 [34], meaning the current results might only partly apply to them." (Woelfle et al., 2024, p. 9, Discussion)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 9
+> [!grounding]- Grounding screenshot: quote, p. 9
 > **Caption:** The quote from Woelfle et al., 2024, p. 9, Discussion, highlighted on the page.
 >
 > ![[woelfleBenchmarkingHumanAICollaboration2024-cvt-V-V5-quote.png]]

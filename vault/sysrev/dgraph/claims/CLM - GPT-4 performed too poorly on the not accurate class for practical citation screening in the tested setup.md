@@ -37,7 +37,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 >
 > "On the other hand, its performance on NOT_ACCURATE class is quite poor, which makes it unsuitable for practical use as this is arguably the most important label." (Sarol et al., 2024, p. 7, Discussion)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 7
+> [!grounding]- Grounding screenshot: quote, p. 7
 > **Caption:** The quote from Sarol et al., 2024, p. 7, Discussion, highlighted on the page.
 >
 > ![[sarolAssessingCitationIntegrity2024-clm-C-C2-quote.png]]

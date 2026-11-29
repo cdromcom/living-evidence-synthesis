@@ -41,13 +41,13 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > "While GPT-4o exhibits significantly higher F1-score scores (t-test p < 0.05), GPT-4o-mini achieves similar performance but with a lower inference time." (Bougie and Watanabe, 2024, p. 17, Results)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 17
+> [!grounding]- Grounding screenshot: quote, p. 17
 > **Caption:** The quote from Bougie and Watanabe, 2024, p. 17, Results, highlighted on the page.
 >
 > ![[bougieGenerativeAdversarialReviews2024a-evd-E-F18-quote.png]]
 
 
-> [!grounding]- 🪏 Grounding screenshot: Table 9, p. 17
+> [!grounding]- Grounding screenshot: Table 9, p. 17
 > **Caption:** Table 9 of Bougie and Watanabe 2024, the table that the numbers come from.
 >
 > ![[bougieGenerativeAdversarialReviews2024a-src-table9-p17.png]]

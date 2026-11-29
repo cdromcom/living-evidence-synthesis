@@ -43,7 +43,7 @@ GPT-4 often gave high confidence scores despite uneven error detection across pa
 >
 > "The LLM is good at finding Overclaiming, Citation Issues, and Theoretical. In contrast, Ethical Concerns and Technical may be overlooked. The ability of the LLM also varies for different papers. The LLM usually give itself a high confidence score in its rating, therefore knowing these difference values for each paper is essential for understanding which parts of the review can be trusted." (Tyser et al., 2024, p. 15, Appendix G)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 15
+> [!grounding]- Grounding screenshot: quote, p. 15
 > **Caption:** The quote from Tyser et al., 2024, p. 15, Appendix G, highlighted on the page.
 >
 > ![[tyserAIDrivenReviewSystems2024-cvt-V-V4-quote.png]]

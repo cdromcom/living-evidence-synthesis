@@ -42,7 +42,7 @@ Workload savings may be small if the second rater still needs to read items not 
 >
 > "We cannot exclude that the reduction may not be that substantial, for example, if the context of the nondeferred items needs to be read and understood anyway before the deferred items are also appraised." (Woelfle et al., 2024, p. 9, Discussion)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 9
+> [!grounding]- Grounding screenshot: quote, p. 9
 > **Caption:** The quote from Woelfle et al., 2024, p. 9, Discussion, highlighted on the page.
 >
 > ![[woelfleBenchmarkingHumanAICollaboration2024-cvt-V-V2-quote.png]]

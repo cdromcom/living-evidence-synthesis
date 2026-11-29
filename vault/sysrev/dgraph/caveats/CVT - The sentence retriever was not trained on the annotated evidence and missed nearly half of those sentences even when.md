@@ -45,7 +45,7 @@ The sentence retriever was not trained on the annotated evidence and missed near
 >
 > "Based on our preliminary experiments, we decided to use a pre-trained model for sentence retrieval, but further improvements might be possible by training a dense retriever using the annotated evidence sentences." (Sarol et al., 2024, p. 7, Discussion)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 7
+> [!grounding]- Grounding screenshot: quote, p. 7
 > **Caption:** The quote from Sarol et al., 2024, p. 7, Discussion, highlighted on the page.
 >
 > ![[sarolAssessingCitationIntegrity2024-cvt-V-V6-quote.png]]

@@ -46,7 +46,7 @@ LLM evaluators can favor the first option or a longer review regardless of quali
 >
 > "LLMs exhibit various biases that can affect their judgment. For instance, models may exhibit position bias, favoring the first option presented, or verbosity bias, where longer, more detailed responses are preferred irrespective of quality (Liu et al. 2024); (Saito et al. 2023)." (Tyser et al., 2024, p. 5, Section 3)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 5
+> [!grounding]- Grounding screenshot: quote, p. 5
 > **Caption:** The quote from Tyser et al., 2024, p. 5, Section 3, highlighted on the page.
 >
 > ![[tyserAIDrivenReviewSystems2024-cvt-V-V3-quote.png]]

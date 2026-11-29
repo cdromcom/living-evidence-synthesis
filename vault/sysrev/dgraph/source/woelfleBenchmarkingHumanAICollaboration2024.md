@@ -156,7 +156,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 | OpenAI: GPT-3.5 (gpt-3.5-turbo-16k-0613) | August 7, 2023 via OpenAI |
 | Mistral AI: Mixtral-8x22B (Mixtral-8x22b-instruct-v0.1) | April 2024 via OpenRouter |
 
-> [!grounding]- 🪏 Grounding screenshot: Table 1, p. 3
+> [!grounding]- Grounding screenshot: Table 1, p. 3
 > **Caption:** LLMs used: name, context length, timeframe of queries and API used, median cost and response time per publication.
 >
 > **Cited by:** E-F16
@@ -169,7 +169,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 - [[sysrev/dgraph/evidence/EVD - Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B checked 112 pediatric surgery systematic reviews against|EVD E-F1 · Models trailed humans on reporting checks]]
 
-> [!grounding]- 🪏 Grounding screenshot: Table 2, p. 5
+> [!grounding]- Grounding screenshot: Table 2, p. 5
 > **Caption:** Comparison of agreement between human consensus and (1) individual human rater 1; and (2) individual LLMs (Claude-3-Opus, Claude-2, GPT-4, GPT-3.5, Mixtral-8x22B) and their reliability
 >
 > **Cited by:** E-F1, E-F2, E-F3, E-F4, E-F8, E-F10, E-F12, E-F13, E-F14, E-F15
@@ -186,7 +186,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 - [[sysrev/dgraph/evidence/EVD - Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B agreed more with consensus on PRISMA for 112 pediatric|EVD E-F5 · Stricter model agreement improved reporting ratings]]
 
-> [!grounding]- 🪏 Grounding screenshot: Table 3, p. 7
+> [!grounding]- Grounding screenshot: Table 3, p. 7
 > **Caption:** Comparison of agreement between human consensus and (3) combined LLMs (consistent in 5 to 9 of 9 LLM ratings), (4) human-AI collaboration for each of the 3 tools.
 >
 > **Cited by:** E-F5, E-F6, E-F7, E-F8, E-F9, E-F10

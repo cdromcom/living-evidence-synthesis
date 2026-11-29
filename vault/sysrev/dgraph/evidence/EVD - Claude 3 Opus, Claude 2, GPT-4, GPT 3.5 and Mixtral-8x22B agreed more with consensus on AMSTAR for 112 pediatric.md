@@ -41,13 +41,13 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > "(3) Combined LLMs (consistent in 9/9) 0.82 (0.75–0.89) 173/194 (89%, 85%–94%) 1038/1232 (84%, 82%–87%)" (Woelfle et al., 2024, p. 7, Results)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 7
+> [!grounding]- Grounding screenshot: quote, p. 7
 > **Caption:** The quote from Woelfle et al., 2024, p. 7, Results, highlighted on the page.
 >
 > ![[woelfleBenchmarkingHumanAICollaboration2024-evd-E-F6-quote.png]]
 
 
-> [!grounding]- 🪏 Grounding screenshot: Table 3, p. 7
+> [!grounding]- Grounding screenshot: Table 3, p. 7
 > **Caption:** Table 3 of Woelfle et al. 2024, the table that the numbers come from.
 >
 > ![[woelfleBenchmarkingHumanAICollaboration2024-src-table3-p7.png]]

@@ -40,13 +40,13 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > "(4) Human Rater 1 & Claude-3-Opus 0.92 (0.89–0.94)a 798/837 (95%, 94%–97%)a 362/1199 (30%, 28%–33%)a" (Woelfle et al., 2024, p. 7, Results)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 7
+> [!grounding]- Grounding screenshot: quote, p. 7
 > **Caption:** The quote from Woelfle et al., 2024, p. 7, Results, highlighted on the page.
 >
 > ![[woelfleBenchmarkingHumanAICollaboration2024-evd-E-F9-quote.png]]
 
 
-> [!grounding]- 🪏 Grounding screenshot: Table 3, p. 7
+> [!grounding]- Grounding screenshot: Table 3, p. 7
 > **Caption:** Table 3 of Woelfle et al. 2024, the table that the numbers come from.
 >
 > ![[woelfleBenchmarkingHumanAICollaboration2024-src-table3-p7.png]]

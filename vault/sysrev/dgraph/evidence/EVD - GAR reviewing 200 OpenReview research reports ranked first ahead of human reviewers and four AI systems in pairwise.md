@@ -40,13 +40,13 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > "GAR leads with a score of 0.684, outperforming the human reviewer at 0.523." (Bougie and Watanabe, 2024, p. 11, Results)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 11
+> [!grounding]- Grounding screenshot: quote, p. 11
 > **Caption:** The quote from Bougie and Watanabe, 2024, p. 11, Results, highlighted on the page.
 >
 > ![[bougieGenerativeAdversarialReviews2024a-evd-E-F1-quote.png]]
 
 
-> [!grounding]- 🪏 Grounding screenshot: Table 1, p. 10
+> [!grounding]- Grounding screenshot: Table 1, p. 10
 > **Caption:** Table 1 of Bougie and Watanabe 2024, the table that the numbers come from.
 >
 > ![[bougieGenerativeAdversarialReviews2024a-src-table1-p10.png]]

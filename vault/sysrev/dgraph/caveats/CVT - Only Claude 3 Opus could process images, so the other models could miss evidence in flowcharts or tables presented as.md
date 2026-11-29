@@ -49,7 +49,7 @@ Only Claude 3 Opus could process images, so the other models could miss evidence
 >
 > "Fourth, except Claude-3-Opus, the LLMs used could only process text and were blind to images. Figures potentially relevant for PRISMA, AMSTAR, and PRECIS-2 include flowcharts and sometimes tables are also presented as images." (Woelfle et al., 2024, p. 9, Discussion)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 9
+> [!grounding]- Grounding screenshot: quote, p. 9
 > **Caption:** The quote from Woelfle et al., 2024, p. 9, Discussion, highlighted on the page.
 >
 > ![[woelfleBenchmarkingHumanAICollaboration2024-cvt-V-V6-quote.png]]

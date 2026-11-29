@@ -37,7 +37,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 >
 > "When supplied with information about previous editorial decisions, the LLM aligns well with human reviewers." (Tyser et al., 2024, p. 7, Section 6)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 7
+> [!grounding]- Grounding screenshot: quote, p. 7
 > **Caption:** The quote from Tyser et al., 2024, p. 7, Section 6, highlighted on the page.
 >
 > ![[tyserAIDrivenReviewSystems2024-clm-C-C2-quote.png]]

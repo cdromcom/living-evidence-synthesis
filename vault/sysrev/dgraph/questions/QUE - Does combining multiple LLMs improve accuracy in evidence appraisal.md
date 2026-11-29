@@ -34,7 +34,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 >
 > "We aimed to assess how much complexity of assessment can be handled by current LLMs and whether their combination increases accuracy." (Woelfle et al., 2024, p. 2, Introduction)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 2
+> [!grounding]- Grounding screenshot: quote, p. 2
 > **Caption:** The quote from Woelfle et al., 2024, p. 2, Introduction, highlighted on the page.
 >
 > ![[woelfleBenchmarkingHumanAICollaboration2024-que-Q-Q7-quote.png]]

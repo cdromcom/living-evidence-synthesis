@@ -34,7 +34,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 >
 > "We validate the framework through experiments comparing its performance to human reviewers, highlighting its potential to improve both feedback quality and consistency." (Bougie and Watanabe, 2024, p. 2, Introduction)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 2
+> [!grounding]- Grounding screenshot: quote, p. 2
 > **Caption:** The quote from Bougie and Watanabe, 2024, p. 2, Introduction, highlighted on the page.
 >
 > ![[bougieGenerativeAdversarialReviews2024a-que-Q-Q5-quote.png]]

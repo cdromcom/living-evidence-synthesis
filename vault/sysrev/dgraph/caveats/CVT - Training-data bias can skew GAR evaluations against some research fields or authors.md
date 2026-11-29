@@ -45,7 +45,7 @@ Training-data bias can skew GAR evaluations against some research fields or auth
 >
 > "Despite efforts to reduce bias, AI models like GAR are not immune to inherent biases present in training data, which can impact the evaluation process and potentially disadvantage certain research fields or authors Gallegos et al. (2024)." (Bougie and Watanabe, 2024, p. 18, Discussion)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 18
+> [!grounding]- Grounding screenshot: quote, p. 18
 > **Caption:** The quote from Bougie and Watanabe, 2024, p. 18, Discussion, highlighted on the page.
 >
 > ![[bougieGenerativeAdversarialReviews2024a-cvt-V-V2-quote.png]]

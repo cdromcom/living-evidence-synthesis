@@ -40,13 +40,13 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > "Pearson correlation coefficients were calculated to measure the alignment of scores between human and LLM reviewers." (Bougie and Watanabe, 2024, p. 14, Results)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 14
+> [!grounding]- Grounding screenshot: quote, p. 14
 > **Caption:** The quote from Bougie and Watanabe, 2024, p. 14, Results, highlighted on the page.
 >
 > ![[bougieGenerativeAdversarialReviews2024a-evd-E-F13-quote.png]]
 
 
-> [!grounding]- 🪏 Grounding screenshot: Figure 4, p. 15
+> [!grounding]- Grounding screenshot: Figure 4, p. 15
 > **Caption:** Figure 4 of Bougie and Watanabe 2024, the table that the numbers come from.
 >
 > ![[bougieGenerativeAdversarialReviews2024a-src-figure4-p15.png]]

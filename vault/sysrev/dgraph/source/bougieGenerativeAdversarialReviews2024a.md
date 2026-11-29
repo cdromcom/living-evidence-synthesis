@@ -152,7 +152,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 | Llama-3.1 (70b) | 3.66 ± 0.09 | 3.63 ± 0.10 | 3.73 ± 0.07 |
 | GPT-4o-mini | 3.89 ± 0.11 | 4.02 ± 0.10 | 3.99 ± 0.09 |
 
-> [!grounding]- 🪏 Grounding screenshot: Table 8, p. 16
+> [!grounding]- Grounding screenshot: Table 8, p. 16
 > **Caption:** Human likeness with different types of foundation LLMs.
 >
 > **Cited by:** E-F17
@@ -165,7 +165,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 - [[sysrev/dgraph/evidence/EVD - GAR reviewing 200 OpenReview research reports ranked first ahead of human reviewers and four AI systems in pairwise|EVD E-F1 · The model judge ranked GAR first]]
 
-> [!grounding]- 🪏 Grounding screenshot: Table 1, p. 10
+> [!grounding]- Grounding screenshot: Table 1, p. 10
 > **Caption:** Preference ranking of reviewers based on GPT-4 evaluators.
 >
 > **Cited by:** E-F1
@@ -176,7 +176,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 - [[sysrev/dgraph/evidence/EVD - GAR reviewing 200 OpenReview research reports beat human reviewers and four AI systems in GPT-4 pairwise judgments|EVD E-F2 · GAR led in head-to-head model judgments]]
 
-> [!grounding]- 🪏 Grounding screenshot: Figure 2, p. 10
+> [!grounding]- Grounding screenshot: Figure 2, p. 10
 > **Caption:** Win rates between six types of reviews (five LLM-generated and a human reviewer) based on GPT-4 preferences.
 >
 > **Cited by:** E-F2
@@ -187,7 +187,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 - [[sysrev/dgraph/evidence/EVD - GAR reviewing 200 OpenReview research reports ranked just ahead of human reviewers and above four AI systems in|EVD E-F3 · Human judges gave GAR a narrow lead]]
 
-> [!grounding]- 🪏 Grounding screenshot: Table 2, p. 11
+> [!grounding]- Grounding screenshot: Table 2, p. 11
 > **Caption:** Human preference ranking of reviewers.
 >
 > **Cited by:** E-F3
@@ -200,7 +200,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 - [[sysrev/dgraph/evidence/EVD - GAR led GAR and a historical human benchmark in predicting acceptance for 1,000 NeurIPS 2023 research reports, but|EVD E-F5 · The NeurIPS result depended on the metric]]
 
-> [!grounding]- 🪏 Grounding screenshot: Table 3, p. 12
+> [!grounding]- Grounding screenshot: Table 3, p. 12
 > **Caption:** Performance comparison of GAR and baselines on three datasets, each consisting of 1,000 papers.
 >
 > **Cited by:** E-F5, E-F6, E-F7
@@ -215,7 +215,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 - [[sysrev/dgraph/evidence/EVD - GAR predicting acceptance for NeurIPS and ICLR research reports got higher balanced accuracy with expert than with|EVD E-F12 · Expert personas improved balanced accuracy, not every metric]]
 
-> [!grounding]- 🪏 Grounding screenshot: Table 6, p. 14
+> [!grounding]- Grounding screenshot: Table 6, p. 14
 > **Caption:** Performance for predicting the acceptance of manuscripts with varying levels of review expertise.
 >
 > **Cited by:** E-F12
@@ -226,7 +226,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 - [[sysrev/dgraph/evidence/EVD - GAR scoring 1,000 ICLR 2023 research reports correlated more closely with human scores than four other AI reviewers|EVD E-F13 · GAR matched presentation scores most closely]]
 
-> [!grounding]- 🪏 Grounding screenshot: Figure 4, p. 15
+> [!grounding]- Grounding screenshot: Figure 4, p. 15
 > **Caption:** Alignment Between Human and LLM Reviewer Scores.
 >
 > **Cited by:** E-F13
@@ -237,7 +237,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 - [[sysrev/dgraph/evidence/EVD - GAR reviewing NeurIPS and ICLR research reports scored higher for human-likeness than all four AI baselines in GPT-4o|EVD E-F14 · GAR sounded more human to the judge]]
 
-> [!grounding]- 🪏 Grounding screenshot: Table 7, p. 15
+> [!grounding]- Grounding screenshot: Table 7, p. 15
 > **Caption:** Human-Likeness Scores by Reviewer Agent and Dataset
 >
 > **Cited by:** E-F14
@@ -250,7 +250,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 - [[sysrev/dgraph/evidence/EVD - Bespoke GAR predicted ICLR acceptance better with neural network personas than with historical or random ones under a|EVD E-F8 · Learned personas usually beat random selection]]
 
-> [!grounding]- 🪏 Grounding screenshot: Table 4, p. 12
+> [!grounding]- Grounding screenshot: Table 4, p. 12
 > **Caption:** Ablation study of GAR on three datasets, each consisting of 1,000 papers.
 >
 > **Cited by:** E-F8, E-F9
@@ -263,7 +263,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 - [[sysrev/dgraph/evidence/EVD - Bespoke GAR predicted acceptance of NeurIPS, ICLR 22 and ICLR 23 reports best with community descriptors, ahead of|EVD E-F10 · Graph summaries beat both alternative inputs]]
 
-> [!grounding]- 🪏 Grounding screenshot: Table 5, p. 13
+> [!grounding]- Grounding screenshot: Table 5, p. 13
 > **Caption:** Effect of paper representation on the performance for predicting the acceptance of manuscripts.
 >
 > **Cited by:** E-F10
@@ -274,7 +274,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 - [[sysrev/dgraph/evidence/EVD - Bespoke GAR used the full rating scale when reviewing ICLR 23 research reports, while AI-Scientist clustered near a|EVD E-F11 · GAR used more of the rating scale]]
 
-> [!grounding]- 🪏 Grounding screenshot: Figure 3, p. 13
+> [!grounding]- Grounding screenshot: Figure 3, p. 13
 > **Caption:** Violin plots showing the distribution of scores generated by several AI-generated models for ICLR 23 papers.
 >
 > **Cited by:** E-F11
@@ -285,7 +285,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 - [[sysrev/dgraph/evidence/EVD - OpenReviewer, ReviewerGPT and AI-Review mentioned novelty less than human reviewers in annotated peer reviews, though|EVD E-F16 · Other automated reviewers also underplayed novelty]]
 
-> [!grounding]- 🪏 Grounding screenshot: Figure 5, p. 16
+> [!grounding]- Grounding screenshot: Figure 5, p. 16
 > **Caption:** Relative frequency of feedback aspects by LLM, human reviewers, Method A, and Method B.
 >
 > **Cited by:** E-F16
@@ -298,7 +298,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 - [[sysrev/dgraph/evidence/EVD - GPT-4o led all tested GAR models in predicting acceptance at NeurIPS and ICLR, but a fixed cutoff lowered its scores|EVD E-F18 · The cutoff hurt the strongest backend]]
 
-> [!grounding]- 🪏 Grounding screenshot: Table 9, p. 17
+> [!grounding]- Grounding screenshot: Table 9, p. 17
 > **Caption:** Performance comparison of GAR and baselines on three datasets, each consisting of 1,000 papers.
 >
 > **Cited by:** E-F18

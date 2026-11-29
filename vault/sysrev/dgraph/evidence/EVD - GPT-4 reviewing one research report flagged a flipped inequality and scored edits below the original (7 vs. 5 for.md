@@ -39,7 +39,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > "Figures 18, 19, 20, 21, 22, 23, 24, 25, 26 show side-by-side examples of an original paper (which received a review score of 7) and edits deleting related work (reducing the score to 5), removing baseline comparisons (reducing the score to 4), removing citations (reducing the score to 5), modifying equations (reducing the score to 5), and over-claiming (reducing the score to 3)." (Tyser et al., 2024, p. 15, Appendix G)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 15
+> [!grounding]- Grounding screenshot: quote, p. 15
 > **Caption:** The quote from Tyser et al., 2024, p. 15, Appendix G, highlighted on the page.
 >
 > ![[tyserAIDrivenReviewSystems2024-evd-E-F14-quote.png]]

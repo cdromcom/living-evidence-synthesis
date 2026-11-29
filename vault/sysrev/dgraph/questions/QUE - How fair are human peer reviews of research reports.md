@@ -34,7 +34,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 >
 > "We further explore insightful experiments, such as evaluating the impact of reviewer expertise levels and examining fairness in human reviews." (Bougie and Watanabe, 2024, p. 2, Introduction)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 2
+> [!grounding]- Grounding screenshot: quote, p. 2
 > **Caption:** The quote from Bougie and Watanabe, 2024, p. 2, Introduction, highlighted on the page.
 >
 > ![[bougieGenerativeAdversarialReviews2024a-que-Q-Q6-quote.png]]

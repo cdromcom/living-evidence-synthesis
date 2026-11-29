@@ -34,7 +34,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 >
 > "User feedback: Evaluating quality and trustworthiness." (Tyser et al., 2024, p. 2, Introduction)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 2
+> [!grounding]- Grounding screenshot: quote, p. 2
 > **Caption:** The quote from Tyser et al., 2024, p. 2, Introduction, highlighted on the page.
 >
 > ![[tyserAIDrivenReviewSystems2024-que-Q-Q7-quote.png]]

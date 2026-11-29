@@ -44,7 +44,7 @@ LLM-generated reviews can supplement human feedback but still need human oversig
 >
 > "Although LLM-generated reviews can offer supplementary feedback, we advise against their use as replacements for human reviewers." (Bougie and Watanabe, 2024, p. 18, Discussion)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 18
+> [!grounding]- Grounding screenshot: quote, p. 18
 > **Caption:** The quote from Bougie and Watanabe, 2024, p. 18, Discussion, highlighted on the page.
 >
 > ![[bougieGenerativeAdversarialReviews2024a-cvt-V-V6-quote.png]]

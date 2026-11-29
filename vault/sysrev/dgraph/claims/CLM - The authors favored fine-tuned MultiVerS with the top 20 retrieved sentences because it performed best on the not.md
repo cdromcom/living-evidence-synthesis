@@ -37,7 +37,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 >
 > "The best MultiVerS model (top-20) yielded the highest F1 for the NOT_ACCURATE class (0.43) and the second highest F1 for the IRRELEVANT class after GPT-4 (0.42 versus 0.48). Therefore, we consider this model our best model." (Sarol et al., 2024, p. 6, Results)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 6
+> [!grounding]- Grounding screenshot: quote, p. 6
 > **Caption:** The quote from Sarol et al., 2024, p. 6, Results, highlighted on the page.
 >
 > ![[sarolAssessingCitationIntegrity2024-clm-C-C1-quote.png]]

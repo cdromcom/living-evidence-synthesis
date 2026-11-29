@@ -34,7 +34,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 >
 > "Beyond mere performance comparison, we conduct insightful experiments, such as evaluating the impact of reviewer expertise and examining fairness in reviews." (Bougie and Watanabe, 2024, p. 1, Abstract)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 1
+> [!grounding]- Grounding screenshot: quote, p. 1
 > **Caption:** The quote from Bougie and Watanabe, 2024, p. 1, Abstract, highlighted on the page.
 >
 > ![[bougieGenerativeAdversarialReviews2024a-que-Q-Q2-quote.png]]

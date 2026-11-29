@@ -40,13 +40,13 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > "GAR 3.89 ± 0.11* 4.02 ± 0.10* 3.99 ± 0.09*" (Bougie and Watanabe, 2024, p. 15, Results)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 15
+> [!grounding]- Grounding screenshot: quote, p. 15
 > **Caption:** The quote from Bougie and Watanabe, 2024, p. 15, Results, highlighted on the page.
 >
 > ![[bougieGenerativeAdversarialReviews2024a-evd-E-F14-quote.png]]
 
 
-> [!grounding]- 🪏 Grounding screenshot: Table 7, p. 15
+> [!grounding]- Grounding screenshot: Table 7, p. 15
 > **Caption:** Table 7 of Bougie and Watanabe 2024, the table that the numbers come from.
 >
 > ![[bougieGenerativeAdversarialReviews2024a-src-table7-p15.png]]

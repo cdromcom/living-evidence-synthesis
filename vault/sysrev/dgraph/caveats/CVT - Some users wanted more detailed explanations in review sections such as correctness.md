@@ -40,7 +40,7 @@ Some users wanted more detailed explanations in review sections such as correctn
 >
 > "A few responses suggest that certain sections, such as correctness, could benefit from more detailed explanations or elaboration." (Tyser et al., 2024, p. 11, Appendix C)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 11
+> [!grounding]- Grounding screenshot: quote, p. 11
 > **Caption:** The quote from Tyser et al., 2024, p. 11, Appendix C, highlighted on the page.
 >
 > ![[tyserAIDrivenReviewSystems2024-cvt-V-V6-quote.png]]

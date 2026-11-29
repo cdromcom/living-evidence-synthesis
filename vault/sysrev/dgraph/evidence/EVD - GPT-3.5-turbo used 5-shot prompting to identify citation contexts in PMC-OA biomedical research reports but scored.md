@@ -40,13 +40,13 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > "An additional experiment of 5-shot in-context learning with GPT-3.5-turbo also did not improve results over baseline (0.89 F1 score)." (Sarol et al., 2024, p. 6, Discussion)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 6
+> [!grounding]- Grounding screenshot: quote, p. 6
 > **Caption:** The quote from Sarol et al., 2024, p. 6, Discussion, highlighted on the page.
 >
 > ![[sarolAssessingCitationIntegrity2024-evd-E-F2-quote.png]]
 
 
-> [!grounding]- 🪏 Grounding screenshot: Table 2, p. 5
+> [!grounding]- Grounding screenshot: Table 2, p. 5
 > **Caption:** Table 2 of Sarol et al. 2024, the table that the numbers come from.
 >
 > ![[sarolAssessingCitationIntegrity2024-src-table2-p5.png]]

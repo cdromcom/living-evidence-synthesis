@@ -146,7 +146,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 | Total errors | 1200 | 39.18 |
 | Total | 3063 | 100 |
 
-> [!grounding]- 🪏 Grounding screenshot: Table 1, p. 5
+> [!grounding]- Grounding screenshot: Table 1, p. 5
 > **Caption:** Distribution of citation accuracy labels.
 >
 > **Cited by:** E-F11, E-F12, E-F14
@@ -159,7 +159,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 - [[sysrev/dgraph/evidence/EVD - Fine-tuned PubMedBERT identified citation contexts in PMC-OA biomedical research reports but scored slightly below|EVD E-F1 · The citation sentence beat the trained selector]]
 
-> [!grounding]- 🪏 Grounding screenshot: Table 2, p. 5
+> [!grounding]- Grounding screenshot: Table 2, p. 5
 > **Caption:** Model performance for citation context classification.
 >
 > **Cited by:** E-F1, E-F2
@@ -172,7 +172,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 - [[sysrev/dgraph/evidence/EVD - BM25 with MonoT5 retrieved evidence in PMC-OA biomedical research reports, with full-context queries ahead of|EVD E-F3 · Longer queries retrieved slightly more evidence]]
 
-> [!grounding]- 🪏 Grounding screenshot: Table 3, p. 6
+> [!grounding]- Grounding screenshot: Table 3, p. 6
 > **Caption:** Recall@k and MRR for evidence sentence retrieval using BM25 þ MonoT5 reranker.
 >
 > **Cited by:** E-F3, V-V6
@@ -183,7 +183,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 - [[sysrev/dgraph/evidence/EVD - MultiVerS checked biomedical citations from a corpus of 3063; 20 retrieved sentences did not significantly beat title|EVD E-F4 · Retrieved evidence raised MultiVerS scores numerically]]
 
-> [!grounding]- 🪏 Grounding screenshot: Table 4, p. 6
+> [!grounding]- Grounding screenshot: Table 4, p. 6
 > **Caption:** Citation accuracy classification with citance as context and various evidence sentence retrieval strategies.
 >
 > **Cited by:** E-F4, E-F5, E-F6, E-F7, E-F8

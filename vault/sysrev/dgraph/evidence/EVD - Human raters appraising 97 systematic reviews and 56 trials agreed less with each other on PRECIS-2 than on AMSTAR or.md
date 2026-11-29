@@ -44,13 +44,13 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > "Human inter-rater reliability measured by agreement was 91%, 88%, and 57% and by kappa 0.84, 0.77, nd 0.29 for PRISMA, AMSTAR, and PRECIS-2, respectively." (Woelfle et al., 2024, p. 8, Results)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 8
+> [!grounding]- Grounding screenshot: quote, p. 8
 > **Caption:** The quote from Woelfle et al., 2024, p. 8, Results, highlighted on the page.
 >
 > ![[woelfleBenchmarkingHumanAICollaboration2024-evd-E-F12-quote.png]]
 
 
-> [!grounding]- 🪏 Grounding screenshot: Table 2, p. 5
+> [!grounding]- Grounding screenshot: Table 2, p. 5
 > **Caption:** Table 2 of Woelfle et al. 2024, the table that the numbers come from.
 >
 > ![[woelfleBenchmarkingHumanAICollaboration2024-src-table2-p5.png]]

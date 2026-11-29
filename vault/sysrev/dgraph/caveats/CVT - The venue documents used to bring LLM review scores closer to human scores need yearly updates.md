@@ -43,7 +43,7 @@ The venue documents used to bring LLM review scores closer to human scores need 
 >
 > "These venue-dependent documents result in our review score distributions being similar to human distributions and yielding quality reviews using the full range of scores; however, they require yearly updates." (Tyser et al., 2024, p. 7, Section 5)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 7
+> [!grounding]- Grounding screenshot: quote, p. 7
 > **Caption:** The quote from Tyser et al., 2024, p. 7, Section 5, highlighted on the page.
 >
 > ![[tyserAIDrivenReviewSystems2024-cvt-V-V1-quote.png]]

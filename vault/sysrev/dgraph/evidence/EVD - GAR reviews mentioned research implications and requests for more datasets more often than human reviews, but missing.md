@@ -40,7 +40,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > "However, GAR underrepresents aspects such as Missing Citations (-0.11) and Novelty (-0.33), suggesting a more cautious focus on experimental and technical aspects over broad or less measurable categories." (Bougie and Watanabe, 2024, p. 16, Results)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 16
+> [!grounding]- Grounding screenshot: quote, p. 16
 > **Caption:** The quote from Bougie and Watanabe, 2024, p. 16, Results, highlighted on the page.
 >
 > ![[bougieGenerativeAdversarialReviews2024a-evd-E-F15-quote.png]]

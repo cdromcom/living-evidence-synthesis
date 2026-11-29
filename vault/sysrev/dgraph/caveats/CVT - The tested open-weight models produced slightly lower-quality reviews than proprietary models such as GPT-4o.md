@@ -41,7 +41,7 @@ The tested open-weight models produced slightly lower-quality reviews than propr
 >
 > "Although open models currently show slightly lower quality, they hold the potential for cost-effective and adaptable AI systems." (Bougie and Watanabe, 2024, p. 18, Discussion)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 18
+> [!grounding]- Grounding screenshot: quote, p. 18
 > **Caption:** The quote from Bougie and Watanabe, 2024, p. 18, Discussion, highlighted on the page.
 >
 > ![[bougieGenerativeAdversarialReviews2024a-cvt-V-V7-quote.png]]

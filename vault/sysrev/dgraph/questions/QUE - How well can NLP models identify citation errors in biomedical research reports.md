@@ -34,7 +34,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 >
 > "We construct a corpus and propose natural language processing (NLP) methods to identify such errors in biomedical publications." (Sarol et al., 2024, p. 1, Abstract)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 1
+> [!grounding]- Grounding screenshot: quote, p. 1
 > **Caption:** The quote from Sarol et al., 2024, p. 1, Abstract, highlighted on the page.
 >
 > ![[sarolAssessingCitationIntegrity2024-que-Q-Q1-quote.png]]

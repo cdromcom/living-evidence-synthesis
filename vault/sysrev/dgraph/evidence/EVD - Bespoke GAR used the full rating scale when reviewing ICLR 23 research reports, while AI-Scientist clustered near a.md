@@ -38,13 +38,13 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > "AI-Scientist exhibits a concentrated distribution around 4, indicating moderate alignment, while GAR showed greater variability." (Bougie and Watanabe, 2024, p. 13, Results)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 13
+> [!grounding]- Grounding screenshot: quote, p. 13
 > **Caption:** The quote from Bougie and Watanabe, 2024, p. 13, Results, highlighted on the page.
 >
 > ![[bougieGenerativeAdversarialReviews2024a-evd-E-F11-quote.png]]
 
 
-> [!grounding]- 🪏 Grounding screenshot: Figure 3, p. 13
+> [!grounding]- Grounding screenshot: Figure 3, p. 13
 > **Caption:** Figure 3 of Bougie and Watanabe 2024, the table that the numbers come from.
 >
 > ![[bougieGenerativeAdversarialReviews2024a-src-figure3-p13.png]]

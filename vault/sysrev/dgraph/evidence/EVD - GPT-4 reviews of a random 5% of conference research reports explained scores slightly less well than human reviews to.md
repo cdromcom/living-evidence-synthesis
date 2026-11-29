@@ -40,13 +40,13 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > "How well does the review explain the score? 4.80±0.39 4.76±0.51 4.27±0.65 4.65±0.52" (Tyser et al., 2024, p. 14, Appendix E)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 14
+> [!grounding]- Grounding screenshot: quote, p. 14
 > **Caption:** The quote from Tyser et al., 2024, p. 14, Appendix E, highlighted on the page.
 >
 > ![[tyserAIDrivenReviewSystems2024-evd-E-F9-quote.png]]
 
 
-> [!grounding]- 🪏 Grounding screenshot: Table 5, p. 14
+> [!grounding]- Grounding screenshot: Table 5, p. 14
 > **Caption:** Table 5 of Tyser et al. 2024, the table that the numbers come from.
 >
 > ![[tyserAIDrivenReviewSystems2024-src-table5-p14.png]]

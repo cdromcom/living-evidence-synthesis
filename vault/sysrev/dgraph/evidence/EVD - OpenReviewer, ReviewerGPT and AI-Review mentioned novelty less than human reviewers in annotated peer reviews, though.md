@@ -38,13 +38,13 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > "Implications of the Research (0.82) and moderate focus on Add ablations experiments (0.26), while underrepresenting Theoretical Soundness (-0.38) and Novelty (-0.79)." (Bougie and Watanabe, 2024, p. 16, Results)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 16
+> [!grounding]- Grounding screenshot: quote, p. 16
 > **Caption:** The quote from Bougie and Watanabe, 2024, p. 16, Results, highlighted on the page.
 >
 > ![[bougieGenerativeAdversarialReviews2024a-evd-E-F16-quote.png]]
 
 
-> [!grounding]- 🪏 Grounding screenshot: Figure 5, p. 16
+> [!grounding]- Grounding screenshot: Figure 5, p. 16
 > **Caption:** Figure 5 of Bougie and Watanabe 2024, the table that the numbers come from.
 >
 > ![[bougieGenerativeAdversarialReviews2024a-src-figure5-p16.png]]

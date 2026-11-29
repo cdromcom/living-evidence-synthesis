@@ -40,13 +40,13 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > "Figure 4: Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on human preferences." (Tyser et al., 2024, p. 4, Results)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 4
+> [!grounding]- Grounding screenshot: quote, p. 4
 > **Caption:** The quote from Tyser et al., 2024, p. 4, Results, highlighted on the page.
 >
 > ![[tyserAIDrivenReviewSystems2024-evd-E-F2-quote.png]]
 
 
-> [!grounding]- 🪏 Grounding screenshot: Figure 4, p. 4
+> [!grounding]- Grounding screenshot: Figure 4, p. 4
 > **Caption:** Figure 4 of Tyser et al. 2024, the table that the numbers come from.
 >
 > ![[tyserAIDrivenReviewSystems2024-src-figure4-p4.png]]

@@ -38,13 +38,13 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > "The scores range from 5 to 7, indicating that most reviews are rated very good to exceptional." (Tyser et al., 2024, p. 11, Appendix C)
 
-> [!grounding]- 🪏 Grounding screenshot: quote, p. 11
+> [!grounding]- Grounding screenshot: quote, p. 11
 > **Caption:** The quote from Tyser et al., 2024, p. 11, Appendix C, highlighted on the page.
 >
 > ![[tyserAIDrivenReviewSystems2024-evd-E-F17-quote.png]]
 
 
-> [!grounding]- 🪏 Grounding screenshot: Figure 10, p. 11
+> [!grounding]- Grounding screenshot: Figure 10, p. 11
 > **Caption:** Figure 10 of Tyser et al. 2024, the table that the numbers come from.
 >
 > ![[tyserAIDrivenReviewSystems2024-src-figure10-p11.png]]
