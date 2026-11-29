@@ -255,7 +255,7 @@ def properties_rows(citekey, pic_paper, paper, models, date):
     lic = next((re.match(r'(\S+):', x['result']).group(1) for k, x in prov.items() if k.startswith('link-') and 'creativecommons' in x['result']), None)
     rows = {
         'dg_type': ('Source', 'template'), 'status': ('test, not validated', 'write_src.py'), 'keywords': (NA, 'not extracted by the pipeline yet'), 'rating': ('not rated', 'set by JP after review'),
-        'tags': (', '.join(_tags(paper)) if paper else NA, 'quality-signals export (signal tag plus rating)'), 'doi': (p.get('doi') or NA, 'extraction (picost)'),
+        'tags': (', '.join(_tags(paper)) if paper else NA, 'quality-signals export (signal tag plus rating)'), 'doi': (p.get('doi') or NA, p.get('doi_source') or 'extraction (picost)'),
         'license': (lic or NA, 'link check in the provenance store'), 'license_source': ('provenance link check' if lic else NA, ''), 'oa_status': (NA, 'needs the open-access lookup (oa_lookup.py)'),
         'citationCount': (cit or NA, 'OpenAlex, provenance store'), 'citationCountSource': ('OpenAlex' if cit else NA, ''), 'predatoryPublisherFlag': (NA, 'not checked'), 'critiqueStatus': (NA, 'not checked'),
         'authors': ('; '.join(auths) or NA, 'extraction (picost)'), 'authorTrackRecord': (res('author-track-record') or NA, 'OpenAlex, provenance store'), 'pubType': (typ.group(1) if typ else NA, 'provenance store'),

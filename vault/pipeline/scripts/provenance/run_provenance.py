@@ -248,14 +248,14 @@ def item_registration(ex, paper_date):
 
 
 # ---------- main entry ----------
-def collect(pdf_path, citekey, doi=None, title=None, vendors=()):
+def collect(pdf_path, citekey, doi=None, title=None, vendors=(), first_author=None, arxiv_id=None):
     t0 = time.time(); _http.reset_stats(); vendors = [v.strip() for v in vendors if v.strip()]
     ex = link_check.extract(pdf_path)
     doi = (doi or '').strip() or None
     found_doi = doi or first_page_doi(ex['first_page'])
-    arxiv = openalex.extract_arxiv_id(ex['first_page'])
+    arxiv = arxiv_id or openalex.extract_arxiv_id(ex['first_page'])   # an arXiv id found by citekey_resolver.py wins over the first page
     title = title or ex.get('pdf_title')
-    author = (re.match(r'[a-z]+', citekey) or [None])[0]   # first author's family name, taken from the citekey
+    author = first_author or (re.match(r'[a-z]+', citekey) or [None])[0]   # first author's family name: from citekey_resolver.py when given, else from the citekey (wrong for a hyphenated surname)
     oa = openalex.lookup(found_doi, title, author, arxiv, vendors)
     doi_final = oa.get('doi') if oa.get('found') else found_doi
     paper_date = oa.get('publication_date') if oa.get('found') else None
