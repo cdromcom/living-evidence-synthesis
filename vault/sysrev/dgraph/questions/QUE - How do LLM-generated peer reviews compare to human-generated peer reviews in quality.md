@@ -4,6 +4,7 @@ human_reviewed: no
 status: "test, not validated"
 aliases:
   - "QUE - How do LLM-generated peer reviews compare to human-generated peer reviews in quality?"
+overarchingRQ: "[[sysrev/dgraph/questions/QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks|Overarching RQ - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?]]"
 created: 2026-11-29
 updated: 2026-11-29
 nodeID: 01a22517-e963-77a2-a34f-90afb2536fd4
@@ -26,6 +27,12 @@ checked_by: "scripts and decision models only; no human has read this page"
 ## Question
 
 How do LLM-generated peer reviews compare to human-generated peer reviews in quality?
+
+### Overarching Question
+
+> [!info] The project-level research question that every question from a paper serves
+
+- [[sysrev/dgraph/questions/QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks|Overarching RQ - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?]]
 
 ### Key Papers Asking Question
 

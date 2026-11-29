@@ -94,7 +94,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 ---
 
 > [!note]- Test page, not validated
-> 31 item(s) are flagged for a human to examine in `sarolAssessingCitationIntegrity2024.audit.json`.
+> 34 item(s) are flagged for a human to examine in `sarolAssessingCitationIntegrity2024.audit.json`.
 
 > [!success] **Summary**
 > Can language models tell when biomedical research reports misrepresent the papers they cite, and could they do it at scale? The authors annotated citations and compared trained and prompted models on finding citation context, retrieving evidence, and judging whether the cited report supported the claim. A simple rule that selected the sentence containing the citation worked best for finding context. The authors preferred a trained verifier for screening because it scored best at identifying inaccurate citations. The strongest prompted model scored higher across all citations but rarely identified inaccurate ones. Annotators often disagreed about evidence and accuracy, and the study excluded citations that relied on tables, figures, or supplementary material.
@@ -211,6 +211,10 @@ checked_by: "write_src.py checks only; no human has read this page"
 - [[sysrev/dgraph/evidence/EVD - Reviews had slightly fewer errors than original reports|EVD E-F15 · Reviews had slightly fewer errors than original reports]]
 
 ### 💡 Claims
+
+- [[C-C1]] The authors preferred MultiVerS with the largest retrieved sentence set. It tied for best on not accurate citations and ranked second on irrelevant citations.
+
+- [[C-C2]] The authors judged the stronger prompted model unsuitable for practical screening in this setup because it rarely identified inaccurate citations.
 
 - [[sysrev/dgraph/claims/CLM - Giving NLP models precisely selected citation context improves citation accuracy classification|CLM C-C3 - Giving NLP models precisely selected citation context improves citation accuracy classification.]]
 

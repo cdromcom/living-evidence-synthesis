@@ -84,15 +84,11 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 ### ❓ Questions
 
-- [[sysrev/dgraph/questions/QUE - How well can LLMs review research reports|QUE Q-Q1 - How well can LLMs review research reports]]
-
 - [[sysrev/dgraph/questions/QUE - How does reviewer expertise affect the quality of LLM-generated peer reviews|QUE Q-Q2 - How does reviewer expertise affect the quality of LLM-generated peer reviews]]
 
 - [[sysrev/dgraph/questions/QUE - How do LLM-generated peer reviews compare to human-generated peer reviews in quality|QUE Q-Q3 - How do LLM-generated peer reviews compare to human-generated peer reviews in quality]]
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs predict whether conferences will accept research reports|QUE Q-Q4 - How accurately can LLMs predict whether conferences will accept research reports]]
-
-- [[sysrev/dgraph/questions/QUE - How consistent is LLM-generated peer-review feedback compared with feedback from human reviewers|QUE Q-Q5 - How consistent is LLM-generated peer-review feedback compared with feedback from human reviewers]]
 
 - [[sysrev/dgraph/questions/QUE - How fair are human peer reviews of research reports|QUE Q-Q6 - How fair are human peer reviews of research reports]]
 

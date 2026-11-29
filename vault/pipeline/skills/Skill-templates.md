@@ -750,3 +750,6 @@ This keeps a chain: vault state ← script run ← prompt ← user request. Futu
 
 ### Long form on the page (JP, 2026-11-29)
 EVD, CLM and QUE pages repeat the complete statement under a heading named for the type (`## Evidence`, `## Claim`, `## Question`; JP, 2026-11-29: "Description" was too vague). An EVD shows the statement first, then its quote and screenshot. A CVT page shows it under `### Caveat` (renamed from Limitation). The same statement is in `aliases`. `write_nodes.py` writes all three; the templates `T - Evidence`, `T - Claim` and `T - Caveat` show the layout.
+
+### Overarching research question (JP, 2026-11-29)
+The project has one overarching research question, kept in `pipeline/provenance/overarching-rq.json`, written as its own QUE page by `write_overarching_rq.py` (source: Jay Patel & Joel Chan; no snippet, because no paper states it) and shown in `Welcome.md`. Every QUE page written by `write_nodes.py` has the property `overarchingRQ` and a `### Overarching Question` section that links to it, and the RQ page lists every question under it as a sub-question, grouped by paper. `write_nodes.py` runs the writer at its end. To change the question, edit the JSON file and rerun `write_nodes.py` or `write_overarching_rq.py`; then update Welcome.md.

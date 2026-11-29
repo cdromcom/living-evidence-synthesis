@@ -10,7 +10,7 @@ updated: 2026-11-29
 nodeID: 01a22594-54a7-7b99-919a-292456290cea
 draftID: C-C5
 title: "Page-image input gives LLMs only a modest advantage in evidence appraisal."
-summary: "Page-image input gives LLMs only a modest advantage in evidence appraisal."
+summary: "The model that read page images had a modest average advantage over its text-only predecessor. The authors attributed more of the gap to model differences, but the comparison did not isolate input format."
 source: "[[sysrev/dgraph/source/woelfleBenchmarkingHumanAICollaboration2024|Woelfle et al. 2024]]"
 citekey: woelfleBenchmarkingHumanAICollaboration2024
 run_id: 2026-11-27_batch02

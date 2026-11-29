@@ -18,10 +18,17 @@ check_review_status:
 drafted_by:
 checked_by:
 page:
+overarchingRQ: # link to the overarching research question page (written by write_nodes.py)
 ---
 ## Question
 
 The question, in its canonical wording.
+
+### Overarching Question
+
+> [!info] The project-level research question that every question from a paper serves
+
+- [[QUE - <overarching question>]]
 
 ### Key Papers Asking Question
 

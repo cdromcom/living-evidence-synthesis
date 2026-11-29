@@ -47,7 +47,7 @@
   "judge_usd_batch_price": 0.0,
   "seconds_submit_to_answer": null
  },
- "date_utc": "2026-11-29T08:21:07+00:00",
+ "date_utc": "2026-11-29T09:33:45+00:00",
  "summary": {
   "flags_for_human_examination": 28,
   "numbers": {
@@ -62,7 +62,7 @@
   "nodes_not_linked": [],
   "tables": [
    {
-    "line": 42,
+    "line": 40,
     "status": "checked",
     "matched": 23,
     "cells": 23
@@ -254,11 +254,9 @@
     "E-F7",
     "E-F8",
     "E-F9",
-    "Q-Q1",
     "Q-Q2",
     "Q-Q3",
     "Q-Q4",
-    "Q-Q5",
     "Q-Q6",
     "V-V1",
     "V-V2",
@@ -1802,7 +1800,7 @@
   },
   "tables": [
    {
-    "line": 42,
+    "line": 40,
     "status": "checked",
     "table": "8",
     "pdf_page": 16,
@@ -1829,12 +1827,12 @@
    },
    {
     "rule": "sentence_over_25_words",
-    "line": 54,
+    "line": 52,
     "detail": "26 words: For acceptance prediction, mean F1, which balances precision and recall, was 0.6"
    },
    {
     "rule": "sentence_over_25_words",
-    "line": 55,
+    "line": 53,
     "detail": "26 words: For NeurIPS acceptance, balanced accuracy, which weights accepted and rejected c"
    }
   ],
@@ -2364,12 +2362,6 @@
  "page_parts": {
   "quality_export": true,
   "node_notes": {
-   "Q-Q1": {
-    "type": "QUE",
-    "target": "sysrev/dgraph/questions/QUE - How well can LLMs review research reports",
-    "label": "QUE Q-Q1 - How well can LLMs review research reports",
-    "prose": "How well can large language models review research reports?"
-   },
    "Q-Q2": {
     "type": "QUE",
     "target": "sysrev/dgraph/questions/QUE - How does reviewer expertise affect the quality of LLM-generated peer reviews",
@@ -2387,12 +2379,6 @@
     "target": "sysrev/dgraph/questions/QUE - How accurately can LLMs predict whether conferences will accept research reports",
     "label": "QUE Q-Q4 - How accurately can LLMs predict whether conferences will accept research reports",
     "prose": "How accurately can models predict whether conferences will accept research reports?"
-   },
-   "Q-Q5": {
-    "type": "QUE",
-    "target": "sysrev/dgraph/questions/QUE - How consistent is LLM-generated peer-review feedback compared with feedback from human reviewers",
-    "label": "QUE Q-Q5 - How consistent is LLM-generated peer-review feedback compared with feedback from human reviewers",
-    "prose": "How consistent is model-generated feedback compared with human feedback?"
    },
    "Q-Q6": {
     "type": "QUE",
@@ -3008,7 +2994,7 @@
  "timing_seconds": {
   "src_write_wait": 0.0,
   "src_judge_wait": 0.0,
-  "src_local": 13.9,
-  "src_paper": 13.9
+  "src_local": 14.4,
+  "src_paper": 14.4
  }
 }

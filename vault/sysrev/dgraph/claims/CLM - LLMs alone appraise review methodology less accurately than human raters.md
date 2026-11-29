@@ -10,7 +10,6 @@ updated: 2026-11-29
 nodeID: 01a22594-5273-79d3-be46-f20ca331840e
 draftID: C-C1b
 title: "LLMs alone appraise review methodology less accurately than human raters."
-summary: "LLMs alone appraise review methodology less accurately than human raters."
 source: "[[sysrev/dgraph/source/woelfleBenchmarkingHumanAICollaboration2024|Woelfle et al. 2024]]"
 citekey: woelfleBenchmarkingHumanAICollaboration2024
 run_id: 2026-11-27_batch02

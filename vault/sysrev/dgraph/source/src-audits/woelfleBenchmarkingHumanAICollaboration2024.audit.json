@@ -30,7 +30,7 @@
   "id": "src-write-v3",
   "file": "pipeline/prompts/src-write-v3.md",
   "sha256": "726a61368cafcb4f1adf5425780b40a528c5ee112e9c57c6ad0d7963847e5992",
-  "saved_answer": true
+  "saved_answer": false
  },
  "judge": {
   "id": "gemini-4-neon",
@@ -38,18 +38,21 @@
   "effort": "medium",
   "mode": "batch",
   "prompt": "src-judge-v1",
-  "verdicts": {}
+  "verdicts": {
+   "supported": 18,
+   "partly": 1
+  }
  },
  "cost": {
-  "tokens_in": 0,
-  "tokens_out": 0,
-  "usd_batch_price": 0.0,
-  "judge_usd_batch_price": 0.0,
-  "seconds_submit_to_answer": null
+  "tokens_in": 59483,
+  "tokens_out": 4764,
+  "usd_batch_price": 0.0833,
+  "judge_usd_batch_price": 0.1287,
+  "seconds_submit_to_answer": 43.8
  },
- "date_utc": "2026-11-29T08:20:41+00:00",
+ "date_utc": "2026-11-29T09:18:50+00:00",
  "summary": {
-  "flags_for_human_examination": 9,
+  "flags_for_human_examination": 11,
   "numbers": {
    "found_in_paper": 144
   },
@@ -57,8 +60,18 @@
    "located": 9
   },
   "quote_page_mismatch": 0,
-  "unknown_node_ids": [],
-  "nodes_not_linked": [],
+  "unknown_node_ids": [
+   "C-C1",
+   "C-C4"
+  ],
+  "nodes_not_linked": [
+   "C-C1a",
+   "C-C1b",
+   "C-C1c",
+   "C-C4a",
+   "C-C4b",
+   "C-C4c"
+  ],
   "tables": [
    {
     "line": 38,
@@ -81,6 +94,14 @@
   }
  },
  "flags_for_human_examination": [
+  {
+   "kind": "link",
+   "what": "node id [[C-C1]] does not exist in the run"
+  },
+  {
+   "kind": "link",
+   "what": "node id [[C-C4]] does not exist in the run"
+  },
   {
    "kind": "citation",
    "what": "sentence with number(s) ['1,', '2.2', '3'] has no table, figure or page citation",
@@ -118,7 +139,9 @@
   },
   {
    "kind": "judge",
-   "what": "the Neon judge was not run (offline regeneration from a saved answer)"
+   "what": "E-F8: judged partly",
+   "reason": "All PRISMA agreement and deferral figures match Tables 2 and 3, but the bullet says \"not yet confirmed by a human\" whereas the EVD node lists review_status as \"pass\".",
+   "bullet": "- [[E-F8]] **Human and model agreement filtered reporting items.** Primary evidence, not yet confirmed by a human. On PRISMA reporting, the first rater with Cla"
   },
   {
    "kind": "quote",
@@ -134,14 +157,8 @@
   },
   "links": {
    "used": [
-    "C-C1a",
-    "C-C1b",
-    "C-C1c",
     "C-C2",
     "C-C3",
-    "C-C4a",
-    "C-C4b",
-    "C-C4c",
     "C-C5",
     "E-F1",
     "E-F10",
@@ -180,8 +197,18 @@
     "V-V8",
     "V-V9"
    ],
-   "unknown_ids": [],
-   "not_linked": [],
+   "unknown_ids": [
+    "C-C1",
+    "C-C4"
+   ],
+   "not_linked": [
+    "C-C1a",
+    "C-C1b",
+    "C-C1c",
+    "C-C4a",
+    "C-C4b",
+    "C-C4c"
+   ],
    "removed_outside_node_lists": []
   },
   "numbers": [
@@ -2790,8 +2817,104 @@
   "judge": {
    "model": "gemini-4-neon",
    "prompt": "src-judge-v1",
-   "verdicts": null,
-   "run": false
+   "verdicts": {
+    "E-F1": {
+     "id": "E-F1",
+     "verdict": "supported",
+     "reason": "All PRISMA agreement percentages, Cohen's kappa ranges, human comparator values, and Table 2 page 5 citations match the numbers list and spans."
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "verdict": "supported",
+     "reason": "All AMSTAR agreement percentages, Cohen's kappa ranges, human comparator values, and Table 2 page 5 citations match the numbers list and spans."
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "verdict": "supported",
+     "reason": "All PRECIS-2 agreement percentages, weighted kappa ranges, human comparator values, and Table 2 page 5 citations match the numbers list and spans."
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "verdict": "supported",
+     "reason": "The average agreement figures for Claude-3-Opus and the other models match Section 3.1.2 on page 6, and the PRECIS-2 comparison between GPT-3.5 and Claude-3-Opus matches Table 2 on page 5."
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "verdict": "supported",
+     "reason": "The PRISMA agreement increase from 75% to 88% and deferral increase from 4% to 74% between 5/9 and 9/9 consistency match Table 3 on page 7."
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "verdict": "supported",
+     "reason": "The AMSTAR agreement increase from 74% to 89% and deferral increase from 6% to 84% between 5/9 and 9/9 consistency match Table 3 on page 7."
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "verdict": "supported",
+     "reason": "The PRECIS-2 agreement increase from 64% to 79%, the Table 3 deferral range of 18% to 88%, and the noted 29% prose discrepancy in Section 3.1.3 all match the material."
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "verdict": "partly",
+     "reason": "All PRISMA agreement and deferral figures match Tables 2 and 3, but the bullet says \"not yet confirmed by a human\" whereas the EVD node lists review_status as \"pass\"."
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "verdict": "supported",
+     "reason": "The AMSTAR retained agreement and deferral figures for Claude-3-Opus and GPT-3.5 with Human Rater 1 and the noted 95% upper figure in Section 3.1.4 match Table 3 and the notes."
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "verdict": "supported",
+     "reason": "The PRECIS-2 agreement and deferral figures for Human Rater 1 with GPT-3.5 and GPT-4 and the finding that only Human Rater 2 with GPT-3.5 significantly exceeded the human alone match Tables 2 and 3 and Section 3.1.4."
+    },
+    "E-F11": {
+     "id": "E-F11",
+     "verdict": "supported",
+     "reason": "Both human raters' consensus agreement percentages across PRISMA, AMSTAR, and PRECIS-2 match Section 3.1.1 on pages 5 and 6."
+    },
+    "E-F12": {
+     "id": "E-F12",
+     "verdict": "supported",
+     "reason": "The human inter-rater agreement percentages and unweighted or weighted kappa values across PRISMA, AMSTAR, and PRECIS-2 match the numbers list and spans."
+    },
+    "E-F13": {
+     "id": "E-F13",
+     "verdict": "supported",
+     "reason": "The PRISMA repeat-run kappas for GPT-3.5 and Mixtral-8x22B against human inter-rater kappa and the comparison of Claude-2, GPT-4, and Claude-3-Opus match Table 2 and Section 3.2."
+    },
+    "E-F14": {
+     "id": "E-F14",
+     "verdict": "supported",
+     "reason": "The AMSTAR repeat-run kappas for Claude-2 and Mixtral-8x22B against human inter-rater kappa and the comparison of GPT-4, GPT-3.5, and Claude-3-Opus match Table 2 and Section 3.2."
+    },
+    "E-F15": {
+     "id": "E-F15",
+     "verdict": "supported",
+     "reason": "The PRECIS-2 repeat-run weighted kappa and consensus weighted kappa values for GPT-3.5 and the human comparators match Table 2 on page 5."
+    },
+    "E-F16": {
+     "id": "E-F16",
+     "verdict": "supported",
+     "reason": "The median API costs for GPT-4 and Mixtral-8x22B and the response times for GPT-4 and GPT-3.5 match Table 1 on page 3."
+    },
+    "E-F17": {
+     "id": "E-F17",
+     "verdict": "supported",
+     "reason": "The complete processing by Claude-2, GPT-4's inability to process 3 lengthy combined PRISMA and AMSTAR reports, and the up to 13% reprompting rate match Section 3.3 on page 8."
+    },
+    "E-F18": {
+     "id": "E-F18",
+     "verdict": "supported",
+     "reason": "The 99% median quote similarity, the median quote counts per report for each tool, and the note that some models quoted instructions match Section 3.3 on page 8."
+    },
+    "E-F19": {
+     "id": "E-F19",
+     "verdict": "supported",
+     "reason": "The statement that median consensus agreement and deferral shares by report or item were similar to pooled metrics matches the span and EVD node."
+    }
+   },
+   "run": true
   }
  },
  "page_parts": {
@@ -2997,59 +3120,23 @@
     "level": "Secondary evidence",
     "result": "Median agreement with consensus by report or item was similar to pooled agreement. The same held for the share of ratings deferred."
    },
-   "C-C1a": {
-    "type": "CLM",
-    "target": "sysrev/dgraph/claims/CLM - LLMs alone appraise reporting quality less accurately than human raters",
-    "label": "CLM C-C1a - LLMs alone appraise reporting quality less accurately than human raters.",
-    "prose": "LLMs alone appraise reporting quality less accurately than human raters."
-   },
-   "C-C1b": {
-    "type": "CLM",
-    "target": "sysrev/dgraph/claims/CLM - LLMs alone appraise review methodology less accurately than human raters",
-    "label": "CLM C-C1b - LLMs alone appraise review methodology less accurately than human raters.",
-    "prose": "LLMs alone appraise review methodology less accurately than human raters."
-   },
-   "C-C1c": {
-    "type": "CLM",
-    "target": "sysrev/dgraph/claims/CLM - LLMs alone are too inaccurate to appraise trial pragmatism",
-    "label": "CLM C-C1c - LLMs alone are too inaccurate to appraise trial pragmatism.",
-    "prose": "LLMs alone are too inaccurate to appraise trial pragmatism."
-   },
    "C-C2": {
     "type": "CLM",
     "target": "sysrev/dgraph/claims/CLM - Newer and larger LLMs do not always appraise evidence more accurately than older or smaller models",
     "label": "CLM C-C2 - Newer and larger LLMs do not always appraise evidence more accurately than older or smaller models.",
-    "prose": "Newer and larger LLMs do not always appraise evidence more accurately than older or smaller models."
+    "prose": "Newer or larger models did not always match expert consensus more closely than older or smaller models."
    },
    "C-C3": {
     "type": "CLM",
     "target": "sysrev/dgraph/claims/CLM - Combined LLM ratings match human accuracy only when most items are deferred to humans",
     "label": "CLM C-C3 - Combined LLM ratings match human accuracy only when most items are deferred to humans.",
-    "prose": "Combined LLM ratings match human accuracy only when most items are deferred to humans."
-   },
-   "C-C4a": {
-    "type": "CLM",
-    "target": "sysrev/dgraph/claims/CLM - A human-LLM pair can reduce second-rater workload for reporting appraisal",
-    "label": "CLM C-C4a - A human-LLM pair can reduce second-rater workload for reporting appraisal.",
-    "prose": "A human-LLM pair can reduce second-rater workload for reporting appraisal."
-   },
-   "C-C4b": {
-    "type": "CLM",
-    "target": "sysrev/dgraph/claims/CLM - A human-LLM pair can reduce second-rater workload for methodological appraisal",
-    "label": "CLM C-C4b - A human-LLM pair can reduce second-rater workload for methodological appraisal.",
-    "prose": "A human-LLM pair can reduce second-rater workload for methodological appraisal."
-   },
-   "C-C4c": {
-    "type": "CLM",
-    "target": "sysrev/dgraph/claims/CLM - A human-LLM pair does not reduce workload for trial pragmatism appraisal",
-    "label": "CLM C-C4c - A human-LLM pair does not reduce workload for trial pragmatism appraisal.",
-    "prose": "A human-LLM pair does not reduce workload for trial pragmatism appraisal."
+    "prose": "At the strictest agreement thresholds, the retained model ratings approached individual human performance. That comparison does not establish equivalence across all items, because most items went back to humans."
    },
    "C-C5": {
     "type": "CLM",
     "target": "sysrev/dgraph/claims/CLM - Page-image input gives LLMs only a modest advantage in evidence appraisal",
     "label": "CLM C-C5 - Page-image input gives LLMs only a modest advantage in evidence appraisal.",
-    "prose": "Page-image input gives LLMs only a modest advantage in evidence appraisal."
+    "prose": "The model that read page images had a modest average advantage over its text-only predecessor. The authors attributed more of the gap to model differences, but the comparison did not isolate input format."
    },
    "V-V1": {
     "type": "CVT",
@@ -3275,9 +3362,9 @@
   ]
  },
  "timing_seconds": {
-  "src_write_wait": 0.0,
-  "src_judge_wait": 0.0,
-  "src_local": 4.0,
-  "src_paper": 4.0
+  "src_write_wait": 43.8,
+  "src_judge_wait": 225.9,
+  "src_local": 4.5,
+  "src_paper": 274.2
  }
 }

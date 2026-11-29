@@ -10,7 +10,7 @@ updated: 2026-11-29
 nodeID: 01a225e8-632b-78f6-8367-35d9f3adece0
 draftID: C-C3
 title: "Combined LLM ratings match human accuracy only when most items are deferred to humans."
-summary: "Combined LLM ratings match human accuracy only when most items are deferred to humans."
+summary: "At the strictest agreement thresholds, the retained model ratings approached individual human performance. That comparison does not establish equivalence across all items, because most items went back to humans."
 source: "[[sysrev/dgraph/source/woelfleBenchmarkingHumanAICollaboration2024|Woelfle et al. 2024]]"
 citekey: woelfleBenchmarkingHumanAICollaboration2024
 run_id: 2026-11-27_batch02

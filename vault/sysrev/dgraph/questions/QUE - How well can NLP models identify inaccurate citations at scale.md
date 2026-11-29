@@ -6,6 +6,7 @@ aliases:
   - "QUE - How well can NLP models identify inaccurate citations at scale?"
   - "QUE - How well can NLP models identify citation errors in biomedical research reports?"
   - "QUE - How well can NLP models screen research reports for citation errors?"
+overarchingRQ: "[[sysrev/dgraph/questions/QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks|Overarching RQ - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?]]"
 created: 2026-11-29
 updated: 2026-11-29
 nodeID: 01a22514-b187-7612-a178-294f1f0b855d
@@ -27,6 +28,12 @@ checked_by: "scripts and decision models only; no human has read this page"
 ## Question
 
 How well can NLP models identify inaccurate citations at scale?
+
+### Overarching Question
+
+> [!info] The project-level research question that every question from a paper serves
+
+- [[sysrev/dgraph/questions/QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks|Overarching RQ - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?]]
 
 ### Key Papers Asking Question
 

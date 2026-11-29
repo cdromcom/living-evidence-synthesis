@@ -10,7 +10,7 @@ updated: 2026-11-29
 nodeID: 01a22608-3ec7-7f58-a48e-d9dde34c9252
 draftID: C-C3
 title: "Giving NLP models precisely selected citation context improves citation accuracy classification."
-summary: "Giving NLP models precisely selected citation context improves citation accuracy classification."
+summary: "MultiVerS classified citations better when it received human-selected citation context as well as human-selected evidence. The authors suggest that selecting precise passages could help."
 source: "[[sysrev/dgraph/source/sarolAssessingCitationIntegrity2024|Sarol et al. 2024]]"
 citekey: sarolAssessingCitationIntegrity2024
 run_id: 2026-11-27_batch02
