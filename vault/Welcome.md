@@ -24,6 +24,8 @@ human_check_note: "Written and checked by JP in April 2026; the pipeline, node-t
 >
 > Source: Jay Patel & Joel Chan. Page: [[sysrev/indexes/QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks|QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?]]
 
+> [!warning] The overarching research question MUST be provided by one or more human experts and then fine-tuned (refined) by them. The pipeline and the models never write or change it; they only use it to decide which questions, evidence and claims matter.
+
 Every question that a paper asks (a QUE node) is a sub-question of this one: each QUE page links up to it, and the page lists them all, grouped by paper.
 
 ---

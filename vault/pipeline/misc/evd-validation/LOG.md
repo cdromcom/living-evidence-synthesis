@@ -477,3 +477,6 @@ Bougie Q-Q1 (merged with Tyser Q-Q6) and Q-Q5 deleted at JP's request: their sni
 
 ## 2026-11-29 overarching RQ moved, orphans, QUE tiers
 Overarching RQ page moved to sysrev/indexes with a PICOST table instead of a snippet. link_orphans.py links secondary EVD through the questions all their parent EVD answer (22 linked) and lists the 12 left (tertiary, or parents share no question) in a review sheet; the sheet is built at the node_review stop. Spec - QUE tiers.md and T - Question hold the prototype QUE tier schema (13 primary, 6 secondary proposed, not applied).
+
+## 2026-11-29 human-in-the-loop orphan links, question map sheet
+link_orphans.py now proposes first (xlsx), applies only JP's decisions (--decisions) and writes orphan_links_applied.tsv for JP to undo links (--confirm). The 22 links the script made earlier through parent evidence are shown blue in the question map sheet for JP's check. que_map_to_gsheet.py builds the sheet 'Question tiers and links to evidence, claims and caveats'. Welcome.md and the Skill say the overarching RQ must come from human experts and be fine-tuned by them. Proposed Woelfle Q-Q9 (cost and speed) exists only in the sheet.
