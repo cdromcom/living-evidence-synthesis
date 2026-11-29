@@ -50,9 +50,9 @@ def run_code_checks(M, log=print):
         t0 = time.time(); meta = {}
         pj = M.dir / ck / 'picost.json'
         if pj.exists(): meta = json.loads(pj.read_text(encoding='utf-8')).get('paper', {})
-        key = SR.resolve_citekey(ck, meta.get('title', ''), meta.get('year', ''), meta.get('doi', ''), meta.get('authors', '')) or ck; pdf = S.ex(p['pdf']); items = []; err = None
+        import citekey_resolver as CR; res_ = CR.resolve(meta, ck); key = res_['citekey'] or ck; rm = res_['meta']; pdf = S.ex(p['pdf']); items = []; err = None   # the resolved DOI (an arXiv DOI for a new preprint), arXiv id and first author go to the provenance checks (JP, 2026-11-28)
         if RP:
-            try: items += RP.collect(pdf, key, doi=meta.get('doi') or None, title=meta.get('title'), vendors=('OpenAI', 'Anthropic', 'Google', 'Meta', 'Mistral'))
+            try: items += RP.collect(pdf, key, doi=rm.get('doi') or None, title=rm.get('title') or meta.get('title'), vendors=('OpenAI', 'Anthropic', 'Google', 'Meta', 'Mistral'), first_author=rm.get('first_author') or None, arxiv_id=rm.get('arxiv_id'))
             except Exception as e: err = f'{type(e).__name__}: {e}'; items.append({'id': 'provenance-error', 'label': 'Provenance checks', 'tool': 'run_provenance.py', 'status': 'unavailable', 'result': 'The provenance checks could not run.', 'detail': err[:300], 'url': '', 'checked_utc': now(), 'http_status': None})
         try:   # JP, 2026-11-28: Pangram runs with every Quality Signals run, at most once per paper (a stored result for the same PDF is reused)
             import ai_writing; items.append(ai_writing.item(pdf, load_store().get('papers', {}).get(key, {}).get('provenance', [])))
@@ -62,11 +62,11 @@ def run_code_checks(M, log=print):
         try:   # JP, 2026-11-28: every scripted row gets grounding quotes (sentence from the PDF, text read from the checked source); built from the items above, no model call
             import quotes as _q; items.append(_q.item(pdf, items))
         except Exception as e: items.append({'id': 'script-quotes', 'label': 'Grounding quotes for scripted rows', 'tool': 'quotes.py', 'status': 'unavailable', 'result': 'The grounding quotes could not be built.', 'detail': f'{type(e).__name__}: {e}'[:200], 'url': '', 'checked_utc': now(), 'http_status': None, 'response_sha256': None, 'data': {}})
-        store = load_store(); pp_ = store['papers'].setdefault(key, {'citekey': key}); pp_.update(title=meta.get('title', ''), doi=meta.get('doi', ''), checked_utc=now())
+        store = load_store(); pp_ = store['papers'].setdefault(key, {'citekey': key}); pp_.update(title=meta.get('title', ''), doi=(RP.LAST_RUN.get('doi') if RP else '') or rm.get('doi') or '', checked_utc=now())
         have = {i['id']: i for i in pp_.get('provenance', [])}
         for i in items: have[i['id']] = i
-        pp_['provenance'] = list(have.values()); save_store(store); report[ck] = {'citekey': key, 'items': len(items), 'elapsed_s': round(time.time() - t0), 'error': err}
-        log(f"{ck[:24]}: {len(items)} checks in {report[ck]['elapsed_s']} s")
+        pp_['provenance'] = list(have.values()); save_store(store); report[ck] = {'citekey': key, 'items': len(items), 'elapsed_s': round(time.time() - t0), 'error': err, 'requests': (RP.LAST_RUN.get('requests') if RP else None), 'cache_hits': (RP.LAST_RUN.get('cache_hits') if RP else None), 'found_by': (RP.LAST_RUN.get('how') if RP else None), 'doi': rm.get('doi')}   # network check numbers (JP, 2026-11-28)
+        log(f"{ck[:24]}: {len(items)} checks in {report[ck]['elapsed_s']} s; {report[ck]['requests']} network requests ({report[ck]['cache_hits']} from cache); paper found by {report[ck]['found_by']}; DOI {report[ck]['doi'] or 'none'}")
     st = M.m['stage_log'].setdefault('qs_code_checks', {}); st.update(status='done', papers=report, elapsed_s=sum(r['elapsed_s'] for r in report.values())); M.save(); return report
 
 
@@ -148,6 +148,8 @@ def run(M, code_checks=True, log=print):
     M.m['stage_log'].setdefault('qs_export', {}).update(status='done', papers=keys); M.save(); return keys
 
 
-if __name__ == '__main__':
+if __name__ == '__main__':   # python3 qs_export.py RUN [--export | --checks-only]
     import lives_run as LR, decision_models as dm; dm.load_env()
-    M = LR.Manifest(sys.argv[1]); run(M, code_checks='--export' not in sys.argv)
+    M = LR.Manifest(sys.argv[1])
+    if '--checks-only' in sys.argv: run_code_checks(M)   # refresh only the provenance and code checks (for example after a change to citekey_resolver.py or the provenance code); the exported signals, raters and any reader corrections stay as they are
+    else: run(M, code_checks='--export' not in sys.argv)
