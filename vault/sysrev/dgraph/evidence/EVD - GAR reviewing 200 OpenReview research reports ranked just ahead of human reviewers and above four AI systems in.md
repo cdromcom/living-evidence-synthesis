@@ -1,0 +1,123 @@
+---
+NodeFormality: draft
+human_reviewed: no
+status: "test, not validated"
+aliases:
+  - "EVD - GAR reviewing 200 OpenReview research reports ranked just ahead of human reviewers and above four AI systems in pairwise judgments by 5 human experts (Bradley-Terry score: 0.143 vs. 0.112 for humans)."
+evd_tier: primary
+evd_tier_reason: "Directly measures human expert preferences for GAR reviews versus human peer reviews and LLM baselines."
+answers_QUE:
+  - "[[sysrev/dgraph/questions/QUE - How well can LLMs review research reports|QUE Q-Q1 - How well can LLMs review research reports]]"
+  - "[[sysrev/dgraph/questions/QUE - How do LLM-generated peer reviews compare to human-generated peer reviews in quality|QUE Q-Q3 - How do LLM-generated peer reviews compare to human-generated peer reviews in quality]]"
+  - "[[sysrev/dgraph/questions/QUE - How consistent is LLM-generated peer-review feedback compared with feedback from human reviewers|QUE Q-Q5 - How consistent is LLM-generated peer-review feedback compared with feedback from human reviewers]]"
+supports_EVD:
+created: 2026-11-28
+updated: 2026-11-28
+nodeID: 01a22514-f94f-7927-b259-6b216c487b2f
+draftID: E-F3
+title: "GAR reviewing 200 OpenReview research reports ranked just ahead of human reviewers and above four AI systems in pairwise judgments by 5 human experts (Bradley-Terry score: 0.143 vs. 0.112 for humans)."
+summary: "Human judges gave GAR a narrow lead. For review preference, GAR scored 0.143 versus 0.112 for human reviews and 0.000 for AI-Scientist, the strongest automated baseline (Table 2, p. 11). The paper does not report whether the lead over human reviews was statistically significant."
+source: "[[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a|Bougie and Watanabe 2024]]"
+citekey: bougieGenerativeAdversarialReviews2024a
+run_id: 2026-11-27_batch02
+tags:
+  - "dg/evd"
+  - "paper/bougieGenerativeAdversarialReviews2024a"
+page: "11"
+check_detail_check: "pass (supported, supported, supported; by another model)"
+check_decision_model_score: 0.88
+check_writing_rules: "pass"
+check_review_status: "pass"
+drafted_by: "sol"
+checked_by: "scripts and decision models only; no human has read this page"
+---
+
+## Source
+
+[[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a|Bougie and Watanabe 2024]]
+
+## Description
+
+> "Similarly with LLM preferences, GAR achieves a top score of 0.143, higher than the human reviewers." (Bougie and Watanabe, 2024, p. 11, Results)
+
+> [!grounding]- 🪏 Grounding screenshot: quote, p. 11
+> **Caption:** The quote from Bougie and Watanabe, 2024, p. 11, Results, highlighted on the page.
+>
+> ![[bougieGenerativeAdversarialReviews2024a-evd-E-F3-quote.png]]
+
+
+> [!grounding]- 🪏 Grounding screenshot: Table 2, p. 11
+> **Caption:** Table 2 of Bougie and Watanabe 2024, the table that the numbers come from.
+>
+> ![[bougieGenerativeAdversarialReviews2024a-src-table2-p11.png]]
+
+## Methods Context
+
+> [!info] From the extraction card; the quotes behind these lines are in the extraction sheet, not yet on this page.
+
+### What?
+
+> **Study design:** Blinded randomized pairwise human preference evaluation. **Outcome measured:** Bradley-Terry preference score and ranking based on human expert pairwise selection. **Tools or models:** GAR (powered by GPT-4o-mini).
+
+### How?
+
+> **Comparison:** Human OpenReview reviewers, AI-Scientist, AI-Review, ReviewerGPT, and OpenReviewer. **Timeframe:** Not reported.
+
+### Who?
+
+> **Population:** 200 research papers from OpenReview submissions evaluated by 5 human expert evaluators.
+
+## Other Notes
+
+> [!info] TRIPOD-LLM item 17 (Performance), EVD-specific. For the other items see [[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a#TRIPOD-LLM reporting|the TRIPOD-LLM table of the source page]].
+
+| Measure | Value | Unit | PDF page |
+| --- | --- | --- | --- |
+| Sample size | 200 | papers | 10 |
+| Number of human evaluators | 5 | evaluators | 10 |
+| GAR human preference score | 0.143 | BT coefficient | 11 |
+| Human reviewer preference score | 0.112 | BT coefficient | 11 |
+| AI-Scientist human preference score | 0.000 | BT coefficient | 11 |
+| AI-Review human preference score | -0.245 | BT coefficient | 11 |
+| ReviewerGPT human preference score | -0.764 | BT coefficient | 11 |
+| OpenReviewer human preference score | -1.461 | BT coefficient | 11 |
+
+## Caveats
+
+> [!info] Caveats applying to this evidence
+
+- [[sysrev/dgraph/caveats/CVT - GAR struggles to recognize groundbreaking ideas because its novelty module evaluates individual papers rather than the|CVT V-V1 - GAR struggles to recognize groundbreaking ideas because its novelty module evaluates individual papers rather than the wider research field.]]
+- [[sysrev/dgraph/caveats/CVT - Training-data bias can skew GAR evaluations against some research fields or authors|CVT V-V2 - Training-data bias can skew GAR evaluations against some research fields or authors.]]
+- [[sysrev/dgraph/caveats/CVT - Historical human reviews can be superficial because reviewing is time-intensive and usually unpaid, limiting what GAR|CVT V-V5 - Historical human reviews can be superficial because reviewing is time-intensive and usually unpaid, limiting what GAR can learn from them.]]
+- [[sysrev/dgraph/caveats/CVT - LLM-generated reviews can supplement human feedback but still need human oversight and should not replace reviewers|CVT V-V6 - LLM-generated reviews can supplement human feedback but still need human oversight and should not replace reviewers.]]
+
+## Supports Claim(s)
+
+> [!info] Claims this evidence supports (drafted from the paper; verify before citing)
+
+- [[sysrev/dgraph/claims/CLM - LLM agents show promise for giving human-like feedback and predicting acceptance at major machine learning conferences|CLM C-C1 - LLM agents show promise for giving human-like feedback and predicting acceptance at major machine learning conferences.]]
+- [[sysrev/dgraph/claims/CLM - LLM-generated reviews can approach human review quality, with GPT-4o leading the tested models and sometimes scoring|CLM C-C2 - LLM-generated reviews can approach human review quality, with GPT-4o leading the tested models and sometimes scoring above human experts.]]
+- [[sysrev/dgraph/claims/CLM - Generative reviewers show promise for matching human feedback quality and accurately predicting acceptance decisions|CLM C-C4 - Generative reviewers show promise for matching human feedback quality and accurately predicting acceptance decisions.]]
+
+## Answers Question(s)
+
+- [[sysrev/dgraph/questions/QUE - How well can LLMs review research reports|QUE Q-Q1 - How well can LLMs review research reports]]
+- [[sysrev/dgraph/questions/QUE - How do LLM-generated peer reviews compare to human-generated peer reviews in quality|QUE Q-Q3 - How do LLM-generated peer reviews compare to human-generated peer reviews in quality]]
+- [[sysrev/dgraph/questions/QUE - How consistent is LLM-generated peer-review feedback compared with feedback from human reviewers|QUE Q-Q5 - How consistent is LLM-generated peer-review feedback compared with feedback from human reviewers]]
+
+
+> [!info]- AI use: Gemini 4 Neon, GPT-6.2 Sol, Sonnet 5.5 · 2026-11-28 · not yet human-checked
+>
+> | Step | Model and version | Effort | Accessed (UTC) | Prompt | Response |
+> |---|---|---|---|---|---|
+> | picost | Gemini 4 Neon (`gemini-4-neon`) | high | 2026-11-28 01:23 | `picost-v7.md` (not in a git repository) | `responses/6465968d0d6e.txt` |
+> | picost | Gemini 4 Neon (`gemini-4-neon`) | high | 2026-11-28 07:20 | `picost-v7.md` (not in a git repository) | `responses/153bc194ee7b.txt` |
+> | recheck | GPT-6.2 Sol (`gpt-6.2-sol`) | high | 2026-11-28 07:37 | `recheck-v2.md` (not in a git repository) | `responses/0aa7be47c55d.txt` |
+> | adjudicate | Claude Sonnet 5.5 (`claude-sonnet-5-5`) | high | 2026-11-28 07:40 | `adjudicate-v2.md` (not in a git repository) | `responses/3da311431d50.txt` |
+> | draft_r0 | GPT-6.2 Sol (`gpt-6.2-sol`) | medium | 2026-11-28 07:43 | `draft-nodes-v4.md` (not in a git repository) | `responses/6a98dafeff13.txt` |
+> | draft_r0 | GPT-6.2 Sol (`gpt-6.2-sol`) | medium | 2026-11-28 07:43 | `draft-nodes-v4.md` (not in a git repository) | `responses/25b24ce2a09f.txt` |
+> | draft_check | Gemini 4 Neon (`gemini-4-neon`) | medium | 2026-11-28 07:46 | `draft-nodes-v4.md` (not in a git repository) | `responses/917527a7eea5.txt` |
+> | draft_check_cut1 | Gemini 4 Neon (`gemini-4-neon`) | low | 2026-11-28 07:49 | `draft-nodes-v4.md` (not in a git repository) | `responses/c77c3721d187.txt` |
+>
+> **Role:** extracted and drafted this node from the PDF · **Sections:** all · **Checked by:** not yet human-checked
+> Run 2026-11-27_batch02 (`pipeline/runs/<run>/`: `calls.jsonl`, `responses/`) · [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]

@@ -211,10 +211,10 @@ def signals_table(paper, printed, qa_keys, tr_keys, start):
 
 
 def provenance_table(paper, keys, citekey, doc_has_shot=lambda rel: True):
-    """Collapsed callout: one row per S-key with the full quote, locator, rater models and confidence, verifier scores, screenshot, and the scripted checks that bear on the row."""
+    """Quiet collapsed table (a <details> element, not an info box): one row per S-key with the full quote, locator, rater models and confidence, verifier scores, screenshot, and the scripted checks that bear on the row."""
     sigs = paper['signals']; prov = {p['id']: p for p in paper.get('provenance', [])}
-    out = ['> [!info]- Evidence provenance (what each key in the two tables above points to)', '>',
-           '> | Key | Signal | Rating | Rated by (model, confidence) | Verified by (score 0 to 1) | Locator | Quote or scripted result | Screenshot |', '> | --- | --- | --- | --- | --- | --- | --- | --- |']
+    out = ['<details class="provenance-quiet">', '<summary>Evidence provenance (what each key in the tables above points to)</summary>', '',
+           '| Key | Signal | Rating | Rated by (model, confidence) | Verified by (score 0 to 1) | Locator | Quote or scripted result | Screenshot |', '| --- | --- | --- | --- | --- | --- | --- | --- |']
     for k, sid in keys:
         s = sigs[sid]; rs = s.get('ratings', []); rated = '; '.join(f"{r['rater']} ({r.get('confidence') or 'n/a'})" for r in rs) or 'script, no model'
         ver = ' · '.join(f"{c['verifier']} {c['score']:.2f}" for c in s.get('checks', []) if c.get('score') is not None) or 'n/a'
@@ -224,8 +224,8 @@ def provenance_table(paper, keys, citekey, doc_has_shot=lambda rel: True):
             t = [prov[i] for i in (s.get('tool_checks') or []) if i in prov]
             quote = cell(s.get('summary') or '') + ((' Checks: ' + '; '.join(f"{p['label']} ({p['status']}, {p['tool']}, {p['checked_utc'][:10]})" for p in t)) if t else '')
         shots = [r['screenshot'] for r in rs if r.get('screenshot')]; shot = ' '.join(f'[[{SHOTS}/{x}|image]]' if doc_has_shot(f'{SHOTS}/{x}') else f'{x} (file missing)' for x in shots) or 'none'
-        out.append(f"> | {k} | {s['label'].replace('TRIPOD-LLM ', '')} | {words(s['final']) if rs else 'script result'} | {cell(rated)} | {cell(ver)} | {cell(loc)} | {cell(quote)} | {shot} |")
-    return '\n'.join(out) + '\n'
+        out.append(f"| {k} | {s['label'].replace('TRIPOD-LLM ', '')} | {words(s['final']) if rs else 'script result'} | {cell(rated)} | {cell(ver)} | {cell(loc)} | {cell(quote)} | {shot} |")
+    return '\n'.join(out + ['', '</details>']) + '\n'
 
 
 # ------------------------------------------------------------------ Properties (field order of the older Woelfle source page)
@@ -266,14 +266,41 @@ def properties_rows(citekey, pic_paper, paper, models, date):
         'apaVolume': (NA, 'needs the Crossref record'), 'apaArticleNumber': (NA, 'needs the Crossref record'), 'apaLandingUrl': (f"https://doi.org/{p['doi']}" if p.get('doi') else NA, 'built from the DOI'),
         'apaAuthors': ('; '.join(auths) or NA, 'extraction (picost)'), 'peerReviewStatus': ('peer-reviewed' if typ and typ.group(1) == 'journal-article' else NA, 'provenance store'), 'peerReviewNote': (peer or NA, 'provenance store'),
         'curatedWithModel': (models, 'call log of the run'), 'curatedWithModelDate': (date, 'call log of the run'), 'citekey': (citekey, 'vault'),
-        'nodeTypeId': ('assigned when the page is written to the vault', ''), 'nodeInstanceId': ('assigned when the page is written to the vault', '')}
+        'nodeTypeId': (NODE_TYPE_ID_SOURCE, 'Discourse Graph node type of Source pages'), 'nodeInstanceId': ('assigned when the page is first written', 'new time-ordered id (UUID 7) on first write, kept on every rewrite')}
     return [(k, *rows[k]) for k in PROPERTY_ORDER]
 
 
 def properties_table(rows):
-    out = ['> [!info]- Properties', '>', '> | Property | Value | Source |', '> | --- | --- | --- |']
-    out += [f'> | `{k}` | {cell(v)} | {cell(src)} |' for k, v, src in rows]
-    return '\n'.join(out) + '\n'
+    """Quiet collapsed table of where each Properties value came from (the values themselves are in the page's front matter)."""
+    out = ['<details class="provenance-quiet">', '<summary>Property sources (where each value in the Properties above came from)</summary>', '', '| Property | Source |', '| --- | --- |']
+    out += [f'| `{k}` | {cell(src) or "n/a"} |' for k, v, src in rows]
+    return '\n'.join(out + ['', '</details>']) + '\n'
+
+
+NODE_TYPE_ID_SOURCE = 'node_WloBZlAOaEodMKQ82S_Dn'   # the Discourse Graph node type of every Source page (the same value on all 27 older source pages)
+LIST_KEYS = {'tags', 'authors', 'apaAuthors', 'aliases', 'cssclasses'}
+
+
+def _yv(k, v):
+    import json as _j
+    if k == 'apaAuthors':   # the web app reads apaAuthors as a list of {given, family} (lib/apa.ts), as the older source pages wrote it
+        names = v if isinstance(v, list) else [x.strip() for x in str(v).split(';') if x.strip()]
+        return '\n' + '\n'.join(f'  - given: {_j.dumps(" ".join(n.split()[:-1]), ensure_ascii=False)}\n    family: {_j.dumps(n.split()[-1] if n.split() else n, ensure_ascii=False)}' for n in names) if names else ' []'
+    if k in LIST_KEYS:
+        items = v if isinstance(v, list) else [x.strip() for x in str(v).replace(', ', '; ').split(';') if x.strip()] if k != 'tags' else [x.strip() for x in str(v).split(',') if x.strip()]
+        return '\n' + '\n'.join(f'  - {_j.dumps(x, ensure_ascii=False)}' for x in items) if items else ' []'
+    if v in ('yes', 'no') and k in ('doajListed',): return ' ' + ('true' if v == 'yes' else 'false')
+    if isinstance(v, str) and re.fullmatch(r'\d+', v) and k in ('citationCount', 'pubpeerCommentCount', 'apaYear'): return f' {v}'
+    if isinstance(v, str) and re.fullmatch(r'0\.\d+', v) and k == 'selfCitationRate': return f' {v}'
+    return ' ' + _j.dumps(v, ensure_ascii=False)
+
+
+def properties_yaml(rows, head, tail):
+    """The page's front matter, in the field order of the older source pages. rows: [(key, value, source)]; head and tail are (key, value) pairs written before and after (aliases first, run details last).
+    Values that a list takes (tags, authors, apaAuthors, aliases) become YAML lists, so Obsidian shows them in its Properties panel."""
+    d = {k: v for k, v, _ in rows}; order = [k for k, _ in head] + [k for k, _, _ in rows if k not in dict(head) and k not in dict(tail)] + [k for k, _ in tail]
+    vals = {**d, **dict(head), **dict(tail)}
+    return '\n'.join(['---'] + [f'{k}:{_yv(k, vals[k])}' for k in order] + ['---'])
 
 
 # ------------------------------------------------------------------ AI use (GAMER key elements)
@@ -289,10 +316,10 @@ STEP = {
     'qs': ('rated quality signals and TRIPOD items', 'quote found in PDF by script; verifier models score it'),
     'qs_adjudicate': ('settled rating disagreements', 'person reviews'),
     'quote_check': ('read quote screenshots', 'compared with quote text by script'),
-    'src_write': ('wrote this page', 'script checks numbers, quotes, links, tables; Neon judges Findings'),
-    'src_judge': ('judged Findings bullets', 'verdicts are audit flags for a person'),
+    'src_write': ('wrote this page', 'script checks numbers, quotes, links, tables; Neon judges Evidence bullets'),
+    'src_judge': ('judged Evidence bullets', 'verdicts are audit flags for a person'),
 }
-PAGE_TASK = {'src_write': 'wrote the prose', 'src_judge': 'judged the Findings bullets', 'qs': 'rated the two tables', 'qs_adjudicate': 'rated the two tables'}
+PAGE_TASK = {'src_write': 'wrote the prose', 'src_judge': 'judged the Evidence bullets', 'qs': 'rated the two tables', 'qs_adjudicate': 'rated the two tables'}
 
 
 def ai_use_table(calls, human, extra_note=''):
@@ -303,15 +330,15 @@ def ai_use_table(calls, human, extra_note=''):
     rows = []
     for mid, cs in by.items():
         steps = list(dict.fromkeys(c['step'] for c in cs)); dates = sorted({c['ts_utc'][:10] for c in cs}); eff = ', '.join(sorted({str(c.get('effort')) for c in cs if c.get('effort')})) or 'n/a'
-        prompts = ', '.join(sorted({Path(c['prompt_file']).stem for c in cs if c.get('prompt_file')})) or 'n/a'
+        prompts = '<br>'.join(sorted({Path(c['prompt_file']).stem for c in cs if c.get('prompt_file')})) or 'n/a'   # one prompt id per line (JP, 2026-11-28)
         here = '; '.join(dict.fromkeys(PAGE_TASK[s] for s in steps if s in PAGE_TASK)) or 'made the nodes this page links to'
         pipe = ', '.join(dict.fromkeys(STEP[s][0] for s in steps if s in STEP)) or 'n/a'; ver = '; '.join(dict.fromkeys(STEP[s][1] for s in steps if s in STEP)) or 'n/a'
         rows.append((cs[0]['model'], here, pipe, f"`{mid}`, {dates[0] if len(dates) == 1 else dates[0] + ' to ' + dates[-1]}", prompts, eff, human, ver))
     rows.append(('Scripts (no model)', 'built the tables from data; cut the crops from the PDF', 'checks',
                  '`write_src.py`, `src_sections.py`, `src_crops.py`', 'n/a', 'n/a', human, 'tests in selftest.py; checks listed in the audit'))
     models = ', '.join(dict.fromkeys(r[0] for r in rows[:-1])); when = sorted({c['ts_utc'][:10] for c in calls})
-    out = [f"> [!info]- AI use: {models} · {when[0] if when else ''} · {human}", '>',
-           '> | Model | Task on this page | Task in the pipeline | Version and date (UTC) | Prompt ids | Effort | Human oversight | Verification |', '> | --- | --- | --- | --- | --- | --- | --- | --- |']
-    out += [f'> | {" | ".join(cell(x) for x in r)} |' for r in rows]
-    out += ['>', f"> Key elements of the GAMER checklist (tool and version, purpose, prompts, who reviewed, how verified). The nine GAMER items for the project are answered in [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]; the unedited responses are in `pipeline/runs/<run>/responses/`.{extra_note}"]
+    out = ['<details class="provenance-quiet">', f"<summary>AI use: {models} · {when[0] if when else ''} · {human}</summary>", '',
+           '| Model | Task on this page | Task in the pipeline | Version and date (UTC) | Prompt ids | Effort | Human oversight | Verification |', '| --- | --- | --- | --- | --- | --- | --- | --- |']
+    out += [f'| {" | ".join(cell(x).replace("&lt;br&gt;", "<br>") for x in r)} |' for r in rows]
+    out += ['', f"Key elements of the GAMER checklist (tool and version, purpose, prompts, who reviewed, how verified). The nine GAMER items for the project are answered in [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]; the unedited responses are in `pipeline/runs/<run>/responses/`.{extra_note}", '', '</details>']
     return '\n'.join(out) + '\n', models, (when[0] if when else '')

@@ -403,3 +403,27 @@ Dataset host checks added in `provenance/data_checker.py`: Figshare, Dataverse, 
 - Smoke tests: ResearchBox (box 1000 and 2500 answer 200; box 1 is a real 404), AspPredicted home page, OSF, Zenodo, Dryad, GitLab and Codeberg repositories answer in the link checker; OSF, Zenodo and Dryad host checks return live records.
 - Pull request 51 on the repo (not merged): pipeline code, docs and config only.
 - Dates: entries above made on 2026-11-28 (an earlier set of my entries said 2026-11-29 and was corrected).
+
+## 2026-11-28 SRC page layout (Woelfle first)
+New `scripts/src_layout.py` (restyle_headings, nest_bullets, interleave, readable_title, uuid7) and changes in `write_src.py` (front matter holds all Properties; grounding blocks interleaved) and `src_sections.py` (quiet tables). Woelfle page regenerated offline from its saved answer (no model call, $0); the page before the change is in `pipeline/misc/src-before-layout-2026-11-28/`. Stored Sample Size Justification value for the four pilots set to not-justified (matches the sheet). Tests: 55 write_src checks, selftest 118 of 118. Open: crossNode rows (definition), app features (full-screen, copy and download, spade button, collapsed tags).
+
+## 2026-11-28 node pages and app tools
+New `scripts/write_nodes.py`: 41 node pages written for Woelfle (4 replaced empty files that Obsidian had made when links were clicked; 33 crops copied to `sysrev/dgraph/source/src-attachments`). SRC node bullets are link-only; the text is kept in the audit node_notes. `apaAuthors` written as given/family pairs (the app crashed on plain strings). Obsidian snippet `src-properties-collapsed.css` (enabled in appearance.json). App pull request 52 (foldable callouts, grounding callouts, table and figure tools, tooltips), tested on a local dev server: overlay opens from the toolbar and by clicking the table, closes on click and Escape, md/png/jpg downloads work, grounding screenshot shows in the page and in full screen. Not yet done: the other three pilot SRC pages and their nodes; the pilot nodes duplicate the older April nodes of the same papers (the 184 older nodes are still live).
+
+## 2026-11-28 node pages rebuilt from the vault templates
+JP asked whether the templates were used: they were not (the first version of write_nodes.py was modelled on one old EVD page). Rebuilt from `pipeline/templates/T - *.md` and `Skill-templates.md`; every quote has a collapsed grounding screenshot (41 highlighted crops for Woelfle); QUE pages follow JP's renamed sections; checks moved to properties; AI-use footer from call_logger. SRC page: Quality signals above the other two tables, which are closed until clicked. Obsidian snippet `src-properties-collapsed.css` now applies to every note. Not done: quotes behind the Methods Context lines of an EVD, inherited appraisal and 5C tags, CVT type and severity, support or refute stance.
+
+## 2026-11-28 QUE pages: Related Claim and Related Evidence dropped
+Supported By (claims with their evidence nested) and Refuted By carry the relations. Updated `write_nodes.py`, the QUE template body in `skills/Skill-templates.md` and `templates/T - Question.md`.
+
+## 2026-11-28 why the quote screenshots had extra content
+Cause: the first node-page crops used the defaults of `pdf_pages.crop_quote` (full page width, 14 pt above and below the quote), made for review sheets. In a two-column paper that put the neighbouring column and cut-off lines of other paragraphs in every crop (for example CVT V-V1: lines of 3.1.2 and Supplementary Figs on the left, half lines above and below). The Skill's grounding rules (v2) allowed "a few lines of its own paragraph around it", and I called the function without reading them, the same way I wrote the first node pages without the templates. Fix: `crop_quote` has a new `pad_x` argument (default unchanged); node pages use `pad=0.5, tight_x=True, pad_x=3`, so a crop is the quote's own lines in its own column; the Skill rule now says so. Table crops (`src_crops`) are the caption, every row and the footnotes of the table, not the page. Review-sheet crops still use the old defaults.
+
+## 2026-11-28 QUE quote heading
+QUE pages use "Snippet: Quote(s) & Screenshots" (as the CLM pages), not "Quote". Updated `write_nodes.py`, `Skill-templates.md` and `templates/T - Question.md`.
+
+## 2026-11-28 page numbers on node-page quotes
+Only EVD drafts carry a page, so the QUE, CLM and CVT pages showed no page after the citation and in the grounding caption. `write_nodes.py` now takes the printed page and the section from the extraction (questions, claim and caveat spans, finding spans) and writes the vault citation form "(Woelfle et al., 2024, p. 6, Results)" after each quote, the page in the grounding title and caption, and a `page` property.
+
+## 2026-11-28 Sarol, Bougie and Tyser rebuilt in the new layout
+SRC pages regenerated offline from the saved answers (Sarol and Bougie run 2026-11-27_batch02, Tyser run 2026-11-27_batch04; old pages in `misc/src-before-layout-2026-11-28/`), node pages written (Sarol 28, Bougie 37, Tyser 38; with Woelfle 41 that is 144 nodes, 142 pages because two QUE questions are shared by Bougie and Tyser and merged into one page each). Printed page and section are on every quote.

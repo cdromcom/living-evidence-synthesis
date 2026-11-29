@@ -1,0 +1,112 @@
+---
+NodeFormality: draft
+human_reviewed: no
+status: "test, not validated"
+aliases:
+  - "EVD - GPT-4 reviewing conference research reports with all venue documents gave slightly lower recommendations but higher confidence scores than humans (mean recommendation: 5.58 vs. 5.92; confidence: 3.85 vs. 3.67)."
+evd_tier: primary
+evd_tier_reason: "Evaluates whether augmenting GPT-4 with all venue documents mitigates skewed score distributions and overconfident ratings."
+answers_QUE:
+  - "[[sysrev/dgraph/questions/QUE - How closely do LLM review scores match human review scores|QUE Q-Q5 - How closely do LLM review scores match human review scores]]"
+supports_EVD:
+created: 2026-11-28
+updated: 2026-11-28
+nodeID: 01a22515-ca77-76c0-9c6b-2f5d280d8150
+draftID: E-F7
+title: "GPT-4 reviewing conference research reports with all venue documents gave slightly lower recommendations but higher confidence scores than humans (mean recommendation: 5.58 vs. 5.92; confidence: 3.85 vs. 3.67)."
+summary: "Model recommendations were lower, but confidence higher. With all venue documents, the model's mean recommendation was 5.58 versus 5.92 for humans (Figure 31, p. unnumbered). Its mean confidence was 3.85 versus 3.67 for humans (Figure 31, p. unnumbered)."
+source: "[[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]"
+citekey: tyserAIDrivenReviewSystems2024
+run_id: 2026-11-27_batch04
+tags:
+  - "dg/evd"
+  - "paper/tyserAIDrivenReviewSystems2024"
+page: "36"
+check_detail_check: "pass (supported, supported, supported; by another model)"
+check_decision_model_score: 0.84
+check_writing_rules: "pass"
+check_review_status: "pass"
+drafted_by: "sol"
+checked_by: "scripts and decision models only; no human has read this page"
+---
+
+## Source
+
+[[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]
+
+## Description
+
+> "Figure 31: Comparison of score distributions of human reviews and GPT-4 with all documents (P5) for overall recommendation and confidence." (Tyser et al., 2024, p. 36, Appendix L)
+
+> [!grounding]- 🪏 Grounding screenshot: quote, p. 36
+> **Caption:** The quote from Tyser et al., 2024, p. 36, Appendix L, highlighted on the page.
+>
+> ![[tyserAIDrivenReviewSystems2024-evd-E-F7-quote.png]]
+
+
+> [!grounding]- 🪏 Grounding screenshot: Figure 31, p. 36
+> **Caption:** Figure 31 of Tyser et al. 2024, the table that the numbers come from.
+>
+> ![[tyserAIDrivenReviewSystems2024-src-figure31-p36.png]]
+
+## Methods Context
+
+> [!info] From the extraction card; the quotes behind these lines are in the extraction sheet, not yet on this page.
+
+### What?
+
+> **Study design:** Observational score distribution comparison. **Outcome measured:** Score distributions and means for overall recommendation and confidence. **Tools or models:** GPT-4 with all venue context documents (P5).
+
+### How?
+
+> **Comparison:** Human reviewers. **Timeframe:** Not reported.
+
+### Who?
+
+> **Population:** Academic conference papers (sample size not reported).
+
+## Other Notes
+
+> [!info] TRIPOD-LLM item 17 (Performance), EVD-specific. For the other items see [[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024#TRIPOD-LLM reporting|the TRIPOD-LLM table of the source page]].
+
+| Measure | Value | Unit | PDF page |
+| --- | --- | --- | --- |
+| GPT-4 P5 mean overall recommendation | 5.58 | score | 36 |
+| Human mean overall recommendation | 5.92 | score | 36 |
+| GPT-4 P5 mean confidence | 3.85 | score | 36 |
+| Human mean confidence | 3.67 | score | 29 |
+
+## Caveats
+
+> [!info] Caveats applying to this evidence
+
+- [[sysrev/dgraph/caveats/CVT - The venue documents used to bring LLM review scores closer to human scores need yearly updates|CVT V-V1 - The venue documents used to bring LLM review scores closer to human scores need yearly updates.]]
+- [[sysrev/dgraph/caveats/CVT - GPT-4 often gave high confidence scores despite uneven error detection across papers and a tendency to miss ethical|CVT V-V4 - GPT-4 often gave high confidence scores despite uneven error detection across papers and a tendency to miss ethical concerns and technical errors.]]
+- [[sysrev/dgraph/caveats/CVT - Even with all venue documents, GPT-4 gave higher confidence ratings more often than human reviewers did|CVT V-V5 - Even with all venue documents, GPT-4 gave higher confidence ratings more often than human reviewers did.]]
+
+## Supports Claim(s)
+
+> [!info] Claims this evidence supports (drafted from the paper; verify before citing)
+
+- [[sysrev/dgraph/claims/CLM - When the LLM had information about past editorial decisions, its review scores broadly resembled those of human|CLM C-C2 - When the LLM had information about past editorial decisions, its review scores broadly resembled those of human reviewers.]]
+
+## Answers Question(s)
+
+- [[sysrev/dgraph/questions/QUE - How closely do LLM review scores match human review scores|QUE Q-Q5 - How closely do LLM review scores match human review scores]]
+
+
+> [!info]- AI use: Gemini 4 Neon, GPT-6.2 Sol, Sonnet 5.5 · 2026-11-28 · not yet human-checked
+>
+> | Step | Model and version | Effort | Accessed (UTC) | Prompt | Response |
+> |---|---|---|---|---|---|
+> | picost | Gemini 4 Neon (`gemini-4-neon`) | high | 2026-11-28 02:44 | `picost-v7.md` (not in a git repository) | `responses/556fbb073a89.txt` |
+> | recheck | GPT-6.2 Sol (`gpt-6.2-sol`) | high | 2026-11-28 02:55 | `recheck-v2.md` (not in a git repository) | `responses/90be713e0665.txt` |
+> | adjudicate | Claude Sonnet 5.5 (`claude-sonnet-5-5`) | high | 2026-11-28 02:57 | `adjudicate-v2.md` (not in a git repository) | `responses/78b8ae1d93bf.txt` |
+> | draft_r0 | GPT-6.2 Sol (`gpt-6.2-sol`) | medium | 2026-11-28 02:59 | `draft-nodes-v4.md` (not in a git repository) | `responses/6ffbd0af1dce.txt` |
+> | draft_r0 | GPT-6.2 Sol (`gpt-6.2-sol`) | medium | 2026-11-28 02:59 | `draft-nodes-v4.md` (not in a git repository) | `responses/e349e3011a78.txt` |
+> | draft_check | Gemini 4 Neon (`gemini-4-neon`) | medium | 2026-11-28 03:03 | `draft-nodes-v4.md` (not in a git repository) | `responses/372c619b3558.txt` |
+> | draft_rework | Gemini 4 Neon (`gemini-4-neon`) | medium | 2026-11-28 03:09 | `evd-fix-v1.md` (not in a git repository) | `responses/7d4f7bd1036f.txt` |
+> | draft_rework | Gemini 4 Neon (`gemini-4-neon`) | medium | 2026-11-28 03:09 | `evd-fix-v1.md` (not in a git repository) | `responses/146a8d9d69aa.txt` |
+>
+> **Role:** extracted and drafted this node from the PDF · **Sections:** all · **Checked by:** not yet human-checked
+> Run 2026-11-27_batch04 (`pipeline/runs/<run>/`: `calls.jsonl`, `responses/`) · [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]

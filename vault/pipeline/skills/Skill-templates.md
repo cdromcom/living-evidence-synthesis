@@ -370,6 +370,8 @@ Derived from the benchmark of the 77 EVD pages (`benchmarking-validation/` in th
 - A whole journal page, several unrelated paragraphs, a cut-off first or last line, or changed words is Partially Correct at best. A screenshot of a different passage is Incorrect.
 - The citation uses the **printed journal page number**, not the PDF page position (see Step 3c). The screenshot filename may keep the PDF index; the citation may not.
 
+**Tight quote crop (JP, 2026-11-28; enforced in code by `write_nodes.crop`).** The crop is the quote's own lines and nothing else: the width of the quote's own column (never the whole page width, so no text of the neighbouring column), top and bottom at the first and last line of the quote (no cut-off lines above or below, no running header, footer, page number or paragraph number), highlighted in the pastel color of the node type. Call `pdf_pages.crop_quote(doc, quote, out, kind=TYPE, pad=0.5, tight_x=True, pad_x=3)`; its defaults (whole page width, 14 pt above and below) are for review sheets and must not be used for node pages. The older wording "at most the few lines of its own paragraph around it" is replaced by this rule.
+
 **Table/figure screenshot (Grounding: Table/Fig).**
 - Whenever the EVD's numbers come from a table or figure, embed a screenshot of it. A page with no table or figure screenshot scores Missing.
 - Crop to the table or figure and its caption only. Include every row, column and panel; do not crop rows, columns or the caption away (trimmed is Partially Correct). No body-text paragraphs, no neighbouring tables or figures, no whole journal page around it (extra content is Partially Correct).
@@ -465,9 +467,9 @@ updated: <YYYY-MM-DD>
 nodeID: <UUIDv7 — generate with `python3 -c "import uuid; print(uuid.uuid7())"`>
 ---
 
-### Original wording
+### Snippet: Quote(s) & Screenshots
 
-> [!quote] Original wording (kept for readers; the title above is the restyled question)
+> [!info] Quotes (the page title is the restyled question; no Summary section, the title and aliases carry it)
 >
 > "<the question exactly as the paper or the first LLM draft worded it; if this QUE was split from a compound question, quote the full compound wording>" (<Author>, <year>, p. <N journal page>)
 
@@ -485,16 +487,17 @@ nodeID: <UUIDv7 — generate with `python3 -c "import uuid; print(uuid.uuid7())"
 >
 > ![[<citekey>-que-p<N>-1.png]]
 
-### Supporting Claims (with their evidence)
+## Supported By
 
-> [!info] CLMs whose topic matches this question, with their supporting EVDs nested underneath. Auto-derived via keyword overlap; verify each link is truly supportive before citing.
-
-- [[CLM - ...]]
-    - [[EVD - ...]]
-    - [[EVD - ...]]
+> [!info] CLMs that answer this question, with their supporting EVDs nested underneath (drafted from the paper; verify each link before citing). An EVD under no listed CLM follows as a plain bullet.
 
 - [[CLM - ...]]
     - [[EVD - ...]]
+    - [[EVD - ...]]
+
+## Refuted By
+
+> [!info] CLMs or EVDs that refute the answer; leave "None recorded" until the extraction records support or refute for each EVD.
 ```
 
 **QUE quote/screenshot content rule (NON-NEGOTIABLE).** Each quote in a QUE's `### Snippet: Quote(s) & Screenshots` block, and each accompanying screenshot, must be **the paper's research question, goal, aim, objective, or purpose statement** — nothing else. Concrete tests:
@@ -696,3 +699,14 @@ Every generated document carries provenance back to the prompt that asked for it
 
 This keeps a chain: vault state ← script run ← prompt ← user request. Future-you can retrace any decision.
 
+
+## SRC page layout changes (JP, 2026-11-28; `scripts/src_layout.py`, `write_src.assemble_page`, `scripts/write_nodes.py`; no model call)
+- All Properties are in the YAML front matter, in the field order of the older source pages: `aliases` (the citekey, which is the file name), `cssclasses: src-page` (the Obsidian snippet `src-properties-collapsed.css` starts the Properties panel collapsed and shortens the tags row), `displayTitle` (readable title for the app), `nodeTypeId` (`node_WloBZlAOaEodMKQ82S_Dn`, the Source type) and `nodeInstanceId` (UUID 7, made on first write, kept on rewrites). `apaAuthors` is a list of given and family pairs because the web app reads it that way. `crossNodeChecked` and `crossNodeCorroborated` stay "not available" until their meaning is defined. A quiet table "Property sources" at the end says where each value came from. No H1 title and a quiet collapsed test-page note without the "No person has read this page" line.
+- Subheadings: Findings is now Evidence, Claim supported is now Claims, Caveats use a stop sign, Not reported a blank page.
+- Every node bullet (Question, Evidence, Claims, Caveats) is the link and nothing else. An Evidence link reads "EVD E-F1 · headline". The text that stood after the link is saved in the audit (`page_parts.node_notes`) and becomes the node page's Summary and the link tooltip in the app.
+- Each cited table or figure has a collapsed `[!grounding]` callout (spade) with caption, cited-by ids, source citation and the crop, placed after the copied Methods table or after the first node that cites it. No Grounding section at the end.
+- Evidence provenance, Property sources and AI use are quiet collapsed tables (`<details class="provenance-quiet">`) at the end; Prompt ids one per line.
+- Node pages follow `pipeline/templates/T - Evidence.md`, `T - Claim.md`, `T - Caveat.md`, `T - Question.md` and the template bodies above (front matter keys, sections, collapsed AI-use footer from `call_logger.render_footer`). Each quote has a grounding callout (collapsed, spade) with a highlighted crop made by `pdf_pages.crop_quote` (pastel color by node type). The checks are properties (`check_*`), not a section. QUE pages have no Summary; the quote section is called "Snippet: Quote(s) & Screenshots" like the CLM pages; they list Related Claim and Related Evidence, then Supported By (claims with their evidence nested) and Refuted By (empty until the extraction records whether an evidence item supports or refutes a claim). SRC page order: Quality signals first; the Quality appraisal and TRIPOD-LLM tables sit in closed `details` elements under their headings.
+- `write_nodes.py RUN PAPER CITEKEY` writes the QUE, CLM, EVD and CVT pages the SRC page links to (the files did not exist, so clicking a link made Obsidian create an empty file): front matter with `aliases` = the full official node name, `title`, `summary`, `nodeID`, then Source, Summary, Description with quote and screenshot, PICOST context, numbers, checks, and the dgraph links in both directions. File names come from `node_names.node_stem()`. A page this script wrote keeps its nodeID; an empty file is replaced; a page it did not write is never overwritten.
+- Web app (pull request 52): foldable callouts, spade grounding callout, quiet tables, full screen (click or Escape), copy and download as md, png and jpg, Grounding button, node-link tooltips.
+- A question asked by two papers with the same wording has the same file name, so it is one QUE page (found when Bougie and Tyser were rebuilt: two shared questions). `write_nodes.py` keeps the first paper's page and adds the next paper to it (tag, Key Papers, "Also asked in <paper>" with its quote, grounding screenshot and Supported By). Run the papers of a batch in a fixed order; running the first paper again rewrites the page without the later paper, so run the later papers again after it.

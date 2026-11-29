@@ -1,0 +1,209 @@
+#!/usr/bin/env python3
+"""Vault pages for the drafted nodes (QUE, CLM, EVD, CVT) of one paper (JP, 2026-11-28). The SRC page links to these pages; before this script they did not exist, so clicking a link made Obsidian create an empty file.
+No model call and no network. Inputs: the run folder of the paper (drafts.json, picost.json, crops/, quote_crops/) and the SRC audit written by write_src.py (the text that stood after each node link on the SRC page).
+Each page has: properties in the front matter (aliases = the full official node name, title, summary, nodeID, source, run details), Source, Summary, Description with the quote and its screenshot, the PICOST
+context and numbers for an EVD, the checks that were run, and the dgraph links (caveats, claims, evidence, questions) in both directions. File names come from node_names.node_stem(), so they agree with the SRC links.
+An existing non-empty page that this script did not write is never overwritten. An empty file (Obsidian makes one when a link to a missing page is clicked) is replaced; a page written by this script keeps its nodeID.
+  python3 write_nodes.py RUN_ID PAPER_FOLDER CITEKEY [--dry]"""
+import argparse, json, re, shutil, sys
+from datetime import datetime
+from pathlib import Path
+import config as C, node_names as N, src_layout as SL, call_logger as cl, write_src as WS
+
+VAULT = C.VAULT
+DG = VAULT / 'sysrev' / 'dgraph'
+SRC = DG / 'source'
+ATT = SRC / 'src-attachments'
+FOLDER = N.FOLDER
+KIND = {'EVD': 'evidence', 'QUE': 'question', 'CLM': 'claim', 'CVT': 'caveat'}
+SLOTS = [('P', 'Population'), ('I', 'Intervention'), ('C', 'Comparison'), ('O', 'Outcome'), ('S', 'Study design'), ('T', 'Timeframe')]
+MARK = 'status: "test, not validated"'
+
+
+def q(s): return json.dumps(str(s), ensure_ascii=False)
+
+
+def link(n, notes):
+    t = n['type']; nt = notes.get(n['id']) or {}
+    if t == 'EVD' and nt.get('headline'): return f"[[sysrev/dgraph/{FOLDER[t]}/{N.node_stem(n)}|{t} {n['id']} · {nt['headline']}]]"
+    return N.node_link(n)
+
+
+def summary_of(n, notes):
+    nt = notes.get(n['id']) or {}
+    if n['type'] == 'EVD': s = ' '.join(x for x in (nt.get('headline') and nt['headline'] + '.', nt.get('result')) if x)
+    elif n['type'] == 'CVT': s = ' '.join(x for x in (nt.get('headline') and nt['headline'] + '.', nt.get('prose')) if x)
+    else: s = nt.get('prose') or ''
+    s = re.sub(r'\s+', ' ', s).strip()
+    return s if len(s) <= 400 else s[:400].rsplit(' ', 1)[0] + ' ...'
+
+
+def merge_second_paper(old, new, ck2, short2):
+    """The same question asked by two papers is one QUE page (identical file name): keep the first page and add the second paper to it (tag, Key Papers, its quote with grounding screenshot, its Supported By entries)."""
+    if f'paper/{ck2}' in old: return old
+    old = old.replace('  - "paper/', f'  - "paper/{ck2}"\n  - "paper/', 1)
+    src2 = f'[[sysrev/dgraph/source/{ck2}|{short2}]]'
+    old = re.sub(r'(### Key Papers Asking Question\n\n> \[!info\] Papers\n>\n(?:> .*\n)+)', lambda m: m.group(1) + f'> {src2}\n', old, count=1)
+    def block(t, a, b):
+        i = t.index(a); j = t.find(b, i + 1); return t[i:j if j >= 0 else len(t)]
+    quote2 = block(new, '### Snippet: Quote(s) & Screenshots', '### ').split('\n', 1)[1] if '### Snippet' in new else ''
+    quote2 = quote2.split('\n## ')[0]
+    sup2 = block(new, '## Supported By', '## Refuted By').split('\n', 4)[-1] if '## Supported By' in new else ''
+    add = f"\n### Also asked in {short2}\n{quote2.rstrip()}\n\n#### Supported By ({short2})\n\n{sup2.strip()}\n"
+    k = old.find('> [!info]- AI use')
+    return (old[:k].rstrip() + '\n' + add + '\n' + old[k:]) if k >= 0 else old.rstrip() + '\n' + add
+
+
+def existing_ck(path):
+    m = re.search(r'^citekey:\s*(\S+)', path.read_text(encoding='utf-8'), re.M) if path.exists() else None
+    return m.group(1) if m else None
+
+
+def existing(path):
+    if not path.exists(): return None, 'new'
+    t = path.read_text(encoding='utf-8')
+    if not t.strip(): return None, 'empty'
+    m = re.search(r'^nodeID:\s*"?([0-9a-f-]{36})"?\s*$', t, re.M)
+    return (m.group(1) if (m and MARK in t) else None), ('ours' if MARK in t else 'foreign')
+
+
+def copy_shot(src, name, dry):
+    if not src.exists(): return None
+    if not dry: ATT.mkdir(parents=True, exist_ok=True); shutil.copy2(src, ATT / name)
+    return name
+
+
+def yl(items):
+    return ['  - ' + q(x) for x in items]
+
+
+def cite(short, page, section=None):
+    """(Woelfle et al., 2024, p. 6, Results): the vault's inline citation, printed page and section of the paper."""
+    nm = re.sub(r'\s(\d{4})$', r', \1', short)
+    return '(' + ', '.join(x for x in (nm, f'p. {page}' if page else '', section or '') if x) + ')'
+
+
+def crop(pdf, quote, kind, name, dry):
+    """Highlighted crop of the quote from the PDF (pdf_pages.crop_quote, pastel color by node type: QUE orange, EVD red, CLM green, CVT gray). Returns the file name or None."""
+    import fitz, pdf_pages as pp
+    if not quote or not quote.strip(): return None
+    tmp = ATT / name
+    if dry: return name
+    ATT.mkdir(parents=True, exist_ok=True); doc = fitz.open(pdf)
+    try: r = pp.crop_quote(doc, quote.strip().strip('"'), str(tmp), kind=kind, pad=0.5, tight_x=True, pad_x=3)   # only the quote's own lines and column (JP, 2026-11-28): no neighbouring column, no cut-off lines above or below
+    finally: doc.close()
+    return name if r.get('ok') else None
+
+
+def grounding(label, caption, img):
+    return ['', f'> [!grounding]- 🪏 Grounding screenshot: {label}', f'> **Caption:** {caption}', '>', f'> ![[{img}]]', '']
+
+
+def table_grounding(ck, short, notes_nt):
+    """Callouts for the tables that the node text cites, when the SRC page has their crop (src-attachments)."""
+    out, seen = [], set()
+    for kind, num in SL.cited_tables(' '.join(str(notes_nt.get(k) or '') for k in ('result', 'prose'))):
+        f = sorted(ATT.glob(f'{ck}-src-{kind}{num}-p*.png')) if ATT.exists() else []
+        if f and (kind, num) not in seen:
+            seen.add((kind, num)); pg = re.search(r'-p(\d+)', f[0].name).group(1); out += grounding(f'{kind.capitalize()} {num}, p. {pg}', f'{kind.capitalize()} {num} of {short}, the table that the numbers come from.', f[0].name)
+    return out
+
+
+def build(n, nodes, notes, ck, short, pic, pdf, pdir, run_id, nid, today, dry, calls):
+    """One node page in the style of the vault templates (pipeline/templates/T - Evidence.md, T - Claim.md, T - Caveat.md, T - Question.md and Skill-templates.md): the template's front matter keys, the template's sections,
+    the quote with its screenshot hidden in a grounding callout, the checks as properties, the AI-use footer."""
+    t = n['type']; i = n['id']; sid = n.get('source_id'); title = N.node_title(n); full = f"{t} - {title}"; nt = notes.get(i) or {}
+    summ = summary_of(n, notes) if t != 'QUE' else ''; src = f'[[sysrev/dgraph/source/{ck}|{short}]]'
+    pg, sec = (n.get('page') or ''), ''
+    item = next((x for x in (pic or {}).get({'QUE': 'questions', 'CLM': 'claims', 'CVT': 'caveats', 'EVD': 'findings'}[t], []) if x['id'] == sid), None) or {}
+    sp = item.get('span') or ((item.get('spans') or [{}])[0] if t == 'EVD' else {})
+    pg = pg or str(item.get('printed_page') or sp.get('printed_page') or sp.get('pdf_page') or item.get('pdf_page') or ''); sec = item.get('section') or ''
+    f = next((x for x in (pic or {}).get('findings', []) if x['id'] == sid), None) if t == 'EVD' else None
+    ids = lambda lst: [link(nodes[x], notes) for x in lst if x in nodes]
+    fm = ['---', 'NodeFormality: draft', 'human_reviewed: no', 'status: "test, not validated"']
+    if t == 'CLM': fm.append('TruthValue: 0.5')
+    fm += ['aliases:', f'  - {q(full)}']
+    if t == 'EVD':
+        fm += [f'evd_tier: {n.get("tier", "")}', f'evd_tier_reason: {q((f or {}).get("tier_reason", ""))}', 'answers_QUE:'] + yl(ids(n.get('answers_QUE') or [])) + ['supports_EVD:'] + yl(ids(n.get('supports_EVD') or []))
+    if t == 'CVT': fm += ['appliesTo:'] + yl(ids(n.get('applies_to') or []))
+    fm += [f'created: {today}', f'updated: {today}', f'nodeID: {nid}', f'draftID: {i}', f'title: {q(title)}']
+    if summ: fm.append(f'summary: {q(summ)}')
+    fm += [f'source: {q(src)}', f'citekey: {ck}', f'run_id: {run_id}', 'tags:', f'  - "dg/{t.lower()}"', f'  - "paper/{ck}"']
+    if pg: fm.append(f'page: {q(pg)}')
+    # the checks that were run, as properties (they were a Checks section before; JP, 2026-11-28)
+    dc = n.get('_detail_check') or {}; dm = n.get('_dm') or {}; wr = n.get('_rules') or {}
+    if dc.get('overall'): fm.append(f'check_detail_check: {q(dc["overall"] + " (" + ", ".join(d.get("verdict", "") for d in dc.get("details", [])) + "; by another model)")}')
+    if dm.get('score') is not None: fm.append(f'check_decision_model_score: {dm["score"]:.2f}')
+    if wr:
+        bad = [k for k in ('length_ok', 'parentheses_ok', 'caps_ok', 'has_quote', 'links_to_question', 'no_emdash') if wr.get(k) is False]; extra = f"numbers not on the extraction card: {', '.join(wr['numbers_not_on_card'])}" if wr.get('numbers_not_on_card') else ''
+        fm.append('check_writing_rules: ' + q('pass' if wr.get('pass') else '; '.join(x for x in ('flagged: ' + ', '.join(bad) if bad else '', extra) if x) or 'flagged'))
+    if n.get('_status'): fm.append(f'check_review_status: {q(n["_status"])}')
+    fm += [f'drafted_by: {q(n.get("_author", ""))}', 'checked_by: "scripts and decision models only; no human has read this page"', '---']
+    out = list(fm) + ['']
+    kind = {'EVD': 'EVD', 'CLM': 'CLM', 'CVT': 'CVT', 'QUE': 'QUE'}[t]
+    quote = {'EVD': n.get('quote'), 'CLM': n.get('quote'), 'CVT': n.get('quote'), 'QUE': n.get('original_wording')}[t]
+    shot = crop(pdf, quote, kind, f'{ck}-{t.lower()}-{i}-quote.png', dry) if quote else None
+    qline = ['> ' + f'"{quote.strip()}" {cite(short, pg, sec)}'] if quote else []
+    gl = grounding(f'quote{", p. " + str(pg) if pg else ""}', f'The quote from {cite(short, pg, sec)[1:-1]}, highlighted on the page.', shot) if shot else ['']
+    qlines = qline + gl   # EVD: the quote, then its hidden screenshot
+    if t == 'EVD':
+        out += ['## Source', '', src, '', '## Description', ''] + qlines + table_grounding(ck, short, nt)
+        if f:
+            what = f"> **Study design:** {f.get('S', '')}. **Outcome measured:** {f.get('O', '')}. **Tools or models:** {f.get('I', '')}."
+            out += ['## Methods Context', '', '> [!info] From the extraction card; the quotes behind these lines are in the extraction sheet, not yet on this page.', '', '### What?', '', what, '', '### How?', '', f"> **Comparison:** {f.get('C', '')}. **Timeframe:** {f.get('T', '')}.", '', '### Who?', '', f"> **Population:** {f.get('P', '')}.", '']
+            nums = f.get('numbers') or []
+            out += ['## Other Notes', '', f'> [!info] TRIPOD-LLM item 17 (Performance), EVD-specific. For the other items see [[sysrev/dgraph/source/{ck}#TRIPOD-LLM reporting|the TRIPOD-LLM table of the source page]].', '']
+            if nums: out += ['| Measure | Value | Unit | PDF page |', '| --- | --- | --- | --- |'] + [f"| {x.get('label', '')} | {x.get('value', '')} | {x.get('unit', '')} | {x.get('pdf_page', '')} |" for x in nums] + ['']
+        cv = [x for x, v in nodes.items() if v['type'] == 'CVT' and i in (v.get('applies_to') or [])]; cl_ = [x for x, v in nodes.items() if v['type'] == 'CLM' and i in (v.get('supports') or [])]
+        if cv: out += ['## Caveats', '', '> [!info] Caveats applying to this evidence', ''] + [f'- {x}' for x in ids(cv)] + ['']
+        if cl_: out += ['## Supports Claim(s)', '', '> [!info] Claims this evidence supports (drafted from the paper; verify before citing)', ''] + [f'- {x}' for x in ids(cl_)] + ['']
+        if n.get('answers_QUE'): out += ['## Answers Question(s)', ''] + [f'- {x}' for x in ids(n['answers_QUE'])] + ['']
+    elif t == 'CLM':
+        sup = [x for x in (n.get('supports') or []) if x in nodes]
+        out += ['### Key Papers Making This Claim', '', '> [!info] Papers', '>', f'> {src}', '', '### Snippet: Quote(s) & Screenshots', '', '> [!info] Quotes', '>'] + qline + gl
+        out += ['### Supporting Evidence', '', '> [!info] EVDs from the cited paper (drafted from the paper; verify before citing)', ''] + [f'- {x}' for x in ids(sup)] + ['']
+        if n.get('answers_QUE'): out += ['### Answers Question(s)', ''] + [f'- {x}' for x in ids(n['answers_QUE'])] + ['']
+        cv = sorted({c for e in sup for c, v in nodes.items() if v['type'] == 'CVT' and e in (v.get('applies_to') or [])})
+        if cv: out += ['### Caveats', '', '> [!info] Caveats that apply to the evidence under this claim', ''] + [f'- {x}' for x in ids(cv)] + ['']
+    elif t == 'CVT':
+        out += ['## Source', '', src, '', '### Limitation', '', n.get('limitation', ''), '', '### Supporting Quote', '', '> [!info] Quotes', '>'] + qline + gl
+        out += ['### Applies To', ''] + [f'- {x}' for x in ids(n.get('applies_to') or [])] + ['']
+    else:   # QUE: the title and aliases carry the question; no Summary section
+        clm = [x for x, v in nodes.items() if v['type'] == 'CLM' and i in (v.get('answers_QUE') or [])]; evd = [x for x, v in nodes.items() if v['type'] == 'EVD' and i in (v.get('answers_QUE') or [])]
+        out += ['### Key Papers Asking Question', '', '> [!info] Papers', '>', f'> {src}', '', '### Snippet: Quote(s) & Screenshots', '', '> [!info] Quotes', '>'] + qline + gl
+        # Supported By carries the relations (claims with their evidence nested); an evidence item that answers the question but sits under no listed claim follows as a plain bullet
+        out += ['## Supported By', '', '> [!info] Claims that answer this question, with the evidence under each claim (drafted from the paper; verify before citing)', '']
+        under = set()
+        for c in clm:
+            kids = [e for e in (nodes[c].get('supports') or []) if e in nodes]; under.update(kids)
+            out += [f'- {link(nodes[c], notes)}'] + [f'    - {link(nodes[e], notes)}' for e in kids] + ['']
+        out += [f'- {link(nodes[e], notes)}' for e in evd if e not in under] + ([''] if any(e not in under for e in evd) else [])
+        out += ['## Refuted By', '', 'None recorded. The extraction does not yet say whether an evidence item supports or refutes a claim.', '']
+    out += ['', cl.render_footer(calls, roles='extracted and drafted this node from the PDF', sections='all') if calls else '']
+    return '\n'.join(out).rstrip() + '\n', shot
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__.split('\n')[0]); ap.add_argument('run_id'); ap.add_argument('paper'); ap.add_argument('citekey'); ap.add_argument('--dry', action='store_true'); a = ap.parse_args()
+    inp = WS.load_inputs(a.run_id, a.paper); pdir = inp['paper_dir']; pdf = str(inp['pdf']); dr = json.loads((pdir / 'drafts.json').read_text(encoding='utf-8')); pic = inp['picost']
+    calls = [c for c in cl.read_calls(a.run_id) if c.get('citekey') == a.paper and not c['step'].startswith(('qs', 'src_', 'quote_check', 'checks_', 'verify'))]
+    aud = SRC / 'src-audits' / f'{a.citekey}.audit.json'
+    if not aud.exists(): sys.exit(f'{aud} not found: run write_src.py for this paper first (it saves the node notes there)')
+    notes = json.loads(aud.read_text(encoding='utf-8')).get('page_parts', {}).get('node_notes') or {}
+    nodes = {}
+    for k, v in dr['finals'].items():
+        n = dict(v['node']); n['_author'] = v.get('author', ''); n['_detail_check'] = v.get('detail_check'); n['_dm'] = v.get('dm'); n['_rules'] = v.get('writing_rules'); n['_status'] = v.get('status'); nodes[n['id']] = n
+    p = pic['paper']; short = SL.readable_title(p.get('authors', ''), p.get('year', ''), '').strip(' -') or a.citekey; today = datetime.now().strftime('%Y-%m-%d'); res = {'written': 0, 'replaced_empty': 0, 'kept_ours': 0, 'skipped_foreign': [], 'screenshots': 0}
+    for i, n in nodes.items():
+        path = DG / FOLDER[n['type']] / f'{N.node_stem(n)}.md'; nid, state = existing(path)
+        if state == 'foreign': res['skipped_foreign'].append(path.name); continue
+        old_ck = existing_ck(path) if state == 'ours' else None
+        page, shot = build(n, nodes, notes, a.citekey, short, pic, pdf, pdir, a.run_id, nid or SL.uuid7(), today, a.dry, calls)
+        if old_ck and old_ck != a.citekey and n['type'] == 'QUE': page = merge_second_paper(path.read_text(encoding='utf-8'), page, a.citekey, short)   # same question in two papers: one page
+        if not a.dry: path.write_text(page, encoding='utf-8')
+        res['written'] += 1; res['replaced_empty'] += state == 'empty'; res['kept_ours'] += state == 'ours'; res['screenshots'] += bool(shot)
+    print(json.dumps(res, indent=1, ensure_ascii=False))
+
+
+if __name__ == '__main__':
+    main()

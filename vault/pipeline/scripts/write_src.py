@@ -16,7 +16,7 @@ import argparse, collections, hashlib, json, re, sys, time
 from datetime import datetime, timezone
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import citekey_resolver as CR, timing as TM, call_logger as cl, config as C, llm_batch as L, pdf_pages as pp, methods_table_check as M, node_names as N, src_crops as K, src_sections as X
+import citekey_resolver as CR, timing as TM, call_logger as cl, config as C, llm_batch as L, pdf_pages as pp, methods_table_check as M, node_names as N, src_crops as K, src_sections as X, src_layout as SL
 import fitz
 fitz.TOOLS.mupdf_display_errors(False)
 
@@ -371,6 +371,22 @@ def build_grounding(body, doc, citekey, att_dir):
     return ('\n'.join(out) + '\n') if recs else '', recs, flags
 
 
+def grounding_blocks(body, doc, citekey, att_dir, source_cite, notes=None):
+    """One collapsed 'grounding' callout per cited table or figure (a spade button in the app): caption, who cites it, the source citation and the crop from the PDF. Returns ({(kind, num): lines}, records, flags);
+    assemble_page places each block where the page first cites the table or figure (src_layout.interleave)."""
+    pm = {r['pdf']: r['printed'] for r in pp.page_map(doc)}; recs = []; flags = []; blocks = {}
+    for kind, num in cited_labels(body):
+        f = K.find_caption(doc, kind, num)
+        if not f: recs.append({'cited': f'{kind} {num}', 'error': 'caption not found in the PDF'}); flags.append({'kind': 'screenshot', 'what': f'{kind} {num} is cited but its caption was not found in the PDF, so no crop could be made'}); continue
+        pg = f[0]; name = K.embed_name(citekey, kind, num, pg); r = K.make_crop(doc, kind, num, Path(att_dir) / name)
+        if 'error' in r: recs.append({'cited': f'{kind} {num}', 'error': r['error']}); flags.append({'kind': 'screenshot', 'what': f"{kind} {num}: crop not made ({r['error']})"}); continue
+        cap = re.sub(r'^\s*\S+\s+\S+\s*[.:]\s*', '', r['caption']); cap = re.split(r'(?<=[.!?])\s+(?=[A-Z(])', cap)[0]; cap = cap if len(cap) <= 220 else cap[:220].rsplit(' ', 1)[0].rstrip(' ,;:') + ' ...'
+        label = f"{kind.capitalize()} {num}, p. {pm.get(pg)}"; by = SL.cited_by_notes(notes or {}, kind, num) or SL.cited_by(body, kind, num)
+        blocks[(kind, num)] = [f'> [!grounding]- 🪏 Grounding screenshot: {label}', f'> **Caption:** {cap}', '>'] + ([f"> **Cited by:** {', '.join(by)}", '>'] if by else []) + [f'> **Source:** {source_cite}, {label}.', '>', f'> ![[{name}]]']
+        recs.append({'cited': f'{kind} {num}', **r})
+    return blocks, recs, flags
+
+
 def check_table_count(body):
     """One or two copied Methods tables are required (src-write-v2)."""
     n = len(M.parse_md_tables(body)); return {'tables': n, 'ok': 1 <= n <= 2}
@@ -558,11 +574,24 @@ def run_stage(run_id, key, model, effort, prompt_file, reqs, paper_dirs, max_tok
 
 
 # ------------------------------------------------------------------ page assembly
-def front_matter(citekey, ps, run_id, usd, prompt_id=PROMPT_ID):
-    p = ps['paper']; q = lambda s: '"' + str(s).replace('"', "'") + '"'
-    return '\n'.join(['---', 'dg_type: Source', 'status: test, not validated', f'citekey: {citekey}', f'title: {q(p.get("title", ""))}', f'authors: {q(p.get("authors", ""))}', f'year: {q(p.get("year", ""))}',
-                      f'venue: {q(p.get("venue", ""))}', f'doi: {p.get("doi", "")}', f'written_by: {C.display(SRC_MODEL)} ({SRC_MODEL}, {SRC_EFFORT} effort, batch)', f'prompt: {prompt_id}', f'judged_by: {C.display(JUDGE_MODEL)} ({JUDGE_MODEL}, {JUDGE_EFFORT} effort, batch)', f'run_id: {run_id}',
-                      'checked_by: write_src.py checks only; no human has read this page', '---'])
+def existing_instance_id(out_dir, citekey):
+    """The nodeInstanceId already on the page (kept on every rewrite), or None."""
+    f = Path(out_dir) / f'{citekey}.md'
+    if f.exists():
+        m = re.search(r'^nodeInstanceId:\s*"?([0-9a-f-]{36})"?\s*$', f.read_text(encoding='utf-8')[:12000], re.M)
+        if m: return m.group(1)
+    return None
+
+
+def front_matter(citekey, ps, run_id, usd, rows, out_dir, prompt_id=PROMPT_ID):
+    """All Properties live in the front matter (JP, 2026-11-28), in the field order of the older source pages, plus the run details and aliases."""
+    p = ps['paper']; readable = SL.readable_title(p.get('authors', ''), p.get('year', ''), p.get('title', ''))
+    inst = existing_instance_id(out_dir, citekey) or SL.uuid7()
+    rows = [(k, (inst if k == 'nodeInstanceId' else v), src) for k, v, src in rows]
+    head = [('dg_type', 'Source'), ('status', 'test, not validated'), ('aliases', [citekey]), ('cssclasses', ['src-page']), ('displayTitle', readable)]
+    tail = [('title', p.get('title', '')), ('venue', p.get('venue', '')), ('written_by', f'{C.display(SRC_MODEL)} ({SRC_MODEL}, {SRC_EFFORT} effort, batch)'), ('prompt', prompt_id),
+            ('judged_by', f'{C.display(JUDGE_MODEL)} ({JUDGE_MODEL}, {JUDGE_EFFORT} effort, batch)'), ('run_id', run_id), ('checked_by', 'write_src.py checks only; no human has read this page')]
+    return X.properties_yaml(rows, head, tail), readable, rows
 
 
 def qs_calls(paper, calls):
@@ -578,12 +607,21 @@ def printed_map(doc):
     return {r['pdf']: r['printed'] for r in pp.page_map(doc)}
 
 
+def hide_table(section, label):
+    """Keeps the section heading and puts everything under it inside a closed details element (a click opens it)."""
+    head, _, rest = section.partition('\n')
+    return f'{head}\n\n<details class="table-hidden">\n<summary>Show the {label}</summary>\n\n{rest.strip()}\n\n</details>\n'
+
+
 def assemble_page(citekey, inp, body_resolved, run_id, usd, doc, att_dir, out_dir, flags, human, prompt_id=PROMPT_ID):
     """The whole page: front matter, test banner, Properties, the model's text (Summary to Not reported), Quality appraisal, TRIPOD-LLM reporting, Grounding with its crops, Evidence provenance, AI use.
     Returns (page text, extra flags, extras for the audit)."""
     paper = X.load_paper(citekey); printed = printed_map(doc); extra = []; info = {'quality_export': bool(paper)}
-    body_text = space_lists(body_resolved.strip())
-    ground, grecs, gflags = build_grounding(body_text, doc, citekey, att_dir); extra += gflags; info['grounding'] = grecs
+    info['node_notes'] = SL.node_notes(body_resolved.strip()); body_text = SL.restyle_headings(SL.link_only(body_resolved.strip())); body_text = space_lists(body_text)   # node bullets are links only; their text goes to the node pages; headings renamed
+    pp_ = inp['picost']['paper']; readable_short = SL.readable_title(pp_.get('authors', ''), pp_.get('year', ''), '').strip(' -')
+    full_text = SL.restyle_headings(body_resolved.strip())   # the model's whole text: the tables and figures that the node texts cite count too, although those texts now live on the node pages
+    blocks, grecs, gflags = grounding_blocks(full_text, doc, citekey, att_dir, readable_short or citekey, info['node_notes']); extra += gflags; info['grounding'] = grecs
+    body_text = SL.interleave(body_text, blocks, SL.first_citing_nodes(info['node_notes'], list(blocks))); info['grounding_placed'] = [f'{k} {n}' for k, n in blocks]
     qa = tr = qsig = prov = ''
     keys = []
     if paper:
@@ -598,12 +636,13 @@ def assemble_page(citekey, inp, body_resolved, run_id, usd, doc, att_dir, out_di
     else: extra.append({'kind': 'quality', 'what': 'no entry for this paper in pipeline/provenance/provenance-quality-signals.json; the Quality appraisal and TRIPOD-LLM tables are left out'})
     calls = qs_calls(paper, [c for c in cl.read_calls(run_id) if c.get('citekey') == inp['paper_key']])
     ai, models, when = X.ai_use_table(calls, human)
-    props = X.properties_table(X.properties_rows(citekey, inp['picost']['paper'], paper, models, when))
+    fm, readable, rows = front_matter(citekey, inp['picost'], run_id, usd, X.properties_rows(citekey, inp['picost']['paper'], paper, models, when), out_dir, prompt_id)
+    props = X.properties_table(rows)
     nflags = len(flags) + len(extra)
-    top = f'> [!warning] Test page, not validated. {nflags} item(s) are flagged for a human to examine in `{citekey}.audit.json`. No person has read this page.\n'
-    parts = [front_matter(citekey, inp['picost'], run_id, usd, prompt_id), '', top, props, body_text]
-    if paper: parts += ['', '---', '', qa, tr, qsig]
-    parts += ['', '---', '', ground, prov, '', ai]
+    top = f'> [!note]- Test page, not validated\n> {nflags} item(s) are flagged for a human to examine in `{citekey}.audit.json`.\n'
+    parts = [fm, '', top, body_text]
+    if paper: parts += ['', '---', '', qsig, '', hide_table(qa, 'Quality appraisal table'), '', hide_table(tr, 'TRIPOD-LLM table')]   # Quality signals first (most prominent); the other two tables open on a click (JP, 2026-11-28)
+    parts += ['', '---', '', prov, '', props, '', ai]
     page = '\n'.join(parts)
     res = K.embeds_resolve(page, [att_dir, out_dir]); info['embeds_resolved'] = [{'embed': n, 'found': f} for n, f in res]
     for n, f in res:

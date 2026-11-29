@@ -1,0 +1,125 @@
+---
+NodeFormality: draft
+human_reviewed: no
+status: "test, not validated"
+aliases:
+  - "EVD - GAR> predicting acceptance for 1,000 ICLR 2023 research reports beat GAR and a historical human benchmark (balanced accuracy: 0.70 vs. 0.66 vs. 0.66; F1 score: 0.69 vs. 0.60 vs. 0.49)."
+evd_tier: primary
+evd_tier_reason: "Reports acceptance prediction performance on the ICLR 23 benchmark against human and LLM comparators."
+answers_QUE:
+  - "[[sysrev/dgraph/questions/QUE - How well can LLMs review research reports|QUE Q-Q1 - How well can LLMs review research reports]]"
+  - "[[sysrev/dgraph/questions/QUE - How accurately can LLMs predict whether conferences will accept research reports|QUE Q-Q4 - How accurately can LLMs predict whether conferences will accept research reports]]"
+  - "[[sysrev/dgraph/questions/QUE - How consistent is LLM-generated peer-review feedback compared with feedback from human reviewers|QUE Q-Q5 - How consistent is LLM-generated peer-review feedback compared with feedback from human reviewers]]"
+supports_EVD:
+created: 2026-11-28
+updated: 2026-11-28
+nodeID: 01a22515-06ce-7b70-a351-6fa783547d25
+draftID: E-F7
+title: "GAR> predicting acceptance for 1,000 ICLR 2023 research reports beat GAR and a historical human benchmark (balanced accuracy: 0.70 vs. 0.66 vs. 0.66; F1 score: 0.69 vs. 0.60 vs. 0.49)."
+summary: "The cutoff raised ICLR acceptance scores. For ICLR 2023 acceptance, balanced accuracy was 0.70 with the cutoff and 0.66 without it, matching the historical human benchmark without the cutoff (Table 3, p. 12). Acceptance F1 was 0.69 with the cutoff, 0.60 without it, and 0.49 for that human benchmark (Table 3, p. 12)."
+source: "[[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a|Bougie and Watanabe 2024]]"
+citekey: bougieGenerativeAdversarialReviews2024a
+run_id: 2026-11-27_batch02
+tags:
+  - "dg/evd"
+  - "paper/bougieGenerativeAdversarialReviews2024a"
+page: "12"
+check_detail_check: "pass (supported, supported; by another model)"
+check_decision_model_score: 0.86
+check_writing_rules: "pass"
+check_review_status: "pass"
+drafted_by: "sol"
+checked_by: "scripts and decision models only; no human has read this page"
+---
+
+## Source
+
+[[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a|Bougie and Watanabe 2024]]
+
+## Description
+
+> "GAR> 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05" (Bougie and Watanabe, 2024, p. 12, Results)
+
+> [!grounding]- 🪏 Grounding screenshot: quote, p. 12
+> **Caption:** The quote from Bougie and Watanabe, 2024, p. 12, Results, highlighted on the page.
+>
+> ![[bougieGenerativeAdversarialReviews2024a-evd-E-F7-quote.png]]
+
+
+> [!grounding]- 🪏 Grounding screenshot: Table 3, p. 12
+> **Caption:** Table 3 of Bougie and Watanabe 2024, the table that the numbers come from.
+>
+> ![[bougieGenerativeAdversarialReviews2024a-src-table3-p12.png]]
+
+## Methods Context
+
+> [!info] From the extraction card; the quotes behind these lines are in the extraction sheet, not yet on this page.
+
+### What?
+
+> **Study design:** Retrospective acceptance prediction benchmark averaged over 20 independent runs. **Outcome measured:** Balanced Accuracy and F1 score for acceptance prediction. **Tools or models:** GAR and GAR> (powered by GPT-4o-mini).
+
+### How?
+
+> **Comparison:** Human* (NeurIPS 2021 consistency benchmark), Random Decision, Always Reject, AI-Scientist, OpenReviewer, ReviewerGPT, AI-Review. **Timeframe:** ICLR 2023 submissions (human comparator from NeurIPS 2021).
+
+### Who?
+
+> **Population:** 1,000 ICLR 2023 papers.
+
+## Other Notes
+
+> [!info] TRIPOD-LLM item 17 (Performance), EVD-specific. For the other items see [[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a#TRIPOD-LLM reporting|the TRIPOD-LLM table of the source page]].
+
+| Measure | Value | Unit | PDF page |
+| --- | --- | --- | --- |
+| Sample size | 1,000 | papers | 12 |
+| GAR> Balanced Acc | 0.70±0.05 | Balanced Accuracy | 12 |
+| GAR> F1 Score | 0.69±0.05 | F1 score | 12 |
+| GAR Balanced Acc | 0.66±0.04 | Balanced Accuracy | 12 |
+| GAR F1 Score | 0.60±0.04 | F1 score | 12 |
+| Human* Balanced Acc | 0.66 | Balanced Accuracy | 12 |
+| Human* F1 Score | 0.49 | F1 score | 12 |
+| AI-Scientist Balanced Acc | 0.63±0.05 | Balanced Accuracy | 12 |
+| AI-Scientist F1 Score | 0.55±0.06 | F1 score | 12 |
+| AI-Review Balanced Acc | 0.61±0.06 | Balanced Accuracy | 12 |
+| AI-Review F1 Score | 0.53±0.07 | F1 score | 12 |
+| ReviewerGPT Balanced Acc | 0.55±0.07 | Balanced Accuracy | 12 |
+| ReviewerGPT F1 Score | 0.51±0.05 | F1 score | 12 |
+| OpenReviewer Balanced Acc | 0.50±0.06 | Balanced Accuracy | 12 |
+| OpenReviewer F1 Score | 0.45±0.05 | F1 score | 12 |
+| Random Decision Balanced Acc | 0.50 | Balanced Accuracy | 12 |
+| Random Decision F1 Score | 0.40 | F1 score | 12 |
+| Always Reject Balanced Acc | 0.50 | Balanced Accuracy | 12 |
+| Always Reject F1 Score | 0.00 | F1 score | 12 |
+
+## Caveats
+
+> [!info] Caveats applying to this evidence
+
+- [[sysrev/dgraph/caveats/CVT - Training-data bias can skew GAR evaluations against some research fields or authors|CVT V-V2 - Training-data bias can skew GAR evaluations against some research fields or authors.]]
+- [[sysrev/dgraph/caveats/CVT - The LLMs may have seen the benchmark papers during training, which could skew their evaluations|CVT V-V3 - The LLMs may have seen the benchmark papers during training, which could skew their evaluations.]]
+- [[sysrev/dgraph/caveats/CVT - GAR starts with a limited set of papers in memory, which may restrict the range and depth of references its reviewers|CVT V-V4 - GAR starts with a limited set of papers in memory, which may restrict the range and depth of references its reviewers can draw on.]]
+
+## Answers Question(s)
+
+- [[sysrev/dgraph/questions/QUE - How well can LLMs review research reports|QUE Q-Q1 - How well can LLMs review research reports]]
+- [[sysrev/dgraph/questions/QUE - How accurately can LLMs predict whether conferences will accept research reports|QUE Q-Q4 - How accurately can LLMs predict whether conferences will accept research reports]]
+- [[sysrev/dgraph/questions/QUE - How consistent is LLM-generated peer-review feedback compared with feedback from human reviewers|QUE Q-Q5 - How consistent is LLM-generated peer-review feedback compared with feedback from human reviewers]]
+
+
+> [!info]- AI use: Gemini 4 Neon, GPT-6.2 Sol, Sonnet 5.5 · 2026-11-28 · not yet human-checked
+>
+> | Step | Model and version | Effort | Accessed (UTC) | Prompt | Response |
+> |---|---|---|---|---|---|
+> | picost | Gemini 4 Neon (`gemini-4-neon`) | high | 2026-11-28 01:23 | `picost-v7.md` (not in a git repository) | `responses/6465968d0d6e.txt` |
+> | picost | Gemini 4 Neon (`gemini-4-neon`) | high | 2026-11-28 07:20 | `picost-v7.md` (not in a git repository) | `responses/153bc194ee7b.txt` |
+> | recheck | GPT-6.2 Sol (`gpt-6.2-sol`) | high | 2026-11-28 07:37 | `recheck-v2.md` (not in a git repository) | `responses/0aa7be47c55d.txt` |
+> | adjudicate | Claude Sonnet 5.5 (`claude-sonnet-5-5`) | high | 2026-11-28 07:40 | `adjudicate-v2.md` (not in a git repository) | `responses/3da311431d50.txt` |
+> | draft_r0 | GPT-6.2 Sol (`gpt-6.2-sol`) | medium | 2026-11-28 07:43 | `draft-nodes-v4.md` (not in a git repository) | `responses/6a98dafeff13.txt` |
+> | draft_r0 | GPT-6.2 Sol (`gpt-6.2-sol`) | medium | 2026-11-28 07:43 | `draft-nodes-v4.md` (not in a git repository) | `responses/25b24ce2a09f.txt` |
+> | draft_check | Gemini 4 Neon (`gemini-4-neon`) | medium | 2026-11-28 07:46 | `draft-nodes-v4.md` (not in a git repository) | `responses/917527a7eea5.txt` |
+> | draft_check_cut1 | Gemini 4 Neon (`gemini-4-neon`) | low | 2026-11-28 07:49 | `draft-nodes-v4.md` (not in a git repository) | `responses/c77c3721d187.txt` |
+>
+> **Role:** extracted and drafted this node from the PDF · **Sections:** all · **Checked by:** not yet human-checked
+> Run 2026-11-27_batch02 (`pipeline/runs/<run>/`: `calls.jsonl`, `responses/`) · [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]
