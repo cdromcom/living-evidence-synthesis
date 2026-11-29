@@ -1,0 +1,72 @@
+---
+NodeFormality: draft
+human_reviewed: no
+status: "test, not validated"
+aliases:
+  - "QUE - Can pairing a human rater with an LLM make evidence appraisal more efficient than using two human raters?"
+created: 2026-11-28
+updated: 2026-11-28
+nodeID: 01a224db-5f7d-76bb-ac3d-000bbaf5a417
+draftID: Q-Q8
+title: "Can pairing a human rater with an LLM make evidence appraisal more efficient than using two human raters?"
+source: "[[sysrev/dgraph/source/woelfleBenchmarkingHumanAICollaboration2024|Woelfle et al. 2024]]"
+citekey: woelfleBenchmarkingHumanAICollaboration2024
+run_id: 2026-11-27_batch02
+tags:
+  - "dg/que"
+  - "paper/woelfleBenchmarkingHumanAICollaboration2024"
+page: "2"
+check_writing_rules: "pass"
+check_review_status: "pass"
+drafted_by: "sol"
+checked_by: "scripts and decision models only; no human has read this page"
+---
+
+### Key Papers Asking Question
+
+> [!info] Papers
+>
+> [[sysrev/dgraph/source/woelfleBenchmarkingHumanAICollaboration2024|Woelfle et al. 2024]]
+
+### Snippet: Quote(s) & Screenshots
+
+> [!info] Quotes
+>
+> "Finally, we aimed to combine individual human raters with LLMs and to evaluate whether such humaneAI collaboration might outperform a traditional consensus process of multi- ple human raters in efﬁciency." (Woelfle et al., 2024, p. 2, Introduction)
+
+> [!grounding]- 🪏 Grounding screenshot: quote, p. 2
+> **Caption:** The quote from Woelfle et al., 2024, p. 2, Introduction, highlighted on the page.
+>
+> ![[woelfleBenchmarkingHumanAICollaboration2024-que-Q-Q8-quote.png]]
+
+## Supported By
+
+> [!info] Claims that answer this question, with the evidence under each claim (drafted from the paper; verify before citing)
+
+- [[sysrev/dgraph/claims/CLM - Pairing the first human rater with an LLM may reduce the second rater's workload while keeping accuracy high for PRISMA|CLM C-C4 - Pairing the first human rater with an LLM may reduce the second rater's workload while keeping accuracy high for PRISMA and AMSTAR, but not for PRECIS-2.]]
+    - [[sysrev/dgraph/evidence/EVD - Claude 2 and human rater 1 checked 112 pediatric surgery systematic reviews against PRISMA, beating the rater alone|EVD E-F8 · Human and model agreement filtered reporting items]]
+    - [[sysrev/dgraph/evidence/EVD - Claude 3 Opus and human rater 1 appraised 112 pediatric surgery systematic reviews with AMSTAR, beating the rater|EVD E-F9 · Two methods pairings illustrate the trade-off]]
+    - [[sysrev/dgraph/evidence/EVD - GPT 3.5 paired with human rater 2 was the only pairing to significantly beat its human rater alone on PRECIS-2|EVD E-F10 · Most trial pragmatism ratings still needed review]]
+
+## Refuted By
+
+None recorded. The extraction does not yet say whether an evidence item supports or refutes a claim.
+
+
+> [!info]- AI use: Gemini 4 Neon, GPT-6.2 Sol, Sonnet 5.5 · 2026-11-28 · not yet human-checked
+>
+> | Step | Model and version | Effort | Accessed (UTC) | Prompt | Response |
+> |---|---|---|---|---|---|
+> | picost | Gemini 4 Neon (`gemini-4-neon`) | high | 2026-11-28 01:23 | `picost-v7.md` (not in a git repository) | `responses/a95196d19d7a.txt` |
+> | recheck | GPT-6.2 Sol (`gpt-6.2-sol`) | high | 2026-11-28 01:39 | `recheck-v2.md` (not in a git repository) | `responses/e97a3d96e694.txt` |
+> | adjudicate | Claude Sonnet 5.5 (`claude-sonnet-5-5`) | high | 2026-11-28 01:50 | `adjudicate-v2.md` (not in a git repository) | `responses/04e13dafba94.txt` |
+> | draft_r0 | GPT-6.2 Sol (`gpt-6.2-sol`) | medium | 2026-11-28 01:57 | `draft-nodes-v4.md` (not in a git repository) | `responses/1e6218194fd4.txt` |
+> | draft_r0 | GPT-6.2 Sol (`gpt-6.2-sol`) | medium | 2026-11-28 01:57 | `draft-nodes-v4.md` (not in a git repository) | `responses/62339c1ea808.txt` |
+> | draft_check | Gemini 4 Neon (`gemini-4-neon`) | medium | 2026-11-28 02:00 | `draft-nodes-v4.md` (not in a git repository) | `responses/5c45c141b78e.txt` |
+> | draft_rework | Gemini 4 Neon (`gemini-4-neon`) | medium | 2026-11-28 02:00 | `evd-fix-v1.md` (not in a git repository) | `responses/7de964f16fc5.txt` |
+> | draft_rework | Gemini 4 Neon (`gemini-4-neon`) | medium | 2026-11-28 02:00 | `evd-fix-v1.md` (not in a git repository) | `responses/58156c39a565.txt` |
+> | draft_rework | Gemini 4 Neon (`gemini-4-neon`) | medium | 2026-11-28 02:00 | `evd-fix-v1.md` (not in a git repository) | `responses/650995e4d738.txt` |
+> | draft_rework | Gemini 4 Neon (`gemini-4-neon`) | medium | 2026-11-28 02:00 | `evd-fix-v1.md` (not in a git repository) | `responses/c451875195cb.txt` |
+>
+> **Role:** extracted and drafted this node from the PDF · **Sections:** all · **Checked by:** not yet human-checked
+> Run 2026-11-27_batch02 (`pipeline/runs/<run>/`: `calls.jsonl`, `responses/`) · [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]

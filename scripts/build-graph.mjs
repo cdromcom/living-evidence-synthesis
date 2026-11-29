@@ -152,6 +152,8 @@ const realNameById = new Map(); // id -> "PREFIX - real title", for nodes whose 
 const fileNameById = new Map();
 // id -> the node's `summary` property, shown as a tooltip on links to the node
 const summaryById = new Map();
+// SRC pages whose file name starts with "archive" are older versions kept for reference: they are not nodes, and a link to one resolves to the current page of the same citekey
+const archivedSrc = [];
 
 for (const cfg of TYPE_CONFIG) {
   const dir = path.join(VAULT, cfg.dir);
@@ -161,6 +163,7 @@ for (const cfg of TYPE_CONFIG) {
     const raw = fs.readFileSync(filePath, "utf8");
     const { data, content } = matter(raw);
     const filenameNoExt = fname.replace(/\.md$/i, "");
+    if (cfg.type === "SRC" && /^archive/i.test(filenameNoExt)) { archivedSrc.push(filenameNoExt); return; }
     const id = idFor(cfg.type, filenameNoExt);
     seenKeys.add(`${cfg.type}/${filenameNoExt}`);
     rawNodes.push({
@@ -188,6 +191,17 @@ for (const cfg of TYPE_CONFIG) {
     );
   }
 }
+
+// A link to an archived SRC page (for example [[source/@sarolAssessing...]] in an older node) opens the current page of the same citekey.
+for (const name of archivedSrc) {
+  const ck = name.replace(/^archive[-_ ]*/i, "").replace(/^@/, "");
+  const cur = rawNodes.find((n) => n.type === "SRC" && (n.frontmatter?.citekey === ck || n.filename === ck));
+  if (cur) titleToId.set(`@${ck}`.toLowerCase(), cur.id);
+}
+
+// Quality-signal screenshots that SRC pages link to ([[pipeline/provenance/quality-signal-screenshots/<citekey>/<file>.jpg|image]]): they become links to /quality-signals/<citekey>/<file>
+// and are copied to public/quality-signals with the rest of the quality-signal screenshots.
+const QS_LINKED = new Set();
 
 function resolveWikilink(rawTarget) {
   // rawTarget is the text between [[ and ]], possibly "Target|Alias" and "Target#^anchor" / "Target#Section"
@@ -367,6 +381,11 @@ function rewriteBody(body) {
   // rewrite [[Target|Alias]] / [[Target#^anchor]] / [[Target]]
   text = text.replace(/\[\[([^\]]+)\]\]/g, (whole, inner) => {
     const [targetRaw, aliasRaw] = inner.split("|");
+    const qs = targetRaw.trim().match(/quality-signal-screenshots\/([A-Za-z0-9][A-Za-z0-9._-]*)\/([A-Za-z0-9][A-Za-z0-9._-]*\.(?:jpe?g|png))$/i);
+    if (qs) {
+      QS_LINKED.add(`${qs[1]}/${qs[2]}`);
+      return `[${(aliasRaw || "image").trim()}](/quality-signals/${qs[1]}/${qs[2]})`;
+    }
     const target = targetRaw.split("#")[0].trim();
     let id = titleToId.get(target.toLowerCase());
     if (!id && target.includes("/")) id = titleToId.get(target.slice(target.lastIndexOf("/") + 1).toLowerCase());
@@ -622,6 +641,20 @@ if (fs.existsSync(LABELS_SRC)) {
           }
         : {}),
     };
+  }
+
+  // Screenshots that SRC pages link to, whether or not the JSON points at them.
+  for (const rel of QS_LINKED) {
+    const [dir, file] = rel.split("/");
+    const from = path.join(SHOT_SRC, dir, file);
+    if (fs.existsSync(from)) {
+      fs.mkdirSync(path.join(SHOT_OUT, dir), { recursive: true });
+      fs.copyFileSync(from, path.join(SHOT_OUT, dir, file));
+      shotsCopied++;
+    } else {
+      shotsMissing++;
+      console.warn(`WARNING: SRC page links to a missing quality-signal screenshot: ${rel}`);
+    }
   }
 
   // Without the vault JSON, keep whatever lib file is already there (it is
