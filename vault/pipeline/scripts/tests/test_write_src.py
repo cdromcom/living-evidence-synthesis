@@ -33,7 +33,7 @@ GOOD = f'''> [!success] **Summary**
 - [[Q-Q1]] asks how accurate Alpha is.
 
 ### 🔬 Methods
-- [[E-F1]] **Design.** A toy comparison of three models.
+- **Design.** A toy comparison of three models.
 - **Sample.** 112 reviews in total (Section 1, p. 1).
 - **Procedure.**
   1. The authors ran each model once.
