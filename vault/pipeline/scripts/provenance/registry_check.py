@@ -45,6 +45,11 @@ def check_one(r: dict) -> dict:
             sm = d['protocolSection']['statusModule']
             out.update(checked_by='clinicaltrials.gov API v2', title=d['protocolSection']['identificationModule'].get('briefTitle'), registration_date=sm.get('studyFirstSubmitDate'),
                        study_start=(sm.get('startDateStruct') or {}).get('date'), overall_status=sm.get('overallStatus'), date_label='first submitted')
+    elif r['registry'] == 'AsPredicted':   # no API: the public page is opened and its 'Created' date is read when the page prints one
+        from _http import fetch
+        f = fetch('GET', f"https://aspredicted.org/{r['id']}", retries=2, timeout=30); m = re.search(r'Created:?\s*([0-9]{4}-[0-9]{2}-[0-9]{2}|[0-9]{1,2}/[0-9]{1,2}/[0-9]{4})', f['text'] or '')
+        out.update(http_status=f['status'], response_sha256=f['sha256'], api_url=f['final_url'], error=f['error'], checked_by='aspredicted.org page' if f['status'] == 200 else 'link only')
+        if f['status'] == 200 and m: out.update(registration_date=m.group(1) if '-' in m.group(1) else None, date_label='created')
     return out
 
 

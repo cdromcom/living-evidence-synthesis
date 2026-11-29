@@ -29,7 +29,7 @@ You write the SRC (source) page of one research paper for a living evidence synt
 - Never invent a link to a paper, a URL, a figure or a DOI that is not in the material.
 
 ## Voice and layout (JP's rules, 2026-11-25)
-- Plain words a high-school graduate follows. Active voice. Sentences of 25 words or fewer. No nested parentheses. No arrows and no slashes in prose; write "and then", "or", "compared to". No em dashes anywhere; use commas, periods, colons or parentheses.
+- Plain words a high-school graduate follows. Active voice. Sentences of 25 words or fewer. No nested parentheses. No arrows and no slashes in prose; write "and then", "or", "compared to". No em dashes anywhere; use commas, periods, colons or parentheses. Never write a word in all capitals, even when the paper prints a label that way (ACCURATE, NOT_ACCURATE, MAJOR): write it in lowercase or sentence case, with an underscore replaced by a space ("accurate", "not accurate"). Short acronyms of model, tool and metric names stay as printed.
 - Define each metric and acronym once, at first use, in a few words: kappa (Cohen's kappa runs from 0, chance level, to 1, perfect agreement); F1 (runs from 0 to 1, higher is better); LLM (large language model).
 - Skimmable: bullets for everything except the question, numbered list for the procedure, short paragraphs of three sentences or fewer. A reader gets the point from the first words of each bullet.
 - **Lead with the linked node.** In every bullet that cites a node, the `[[link]]` is the first thing in the bullet (a bold lead comes after it). Never put the link at the end.

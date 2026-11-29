@@ -7,6 +7,16 @@ Chronological log of all concrete changes (additions, deletions, edits) made to 
 
 ---
 
+## 2026-11-26 to 2026-11-28 — Model procedure in config, linked screenshots, SRC writer, subset resume
+
+Claude Sonnet 5.5 with JP. Working log: [[LOG]] (section "2026-11-28 recovery after restart").
+- Model roles are set in `pipeline/config/models.json`: Gemini 4 Neon extracts, GPT-6.2 Sol rechecks and drafts alone (no debate), Claude Sonnet 5.5 adjudicates, Neon and Claude Opus 5.5 rate quality signals with Sol adjudicating (JP, 2026-11-28). Decision models: Perplexity Decider 1.3, Liquid d1.2-ultra, Baseten bison-1 (shadow).
+- Screenshots are linked, not embedded: `run_to_gsheet.py --link-images DIR --link-map JSON`, files in the Drive folder `SysRev LLMApp (LIVES)/06 Screenshots/<run>/<paper>/<kind>/` (JP, 2026-11-27).
+- New scripts: `write_src.py` (SRC pages, batch mode) and `resume_subset.py` (rerun only some papers of a run). Runs: `2026-11-27_batch04` (Bougie, Tyser) finished, $4.36; `2026-11-27_batch02` finished Woelfle and Sarol ($5.23 on 2026-11-27) and was completed for Bougie and Tyser on 2026-11-28 with `resume_subset.py` (total $9.88; cap raised from $12.00 to $13.50 with JP's approval). Quality signals differ inside batch02: Woelfle and Sarol were rated by Neon (high) with Sol fallback, Bougie and Tyser by Neon (medium) and Opus 5.5 (medium) with Sol deciding disagreements, because models.json changed on 2026-11-28 (JP chose to keep this mixed and label it in the ABOUT tab).
+- Documentation pass: Welcome and the Skill files now describe this procedure; the older debate and three-rater text is marked as superseded.
+
+---
+
 ## 2026-11-23 to 2026-11-25 — Decision-model benchmark, pipeline v2, provenance, quality-signal tooling, web app changes
 
 Claude Opus 5.5 (early) and Claude Sonnet 5.5 (later), with subagents, in one Claude Code session with JP. Prompts: [[2026-11-24-session-prompt-log]]. Working log: [[LOG]] (section "2026-11-23 to 2026-11-25 session"). Remaining work: `pipeline/misc/evd-validation/TODO.md`.
@@ -1258,3 +1268,4 @@ Goal: validate the new SKILL Step 3b across varied papers before doing all 28. P
 - EvidencePatterns archived and removed from the pipeline, scripts, MkDocs and the web app; the extraction now finds each paper's own questions; cap raised to $8 for the pilot; pilot run 1 started. See `misc/evd-validation/LOG.md`.
 - 2026-11-26: Liquid d1.2-ultra replaced d1-ultra as the decision model (it also reads images). Verification layer (Sonnet 5.5, Perplexity, d1.2-ultra on every PICOST slot, quote, QUE, CLM, CVT and quality rating), Methods context for PICOST checks, numbers check with screenshot lookup, failure analysis by Opus 5.5, labeling queue. EVD rules changed: one or two sets of parentheses, no brackets, no all caps, F1 score instead of precision, recall, macro-F1 and micro-F1. Quotes without digits are checked by Sonnet 5.5. See `misc/evd-validation/LOG.md`.
 - 2026-11-27: maximum-accuracy quality tables (three raters), TRIPOD-LLM rows, verification cascade, d1.3-ultra resolver, bison-1 shadow verifier, table-cell repair, derotation, any-cell scoring, docx reader, LIVES-DP Explorer. Lean model plan proposed by JP (pending validation).
+- 2026-11-28: Quality Signals table in SRC pages (sources A, B, P, C, L, F, S), Sol adjudicates rater disagreements, 8 TRIPOD rows no longer re-rated, Sample Size Justification and Uncertainty Intervals renamed rows, live-link checks, Pangram once per paper, repository data check (GitHub, GitLab, Codeberg), dataset host checks (Figshare, Dataverse, OpenNeuro, Mendeley Data, Kaggle), "Analysis unavailable" for code on other hosts, grounding quotes for scripted rows. See `misc/evd-validation/LOG.md`.

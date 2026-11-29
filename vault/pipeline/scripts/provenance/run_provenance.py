@@ -5,7 +5,7 @@ pipeline/provenance/provenance-quality-signals.json (see store.py).
 Another program can call collect(pdf_path, citekey, doi=None, title=None, vendors=()) and gets the list of items back."""
 import argparse, re, sys, time, unicodedata
 from pathlib import Path
-import _http, store, link_check, openalex, crossref, doaj, opencitations, pubpeer, code_checker, data_checker, fair_checker, registry_check, howfairis_check
+import github_data_checker, live_links, _http, store, link_check, openalex, crossref, doaj, opencitations, pubpeer, code_checker, data_checker, fair_checker, registry_check, howfairis_check
 from store import make_item
 
 LAST_RUN = {}
@@ -223,6 +223,18 @@ def items_data(results):
     return out
 
 
+def item_github_data(items):
+    """Dataset quality for data hosted on GitHub (JP, 2026-11-28): six criteria, score 0 to 5. Uses the GitHub links the data-repo item found; no item when there is none."""
+    hints = [h for i in items if i['id'] == 'data-repo' for h in (i.get('data') or {}).get('github_hosted_data_hints', [])]
+    seen, checks = set(), []
+    for u in hints:
+        p = code_checker.parse_repo(u)
+        if p and p not in seen: seen.add(p); checks.append(github_data_checker.check(u))
+    if not checks: return []
+    ok = [c for c in checks if c.get('assessed')]
+    return [item('fair-data-github', 'Data quality (GitHub-hosted data)', 'GitHub API, Zenodo', 'ok' if ok else 'unavailable', ' '.join(github_data_checker.summarize(c) for c in checks), 'Score = criteria 1 to 5 met; criterion 6 (size and count) is information only. Not FAIR-Checker.', checks[0].get('url', ''), None, None, {'checks': checks})]
+
+
 def item_registration(ex, paper_date):
     r = registry_check.check(ex['body_text'], [l for l in ex['links'] if not l['in_references']], paper_date)
     regs = r['registrations']
@@ -257,8 +269,10 @@ def collect(pdf_path, citekey, doi=None, title=None, vendors=()):
     items += guarded('code-repo', 'Code', 'code_checker', lambda: items_code(results, paper_date))
     items += guarded('data-repo', 'Data', 'data_checker', lambda: items_data(results))
     items += [guarded('registration', 'Registration', 'registry_check', lambda: [item_registration(ex, paper_date)])[0]]
+    items += guarded('fair-data-github', 'Data quality (GitHub)', 'github_data_checker', lambda: item_github_data(items))
+    items += guarded('live-links', 'Live links', 'live_links', lambda: [live_links.item(items)])
     order = ['retraction', 'author-track-record', 'self-citation', 'references-retracted', 'doaj', 'citations', 'pubpeer', 'peer-review-status', 'links']
-    rank = lambda i: (order.index(i['id']) if i['id'] in order else (len(order) + int(i['id'][5:]) if i['id'].startswith('link-') else len(order) + 10000 + ['code-repo', 'data-repo', 'fair-code', 'fair-data', 'registration', 'funding-affiliations'].index(i['id']) if i['id'] in ['code-repo', 'data-repo', 'fair-code', 'fair-data', 'registration', 'funding-affiliations'] else 99999))
+    rank = lambda i: (order.index(i['id']) if i['id'] in order else (len(order) + int(i['id'][5:]) if i['id'].startswith('link-') else len(order) + 10000 + ['code-repo', 'data-repo', 'fair-code', 'fair-data', 'registration', 'live-links', 'funding-affiliations'].index(i['id']) if i['id'] in ['code-repo', 'data-repo', 'fair-code', 'fair-data', 'registration', 'funding-affiliations'] else 99999))
     items.sort(key=rank)
     LAST_RUN.update(requests=_http.STATS['requests'], cache_hits=_http.STATS['cache_hits'], seconds=round(time.time() - t0, 1), title=oa.get('title') or title, doi=doi_final,
                     how=(oa.get('how') or {}).get('route'), links=len(results))

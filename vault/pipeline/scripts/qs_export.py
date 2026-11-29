@@ -50,12 +50,18 @@ def run_code_checks(M, log=print):
         t0 = time.time(); meta = {}
         pj = M.dir / ck / 'picost.json'
         if pj.exists(): meta = json.loads(pj.read_text(encoding='utf-8')).get('paper', {})
-        key = SR.resolve_citekey(ck, meta.get('title', ''), meta.get('year', '')) or ck; pdf = S.ex(p['pdf']); items = []; err = None
+        key = SR.resolve_citekey(ck, meta.get('title', ''), meta.get('year', ''), meta.get('doi', ''), meta.get('authors', '')) or ck; pdf = S.ex(p['pdf']); items = []; err = None
         if RP:
             try: items += RP.collect(pdf, key, doi=meta.get('doi') or None, title=meta.get('title'), vendors=('OpenAI', 'Anthropic', 'Google', 'Meta', 'Mistral'))
             except Exception as e: err = f'{type(e).__name__}: {e}'; items.append({'id': 'provenance-error', 'label': 'Provenance checks', 'tool': 'run_provenance.py', 'status': 'unavailable', 'result': 'The provenance checks could not run.', 'detail': err[:300], 'url': '', 'checked_utc': now(), 'http_status': None})
+        try:   # JP, 2026-11-28: Pangram runs with every Quality Signals run, at most once per paper (a stored result for the same PDF is reused)
+            import ai_writing; items.append(ai_writing.item(pdf, load_store().get('papers', {}).get(key, {}).get('provenance', [])))
+        except Exception as e: items.append({'id': 'ai-writing', 'label': 'AI-writing check', 'tool': 'Pangram', 'status': 'unavailable', 'result': 'The AI-writing check could not run.', 'detail': f'{type(e).__name__}: {e}'[:200], 'url': '', 'checked_utc': now(), 'http_status': None, 'response_sha256': None, 'data': {}})
         try: items.append(stat_item(pdf))
         except Exception as e: items.append({'id': 'stat-checks', 'label': 'Statistical accuracy (scripted)', 'tool': 'stat_checks.py', 'status': 'unavailable', 'result': 'The statistics checks could not run.', 'detail': f'{type(e).__name__}: {e}'[:300], 'url': '', 'checked_utc': now(), 'http_status': None})
+        try:   # JP, 2026-11-28: every scripted row gets grounding quotes (sentence from the PDF, text read from the checked source); built from the items above, no model call
+            import quotes as _q; items.append(_q.item(pdf, items))
+        except Exception as e: items.append({'id': 'script-quotes', 'label': 'Grounding quotes for scripted rows', 'tool': 'quotes.py', 'status': 'unavailable', 'result': 'The grounding quotes could not be built.', 'detail': f'{type(e).__name__}: {e}'[:200], 'url': '', 'checked_utc': now(), 'http_status': None, 'response_sha256': None, 'data': {}})
         store = load_store(); pp_ = store['papers'].setdefault(key, {'citekey': key}); pp_.update(title=meta.get('title', ''), doi=meta.get('doi', ''), checked_utc=now())
         have = {i['id']: i for i in pp_.get('provenance', [])}
         for i in items: have[i['id']] = i
@@ -88,7 +94,7 @@ def summary_sentence(final, rows, agg, checks):
 
 def export_paper(M, ck, log=print):
     p = M.m['papers'][ck]; pj = M.dir / ck / 'picost.json'; meta = json.loads(pj.read_text(encoding='utf-8')).get('paper', {}) if pj.exists() else {}
-    key = SR.resolve_citekey(ck, meta.get('title', ''), meta.get('year', '')) or ck
+    key = SR.resolve_citekey(ck, meta.get('title', ''), meta.get('year', ''), meta.get('doi', ''), meta.get('authors', '')) or ck
     qf = M.dir / ck / 'quality_signals.json'
     if not qf.exists(): return None
     q = json.loads(qf.read_text(encoding='utf-8')); raws = q['raw']; aggs = {a['signal']: a for a in q['aggregate']}

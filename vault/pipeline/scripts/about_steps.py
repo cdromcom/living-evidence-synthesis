@@ -41,7 +41,7 @@ def _ex(d, M):
     def two_c():
         for k in P:
             fl = P[k].get('flagged') or []
-            if not fl: continue
+            if not fl or not (d / k / 'picost.json').exists(): continue
             pj = {f['id']: f for f in _j(d / k / 'picost.json')['findings']}
             fx = next((pj[i] for i in fl if len(pj[i].get('flags', [])) > 1), pj[fl[0]])
             return f"{short(k)}, finding {fx['id']}: flags {', '.join(fx.get('flags', []))}. {len(fl)} of {len(pj)} findings of this paper were sent to the recheck."
@@ -57,6 +57,7 @@ def _ex(d, M):
     safe('3b', three_b)
     def recheck():
         for k in P:
+            if not (d / k / 'picost.json').exists(): continue
             dis = P[k].get('disagreements') or []; adj = {x['id']: x for x in (P[k].get('adjudication') or {}).get('adjudications', [])}
             rc = {x['id']: x for x in (P[k].get('recheck') or {}).get('findings', [])}; pj = {f['id']: f for f in _j(d / k / 'picost.json')['findings']}
             for i in dis:

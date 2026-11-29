@@ -190,7 +190,9 @@ N = {
  'Signal': 'Name of the quality signal being rated.', 'Rater': 'The AI model that gave this rating.', 'Counted in the vote': 'yes when the rating counts toward the majority; benchmark-only otherwise.',
  'Rating': 'The rating this model gave.', 'Quote': 'The passage the model quoted as evidence, copied from the PDF text.', 'Locator': 'Section and page of the quote.', 'Quote found in PDF': 'Whether the quote was located in the PDF text.',
  'Quote highlighted and boxed in the PDF (image)': 'Page image with the quote highlighted.', 'Votes': 'Ratings given and how many raters gave each.', 'Majority': 'The rating chosen by most raters.',
- 'Agreement': 'Whether the raters agreed, or which one the adjudicator sided with.', 'Quotes not found': 'Number of quotes behind this signal that were not found in the PDF.',
+ 'Agreement': 'Whether the raters agreed, or which one the adjudicator sided with.', 'Second look (yes/no)': 'yes when the first rater was not confident (or the raters disagreed) and a fallback rater or adjudicator was asked about this signal. A value copied from the pipeline result, not a formula.',
+ 'Started (UTC)': 'When the pipeline stage began, as recorded by the runner (UTC).', 'Ended (UTC)': 'When the pipeline stage ended, as recorded by the runner (UTC).',
+ 'Quotes not found': 'Number of quotes behind this signal that were not found in the PDF.',
  # question groups
  'group id': 'Identifier of a group of similar research questions.', 'level': 'Position in the question hierarchy: primary, secondary or tertiary.', 'parent group id': 'The broader group this group sits under.',
  'unified question': 'One question worded to cover all members of the group.', 'member paper': 'The paper a member question comes from.', 'member id': 'Identifier of the member question.', 'member wording': 'The question as the paper wrote it.',

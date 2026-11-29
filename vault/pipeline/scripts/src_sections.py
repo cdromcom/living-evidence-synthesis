@@ -12,6 +12,7 @@ one status glyph alone, which it draws as a dot).
   ai_use_table(...)                         collapsed callout 'AI use': one row per model"""
 import json, re
 from pathlib import Path
+from urllib.parse import urlparse
 import call_logger as cl, config as C
 
 VAULT = cl.VAULT; STORE = VAULT / 'pipeline' / 'provenance' / 'provenance-quality-signals.json'; SHOTS = 'pipeline/provenance/quality-signal-screenshots'
@@ -28,7 +29,8 @@ QA_ROWS = [
     ('train-dev-test', 'Train/dev/test hygiene', 'are data splits kept separate?'),
     ('multiple-comparisons', 'Multiple-comparisons correction', 'controlled for repeated testing?'),
     ('human-baseline', 'Human-baseline comparability', 'is there a human reference point?'),
-    ('confidence-intervals', 'Confidence Intervals', 'are point estimates accompanied by an interval?'),
+    ('statistical-power', 'Sample Size Justification', 'does the paper give any justification for the sample size it used?'),
+    ('confidence-intervals', 'Uncertainty Intervals', 'are point estimates accompanied by an interval (confidence, prediction, credibility)?'),
     ('chance-corrected-metrics', 'Chance-Corrected Metrics', 'does agreement or accuracy correct for chance?'),
     ('spin', 'Hype/spin', 'are null or negative findings framed plainly?'),
     ('statistic-accuracy', 'Statistical Accuracy', "do the paper's own reported numbers check out?"),
@@ -36,7 +38,7 @@ QA_ROWS = [
     ('code-quality-fair', 'Code Quality', 'does the released code follow FAIR-software practices?'),
     ('data-quality-fair', 'Data Quality', 'is the released dataset FAIR?'),
 ]
-RISK_EMOJI = {'low-risk': '🟢', 'some-concerns': '🟡', 'high-risk': '🔴', 'addressed': '🟢', 'partial': '🟡', 'unresolved': '🟡', 'not-addressed': '🔴', 'not-done': '🔴', 'not-applicable': '➖', 'exploratory': '🟡', 'disclosed': '🟢', 'not-disclosed': '🔴'}
+RISK_EMOJI = {'low-risk': '🟢', 'some-concerns': '🟡', 'high-risk': '🔴', 'addressed': '🟢', 'partial': '🟡', 'unresolved': '🟡', 'not-addressed': '🔴', 'not-done': '🔴', 'not-applicable': '➖', 'exploratory': '🟡', 'disclosed': '🟢', 'not-disclosed': '🔴', 'justified': '🟢', 'not-justified': '🔴', 'adequate': '🟢', 'confirmatory': '🟢', 'no majority': '❔', 'needs_human': '🧑'}
 TOOL_EMOJI = {'ok': '🟢', 'flag': '🟡', 'unavailable': '➖'}
 TRIPOD_EMOJI = {'fully': '✅', 'partial': '⚠️', 'not-reported': '❌', 'not-applicable': '➖'}
 TRIPOD_FIXED = {'2': ('Abstract', '➖', 'Assessed separately under the TRIPOD-LLM abstract extension, not scored here.'), '17': ('Performance', 'per-EVD', 'Reported per EVD; see each EVD node of this paper.')}
@@ -112,6 +114,100 @@ def tripod_table(paper, printed, start=1):
         s = items[i]; n[0] += 1; k = f'S-{n[0]:02d}'; keys.append((k, 'tripod-' + i)); name = s['label'].split(': ', 1)[-1]
         out.append(f"| **{i}** | {name} | {TRIPOD_EMOJI.get(s['final'], '➖')} | {cell(evidence_cell(s, k, printed, TRIPOD_WORD))} |")
     return '\n'.join(out) + '\n', keys
+
+# ---------------------------------------------------------------- Quality signals table (JP, 2026-11-28)
+# Source of each row (pipeline/misc/evd-validation/2026-11-28-quality-signals-matching-list.md): A = copied from the Quality appraisal table, B = copied from the TRIPOD-LLM table (value unchanged),
+# P = Prompt Engineering rule from TRIPOD 9a and 6c, C = rated by the two raters (Sol decides differences), L = live-link check, F = FAIR score, S = script.
+SIG_ROWS = [
+    ('Validity', 'A', 'construct-validity', None), ('Validity', 'A', 'internal-validity', None), ('Validity', 'A', 'external-validity', None), ('Validity', 'A', 'statistical-rigor', None), ('Validity', 'A', 'reproducibility', None),
+    ('Rigor', 'A', 'baseline-adequacy', None), ('Rigor', 'A', 'human-baseline', None), ('Rigor', 'A', 'train-dev-test', None), ('Rigor', 'A', 'data-leakage', None), ('Rigor', 'A', 'multiple-comparisons', None), ('Rigor', 'A', 'statistical-power', None),
+    ('Rigor', 'C', 'ablation-experiments', None), ('Rigor', 'C', 'confidence-intervals', None), ('Rigor', 'C', 'chance-corrected-metrics', None), ('Rigor', 'C', 'study-type', None), ('Rigor', 'P', 'prompt-engineering', None),
+    ('Transparency', 'C', 'effect-size', None), ('Transparency', 'C', 'exact-p-values', None),
+    ('Integrity', 'C', 'spin', None), ('Integrity', 'B', 'ethical-approval', '13'), ('Integrity', 'B', 'funding-disclosure', '14a'), ('Integrity', 'B', 'coi-disclosure', '14b'), ('Integrity', 'S', 'ai-writing-check', None),
+    ('Openness', 'B', 'registration', '14d'), ('Openness', 'B', 'protocol', '14c'), ('Openness', 'B', 'code-check', '14f'), ('Openness', 'B', 'data-repo-check', '14e'),
+    ('Openness', 'L', 'live-code', 'code'), ('Openness', 'L', 'live-data', 'data'), ('Openness', 'L', 'live-registration', 'registration'),
+    ('Openness', 'F', 'code-quality-fair', None), ('Openness', 'F', 'data-quality-fair', None), ('Statistics', 'S', 'statistic-accuracy', None),
+]
+LIVE_NAME = {'live-code': 'Code link live', 'live-data': 'Dataset link live', 'live-registration': 'Registration or protocol link live'}
+PROMPT_LEVELS = {1: 'Level 1: none', 2: 'Level 2: some', 3: 'Level 3: extensive'}
+
+
+def prompt_engineering_level(r9a, r6c):
+    """Prompt Engineering from TRIPOD 9a (prompt design) and 6c (inference settings and prompting). 3 when both are fully reported, 1 when both are not reported (or not applicable), 2 otherwise.
+    Returns None when either value is missing or needs a person."""
+    ok = ('fully', 'partial', 'not-reported', 'not-applicable')
+    if r9a not in ok or r6c not in ok: return None
+    a, b = ('not-reported' if x == 'not-applicable' else x for x in (r9a, r6c))
+    return 3 if a == b == 'fully' else 1 if a == b == 'not-reported' else 2
+
+
+def live_value(paper, kind):
+    it = next((p for p in paper.get('provenance', []) if p['id'] == 'live-links'), None)
+    if not it: return '➖ Not checked', 'The live-link check has not run for this paper.'
+    rows = (it.get('data') or {}).get(kind) or []; when = (it.get('checked_utc') or '')[:10]
+    if not rows: return '➖ No link in the paper', f'No {kind} link was found in the main text (checked {when}).'
+    bad = [r for r in rows if r['label'] != 'live']
+    ev = '; '.join(f"{r['url']} {r['label']} (HTTP {r['http_status']})" for r in rows) + f' (checked {when})'
+    if not bad: return '🟢 Live', ev
+    return ('🟡 ' if all(r['label'].startswith(('blocked', 'no answer')) for r in bad) else '🔴 ') + words(bad[0]['label']), ev
+
+
+def fair_value(paper, kind):
+    prov = {p['id']: p for p in paper.get('provenance', [])}
+    if kind == 'code-quality-fair':
+        it = prov.get('fair-code'); hf = [h for h in ((it or {}).get('data') or {}).get('howfairis', []) if h.get('top/code-quality-fair') is not None]
+        if hf: return f"{hf[0]['top/code-quality-fair']} of 5 (howfairis)", cell(shorten(it['result'], 200))
+        hosts = {re.sub(r'^www\.', '', urlparse(k.get('repo', '')).netloc.lower()) for k in ((it or {}).get('data') or {}).get('indicators', []) if k.get('repo')}
+        other = sorted(h for h in hosts if h and h not in ('github.com', 'gitlab.com'))
+        if other and not hosts - set(other): return '➖ Analysis unavailable', cell(f"The code is on {', '.join(other)}; code quality analysis is not available for this host yet.")
+        return '➖ Not assessed', cell(shorten((it or {}).get('result') or 'No code repository link was found.', 160))
+    gd = prov.get('fair-data-github'); gc = [c for c in ((gd or {}).get('data') or {}).get('checks', []) if c.get('assessed')]
+    if gc and not [f for f in ((prov.get('fair-data') or {}).get('data') or {}).get('fair_checker', []) if f.get('assessed')]:
+        return f"{max(c['score'] for c in gc)} of 5 (repository data check)", cell(shorten(gd['result'], 330))
+    it = prov.get('fair-data'); fc = [f for f in ((it or {}).get('data') or {}).get('fair_checker', []) if f.get('assessed')]
+    if fc: return f"{fc[0]['raw_total']} of {fc[0]['raw_max']} (FAIR-Checker)", cell(shorten(it['result'], 200))
+    return '➖ Not assessed', cell(shorten((it or {}).get('result') or 'No dataset link was found.', 160))
+
+
+def signals_table(paper, printed, qa_keys, tr_keys, start):
+    """## Quality signals: Group, Signal, Value, Where the answer comes from, Evidence. Rows follow the matching list approved by JP on 2026-11-28; a row copied from another table shows that table's value unchanged.
+    Returns (markdown, new keys). qa_keys and tr_keys are the (key, signal id) lists of the two tables above it."""
+    import signal_registry as SR
+    sigs = paper['signals']; keys = []; n = [start - 1]; kmap = {sid: k for k, sid in list(qa_keys) + list(tr_keys)}
+    def newkey(sid): n[0] += 1; k = f'S-{n[0]:02d}'; keys.append((k, sid)); return k
+    out = ['## Quality signals', '', '> [!info] One row per signal. A row copied from the Quality appraisal or TRIPOD-LLM table shows that row\'s value unchanged and its S-key; rows no table covers were rated by two models with a third deciding differences; link, FAIR and statistics rows come from scripts.',
+           '> Prompt Engineering is Level 1 (none) when TRIPOD items 9a and 6c are both not reported, Level 3 (extensive) when both are fully reported, Level 2 (some) otherwise.', '', '| Group | Signal | Value | Where the answer comes from | Evidence |', '| --- | --- | --- | --- | --- |']
+    lvl = {'low': 0, 'medium': 0, 'high': 0}; tone = {'low-risk': 'low', 'addressed': 'low', 'justified': 'low', 'some-concerns': 'medium', 'partial': 'medium', 'unresolved': 'medium', 'high-risk': 'high', 'not-addressed': 'high', 'not-justified': 'high'}
+    def row(g, name, v, src, ev): out.append(f'| {g} | **{name}** | {v} | {src} | {cell(ev)} |')
+    for g, kind, sid, arg in SIG_ROWS:
+        if kind == 'L': v, ev = live_value(paper, arg); row(g, LIVE_NAME[sid], v, 'script: link opened now', ev); continue
+        if kind == 'F': v, ev = fair_value(paper, sid); row(g, SR.label_for(sid), v, 'script (howfairis)' if sid.startswith('code') else ('script (repository data check)' if 'data check' in v and 'FAIR-Checker' not in v else 'script (FAIR-Checker)'), ev); continue
+        if kind == 'P':
+            a, b = sigs.get('tripod-9a'), sigs.get('tripod-6c'); L = prompt_engineering_level(a and a['final'], b and b['final'])
+            row(g, SR.label_for(sid), PROMPT_LEVELS[L] if L else '🧑 Needs a person', 'rule on TRIPOD 9a and 6c', f"9a: {TRIPOD_WORD.get(a and a['final'], a and a['final'])} [{kmap.get('tripod-9a', '')}]; 6c: {TRIPOD_WORD.get(b and b['final'], b and b['final'])} [{kmap.get('tripod-6c', '')}]"); continue
+        if kind == 'S':
+            s = sigs.get(sid)
+            if sid == 'ai-writing-check':
+                it = next((p for p in paper.get('provenance', []) if p['id'] == 'ai-writing'), None); d = (it or {}).get('data') or {}
+                if not it or it.get('status') == 'unavailable': row(g, SR.label_for(sid), '➖ Not run', 'script (Pangram)', cell(shorten((it or {}).get('result') or 'Pangram has not run for this paper.', 160))); continue
+                row(g, SR.label_for(sid), ('🟢 ' if d.get('label') == 'mostly human' else '🟡 ' if d.get('label') == 'some AI-like text' else '🔴 ') + words(d.get('label', '')) + f" ({d.get('fraction_ai', 0) * 100:.0f}% AI)", 'script (Pangram)', cell(shorten(it['result'], 230))); continue
+            row(g, SR.label_for(sid), f"{TOOL_EMOJI.get(tool_status(paper, s), '➖')} " + ('Nothing flagged' if tool_status(paper, s) == 'ok' else 'Clues for a person' if tool_status(paper, s) == 'flag' else 'Not available') if s else '➖ Not in the export', 'script (stat_checks)', cell(shorten((s or {}).get('summary') or '', 200))); continue
+        if kind == 'B':
+            s = sigs.get('tripod-' + arg)
+            if not s: row(g, SR.label_for(sid), '➖ Not in the export', f'TRIPOD-LLM item {arg}', ''); continue
+            row(g, SR.label_for(sid), f"{TRIPOD_EMOJI.get(s['final'], '🧑')} {TRIPOD_WORD.get(s['final'], words(s['final']))}", f'TRIPOD-LLM table, item {arg}', f"Same value as TRIPOD-LLM item {arg} [{kmap.get('tripod-' + arg, '')}]"); continue
+        s = sigs.get(sid)
+        if not s: row(g, SR.label_for(sid), '➖ Not in the export', 'Quality appraisal table' if kind == 'A' else 'two raters', ''); continue
+        v = f"{RISK_EMOJI.get(s['final'], '➖')} {words(s['final'])}"
+        if kind == 'A':
+            k = kmap.get(sid) or newkey(sid); row(g, SR.label_for(sid), v, 'Quality appraisal table', f'Same value as the Quality appraisal row [{k}]')
+            if tone.get(s['final']): lvl[tone[s['final']]] += 1
+        else: row(g, SR.label_for(sid), v, 'two raters' + (', decided by Sol' if s.get('agreement') in ('adjudicated', 'sol-sided', 'fallback') else ''), evidence_cell(s, newkey(sid), printed))
+    tr = paper.get('tripod') or {}
+    row('Summary', 'Quality appraisal count', f"{lvl['low']} low, {lvl['medium']} medium, {lvl['high']} high", 'script (counted from the A rows)', 'Rows copied from the Quality appraisal table with a risk or addressed value.')
+    row('Summary', 'TRIPOD-LLM compliance', f"{tr.get('pct', 'n/a')}% ({tr.get('level', 'n/a')})" if tr else '➖ Not in the export', 'script (counted from the TRIPOD-LLM table)', f"{tr.get('fully', 0)} fully, {tr.get('partial', 0)} partial, {tr.get('not-reported', 0)} not reported, {tr.get('not-applicable', 0)} not applicable.")
+    return '\n'.join(out) + '\n', keys
+
 
 
 def provenance_table(paper, keys, citekey, doc_has_shot=lambda rel: True):

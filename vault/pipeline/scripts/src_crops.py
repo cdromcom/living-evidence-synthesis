@@ -13,7 +13,7 @@ import fitz
 fitz.TOOLS.mupdf_display_errors(False)
 
 LABEL = {'table': r'(?:Table|TABLE)', 'figure': r'(?:Figure|FIGURE|Fig\.|FIG\.)'}
-DPI = 200; PAD = 6
+DPI = 200; PAD = 6; TEXT_FALLBACK = set()   # (page index, caption y) of tables cut by the text fallback
 
 
 def embed_name(citekey, kind, num, page):
@@ -41,6 +41,7 @@ def _small_text_below(page, rect, body_size, gap=30):
             if b['type'] != 0: continue
             r = fitz.Rect(b['bbox']); text = ' '.join(s['text'] for l in b['lines'] for s in l['spans']).strip()
             if not text or r.y0 < out.y1 - 1 or r.y0 - out.y1 > gap or r.x1 < out.x0 or r.x0 > out.x1: continue
+            if re.match(rf'\s*(?:{LABEL["table"]}|{LABEL["figure"]})\s+\d+\s*[.:]', text) or re.match(r'\s*\d+(?:\.\d+)+\.?\s+\D', text): continue   # the caption of the next table or figure is never a footnote
             n = max(sum(len(s['text']) for l in b['lines'] for s in l['spans']), 1); size = sum(s['size'] * len(s['text']) for l in b['lines'] for s in l['spans']) / n
             norm = ' '.join(text.split())
             if re.match(r'[A-Z][A-Za-z0-9\-]{1,12},\s', norm) and ';' in norm: out |= r; grew = True; continue   # an abbreviation list under the table (AMSTAR, A MeaSurement Tool ...; LLM, large language model)
@@ -55,9 +56,29 @@ def _body_size(page):
     return sizes[len(sizes) // 2] if sizes else 10.0
 
 
+def _table_region_text(page, cap):
+    """Fallback for a table with no ruling lines (PyMuPDF finds no table box): the text blocks that follow the caption in its column while they look like table cells (lines of 32 characters or fewer on average) and lie within 16 points of the block before; footnote lines are added after. (JP, 2026-11-28)"""
+    W = page.rect.width; wide = cap.width > 0.55 * W
+    lo, hi = (0, W) if wide else ((0, W / 2 + 6) if cap.x0 < W / 2 else (W / 2 - 6, W))
+    blocks = sorted((fitz.Rect(b[:4]) for b in _blocks(page)), key=lambda r: r.y0); texts = {tuple(fitz.Rect(b[:4])): b[4] for b in _blocks(page)}
+    reg = fitz.Rect(cap); n = 0
+    for r in blocks:
+        if r.y0 < cap.y1 - 2 or r == cap or r.x0 < lo - 2 or r.x1 > hi + 2: continue
+        if r.y0 - reg.y1 > 16: break
+        if re.match(rf'\s*(?:{LABEL["table"]}|{LABEL["figure"]})\s+\d+\s*[.:]', texts[tuple(r)]): break   # the caption of the next table or figure
+        if re.match(r'\s*\d+\.\d+(?:\.\d+)*\.?\s+\D', texts[tuple(r)]): break   # a numbered section heading such as '5.1 Results'
+        lines = [x for x in texts[tuple(r)].split('\n') if x.strip()]
+        if not lines or sum(len(x) for x in lines) / len(lines) > 32: break
+        reg |= r; n += 1
+    return _small_text_below(page, reg, _body_size(page)) if n else None
+
+
 def _table_region(page, cap):
     tabs = [fitz.Rect(t.bbox) for t in page.find_tables().tables]
-    if not tabs: return None
+    if not tabs:
+        reg = _table_region_text(page, cap)
+        if reg is not None: TEXT_FALLBACK.add((page.number, round(cap.y0)))
+        return reg
     below = [t for t in tabs if t.y0 >= cap.y0 - 2]; above = [t for t in tabs if t.y1 <= cap.y1 + 2]
     t = min(below, key=lambda r: r.y0 - cap.y1) if below and (not above or min(r.y0 - cap.y1 for r in below) <= 60) else (max(above, key=lambda r: r.y1) if above else None)
     if t is None: return None
@@ -102,7 +123,7 @@ def crop_region(doc, kind, num):
     try:
         if kind == 'table':
             reg = _table_region(page, cap)
-            if reg is not None: return (pg, reg, text, 'PyMuPDF table box next to the caption, plus footnote lines'), None
+            if reg is not None: return (pg, reg, text, 'text blocks after the caption (no table box found), plus footnote lines' if (page.number, round(cap.y0)) in TEXT_FALLBACK else 'PyMuPDF table box next to the caption, plus footnote lines'), None
             return None, 'no table box found next to the caption'
         others = [fitz.Rect(t.bbox) for t in page.find_tables().tables]
         reg = _figure_region(page, cap, others)

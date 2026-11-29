@@ -11,7 +11,7 @@ CODE = ("import json,sys\nfrom howfairis import Checker, Repo\nc=Checker(Repo(sy
 
 
 def check(url: str) -> dict:
-    if not any(h in url for h in ('github.com', 'gitlab.com')): return {'top/code-quality-fair': None, 'skipped': 'host not supported by howfairis (github.com and gitlab.com only)'}
+    if not any(h in url for h in ('github.com', 'gitlab.com')): return {'top/code-quality-fair': None, 'skipped': 'analysis unavailable: host not supported by howfairis (github.com and gitlab.com only)'}
     env = dict(os.environ)
     if 'GITHUB_API_TOKEN' not in env:
         t = subprocess.run(['gh', 'auth', 'token'], capture_output=True, text=True).stdout.strip()

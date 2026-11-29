@@ -20,7 +20,7 @@ FUTURE_RE = re.compile(r'will\s+be\s+(made\s+|publicly\s+|made\s+publicly\s+|ope
 TOPIC_RE = re.compile(r'\b(code|data|dataset|datasets|software|materials|availability|repository)\b', re.I)
 
 CODE_HOSTS = ('github.com', 'gitlab.com', 'bitbucket.org', 'codeberg.org', 'gist.github.com', 'sourceforge.net', 'archive.softwareheritage.org', 'colab.research.google.com')
-DATA_HOSTS = ('zenodo.org', 'figshare.com', 'datadryad.org', 'dryad.', 'dataverse', 'kaggle.com', 'data.mendeley.com', 'physionet.org', 'openneuro.org', 'osf.io/data')
+DATA_HOSTS = ('researchbox.org', 'zenodo.org', 'figshare.com', 'datadryad.org', 'dryad.', 'dataverse', 'kaggle.com', 'data.mendeley.com', 'physionet.org', 'openneuro.org', 'osf.io/data')
 REGISTRY_HOSTS = ('osf.io', 'clinicaltrials.gov', 'crd.york.ac.uk', 'aspredicted.org', 'isrctn.com', 'researchregistry.com', 'trialregister.nl', 'anzctr.org.au', 'who.int/clinical-trials-registry-platform')
 DATA_DOI_PREFIXES = ('10.5281/zenodo', '10.6084/m9', '10.5061/dryad', '10.7910/dvn', '10.17605/osf.io')
 SUPPLEMENT_RE = re.compile(r'supplement|appendi|additional[ _-]file|moesm|mmc\d|media-\d|supporting[ _-]information|\bsi\b', re.I)
