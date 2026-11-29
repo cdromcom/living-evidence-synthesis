@@ -60,7 +60,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Human review summary points.
->
+
+### When?
+
 > **Timeframe:** Not reported.
 
 ### Who?

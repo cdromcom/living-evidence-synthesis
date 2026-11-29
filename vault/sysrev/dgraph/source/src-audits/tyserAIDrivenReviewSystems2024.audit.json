@@ -47,9 +47,9 @@
   "judge_usd_batch_price": 0.0,
   "seconds_submit_to_answer": null
  },
- "date_utc": "2026-11-29T06:57:31+00:00",
+ "date_utc": "2026-11-29T07:13:47+00:00",
  "summary": {
-  "flags_for_human_examination": 39,
+  "flags_for_human_examination": 40,
   "numbers": {
    "found_in_paper": 57,
    "not_found": 1,
@@ -81,6 +81,10 @@
   }
  },
  "flags_for_human_examination": [
+  {
+   "kind": "link",
+   "what": "node link [[E-F1]] outside the Question, Evidence, Claims and Caveats lists was removed"
+  },
   {
    "kind": "number",
    "what": "73 not found in the paper text or tables",
@@ -323,7 +327,10 @@
     "V-V8"
    ],
    "unknown_ids": [],
-   "not_linked": []
+   "not_linked": [],
+   "removed_outside_node_lists": [
+    "E-F1"
+   ]
   },
   "numbers": [
    {

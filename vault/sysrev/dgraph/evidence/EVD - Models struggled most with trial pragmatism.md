@@ -66,7 +66,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Human consensus of two independent human raters, benchmarked against Human Rater 1 and Human Rater 2 alone.
->
+
+### When?
+
 > **Timeframe:** LLM queries performed August 2023 to April 2024 (GPT-3.5: Aug 2023; Claude-2 and GPT-4: Sep 2023; Claude-3-Opus and Mixtral-8x22B: Apr 2024).
 
 ### Who?

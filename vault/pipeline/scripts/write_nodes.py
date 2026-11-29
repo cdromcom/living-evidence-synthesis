@@ -151,7 +151,7 @@ def build(n, nodes, notes, ck, short, pic, pdf, pdir, run_id, nid, today, dry, c
         out += ['## Source', '', src, '', '## Description', ''] + qlines + table_grounding(ck, short, nt)
         if f:
             what = f"> **Study design:** {f.get('S', '')}.\n>\n> **Outcome measured:** {f.get('O', '')}.\n>\n> **Tools or models:** {f.get('I', '')}."
-            out += ['## Methods Context', '', '> [!info] From the extraction card; the quotes behind these lines are in the extraction sheet, not yet on this page.', '', '### What?', '', what, '', '### How?', '', f"> **Comparison:** {f.get('C', '')}.\n>\n> **Timeframe:** {f.get('T', '')}.", '', '### Who?', '', f"> **Population:** {f.get('P', '')}.", '']
+            out += ['## Methods Context', '', '> [!info] From the extraction card; the quotes behind these lines are in the extraction sheet, not yet on this page.', '', '### What?', '', what, '', '### How?', '', f"> **Comparison:** {f.get('C', '')}.", '', '### When?', '', f"> **Timeframe:** {f.get('T', '')}.", '', '### Who?', '', f"> **Population:** {f.get('P', '')}.", '']
             nums = f.get('numbers') or []
             out += ['## Other Notes', '', f'> [!info] TRIPOD-LLM item 17 (Performance), EVD-specific. For the other items see [[sysrev/dgraph/source/{ck}#TRIPOD-LLM reporting|the TRIPOD-LLM table of the source page]].', '']
             if nums: out += ['| Measure | Value | Unit | PDF page |', '| --- | --- | --- | --- |'] + [f"| {x.get('label', '')} | {x.get('value', '')} | {x.get('unit', '')} | {x.get('pdf_page', '')} |" for x in nums] + ['']

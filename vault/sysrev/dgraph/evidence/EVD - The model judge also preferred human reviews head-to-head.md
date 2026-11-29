@@ -66,7 +66,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Human evaluator pairwise win rates (Figure 4) and pairwise competing reviewers.
->
+
+### When?
+
 > **Timeframe:** Not reported.
 
 ### Who?

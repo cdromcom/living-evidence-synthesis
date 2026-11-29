@@ -67,7 +67,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** GAR and GAR> using node-edge representations or raw text.
->
+
+### When?
+
 > **Timeframe:** Submissions from ICLR 2022, ICLR 2023, and NeurIPS 2023.
 
 ### Who?

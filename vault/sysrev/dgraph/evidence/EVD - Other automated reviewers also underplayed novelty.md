@@ -64,7 +64,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Human peer reviews (ground truth denominator) and GAR.
->
+
+### When?
+
 > **Timeframe:** Not reported.
 
 ### Who?

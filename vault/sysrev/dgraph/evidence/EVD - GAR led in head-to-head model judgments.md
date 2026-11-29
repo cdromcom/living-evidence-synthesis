@@ -66,7 +66,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Human OpenReview reviewers, AI-Scientist, ReviewerGPT, AI-Review, and OpenReviewer.
->
+
+### When?
+
 > **Timeframe:** Not reported.
 
 ### Who?

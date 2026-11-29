@@ -66,7 +66,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Comparison across the five LLMs.
->
+
+### When?
+
 > **Timeframe:** August 2023 to April 2024.
 
 ### Who?

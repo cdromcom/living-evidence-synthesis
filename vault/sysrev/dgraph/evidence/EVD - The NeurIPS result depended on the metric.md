@@ -66,7 +66,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Human* (NeurIPS 2021 consistency benchmark), Random Decision, Always Reject, AI-Scientist, OpenReviewer, ReviewerGPT, AI-Review.
->
+
+### When?
+
 > **Timeframe:** NeurIPS 2023 submissions (human comparator from 2021).
 
 ### Who?

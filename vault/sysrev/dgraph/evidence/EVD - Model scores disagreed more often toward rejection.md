@@ -59,7 +59,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Average human reviewer ratings as ground truth.
->
+
+### When?
+
 > **Timeframe:** Not reported.
 
 ### Who?

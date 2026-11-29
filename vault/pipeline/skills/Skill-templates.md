@@ -61,7 +61,7 @@ Every EVD has a tier against the research question: **primary** (answers the RQ 
 
 ### Provenance for tables and figures everywhere (JP, 2026-11-24)
 
-Quotes and screenshots are required not only for EVD results but for **every table, figure or design detail cited anywhere**: EVD Methods Context (What / How / Who), EVD Other Notes tables, SRC pages (the TRIPOD-LLM table's Quote column, the Quality Appraisal rows, methods summaries) and any other node. The earlier pages cited method and sample numbers without grounding them; do not repeat that. For each:
+Quotes and screenshots are required not only for EVD results but for **every table, figure or design detail cited anywhere**: EVD Methods Context (What / How / When / Who), EVD Other Notes tables, SRC pages (the TRIPOD-LLM table's Quote column, the Quality Appraisal rows, methods summaries) and any other node. The earlier pages cited method and sample numbers without grounding them; do not repeat that. For each:
 - a verbatim quote with its printed page, and, when the evidence is a table or figure, a line `> Grounding table (Table N, p. X): <one-line caption>` followed by the crop `> ![[<citekey>-table<N>-p<PDFpage>-<idx>.png]]` (cropped to the table or figure and its caption, all rows, columns and panels, per the grounding rules below);
 - the same crop QA as EVD crops (Sol checks it; Sonnet 5.5 settles disputes);
 - on SRC tables, the cited `(Table N, p. X)` next to each value and the crop embedded under the table, so a reader can verify every row.
@@ -94,6 +94,8 @@ nodeID: <UUIDv7 — generate with `python3 -c "import uuid; print(uuid.uuid7())"
 
 ## Methods Context
 
+**PICOST mapping (JP, 2026-11-29).** What? = study design, outcome measured (O) and tools or models (I). How? = comparison (C) and the procedure. When? = timeframe (T), always its own subsection with its own quote below it. Who? = population (P) and sample flow. Each subsection ends with its verbatim quote.
+
 **Line breaks (JP, 2026-11-29):** when a callout in Methods Context carries several PICOST elements (design, outcome, tools, comparison, timeframe, population), each element is its own paragraph inside the callout, separated by a `>` line, so the box is easy to skim. Never run them together on one line. `write_nodes.py` does this.
 
 ### What?
@@ -107,6 +109,12 @@ nodeID: <UUIDv7 — generate with `python3 -c "import uuid; print(uuid.uuid7())"
 > **Procedure:** <step-by-step description of how the measurement was actually carried out — preprocessing, model training, prompt construction, statistical tests, etc.>
 >
 > "<verbatim quote describing the procedure>" (<Author>, <year>, p. <N>)
+
+### When?
+
+> **Timeframe:** <PICOST T: when the data were collected or the outcome measured, the follow-up or evaluation period, model versions and dates, or "not reported">.
+>
+> "<verbatim quote giving the timeframe>" (<Author>, <year>, p. <N>)
 
 ### Who?
 

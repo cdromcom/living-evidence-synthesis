@@ -66,7 +66,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Baseline fine-tuned MultiVerS using reference article title and abstract as evidence, evaluated against human-annotated three-way citation accuracy labels.
->
+
+### When?
+
 > **Timeframe:** Not reported.
 
 ### Who?

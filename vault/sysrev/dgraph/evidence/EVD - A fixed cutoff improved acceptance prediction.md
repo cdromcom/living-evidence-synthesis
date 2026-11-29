@@ -60,7 +60,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Human consistency benchmark (Beygelzimer et al., 2021), AI-Scientist, OpenReviewer, ReviewerGPT, AI-Review, Random Decision, Always Reject.
->
+
+### When?
+
 > **Timeframe:** Submissions from ICLR 2022, ICLR 2023, and NeurIPS 2023.
 
 ### Who?

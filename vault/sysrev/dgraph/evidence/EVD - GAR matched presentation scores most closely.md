@@ -66,7 +66,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Human reviewers (reference standard) and LLM baselines (AI-Scientist, AI-Review, ReviewerGPT, OpenReviewer).
->
+
+### When?
+
 > **Timeframe:** ICLR 2023 submissions.
 
 ### Who?

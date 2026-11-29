@@ -70,7 +70,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Human Rater 2 independent ratings.
->
+
+### When?
+
 > **Timeframe:** Not reported.
 
 ### Who?

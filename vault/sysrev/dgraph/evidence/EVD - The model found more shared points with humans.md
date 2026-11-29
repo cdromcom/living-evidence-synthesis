@@ -59,7 +59,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Human-human review summary point overlap.
->
+
+### When?
+
 > **Timeframe:** Not reported.
 
 ### Who?

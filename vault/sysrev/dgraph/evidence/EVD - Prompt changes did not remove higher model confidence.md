@@ -59,7 +59,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Human reviewers (and GPT-4 contexts P1–P4).
->
+
+### When?
+
 > **Timeframe:** Not reported.
 
 ### Who?

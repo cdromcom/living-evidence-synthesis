@@ -64,7 +64,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Pairwise comparison among human annotators.
->
+
+### When?
+
 > **Timeframe:** Not reported.
 
 ### Who?

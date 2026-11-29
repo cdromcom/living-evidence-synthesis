@@ -59,7 +59,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** GPT-4 review of the unmodified original paper.
->
+
+### When?
+
 > **Timeframe:** Not reported.
 
 ### Who?

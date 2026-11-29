@@ -67,7 +67,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Human consensus of two expert raters, benchmarked against Human Rater 1 alone.
->
+
+### When?
+
 > **Timeframe:** LLM queries performed August 2023 to April 2024.
 
 ### Who?

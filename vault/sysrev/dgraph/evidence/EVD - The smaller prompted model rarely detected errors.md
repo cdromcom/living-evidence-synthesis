@@ -66,7 +66,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Fine-tuned MultiVerS models, GPT-4, and human-annotated three-way citation accuracy labels.
->
+
+### When?
+
 > **Timeframe:** February 2024.
 
 ### Who?

@@ -65,7 +65,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Human evaluator Bradley-Terry rankings (Table 1) and Human peer reviews.
->
+
+### When?
+
 > **Timeframe:** Not reported.
 
 ### Who?

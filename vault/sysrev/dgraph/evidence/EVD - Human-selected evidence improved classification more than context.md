@@ -67,7 +67,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** End-to-end MultiVerS with automatically retrieved top 20 evidence sentences and citance.
->
+
+### When?
+
 > **Timeframe:** Not reported.
 
 ### Who?

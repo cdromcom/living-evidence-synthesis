@@ -66,7 +66,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Human inter-rater reliability between Human Rater 1 and Human Rater 2.
->
+
+### When?
+
 > **Timeframe:** LLM queries performed August 2023 to April 2024.
 
 ### Who?

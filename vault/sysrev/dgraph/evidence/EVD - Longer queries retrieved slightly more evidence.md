@@ -66,7 +66,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Human-annotated evidence sentences in reference articles.
->
+
+### When?
+
 > **Timeframe:** Not reported.
 
 ### Who?

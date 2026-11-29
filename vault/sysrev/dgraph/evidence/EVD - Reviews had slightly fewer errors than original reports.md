@@ -57,7 +57,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Original research articles.
->
+
+### When?
+
 > **Timeframe:** Not reported.
 
 ### Who?

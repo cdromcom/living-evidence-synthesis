@@ -59,7 +59,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** OpenReviewer (GPT-4) and human reviews of unmodified original papers.
->
+
+### When?
+
 > **Timeframe:** Not reported.
 
 ### Who?

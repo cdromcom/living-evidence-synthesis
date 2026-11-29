@@ -59,7 +59,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Cases where BM25 + MonoT5 retrieved no human-annotated gold evidence sentences.
->
+
+### When?
+
 > **Timeframe:** Not reported.
 
 ### Who?

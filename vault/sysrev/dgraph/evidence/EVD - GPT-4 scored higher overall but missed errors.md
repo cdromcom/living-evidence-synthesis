@@ -66,7 +66,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Baseline MultiVerS (title+abstract), best MultiVerS (top 20 retrieved sentences), GPT-3.5-turbo, and human-annotated three-way citation accuracy labels.
->
+
+### When?
+
 > **Timeframe:** February 2024.
 
 ### Who?

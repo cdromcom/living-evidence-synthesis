@@ -60,7 +60,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Original full text of assessed publications.
->
+
+### When?
+
 > **Timeframe:** August 2023 to April 2024.
 
 ### Who?

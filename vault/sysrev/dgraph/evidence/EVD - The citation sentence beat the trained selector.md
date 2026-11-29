@@ -66,7 +66,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Baseline method labeling only the citation sentence (citance) as citation context, evaluated against human-annotated citation contexts.
->
+
+### When?
+
 > **Timeframe:** Not reported.
 
 ### Who?
