@@ -109,7 +109,7 @@ def table_grounding(ck, short, notes_nt):
     return out
 
 
-def build(n, nodes, notes, ck, short, pic, pdf, pdir, run_id, nid, today, dry, calls):
+def build(n, nodes, notes, ck, short, pic, pdf, pdir, run_id, nid, today, dry, calls, also=()):
     """One node page in the style of the vault templates (pipeline/templates/T - Evidence.md, T - Claim.md, T - Caveat.md, T - Question.md and Skill-templates.md): the template's front matter keys, the template's sections,
     the quote with its screenshot hidden in a grounding callout, the checks as properties, the AI-use footer."""
     t = n['type']; i = n['id']; sid = n.get('source_id'); title = N.node_title(n); full = f"{t} - {title}"; nt = notes.get(i) or {}
@@ -122,7 +122,7 @@ def build(n, nodes, notes, ck, short, pic, pdf, pdir, run_id, nid, today, dry, c
     ids = lambda lst: [link(nodes[x], notes) for x in lst if x in nodes]
     fm = ['---', 'NodeFormality: draft', 'human_reviewed: no', 'status: "test, not validated"']
     if t == 'CLM': fm.append('TruthValue: 0.5')
-    fm += ['aliases:', f'  - {q(full)}']
+    fm += ['aliases:', f'  - {q(full)}'] + [f'  - {q("QUE - " + N.node_title(m))}' for m in also]   # a merged question keeps every wording as an alias
     if t == 'EVD':
         fm += [f'evd_tier: {n.get("tier", "")}', f'evd_tier_reason: {q((f or {}).get("tier_reason", ""))}', 'answers_QUE:'] + yl(ids(n.get('answers_QUE') or [])) + ['supports_EVD:'] + yl(ids(n.get('supports_EVD') or []))
     if t == 'CVT': fm += ['appliesTo:'] + yl(ids(n.get('applies_to') or []))
@@ -169,8 +169,13 @@ def build(n, nodes, notes, ck, short, pic, pdf, pdir, run_id, nid, today, dry, c
         out += ['## Source', '', src, '', '### Limitation', '', n.get('limitation', ''), '', '### Supporting Quote', '', '> [!info] Quotes', '>'] + qline + gl
         out += ['### Applies To', ''] + [f'- {x}' for x in ids(n.get('applies_to') or [])] + ['']
     else:   # QUE: the title and aliases carry the question; no Summary section
-        clm = [x for x, v in nodes.items() if v['type'] == 'CLM' and i in (v.get('answers_QUE') or [])]; evd = [x for x, v in nodes.items() if v['type'] == 'EVD' and i in (v.get('answers_QUE') or [])]
+        mem = [i] + [m['id'] for m in also]
+        clm = [x for x, v in nodes.items() if v['type'] == 'CLM' and any(k in (v.get('answers_QUE') or []) for k in mem)]; evd = [x for x, v in nodes.items() if v['type'] == 'EVD' and any(k in (v.get('answers_QUE') or []) for k in mem)]
         out += ['### Key Papers Asking Question', '', '> [!info] Papers', '>', f'> {src}', '', '### Snippet: Quote(s) & Screenshots', '', '> [!info] Quotes', '>'] + qline + gl
+        for m in also:   # the other wordings of the same question in this paper
+            mq = m.get('original_wording'); mi = next((x for x in (pic or {}).get('questions', []) if x['id'] == m.get('source_id')), {}); mpg = str(mi.get('printed_page') or mi.get('pdf_page') or ''); msec = mi.get('section') or ''
+            mshot = crop(pdf, mq, 'QUE', f'{ck}-que-{m["id"]}-quote.png', dry) if mq else None
+            out += ['', f'#### Also stated as: {N.node_title(m)}', '', '> [!info] Quotes', '>', '> ' + f'"{mq.strip()}" {cite(short, mpg, msec)}'] + (grounding(f'quote{", p. " + mpg if mpg else ""}', f'The quote from {cite(short, mpg, msec)[1:-1]}, highlighted on the page.', mshot) if mshot else [''])
         # Supported By carries the relations (claims with their evidence nested); an evidence item that answers the question but sits under no listed claim follows as a plain bullet
         out += ['## Supported By', '', '> [!info] Claims that answer this question, with the evidence under each claim (drafted from the paper; verify before citing)', '']
         under = set()
@@ -192,13 +197,16 @@ def main():
     notes = json.loads(aud.read_text(encoding='utf-8')).get('page_parts', {}).get('node_notes') or {}
     nodes = {}
     for k, v in dr['finals'].items():
-        n = dict(v['node']); n['_author'] = v.get('author', ''); n['_detail_check'] = v.get('detail_check'); n['_dm'] = v.get('dm'); n['_rules'] = v.get('writing_rules'); n['_status'] = v.get('status'); nodes[n['id']] = n
+        n = dict(v['node']); n['_author'] = v.get('author', ''); n['_detail_check'] = v.get('detail_check'); n['_dm'] = v.get('dm'); n['_rules'] = v.get('writing_rules'); n['_status'] = v.get('status'); n['_paper'] = a.paper; nodes[n['id']] = n
     p = pic['paper']; short = SL.readable_title(p.get('authors', ''), p.get('year', ''), '').strip(' -') or a.citekey; today = datetime.now().strftime('%Y-%m-%d'); res = {'written': 0, 'replaced_empty': 0, 'kept_ours': 0, 'skipped_foreign': [], 'screenshots': 0}
     for i, n in nodes.items():
+        g = N.group_of(n)
+        if g and g['canonical']['paper'] == a.paper and g['canonical']['id'] != n['id']: continue   # an approved merge: this wording is written on the canonical page of its paper
+        also = [nodes[m['id']] for m in (g or {}).get('members', []) if g and m['paper'] == a.paper and m['id'] != n['id'] and g['canonical']['paper'] == a.paper and g['canonical']['id'] == n['id'] and m['id'] in nodes]
         path = DG / FOLDER[n['type']] / f'{N.node_stem(n)}.md'; nid, state = existing(path)
         if state == 'foreign': res['skipped_foreign'].append(path.name); continue
         old_ck = existing_ck(path) if state == 'ours' else None
-        page, shot = build(n, nodes, notes, a.citekey, short, pic, pdf, pdir, a.run_id, nid or SL.uuid7(), today, a.dry, calls)
+        page, shot = build(n, nodes, notes, a.citekey, short, pic, pdf, pdir, a.run_id, nid or SL.uuid7(), today, a.dry, calls, also)
         if old_ck and old_ck != a.citekey and n['type'] == 'QUE': page = merge_second_paper(path.read_text(encoding='utf-8'), page, a.citekey, short)   # same question in two papers: one page
         if not a.dry: path.write_text(page, encoding='utf-8')
         res['written'] += 1; res['replaced_empty'] += state == 'empty'; res['kept_ours'] += state == 'ours'; res['screenshots'] += bool(shot)

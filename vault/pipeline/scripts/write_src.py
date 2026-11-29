@@ -90,7 +90,7 @@ def load_inputs(run_id, paper=None):
     if not pdf.exists(): raise SystemExit('the PDF named in the manifest was not found on this machine')
     nodes = {}
     for k, v in dr['finals'].items():
-        n = dict(v['node']); n['review_status'] = v.get('status'); nodes[n['id']] = n
+        n = dict(v['node']); n['review_status'] = v.get('status'); n['_paper'] = paper; nodes[n['id']] = n
     return {'run_dir': rd, 'paper_dir': pdir, 'paper_key': paper, 'manifest': man, 'picost': ps, 'nodes': nodes, 'checks': checks, 'pdf': pdf}
 
 

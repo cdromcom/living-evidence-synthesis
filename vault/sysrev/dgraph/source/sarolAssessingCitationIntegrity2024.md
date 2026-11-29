@@ -105,7 +105,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 - [[sysrev/dgraph/questions/QUE - How well can NLP models identify inaccurate citations at scale|QUE Q-Q2 - How well can NLP models identify inaccurate citations at scale]]
 
-- [[sysrev/dgraph/questions/QUE - How well can NLP models screen research reports for citation errors|QUE Q-Q3 - How well can NLP models screen research reports for citation errors]]
+- [[sysrev/dgraph/questions/QUE - How well can NLP models identify citation errors in biomedical research reports|QUE Q-Q3 - How well can NLP models screen research reports for citation errors]]
 
 ### 🔬 Methods
 
