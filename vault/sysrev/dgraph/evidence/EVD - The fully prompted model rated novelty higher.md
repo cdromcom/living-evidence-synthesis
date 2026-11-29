@@ -35,7 +35,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]
 
-## Description
+## Evidence
+
+GPT-4 reviewing conference research reports with all venue documents scored correctness lower and novelty higher than humans (mean correctness: 2.81 vs. 3.22; technical novelty: 2.83 vs. 2.64; empirical novelty: 2.86 vs. 2.67).
 
 > "Figure 30: Comparison of score distributions of human reviews and GPT-4 with all documents (P5) for correctness, technical and empirical novelty, and significance." (Tyser et al., 2024, p. 36, Appendix L)
 
@@ -65,7 +67,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Human reviewers.
->
+
+### When?
+
 > **Timeframe:** Not reported.
 
 ### Who?

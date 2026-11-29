@@ -36,7 +36,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/woelfleBenchmarkingHumanAICollaboration2024|Woelfle et al. 2024]]
 
-## Description
+## Evidence
+
+LLMs appraising 112 systematic reviews and 56 RCTs quoted text close to the original (99% median similarity; median quotes per report: 14 for PRISMA, 7 for AMSTAR, and 10 for PRECIS-2).
 
 > "The median quote similarity with the original full text was 99%, with some quotes slightly shortened (eg, removing references or brackets) or rephrased (Supplementary Table 3)." (Woelfle et al., 2024, p. 8, Results)
 
@@ -60,7 +62,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Original full text of assessed publications.
->
+
+### When?
+
 > **Timeframe:** August 2023 to April 2024.
 
 ### Who?

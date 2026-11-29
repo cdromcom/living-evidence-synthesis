@@ -7,9 +7,9 @@ aliases:
 evd_tier: primary
 evd_tier_reason: "Directly evaluates NLP evidence sentence retrieval performance on the second subtask of the citation integrity pipeline."
 answers_QUE:
-  - "[[sysrev/dgraph/questions/QUE - How well can NLP models identify citation errors in biomedical research reports|QUE Q-Q1 - How well can NLP models identify citation errors in biomedical research reports]]"
+  - "[[sysrev/dgraph/questions/QUE - How well can NLP models identify inaccurate citations at scale|QUE Q-Q1 - How well can NLP models identify citation errors in biomedical research reports]]"
   - "[[sysrev/dgraph/questions/QUE - How well can NLP models identify inaccurate citations at scale|QUE Q-Q2 - How well can NLP models identify inaccurate citations at scale]]"
-  - "[[sysrev/dgraph/questions/QUE - How well can NLP models identify citation errors in biomedical research reports|QUE Q-Q3 - How well can NLP models screen research reports for citation errors]]"
+  - "[[sysrev/dgraph/questions/QUE - How well can NLP models identify inaccurate citations at scale|QUE Q-Q3 - How well can NLP models screen research reports for citation errors]]"
 supports_EVD:
 created: 2026-11-29
 updated: 2026-11-29
@@ -36,7 +36,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/sarolAssessingCitationIntegrity2024|Sarol et al. 2024]]
 
-## Description
+## Evidence
+
+BM25 with MonoT5 retrieved evidence in PMC-OA biomedical research reports, with full-context queries ahead of annotated context and citance alone (recall at 20: 0.55 vs. 0.54 vs. 0.53; mean reciprocal rank: 0.33 vs. 0.31 vs. 0.32).
 
 > "Recall@20 0.54 0.53 0.55" (Sarol et al., 2024, p. 6, Results)
 
@@ -66,7 +68,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Human-annotated evidence sentences in reference articles.
->
+
+### When?
+
 > **Timeframe:** Not reported.
 
 ### Who?
@@ -112,9 +116,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 ## Answers Question(s)
 
-- [[sysrev/dgraph/questions/QUE - How well can NLP models identify citation errors in biomedical research reports|QUE Q-Q1 - How well can NLP models identify citation errors in biomedical research reports]]
+- [[sysrev/dgraph/questions/QUE - How well can NLP models identify inaccurate citations at scale|QUE Q-Q1 - How well can NLP models identify citation errors in biomedical research reports]]
 - [[sysrev/dgraph/questions/QUE - How well can NLP models identify inaccurate citations at scale|QUE Q-Q2 - How well can NLP models identify inaccurate citations at scale]]
-- [[sysrev/dgraph/questions/QUE - How well can NLP models identify citation errors in biomedical research reports|QUE Q-Q3 - How well can NLP models screen research reports for citation errors]]
+- [[sysrev/dgraph/questions/QUE - How well can NLP models identify inaccurate citations at scale|QUE Q-Q3 - How well can NLP models screen research reports for citation errors]]
 
 
 > [!info]- AI use: Gemini 4 Neon, GPT-6.2 Sol, Sonnet 5.5 · 2026-11-28 · not yet human-checked

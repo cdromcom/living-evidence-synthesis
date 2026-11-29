@@ -24,6 +24,10 @@ drafted_by: "sol (rewritten by Claude Sonnet 5.5 at JP's request)"
 checked_by: "scripts and decision models only; no human has read this page"
 ---
 
+## Claim
+
+LLM review agents work with both proprietary and open-weight models.
+
 ### Key Papers Making This Claim
 
 > [!info] Papers

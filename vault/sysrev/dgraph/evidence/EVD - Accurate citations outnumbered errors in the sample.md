@@ -37,7 +37,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/sarolAssessingCitationIntegrity2024|Sarol et al. 2024]]
 
-## Description
+## Evidence
+
+Human raters, the screening benchmark, found fewer errors than accurate citations among 3063 biomedical citations in PubMed Central Open Access (1200 errors, 39.18% vs. 1863 accurate, 60.82%; 552 major, 18.02%; 648 minor, 21.16%).
 
 > "Total errors 1200 39.18" (Sarol et al., 2024, p. 5, Results)
 
@@ -67,7 +69,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Not reported.
->
+
+### When?
+
 > **Timeframe:** Not reported.
 
 ### Who?

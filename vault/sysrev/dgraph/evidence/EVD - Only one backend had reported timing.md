@@ -35,7 +35,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a|Bougie and Watanabe 2024]]
 
-## Description
+## Evidence
+
+Llama-3.1 running GAR through Ollama on an NVIDIA A100 40 GB GPU took about 20 minutes per run, with no runtime reported for other backends (8b model; results averaged over 20 independent runs).
 
 > "Each run on Llama-3.1 (8b) takes approximately 20 minutes, and all results reported are averaged over 20 independent runs to ensure reliability and robustness of the findings." (Bougie and Watanabe, 2024, p. 9, Results)
 
@@ -59,7 +61,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Not reported.
->
+
+### When?
+
 > **Timeframe:** Not reported.
 
 ### Who?

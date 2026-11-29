@@ -33,7 +33,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a|Bougie and Watanabe 2024]]
 
-### Limitation
+### Caveat
 
 GAR struggles to recognize groundbreaking ideas because its novelty module evaluates individual papers rather than the wider research field.
 

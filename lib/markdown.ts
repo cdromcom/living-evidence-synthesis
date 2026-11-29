@@ -730,7 +730,7 @@ function openPredicate(policy: AccordionPolicy) {
   if (policy === "open") return () => true;
   return (text: string, level: 2 | 3) => {
     const t = text.trim().toLowerCase();
-    return (level === 2 && t === "abstract") || (level === 3 && t === "question");
+    return (level === 2 && t === "abstract") || (level === 3 && (t === "question" || t === "questions"));
   };
 }
 

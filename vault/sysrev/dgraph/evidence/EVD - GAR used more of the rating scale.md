@@ -34,7 +34,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a|Bougie and Watanabe 2024]]
 
-## Description
+## Evidence
+
+Bespoke GAR used the full rating scale when reviewing ICLR 23 research reports, while AI-Scientist clustered near a low score and ReviewerGPT and OpenReviewer skewed higher (GAR: 1-10; AI-Scientist: around 4).
 
 > "AI-Scientist exhibits a concentrated distribution around 4, indicating moderate alignment, while GAR showed greater variability." (Bougie and Watanabe, 2024, p. 13, Results)
 
@@ -64,7 +66,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** AI-Scientist, AI-Review, ReviewerGPT, OpenReviewer.
->
+
+### When?
+
 > **Timeframe:** ICLR 2023 submissions.
 
 ### Who?

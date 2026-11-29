@@ -7,9 +7,9 @@ aliases:
 evd_tier: primary
 evd_tier_reason: "Directly answers the paper's core question by evaluating end-to-end fine-tuned MultiVerS models on three-way citation accuracy classification."
 answers_QUE:
-  - "[[sysrev/dgraph/questions/QUE - How well can NLP models identify citation errors in biomedical research reports|QUE Q-Q1 - How well can NLP models identify citation errors in biomedical research reports]]"
+  - "[[sysrev/dgraph/questions/QUE - How well can NLP models identify inaccurate citations at scale|QUE Q-Q1 - How well can NLP models identify citation errors in biomedical research reports]]"
   - "[[sysrev/dgraph/questions/QUE - How well can NLP models identify inaccurate citations at scale|QUE Q-Q2 - How well can NLP models identify inaccurate citations at scale]]"
-  - "[[sysrev/dgraph/questions/QUE - How well can NLP models identify citation errors in biomedical research reports|QUE Q-Q3 - How well can NLP models screen research reports for citation errors]]"
+  - "[[sysrev/dgraph/questions/QUE - How well can NLP models identify inaccurate citations at scale|QUE Q-Q3 - How well can NLP models screen research reports for citation errors]]"
 supports_EVD:
 created: 2026-11-29
 updated: 2026-11-29
@@ -36,7 +36,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/sarolAssessingCitationIntegrity2024|Sarol et al. 2024]]
 
-## Description
+## Evidence
+
+MultiVerS checked biomedical citations from a corpus of 3063; 20 retrieved sentences did not significantly beat title and abstract (F1 score: 0.59 vs. 0.56; accurate 0.69 vs. 0.69; not accurate 0.43 vs. 0.38; irrelevant 0.42 vs. 0.20).
 
 > "Top 20 sentences ACC 0.69 N_ACC 0.43 0.59/0.52 IRR 0.42" (Sarol et al., 2024, p. 6, Results)
 
@@ -66,7 +68,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Baseline fine-tuned MultiVerS using reference article title and abstract as evidence, evaluated against human-annotated three-way citation accuracy labels.
->
+
+### When?
+
 > **Timeframe:** Not reported.
 
 ### Who?
@@ -113,9 +117,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 ## Answers Question(s)
 
-- [[sysrev/dgraph/questions/QUE - How well can NLP models identify citation errors in biomedical research reports|QUE Q-Q1 - How well can NLP models identify citation errors in biomedical research reports]]
+- [[sysrev/dgraph/questions/QUE - How well can NLP models identify inaccurate citations at scale|QUE Q-Q1 - How well can NLP models identify citation errors in biomedical research reports]]
 - [[sysrev/dgraph/questions/QUE - How well can NLP models identify inaccurate citations at scale|QUE Q-Q2 - How well can NLP models identify inaccurate citations at scale]]
-- [[sysrev/dgraph/questions/QUE - How well can NLP models identify citation errors in biomedical research reports|QUE Q-Q3 - How well can NLP models screen research reports for citation errors]]
+- [[sysrev/dgraph/questions/QUE - How well can NLP models identify inaccurate citations at scale|QUE Q-Q3 - How well can NLP models screen research reports for citation errors]]
 
 
 > [!info]- AI use: Gemini 4 Neon, GPT-6.2 Sol, Sonnet 5.5 · 2026-11-28 · not yet human-checked

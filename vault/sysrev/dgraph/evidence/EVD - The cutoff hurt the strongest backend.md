@@ -37,7 +37,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a|Bougie and Watanabe 2024]]
 
-## Description
+## Evidence
+
+GPT-4o led all tested GAR models in predicting acceptance at NeurIPS and ICLR, but a fixed cutoff lowered its scores and raised the others' (GPT-4o F1 score without vs. with cutoff: 0.71-0.73 vs. 0.68-0.71).
 
 > "While GPT-4o exhibits significantly higher F1-score scores (t-test p < 0.05), GPT-4o-mini achieves similar performance but with a lower inference time." (Bougie and Watanabe, 2024, p. 17, Results)
 
@@ -67,7 +69,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Cross-model comparison among the five foundation LLM backends (vanilla GAR vs threshold-based GAR>).
->
+
+### When?
+
 > **Timeframe:** Submissions from ICLR 2022, ICLR 2023, and NeurIPS 2023.
 
 ### Who?

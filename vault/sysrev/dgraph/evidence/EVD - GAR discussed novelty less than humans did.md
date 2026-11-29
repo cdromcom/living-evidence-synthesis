@@ -36,7 +36,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a|Bougie and Watanabe 2024]]
 
-## Description
+## Evidence
+
+GAR reviews mentioned research implications and requests for more datasets more often than human reviews, but missing citations and novelty less often (log frequency ratios: 0.3; 0.13; -0.11; -0.33, respectively).
 
 > "However, GAR underrepresents aspects such as Missing Citations (-0.11) and Novelty (-0.33), suggesting a more cautious focus on experimental and technical aspects over broad or less measurable categories." (Bougie and Watanabe, 2024, p. 16, Results)
 
@@ -60,7 +62,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Human peer reviews (ground truth denominator for log frequency ratio).
->
+
+### When?
+
 > **Timeframe:** Not reported.
 
 ### Who?

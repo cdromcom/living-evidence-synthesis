@@ -36,7 +36,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a|Bougie and Watanabe 2024]]
 
-## Description
+## Evidence
+
+GAR> used a score threshold of 6 to predict acceptance for 1,000 research reports per NeurIPS and ICLR dataset, beating AI-Scientist and a historical human benchmark (mean F1 score: 0.66 vs. 0.54 vs. 0.49).
 
 > "Our method outperforms previous state-of-the-art methods, including AI-Scientist (0.54) with an average f1 score of 0.66." (Bougie and Watanabe, 2024, p. 11, Results)
 
@@ -60,7 +62,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Human consistency benchmark (Beygelzimer et al., 2021), AI-Scientist, OpenReviewer, ReviewerGPT, AI-Review, Random Decision, Always Reject.
->
+
+### When?
+
 > **Timeframe:** Submissions from ICLR 2022, ICLR 2023, and NeurIPS 2023.
 
 ### Who?

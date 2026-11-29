@@ -42,7 +42,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/woelfleBenchmarkingHumanAICollaboration2024|Woelfle et al. 2024]]
 
-## Description
+## Evidence
+
+Across appraisal approaches on 112 pediatric surgery systematic reviews and 56 PragMeta trials, median agreement with human consensus and the share of judgments deferred, calculated by report or item, were similar to pooled results.
 
 > "In all cases, median agreements with human consensus and deferring fractions for individual publications and for individual items were very similar to the overall metrics (Supplementary Figures 1-51)." (Woelfle et al., 2024, p. 8, Results)
 
@@ -66,7 +68,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Overall pooled accuracy and deferring fractions.
->
+
+### When?
+
 > **Timeframe:** August 2023 to April 2024.
 
 ### Who?

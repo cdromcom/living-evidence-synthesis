@@ -25,6 +25,10 @@ drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
 ---
 
+## Claim
+
+When the LLM had information about past editorial decisions, its review scores broadly resembled those of human reviewers.
+
 ### Key Papers Making This Claim
 
 > [!info] Papers

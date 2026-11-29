@@ -34,7 +34,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a|Bougie and Watanabe 2024]]
 
-### Limitation
+### Caveat
 
 LLM-generated reviews can supplement human feedback but still need human oversight and should not replace reviewers.
 

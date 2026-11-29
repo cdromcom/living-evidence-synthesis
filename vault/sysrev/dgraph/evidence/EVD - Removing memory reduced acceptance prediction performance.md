@@ -37,7 +37,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a|Bougie and Watanabe 2024]]
 
-## Description
+## Evidence
+
+Bespoke GAR predicted acceptance of 1,000 machine learning research reports per conference less accurately without memory than with it (fixed-cutoff F1 score for NeurIPS, ICLR 22 and ICLR 23: 0.54, 0.58 and 0.54 vs. 0.62, 0.67 and 0.69).
 
 > "GAR> (w/o memory) 0.59±0.04 0.54±0.05 0.65±0.04 0.58±0.06 0.64±0.05 0.54±0.05" (Bougie and Watanabe, 2024, p. 12, Results)
 
@@ -67,7 +69,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Full GAR and GAR> with the memory module.
->
+
+### When?
+
 > **Timeframe:** Submissions from ICLR 2022, ICLR 2023, and NeurIPS 2023.
 
 ### Who?

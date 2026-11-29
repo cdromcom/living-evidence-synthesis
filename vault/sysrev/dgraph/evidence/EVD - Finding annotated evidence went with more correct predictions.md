@@ -35,7 +35,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/sarolAssessingCitationIntegrity2024|Sarol et al. 2024]]
 
-## Description
+## Evidence
+
+MultiVerS checked biomedical citations more accurately when its top-20 retriever found at least one human-annotated evidence sentence than when it found none (accuracy: 63% vs. 51%).
 
 > "Examining the model predictions, we find that in cases where some gold evidence sentences are retrieved by the sentence retriever, 63% of the predictions are correct." (Sarol et al., 2024, p. 7, Discussion)
 
@@ -59,7 +61,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Cases where BM25 + MonoT5 retrieved no human-annotated gold evidence sentences.
->
+
+### When?
+
 > **Timeframe:** Not reported.
 
 ### Who?

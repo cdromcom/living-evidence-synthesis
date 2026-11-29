@@ -107,14 +107,14 @@ checked_by: "write_src.py checks only; no human has read this page"
 ---
 
 > [!note]- Test page, not validated
-> 39 item(s) are flagged for a human to examine in `tyserAIDrivenReviewSystems2024.audit.json`.
+> 40 item(s) are flagged for a human to examine in `tyserAIDrivenReviewSystems2024.audit.json`.
 
 > [!success] **Summary**
 > This preprint asks whether large language models (LLMs) can write useful peer reviews, judge review quality, predict human preferences, and spot problems in research reports. The authors compared anonymous reviews, tested reports with deliberately added errors, varied the review instructions, and collected user ratings.
 >
 > The authors conclude that model reviews can provide useful feedback and that venue guidelines and past statistics can bring recommendation scores closer to human scores. The top-ranked model still lost to human reviews head-to-head. The model penalized overclaiming more consistently than technical errors and reported higher confidence than human reviewers. The paper does not report how accurately the fine-tuned models predict preferences for peer reviews or how many users submitted ratings.
 
-### ❓ Question
+### ❓ Questions
 
 - [[sysrev/dgraph/questions/QUE - How do LLM-generated peer reviews compare to human-generated peer reviews in quality|QUE Q-Q1 - How do LLM-generated peer reviews compare to human-generated peer reviews in quality]]
 
@@ -132,16 +132,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 ### 🔬 Methods
 
-- [[sysrev/dgraph/evidence/EVD - Experts ranked GPT-4 Turbo first overall|EVD E-F1 - In blind review comparisons for 150 OpenReview research reports, experts ranked GPT-4 Turbo ahead of humans, Command R+, Claude 3 Opus, and Gemini Pro (Bard) (Bradley-Terry scores 0.558 vs. 0.501, 0.277, 0.000, and -0.522).]] **Design.** The authors randomly matched anonymous reviews of the same report and compared the preferences of expert and model judges.
-
-> [!grounding]- Grounding screenshot: Table 1, p. None
-> **Caption:** Human preference ranking of reviewers.
->
-> **Cited by:** E-F1, E-F3
->
-> **Source:** Tyser et al. 2024, Table 1, p. None.
->
-> ![[tyserAIDrivenReviewSystems2024-src-table1-p5.png]]
+- **Design.** The authors randomly matched anonymous reviews of the same report and compared the preferences of expert and model judges.
 
 - **Tools.**
   - **Reviewer Arena.** Presents pairs of anonymous reviews and ranks reviewers from the votes.
@@ -179,6 +170,15 @@ checked_by: "write_src.py checks only; no human has read this page"
 ### 📊 Evidence
 
 - [[sysrev/dgraph/evidence/EVD - Experts ranked GPT-4 Turbo first overall|EVD E-F1 · Experts ranked GPT-4 Turbo first overall]]
+
+> [!grounding]- Grounding screenshot: Table 1, p. None
+> **Caption:** Human preference ranking of reviewers.
+>
+> **Cited by:** E-F1, E-F3
+>
+> **Source:** Tyser et al. 2024, Table 1, p. None.
+>
+> ![[tyserAIDrivenReviewSystems2024-src-table1-p5.png]]
 
 - [[sysrev/dgraph/evidence/EVD - Experts preferred human reviews head-to-head|EVD E-F2 · Experts preferred human reviews head-to-head]]
 

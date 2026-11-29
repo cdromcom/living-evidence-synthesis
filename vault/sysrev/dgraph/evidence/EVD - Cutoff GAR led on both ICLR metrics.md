@@ -36,7 +36,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a|Bougie and Watanabe 2024]]
 
-## Description
+## Evidence
+
+GAR> predicting acceptance for 1,000 ICLR 2022 research reports beat GAR and a historical human benchmark (balanced accuracy: 0.71 vs. 0.68 vs. 0.66; F1 score: 0.67 vs. 0.66 vs. 0.49).
 
 > "GAR> 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05" (Bougie and Watanabe, 2024, p. 12, Results)
 
@@ -66,7 +68,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Human* (NeurIPS 2021 consistency benchmark), Random Decision, Always Reject, AI-Scientist, OpenReviewer, ReviewerGPT, AI-Review.
->
+
+### When?
+
 > **Timeframe:** ICLR 2022 submissions (human comparator from NeurIPS 2021).
 
 ### Who?

@@ -4,6 +4,8 @@ human_reviewed: no
 status: "test, not validated"
 aliases:
   - "QUE - How well can NLP models identify inaccurate citations at scale?"
+  - "QUE - How well can NLP models identify citation errors in biomedical research reports?"
+  - "QUE - How well can NLP models screen research reports for citation errors?"
 created: 2026-11-29
 updated: 2026-11-29
 nodeID: 01a22514-b187-7612-a178-294f1f0b855d
@@ -22,6 +24,10 @@ drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
 ---
 
+## Question
+
+How well can NLP models identify inaccurate citations at scale?
+
 ### Key Papers Asking Question
 
 > [!info] Papers
@@ -38,6 +44,30 @@ checked_by: "scripts and decision models only; no human has read this page"
 > **Caption:** The quote from Sarol et al., 2024, p. 2, Introduction, highlighted on the page.
 >
 > ![[sarolAssessingCitationIntegrity2024-que-Q-Q2-quote.png]]
+
+
+#### Also stated as: How well can NLP models identify citation errors in biomedical research reports?
+
+> [!info] Quotes
+>
+> "We construct a corpus and propose natural language processing (NLP) methods to identify such errors in biomedical publications." (Sarol et al., 2024, p. 1, Abstract)
+
+> [!grounding]- Grounding screenshot: quote, p. 1
+> **Caption:** The quote from Sarol et al., 2024, p. 1, Abstract, highlighted on the page.
+>
+> ![[sarolAssessingCitationIntegrity2024-que-Q-Q1-quote.png]]
+
+
+#### Also stated as: How well can NLP models screen research reports for citation errors?
+
+> [!info] Quotes
+>
+> "In this study, we aim to address this gap by developing an annotated corpus and NLP models toward automating citation integrity screening." (Sarol et al., 2024, p. 2, Introduction)
+
+> [!grounding]- Grounding screenshot: quote, p. 2
+> **Caption:** The quote from Sarol et al., 2024, p. 2, Introduction, highlighted on the page.
+>
+> ![[sarolAssessingCitationIntegrity2024-que-Q-Q3-quote.png]]
 
 ## Supported By
 

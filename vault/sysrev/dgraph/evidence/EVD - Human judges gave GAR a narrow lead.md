@@ -36,7 +36,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a|Bougie and Watanabe 2024]]
 
-## Description
+## Evidence
+
+GAR reviewing 200 OpenReview research reports ranked just ahead of human reviewers and above four AI systems in pairwise judgments by 5 human experts (Bradley-Terry score: 0.143 vs. 0.112 for humans).
 
 > "Similarly with LLM preferences, GAR achieves a top score of 0.143, higher than the human reviewers." (Bougie and Watanabe, 2024, p. 11, Results)
 
@@ -66,7 +68,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Human OpenReview reviewers, AI-Scientist, AI-Review, ReviewerGPT, and OpenReviewer.
->
+
+### When?
+
 > **Timeframe:** Not reported.
 
 ### Who?

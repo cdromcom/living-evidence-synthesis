@@ -35,7 +35,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]
 
-## Description
+## Evidence
+
+The model reviewing edited research reports penalized overclaiming most and technical errors least relative to the originals, though some edits left scores unchanged or raised them (mean changes: about -3.4 vs. -1.7 points).
 
 > "Figure 17: Average LLM review score penalty for different types of errors or shortcomings. The LLM review detects the different types of errors and markedly penalizes overclaiming." (Tyser et al., 2024, p. 16, Appendix G)
 
@@ -59,7 +61,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** OpenReviewer (GPT-4) and human reviews of unmodified original papers.
->
+
+### When?
+
 > **Timeframe:** Not reported.
 
 ### Who?

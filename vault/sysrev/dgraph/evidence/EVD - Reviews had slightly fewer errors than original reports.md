@@ -33,7 +33,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/sarolAssessingCitationIntegrity2024|Sarol et al. 2024]]
 
-## Description
+## Evidence
+
+Biomedical reviews in PubMed Central Open Access had a slightly lower citation error rate than original research reports, but not significantly so (mean error rate: 0.37 vs. 0.4, p = 0.095; mean error types: 0.52 vs. 0.54, both 0-4).
 
 > "On average, review articles had fewer citation errors than original articles (0.37 versus 0.4), although the difference was not statistically significant (Student's t-test, P = .095)." (Sarol et al., 2024, p. 5, Results)
 
@@ -57,7 +59,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Original research articles.
->
+
+### When?
+
 > **Timeframe:** Not reported.
 
 ### Who?

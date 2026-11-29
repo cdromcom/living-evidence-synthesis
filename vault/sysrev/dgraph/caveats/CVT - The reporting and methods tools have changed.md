@@ -35,7 +35,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/woelfleBenchmarkingHumanAICollaboration2024|Woelfle et al. 2024]]
 
-### Limitation
+### Caveat
 
 Results from older versions of the tools may only partly apply to PRISMA 2020 and AMSTAR-2.
 

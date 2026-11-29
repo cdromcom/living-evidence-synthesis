@@ -34,7 +34,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a|Bougie and Watanabe 2024]]
 
-### Limitation
+### Caveat
 
 GAR starts with a limited set of papers in memory, which may restrict the range and depth of references its reviewers can draw on.
 

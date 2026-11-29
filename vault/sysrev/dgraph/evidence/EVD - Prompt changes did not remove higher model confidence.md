@@ -35,7 +35,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]
 
-## Description
+## Evidence
+
+GPT-4 reviewing research reports across P1-P5 scored correctness lower and confidence higher than humans, and scored both novelty measures higher except at P4 (correctness: 2.74-3.07 vs. 3.18; confidence: 3.80-3.86 vs. 3.67).
 
 > "Figure 14 shows the average and standard deviation scores of the human reviewers and LLM review for paper correctness, technical novelty and significance, empirical novelty and significance, overall recommendation score, and confidence." (Tyser et al., 2024, p. 13, Appendix D)
 
@@ -59,7 +61,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Human reviewers (and GPT-4 contexts P1–P4).
->
+
+### When?
+
 > **Timeframe:** Not reported.
 
 ### Who?

@@ -22,6 +22,10 @@ drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
 ---
 
+## Question
+
+How accurately can LLMs judge how closely clinical trial designs reflect routine care?
+
 ### Key Papers Asking Question
 
 > [!info] Papers

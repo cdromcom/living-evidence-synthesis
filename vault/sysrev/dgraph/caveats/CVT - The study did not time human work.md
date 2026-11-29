@@ -32,7 +32,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/woelfleBenchmarkingHumanAICollaboration2024|Woelfle et al. 2024]]
 
-### Limitation
+### Caveat
 
 Without measurements of the time humans spent appraising items and reaching consensus, the study could not quantify time savings.
 

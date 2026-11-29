@@ -30,7 +30,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]
 
-### Limitation
+### Caveat
 
 Some users wanted more detailed explanations in review sections such as correctness.
 

@@ -35,7 +35,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/woelfleBenchmarkingHumanAICollaboration2024|Woelfle et al. 2024]]
 
-### Limitation
+### Caveat
 
 The standalone accuracy results apply to the tested prompts and may differ with other prompts or fine-tuned models.
 

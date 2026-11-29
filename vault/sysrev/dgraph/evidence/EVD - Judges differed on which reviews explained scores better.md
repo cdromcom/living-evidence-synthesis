@@ -36,7 +36,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]
 
-## Description
+## Evidence
+
+GPT-4 reviews of a random 5% of conference research reports explained scores slightly less well than human reviews to experts but better to GPT-4 (mean ratings on a 0-5 scale: 4.76 vs. 4.80 from experts; 4.65 vs. 4.27 from GPT-4).
 
 > "How well does the review explain the score? 4.80±0.39 4.76±0.51 4.27±0.65 4.65±0.52" (Tyser et al., 2024, p. 14, Appendix E)
 
@@ -66,7 +68,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Human reviews from ICLR 2023 reviewers.
->
+
+### When?
+
 > **Timeframe:** Not reported.
 
 ### Who?

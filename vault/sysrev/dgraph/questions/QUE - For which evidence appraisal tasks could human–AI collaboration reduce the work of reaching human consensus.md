@@ -22,6 +22,10 @@ drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
 ---
 
+## Question
+
+For which evidence appraisal tasks could human–AI collaboration reduce the work of reaching human consensus?
+
 ### Key Papers Asking Question
 
 > [!info] Papers

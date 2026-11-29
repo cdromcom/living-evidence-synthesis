@@ -39,7 +39,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/woelfleBenchmarkingHumanAICollaboration2024|Woelfle et al. 2024]]
 
-### Limitation
+### Caveat
 
 Because the consensus ratings were public, the authors could not rule out their presence in training data without retesting on new datasets.
 

@@ -32,7 +32,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]
 
-### Limitation
+### Caveat
 
 Even with all venue documents, GPT-4 gave higher confidence ratings more often than human reviewers did.
 

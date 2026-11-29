@@ -34,7 +34,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]
 
-## Description
+## Evidence
+
+GPT-4 reviewing conference research reports scored them above humans with the first prompts, below humans after adding area chair guidelines, and closest with prior conference statistics (means: 7.21, 7.58, 7.62, 4.61, and 5.56 vs. 5.88).
 
 > "After adding guidelines for the area chair (P4), the recommendation score decreases to 4.61, indicating that this context makes the LLM more critical or stringent in its evaluations due to the knowledge of expected outcomes." (Tyser et al., 2024, p. 13, Appendix D)
 
@@ -64,7 +66,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Human reviewers.
->
+
+### When?
+
 > **Timeframe:** Not reported.
 
 ### Who?

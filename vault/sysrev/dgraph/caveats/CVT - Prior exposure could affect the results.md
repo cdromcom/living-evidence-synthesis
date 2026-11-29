@@ -35,7 +35,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a|Bougie and Watanabe 2024]]
 
-### Limitation
+### Caveat
 
 The LLMs may have seen the benchmark papers during training, which could skew their evaluations.
 

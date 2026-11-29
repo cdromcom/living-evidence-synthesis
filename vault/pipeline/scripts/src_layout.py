@@ -8,7 +8,7 @@
 """
 import os, re, time
 
-HEAD_RENAME = {'📊 Findings': '📊 Evidence', '💡 Claim supported': '💡 Claims', '🚧 Caveats': '🛑 Caveats', '📭 Not reported': '📄 Not reported'}
+HEAD_RENAME = {'❓ Question': '❓ Questions', '📊 Findings': '📊 Evidence', '💡 Claim supported': '💡 Claims', '🚧 Caveats': '🛑 Caveats', '📭 Not reported': '📄 Not reported'}
 CITED_RE = re.compile(r'\b(Tables?|Figures?|Fig\.?)\s+(\d+[A-Za-z]?)(?:\s*(?:,|and|&|-|–)\s*(\d+[A-Za-z]?))*', re.I)
 BULLET_RE = re.compile(r'^- \[\[(?P<target>[^\]|]+)\|(?P<label>[^\]]+)\]\]\s*(?P<rest>.*)$')
 QUOTE_END_RE = re.compile(r'\s*(?P<q>"[^"]{8,}"|“[^”]{8,}”)\s*(?P<cite>\((?:pp?\.)\s*[^)]*\))\.?\s*$')
@@ -48,9 +48,20 @@ def link_only(text):
     """Every node bullet in Question, Evidence, Claims and Caveats is the link and nothing else (JP, 2026-11-28). An Evidence link reads 'EVD E-F1 · headline'; the other links keep their label.
     The text that stood after the link is kept in node_notes() for the node page and for a hover tooltip in the app."""
     out, cur = [], ''
+    # merged questions: several bullets point to one page; keep the bullet whose wording is the page's own (the canonical wording)
+    own = {}
     for line in text.splitlines():
         cur = _section(line, cur); m = BULLET_RE.match(line)
-        if not m or cur not in ('Question', 'Findings', 'Evidence', 'Claim supported', 'Claims', 'Caveats'): out.append(line); continue
+        if m and cur in ('Question', 'Questions'):
+            tgt = m.group('target'); title = re.sub(r'[\\/:*?"<>|#^\[\]]', '', m.group('label').split(' - ', 1)[-1]); stem = tgt.rsplit('/', 1)[-1].split(' - ', 1)[-1]
+            if tgt not in own or ' '.join(title.split()).rstrip('?. ') == stem.rstrip('?. '): own[tgt] = line
+    seen, cur = set(), ''
+    for line in text.splitlines():
+        cur = _section(line, cur); m = BULLET_RE.match(line)
+        if m and cur in ('Question', 'Questions'):
+            if m.group('target') in seen or own.get(m.group('target')) != line: continue
+            seen.add(m.group('target'))
+        if not m or cur not in ('Question', 'Questions', 'Findings', 'Evidence', 'Claim supported', 'Claims', 'Caveats'): out.append(line); continue
         tgt, label, rest = m.group('target'), m.group('label'), m.group('rest').strip()
         if cur in ('Findings', 'Evidence'):
             h = re.match(r'\*\*(.+?)\*\*', rest)

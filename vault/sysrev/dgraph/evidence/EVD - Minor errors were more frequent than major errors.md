@@ -33,7 +33,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/sarolAssessingCitationIntegrity2024|Sarol et al. 2024]]
 
-## Description
+## Evidence
+
+In citations to 100 biomedical research reports in PubMed Central Open Access, minor and major citation errors differed significantly in frequency per report (Student's t-test, p = 0.0085).
 
 > "Per paper, there was a statistically significant difference between the occurrence of minor and errors (Student's t-test, P = .0085)." (Sarol et al., 2024, p. 5, Results)
 
@@ -63,7 +65,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Major citation errors per paper.
->
+
+### When?
+
 > **Timeframe:** Not reported.
 
 ### Who?

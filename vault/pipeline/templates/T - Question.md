@@ -1,11 +1,28 @@
 ---
 NodeFormality: draft
 human_reviewed: no
-aliases:
+aliases: # the question as worded in each paper that asks it (a merged question lists every wording)
 created:
 updated:
 nodeID:
+title: # the question itself (also the file name)
+summary: # one or two sentences for hover tooltips
+source: # "[[sysrev/dgraph/source/<citekey>|<Author year>]]"
+citekey:
+run_id:
+tags:
+check_detail_check:
+check_decision_model_score:
+check_writing_rules:
+check_review_status:
+drafted_by:
+checked_by:
+page:
 ---
+## Question
+
+The question, in its canonical wording.
+
 ### Key Papers Asking Question
 
 > [!info] Papers

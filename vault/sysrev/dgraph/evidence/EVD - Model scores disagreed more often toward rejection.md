@@ -35,7 +35,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]
 
-## Description
+## Evidence
+
+GPT-4 reviewing conference research reports made more false rejections than false acceptances against mean human ratings (4 vs. 1 with accept at 7 or higher and reject at 3 or lower; 22 vs. 8 with accept at 6 or higher and reject at 4 or lower).
 
 > "22 papers that the LLM rejected with a score of at most 4 were accepted by the human reviewers with a score of at least 6." (Tyser et al., 2024, p. 14, Appendix E)
 
@@ -59,7 +61,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 ### How?
 
 > **Comparison:** Average human reviewer ratings as ground truth.
->
+
+### When?
+
 > **Timeframe:** Not reported.
 
 ### Who?

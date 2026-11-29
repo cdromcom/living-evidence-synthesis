@@ -29,7 +29,7 @@ MAX_TOKENS = 30000   # Sol's reasoning counts against the output budget
 SRC_FOLDER = VAULT / 'sysrev' / 'dgraph' / 'source'
 OUT_DEFAULT = SRC_FOLDER   # JP, 2026-11-28: SRC pages written in Stage II go to sysrev/dgraph/source for inspection (audits in src-audits/, crops in src-attachments/)
 NODE_TYPE_OF_PREFIX = {'E': 'EVD', 'Q': 'QUE', 'C': 'CLM', 'V': 'CVT'}
-EMOJI = {'Question': '❓', 'Methods': '🔬', 'Findings': '📊', 'Claim supported': '💡', 'Caveats': '🚧', 'Not reported': '📭'}   # one emoji per subheading (JP, 2026-11-27)
+EMOJI = {'Question': '❓', 'Questions': '❓', 'Methods': '🔬', 'Findings': '📊', 'Claim supported': '💡', 'Caveats': '🚧', 'Not reported': '📭'}   # one emoji per subheading (JP, 2026-11-27)
 HEADINGS = [f'### {e} {n}' for n, e in EMOJI.items()]
 SUMMARY_WORDS = (100, 125)
 
@@ -491,9 +491,24 @@ def writing_rules_check(body):
     return {'no_emdash': r['no_emdash'], 'all_caps_words': caps, 'pass': r['no_emdash'] and not caps}
 
 
+def strip_misplaced_links(text, nodes):
+    """A node link [[E-F1]] belongs only in the Question, Evidence, Claims and Caveats lists. The model once put one in front of the 'Design.' bullet of Methods (Tyser, 2026-11-29), which showed a whole EVD link there. Such a link is removed (the words stay) and reported. Returns (text, removed ids)."""
+    out, cur, removed = [], '', []
+    for line in text.splitlines():
+        cur = SL._section(line, cur)
+        if cur not in ('Question', 'Questions', 'Findings', 'Evidence', 'Claim supported', 'Claims', 'Caveats'):
+            def drop(m):
+                if m.group(1).strip() in nodes: removed.append(m.group(1).strip()); return ''
+                return m.group(0)
+            line = re.sub(r'(?<!!)\[\[([^\]|\n]+)\]\]\s?', drop, line)
+        out.append(line)
+    return '\n'.join(out) + ('\n' if text.endswith('\n') else ''), removed
+
+
 def validate(body_raw, nodes, doc, pdf, card_nums=frozenset(), parsers=('mineru', 'pymupdf'), cache_dir=None, check_fn=None):
     """All checks of one model answer. Returns (page body with real node links, validation dict, flags for human examination)."""
-    links = check_links(re.sub(r'!\[\[[^\]]*\]\]', '', body_raw), nodes)
+    body_raw, misplaced = strip_misplaced_links(body_raw, nodes)
+    links = check_links(re.sub(r'!\[\[[^\]]*\]\]', '', body_raw), nodes); links['removed_outside_node_lists'] = misplaced
     body, _, _ = resolve_links_keep_embeds(body_raw, nodes)
     pdf_nums = paper_numbers(doc)
     v = {'writing_rules': writing_rules_check(body_raw), 'links': links, 'numbers': check_numbers(body_raw, pdf_nums, card_nums), 'quotes': check_quotes(body_raw, doc), 'embeds': check_embeds(body_raw, doc) if '![[' in body_raw else [], 'summary': check_summary(body_raw),
@@ -501,6 +516,7 @@ def validate(body_raw, nodes, doc, pdf, card_nums=frozenset(), parsers=('mineru'
     flags = []
     if not v['writing_rules']['no_emdash']: flags.append({'kind': 'writing_rules', 'what': 'an em dash is on the page'})
     for w in v['writing_rules']['all_caps_words']: flags.append({'kind': 'writing_rules', 'what': f'all-caps word {w}'})
+    for i in misplaced: flags.append({'kind': 'link', 'what': f'node link [[{i}]] outside the Question, Evidence, Claims and Caveats lists was removed'})
     for i in links['unknown_ids']: flags.append({'kind': 'link', 'what': f'node id [[{i}]] does not exist in the run'})
     for x in v['numbers']:
         if x['status'] == 'not_found': flags.append({'kind': 'number', 'what': f"{x['number']} not found in the paper text or tables", 'context': x['context']})

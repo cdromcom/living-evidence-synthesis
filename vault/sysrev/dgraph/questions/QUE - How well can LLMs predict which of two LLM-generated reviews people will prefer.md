@@ -22,6 +22,10 @@ drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
 ---
 
+## Question
+
+How well can LLMs predict which of two LLM-generated reviews people will prefer?
+
 ### Key Papers Asking Question
 
 > [!info] Papers
