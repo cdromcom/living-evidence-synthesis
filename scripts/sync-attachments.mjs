@@ -94,3 +94,31 @@ if (missing.length) {
   }
   console.warn(`${label} Those embeds render as a labelled placeholder rather than a broken image.`);
 }
+
+// Quality-signal screenshots (JP, 2026-11-28): the SRC pages and the quality-signal side panel link to /quality-signals/<citekey>/<file>.
+// They live in the vault (vault/pipeline/provenance/quality-signal-screenshots/<citekey>/) and are copied to public/quality-signals,
+// which is not committed (see .gitignore), so every build and dev server has them.
+{
+  const QS_SRC = join(VAULT, "pipeline", "provenance", "quality-signal-screenshots");
+  const QS_OUT = join(ROOT, "public", "quality-signals");
+  let qsCopied = 0;
+  let qsSkipped = 0;
+  if (existsSync(QS_SRC)) {
+    for (const dir of readdirSync(QS_SRC, { withFileTypes: true })) {
+      if (!dir.isDirectory()) continue;
+      mkdirSync(join(QS_OUT, dir.name), { recursive: true });
+      for (const f of readdirSync(join(QS_SRC, dir.name))) {
+        if (!/\.(png|jpe?g)$/i.test(f)) continue;
+        const from = join(QS_SRC, dir.name, f);
+        const to = join(QS_OUT, dir.name, f);
+        if (existsSync(to) && statSync(to).mtimeMs >= statSync(from).mtimeMs) {
+          qsSkipped++;
+          continue;
+        }
+        copyFileSync(from, to);
+        qsCopied++;
+      }
+    }
+  }
+  console.log(`[quality-signals] ${qsCopied} screenshot(s) copied · ${qsSkipped} up to date`);
+}
