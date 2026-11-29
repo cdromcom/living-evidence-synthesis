@@ -10,7 +10,7 @@ updated: 2026-11-29
 nodeID: 01a225e8-6309-724e-8bdc-51eba0be7a98
 draftID: C-C2
 title: "Newer and larger LLMs do not always appraise evidence more accurately than older or smaller models."
-summary: "Newer or larger models did not always match expert consensus more closely than older or smaller models."
+summary: "Newer and larger LLMs do not always appraise evidence more accurately than older or smaller models."
 source: "[[sysrev/dgraph/source/woelfleBenchmarkingHumanAICollaboration2024|Woelfle et al. 2024]]"
 citekey: woelfleBenchmarkingHumanAICollaboration2024
 run_id: 2026-11-27_batch02

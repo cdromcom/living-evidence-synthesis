@@ -474,3 +474,6 @@ Repo and local vault compared after pull request 58: scripts, prompts, skills, t
 
 ## 2026-11-29 Bougie Q-Q1 and Q-Q5 deleted; overarching RQ
 Bougie Q-Q1 (merged with Tyser Q-Q6) and Q-Q5 deleted at JP's request: their snippets were method sentences. QM-02 removed from the merge file (Tyser Q-Q6 stays as its own question page); drafts backed up as drafts.before-question-delete.json. Overarching RQ page added (pipeline/provenance/overarching-rq.json, write_overarching_rq.py), linked from every QUE page and Welcome.md. Nine Bougie EVDs (E-F8 to E-F11, E-F16 to E-F20) already had no question before this change.
+
+## 2026-11-29 overarching RQ moved, orphans, QUE tiers
+Overarching RQ page moved to sysrev/indexes with a PICOST table instead of a snippet. link_orphans.py links secondary EVD through the questions all their parent EVD answer (22 linked) and lists the 12 left (tertiary, or parents share no question) in a review sheet; the sheet is built at the node_review stop. Spec - QUE tiers.md and T - Question hold the prototype QUE tier schema (13 primary, 6 secondary proposed, not applied).

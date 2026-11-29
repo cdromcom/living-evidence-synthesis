@@ -18,6 +18,10 @@ check_review_status:
 drafted_by:
 checked_by:
 page:
+que_tier: # primary | secondary | tertiary (see Spec - QUE tiers)
+que_tier_reason: # one sentence
+answers_RQ: # primary only: the PICOST letters of the overarching RQ that an answer fills, for example P, I, O
+supports_QUE: # secondary only: the primary question(s) it qualifies
 overarchingRQ: # link to the overarching research question page (written by write_nodes.py)
 ---
 ## Question

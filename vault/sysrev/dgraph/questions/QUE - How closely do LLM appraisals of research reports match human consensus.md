@@ -4,7 +4,7 @@ human_reviewed: no
 status: "test, not validated"
 aliases:
   - "QUE - How closely do LLM appraisals of research reports match human consensus?"
-overarchingRQ: "[[sysrev/dgraph/questions/QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks|Overarching RQ - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?]]"
+overarchingRQ: "[[sysrev/indexes/QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks|Overarching RQ - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?]]"
 created: 2026-11-29
 updated: 2026-11-29
 nodeID: 01a224db-5f7c-7e7d-86aa-1edd04847795
@@ -31,7 +31,7 @@ How closely do LLM appraisals of research reports match human consensus?
 
 > [!info] The project-level research question that every question from a paper serves
 
-- [[sysrev/dgraph/questions/QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks|Overarching RQ - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?]]
+- [[sysrev/indexes/QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks|Overarching RQ - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?]]
 
 ### Key Papers Asking Question
 
@@ -75,6 +75,8 @@ How closely do LLM appraisals of research reports match human consensus?
     - [[sysrev/dgraph/evidence/EVD - Stricter model agreement improved reporting ratings|EVD E-F5 · Stricter model agreement improved reporting ratings]]
     - [[sysrev/dgraph/evidence/EVD - Stricter agreement sent most methods items back|EVD E-F6 · Stricter agreement sent most methods items back]]
     - [[sysrev/dgraph/evidence/EVD - Unanimity left few pragmatism ratings to use|EVD E-F7 · Unanimity left few pragmatism ratings to use]]
+
+- [[sysrev/dgraph/evidence/EVD - Quotes closely matched source wording overall|EVD E-F18 · Quotes closely matched source wording overall]]
 
 ## Refuted By
 

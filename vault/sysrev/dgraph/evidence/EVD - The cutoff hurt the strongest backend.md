@@ -7,6 +7,7 @@ aliases:
 evd_tier: secondary
 evd_tier_reason: "Sensitivity analysis evaluating GAR's acceptance prediction accuracy across five proprietary and open-weight foundation LLMs."
 answers_QUE:
+  - "[[sysrev/dgraph/questions/QUE - How accurately can LLMs predict whether conferences will accept research reports|QUE Q-Q4 - How accurately can LLMs predict whether conferences will accept research reports]]"
 supports_EVD:
   - "[[sysrev/dgraph/evidence/EVD - A fixed cutoff improved acceptance prediction|EVD E-F4 · A fixed cutoff improved acceptance prediction]]"
   - "[[sysrev/dgraph/evidence/EVD - The NeurIPS result depended on the metric|EVD E-F5 · The NeurIPS result depended on the metric]]"
@@ -28,7 +29,7 @@ page: "17"
 check_detail_check: "pass (supported, supported, supported; by another model)"
 check_decision_model_score: 0.72
 check_writing_rules: "numbers not on the extraction card: -0.71, -0.73"
-check_review_status: "needs JP review"
+check_review_status: "questions linked through its parent evidence"
 drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
 ---
@@ -137,6 +138,10 @@ GPT-4o led all tested GAR models in predicting acceptance at NeurIPS and ICLR, b
 - [[sysrev/dgraph/claims/CLM - LLM agents can predict conference acceptance decisions|CLM C-C1b - LLM agents can predict conference acceptance decisions.]]
 - [[sysrev/dgraph/claims/CLM - LLM-generated reviews can approach human review quality|CLM C-C2 - LLM-generated reviews can approach human review quality.]]
 - [[sysrev/dgraph/claims/CLM - LLM review agents work with both proprietary and open-weight models|CLM C-C3 - LLM review agents work with both proprietary and open-weight models.]]
+
+## Answers Question(s)
+
+- [[sysrev/dgraph/questions/QUE - How accurately can LLMs predict whether conferences will accept research reports|QUE Q-Q4 - How accurately can LLMs predict whether conferences will accept research reports]]
 
 
 > [!info]- AI use: Gemini 4 Neon, GPT-6.2 Sol, Sonnet 5.5 · 2026-11-28 · not yet human-checked

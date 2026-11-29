@@ -4,7 +4,7 @@ human_reviewed: no
 status: "test, not validated"
 aliases:
   - "QUE - How do LLM-generated peer reviews compare to human-generated peer reviews in quality?"
-overarchingRQ: "[[sysrev/dgraph/questions/QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks|Overarching RQ - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?]]"
+overarchingRQ: "[[sysrev/indexes/QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks|Overarching RQ - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?]]"
 created: 2026-11-29
 updated: 2026-11-29
 nodeID: 01a22517-e963-77a2-a34f-90afb2536fd4
@@ -32,7 +32,7 @@ How do LLM-generated peer reviews compare to human-generated peer reviews in qua
 
 > [!info] The project-level research question that every question from a paper serves
 
-- [[sysrev/dgraph/questions/QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks|Overarching RQ - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?]]
+- [[sysrev/indexes/QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks|Overarching RQ - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?]]
 
 ### Key Papers Asking Question
 
@@ -75,6 +75,7 @@ How do LLM-generated peer reviews compare to human-generated peer reviews in qua
     - [[sysrev/dgraph/evidence/EVD - The cutoff hurt the strongest backend|EVD E-F18 · The cutoff hurt the strongest backend]]
 
 - [[sysrev/dgraph/evidence/EVD - GAR discussed novelty less than humans did|EVD E-F15 · GAR discussed novelty less than humans did]]
+- [[sysrev/dgraph/evidence/EVD - Other automated reviewers also underplayed novelty|EVD E-F16 · Other automated reviewers also underplayed novelty]]
 
 ## Refuted By
 

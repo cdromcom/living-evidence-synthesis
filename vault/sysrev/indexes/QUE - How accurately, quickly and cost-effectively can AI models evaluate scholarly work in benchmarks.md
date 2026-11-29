@@ -22,9 +22,18 @@ Jay Patel & Joel Chan
 
 In benchmarking experiments, how accurately, quickly, and cost-effectively can Large Language Models (LLMs), Pretrained Language Models (PLMs), other NLP models, fine-tuned systems, and AI agents evaluate scholarly abstracts, preprints, and full research reports, including journal articles, conference proceedings, and scholarly coursework, as well as research proposals and ethics-review materials?
 
-### Snippet: Quote(s) & Screenshots
+### PICOST
 
-> [!info] No snippet is available. This is the project's own question; no paper states it.
+> [!info] The question broken into PICOST elements. It has no snippet, because no paper states it.
+
+| Element | In the question |
+| --- | --- |
+| P (population) | Scholarly abstracts, preprints and full research reports (journal articles, conference proceedings, scholarly coursework), as well as research proposals and ethics-review materials |
+| I (intervention) | Large language models (LLMs), pretrained language models (PLMs), other NLP models, fine-tuned systems and AI agents |
+| C (comparison) | Not specified in the question; the benchmarks that the sub-questions describe supply it (human raters, other models, baselines) |
+| O (outcome) | Accuracy, speed and cost-effectiveness |
+| S (study design) | Benchmarking experiments |
+| T (timeframe) | Not specified in the question |
 
 ## Sub-Questions
 

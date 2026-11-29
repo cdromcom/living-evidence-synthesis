@@ -46,7 +46,12 @@ def write_tsv(M):
     out = M.dir / 'node_name_review.tsv'
     with open(out, 'w', newline='', encoding='utf-8') as fh:
         w = csv.writer(fh, delimiter='\t'); w.writerow(HEAD); w.writerows(rows)
-    print(f'{len(rows)} node names written to {out}'); return out
+    print(f'{len(rows)} node names written to {out}')
+    import link_orphans as LO   # evidence and claims with no question: secondary EVD are linked through their parents; the rest go to a sheet for a human (JP, 2026-11-29)
+    left, linked = LO.orphans(M.dir.name, apply=True)
+    if left: LO.xlsx(left, M.dir / 'orphans_review.xlsx', f'Run {M.dir.name}')
+    print(f'orphans: {linked} secondary EVD linked through their parent evidence; {len(left)} left for a human' + (f' ({M.dir / "orphans_review.xlsx"})' if left else ''))
+    return out
 
 
 def apply(run, tsv):

@@ -10,6 +10,7 @@ updated: 2026-11-29
 nodeID: 01a22594-529f-72ee-b58f-4e35dde3d65f
 draftID: C-C1c
 title: "LLMs alone are too inaccurate to appraise trial pragmatism."
+summary: "LLMs alone are too inaccurate to appraise trial pragmatism."
 source: "[[sysrev/dgraph/source/woelfleBenchmarkingHumanAICollaboration2024|Woelfle et al. 2024]]"
 citekey: woelfleBenchmarkingHumanAICollaboration2024
 run_id: 2026-11-27_batch02

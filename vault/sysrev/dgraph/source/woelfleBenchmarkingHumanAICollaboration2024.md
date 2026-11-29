@@ -97,7 +97,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 ---
 
 > [!note]- Test page, not validated
-> 11 item(s) are flagged for a human to examine in `woelfleBenchmarkingHumanAICollaboration2024.audit.json`.
+> 9 item(s) are flagged for a human to examine in `woelfleBenchmarkingHumanAICollaboration2024.audit.json`.
 
 > [!success] **Summary**
 > How closely do language models match expert judgments about systematic review reporting, review methods, and how well clinical trials reflect routine care? Could they spare a second reviewer some work? The authors compared individual models, groups of models, and human–model pairs against existing expert consensus ratings. Models alone agreed with consensus less often than individual humans did. Requiring models to agree improved accuracy on the items they kept, but sent more items back to humans. Pairing a model with a human looked promising for reporting and methods checks, but less useful for judging trial design. The study measured agreement with a limited expert reference, not how much time reviewers actually saved.
@@ -225,13 +225,21 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 ### 💡 Claims
 
-- [[C-C1]] The tested models appraised evidence less accurately than humans on all three tools. They generally did best on reporting and worst on trial pragmatism.
+- [[sysrev/dgraph/claims/CLM - LLMs alone appraise reporting quality less accurately than human raters|CLM C-C1a - LLMs alone appraise reporting quality less accurately than human raters.]]
+
+- [[sysrev/dgraph/claims/CLM - LLMs alone appraise review methodology less accurately than human raters|CLM C-C1b - LLMs alone appraise review methodology less accurately than human raters.]]
+
+- [[sysrev/dgraph/claims/CLM - LLMs alone are too inaccurate to appraise trial pragmatism|CLM C-C1c - LLMs alone are too inaccurate to appraise trial pragmatism.]]
 
 - [[sysrev/dgraph/claims/CLM - Newer and larger LLMs do not always appraise evidence more accurately than older or smaller models|CLM C-C2 - Newer and larger LLMs do not always appraise evidence more accurately than older or smaller models.]]
 
 - [[sysrev/dgraph/claims/CLM - Combined LLM ratings match human accuracy only when most items are deferred to humans|CLM C-C3 - Combined LLM ratings match human accuracy only when most items are deferred to humans.]]
 
-- [[C-C4]] Pairing a human with a model could spare a second rater many reporting and methods judgments, but most trial pragmatism judgments still needed review. The study did not establish time savings.
+- [[sysrev/dgraph/claims/CLM - A human-LLM pair can reduce second-rater workload for reporting appraisal|CLM C-C4a - A human-LLM pair can reduce second-rater workload for reporting appraisal.]]
+
+- [[sysrev/dgraph/claims/CLM - A human-LLM pair can reduce second-rater workload for methodological appraisal|CLM C-C4b - A human-LLM pair can reduce second-rater workload for methodological appraisal.]]
+
+- [[sysrev/dgraph/claims/CLM - A human-LLM pair does not reduce workload for trial pragmatism appraisal|CLM C-C4c - A human-LLM pair does not reduce workload for trial pragmatism appraisal.]]
 
 - [[sysrev/dgraph/claims/CLM - Page-image input gives LLMs only a modest advantage in evidence appraisal|CLM C-C5 - Page-image input gives LLMs only a modest advantage in evidence appraisal.]]
 

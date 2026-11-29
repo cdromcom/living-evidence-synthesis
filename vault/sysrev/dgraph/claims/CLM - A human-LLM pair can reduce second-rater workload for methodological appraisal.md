@@ -10,6 +10,7 @@ updated: 2026-11-29
 nodeID: 01a22594-5365-706c-ab20-0bbb4050c9b6
 draftID: C-C4b
 title: "A human-LLM pair can reduce second-rater workload for methodological appraisal."
+summary: "A human-LLM pair can reduce second-rater workload for methodological appraisal."
 source: "[[sysrev/dgraph/source/woelfleBenchmarkingHumanAICollaboration2024|Woelfle et al. 2024]]"
 citekey: woelfleBenchmarkingHumanAICollaboration2024
 run_id: 2026-11-27_batch02

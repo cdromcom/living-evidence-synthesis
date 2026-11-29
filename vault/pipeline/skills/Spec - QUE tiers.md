@@ -1,0 +1,57 @@
+---
+type: template-spec
+title: QUE tiers (primary, secondary, tertiary)
+status: prototype, for JP's decision
+written: 2026-11-29
+---
+
+# QUE tiers: primary, secondary, tertiary (prototype, JP's idea of 2026-11-29)
+
+Every question taken from a paper (QUE) carries one tier. The tier says how directly the question answers part of the **overarching research question** (the page in `sysrev/indexes/`; its PICOST table is in `pipeline/provenance/overarching-rq.json`). It mirrors `Spec - EVD tiers.md`: the same three words, decided against the same fixed target.
+
+| Tier | Test (all must be true) | Typical question | Links up |
+|---|---|---|---|
+| **primary** | An answer would fill in one cell of the overarching RQ: an AI system (I) evaluating scholarly work (P), measured as accuracy, speed or cost (O), in a benchmark (S). | "How accurately can LLMs predict whether conferences will accept research reports?" | `answers_RQ`: the PICOST elements it fills, for example `P, I, O` |
+| **secondary** | About the evaluation setting, not the AI's performance itself, and an answer changes how a primary answer should be read: the human baseline, a factor that explains a result, or how people accept the output. | "How fair are human peer reviews of research reports?", "How does reviewer expertise affect the quality of LLM-generated peer reviews?" | `supports_QUE`: the primary question(s) it qualifies (required) |
+| **tertiary** | Anything left over that a paper asks but the overarching RQ does not need: a question about the data or tool itself, or outside the scope (other documents, other uses of AI). Kept so nothing is lost; reviewed at the end. | "How many reports does the corpus hold per year?" | none required |
+
+**Rules.**
+1. The tier is decided against the overarching RQ, not against the paper's own goal.
+2. A secondary question must name the primary question(s) it supports (`supports_QUE`). One with no primary parent is a sign that the primary question is missing from the vault or that the tier is wrong.
+3. A primary question must name which PICOST elements of the overarching RQ it fills (`answers_RQ`). If it fills none, it is not primary.
+4. Evidence follows the same chain: an EVD answers a question; a secondary EVD (see `Spec - EVD tiers.md`) answers the questions that all of its parent EVDs answer. The tier of a QUE does not change the tier of its evidence.
+5. A human confirms every tier; the model's proposal and reason are stored (`que_tier_reason`) and shown at the stop `node_review`.
+
+**Properties on the QUE page (also in `T - Question`).**
+`que_tier: primary | secondary | tertiary`, `que_tier_reason: <one sentence>`, `answers_RQ: <PICOST letters>` (primary), `supports_QUE: <links>` (secondary).
+
+## Proposal for the 19 questions now in the vault (not applied; for JP to confirm)
+
+| Question | Tier | Reason |
+|---|---|---|
+| Woelfle Q-Q1 LLM appraisals match human consensus | primary | accuracy of LLMs on appraisal, against humans (P, I, O) |
+| Woelfle Q-Q3 reporting-guideline alignment | primary | accuracy on one appraisal task |
+| Woelfle Q-Q4 methodological rigor | primary | accuracy on one appraisal task |
+| Woelfle Q-Q5 clinical-trial design vs routine care | primary | accuracy on one appraisal task |
+| Woelfle Q-Q7 combining multiple LLMs | primary | accuracy of an AI system built from several models |
+| Woelfle Q-Q8 human plus LLM efficiency | primary | speed and effort (O) |
+| Woelfle Q-Q2 which tasks reduce the work of consensus | primary | speed and effort (O) |
+| Woelfle Q-Q6 accuracy as tasks get harder | secondary | explains the accuracy answers (supports Q-Q1, Q-Q3 to Q-Q5) |
+| Sarol (merged) NLP models find inaccurate citations | primary | accuracy on a citation-checking task (a scholarly-evaluation task) |
+| Bougie Q-Q3 and Tyser Q-Q1 LLM reviews vs human reviews in quality | primary | accuracy and quality of AI review |
+| Bougie Q-Q4 predicting conference acceptance | primary | accuracy |
+| Tyser Q-Q4 identifying errors in reports | primary | accuracy |
+| Tyser Q-Q5 review scores match human scores | primary | accuracy |
+| Tyser Q-Q6 how well LLMs review research reports | primary | broad accuracy question |
+| Bougie Q-Q2 reviewer expertise and review quality | secondary | a factor that explains the review-quality answer (supports Q-Q3) |
+| Bougie Q-Q6 fairness of human peer reviews | secondary | the human baseline the AI is compared with (supports Q-Q3) |
+| Tyser Q-Q2 LLM agreement with human evaluators when ranking reviews | secondary | evaluates the evaluator that judges review quality (supports Tyser Q-Q1) |
+| Tyser Q-Q3 predicting which review people prefer | secondary | same: evaluates the judge (supports Tyser Q-Q1) |
+| Tyser Q-Q7 users' ratings of LLM reviews | secondary | acceptance by users, qualifies the quality answer (supports Tyser Q-Q1) |
+
+Result: 13 primary, 6 secondary, 0 tertiary. No question is tertiary yet; the tier is kept as the place for left-overs and out-of-scope questions, and for the 23 older questions in the vault once they are rebuilt.
+
+## Open points for JP
+- **Is "judge" quality secondary?** Tyser Q-Q2 and Q-Q3 ask how well an LLM judges reviews. If judging reviews counts as evaluating scholarly work, they are primary.
+- **Cost and speed:** no current question asks about cost or speed on its own (Woelfle's cost and run-time evidence has no question). A primary "cost and speed" question per paper type may be missing from the vault.
+- **Merged questions:** the tier of a merged question is the highest tier of its members.

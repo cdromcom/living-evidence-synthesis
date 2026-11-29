@@ -10,6 +10,7 @@ updated: 2026-11-29
 nodeID: 01a22594-5404-7038-b386-efefb115fd18
 draftID: C-C4c
 title: "A human-LLM pair does not reduce workload for trial pragmatism appraisal."
+summary: "A human-LLM pair does not reduce workload for trial pragmatism appraisal."
 source: "[[sysrev/dgraph/source/woelfleBenchmarkingHumanAICollaboration2024|Woelfle et al. 2024]]"
 citekey: woelfleBenchmarkingHumanAICollaboration2024
 run_id: 2026-11-27_batch02

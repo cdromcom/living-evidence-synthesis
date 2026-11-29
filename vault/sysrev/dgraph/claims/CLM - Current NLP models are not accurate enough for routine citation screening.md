@@ -10,7 +10,7 @@ updated: 2026-11-29
 nodeID: 01a22608-3f7d-70df-91fb-9e8df6fac96d
 draftID: C-C4
 title: "Current NLP models are not accurate enough for routine citation screening."
-summary: "The tested models were not accurate enough for routine citation screening. In practice, a future tool could flag citations for human review rather than decide whether they are correct."
+summary: "Current NLP models are not accurate enough for routine citation screening."
 source: "[[sysrev/dgraph/source/sarolAssessingCitationIntegrity2024|Sarol et al. 2024]]"
 citekey: sarolAssessingCitationIntegrity2024
 run_id: 2026-11-27_batch02
