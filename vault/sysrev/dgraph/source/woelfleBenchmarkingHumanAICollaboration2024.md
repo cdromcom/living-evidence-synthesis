@@ -102,7 +102,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 > [!success] **Summary**
 > How closely do language models match expert judgments about systematic review reporting, review methods, and how well clinical trials reflect routine care? Could they spare a second reviewer some work? The authors compared individual models, groups of models, and human–model pairs against existing expert consensus ratings. Models alone agreed with consensus less often than individual humans did. Requiring models to agree improved accuracy on the items they kept, but sent more items back to humans. Pairing a model with a human looked promising for reporting and methods checks, but less useful for judging trial design. The study measured agreement with a limited expert reference, not how much time reviewers actually saved.
 
-### ❓ Question
+### ❓ Questions
 
 - [[sysrev/dgraph/questions/QUE - How closely do LLM appraisals of research reports match human consensus|QUE Q-Q1 - How closely do LLM appraisals of research reports match human consensus]]
 

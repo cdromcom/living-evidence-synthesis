@@ -34,7 +34,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]
 
-## Description
+## Evidence
 
 OpenReviewer reviews scored at the high end of the user feedback scale on Papers with Reviews, with no human review comparison (observed scores: 5-7 on a 1-7 scale).
 

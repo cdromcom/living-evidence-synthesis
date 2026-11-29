@@ -22,6 +22,10 @@ drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
 ---
 
+## Question
+
+How accurately can LLMs evaluate research reports' alignment with reporting guidelines?
+
 ### Key Papers Asking Question
 
 > [!info] Papers

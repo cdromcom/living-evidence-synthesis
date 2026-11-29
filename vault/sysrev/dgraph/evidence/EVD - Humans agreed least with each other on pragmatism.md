@@ -40,7 +40,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/woelfleBenchmarkingHumanAICollaboration2024|Woelfle et al. 2024]]
 
-## Description
+## Evidence
 
 Human raters appraising 97 systematic reviews and 56 trials agreed less with each other on PRECIS-2 than on AMSTAR or PRISMA (Cohen's kappa: 0.29 weighted vs. 0.77 and 0.84).
 

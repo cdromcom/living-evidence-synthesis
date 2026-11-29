@@ -23,6 +23,10 @@ drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
 ---
 
+## Question
+
+How well can LLMs review research reports?
+
 ### Key Papers Asking Question
 
 > [!info] Papers

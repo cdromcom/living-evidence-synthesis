@@ -41,7 +41,7 @@ All five node types use the templates in the `pipeline/templates/` folder (EP no
 
 ### EVD statement (headline) style: the Phase 2 standard (JP, 2026-11-17; applies from 2026-11-24)
 
-Every EVD title and its Description summary line is written in the style of the Phase 2 EVDs in the review sheet ("LIVES - AAA Benchmarking (HAI)", tab LIVES-EVD-Benchmarking, column "JP: Edited EVD(s) - Phase 2", and the PICOST tab's "EVD text (final)"). The Phase 2 rewrite replaced the April LLM headlines, which were too short and vague. Write new EVDs this way directly:
+Every EVD title and its Evidence summary line is written in the style of the Phase 2 EVDs in the review sheet ("LIVES - AAA Benchmarking (HAI)", tab LIVES-EVD-Benchmarking, column "JP: Edited EVD(s) - Phase 2", and the PICOST tab's "EVD text (final)"). The Phase 2 rewrite replaced the April LLM headlines, which were too short and vague. Write new EVDs this way directly:
 
 - **Pattern:** [named model(s)] [prompting, only if the paper states it] [verb] [N + field + "research reports"] [task or instrument], [result against a comparator] ([metric = value, ...]). **One finding per EVD**; pick the finding that matters.
 - **Name every model** ("GPT 3.5-turbo", not "ChatGPT"); call custom systems "bespoke"; give N, the field and the data source; name the instrument's type ("the reporting guideline STROBE", "the risk-of-bias tool QUADAS-2").
@@ -57,7 +57,7 @@ Examples (Phase 2 final texts):
 3. "GPT 3.5 with chain-of-thought prompting checking 20 orthodontic systematic review abstracts against 12 items of the reporting guideline PRISMA did not differ significantly from two human raters on 11 items (Fisher's exact test p > 0.05)."
 
 ### EVD tiers (JP, 2026-11-25)
-Every EVD has a tier against the research question: **primary** (answers the RQ directly), **secondary** (meta or contextual about a primary finding; lists the primary EVD in `supports_EVD`) or **tertiary** (other context). The statement style below is the same for all tiers; a secondary EVD's statement names what it qualifies (for example the human raters' agreement behind a primary kappa). Frontmatter fields `evd_tier`, `evd_tier_reason`, `answers_QUE`, `supports_EVD`. Spec, caps and open questions: `pipeline/templates/T - EVD tiers.md`. Drafting by debate: `Skill-controls.md`, "Drafting by debate".
+Every EVD has a tier against the research question: **primary** (answers the RQ directly), **secondary** (meta or contextual about a primary finding; lists the primary EVD in `supports_EVD`) or **tertiary** (other context). The statement style below is the same for all tiers; a secondary EVD's statement names what it qualifies (for example the human raters' agreement behind a primary kappa). Frontmatter fields `evd_tier`, `evd_tier_reason`, `answers_QUE`, `supports_EVD`. Spec, caps and open questions: `pipeline/skills/Spec - EVD tiers.md`. Drafting by debate: `Skill-controls.md`, "Drafting by debate".
 
 ### Provenance for tables and figures everywhere (JP, 2026-11-24)
 
@@ -84,11 +84,11 @@ nodeID: <UUIDv7 — generate with `python3 -c "import uuid; print(uuid.uuid7())"
 
 [[@<citekey>]]
 
-## Description
+## Evidence
 
 <the complete evidence statement, long form>
 
-> "<verbatim Description quote>" (<Author>, <year>, p. <N>)
+> "<verbatim Evidence quote>" (<Author>, <year>, p. <N>)
 >
 > Grounding figure/table (if any): <one-line caption>
 >
@@ -159,7 +159,7 @@ Order of the page:
 1. Front matter (`status: test, not validated` until JP validates) and a one-line test banner with the number of flags in `<citekey>.audit.json`.
 2. `> [!info]- Properties`: a collapsed callout holding a `| Property | Value | Source |` table, in the field order of the older Woelfle source page (dg_type, status, keywords, rating, tags, doi, license, license_source, oa_status, citationCount, citationCountSource, predatoryPublisherFlag, critiqueStatus, authors, authorTrackRecord, pubType, selfCitationRate, selfCitationChecked, doajListed, pubpeerCommentCount, crossNodeChecked, crossNodeCorroborated, nameConsistency, nameConsistencyNote, apaTitle, apaContainer, apaYear, apaVolume, apaArticleNumber, apaLandingUrl, apaAuthors, peerReviewStatus, peerReviewNote, curatedWithModel, curatedWithModelDate, citekey, nodeTypeId, nodeInstanceId). A foldable callout (`[!info]-`) renders collapsed in Obsidian and in the web app (`lib/markdown.ts` reads the `-` marker). A value the pipeline has not looked up says "not available" with the reason in the Source column.
 3. `> [!success] **Summary**`: 100 to 125 words, high level (questions, methods, claims, caveats), no citations, no node links.
-4. `### ❓ Question`, `### 🔬 Methods` (design, tools, sample, numbered procedure, one or two copied tables each with a `**Table N, p. X.**` line above it), `### 📊 Findings`, `### 💡 Claim supported`, `### 🚧 Caveats`, `### 📭 Not reported` (one line per item). One emoji per subheading, none elsewhere. No `## Abstract` heading. A blank line between list items; the node link comes first in every bullet that cites a node.
+4. `### ❓ Questions`, `### 🔬 Methods` (design, tools, sample, numbered procedure, one or two copied tables each with a `**Table N, p. X.**` line above it), `### 📊 Findings`, `### 💡 Claim supported`, `### 🚧 Caveats`, `### 📭 Not reported` (one line per item). One emoji per subheading, none elsewhere. No `## Abstract` heading. A blank line between list items; the node link comes first in every bullet that cites a node.
 5. `## Quality appraisal` and `## TRIPOD-LLM reporting` (the exact H2 names; the web app finds the tables by them, so these two headings carry no emoji). Generated from the paper's entry in `pipeline/provenance/provenance-quality-signals.json`. Quality appraisal: `| Domain | Rating | Evidence |` with a bold domain and its question, one risk glyph alone in the rating cell (🟢 low risk or addressed, 🟡 some concerns or partial, 🔴 high risk or not addressed, ➖), and an evidence cell with the rating word, the quote cut to about 190 characters with its printed page, and a key such as [S-07]. TRIPOD-LLM: `| # | Item | ✓ | Evidence |` with ✅ ⚠️ ❌ ➖, items 2 and 17 as on the older pages.
 6. `### 🖼️ Grounding: tables and figures cited`: for every table and figure cited anywhere on the page, a `> Grounding table (Table N, p. X): <PDF caption>` line and the crop `> ![[<citekey>-src-table<N>-p<PDF page>.png]]`, cut from the PDF by `scripts/src_crops.py` (table or figure with its caption and notes only). Crops are saved in an `Attachments` folder next to the page; the audit flags any embed that does not resolve to a file.
 7. `> [!info]- Evidence provenance`: collapsed table, one row per S-key: signal, rating, rater model and confidence, verifier scores, locator, full quote, screenshot link.
@@ -171,7 +171,7 @@ Checks run by the script after the model call (no model): writing rules, skimmab
 
 Each `sysrev/dgraph/source/@<citekey>.md` carries a plain-language **structured abstract** at the top, synthesized from that paper's discourse-graph nodes. It is the entry point for any human reader: someone landing on the source page should be able to learn what the paper asks, what it does, what it finds, what it claims, and what limits those claims, without leaving the page.
 
-**Synthesize from already-extracted nodes — never re-read the PDF.** The EVDs (Description quote + Methods Context What/How/Who + Other-Notes item-17 mini-table), the CLM(s) the paper supports, the CVTs that apply to its EVDs, and the QUE that frames it together contain everything the abstract needs.
+**Synthesize from already-extracted nodes — never re-read the PDF.** The EVDs (Evidence quote + Methods Context What/How/Who + Other-Notes item-17 mini-table), the CLM(s) the paper supports, the CVTs that apply to its EVDs, and the QUE that frames it together contain everything the abstract needs.
 
 **Structure (5 sections, in this order, between the frontmatter and the TRIPOD-LLM table):**
 
@@ -180,7 +180,7 @@ Each `sysrev/dgraph/source/@<citekey>.md` carries a plain-language **structured 
 
 > [!info] A plain-language summary built from this paper's discourse-graph nodes. Numbers and findings link back to specific EVD nodes — click any link to drill in.
 
-### Question
+### Questions
 <Start with the link: `[[QUE - …]]` — then 2–4 sentences in everyday language.>
 
 ### Methods
@@ -226,7 +226,7 @@ Each `sysrev/dgraph/source/@<citekey>.md` carries a plain-language **structured 
 | Tools | each EVD's `Tools:` list, with glosses |
 | Procedure | each EVD's `Procedure:` block, chronologically ordered |
 | Sample | each EVD's `Who?` block, leading with the sample-size flow |
-| Findings | each EVD's Description + Other-Notes item-17 mini-table |
+| Findings | each EVD's Evidence section + Other-Notes item-17 mini-table |
 | Claim | the CLM(s) the paper supports |
 | Caveats | the CVTs linked to this paper's EVDs |
 
@@ -253,7 +253,7 @@ Each structured abstract carries one visualization sub-section, `### Results at 
 
 Lead each chart with one short sentence saying what it shows and what counts as "good" (e.g., "higher is better; macro-F1 weighs each class equally").
 
-Do NOT invent numbers. Every value plotted must come from an EVD's Description, Other-Notes item-17 mini-table, or the `## TRIPOD-LLM reporting summary` row 17 wording.
+Do NOT invent numbers. Every value plotted must come from an EVD's Evidence section, Other-Notes item-17 mini-table, or the `## TRIPOD-LLM reporting summary` row 17 wording.
 
 ##### Step 6.c: Quality Appraisal section (`## Quality appraisal`)
 
@@ -541,7 +541,7 @@ nodeID: <UUIDv7 — generate with `python3 -c "import uuid; print(uuid.uuid7())"
 - ✅ Acceptable: explicit research questions ("RQ1: …", "Can LLMs …?"), explicit aim statements ("This study aims to …", "The objective was to …"), purpose statements ("we explore …", "we set out to determine …"), explicit problem statements that frame the question.
 - ❌ Not acceptable in a QUE: method descriptions ("we used X model with Y prompt …"), result/finding statements ("X achieved 0.8 F1 …", "we find that …"), claim/conclusion statements ("Our system substantially improves …"), corpus/dataset introductions ("We introduce X, a benchmark …"), even when the same paper is cited.
 
-Method content belongs in EVD `## Methods Context`. Result content belongs in EVD `## Description` or its Other-Notes item-17 mini-table. Claim content belongs in CLM bodies. CVTs hold limitations. The QUE is **only** about what the paper is asking.
+Method content belongs in EVD `## Methods Context`. Result content belongs in EVD `## Evidence` or its Other-Notes item-17 mini-table. Claim content belongs in CLM bodies. CVTs hold limitations. The QUE is **only** about what the paper is asking.
 
 When a QUE quote is mixed (one sentence has the aim, the next sentence reports the finding), keep only the aim sentence. If trimming would leave the quote ungrammatical, replace it with a different question-framing quote from the same paper rather than running over.
 
@@ -689,7 +689,7 @@ Run `pipeline/scripts/readability_pass.py` to apply mechanical formatting after 
 Promote nodes from `NodeFormality: draft` → `ReadyForInternal` once they meet the structural-completeness bar:
 
 - `## Source` block with `[[@citekey]]`
-- `## Description` with verbatim quote + screenshot
+- `## Evidence` with the complete statement, then the verbatim quote + screenshot
 - (EVDs only) `## Methods Context` with What/How/Who, each with quote + screenshot
 - Reverse-link sections present (`## Caveats`, `## Supports Claim(s)` for EVDs; `### Supporting Evidence` for CLMs; `### Supporting Claims` for QUEs)
 
@@ -749,4 +749,4 @@ This keeps a chain: vault state ← script run ← prompt ← user request. Futu
 - A question asked by two papers with the same wording has the same file name, so it is one QUE page (found when Bougie and Tyser were rebuilt: two shared questions). `write_nodes.py` keeps the first paper's page and adds the next paper to it (tag, Key Papers, "Also asked in <paper>" with its quote, grounding screenshot and Supported By). Run the papers of a batch in a fixed order; running the first paper again rewrites the page without the later paper, so run the later papers again after it.
 
 ### Long form on the page (JP, 2026-11-29)
-EVD and CLM pages repeat the complete statement under the `## Description` heading (an EVD: statement first, then its quote and screenshot). A CVT page shows it under `### Caveat` (renamed from Limitation). The same statement is in `aliases`. `write_nodes.py` writes all three; the templates `T - Evidence`, `T - Claim` and `T - Caveat` show the layout.
+EVD, CLM and QUE pages repeat the complete statement under a heading named for the type (`## Evidence`, `## Claim`, `## Question`; JP, 2026-11-29: "Description" was too vague). An EVD shows the statement first, then its quote and screenshot. A CVT page shows it under `### Caveat` (renamed from Limitation). The same statement is in `aliases`. `write_nodes.py` writes all three; the templates `T - Evidence`, `T - Claim` and `T - Caveat` show the layout.

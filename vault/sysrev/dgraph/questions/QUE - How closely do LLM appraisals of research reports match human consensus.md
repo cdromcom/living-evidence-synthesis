@@ -22,6 +22,10 @@ drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
 ---
 
+## Question
+
+How closely do LLM appraisals of research reports match human consensus?
+
 ### Key Papers Asking Question
 
 > [!info] Papers

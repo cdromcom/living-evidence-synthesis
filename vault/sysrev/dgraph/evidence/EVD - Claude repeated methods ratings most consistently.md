@@ -36,7 +36,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/woelfleBenchmarkingHumanAICollaboration2024|Woelfle et al. 2024]]
 
-## Description
+## Evidence
 
 On repeat AMSTAR runs for 112 pediatric surgery reviews, Claude 2 agreed more than humans, GPT-4 and GPT 3.5 about as much, and Claude 3 Opus and Mixtral-8x22B less (Cohen's kappa: 0.91, 0.79, 0.79, 0.68, 0.44 vs. 0.77).
 

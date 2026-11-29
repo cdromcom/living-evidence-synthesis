@@ -82,7 +82,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 > [!success] **Summary**
 > The paper asks whether large language models can give useful peer feedback and predict conference decisions. It also asks how reviewer expertise affects feedback and whether human reviews are fair. The authors built simulated reviewers that group manuscript claims with their evidence, consult earlier reviews and related research, and revise their feedback before a final decision. The system ranked first in human and model preference tests and predicted past decisions better than the automated baselines. Expert personas improved balanced accuracy, though not every measure. The human preference lead was small, the human decision benchmark came from a different set of submissions, and the paper reports no direct fairness test.
 
-### ❓ Question
+### ❓ Questions
 
 - [[sysrev/dgraph/questions/QUE - How well can LLMs review research reports|QUE Q-Q1 - How well can LLMs review research reports]]
 

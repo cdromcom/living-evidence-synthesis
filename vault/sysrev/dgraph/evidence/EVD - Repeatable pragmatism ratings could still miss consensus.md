@@ -36,7 +36,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/woelfleBenchmarkingHumanAICollaboration2024|Woelfle et al. 2024]]
 
-## Description
+## Evidence
 
 On repeat PRECIS-2 runs for 56 PragMeta trials, GPT 3.5, Claude 2, Claude 3 Opus, and GPT-4 agreed more than humans, and Mixtral-8x22B agreed about as much (weighted Cohen's kappa: 0.62, 0.71, 0.65, 0.68, 0.40 vs. 0.29).
 

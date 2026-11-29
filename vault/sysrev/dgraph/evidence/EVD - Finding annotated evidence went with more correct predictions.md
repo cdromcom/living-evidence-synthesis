@@ -35,7 +35,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/sarolAssessingCitationIntegrity2024|Sarol et al. 2024]]
 
-## Description
+## Evidence
 
 MultiVerS checked biomedical citations more accurately when its top-20 retriever found at least one human-annotated evidence sentence than when it found none (accuracy: 63% vs. 51%).
 

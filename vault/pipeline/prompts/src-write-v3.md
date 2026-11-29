@@ -44,7 +44,7 @@ Write only the body of the page in markdown, starting at the Summary callout. No
 > [!success] **Summary**
 > <100 to 125 words, high level, in this order: the questions (what the paper asks), the methods (what it did, in one sentence), the claims (what it concludes), the caveats (what limits it). Plain words. No citations, no node links, no table or page references, no numbers except a sample size if it is essential. Count your words; under 100 or over 125 is wrong.>
 
-### ❓ Question
+### ❓ Questions
 - `[[Q-...]]` <one sentence in everyday words; one bullet per QUE node>
 
 ### 🔬 Methods

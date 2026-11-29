@@ -37,7 +37,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a|Bougie and Watanabe 2024]]
 
-## Description
+## Evidence
 
 GPT-4o led all tested GAR models in predicting acceptance at NeurIPS and ICLR, but a fixed cutoff lowered its scores and raised the others' (GPT-4o F1 score without vs. with cutoff: 0.71-0.73 vs. 0.68-0.71).
 

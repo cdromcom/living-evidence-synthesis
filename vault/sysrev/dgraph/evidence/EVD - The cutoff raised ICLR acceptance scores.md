@@ -36,7 +36,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a|Bougie and Watanabe 2024]]
 
-## Description
+## Evidence
 
 GAR> predicting acceptance for 1,000 ICLR 2023 research reports beat GAR and a historical human benchmark (balanced accuracy: 0.70 vs. 0.66 vs. 0.66; F1 score: 0.69 vs. 0.60 vs. 0.49).
 

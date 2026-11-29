@@ -36,7 +36,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]
 
-## Description
+## Evidence
 
 GPT-4 matched review summary points to compare what human reviewer pairs had in common with what human and model reviewer pairs had in common (weighted Jaccard similarity across all overlap-set pairs: mean 0.214, range 0.17-0.26).
 

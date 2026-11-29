@@ -29,7 +29,7 @@ SUMMARY = ' '.join(['The authors ask whether a model can appraise research repor
 GOOD = f'''> [!success] **Summary**
 > {SUMMARY}
 
-### ❓ Question
+### ❓ Questions
 - [[Q-Q1]] asks how accurate Alpha is.
 
 ### 🔬 Methods

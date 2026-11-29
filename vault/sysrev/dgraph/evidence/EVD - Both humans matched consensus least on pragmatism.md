@@ -42,7 +42,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/woelfleBenchmarkingHumanAICollaboration2024|Woelfle et al. 2024]]
 
-## Description
+## Evidence
 
 Two human raters appraising 112 pediatric surgery systematic reviews and 56 PragMeta trials matched consensus less often on PRECIS-2 than on PRISMA or AMSTAR (accuracy: 75% and 73% vs. 89% and 90% for PRISMA and 89% each for AMSTAR).
 

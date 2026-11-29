@@ -35,7 +35,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a|Bougie and Watanabe 2024]]
 
-## Description
+## Evidence
 
 GAR predicting acceptance for NeurIPS and ICLR research reports got higher balanced accuracy with expert than with other fixed personas, but experts trailed intermediate personas with the threshold on ICLR 22 (F1 score: 0.63 vs. 0.64).
 

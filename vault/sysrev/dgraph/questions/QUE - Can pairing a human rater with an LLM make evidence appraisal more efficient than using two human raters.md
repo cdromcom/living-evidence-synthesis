@@ -22,6 +22,10 @@ drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
 ---
 
+## Question
+
+Can pairing a human rater with an LLM make evidence appraisal more efficient than using two human raters?
+
 ### Key Papers Asking Question
 
 > [!info] Papers

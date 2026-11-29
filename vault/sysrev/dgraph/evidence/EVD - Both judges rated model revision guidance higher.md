@@ -36,7 +36,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]
 
-## Description
+## Evidence
 
 GPT-4 reviews of a random 5% of conference research reports scored slightly higher than human reviews for guiding revisions with both judges (mean ratings on a 0-5 scale: 4.79 vs. 4.66 from experts; 4.27 vs. 4.14 from GPT-4).
 

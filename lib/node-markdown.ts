@@ -136,7 +136,7 @@ export function buildContributionFiles(input: ContributionInput): {
     case "EVD": {
       filename = `EVD - ${fileTitle}.md`;
       const srcId = edges.derivedFrom?.[0];
-      sections = `## Description\n\n${quoteBlock ? quoteBlock + "\n\n" : ""}${body}\n`;
+      sections = `## Evidence\n\n${quoteBlock ? quoteBlock + "\n\n" : ""}${body}\n`;
       if (srcId) sections += `\n## Source\n\n${wikilink(srcId)}\n`;
       if (edges.supports?.length) {
         sections += `\n## Supports Claim(s)\n\n${linkList(edges.supports)}\n`;

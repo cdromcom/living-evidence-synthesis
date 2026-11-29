@@ -36,7 +36,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a|Bougie and Watanabe 2024]]
 
-## Description
+## Evidence
 
 GAR reviews mentioned research implications and requests for more datasets more often than human reviews, but missing citations and novelty less often (log frequency ratios: 0.3; 0.13; -0.11; -0.33, respectively).
 

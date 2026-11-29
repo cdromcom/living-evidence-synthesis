@@ -24,7 +24,7 @@ drafted_by: "sol (rewritten by Claude Sonnet 5.5 at JP's request)"
 checked_by: "scripts and decision models only; no human has read this page"
 ---
 
-## Description
+## Claim
 
 Combined LLM ratings match human accuracy only when most items are deferred to humans.
 

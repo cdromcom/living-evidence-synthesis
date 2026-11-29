@@ -33,7 +33,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/sarolAssessingCitationIntegrity2024|Sarol et al. 2024]]
 
-## Description
+## Evidence
 
 Biomedical reviews in PubMed Central Open Access had a slightly lower citation error rate than original research reports, but not significantly so (mean error rate: 0.37 vs. 0.4, p = 0.095; mean error types: 0.52 vs. 0.54, both 0-4).
 

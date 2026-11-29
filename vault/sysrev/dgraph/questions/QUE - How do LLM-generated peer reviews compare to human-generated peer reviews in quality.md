@@ -23,6 +23,10 @@ drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
 ---
 
+## Question
+
+How do LLM-generated peer reviews compare to human-generated peer reviews in quality?
+
 ### Key Papers Asking Question
 
 > [!info] Papers

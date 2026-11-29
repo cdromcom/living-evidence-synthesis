@@ -36,7 +36,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a|Bougie and Watanabe 2024]]
 
-## Description
+## Evidence
 
 GAR> led GAR and a historical human benchmark in predicting acceptance for 1,000 NeurIPS 2023 research reports, but GAR trailed humans on balanced accuracy (balanced accuracy: 0.68 vs. 0.64 vs. 0.66; F1 score: 0.62 vs. 0.61 vs. 0.49).
 

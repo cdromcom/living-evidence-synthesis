@@ -465,3 +465,6 @@ EVD Methods Context now has What? (design, outcome, tools), How? (comparison), W
 
 ## 2026-11-29 long form under Description, Caveat heading, templates
 EVD and CLM pages repeat the complete statement under ## Description; CVT pages say ### Caveat instead of ### Limitation. T - Evidence, T - Claim and T - Caveat updated to the layout (When?, Description, short title with long aliases). 124 selftest checks pass.
+
+## 2026-11-29 headings and the Sarol question merge
+SRC heading Question is now Questions (prompt, layout, Skill). EVD, CLM and QUE pages use ## Evidence, ## Claim and ## Question instead of ## Description. Templates got the pipeline properties (title, summary, source, citekey, run_id, tags, page, check_*, drafted_by, checked_by); T - Source has the SRC layout; T - EVD tiers moved to skills/Spec - EVD tiers.md; TruthValue 0.5 is marked a placeholder. Sarol Q-Q1, Q-Q2, Q-Q3 merged with Q-Q2 canonical (JP); the pairs Q1-Q2 and Q2-Q3 were in human_separate from the 2026-11-28 review, which is why the merge step never proposed them.

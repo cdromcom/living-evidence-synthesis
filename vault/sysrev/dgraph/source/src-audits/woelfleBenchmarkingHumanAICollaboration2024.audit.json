@@ -29,7 +29,7 @@
  "prompt": {
   "id": "src-write-v3",
   "file": "pipeline/prompts/src-write-v3.md",
-  "sha256": "03cd87ffc10f315471e54e43e34ea581e51727ccce7a7bcdb351c4bce2f867b0",
+  "sha256": "726a61368cafcb4f1adf5425780b40a528c5ee112e9c57c6ad0d7963847e5992",
   "saved_answer": true
  },
  "judge": {
@@ -47,7 +47,7 @@
   "judge_usd_batch_price": 0.0,
   "seconds_submit_to_answer": null
  },
- "date_utc": "2026-11-29T07:12:41+00:00",
+ "date_utc": "2026-11-29T08:20:41+00:00",
  "summary": {
   "flags_for_human_examination": 9,
   "numbers": {
@@ -67,7 +67,7 @@
     "cells": 12
    }
   ],
-  "style_flags": 1,
+  "style_flags": 2,
   "cited_numbers": {
    "ok": 36,
    "uncited": 6,
@@ -2262,6 +2262,10 @@
   ],
   "style": [
    {
+    "rule": "heading_missing",
+    "detail": "### ❓ Questions"
+   },
+   {
     "rule": "paragraph_over_3_sentences",
     "line": 2,
     "detail": "How closely do language models match expert judgments about systematic review re"
@@ -3273,7 +3277,7 @@
  "timing_seconds": {
   "src_write_wait": 0.0,
   "src_judge_wait": 0.0,
-  "src_local": 3.8,
-  "src_paper": 3.8
+  "src_local": 4.0,
+  "src_paper": 4.0
  }
 }

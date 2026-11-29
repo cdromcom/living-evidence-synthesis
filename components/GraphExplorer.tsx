@@ -152,7 +152,7 @@ function extractSection(markdown: string, headingPattern: RegExp): string | null
 // surface the first supporting quote instead of repeating the title.
 const SUMMARY_SECTION_BY_TYPE: Partial<Record<NodeType, RegExp>> = {
   SRC: /TL;?DR/i,
-  EVD: /^##\s*Description/im,
+  EVD: /^##\s*(Description|Evidence)/im,
   CVT: /^###?\s*Limitation/im,
   QUE: /Quote/i,
   CLM: /Quote/i,

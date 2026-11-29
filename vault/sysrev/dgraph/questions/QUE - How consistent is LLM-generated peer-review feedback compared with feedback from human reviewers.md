@@ -22,6 +22,10 @@ drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
 ---
 
+## Question
+
+How consistent is LLM-generated peer-review feedback compared with feedback from human reviewers?
+
 ### Key Papers Asking Question
 
 > [!info] Papers

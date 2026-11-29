@@ -22,6 +22,10 @@ drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
 ---
 
+## Question
+
+How does reviewer expertise affect the quality of LLM-generated peer reviews?
+
 ### Key Papers Asking Question
 
 > [!info] Papers

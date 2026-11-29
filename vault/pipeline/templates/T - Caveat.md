@@ -7,6 +7,18 @@ appliesTo:
 created:
 updated:
 nodeID:
+summary: # headline plus the caveat, for hover tooltips
+source: # "[[sysrev/dgraph/source/<citekey>|<Author year>]]"
+citekey:
+run_id:
+tags:
+page:
+check_detail_check:
+check_decision_model_score:
+check_writing_rules:
+check_review_status:
+drafted_by:
+checked_by:
 ---
 ## Source
 

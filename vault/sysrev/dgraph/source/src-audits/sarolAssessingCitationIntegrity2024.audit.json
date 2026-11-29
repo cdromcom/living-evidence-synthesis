@@ -29,7 +29,7 @@
  "prompt": {
   "id": "src-write-v3",
   "file": "pipeline/prompts/src-write-v3.md",
-  "sha256": "03cd87ffc10f315471e54e43e34ea581e51727ccce7a7bcdb351c4bce2f867b0",
+  "sha256": "726a61368cafcb4f1adf5425780b40a528c5ee112e9c57c6ad0d7963847e5992",
   "saved_answer": true
  },
  "judge": {
@@ -47,7 +47,7 @@
   "judge_usd_batch_price": 0.0,
   "seconds_submit_to_answer": null
  },
- "date_utc": "2026-11-29T07:12:49+00:00",
+ "date_utc": "2026-11-29T08:24:37+00:00",
  "summary": {
   "flags_for_human_examination": 31,
   "numbers": {
@@ -67,7 +67,7 @@
     "cells": 9
    }
   ],
-  "style_flags": 0,
+  "style_flags": 1,
   "cited_numbers": {
    "ok": 9,
    "not_on_cited_page": 26,
@@ -1404,7 +1404,12 @@
     "error": null
    }
   ],
-  "style": [],
+  "style": [
+   {
+    "rule": "heading_missing",
+    "detail": "### ❓ Questions"
+   }
+  ],
   "cited_numbers": [
    {
     "status": "ok",
@@ -1998,7 +2003,7 @@
   "node_notes": {
    "Q-Q1": {
     "type": "QUE",
-    "target": "sysrev/dgraph/questions/QUE - How well can NLP models identify citation errors in biomedical research reports",
+    "target": "sysrev/dgraph/questions/QUE - How well can NLP models identify inaccurate citations at scale",
     "label": "QUE Q-Q1 - How well can NLP models identify citation errors in biomedical research reports",
     "prose": "How well can natural language processing (NLP) models detect citation errors in biomedical research reports?"
    },
@@ -2010,7 +2015,7 @@
    },
    "Q-Q3": {
     "type": "QUE",
-    "target": "sysrev/dgraph/questions/QUE - How well can NLP models identify citation errors in biomedical research reports",
+    "target": "sysrev/dgraph/questions/QUE - How well can NLP models identify inaccurate citations at scale",
     "label": "QUE Q-Q3 - How well can NLP models screen research reports for citation errors",
     "prose": "How well can an automated system screen research reports for citation errors?"
    },

@@ -153,7 +153,7 @@ Standard mode is like asking a question at a shop counter: you ask, you wait a m
 
 The same question can appear in different words, within a paper and across papers. Records keep every wording. `python3 pipeline/scripts/consolidate_questions.py --runs RUN [RUN ...]` groups them: EmbeddingGemma 2 clusters questions by similarity (default threshold 0.92, because every question about LLMs and research reports scores high), Sonnet 5.5 may split a cluster and proposes one unified wording, and a last call nests the unified questions into primary, secondary and tertiary levels, each with a reason. Output: `question_groups.json` and `question_groups.tsv` in the run folder, and a Question groups tab in the review sheet with columns for JP to confirm. A person verifies every group; subtle differences mean keep apart. First trial (19 questions from 4 papers): 18 unified questions on 3 levels for about 3 cents; one true duplicate merged. The threshold needs rechecking on larger runs. The unified question is what becomes the QUE node and what the LIVES app shows; each paper's own wording stays as a quote. EmbeddingGemma 2 is only the first pass; a model decides.
 
-### Evidence tiers (spec: `pipeline/templates/T - EVD tiers.md`)
+### Evidence tiers (spec: `pipeline/skills/Spec - EVD tiers.md`)
 - **Primary:** answers at least one of the paper's questions (`answers_QUE`).
 - **Secondary:** meta or contextual information about a primary finding (`supports`).
 - **Tertiary:** other context.

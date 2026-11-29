@@ -29,7 +29,7 @@
  "prompt": {
   "id": "src-write-v3",
   "file": "pipeline/prompts/src-write-v3.md",
-  "sha256": "03cd87ffc10f315471e54e43e34ea581e51727ccce7a7bcdb351c4bce2f867b0",
+  "sha256": "726a61368cafcb4f1adf5425780b40a528c5ee112e9c57c6ad0d7963847e5992",
   "saved_answer": true
  },
  "judge": {
@@ -47,7 +47,7 @@
   "judge_usd_batch_price": 0.0,
   "seconds_submit_to_answer": null
  },
- "date_utc": "2026-11-29T07:13:07+00:00",
+ "date_utc": "2026-11-29T08:21:07+00:00",
  "summary": {
   "flags_for_human_examination": 28,
   "numbers": {
@@ -68,7 +68,7 @@
     "cells": 23
    }
   ],
-  "style_flags": 3,
+  "style_flags": 4,
   "cited_numbers": {
    "uncited": 6,
    "ok": 13,
@@ -1818,6 +1818,10 @@
    }
   ],
   "style": [
+   {
+    "rule": "heading_missing",
+    "detail": "### ❓ Questions"
+   },
    {
     "rule": "sentence_over_25_words",
     "line": 2,

@@ -35,7 +35,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]
 
-## Description
+## Evidence
 
 GPT-4 matching summary points in reviews of research reports found more overlap between its own reviews and human reviews than between human reviews (means: 3.67 vs. 3.05 points; standard deviations: 1.58 vs. 1.56).
 

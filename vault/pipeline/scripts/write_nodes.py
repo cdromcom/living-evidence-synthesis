@@ -148,7 +148,7 @@ def build(n, nodes, notes, ck, short, pic, pdf, pdir, run_id, nid, today, dry, c
     gl = grounding(f'quote{", p. " + str(pg) if pg else ""}', f'The quote from {cite(short, pg, sec)[1:-1]}, highlighted on the page.', shot) if shot else ['']
     qlines = qline + gl   # EVD: the quote, then its hidden screenshot
     if t == 'EVD':
-        out += ['## Source', '', src, '', '## Description', '', N.node_title(n), ''] + qlines + table_grounding(ck, short, nt)   # the complete evidence statement first (JP, 2026-11-29), then its quote
+        out += ['## Source', '', src, '', '## Evidence', '', N.node_title(n), ''] + qlines + table_grounding(ck, short, nt)   # the complete evidence statement first (JP, 2026-11-29), then its quote
         if f:
             what = f"> **Study design:** {f.get('S', '')}.\n>\n> **Outcome measured:** {f.get('O', '')}.\n>\n> **Tools or models:** {f.get('I', '')}."
             out += ['## Methods Context', '', '> [!info] From the extraction card; the quotes behind these lines are in the extraction sheet, not yet on this page.', '', '### What?', '', what, '', '### How?', '', f"> **Comparison:** {f.get('C', '')}.", '', '### When?', '', f"> **Timeframe:** {f.get('T', '')}.", '', '### Who?', '', f"> **Population:** {f.get('P', '')}.", '']
@@ -161,7 +161,7 @@ def build(n, nodes, notes, ck, short, pic, pdf, pdir, run_id, nid, today, dry, c
         if n.get('answers_QUE'): out += ['## Answers Question(s)', ''] + [f'- {x}' for x in ids(n['answers_QUE'])] + ['']
     elif t == 'CLM':
         sup = [x for x in (n.get('supports') or []) if x in nodes]
-        out += ['## Description', '', N.node_title(n), '', '### Key Papers Making This Claim', '', '> [!info] Papers', '>', f'> {src}', '', '### Snippet: Quote(s) & Screenshots', '', '> [!info] Quotes', '>'] + qline + gl
+        out += ['## Claim', '', N.node_title(n), '', '### Key Papers Making This Claim', '', '> [!info] Papers', '>', f'> {src}', '', '### Snippet: Quote(s) & Screenshots', '', '> [!info] Quotes', '>'] + qline + gl
         out += ['### Supporting Evidence', '', '> [!info] EVDs from the cited paper (drafted from the paper; verify before citing)', ''] + [f'- {x}' for x in ids(sup)] + ['']
         if n.get('answers_QUE'): out += ['### Answers Question(s)', ''] + [f'- {x}' for x in ids(n['answers_QUE'])] + ['']
         cv = sorted({c for e in sup for c, v in nodes.items() if v['type'] == 'CVT' and e in (v.get('applies_to') or [])})
@@ -172,7 +172,7 @@ def build(n, nodes, notes, ck, short, pic, pdf, pdir, run_id, nid, today, dry, c
     else:   # QUE: the title and aliases carry the question; no Summary section
         mem = [i] + [m['id'] for m in also]
         clm = [x for x, v in nodes.items() if v['type'] == 'CLM' and any(k in (v.get('answers_QUE') or []) for k in mem)]; evd = [x for x, v in nodes.items() if v['type'] == 'EVD' and any(k in (v.get('answers_QUE') or []) for k in mem)]
-        out += ['### Key Papers Asking Question', '', '> [!info] Papers', '>', f'> {src}', '', '### Snippet: Quote(s) & Screenshots', '', '> [!info] Quotes', '>'] + qline + gl
+        out += ['## Question', '', N.node_title(n), '', '### Key Papers Asking Question', '', '> [!info] Papers', '>', f'> {src}', '', '### Snippet: Quote(s) & Screenshots', '', '> [!info] Quotes', '>'] + qline + gl
         for m in also:   # the other wordings of the same question in this paper
             mq = m.get('original_wording'); mi = next((x for x in (pic or {}).get('questions', []) if x['id'] == m.get('source_id')), {}); mpg = str(mi.get('printed_page') or mi.get('pdf_page') or ''); msec = mi.get('section') or ''
             mshot = crop(pdf, mq, 'QUE', f'{ck}-que-{m["id"]}-quote.png', dry) if mq else None

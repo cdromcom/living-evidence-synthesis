@@ -3,7 +3,19 @@ NodeFormality: draft
 human_reviewed: no
 aliases: # the complete long-form statement, "EVD - <statement>". The file name and title are the short headline (the bold sentence after the link in the SRC page).
 title: # short headline, same as the file name without "EVD - "
-evd_tier: # primary | secondary | tertiary (see T - EVD tiers)
+summary: # headline plus result, for hover tooltips
+source: # "[[sysrev/dgraph/source/<citekey>|<Author year>]]"
+citekey:
+run_id:
+tags:
+page: # printed page of the quote
+check_detail_check:
+check_decision_model_score:
+check_writing_rules:
+check_review_status:
+drafted_by:
+checked_by:
+evd_tier: # primary | secondary | tertiary (see Spec - EVD tiers)
 evd_tier_reason:
 answers_QUE:
 supports_EVD: # for secondary and tertiary EVDs
@@ -11,7 +23,7 @@ created:
 updated:
 nodeID:
 ---
-## Description
+## Evidence
 
 The complete evidence statement (long form), then the quote and screenshot below it.
 

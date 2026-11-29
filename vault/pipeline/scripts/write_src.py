@@ -29,7 +29,7 @@ MAX_TOKENS = 30000   # Sol's reasoning counts against the output budget
 SRC_FOLDER = VAULT / 'sysrev' / 'dgraph' / 'source'
 OUT_DEFAULT = SRC_FOLDER   # JP, 2026-11-28: SRC pages written in Stage II go to sysrev/dgraph/source for inspection (audits in src-audits/, crops in src-attachments/)
 NODE_TYPE_OF_PREFIX = {'E': 'EVD', 'Q': 'QUE', 'C': 'CLM', 'V': 'CVT'}
-EMOJI = {'Question': '❓', 'Methods': '🔬', 'Findings': '📊', 'Claim supported': '💡', 'Caveats': '🚧', 'Not reported': '📭'}   # one emoji per subheading (JP, 2026-11-27)
+EMOJI = {'Question': '❓', 'Questions': '❓', 'Methods': '🔬', 'Findings': '📊', 'Claim supported': '💡', 'Caveats': '🚧', 'Not reported': '📭'}   # one emoji per subheading (JP, 2026-11-27)
 HEADINGS = [f'### {e} {n}' for n, e in EMOJI.items()]
 SUMMARY_WORDS = (100, 125)
 
@@ -496,7 +496,7 @@ def strip_misplaced_links(text, nodes):
     out, cur, removed = [], '', []
     for line in text.splitlines():
         cur = SL._section(line, cur)
-        if cur not in ('Question', 'Findings', 'Evidence', 'Claim supported', 'Claims', 'Caveats'):
+        if cur not in ('Question', 'Questions', 'Findings', 'Evidence', 'Claim supported', 'Claims', 'Caveats'):
             def drop(m):
                 if m.group(1).strip() in nodes: removed.append(m.group(1).strip()); return ''
                 return m.group(0)

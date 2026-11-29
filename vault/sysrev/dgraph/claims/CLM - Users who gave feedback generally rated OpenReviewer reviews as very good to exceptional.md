@@ -25,7 +25,7 @@ drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
 ---
 
-## Description
+## Claim
 
 Users who gave feedback generally rated OpenReviewer reviews as very good to exceptional.
 

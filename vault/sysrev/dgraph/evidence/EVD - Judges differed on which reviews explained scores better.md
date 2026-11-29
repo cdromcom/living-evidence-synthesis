@@ -36,7 +36,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]
 
-## Description
+## Evidence
 
 GPT-4 reviews of a random 5% of conference research reports explained scores slightly less well than human reviews to experts but better to GPT-4 (mean ratings on a 0-5 scale: 4.76 vs. 4.80 from experts; 4.65 vs. 4.27 from GPT-4).
 

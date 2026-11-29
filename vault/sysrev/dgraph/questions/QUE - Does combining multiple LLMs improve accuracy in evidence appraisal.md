@@ -22,6 +22,10 @@ drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
 ---
 
+## Question
+
+Does combining multiple LLMs improve accuracy in evidence appraisal?
+
 ### Key Papers Asking Question
 
 > [!info] Papers

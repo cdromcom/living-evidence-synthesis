@@ -99,13 +99,9 @@ checked_by: "write_src.py checks only; no human has read this page"
 > [!success] **Summary**
 > Can language models tell when biomedical research reports misrepresent the papers they cite, and could they do it at scale? The authors annotated citations and compared trained and prompted models on finding citation context, retrieving evidence, and judging whether the cited report supported the claim. A simple rule that selected the sentence containing the citation worked best for finding context. The authors preferred a trained verifier for screening because it scored best at identifying inaccurate citations. The strongest prompted model scored higher across all citations but rarely identified inaccurate ones. Annotators often disagreed about evidence and accuracy, and the study excluded citations that relied on tables, figures, or supplementary material.
 
-### ❓ Question
-
-- [[sysrev/dgraph/questions/QUE - How well can NLP models identify citation errors in biomedical research reports|QUE Q-Q1 - How well can NLP models identify citation errors in biomedical research reports]]
+### ❓ Questions
 
 - [[sysrev/dgraph/questions/QUE - How well can NLP models identify inaccurate citations at scale|QUE Q-Q2 - How well can NLP models identify inaccurate citations at scale]]
-
-- [[sysrev/dgraph/questions/QUE - How well can NLP models identify citation errors in biomedical research reports|QUE Q-Q3 - How well can NLP models screen research reports for citation errors]]
 
 ### 🔬 Methods
 

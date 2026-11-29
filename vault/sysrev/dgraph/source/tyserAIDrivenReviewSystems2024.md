@@ -114,7 +114,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 >
 > The authors conclude that model reviews can provide useful feedback and that venue guidelines and past statistics can bring recommendation scores closer to human scores. The top-ranked model still lost to human reviews head-to-head. The model penalized overclaiming more consistently than technical errors and reported higher confidence than human reviewers. The paper does not report how accurately the fine-tuned models predict preferences for peer reviews or how many users submitted ratings.
 
-### ❓ Question
+### ❓ Questions
 
 - [[sysrev/dgraph/questions/QUE - How do LLM-generated peer reviews compare to human-generated peer reviews in quality|QUE Q-Q1 - How do LLM-generated peer reviews compare to human-generated peer reviews in quality]]
 

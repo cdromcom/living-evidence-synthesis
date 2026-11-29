@@ -392,7 +392,7 @@ def main():
             tab_color="C00000")
     for e in by_type["EVD"]:
         b = e["bodyMarkdown"]
-        desc = section(b, "Description")
+        desc = section(b, "Evidence") or section(b, "Description")   # pages written before 2026-11-29 say Description
         ims = images(desc)
         quote_im = next((f for a_, f in ims if not re.match(r"(Table|Figure)", a_)), None)
         tf = [f for a_, f in ims if re.match(r"(Table|Figure)", a_)][:2]

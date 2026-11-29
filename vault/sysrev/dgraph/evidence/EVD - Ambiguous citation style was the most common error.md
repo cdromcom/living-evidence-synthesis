@@ -33,7 +33,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/sarolAssessingCitationIntegrity2024|Sarol et al. 2024]]
 
-## Description
+## Evidence
 
 Human raters classified major and minor errors across 3063 PubMed Central Open Access biomedical citations (major: 92 contradict, 243 not substantiate, 217 irrelevant; minor: 38 misquote, 111 oversimplify, 82 indirect, 417 etiquette).
 

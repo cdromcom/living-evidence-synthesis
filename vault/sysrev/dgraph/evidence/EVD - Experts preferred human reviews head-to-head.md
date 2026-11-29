@@ -36,7 +36,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 [[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]
 
-## Description
+## Evidence
 
 GPT-4 Turbo reviews ranked first overall but lost to human reviews when experts compared the two head-to-head (win rates: 27% vs. 73%).
 
