@@ -2,7 +2,7 @@
 author: Claude (Opus 4.7), [[Jay Patel]]
 page_type: index/welcome
 created: 2026-04-27
-updated: 2026-11-25
+updated: 2026-11-28
 generated_by: human-collaborated authoring; sections updated 2026-11-25 by Claude Sonnet 5.5
 prompt_source: "[[2026-04-27-welcome-page]]"
 vault: living-synthesis
@@ -257,20 +257,20 @@ flowchart TB
         C1["Read 1: Gemini 4 Neon, High thinking<br/>PICOST findings in three tiers (primary, secondary, tertiary)<br/>with printed page numbers and verbatim spans"]
         C2["Read 2: PDF text layer<br/>PyMuPDF"]
         D{"Do the two reads<br/>agree?"}
-        E["Page image decides:<br/>Gemini 4 Neon first, then Sol and Opus 5.5<br/>if still unsure"]
+        E["Page image decides:<br/>Gemini 4 Neon first, then Sol<br/>re-reads; Sonnet 5.5 settles disagreements"]
     end
 
     subgraph EX["2. Extract (PICOST first)"]
         F["PICOST record per finding, saved as JSON<br/>every number has page, table, row, column<br/>Not reported if the paper is silent<br/>Results give EVDs, Discussion gives CVTs and CLMs,<br/>Introduction gives QUEs"]
         G["Spotlight: Neon returns the exact quote,<br/>PyMuPDF finds it, boxes it and highlights the page<br/>a quote not found is a flag"]
-        H["Checks: decision models (Liquid d1.2-ultra, Perplexity Decider 1.3)<br/>relevancy, fidelity, quote and table grounding<br/>every finding: Sol looks at the crop (pass, fail or cannot verify)<br/>Opus 5.5 only on rare disputes"]
+        H["Checks: decision models (Liquid d1.2-ultra, Perplexity Decider 1.3)<br/>relevancy, fidelity, quote and table grounding<br/>every finding: Sol looks at the crop (pass, fail or cannot verify)<br/>Sonnet 5.5 only on rare disputes"]
         I["JP spot check A<br/>3 PICOST cards per paper<br/>an error stops the batch"]
     end
 
     subgraph WR["3. Write and crop"]
-        J["Write the nodes from PICOST<br/>EVD pilot: Sonnet 5.5, Sol and Neon draft, critique and revise (2 rounds at most),<br/>Sol and Sonnet vote, Neon breaks ties,<br/>cheaper checker verifies claims, Opus 5.5 on escalation<br/>nodes: EVD, QUE, CLM, CVT"]
+        J["Write the nodes from PICOST<br/>Sol drafts alone (no critique, vote or tiebreak),<br/>Neon checks node details and fixes low-score EVDs,<br/>a model never checks its own work<br/>nodes: EVD, QUE, CLM, CVT"]
         K["Crop screenshots<br/>PyMuPDF + pdftoppm<br/>whole quote, table or figure with caption<br/>pastel highlight by node type"]
-        L{"Crop QA<br/>Sol checks every crop<br/>Opus 5.5 checks multi-page crops"}
+        L{"Crop QA<br/>Sol checks every crop<br/>Sonnet 5.5 settles disputes"}
         M["Automatic audits<br/>quotes verbatim, numbers on the PICOST card,<br/>printed page map, links"]
     end
 
@@ -336,22 +336,22 @@ flowchart TB
     class F,R,S,MQ out;
 ```
 
-**Legend.** Blue boxes are model steps (Gemini 4 Neon, GPT-6.2 Sol, Claude Opus 5.5 and Sonnet 5.5, the decision models). Green boxes are tools and scripts (PyMuPDF, `pdftoppm`, EmbeddingGemma 2, the audit and build scripts). Yellow boxes are human or approval steps. Pink boxes are outputs and the optional quality stage. Dotted arrows are loops or optional paths.
+**Legend.** Blue boxes are model steps (Gemini 4 Neon, GPT-6.2 Sol, Claude Sonnet 5.5 for settling disagreements, Claude Opus 5.5 as the second quality-signal rater only, the decision models). Green boxes are tools and scripts (PyMuPDF, `pdftoppm`, EmbeddingGemma 2, the audit and build scripts). Yellow boxes are human or approval steps. Pink boxes are outputs and the optional quality stage. Dotted arrows are loops or optional paths.
 
 | Step | Model or tool | Output | Human check |
 |---|---|---|---|
 | Preflight | PyMuPDF | PDF health report | none |
-| Read | Gemini 4 Neon (High) + PDF text layer | page-by-page text and tables | Sol and Opus 5.5 on disagreements |
+| Read | Gemini 4 Neon (High) + PDF text layer | page-by-page text and tables | Sol re-read; Sonnet 5.5 settles disagreements |
 | Extract | Gemini 4 Neon (High); Sol re-reads low-confidence and multi-page items | PICOST JSON with locators, bounding boxes and highlighted spans | spot check A |
-| Check | decision models (relevancy, fidelity, quote and table grounding); Sol and Opus 5.5 on flagged records | pass or flag per record | threshold set in the pilot |
-| Write | Sonnet 5.5, Sol and Neon (Medium) debate the primary EVDs (Sol and Sonnet vote, Neon breaks ties); Sonnet 5.5 alone drafts everything else (secondary and tertiary EVDs, QUE, CLM, CVT); Opus 5.5 on escalation | vault markdown nodes | none until review |
-| Crop | PyMuPDF, `pdftoppm`; Sol and Opus 5.5 QA | verified screenshots | spot check B |
+| Check | decision models (relevancy, fidelity, quote and table grounding); Sol and Sonnet 5.5 on flagged records | pass or flag per record | threshold set in the pilot |
+| Write | Sol (Medium) drafts every node alone (EVD, QUE, CLM, CVT); Neon (Medium) checks node details and fixes EVDs with low decision-model scores | vault markdown nodes | none until review |
+| Crop | PyMuPDF, `pdftoppm`; Sol QA, Sonnet 5.5 on disputes | verified screenshots | spot check B |
 | Audit | scripts (`verbatim_audit.py`, `check_links.py`, `pdf_pages.py`) | verbatim, numbers, page and link checks | none |
 | Fit into the graph | EmbeddingGemma 2, GPT-6.2 Sol, Sonnet 5.5 | proposed links, merges and splits with reasons, all logged | a person verifies every merge or split |
 | Footer | `call_logger.py` | AI-use footer from the call log | none |
 | Review | `vault_to_gsheet.py` | the mirror Google Sheet | JP judges accuracy there |
 | Publish | GitHub PR, `build-graph.mjs`, Vercel | the live LIVES web app | JP approves merges |
-| Quality signals (optional) | Neon, Opus 5.5 and Sol rate every row (all high effort, two of three decide); decision models and scripts check; all ratings logged to a benchmark sheet | TRIPOD-LLM and appraisal tables, Statistical Accuracy findings | JP reviews the sheet |
+| Quality signals (optional) | Neon and Opus 5.5 rate every row (both medium effort); Sol (medium) adjudicates rows where they differ; decision models and scripts check; all ratings logged to a benchmark sheet | TRIPOD-LLM and appraisal tables, Statistical Accuracy findings | JP reviews the sheet |
 
 ---
 
@@ -361,10 +361,10 @@ flowchart TB
 > This section is for someone *extending* the vault, not for someone *browsing* it. If you are here to read evidence, jump back to **[How to navigate](#how-to-navigate)**.
 
 1. **Put the PDF in** `sysrev/dgraph/source/pdfs/` (the PDFs stay on your computer; they are not on GitHub). Use the most recent version of a paper; move older versions to the Archive folder. Put its supplementary materials and appendices there too, named `<paper file name> - supplement 1.pdf`; the Skill asks whether they are present and searches for missing ones if you say no.
-2. **Run the pipeline in `pipeline/skills/Skill.md`** (Setup, Inputs, Steps 1 to 10). For one to three PDFs at a time (the limit is built in) run `python3 pipeline/scripts/lives_run.py <pdfs> --question "<research question>" --mode standard|batch`: Gemini 4 Neon extracts findings in three tiers (primary answers the question, secondary is meta or contextual, tertiary is other context), PyMuPDF checks every quote, GPT-6.2 Sol and Claude Opus 5.5 recheck flagged findings, and the batch stops under a $5.55 cap with a run manifest. Then build the review sheet with `run_to_gsheet.py` and review it. Nodes are then written by debate (Sonnet 5.5, Sol and Neon draft and critique; Sol and Sonnet vote), crops are checked, and the audits run.
+2. **Run the pipeline in `pipeline/skills/Skill.md`** (Setup, Inputs, Steps 1 to 10). For up to four PDFs at a time (`limits.max_papers` in `config/pipeline.json`) run `python3 pipeline/scripts/lives_run.py <pdfs> --question "<research question>" --mode standard|batch`: Gemini 4 Neon extracts findings in three tiers (primary answers the question, secondary is meta or contextual, tertiary is other context), PyMuPDF checks every quote, GPT-6.2 Sol rechecks flagged findings and Claude Sonnet 5.5 adjudicates disagreements, and the batch stops under the `cap_usd` in `config/pipeline.json` with a run manifest. Then build the review sheet with `run_to_gsheet.py` and review it. Nodes are then drafted by Sol alone, crops are checked, and the audits run.
 3. **Fit the new nodes into the graph** (Skill section "Matching, linking, merging and splitting"): EmbeddingGemma 2 proposes, GPT-6.2 Sol and Claude Sonnet 5.5 judge, a person verifies every merge or split. Then run `python3 pipeline/scripts/check_links.py` and `python3 pipeline/scripts/reverse_links.py`.
 4. **Add the AI-use footer** to every page written or changed (Skill Step 4c); log every model call with `pipeline/scripts/call_logger.py`, and commit each prompt in `pipeline/prompts/` before using it.
-5. **Quality signals run after every batch:** Module Q (67 rows rated by Neon, Opus 5.5 and Sol at high effort (two of three decide), each rating verified against its quote; provenance, links, code and data repositories and statistics checked by scripts; results in the review sheet and in the side panel of the web app). Pangram only on JP's command.
+5. **Quality signals run after every batch:** Module Q (67 rows rated by Neon and Opus 5.5 at medium effort, Sol adjudicating differences, each rating verified against its quote; provenance, links, code and data repositories and statistics checked by scripts; results in the review sheet and in the side panel of the web app). Pangram only on JP's command.
 6. **Record what you did:** add an entry at the top of `pipeline/logs/History.md` and, for a working session, a section in `pipeline/misc/evd-validation/LOG.md`; save the prompts to `pipeline/misc/prompts/`.
 7. **Cross-paper synthesis** (Review-Arena, MkDocs render, ESS Bases; EvidencePatterns are retired) follows in `pipeline/skills/Skill-synthesis.md`, after a batch. Do **not** auto-fill Review-Arena cells: cell-level synthesis is reserved for humans (governance decision of 2026-05-04, in `History.md`).
 8. **Publish:** run `python3 pipeline/scripts/check_repo_sync.py` against a checkout of the GitHub repository, copy the vault into the repository's `vault/` folder, open a pull request, and merge it after review. The website rebuilds from `vault/`.
@@ -393,10 +393,12 @@ flowchart TB
 
 ## 2026-11-27: what changed
 
-**Lean model plan (JP, 2026-11-27; pending validation, not built).** Target at most $2.49 per paper for extraction, quality signals, TRIPOD-LLM and the quality appraisal table. Quality signals and TRIPOD-LLM rows: Gemini 4 Neon (high) rates every row; low-confidence rows go to GPT-6.2 Sol (high); if Sol is also unsure the row goes to JP; Opus 5.5 is not used. Verification: when the two decision models disagree, Neon (medium) judges instead of Sonnet 5.5. Quote reading from screenshots: Neon replaces Sonnet. Drafting: first drafts by GPT-6.2 Sol only, critique by Neon only, tiebreaker Sonnet 5.5. EVD rework below 0.60: Sol (medium). Classifying sampled problems: a small local model to try (Neon low as the hosted fallback). Grouping questions, claims, evidence and caveats: EmbeddingGemma 2 (local) finds candidates, Neon (medium) decides. The estimate from pilot logs is about $3.0 to $3.5, above the target (see `misc/evd-validation/TODO.md`). Until JP validates it, the three-rater maximum-accuracy setting remains the default in `config/models.json`.
+**Lean model plan (JP, 2026-11-27; pending validation, not built).** Target at most $2.49 per paper for extraction, quality signals, TRIPOD-LLM and the quality appraisal table. Quality signals and TRIPOD-LLM rows: Gemini 4 Neon (high) rates every row; low-confidence rows go to GPT-6.2 Sol (high); if Sol is also unsure the row goes to JP; Opus 5.5 is not used. Verification: when the two decision models disagree, Neon (medium) judges instead of Sonnet 5.5. Quote reading from screenshots: Neon replaces Sonnet. Drafting: first drafts by GPT-6.2 Sol only, critique by Neon only, tiebreaker Sonnet 5.5. EVD rework below 0.60: Sol (medium). Classifying sampled problems: a small local model to try (Neon low as the hosted fallback). Grouping questions, claims, evidence and caveats: EmbeddingGemma 2 (local) finds candidates, Neon (medium) decides. The estimate from pilot logs is about $3.0 to $3.5, above the target (see `misc/evd-validation/TODO.md`). This plan is superseded by the procedure in `config/models.json` (see the 2026-11-28 note below); the three-rater setting is now only the optional `max_accuracy` mode.
 
 **Long-term aim (JP, 2026-11-27): a fully local and open LIVES-DP** within 6 to 12 months, for user control, fine-tuning, privacy, security and reliability, and so that a review of 100 or more papers does not cost hundreds of dollars. Needed: one multimodal (text and image, English) model that is fairly capable and runs in 24 to 128 GB of RAM. Candidates to benchmark on the pilot papers (from a web search on 2026-11-27, not tested here): Qwen3-VL in the 8B to 32B sizes (quantized) and InternVL3 (MIT license); Gemma 3 is the older option. Steps already local: PyMuPDF, python-docx, MinerU, Marker, EmbeddingGemma 2.
 
 **LIVES-DP Explorer (2026-11-27).** An interactive page (30 steps in 7 phases; tool type, cost per paper, time and the evidence behind each accuracy figure) is at https://claude.ai/artifact/L5EBs2wZX1fiRkXUJH7WnA (private; source `pipeline/docs/lives-dp-explorer.html`). No step is scored against JP's labels yet.
+
+**Superseded in part on 2026-11-28 (JP): quality-signal and TRIPOD rows now have two raters, Neon and Opus 5.5 (both medium), and Sol (medium) adjudicates rows where they differ; Opus 5.5 is used only as that second rater. The paragraph below is otherwise current; where it says the Opus role is gone or that Neon alone rates, read this note instead.**
 
 **Model procedure now in config (JP, 2026-11-27, later; supersedes the lean plan above where they differ; still pending validation by JP's labels).** Extraction Neon; second reading Sol; settling disagreements Sonnet 5.5; the Opus 5.5 role is gone (no role uses it; vision disputes go to Sonnet 5.5). Quality-signal and TRIPOD rows: Neon (high) rates, a low-confidence row goes to Sol (high), and if Sol is also unsure the row is marked needs_human. Drafting: Sol drafts alone (no critique, no vote, no tiebreak); Neon (medium) runs the node-detail check; EVD rework by Neon (medium) fixes errors only and lists each change. Verification: Perplexity Decider 1.3, Liquid d1.2-ultra (d1.3-ultra when available) and bison-1 (shadow) score every item; the judge is never the model that produced the item (Sol judges Neon's items and Neon's ratings; Neon judges Sol's fallback ratings); quote screenshots are read by Sol (low), not by the extractor. Items are flagged for human examination when the judge scores below 0.75, when a decision model scores below 0.5 and the judge does not pass it, or when the judge and the decision-model majority disagree. Grouping: EmbeddingGemma 2 plus Neon (medium). Sorting of sampled revisions to note: Neon (low), on request only. The local Gemma 4 12B QAT test was dropped: on the 24 GB laptop it needed 435 and 508 seconds for two items (2,500 tokens each, about 5 tokens per second) and slowed the machine. Inkling 2 Mini is 16.1 GB at 4-bit (MLX) and was not tried. Estimated cost per paper with these roles, from old token logs, batch prices: $2.32 pooled over four papers (range 1.79 to 2.98); about $2.91 when the stages configured as standard mode are priced at list price. Target: at most $2.49.

@@ -36,11 +36,35 @@ def derotate_page(page, min_chars=20):
     out.show_pdf_page(out.rect, src.parent, src.number, rotate=ang)
     return out, {'method': 'text-direction', 'angle_deg': ang, 'old_rotation': old, 'new_rotation': 0, 'chars': n, 'flattened': True}
 
+def _turned(page, add):
+    """Copy of the page with its content turned by add degrees (0, 90, 180, 270; counter-clockwise like show_pdf_page) on a page with rotation 0: readers such as MinerU read a /Rotate value badly."""
+    src = _copy(page); src.set_rotation(0); w, h = src.rect.width, src.rect.height; swap = add in (90, 270)
+    d = pymupdf.open(); out = d.new_page(width=(h if swap else w), height=(w if swap else h)); out.show_pdf_page(out.rect, src.parent, src.number, rotate=add)
+    return out
+
 def choose_orientation(page, score):
-    """Pages without a text layer: try the four orientations and keep the one with the highest score(copy_of_page) (for example the number of numeric table cells a reader returns).
-    Ties go to the orientation the page already has. Returns (best_copy, rotation_applied, scores)."""
+    """Pages without a text layer: try the four orientations (content turned by 0, 90, 180, 270 degrees on a page with rotation 0) and keep the one with the highest score(copy_of_page)
+    (derotate.word_share of the cells a reader returns is the score that worked; the number of digit cells did not). Ties go to the orientation the page already has, then to the smaller angle.
+    Returns (best_copy, degrees_added, scores)."""
     best, scores = None, {}
     for add in (0, 90, 180, 270):
-        c = _copy(page); c.set_rotation((c.rotation + add) % 360); scores[add] = score(c)
+        c = _turned(page, add); scores[add] = score(c)
         if best is None or scores[add] > scores[best[1]]: best = (c, add)
     return best[0], best[1], scores
+
+# ---- readability scores for choose_orientation (no model, no network)
+_WORDS = None
+def word_share(tables):
+    """Share of the alphabetic tokens (3 or more letters) of the cells that are words of /usr/share/dict/words (lower case); 0 when there are no such tokens or no word list."""
+    global _WORDS
+    import re
+    if _WORDS is None:
+        try: _WORDS = {w.strip().lower() for w in open('/usr/share/dict/words') if len(w.strip()) >= 3}
+        except OSError: _WORDS = set()
+    toks = [t.lower() for tb in tables for row in tb for c in row for t in re.findall(r'[A-Za-z]{3,}', c)]
+    return (sum(t in _WORDS for t in toks) / len(toks)) if toks else 0.0
+
+def numeric_cells(tables):
+    """Number of cells that hold a digit (a weak score: sideways OCR noise also makes digit cells)."""
+    import re
+    return sum(1 for tb in tables for row in tb for c in row if re.search(r'\d', c))

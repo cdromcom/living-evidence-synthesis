@@ -63,4 +63,11 @@ for deg in (90,180,270):
     s4=pymupdf.open(); q=s4.new_page(width=612,height=792); q.show_pdf_page(q.rect,src,0,rotate=deg)
     up,info=derotate_page(s4[0]); check(f'derotate content turned {deg}',text_angle(up)[0]==0 and up.rotation==0 and 'Hello world' in up.get_text())
 b=pymupdf.open(); b.new_page(); up,info=derotate_page(b[0]); check('derotate page without text',info['method']=='no-text-layer')
+from derotate import _turned, choose_orientation
+t90=_turned(src[0],90); check('turned page has swapped size and rotation 0', t90.rect.width==792 and t90.rect.height==612 and t90.rotation==0)
+seen=[]
+best,add,scores=choose_orientation(src[0],lambda c:(seen.append(c.rect.width) or (1.0 if abs(c.rect.width-612)<1 and len(seen)==3 else 0.0)))
+check('choose_orientation picks the highest score and reports the angle', add==180 and scores[180]==1.0)
+best,add,scores=choose_orientation(src[0],lambda c:0.5)
+check('choose_orientation keeps the given orientation on ties', add==0)
 print('tablenumbers_tests: mismatches',bad); sys.exit(1 if bad else 0)
