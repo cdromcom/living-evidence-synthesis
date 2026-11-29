@@ -11,11 +11,11 @@ answers_QUE:
   - "[[sysrev/dgraph/questions/QUE - How well can LLMs review research reports|QUE Q-Q6 - How well can LLMs review research reports]]"
 supports_EVD:
   - "[[sysrev/dgraph/evidence/EVD - GPT-4 Turbo judging reviews of 150 OpenReview research reports ranked itself above humans, Claude 3 Opus, Gemini Pro|EVD E-F3 · The model judge matched the top ranks]]"
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22515-c1b8-7d37-8883-bc486ee19569
 draftID: E-F4
-title: "GPT-4 Turbo judging reviews of 150 OpenReview research reports preferred human reviews to its own, but preferred its own to Claude 3 Opus, Command R+, and Gemini Pro (Bard) (own win rates: 40% vs. humans; 67%, 73%, and 80% vs. the models)."
+title: "The model judge also preferred human reviews head-to-head"
 summary: "The model judge also preferred human reviews head-to-head. In direct comparisons, GPT-4 Turbo chose human reviews 60% of the time and its own reviews 40% (Figure 5, p. unnumbered)."
 source: "[[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]"
 citekey: tyserAIDrivenReviewSystems2024

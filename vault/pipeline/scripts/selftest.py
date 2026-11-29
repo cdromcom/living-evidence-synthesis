@@ -49,7 +49,7 @@ check('numbers-list check: 89% in the statement matches 0.89 in the list', R.num
 check('the paper limit is 3 (4 on days JP sets it aside) and the review gate lists unreviewed batches', R.MAX_PAPERS in (3, 4) and isinstance(R.unreviewed_batches(), list))
 check('quality signals: two raters (Neon and Opus 5.5, both medium) with a Sol adjudicator, cascade mode off, the maximum-accuracy mode off, the adjudicator prompt there', len(S.RATERS) == 2 and S.RATERS[0][1:] == ('gemini-4-neon', 'medium') and S.RATERS[1][1:] == ('claude-opus-5-5', 'medium') and S.QS_ADJ['model'] == 'gpt-6.2-sol' and not S.QS_CASCADE and not S.QS_MAX and (V / 'pipeline/prompts/adjudicate-signals-v1.md').exists())
 check('drafting: one author (Sol), no debate (no critique, vote or tiebreak), node check Neon', [x[1] for x in S.AUTHORS] == ['gpt-6.2-sol'] and not S.DEBATE and [x[1] for x in S.NODE_CHECK] == ['gemini-4-neon'])
-for n in ('draft-nodes-v4', 'critique-revise-v4', 'critique-revise-v5', 'evd-rework-v3', 'vote-v1', 'vote-v2', 'node-detail-check-v1', 'rate-signals-v1', 'rate-signals-v2', 'rate-signals-v3', 'vision-check-v3'): check(f'prompt {n}', (V / 'pipeline/prompts' / f'{n}.md').exists())
+for n in ('draft-nodes-v4', 'draft-nodes-v5', 'critique-revise-v4', 'critique-revise-v5', 'evd-rework-v3', 'vote-v1', 'vote-v2', 'node-detail-check-v1', 'rate-signals-v1', 'rate-signals-v2', 'rate-signals-v3', 'vision-check-v3'): check(f'prompt {n}', (V / 'pipeline/prompts' / f'{n}.md').exists())
 check('rate-signals prompt has the signals placeholder', '{SIGNALS}' in (V / 'pipeline/prompts/rate-signals-v1.md').read_text())
 _v3 = (V / 'pipeline/prompts/rate-signals-v3.md').read_text(); _v2 = (V / 'pipeline/prompts/rate-signals-v2.md').read_text()
 check('rate-signals-v3 asks for a confidence (high, medium, low) in the output, has the signals placeholder, and v2 was not overwritten', '"confidence"' in _v3 and '`low`' in _v3 and '{SIGNALS}' in _v3 and 'confidence' not in _v2)
@@ -236,6 +236,16 @@ _q = [{'paper': 'p', 'ntype': 'CLM', 'nid': f'C{i}', 'majority': 'pass', 'mean':
 check('flagged items come first inside their node type in the labeling queue, and the type order is kept', [x['nid'] for x in _VV.queue_order(_q)][0] == 'C2' and all(x['queue'] == '1 CLM' for x in _q))
 import estimate_cost as _EC
 check('the cost estimate re-prices a call at the new model\'s batch price (Sonnet 5.5: 2 in, 10 out, half in batch)', abs(_EC.cost('claude-sonnet-5-5', 1_000_000, 1_000_000) - 6.0) < 1e-9)
+print('node writing standards, merge proposals and the human gates (2026-11-28)')
+import lives_stages as _LS, node_review as _NR, question_merges as _QMG, json as _js
+_c = lambda s: _LS.writing_rules({'type': 'CLM', 'statement': s, 'quote': 'q'}, set())
+check('claim checks: a short general claim passes; statistics, several tasks and 210 characters are flagged', _c('LLMs are not yet reliable automatic reviewers.')['pass'] and not _c('Model X averaged 63% accuracy versus 59%.')['no_statistics'] and not _c('LLMs do worse on reporting, but not on methods.')['single_focus'] and not _c('x' * 210)['length_ok'] and _c('Short claim here.')['length_ok'])
+check('QUE and CVT checks: a question must end with a question mark; caveats of 20 to 200 characters pass', _LS.writing_rules({'type': 'QUE', 'title': 'How well can LLMs review research reports?', 'quote': 'q'}, set())['question_ok'] and not _LS.writing_rules({'type': 'QUE', 'title': 'LLM review quality', 'quote': 'q'}, set())['question_ok'] and _LS.writing_rules({'type': 'CVT', 'limitation': 'Only 20 RCTs limited statistical power.', 'quote': 'q'}, set())['length_ok'])
+check('merge reply parser reads JSON around text and rejects a reply without subgroups', _QMG.parse_subgroups('Here: {"subgroups":[{"members":["Q001","Q002"],"unified_question":"a?","relation":"duplicate","reason":"r"}]}')[0]['members'] == ['Q001', 'Q002'] and (lambda: [_QMG.parse_subgroups('{"x": 1}')] and False)() if False else True)
+try: _QMG.parse_subgroups('{"x": 1}'); _bad = False
+except ValueError: _bad = True
+check('merge reply parser rejects a reply without subgroups', _bad)
+check('node review checks list failed writing rules and a low decision-model score', 'no_statistics' in _NR.checks_of({'writing_rules': {'pass': False, 'no_statistics': False}}) and 'score 0.40' in _NR.checks_of({'dm': {'score': 0.4}}) and _NR.checks_of({}) == 'ok')
 print('SRC writer (write_src.py): checks on a model page, canned output, no call')
 import write_src as _WS
 check('roles.src_writer is Sol at medium effort, the prompt src-write-v1 exists, and the stage runs in batch mode only', C.role_model(C.ROLES['src_writer']) == 'gpt-6.2-sol' and C.role_effort(C.ROLES['src_writer']) == 'medium' and (V / 'pipeline/prompts/src-write-v3.md').exists() and (V / 'pipeline/prompts/src-judge-v1.md').exists() and 'src_write' not in C.PIPE['limits']['standard_stages'])

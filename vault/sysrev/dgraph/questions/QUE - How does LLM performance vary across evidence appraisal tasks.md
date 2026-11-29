@@ -14,11 +14,11 @@ title: "How does LLM performance vary across specific structured tasks in system
 ### Key Papers Asking Question
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@hasanIntegratingLargeLanguage2024]]
+> [[source/@hasanIntegratingLargeLanguage2024]]
 >
-> [[sysrev/dgraph/source/@leucutaRiskBiasAssessment2025]]
+> [[source/@leucutaRiskBiasAssessment2025]]
 >
-> [[sysrev/dgraph/source/@alharbiAutomatedAssessmentReporting2024]]
+> [[source/@alharbiAutomatedAssessmentReporting2024]]
 
 ### Snippet: Quote(s) & Screenshots
 

@@ -47,7 +47,7 @@
   "judge_usd_batch_price": 0.0,
   "seconds_submit_to_answer": null
  },
- "date_utc": "2026-11-29T02:41:14+00:00",
+ "date_utc": "2026-11-29T06:41:00+00:00",
  "summary": {
   "flags_for_human_examination": 39,
   "numbers": {
@@ -283,11 +283,11 @@
   },
   "links": {
    "used": [
-    "C-C1",
+    "C-C1a",
+    "C-C1b",
     "C-C2",
     "C-C3",
     "C-C4",
-    "C-C5",
     "E-F1",
     "E-F10",
     "E-F11",
@@ -1876,11 +1876,17 @@
     "level": "Tertiary evidence",
     "result": "Each listed NeurIPS year contributed more reports than either listed ICLR year. These are corpus counts, not the number of reports in the preference experiment."
    },
-   "C-C1": {
+   "C-C1a": {
     "type": "CLM",
-    "target": "sysrev/dgraph/claims/CLM - LLM-generated reviews aligned well with human reviews in both blind human evaluations and automated GPT-4 comparisons",
-    "label": "CLM C-C1 - LLM-generated reviews aligned well with human reviews in both blind human evaluations and automated GPT-4 comparisons.",
-    "prose": "The authors conclude that model reviews aligned well with human reviews in blind expert evaluations and automated comparisons. The results support using model reviews for early feedback, not treating them as replacements for expert review."
+    "target": "sysrev/dgraph/claims/CLM - LLM reviews align well with human reviews in blind human evaluation",
+    "label": "CLM C-C1a - LLM reviews align well with human reviews in blind human evaluation.",
+    "prose": "LLM reviews align well with human reviews in blind human evaluation."
+   },
+   "C-C1b": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLM reviews align well with human reviews in automated LLM comparison",
+    "label": "CLM C-C1b - LLM reviews align well with human reviews in automated LLM comparison.",
+    "prose": "LLM reviews align well with human reviews in automated LLM comparison."
    },
    "C-C2": {
     "type": "CLM",
@@ -1890,21 +1896,15 @@
    },
    "C-C3": {
     "type": "CLM",
-    "target": "sysrev/dgraph/claims/CLM - The LLM detected some problems, such as overclaiming, more reliably than failures to follow expected scientific norms",
-    "label": "CLM C-C3 - The LLM detected some problems, such as overclaiming, more reliably than failures to follow expected scientific norms.",
-    "prose": "The model responded more consistently to overclaiming than to technical mistakes or departures from expected research norms."
+    "target": "sysrev/dgraph/claims/CLM - LLM reviewers detect some problems, such as overclaiming, better than others",
+    "label": "CLM C-C3 - LLM reviewers detect some problems, such as overclaiming, better than others.",
+    "prose": "LLM reviewers detect some problems, such as overclaiming, better than others."
    },
    "C-C4": {
     "type": "CLM",
     "target": "sysrev/dgraph/claims/CLM - Users who gave feedback generally rated OpenReviewer reviews as very good to exceptional",
     "label": "CLM C-C4 - Users who gave feedback generally rated OpenReviewer reviews as very good to exceptional.",
     "prose": "Users who submitted feedback rated the automated reviews from very good to exceptional. The paper does not establish how representative those users were."
-   },
-   "C-C5": {
-    "type": "CLM",
-    "target": "sysrev/dgraph/claims/CLM - The authors report that GPT-4 simulated a multi-role editorial process in minutes rather than the months a human",
-    "label": "CLM C-C5 - The authors report that GPT-4 simulated a multi-role editorial process in minutes rather than the months a human process takes.",
-    "prose": "The authors report simulating an editorial process in minutes rather than the months a human process takes. They did not establish that the simulated decisions matched human decisions."
    },
    "V-V1": {
     "type": "CVT",
@@ -2232,7 +2232,7 @@
  "timing_seconds": {
   "src_write_wait": 0.0,
   "src_judge_wait": 0.0,
-  "src_local": 11.8,
-  "src_paper": 11.8
+  "src_local": 11.9,
+  "src_paper": 11.9
  }
 }

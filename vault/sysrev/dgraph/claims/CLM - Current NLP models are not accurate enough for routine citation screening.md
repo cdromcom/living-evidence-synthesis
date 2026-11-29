@@ -4,24 +4,23 @@ human_reviewed: no
 status: "test, not validated"
 TruthValue: 0.5
 aliases:
-  - "CLM - The authors favored fine-tuned MultiVerS with the top 20 retrieved sentences because it performed best on the not accurate class and second best on the irrelevant class."
-created: 2026-11-28
-updated: 2026-11-28
-nodeID: 01a22514-b2f9-76be-99ae-ad55dc7ae576
-draftID: C-C1
-title: "The authors favored fine-tuned MultiVerS with the top 20 retrieved sentences because it performed best on the not accurate class and second best on the irrelevant class."
-summary: "The authors preferred MultiVerS with the largest retrieved sentence set. It tied for best on not accurate citations and ranked second on irrelevant citations."
+  - "CLM - Current NLP models are not accurate enough for routine citation screening."
+created: 2026-11-29
+updated: 2026-11-29
+nodeID: 01a22608-3f7d-70df-91fb-9e8df6fac96d
+draftID: C-C4
+title: "Current NLP models are not accurate enough for routine citation screening."
+summary: "Current NLP models are not accurate enough for routine citation screening."
 source: "[[sysrev/dgraph/source/sarolAssessingCitationIntegrity2024|Sarol et al. 2024]]"
 citekey: sarolAssessingCitationIntegrity2024
 run_id: 2026-11-27_batch02
 tags:
   - "dg/clm"
   - "paper/sarolAssessingCitationIntegrity2024"
-page: "6"
-check_detail_check: "pass (supported, supported; by another model)"
+page: "7"
 check_writing_rules: "pass"
-check_review_status: "pass"
-drafted_by: "sol"
+check_review_status: "rewritten, approved by JP"
+drafted_by: "sol (rewritten by Claude Sonnet 5.5 at JP's request)"
 checked_by: "scripts and decision models only; no human has read this page"
 ---
 
@@ -35,17 +34,20 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > [!info] Quotes
 >
-> "The best MultiVerS model (top-20) yielded the highest F1 for the NOT_ACCURATE class (0.43) and the second highest F1 for the IRRELEVANT class after GPT-4 (0.42 versus 0.48). Therefore, we consider this model our best model." (Sarol et al., 2024, p. 6, Results)
+> "While the performance of the models are not yet high for practical use, with further improvements, such models could help authors in improving their citation practices and journals in scrutinizing submitted manuscripts more effectively for citation integrity errors." (Sarol et al., 2024, p. 7, Conclusions)
 
-> [!grounding]- Grounding screenshot: quote, p. 6
-> **Caption:** The quote from Sarol et al., 2024, p. 6, Results, highlighted on the page.
+> [!grounding]- Grounding screenshot: quote, p. 7
+> **Caption:** The quote from Sarol et al., 2024, p. 7, Conclusions, highlighted on the page.
 >
-> ![[sarolAssessingCitationIntegrity2024-clm-C-C1-quote.png]]
+> ![[sarolAssessingCitationIntegrity2024-clm-C-C4-quote.png]]
 
 ### Supporting Evidence
 
 > [!info] EVDs from the cited paper (drafted from the paper; verify before citing)
 
+- [[sysrev/dgraph/evidence/EVD - Fine-tuned PubMedBERT identified citation contexts in PMC-OA biomedical research reports but scored slightly below|EVD E-F1 · The citation sentence beat the trained selector]]
+- [[sysrev/dgraph/evidence/EVD - GPT-3.5-turbo used 5-shot prompting to identify citation contexts in PMC-OA biomedical research reports but scored|EVD E-F2 · Prompting did not improve context selection]]
+- [[sysrev/dgraph/evidence/EVD - BM25 with MonoT5 retrieved evidence in PMC-OA biomedical research reports, with full-context queries ahead of|EVD E-F3 · Longer queries retrieved slightly more evidence]]
 - [[sysrev/dgraph/evidence/EVD - MultiVerS checked biomedical citations from a corpus of 3063; 20 retrieved sentences did not significantly beat title|EVD E-F4 · Retrieved evidence raised MultiVerS scores numerically]]
 - [[sysrev/dgraph/evidence/EVD - MultiVerS checked biomedical citations against human labels with top 5, top 10 or top 20 plus training annotations|EVD E-F5 · Other evidence setups did not improve MultiVerS]]
 - [[sysrev/dgraph/evidence/EVD - GPT-4 used 4-shot prompting to check biomedical citations from a corpus of 3063 with 5 retrieved sentences, scoring|EVD E-F6 · GPT-4 scored higher overall but missed errors]]

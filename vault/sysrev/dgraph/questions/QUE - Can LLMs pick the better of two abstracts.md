@@ -13,7 +13,7 @@ title: "Can LLMs select the higher-quality paper when comparing two abstracts?"
 ### Key Papers Asking Question
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@liuReviewerGPTExploratoryStudy2023]]
+> [[source/@liuReviewerGPTExploratoryStudy2023]]
 
 ### Snippet: Quote(s) & Screenshots
 

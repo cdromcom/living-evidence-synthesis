@@ -24,7 +24,7 @@ title: The benchmark gold standard relied on a single medical professor limiting
 
 ## Source
 
-[[sysrev/dgraph/source/@akyonEvaluatingCapabilitiesGenerative2024]]
+[[source/@akyonEvaluatingCapabilitiesGenerative2024]]
 
 ### Limitation
 

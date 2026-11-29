@@ -22,7 +22,7 @@ title: Checklist ground truth relied on author-stated responses rather than inde
 
 ## Source
 
-[[sysrev/dgraph/source/@liuReviewerGPTExploratoryStudy2023]]
+[[source/@liuReviewerGPTExploratoryStudy2023]]
 
 ### Limitation
 

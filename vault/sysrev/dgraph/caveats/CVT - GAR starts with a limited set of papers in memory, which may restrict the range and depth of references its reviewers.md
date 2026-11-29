@@ -10,8 +10,8 @@ appliesTo:
   - "[[sysrev/dgraph/evidence/EVD - GAR predicting acceptance for 1,000 ICLR 2022 research reports beat GAR and a historical human benchmark (balanced|EVD E-F6 · Cutoff GAR led on both ICLR metrics]]"
   - "[[sysrev/dgraph/evidence/EVD - GAR predicting acceptance for 1,000 ICLR 2023 research reports beat GAR and a historical human benchmark (balanced|EVD E-F7 · The cutoff raised ICLR acceptance scores]]"
   - "[[sysrev/dgraph/evidence/EVD - Bespoke GAR predicted acceptance of 1,000 machine learning research reports per conference less accurately without|EVD E-F9 · Removing memory reduced acceptance prediction performance]]"
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22515-6dac-7865-b23e-4a584565e307
 draftID: V-V4
 title: "GAR starts with a limited set of papers in memory, which may restrict the range and depth of references its reviewers can draw on."

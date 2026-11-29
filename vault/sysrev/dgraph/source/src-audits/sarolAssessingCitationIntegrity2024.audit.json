@@ -47,7 +47,7 @@
   "judge_usd_batch_price": 0.0,
   "seconds_submit_to_answer": null
  },
- "date_utc": "2026-11-29T02:40:07+00:00",
+ "date_utc": "2026-11-29T06:40:00+00:00",
  "summary": {
   "flags_for_human_examination": 31,
   "numbers": {
@@ -244,8 +244,6 @@
   },
   "links": {
    "used": [
-    "C-C1",
-    "C-C2",
     "C-C3",
     "C-C4",
     "E-F1",
@@ -2135,29 +2133,17 @@
     "level": null,
     "result": "(tertiary). The mean error rate for citations to reviews was 0.37 versus 0.4 for original research, a nonsignificant difference (p = 0.095; Section 3.1, p. 5). Reviews averaged 0.52 error types per reference article versus 0.54 for original research (Section 3.1, p. 5)."
    },
-   "C-C1": {
-    "type": "CLM",
-    "target": "sysrev/dgraph/claims/CLM - The authors favored fine-tuned MultiVerS with the top 20 retrieved sentences because it performed best on the not",
-    "label": "CLM C-C1 - The authors favored fine-tuned MultiVerS with the top 20 retrieved sentences because it performed best on the not accurate class and second best on the irrelevant class.",
-    "prose": "The authors preferred MultiVerS with the largest retrieved sentence set. It tied for best on not accurate citations and ranked second on irrelevant citations."
-   },
-   "C-C2": {
-    "type": "CLM",
-    "target": "sysrev/dgraph/claims/CLM - GPT-4 performed too poorly on the not accurate class for practical citation screening in the tested setup",
-    "label": "CLM C-C2 - GPT-4 performed too poorly on the not accurate class for practical citation screening in the tested setup.",
-    "prose": "The authors judged the stronger prompted model unsuitable for practical screening in this setup because it rarely identified inaccurate citations."
-   },
    "C-C3": {
     "type": "CLM",
-    "target": "sysrev/dgraph/claims/CLM - MultiVerS classified citation accuracy better when it received human-annotated citation context as well as",
-    "label": "CLM C-C3 - MultiVerS classified citation accuracy better when it received human-annotated citation context as well as human-annotated evidence, suggesting that more precise context selection could help.",
-    "prose": "MultiVerS classified citations better when it received human-selected citation context as well as human-selected evidence. The authors suggest that selecting precise passages could help."
+    "target": "sysrev/dgraph/claims/CLM - Giving NLP models precisely selected citation context improves citation accuracy classification",
+    "label": "CLM C-C3 - Giving NLP models precisely selected citation context improves citation accuracy classification.",
+    "prose": "Giving NLP models precisely selected citation context improves citation accuracy classification."
    },
    "C-C4": {
     "type": "CLM",
-    "target": "sysrev/dgraph/claims/CLM - The tested NLP models were not yet accurate enough for routine citation screening",
-    "label": "CLM C-C4 - The tested NLP models were not yet accurate enough for routine citation screening.",
-    "prose": "The tested models were not accurate enough for routine citation screening. In practice, a future tool could flag citations for human review rather than decide whether they are correct."
+    "target": "sysrev/dgraph/claims/CLM - Current NLP models are not accurate enough for routine citation screening",
+    "label": "CLM C-C4 - Current NLP models are not accurate enough for routine citation screening.",
+    "prose": "Current NLP models are not accurate enough for routine citation screening."
    },
    "V-V1": {
     "type": "CVT",
@@ -2383,7 +2369,7 @@
  "timing_seconds": {
   "src_write_wait": 0.0,
   "src_judge_wait": 0.0,
-  "src_local": 4.0,
-  "src_paper": 4.0
+  "src_local": 3.8,
+  "src_paper": 3.8
  }
 }

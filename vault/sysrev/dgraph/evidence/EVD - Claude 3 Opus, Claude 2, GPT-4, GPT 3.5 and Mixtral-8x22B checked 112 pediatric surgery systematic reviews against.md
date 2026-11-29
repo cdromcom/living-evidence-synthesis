@@ -11,11 +11,11 @@ answers_QUE:
   - "[[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' alignment with reporting guidelines|QUE Q-Q3 - How accurately can LLMs evaluate research reports' alignment with reporting guidelines]]"
   - "[[sysrev/dgraph/questions/QUE - How does LLM accuracy change as evidence appraisal tasks get harder|QUE Q-Q6 - How does LLM accuracy change as evidence appraisal tasks get harder]]"
 supports_EVD:
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a224db-5f68-74dd-a9c8-10f2c3639218
 draftID: E-F1
-title: "Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B checked 112 pediatric surgery systematic reviews against PRISMA and agreed less with expert consensus than human rater 1 did (Cohen's kappa: 0.40-0.51 vs. 0.81)."
+title: "Models trailed humans on reporting checks"
 summary: "Models trailed humans on reporting checks. On PRISMA reporting, standalone models matched consensus on 63%–70% of ratings, versus 89% for the first human rater (Table 2, p. 5). PRISMA kappa against consensus was 0.40–0.51 for models versus 0.81 for that rater (Table 2, p. 5)."
 source: "[[sysrev/dgraph/source/woelfleBenchmarkingHumanAICollaboration2024|Woelfle et al. 2024]]"
 citekey: woelfleBenchmarkingHumanAICollaboration2024
@@ -105,7 +105,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > [!info] Claims this evidence supports (drafted from the paper; verify before citing)
 
-- [[sysrev/dgraph/claims/CLM - Individual LLMs performed worse than humans on all three tools, doing best on reporting, less well on methodological|CLM C-C1 - Individual LLMs performed worse than humans on all three tools, doing best on reporting, less well on methodological rigor, and too poorly on trial pragmatism to be useful in research practice.]]
+- [[sysrev/dgraph/claims/CLM - LLMs alone appraise reporting quality less accurately than human raters|CLM C-C1a - LLMs alone appraise reporting quality less accurately than human raters.]]
 
 ## Answers Question(s)
 

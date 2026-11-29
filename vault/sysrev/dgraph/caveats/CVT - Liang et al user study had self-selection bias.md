@@ -23,7 +23,7 @@ title: The Liang et al user study was subject to self-selection bias as particip
 
 ## Source
 
-[[sysrev/dgraph/source/@liangCanLargeLanguage2024a]]
+[[source/@liangCanLargeLanguage2024a]]
 
 ### Limitation
 

@@ -13,7 +13,7 @@ title: "What is the optimal input format for LLM-based research quality assessme
 ### Key Papers Asking Question
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@thelwallEvaluatingResearchQuality2024]]
+> [[source/@thelwallEvaluatingResearchQuality2024]]
 
 ### Snippet: Quote(s) & Screenshots
 

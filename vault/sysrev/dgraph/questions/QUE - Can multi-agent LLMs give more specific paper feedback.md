@@ -15,7 +15,7 @@ title: "Can multi-agent LLM systems improve the specificity and helpfulness of s
 ### Key Papers Asking Question
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@darcyMARGMultiAgentReview2024]]
+> [[source/@darcyMARGMultiAgentReview2024]]
 
 ### Snippet: Quote(s) & Screenshots
 

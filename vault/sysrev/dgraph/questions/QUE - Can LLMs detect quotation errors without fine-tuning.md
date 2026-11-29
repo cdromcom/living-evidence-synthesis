@@ -13,7 +13,7 @@ title: "Can LLMs detect quotation errors in scientific papers without fine-tunin
 1### Key Papers Asking Question
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@zhangDetectingReferenceErrors2024]]
+> [[source/@zhangDetectingReferenceErrors2024]]
 
 ### Snippet: Quote(s) & Screenshots
 

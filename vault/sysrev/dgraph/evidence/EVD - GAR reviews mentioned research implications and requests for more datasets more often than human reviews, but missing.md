@@ -11,11 +11,11 @@ answers_QUE:
   - "[[sysrev/dgraph/questions/QUE - How do LLM-generated peer reviews compare to human-generated peer reviews in quality|QUE Q-Q3 - How do LLM-generated peer reviews compare to human-generated peer reviews in quality]]"
   - "[[sysrev/dgraph/questions/QUE - How consistent is LLM-generated peer-review feedback compared with feedback from human reviewers|QUE Q-Q5 - How consistent is LLM-generated peer-review feedback compared with feedback from human reviewers]]"
 supports_EVD:
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22515-18ae-7860-88d3-bf68adaa873d
 draftID: E-F15
-title: "GAR reviews mentioned research implications and requests for more datasets more often than human reviews, but missing citations and novelty less often (log frequency ratios: 0.3; 0.13; -0.11; -0.33, respectively)."
+title: "GAR discussed novelty less than humans did"
 summary: "GAR discussed novelty less than humans did. Compared with human reviews, GAR mentioned implications and requests for more datasets more often, with log frequency ratios of 0.3 and 0.13 (Section 5.10, p. 16). It mentioned missing citations and novelty less often, with log frequency ratios of −0.11 and −0.33, where negative values mean less frequent (Section 5.10, p. 16)."
 source: "[[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a|Bougie and Watanabe 2024]]"
 citekey: bougieGenerativeAdversarialReviews2024a

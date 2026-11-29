@@ -10,11 +10,11 @@ answers_QUE:
   - "[[sysrev/dgraph/questions/QUE - How well can LLMs identify errors in research reports|QUE Q-Q4 - How well can LLMs identify errors in research reports]]"
   - "[[sysrev/dgraph/questions/QUE - How well can LLMs review research reports|QUE Q-Q6 - How well can LLMs review research reports]]"
 supports_EVD:
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22515-f5cc-7ff2-abe0-4ea97d7fb2ea
 draftID: E-F13
-title: "The model reviewing edited research reports penalized overclaiming most and technical errors least relative to the originals, though some edits left scores unchanged or raised them (mean changes: about -3.4 vs. -1.7 points)."
+title: "Overclaiming drew larger penalties than technical errors"
 summary: "Overclaiming drew larger penalties than technical errors. Compared with original reports, edits adding overclaiming drew the largest mean score penalty, while technical edits drew the smallest. Some edits left scores unchanged or increased them."
 source: "[[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]"
 citekey: tyserAIDrivenReviewSystems2024
@@ -75,7 +75,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > [!info] Claims this evidence supports (drafted from the paper; verify before citing)
 
-- [[sysrev/dgraph/claims/CLM - The LLM detected some problems, such as overclaiming, more reliably than failures to follow expected scientific norms|CLM C-C3 - The LLM detected some problems, such as overclaiming, more reliably than failures to follow expected scientific norms.]]
+- [[sysrev/dgraph/claims/CLM - LLM reviewers detect some problems, such as overclaiming, better than others|CLM C-C3 - LLM reviewers detect some problems, such as overclaiming, better than others.]]
 
 ## Answers Question(s)
 

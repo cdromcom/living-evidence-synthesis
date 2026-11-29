@@ -17,7 +17,7 @@ title: "LLM-generated scientific feedback is paper-specific and not merely gener
 ### Key Papers Making This Claim
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@liangCanLargeLanguage2024a]]
+> [[source/@liangCanLargeLanguage2024a]]
 
 ### Snippet: Quote(s) & Screenshots
 

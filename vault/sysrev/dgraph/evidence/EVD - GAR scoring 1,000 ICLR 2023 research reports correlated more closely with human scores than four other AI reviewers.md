@@ -11,11 +11,11 @@ answers_QUE:
   - "[[sysrev/dgraph/questions/QUE - How do LLM-generated peer reviews compare to human-generated peer reviews in quality|QUE Q-Q3 - How do LLM-generated peer reviews compare to human-generated peer reviews in quality]]"
   - "[[sysrev/dgraph/questions/QUE - How consistent is LLM-generated peer-review feedback compared with feedback from human reviewers|QUE Q-Q5 - How consistent is LLM-generated peer-review feedback compared with feedback from human reviewers]]"
 supports_EVD:
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22515-0fc3-729b-bd26-40d38cad5b36
 draftID: E-F13
-title: "GAR scoring 1,000 ICLR 2023 research reports correlated more closely with human scores than four other AI reviewers did (Pearson correlation: 0.72 for soundness; 0.78 for presentation; 0.62 for contribution)."
+title: "GAR matched presentation scores most closely"
 summary: "GAR matched presentation scores most closely. For alignment with human scores, GAR led the automated baselines on Pearson correlation, a measure of how scores vary together (Figure 4, p. 15). GAR’s reported correlations were 0.78 for presentation, 0.72 for soundness, and 0.62 for contribution (Figure 4, p. 15)."
 source: "[[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a|Bougie and Watanabe 2024]]"
 citekey: bougieGenerativeAdversarialReviews2024a
@@ -91,7 +91,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > [!info] Claims this evidence supports (drafted from the paper; verify before citing)
 
-- [[sysrev/dgraph/claims/CLM - Generative reviewers show promise for matching human feedback quality and accurately predicting acceptance decisions|CLM C-C4 - Generative reviewers show promise for matching human feedback quality and accurately predicting acceptance decisions.]]
+- [[sysrev/dgraph/claims/CLM - LLM agents can give human-like review feedback|CLM C-C1a - LLM agents can give human-like review feedback.]]
 
 ## Answers Question(s)
 

@@ -11,11 +11,11 @@ answers_QUE:
   - "[[sysrev/dgraph/questions/QUE - How well can NLP models identify inaccurate citations at scale|QUE Q-Q2 - How well can NLP models identify inaccurate citations at scale]]"
   - "[[sysrev/dgraph/questions/QUE - How well can NLP models identify citation errors in biomedical research reports|QUE Q-Q3 - How well can NLP models screen research reports for citation errors]]"
 supports_EVD:
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22514-a85b-7474-be5b-608741270f06
 draftID: E-F1
-title: "Fine-tuned PubMedBERT identified citation contexts in PMC-OA biomedical research reports but scored slightly below the baseline that selected only the citation sentence (F1 score: 0.93 vs. 0.94)."
+title: "The citation sentence beat the trained selector"
 summary: "The citation sentence beat the trained selector. (primary). For context selection, the citance rule scored 0.94 F1 versus 0.93 for fine-tuned PubMedBERT (Table 2, p. 5). Both had 0.90 recall, but the rule had higher precision: 1.00 versus 0.97 (Table 2, p. 5)."
 source: "[[sysrev/dgraph/source/sarolAssessingCitationIntegrity2024|Sarol et al. 2024]]"
 citekey: sarolAssessingCitationIntegrity2024
@@ -84,7 +84,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > [!info] Claims this evidence supports (drafted from the paper; verify before citing)
 
-- [[sysrev/dgraph/claims/CLM - The tested NLP models were not yet accurate enough for routine citation screening|CLM C-C4 - The tested NLP models were not yet accurate enough for routine citation screening.]]
+- [[sysrev/dgraph/claims/CLM - Current NLP models are not accurate enough for routine citation screening|CLM C-C4 - Current NLP models are not accurate enough for routine citation screening.]]
 
 ## Answers Question(s)
 

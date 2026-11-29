@@ -6,8 +6,8 @@ aliases:
   - "CVT - Some users wanted more detailed explanations in review sections such as correctness."
 appliesTo:
   - "[[sysrev/dgraph/evidence/EVD - OpenReviewer reviews scored at the high end of the user feedback scale on Papers with Reviews, with no human review|EVD E-F17 · Submitted user ratings were all high]]"
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22516-8a61-774a-8e78-ffb6aeb0083b
 draftID: V-V6
 title: "Some users wanted more detailed explanations in review sections such as correctness."

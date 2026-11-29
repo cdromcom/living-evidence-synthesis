@@ -23,7 +23,7 @@ title: Shahid et al. novelty evaluation used only 67 consensus-labeled examples 
 
 ## Source
 
-[[sysrev/dgraph/source/@shahidLiteratureGroundedNoveltyAssessment2025]]
+[[source/@shahidLiteratureGroundedNoveltyAssessment2025]]
 
 ### Limitation
 

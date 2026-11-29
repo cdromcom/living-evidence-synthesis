@@ -13,7 +13,7 @@ title: "Can LLMs verify author-provided checklists in submitted papers?"
 ### Key Papers Asking Question
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@liuReviewerGPTExploratoryStudy2023]]
+> [[source/@liuReviewerGPTExploratoryStudy2023]]
 
 ### Snippet: Quote(s) & Screenshots
 

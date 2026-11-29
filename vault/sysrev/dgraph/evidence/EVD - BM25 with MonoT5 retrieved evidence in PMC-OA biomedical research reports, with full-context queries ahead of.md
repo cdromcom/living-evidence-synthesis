@@ -11,11 +11,11 @@ answers_QUE:
   - "[[sysrev/dgraph/questions/QUE - How well can NLP models identify inaccurate citations at scale|QUE Q-Q2 - How well can NLP models identify inaccurate citations at scale]]"
   - "[[sysrev/dgraph/questions/QUE - How well can NLP models identify citation errors in biomedical research reports|QUE Q-Q3 - How well can NLP models screen research reports for citation errors]]"
 supports_EVD:
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22514-a933-7237-a0f4-32d5dc0ed6a7
 draftID: E-F3
-title: "BM25 with MonoT5 retrieved evidence in PMC-OA biomedical research reports, with full-context queries ahead of annotated context and citance alone (recall at 20: 0.55 vs. 0.54 vs. 0.53; mean reciprocal rank: 0.33 vs. 0.31 vs. 0.32)."
+title: "Longer queries retrieved slightly more evidence"
 summary: "Longer queries retrieved slightly more evidence. (primary). At 20 results, BM25 with MonoT5 reached 0.55 recall with full context, versus 0.54 with annotated context and 0.53 with the citance (Table 3, p. 6). Mean reciprocal rank rewards placing the first relevant result higher; scores were 0.33, 0.31, and 0.32, respectively (Table 3, p. 6). The automatic check lacked the column headers; the ..."
 source: "[[sysrev/dgraph/source/sarolAssessingCitationIntegrity2024|Sarol et al. 2024]]"
 citekey: sarolAssessingCitationIntegrity2024
@@ -101,8 +101,8 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > [!info] Claims this evidence supports (drafted from the paper; verify before citing)
 
-- [[sysrev/dgraph/claims/CLM - MultiVerS classified citation accuracy better when it received human-annotated citation context as well as|CLM C-C3 - MultiVerS classified citation accuracy better when it received human-annotated citation context as well as human-annotated evidence, suggesting that more precise context selection could help.]]
-- [[sysrev/dgraph/claims/CLM - The tested NLP models were not yet accurate enough for routine citation screening|CLM C-C4 - The tested NLP models were not yet accurate enough for routine citation screening.]]
+- [[sysrev/dgraph/claims/CLM - Giving NLP models precisely selected citation context improves citation accuracy classification|CLM C-C3 - Giving NLP models precisely selected citation context improves citation accuracy classification.]]
+- [[sysrev/dgraph/claims/CLM - Current NLP models are not accurate enough for routine citation screening|CLM C-C4 - Current NLP models are not accurate enough for routine citation screening.]]
 
 ## Answers Question(s)
 

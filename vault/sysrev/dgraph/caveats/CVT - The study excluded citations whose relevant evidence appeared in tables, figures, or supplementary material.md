@@ -12,8 +12,8 @@ appliesTo:
   - "[[sysrev/dgraph/evidence/EVD - GPT-3.5-turbo-0613 used 4-shot prompting to check biomedical citations from a corpus of 3063 and did not differ|EVD E-F7 · The smaller prompted model rarely detected errors]]"
   - "[[sysrev/dgraph/evidence/EVD - Human raters, the screening benchmark, found fewer errors than accurate citations among 3063 biomedical citations in|EVD E-F11 · Accurate citations outnumbered errors in the sample]]"
   - "[[sysrev/dgraph/evidence/EVD - Raters counted more evidence than context sentences for 3063 citations to 100 biomedical research reports in PubMed|EVD E-F13 · Annotators marked more evidence than context sentences]]"
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22514-b6c5-7a86-af42-2829352c82c0
 draftID: V-V3
 title: "The study excluded citations whose relevant evidence appeared in tables, figures, or supplementary material."

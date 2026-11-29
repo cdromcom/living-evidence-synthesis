@@ -24,7 +24,7 @@ title: The Thelwall dataset consisted of 51 articles by a single author limiting
 
 ## Source
 
-[[sysrev/dgraph/source/@thelwallEvaluatingResearchQuality2024]]
+[[source/@thelwallEvaluatingResearchQuality2024]]
 
 ### Limitation
 

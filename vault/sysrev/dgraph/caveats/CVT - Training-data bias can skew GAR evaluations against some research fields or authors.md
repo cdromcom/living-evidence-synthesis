@@ -11,8 +11,8 @@ appliesTo:
   - "[[sysrev/dgraph/evidence/EVD - GAR led GAR and a historical human benchmark in predicting acceptance for 1,000 NeurIPS 2023 research reports, but|EVD E-F5 · The NeurIPS result depended on the metric]]"
   - "[[sysrev/dgraph/evidence/EVD - GAR predicting acceptance for 1,000 ICLR 2022 research reports beat GAR and a historical human benchmark (balanced|EVD E-F6 · Cutoff GAR led on both ICLR metrics]]"
   - "[[sysrev/dgraph/evidence/EVD - GAR predicting acceptance for 1,000 ICLR 2023 research reports beat GAR and a historical human benchmark (balanced|EVD E-F7 · The cutoff raised ICLR acceptance scores]]"
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22515-64ae-78c3-9714-5fa3a7937585
 draftID: V-V2
 title: "Training-data bias can skew GAR evaluations against some research fields or authors."

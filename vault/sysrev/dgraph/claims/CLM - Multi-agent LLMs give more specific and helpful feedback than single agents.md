@@ -17,9 +17,9 @@ title: "Multi-agent LLM systems produce more specific and helpful scientific pap
 ### Key Papers Making This Claim
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@darcyMARGMultiAgentReview2024]]
+> [[source/@darcyMARGMultiAgentReview2024]]
 >
-> [[sysrev/dgraph/source/@xuCanLLMsIdentify2025]]
+> [[source/@xuCanLLMsIdentify2025]]
 
 ### Snippet: Quote(s) & Screenshots
 

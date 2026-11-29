@@ -8,11 +8,11 @@ evd_tier: tertiary
 evd_tier_reason: "Exploratory corpus subgroup comparison of citation error rates between review articles and original articles."
 answers_QUE:
 supports_EVD:
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22514-afe6-734a-9df8-21d3e6ac3532
 draftID: E-F15
-title: "Biomedical reviews in PubMed Central Open Access had a slightly lower citation error rate than original research reports, but not significantly so (mean error rate: 0.37 vs. 0.4, p = 0.095; mean error types: 0.52 vs. 0.54, both 0-4)."
+title: "Reviews had slightly fewer errors than original reports"
 summary: "Reviews had slightly fewer errors than original reports. (tertiary). The mean error rate for citations to reviews was 0.37 versus 0.4 for original research, a nonsignificant difference (p = 0.095; Section 3.1, p. 5). Reviews averaged 0.52 error types per reference article versus 0.54 for original research (Section 3.1, p. 5)."
 source: "[[sysrev/dgraph/source/sarolAssessingCitationIntegrity2024|Sarol et al. 2024]]"
 citekey: sarolAssessingCitationIntegrity2024

@@ -4,24 +4,23 @@ human_reviewed: no
 status: "test, not validated"
 TruthValue: 0.5
 aliases:
-  - "CLM - GPT-4 performed too poorly on the not accurate class for practical citation screening in the tested setup."
-created: 2026-11-28
-updated: 2026-11-28
-nodeID: 01a22514-b3b0-7064-b90c-e4cc6b24765f
-draftID: C-C2
-title: "GPT-4 performed too poorly on the not accurate class for practical citation screening in the tested setup."
-summary: "The authors judged the stronger prompted model unsuitable for practical screening in this setup because it rarely identified inaccurate citations."
+  - "CLM - Giving NLP models precisely selected citation context improves citation accuracy classification."
+created: 2026-11-29
+updated: 2026-11-29
+nodeID: 01a22608-3ec7-7f58-a48e-d9dde34c9252
+draftID: C-C3
+title: "Giving NLP models precisely selected citation context improves citation accuracy classification."
+summary: "Giving NLP models precisely selected citation context improves citation accuracy classification."
 source: "[[sysrev/dgraph/source/sarolAssessingCitationIntegrity2024|Sarol et al. 2024]]"
 citekey: sarolAssessingCitationIntegrity2024
 run_id: 2026-11-27_batch02
 tags:
   - "dg/clm"
   - "paper/sarolAssessingCitationIntegrity2024"
-page: "7"
-check_detail_check: "pass (supported; by another model)"
+page: "6"
 check_writing_rules: "pass"
-check_review_status: "pass"
-drafted_by: "sol"
+check_review_status: "rewritten, approved by JP"
+drafted_by: "sol (rewritten by Claude Sonnet 5.5 at JP's request)"
 checked_by: "scripts and decision models only; no human has read this page"
 ---
 
@@ -35,19 +34,20 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > [!info] Quotes
 >
-> "On the other hand, its performance on NOT_ACCURATE class is quite poor, which makes it unsuitable for practical use as this is arguably the most important label." (Sarol et al., 2024, p. 7, Discussion)
+> "Using gold citation contexts in addition to gold evidence segments did improve citation accuracy classification (Table 4), suggesting that span-level citation context classification could benefit the accuracy classification task." (Sarol et al., 2024, p. 6, Discussion)
 
-> [!grounding]- Grounding screenshot: quote, p. 7
-> **Caption:** The quote from Sarol et al., 2024, p. 7, Discussion, highlighted on the page.
+> [!grounding]- Grounding screenshot: quote, p. 6
+> **Caption:** The quote from Sarol et al., 2024, p. 6, Discussion, highlighted on the page.
 >
-> ![[sarolAssessingCitationIntegrity2024-clm-C-C2-quote.png]]
+> ![[sarolAssessingCitationIntegrity2024-clm-C-C3-quote.png]]
 
 ### Supporting Evidence
 
 > [!info] EVDs from the cited paper (drafted from the paper; verify before citing)
 
-- [[sysrev/dgraph/evidence/EVD - GPT-4 used 4-shot prompting to check biomedical citations from a corpus of 3063 with 5 retrieved sentences, scoring|EVD E-F6 · GPT-4 scored higher overall but missed errors]]
-- [[sysrev/dgraph/evidence/EVD - GPT-3.5-turbo-0613 used 4-shot prompting to check biomedical citations from a corpus of 3063 and did not differ|EVD E-F7 · The smaller prompted model rarely detected errors]]
+- [[sysrev/dgraph/evidence/EVD - BM25 with MonoT5 retrieved evidence in PMC-OA biomedical research reports, with full-context queries ahead of|EVD E-F3 · Longer queries retrieved slightly more evidence]]
+- [[sysrev/dgraph/evidence/EVD - MultiVerS checked biomedical citations better with gold evidence than top-20 retrieval, and improved with added gold|EVD E-F8 · Human-selected evidence improved classification more than context]]
+- [[sysrev/dgraph/evidence/EVD - MultiVerS checked biomedical citations more accurately when its top-20 retriever found at least one human-annotated|EVD E-F9 · Finding annotated evidence went with more correct predictions]]
 
 ### Answers Question(s)
 
@@ -60,10 +60,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 > [!info] Caveats that apply to the evidence under this claim
 
 - [[sysrev/dgraph/caveats/CVT - Annotators without topic-specific expertise achieved only fair agreement on which sentences counted as evidence and|CVT V-V1 - Annotators without topic-specific expertise achieved only fair agreement on which sentences counted as evidence and whether citations were accurate.]]
-- [[sysrev/dgraph/caveats/CVT - The study did not distinguish citations that mattered to the citing report from those included in passing|CVT V-V2 - The study did not distinguish citations that mattered to the citing report from those included in passing.]]
 - [[sysrev/dgraph/caveats/CVT - The study excluded citations whose relevant evidence appeared in tables, figures, or supplementary material|CVT V-V3 - The study excluded citations whose relevant evidence appeared in tables, figures, or supplementary material.]]
-- [[sysrev/dgraph/caveats/CVT - The model evaluation used only three broad classes rather than testing whether models could distinguish specific|CVT V-V4 - The model evaluation used only three broad classes rather than testing whether models could distinguish specific citation errors.]]
-- [[sysrev/dgraph/caveats/CVT - GPT-3.5-turbo and GPT-4 were tested with only the top five retrieved sentences and slight variations on one|CVT V-V5 - GPT-3.5-turbo and GPT-4 were tested with only the top five retrieved sentences and slight variations on one hand-written prompt.]]
 - [[sysrev/dgraph/caveats/CVT - The sentence retriever was not trained on the annotated evidence and missed nearly half of those sentences even when|CVT V-V6 - The sentence retriever was not trained on the annotated evidence and missed nearly half of those sentences even when returning its top 20 results.]]
 
 

@@ -47,7 +47,7 @@
   "judge_usd_batch_price": 0.0,
   "seconds_submit_to_answer": null
  },
- "date_utc": "2026-11-29T01:53:21+00:00",
+ "date_utc": "2026-11-29T06:20:27+00:00",
  "summary": {
   "flags_for_human_examination": 9,
   "numbers": {
@@ -134,10 +134,14 @@
   },
   "links": {
    "used": [
-    "C-C1",
+    "C-C1a",
+    "C-C1b",
+    "C-C1c",
     "C-C2",
     "C-C3",
-    "C-C4",
+    "C-C4a",
+    "C-C4b",
+    "C-C4c",
     "C-C5",
     "E-F1",
     "E-F10",
@@ -2988,35 +2992,59 @@
     "level": "Secondary evidence",
     "result": "Median agreement with consensus by report or item was similar to pooled agreement. The same held for the share of ratings deferred."
    },
-   "C-C1": {
+   "C-C1a": {
     "type": "CLM",
-    "target": "sysrev/dgraph/claims/CLM - Individual LLMs performed worse than humans on all three tools, doing best on reporting, less well on methodological",
-    "label": "CLM C-C1 - Individual LLMs performed worse than humans on all three tools, doing best on reporting, less well on methodological rigor, and too poorly on trial pragmatism to be useful in research practice.",
-    "prose": "The tested models appraised evidence less accurately than humans on all three tools. They generally did best on reporting and worst on trial pragmatism."
+    "target": "sysrev/dgraph/claims/CLM - LLMs alone appraise reporting quality less accurately than human raters",
+    "label": "CLM C-C1a - LLMs alone appraise reporting quality less accurately than human raters.",
+    "prose": "LLMs alone appraise reporting quality less accurately than human raters."
+   },
+   "C-C1b": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs alone appraise review methodology less accurately than human raters",
+    "label": "CLM C-C1b - LLMs alone appraise review methodology less accurately than human raters.",
+    "prose": "LLMs alone appraise review methodology less accurately than human raters."
+   },
+   "C-C1c": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs alone are too inaccurate to appraise trial pragmatism",
+    "label": "CLM C-C1c - LLMs alone are too inaccurate to appraise trial pragmatism.",
+    "prose": "LLMs alone are too inaccurate to appraise trial pragmatism."
    },
    "C-C2": {
     "type": "CLM",
-    "target": "sysrev/dgraph/claims/CLM - Newer and larger LLMs did not always appraise evidence more accurately than older or smaller models",
-    "label": "CLM C-C2 - Newer and larger LLMs did not always appraise evidence more accurately than older or smaller models.",
-    "prose": "Newer or larger models did not always match expert consensus more closely than older or smaller models."
+    "target": "sysrev/dgraph/claims/CLM - Newer and larger LLMs do not always appraise evidence more accurately than older or smaller models",
+    "label": "CLM C-C2 - Newer and larger LLMs do not always appraise evidence more accurately than older or smaller models.",
+    "prose": "Newer and larger LLMs do not always appraise evidence more accurately than older or smaller models."
    },
    "C-C3": {
     "type": "CLM",
-    "target": "sysrev/dgraph/claims/CLM - Combined LLM judgments matched human accuracy only when strict agreement thresholds left most items unrated",
-    "label": "CLM C-C3 - Combined LLM judgments matched human accuracy only when strict agreement thresholds left most items unrated.",
-    "prose": "At the strictest agreement thresholds, the retained model ratings approached individual human performance. That comparison does not establish equivalence across all items, because most items went back to humans."
+    "target": "sysrev/dgraph/claims/CLM - Combined LLM ratings match human accuracy only when most items are deferred to humans",
+    "label": "CLM C-C3 - Combined LLM ratings match human accuracy only when most items are deferred to humans.",
+    "prose": "Combined LLM ratings match human accuracy only when most items are deferred to humans."
    },
-   "C-C4": {
+   "C-C4a": {
     "type": "CLM",
-    "target": "sysrev/dgraph/claims/CLM - Pairing the first human rater with an LLM may reduce the second rater's workload while keeping accuracy high for PRISMA",
-    "label": "CLM C-C4 - Pairing the first human rater with an LLM may reduce the second rater's workload while keeping accuracy high for PRISMA and AMSTAR, but not for PRECIS-2.",
-    "prose": "Pairing a human with a model could spare a second rater many reporting and methods judgments, but most trial pragmatism judgments still needed review. The study did not establish time savings."
+    "target": "sysrev/dgraph/claims/CLM - A human-LLM pair can reduce second-rater workload for reporting appraisal",
+    "label": "CLM C-C4a - A human-LLM pair can reduce second-rater workload for reporting appraisal.",
+    "prose": "A human-LLM pair can reduce second-rater workload for reporting appraisal."
+   },
+   "C-C4b": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - A human-LLM pair can reduce second-rater workload for methodological appraisal",
+    "label": "CLM C-C4b - A human-LLM pair can reduce second-rater workload for methodological appraisal.",
+    "prose": "A human-LLM pair can reduce second-rater workload for methodological appraisal."
+   },
+   "C-C4c": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - A human-LLM pair does not reduce workload for trial pragmatism appraisal",
+    "label": "CLM C-C4c - A human-LLM pair does not reduce workload for trial pragmatism appraisal.",
+    "prose": "A human-LLM pair does not reduce workload for trial pragmatism appraisal."
    },
    "C-C5": {
     "type": "CLM",
-    "target": "sysrev/dgraph/claims/CLM - Multimodal Claude 3 Opus averaged 63% accuracy versus 59% for text-only Claude 2, a modest gap the authors attributed",
-    "label": "CLM C-C5 - Multimodal Claude 3 Opus averaged 63% accuracy versus 59% for text-only Claude 2, a modest gap the authors attributed more to model differences than to input format.",
-    "prose": "The model that read page images had a modest average advantage over its text-only predecessor. The authors attributed more of the gap to model differences, but the comparison did not isolate input format."
+    "target": "sysrev/dgraph/claims/CLM - Page-image input gives LLMs only a modest advantage in evidence appraisal",
+    "label": "CLM C-C5 - Page-image input gives LLMs only a modest advantage in evidence appraisal.",
+    "prose": "Page-image input gives LLMs only a modest advantage in evidence appraisal."
    },
    "V-V1": {
     "type": "CVT",
@@ -3244,7 +3272,7 @@
  "timing_seconds": {
   "src_write_wait": 0.0,
   "src_judge_wait": 0.0,
-  "src_local": 3.9,
-  "src_paper": 3.9
+  "src_local": 4.0,
+  "src_paper": 4.0
  }
 }

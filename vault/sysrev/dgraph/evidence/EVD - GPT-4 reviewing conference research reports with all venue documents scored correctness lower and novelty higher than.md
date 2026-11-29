@@ -10,11 +10,11 @@ answers_QUE:
   - "[[sysrev/dgraph/questions/QUE - How closely do LLM review scores match human review scores|QUE Q-Q5 - How closely do LLM review scores match human review scores]]"
 supports_EVD:
   - "[[sysrev/dgraph/evidence/EVD - GPT-4 reviewing conference research reports with all venue documents gave slightly lower recommendations but higher|EVD E-F7 · Model recommendations were lower, but confidence higher]]"
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22516-1883-76e4-bdbd-c469e3fc9664
 draftID: E-F8
-title: "GPT-4 reviewing conference research reports with all venue documents scored correctness lower and novelty higher than humans (mean correctness: 2.81 vs. 3.22; technical novelty: 2.83 vs. 2.64; empirical novelty: 2.86 vs. 2.67)."
+title: "The fully prompted model rated novelty higher"
 summary: "The fully prompted model rated novelty higher. Technical novelty and significance averaged 2.83 for the model versus 2.64 for humans, and empirical novelty averaged 2.86 versus 2.67 (Figure 30, p. unnumbered). Correctness went the other way, at 2.81 versus 3.22 (Figure 30, p. unnumbered)."
 source: "[[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]"
 citekey: tyserAIDrivenReviewSystems2024

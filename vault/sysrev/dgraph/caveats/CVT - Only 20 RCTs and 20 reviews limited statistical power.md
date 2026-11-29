@@ -23,7 +23,7 @@ title: The small sample of 20 RCTs and 20 systematic reviews limited statistical
 
 ## Source
 
-[[sysrev/dgraph/source/@alharbiAutomatedAssessmentReporting2024]]
+[[source/@alharbiAutomatedAssessmentReporting2024]]
 
 ### Limitation
 

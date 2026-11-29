@@ -11,8 +11,8 @@ appliesTo:
   - "[[sysrev/dgraph/evidence/EVD - GPT-4 used 4-shot prompting to check biomedical citations from a corpus of 3063 with 5 retrieved sentences, scoring|EVD E-F6 · GPT-4 scored higher overall but missed errors]]"
   - "[[sysrev/dgraph/evidence/EVD - GPT-3.5-turbo-0613 used 4-shot prompting to check biomedical citations from a corpus of 3063 and did not differ|EVD E-F7 · The smaller prompted model rarely detected errors]]"
   - "[[sysrev/dgraph/evidence/EVD - MultiVerS checked biomedical citations more accurately when its top-20 retriever found at least one human-annotated|EVD E-F9 · Finding annotated evidence went with more correct predictions]]"
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22514-b8f1-7656-ad13-9a60bb8cc97e
 draftID: V-V6
 title: "The sentence retriever was not trained on the annotated evidence and missed nearly half of those sentences even when returning its top 20 results."

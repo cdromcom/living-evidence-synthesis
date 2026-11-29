@@ -4,24 +4,23 @@ human_reviewed: no
 status: "test, not validated"
 TruthValue: 0.5
 aliases:
-  - "CLM - Combined LLM judgments matched human accuracy only when strict agreement thresholds left most items unrated."
-created: 2026-11-28
-updated: 2026-11-28
-nodeID: 01a224db-5f80-76c0-be4b-8a7de6fda303
-draftID: C-C3
-title: "Combined LLM judgments matched human accuracy only when strict agreement thresholds left most items unrated."
-summary: "At the strictest agreement thresholds, the retained model ratings approached individual human performance. That comparison does not establish equivalence across all items, because most items went back to humans."
+  - "CLM - A human-LLM pair can reduce second-rater workload for reporting appraisal."
+created: 2026-11-29
+updated: 2026-11-29
+nodeID: 01a22594-52cd-7343-8e0a-c5fd6487023d
+draftID: C-C4a
+title: "A human-LLM pair can reduce second-rater workload for reporting appraisal."
+summary: "A human-LLM pair can reduce second-rater workload for reporting appraisal."
 source: "[[sysrev/dgraph/source/woelfleBenchmarkingHumanAICollaboration2024|Woelfle et al. 2024]]"
 citekey: woelfleBenchmarkingHumanAICollaboration2024
 run_id: 2026-11-27_batch02
 tags:
   - "dg/clm"
   - "paper/woelfleBenchmarkingHumanAICollaboration2024"
-page: "9"
-check_detail_check: "pass (supported; by another model)"
+page: "10"
 check_writing_rules: "pass"
-check_review_status: "pass"
-drafted_by: "sol"
+check_review_status: "rewritten, approved by JP"
+drafted_by: "sol (rewritten by Claude Sonnet 5.5 at JP's request)"
 checked_by: "scripts and decision models only; no human has read this page"
 ---
 
@@ -35,37 +34,34 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > [!info] Quotes
 >
-> "At the highest consistency-thresholds, performance reached that of human raters, albeit only for few responses due to very high deferring fractions." (Woelfle et al., 2024, p. 9, Discussion)
+> "Pairing a ﬁrst human rater with an LLM as humaneAI collaboration may reduce workload for the second human rater for the assessment of reporting (PRISMA) and methodological rigor (AMSTAR) while maintaining very high accuracy but not for more complex tasks such as assessing pragmatism of clinical trials (PRE- CIS-2)." (Woelfle et al., 2024, p. 10, Conclusion)
 
-> [!grounding]- Grounding screenshot: quote, p. 9
-> **Caption:** The quote from Woelfle et al., 2024, p. 9, Discussion, highlighted on the page.
+> [!grounding]- Grounding screenshot: quote, p. 10
+> **Caption:** The quote from Woelfle et al., 2024, p. 10, Conclusion, highlighted on the page.
 >
-> ![[woelfleBenchmarkingHumanAICollaboration2024-clm-C-C3-quote.png]]
+> ![[woelfleBenchmarkingHumanAICollaboration2024-clm-C-C4a-quote.png]]
 
 ### Supporting Evidence
 
 > [!info] EVDs from the cited paper (drafted from the paper; verify before citing)
 
-- [[sysrev/dgraph/evidence/EVD - Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B agreed more with consensus on PRISMA for 112 pediatric|EVD E-F5 · Stricter model agreement improved reporting ratings]]
-- [[sysrev/dgraph/evidence/EVD - Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B agreed more with consensus on AMSTAR for 112 pediatric|EVD E-F6 · Stricter agreement sent most methods items back]]
-- [[sysrev/dgraph/evidence/EVD - Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B agreed more with consensus on PRECIS-2 for 56 randomized|EVD E-F7 · Unanimity left few pragmatism ratings to use]]
+- [[sysrev/dgraph/evidence/EVD - Claude 2 and human rater 1 checked 112 pediatric surgery systematic reviews against PRISMA, beating the rater alone|EVD E-F8 · Human and model agreement filtered reporting items]]
 
 ### Answers Question(s)
 
-- [[sysrev/dgraph/questions/QUE - How closely do LLM appraisals of research reports match human consensus|QUE Q-Q1 - How closely do LLM appraisals of research reports match human consensus]]
-- [[sysrev/dgraph/questions/QUE - How does LLM accuracy change as evidence appraisal tasks get harder|QUE Q-Q6 - How does LLM accuracy change as evidence appraisal tasks get harder]]
-- [[sysrev/dgraph/questions/QUE - Does combining multiple LLMs improve accuracy in evidence appraisal|QUE Q-Q7 - Does combining multiple LLMs improve accuracy in evidence appraisal]]
+- [[sysrev/dgraph/questions/QUE - For which evidence appraisal tasks could human–AI collaboration reduce the work of reaching human consensus|QUE Q-Q2 - For which evidence appraisal tasks could human–AI collaboration reduce the work of reaching human consensus]]
+- [[sysrev/dgraph/questions/QUE - Can pairing a human rater with an LLM make evidence appraisal more efficient than using two human raters|QUE Q-Q8 - Can pairing a human rater with an LLM make evidence appraisal more efficient than using two human raters]]
 
 ### Caveats
 
 > [!info] Caveats that apply to the evidence under this claim
 
+- [[sysrev/dgraph/caveats/CVT - Workload savings may be small if the second rater still needs to read items not assigned to them to understand the|CVT V-V2 - Workload savings may be small if the second rater still needs to read items not assigned to them to understand the items they must assess.]]
 - [[sysrev/dgraph/caveats/CVT - Because the consensus ratings were public, the authors could not rule out their presence in training data without|CVT V-V3 - Because the consensus ratings were public, the authors could not rule out their presence in training data without retesting on new datasets.]]
-- [[sysrev/dgraph/caveats/CVT - The PRECIS-2 dataset contained mostly pragmatic trials, and the smaller models' advantage might not hold in a more|CVT V-V4 - The PRECIS-2 dataset contained mostly pragmatic trials, and the smaller models' advantage might not hold in a more balanced sample.]]
 - [[sysrev/dgraph/caveats/CVT - Results from older versions of the tools may only partly apply to PRISMA 2020 and AMSTAR-2|CVT V-V5 - Results from older versions of the tools may only partly apply to PRISMA 2020 and AMSTAR-2.]]
 - [[sysrev/dgraph/caveats/CVT - Only Claude 3 Opus could process images, so the other models could miss evidence in flowcharts or tables presented as|CVT V-V6 - Only Claude 3 Opus could process images, so the other models could miss evidence in flowcharts or tables presented as images.]]
 - [[sysrev/dgraph/caveats/CVT - The reference standard was consensus between only two experts per dataset, not a definitive ground truth|CVT V-V7 - The reference standard was consensus between only two experts per dataset, not a definitive ground truth.]]
-- [[sysrev/dgraph/caveats/CVT - The standalone accuracy results apply to the tested prompts and may differ with other prompts or fine-tuned models|CVT V-V9 - The standalone accuracy results apply to the tested prompts and may differ with other prompts or fine-tuned models.]]
+- [[sysrev/dgraph/caveats/CVT - Without measurements of the time humans spent appraising items and reaching consensus, the study could not quantify|CVT V-V8 - Without measurements of the time humans spent appraising items and reaching consensus, the study could not quantify time savings.]]
 
 
 > [!info]- AI use: Gemini 4 Neon, GPT-6.2 Sol, Sonnet 5.5 · 2026-11-28 · not yet human-checked

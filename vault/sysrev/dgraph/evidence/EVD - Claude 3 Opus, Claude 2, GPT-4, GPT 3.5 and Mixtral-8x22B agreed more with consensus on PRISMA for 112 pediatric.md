@@ -12,11 +12,11 @@ answers_QUE:
   - "[[sysrev/dgraph/questions/QUE - How does LLM accuracy change as evidence appraisal tasks get harder|QUE Q-Q6 - How does LLM accuracy change as evidence appraisal tasks get harder]]"
   - "[[sysrev/dgraph/questions/QUE - Does combining multiple LLMs improve accuracy in evidence appraisal|QUE Q-Q7 - Does combining multiple LLMs improve accuracy in evidence appraisal]]"
 supports_EVD:
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a224db-5f6d-74a5-bb8c-d30d051b0f69
 draftID: E-F5
-title: "Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B agreed more with consensus on PRISMA for 112 pediatric surgery systematic reviews when all 9 ratings matched vs. 5 (Cohen's kappa: 0.77 vs. 0.59; deferred: 74% vs. 4%)."
+title: "Stricter model agreement improved reporting ratings"
 summary: "Stricter model agreement improved reporting ratings. Requiring nine matching ratings instead of five raised retained PRISMA reporting agreement with consensus from 75% to 88% (Table 3, p. 7). The share of PRISMA items deferred rose from 4% to 74% (Table 3, p. 7)."
 source: "[[sysrev/dgraph/source/woelfleBenchmarkingHumanAICollaboration2024|Woelfle et al. 2024]]"
 citekey: woelfleBenchmarkingHumanAICollaboration2024
@@ -109,7 +109,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > [!info] Claims this evidence supports (drafted from the paper; verify before citing)
 
-- [[sysrev/dgraph/claims/CLM - Combined LLM judgments matched human accuracy only when strict agreement thresholds left most items unrated|CLM C-C3 - Combined LLM judgments matched human accuracy only when strict agreement thresholds left most items unrated.]]
+- [[sysrev/dgraph/claims/CLM - Combined LLM ratings match human accuracy only when most items are deferred to humans|CLM C-C3 - Combined LLM ratings match human accuracy only when most items are deferred to humans.]]
 
 ## Answers Question(s)
 

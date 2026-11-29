@@ -17,11 +17,11 @@ supports_EVD:
   - "[[sysrev/dgraph/evidence/EVD - Claude 2 and human rater 1 checked 112 pediatric surgery systematic reviews against PRISMA, beating the rater alone|EVD E-F8 · Human and model agreement filtered reporting items]]"
   - "[[sysrev/dgraph/evidence/EVD - Claude 3 Opus and human rater 1 appraised 112 pediatric surgery systematic reviews with AMSTAR, beating the rater|EVD E-F9 · Two methods pairings illustrate the trade-off]]"
   - "[[sysrev/dgraph/evidence/EVD - GPT 3.5 paired with human rater 2 was the only pairing to significantly beat its human rater alone on PRECIS-2|EVD E-F10 · Most trial pragmatism ratings still needed review]]"
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a224db-5f72-7e3f-8efd-de2121c21b0d
 draftID: E-F11
-title: "Two human raters appraising 112 pediatric surgery systematic reviews and 56 PragMeta trials matched consensus less often on PRECIS-2 than on PRISMA or AMSTAR (accuracy: 75% and 73% vs. 89% and 90% for PRISMA and 89% each for AMSTAR)."
+title: "Both humans matched consensus least on pragmatism"
 summary: "Both humans matched consensus least on pragmatism. The first and second raters matched PRISMA reporting consensus on 89% and 90% of ratings, respectively, and both reached 89% on AMSTAR methods (Section 3.1.1, p. 5). On PRECIS-2 trial pragmatism, they matched consensus on 75% and 73%, respectively (Section 3.1.1, pp. 5–6)."
 source: "[[sysrev/dgraph/source/woelfleBenchmarkingHumanAICollaboration2024|Woelfle et al. 2024]]"
 citekey: woelfleBenchmarkingHumanAICollaboration2024

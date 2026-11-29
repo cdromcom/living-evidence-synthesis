@@ -24,7 +24,7 @@ title: "Randomization sequence generation reported in only 9.7 percent and alloc
 
 ## Source
 
-[[sysrev/dgraph/source/@srinivasanEvaluatingReportingQuality2025a]]
+[[source/@srinivasanEvaluatingReportingQuality2025a]]
 
 ## Description
 
@@ -70,7 +70,7 @@ title: "Randomization sequence generation reported in only 9.7 percent and alloc
 - Other items also flagged as critically underreported in the same passage: external validity discussed in only 1.6% of articles. Frequently reported items by contrast: scientific background/rationale (95.88%) and specific objectives/hypotheses (89.21%).
 - Item 24 protocol access at 2.22% is the lowest of the three highlighted items, highly relevant to systematic-reviewer ability to verify methods.
 
-> [!info] TRIPOD-LLM item 17 (Performance), EVD-specific. For Methods (5a–15) and Results (16a, 16b, 16c, 16d, 18) compliance, see [[sysrev/dgraph/source/@srinivasanEvaluatingReportingQuality2025a#TRIPOD-LLM reporting]].
+> [!info] TRIPOD-LLM item 17 (Performance), EVD-specific. For Methods (5a–15) and Results (16a, 16b, 16c, 16d, 18) compliance, see [[source/@srinivasanEvaluatingReportingQuality2025a#TRIPOD-LLM reporting]].
 
 | CONSORT item | % of 21,041 RCTs reporting |
 | --- | :---: |

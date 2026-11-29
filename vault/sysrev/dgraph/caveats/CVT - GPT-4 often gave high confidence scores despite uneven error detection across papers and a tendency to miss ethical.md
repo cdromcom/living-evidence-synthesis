@@ -9,8 +9,8 @@ appliesTo:
   - "[[sysrev/dgraph/evidence/EVD - GPT-4 reviewing conference research reports with all venue documents gave slightly lower recommendations but higher|EVD E-F7 · Model recommendations were lower, but confidence higher]]"
   - "[[sysrev/dgraph/evidence/EVD - The model reviewing edited research reports penalized overclaiming most and technical errors least relative to the|EVD E-F13 · Overclaiming drew larger penalties than technical errors]]"
   - "[[sysrev/dgraph/evidence/EVD - GPT-4 reviewing one research report flagged a flipped inequality and scored edits below the original (7 vs. 5 for|EVD E-F14 · The model spotted a flipped inequality]]"
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22516-7919-7a83-ac7c-61de22200f7b
 draftID: V-V4
 title: "GPT-4 often gave high confidence scores despite uneven error detection across papers and a tendency to miss ethical concerns and technical errors."

@@ -17,11 +17,11 @@ supports_EVD:
   - "[[sysrev/dgraph/evidence/EVD - Claude 2 and human rater 1 checked 112 pediatric surgery systematic reviews against PRISMA, beating the rater alone|EVD E-F8 · Human and model agreement filtered reporting items]]"
   - "[[sysrev/dgraph/evidence/EVD - Claude 3 Opus and human rater 1 appraised 112 pediatric surgery systematic reviews with AMSTAR, beating the rater|EVD E-F9 · Two methods pairings illustrate the trade-off]]"
   - "[[sysrev/dgraph/evidence/EVD - GPT 3.5 paired with human rater 2 was the only pairing to significantly beat its human rater alone on PRECIS-2|EVD E-F10 · Most trial pragmatism ratings still needed review]]"
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a224db-5f78-7106-a99d-0dff304170aa
 draftID: E-F17
-title: "Claude 2 processed all 112 pediatric surgery reviews and 56 PragMeta trials, but Claude 3 Opus, GPT-4, GPT 3.5, and Mixtral-8x22B had persistent failures (1-3.6% on affected tasks; up to 13% needed repeat prompts for some models)."
+title: "Some models could not rate every report"
 summary: "Some models could not rate every report. Claude-2 processed all reports, whereas GPT-4 could not process 3 lengthy reports for the combined PRISMA and AMSTAR tasks (Section 3.3, p. 8). Claude-3-Opus, GPT-3.5, and Mixtral-8x22B needed repeat prompts for up to 13% of publications (Section 3.3, p. 8)."
 source: "[[sysrev/dgraph/source/woelfleBenchmarkingHumanAICollaboration2024|Woelfle et al. 2024]]"
 citekey: woelfleBenchmarkingHumanAICollaboration2024

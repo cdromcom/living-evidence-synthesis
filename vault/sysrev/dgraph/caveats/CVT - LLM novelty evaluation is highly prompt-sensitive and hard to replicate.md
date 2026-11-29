@@ -22,7 +22,7 @@ title: LLM novelty evaluation is highly sensitive to prompt variations making re
 
 ## Source
 
-[[sysrev/dgraph/source/@shahidLiteratureGroundedNoveltyAssessment2025]]
+[[source/@shahidLiteratureGroundedNoveltyAssessment2025]]
 
 ### Limitation
 

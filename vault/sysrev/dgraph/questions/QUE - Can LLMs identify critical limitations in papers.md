@@ -13,7 +13,7 @@ title: "Can LLMs identify critical limitations within scientific research papers
 ### Key Papers Asking Question
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@xuCanLLMsIdentify2025]]
+> [[source/@xuCanLLMsIdentify2025]]
 
 ### Snippet: Quote(s) & Screenshots
 

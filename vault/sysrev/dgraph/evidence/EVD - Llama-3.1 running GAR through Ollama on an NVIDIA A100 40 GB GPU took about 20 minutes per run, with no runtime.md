@@ -10,11 +10,11 @@ answers_QUE:
 supports_EVD:
   - "[[sysrev/dgraph/evidence/EVD - GPT-4o rated its own GAR reviews of NeurIPS and ICLR research reports as more human-like than GPT-4o-mini's or any|EVD E-F17 · The judge favored its own model family]]"
   - "[[sysrev/dgraph/evidence/EVD - GPT-4o led all tested GAR models in predicting acceptance at NeurIPS and ICLR, but a fixed cutoff lowered its scores|EVD E-F18 · The cutoff hurt the strongest backend]]"
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22515-3394-7e94-bebf-94ce0a44469d
 draftID: E-F19
-title: "Llama-3.1 running GAR through Ollama on an NVIDIA A100 40 GB GPU took about 20 minutes per run, with no runtime reported for other backends (8b model; results averaged over 20 independent runs)."
+title: "Only one backend had reported timing"
 summary: "Only one backend had reported timing. A Llama-3.1 (8b) run took about 20 minutes on one NVIDIA A100 40 GB GPU (Section 5, p. 9). The authors report averaging results over 20 independent runs but give no timing figures for the other backends (Section 5, p. 9)."
 source: "[[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a|Bougie and Watanabe 2024]]"
 citekey: bougieGenerativeAdversarialReviews2024a
@@ -75,7 +75,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > [!info] Claims this evidence supports (drafted from the paper; verify before citing)
 
-- [[sysrev/dgraph/claims/CLM - GAR can use proprietary models such as GPT-4o for higher performance or open-weight models such as Llama-3 for greater|CLM C-C3 - GAR can use proprietary models such as GPT-4o for higher performance or open-weight models such as Llama-3 for greater flexibility and transparency.]]
+- [[sysrev/dgraph/claims/CLM - LLM review agents work with both proprietary and open-weight models|CLM C-C3 - LLM review agents work with both proprietary and open-weight models.]]
 
 
 > [!info]- AI use: Gemini 4 Neon, GPT-6.2 Sol, Sonnet 5.5 · 2026-11-28 · not yet human-checked

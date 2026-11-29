@@ -47,7 +47,7 @@
   "judge_usd_batch_price": 0.0,
   "seconds_submit_to_answer": null
  },
- "date_utc": "2026-11-29T02:40:25+00:00",
+ "date_utc": "2026-11-29T06:40:18+00:00",
  "summary": {
   "flags_for_human_examination": 28,
   "numbers": {
@@ -230,10 +230,10 @@
   },
   "links": {
    "used": [
-    "C-C1",
+    "C-C1a",
+    "C-C1b",
     "C-C2",
     "C-C3",
-    "C-C4",
     "E-F1",
     "E-F10",
     "E-F11",
@@ -2555,29 +2555,29 @@
     "level": "Tertiary evidence",
     "result": "Of 3,797 ICLR 2023 reports, 1,000 were held out for testing, while reviews of the other 2,797 initialized GAR’s memory (Section 5, p. 9; Section 5.3, pp. 11–12). That split does not establish whether the underlying language model had seen the reports during training."
    },
-   "C-C1": {
+   "C-C1a": {
     "type": "CLM",
-    "target": "sysrev/dgraph/claims/CLM - LLM agents show promise for giving human-like feedback and predicting acceptance at major machine learning conferences",
-    "label": "CLM C-C1 - LLM agents show promise for giving human-like feedback and predicting acceptance at major machine learning conferences.",
-    "prose": "GAR can produce human-like feedback and predict some past conference decisions. These are separate outcomes: a preferred review is not necessarily a correct one."
+    "target": "sysrev/dgraph/claims/CLM - LLM agents can give human-like review feedback",
+    "label": "CLM C-C1a - LLM agents can give human-like review feedback.",
+    "prose": "LLM agents can give human-like review feedback."
+   },
+   "C-C1b": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLM agents can predict conference acceptance decisions",
+    "label": "CLM C-C1b - LLM agents can predict conference acceptance decisions.",
+    "prose": "LLM agents can predict conference acceptance decisions."
    },
    "C-C2": {
     "type": "CLM",
-    "target": "sysrev/dgraph/claims/CLM - LLM-generated reviews can approach human review quality, with GPT-4o leading the tested models and sometimes scoring",
-    "label": "CLM C-C2 - LLM-generated reviews can approach human review quality, with GPT-4o leading the tested models and sometimes scoring above human experts.",
-    "prose": "GAR ranked just above human reviews in the human preference test, and the strongest tested backend led on acceptance prediction. Neither result establishes that GAR reviews are generally better than expert reviews."
+    "target": "sysrev/dgraph/claims/CLM - LLM-generated reviews can approach human review quality",
+    "label": "CLM C-C2 - LLM-generated reviews can approach human review quality.",
+    "prose": "LLM-generated reviews can approach human review quality."
    },
    "C-C3": {
     "type": "CLM",
-    "target": "sysrev/dgraph/claims/CLM - GAR can use proprietary models such as GPT-4o for higher performance or open-weight models such as Llama-3 for greater",
-    "label": "CLM C-C3 - GAR can use proprietary models such as GPT-4o for higher performance or open-weight models such as Llama-3 for greater flexibility and transparency.",
-    "prose": "GAR worked with proprietary and open-weight models, but the proprietary models led the reported comparisons. The paper does not quantify the cost tradeoff."
-   },
-   "C-C4": {
-    "type": "CLM",
-    "target": "sysrev/dgraph/claims/CLM - Generative reviewers show promise for matching human feedback quality and accurately predicting acceptance decisions",
-    "label": "CLM C-C4 - Generative reviewers show promise for matching human feedback quality and accurately predicting acceptance decisions.",
-    "prose": "GAR’s scores tracked human scores more closely than the other automated reviewers’ scores did. The acceptance results show agreement with past decisions, not independent proof of research quality."
+    "target": "sysrev/dgraph/claims/CLM - LLM review agents work with both proprietary and open-weight models",
+    "label": "CLM C-C3 - LLM review agents work with both proprietary and open-weight models.",
+    "prose": "LLM review agents work with both proprietary and open-weight models."
    },
    "V-V1": {
     "type": "CVT",

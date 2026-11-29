@@ -12,11 +12,11 @@ supports_EVD:
   - "[[sysrev/dgraph/evidence/EVD - GAR led GAR and a historical human benchmark in predicting acceptance for 1,000 NeurIPS 2023 research reports, but|EVD E-F5 · The NeurIPS result depended on the metric]]"
   - "[[sysrev/dgraph/evidence/EVD - GAR predicting acceptance for 1,000 ICLR 2022 research reports beat GAR and a historical human benchmark (balanced|EVD E-F6 · Cutoff GAR led on both ICLR metrics]]"
   - "[[sysrev/dgraph/evidence/EVD - GAR predicting acceptance for 1,000 ICLR 2023 research reports beat GAR and a historical human benchmark (balanced|EVD E-F7 · The cutoff raised ICLR acceptance scores]]"
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22515-21bf-778f-aa84-170053176ad8
 draftID: E-F10
-title: "Bespoke GAR predicted acceptance of NeurIPS, ICLR 22 and ICLR 23 reports best with community descriptors, ahead of graph nodes and edges or raw text (fixed-cutoff F1 score: 0.62, 0.67, 0.69 vs. 0.60, 0.63, 0.57 vs. 0.53, 0.59, 0.64)."
+title: "Graph summaries beat both alternative inputs"
 summary: "Graph summaries beat both alternative inputs. On ICLR 2023 acceptance, cutoff GAR scored 0.69 F1 with graph summaries, versus 0.57 with graph nodes and edges and 0.64 with raw text (Table 5, p. 13). Summaries also led both alternatives on acceptance F1 in the other datasets (Table 5, p. 13)."
 source: "[[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a|Bougie and Watanabe 2024]]"
 citekey: bougieGenerativeAdversarialReviews2024a

@@ -25,7 +25,7 @@ title: The Liang et al study used papers already accepted to journals which may 
 
 ## Source
 
-[[sysrev/dgraph/source/@liangCanLargeLanguage2024a]]
+[[source/@liangCanLargeLanguage2024a]]
 
 ### Limitation
 

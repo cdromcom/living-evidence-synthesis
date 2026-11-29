@@ -10,11 +10,11 @@ answers_QUE:
   - "[[sysrev/dgraph/questions/QUE - How well can LLMs identify errors in research reports|QUE Q-Q4 - How well can LLMs identify errors in research reports]]"
 supports_EVD:
   - "[[sysrev/dgraph/evidence/EVD - The model reviewing edited research reports penalized overclaiming most and technical errors least relative to the|EVD E-F13 · Overclaiming drew larger penalties than technical errors]]"
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22516-188a-787e-b39f-6041b007d3cc
 draftID: E-F14
-title: "GPT-4 reviewing one research report flagged a flipped inequality and scored edits below the original (7 vs. 5 for deleting related work, removing citations or changing equations; 4 for removing baseline comparisons; 3 for overclaiming)."
+title: "The model spotted a flipped inequality"
 summary: "The model spotted a flipped inequality. For one report, the model gave the original 7, the version with changed equations 5, and the version with overclaiming 3 (Appendix G, p. unnumbered). The review flagged the reversed inequality in the changed proof."
 source: "[[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]"
 citekey: tyserAIDrivenReviewSystems2024
@@ -84,7 +84,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > [!info] Claims this evidence supports (drafted from the paper; verify before citing)
 
-- [[sysrev/dgraph/claims/CLM - The LLM detected some problems, such as overclaiming, more reliably than failures to follow expected scientific norms|CLM C-C3 - The LLM detected some problems, such as overclaiming, more reliably than failures to follow expected scientific norms.]]
+- [[sysrev/dgraph/claims/CLM - LLM reviewers detect some problems, such as overclaiming, better than others|CLM C-C3 - LLM reviewers detect some problems, such as overclaiming, better than others.]]
 
 ## Answers Question(s)
 

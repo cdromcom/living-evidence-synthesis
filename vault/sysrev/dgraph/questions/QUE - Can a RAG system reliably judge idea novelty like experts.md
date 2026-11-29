@@ -13,7 +13,7 @@ title: "Can an LLM-based RAG system reliably evaluate the novelty of scientific 
 ### Key Papers Asking Question
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@shahidLiteratureGroundedNoveltyAssessment2025]]
+> [[source/@shahidLiteratureGroundedNoveltyAssessment2025]]
 
 ### Snippet: Quote(s) & Screenshots
 

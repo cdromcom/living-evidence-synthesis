@@ -23,7 +23,7 @@ title: SPOT benchmark comprised only 83 manuscripts with 91 errors limiting stat
 
 ## Source
 
-[[sysrev/dgraph/source/@sonWhenAICoScientists2025]]
+[[source/@sonWhenAICoScientists2025]]
 
 ### Limitation
 

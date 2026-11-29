@@ -9,8 +9,8 @@ appliesTo:
   - "[[sysrev/dgraph/evidence/EVD - Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B appraised 112 pediatric surgery systematic reviews with|EVD E-F2 · Models trailed humans on review methods]]"
   - "[[sysrev/dgraph/evidence/EVD - Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B rated 56 randomized trials from PragMeta with PRECIS-2 and|EVD E-F3 · Models struggled most with trial pragmatism]]"
   - "[[sysrev/dgraph/evidence/EVD - Claude 3 Opus led Claude 2, GPT-4, Mixtral-8x22B and GPT 3.5 on PRISMA, AMSTAR and PRECIS-2 across 112 pediatric|EVD E-F4 · Claude led on average, not everywhere]]"
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a224db-5f82-73bc-8d7b-552dfd649d5a
 draftID: V-V1
 title: "Different prompts make it hard to compare the models directly."

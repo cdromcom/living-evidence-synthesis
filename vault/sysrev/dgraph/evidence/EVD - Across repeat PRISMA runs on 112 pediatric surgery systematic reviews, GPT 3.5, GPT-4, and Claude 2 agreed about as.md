@@ -11,11 +11,11 @@ supports_EVD:
   - "[[sysrev/dgraph/evidence/EVD - Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B checked 112 pediatric surgery systematic reviews against|EVD E-F1 · Models trailed humans on reporting checks]]"
   - "[[sysrev/dgraph/evidence/EVD - Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B agreed more with consensus on PRISMA for 112 pediatric|EVD E-F5 · Stricter model agreement improved reporting ratings]]"
   - "[[sysrev/dgraph/evidence/EVD - Claude 2 and human rater 1 checked 112 pediatric surgery systematic reviews against PRISMA, beating the rater alone|EVD E-F8 · Human and model agreement filtered reporting items]]"
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a224db-5f74-7eb2-9192-c466c2aef53e
 draftID: E-F13
-title: "Across repeat PRISMA runs on 112 pediatric surgery systematic reviews, GPT 3.5, GPT-4, and Claude 2 agreed about as well as humans, but Claude 3 Opus and Mixtral-8x22B agreed less (Cohen's kappa: 0.90, 0.80, 0.83, 0.68, 0.46 vs. 0.84)."
+title: "Repeatability varied across models on reporting"
 summary: "Repeatability varied across models on reporting. For PRISMA reporting, repeat-run kappa was 0.90 for GPT-3.5 and 0.46 for Mixtral-8x22B, versus 0.84 between humans (Table 2, p. 5). Claude-2 and GPT-4 were closer to human agreement than Claude-3-Opus was on PRISMA reporting (Section 3.2, p. 8)."
 source: "[[sysrev/dgraph/source/woelfleBenchmarkingHumanAICollaboration2024|Woelfle et al. 2024]]"
 citekey: woelfleBenchmarkingHumanAICollaboration2024

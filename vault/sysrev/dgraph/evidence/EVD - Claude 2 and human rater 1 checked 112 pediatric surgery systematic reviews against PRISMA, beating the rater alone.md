@@ -11,11 +11,11 @@ answers_QUE:
   - "[[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' alignment with reporting guidelines|QUE Q-Q3 - How accurately can LLMs evaluate research reports' alignment with reporting guidelines]]"
   - "[[sysrev/dgraph/questions/QUE - Can pairing a human rater with an LLM make evidence appraisal more efficient than using two human raters|QUE Q-Q8 - Can pairing a human rater with an LLM make evidence appraisal more efficient than using two human raters]]"
 supports_EVD:
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a224db-5f6f-7da9-8a80-410309d5e1ad
 draftID: E-F8
-title: "Claude 2 and human rater 1 checked 112 pediatric surgery systematic reviews against PRISMA, beating the rater alone on items where they agreed (Cohen's kappa: 0.92; accuracy: 96%; deferred to a second rater: 35%)."
+title: "Human and model agreement filtered reporting items"
 summary: "Human and model agreement filtered reporting items. On PRISMA reporting, the first rater with Claude-2 matched consensus on 96% of retained items, versus 89% for the rater overall (Tables 2 and 3, pp. 5 and 7). The Claude-2 pair deferred 35% of PRISMA items, versus 25% with GPT-4, whose retained ratings matched consensus 89% of the time (Table 3, p. 7)."
 source: "[[sysrev/dgraph/source/woelfleBenchmarkingHumanAICollaboration2024|Woelfle et al. 2024]]"
 citekey: woelfleBenchmarkingHumanAICollaboration2024
@@ -115,7 +115,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > [!info] Claims this evidence supports (drafted from the paper; verify before citing)
 
-- [[sysrev/dgraph/claims/CLM - Pairing the first human rater with an LLM may reduce the second rater's workload while keeping accuracy high for PRISMA|CLM C-C4 - Pairing the first human rater with an LLM may reduce the second rater's workload while keeping accuracy high for PRISMA and AMSTAR, but not for PRECIS-2.]]
+- [[sysrev/dgraph/claims/CLM - A human-LLM pair can reduce second-rater workload for reporting appraisal|CLM C-C4a - A human-LLM pair can reduce second-rater workload for reporting appraisal.]]
 
 ## Answers Question(s)
 

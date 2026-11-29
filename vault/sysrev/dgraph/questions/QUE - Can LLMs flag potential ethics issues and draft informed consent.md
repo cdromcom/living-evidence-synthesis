@@ -13,7 +13,7 @@ title: "Can LLMs identify potential ethical issues in clinical research proposal
 ### Key Papers Asking Question
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@sridharanLeveragingArtificialIntelligence2025]]
+> [[source/@sridharanLeveragingArtificialIntelligence2025]]
 
 ### Snippet: Quote(s) & Screenshots
 

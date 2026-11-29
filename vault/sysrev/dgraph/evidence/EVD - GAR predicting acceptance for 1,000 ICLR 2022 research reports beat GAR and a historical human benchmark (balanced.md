@@ -11,11 +11,11 @@ answers_QUE:
   - "[[sysrev/dgraph/questions/QUE - How accurately can LLMs predict whether conferences will accept research reports|QUE Q-Q4 - How accurately can LLMs predict whether conferences will accept research reports]]"
   - "[[sysrev/dgraph/questions/QUE - How consistent is LLM-generated peer-review feedback compared with feedback from human reviewers|QUE Q-Q5 - How consistent is LLM-generated peer-review feedback compared with feedback from human reviewers]]"
 supports_EVD:
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22515-06c1-719c-ad61-1e95973354f6
 draftID: E-F6
-title: "GAR> predicting acceptance for 1,000 ICLR 2022 research reports beat GAR and a historical human benchmark (balanced accuracy: 0.71 vs. 0.68 vs. 0.66; F1 score: 0.67 vs. 0.66 vs. 0.49)."
+title: "Cutoff GAR led on both ICLR metrics"
 summary: "Cutoff GAR led on both ICLR metrics. For ICLR 2022 acceptance, balanced accuracy was 0.71 with the cutoff, 0.68 without it, and 0.66 for the historical human benchmark (Table 3, p. 12). Acceptance F1 was 0.67 with the cutoff, 0.66 without it, and 0.49 for that human benchmark (Table 3, p. 12)."
 source: "[[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a|Bougie and Watanabe 2024]]"
 citekey: bougieGenerativeAdversarialReviews2024a

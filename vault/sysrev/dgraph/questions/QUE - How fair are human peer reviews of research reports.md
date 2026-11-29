@@ -4,8 +4,8 @@ human_reviewed: no
 status: "test, not validated"
 aliases:
   - "QUE - How fair are human peer reviews of research reports?"
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22515-4e5b-76e7-aa30-45829c5aa8f4
 draftID: Q-Q6
 title: "How fair are human peer reviews of research reports?"

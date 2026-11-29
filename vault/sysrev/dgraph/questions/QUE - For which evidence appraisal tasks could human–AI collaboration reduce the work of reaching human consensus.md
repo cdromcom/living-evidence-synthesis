@@ -4,8 +4,8 @@ human_reviewed: no
 status: "test, not validated"
 aliases:
   - "QUE - For which evidence appraisal tasks could human–AI collaboration reduce the work of reaching human consensus?"
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a224db-5f7c-75e9-8ba5-414d2beef661
 draftID: Q-Q2
 title: "For which evidence appraisal tasks could human–AI collaboration reduce the work of reaching human consensus?"
@@ -43,9 +43,13 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > [!info] Claims that answer this question, with the evidence under each claim (drafted from the paper; verify before citing)
 
-- [[sysrev/dgraph/claims/CLM - Pairing the first human rater with an LLM may reduce the second rater's workload while keeping accuracy high for PRISMA|CLM C-C4 - Pairing the first human rater with an LLM may reduce the second rater's workload while keeping accuracy high for PRISMA and AMSTAR, but not for PRECIS-2.]]
+- [[sysrev/dgraph/claims/CLM - A human-LLM pair can reduce second-rater workload for reporting appraisal|CLM C-C4a - A human-LLM pair can reduce second-rater workload for reporting appraisal.]]
     - [[sysrev/dgraph/evidence/EVD - Claude 2 and human rater 1 checked 112 pediatric surgery systematic reviews against PRISMA, beating the rater alone|EVD E-F8 · Human and model agreement filtered reporting items]]
+
+- [[sysrev/dgraph/claims/CLM - A human-LLM pair can reduce second-rater workload for methodological appraisal|CLM C-C4b - A human-LLM pair can reduce second-rater workload for methodological appraisal.]]
     - [[sysrev/dgraph/evidence/EVD - Claude 3 Opus and human rater 1 appraised 112 pediatric surgery systematic reviews with AMSTAR, beating the rater|EVD E-F9 · Two methods pairings illustrate the trade-off]]
+
+- [[sysrev/dgraph/claims/CLM - A human-LLM pair does not reduce workload for trial pragmatism appraisal|CLM C-C4c - A human-LLM pair does not reduce workload for trial pragmatism appraisal.]]
     - [[sysrev/dgraph/evidence/EVD - GPT 3.5 paired with human rater 2 was the only pairing to significantly beat its human rater alone on PRECIS-2|EVD E-F10 · Most trial pragmatism ratings still needed review]]
 
 ## Refuted By

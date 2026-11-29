@@ -9,11 +9,11 @@ evd_tier_reason: "Provides baseline LLM feedback aspect deviations against human
 answers_QUE:
 supports_EVD:
   - "[[sysrev/dgraph/evidence/EVD - GAR reviews mentioned research implications and requests for more datasets more often than human reviews, but missing|EVD E-F15 · GAR discussed novelty less than humans did]]"
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22515-263f-76ce-a566-522294138661
 draftID: E-F16
-title: "OpenReviewer, ReviewerGPT and AI-Review mentioned novelty less than human reviewers in annotated peer reviews, though AI-Review's ablation and soundness results differed in sign between text and plot (novelty log ratios: -0.63, -0.85, -0.79)."
+title: "Other automated reviewers also underplayed novelty"
 summary: "Other automated reviewers also underplayed novelty. Relative to human reviews, novelty log frequency ratios were −0.63 for OpenReviewer, −0.85 for ReviewerGPT, and −0.79 for AI-Review (Section 5.10, p. 16). The prose and plot appear to disagree on AI-Review’s ablation comments (Section 5.10, p. 16; Figure 5, p. 16)."
 source: "[[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a|Bougie and Watanabe 2024]]"
 citekey: bougieGenerativeAdversarialReviews2024a

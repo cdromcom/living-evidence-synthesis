@@ -11,11 +11,11 @@ answers_QUE:
   - "[[sysrev/dgraph/questions/QUE - How well can LLMs review research reports|QUE Q-Q6 - How well can LLMs review research reports]]"
 supports_EVD:
   - "[[sysrev/dgraph/evidence/EVD - GPT-4 matching summary points in reviews of research reports found more overlap between its own reviews and human|EVD E-F15 · The model found more shared points with humans]]"
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22516-1899-789b-9bc0-bac9c61d4316
 draftID: E-F16
-title: "GPT-4 matched review summary points to compare what human reviewer pairs had in common with what human and model reviewer pairs had in common (weighted Jaccard similarity across all overlap-set pairs: mean 0.214, range 0.17-0.26)."
+title: "Review overlap sets had limited similarity"
 summary: "Review overlap sets had limited similarity. Weighted Jaccard similarity, which compares shared points with all points while weighting match strength, averaged 0.214 across pairs of overlap sets (Appendix I, p. unnumbered). These sets came from human-only and human–model comparisons."
 source: "[[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]"
 citekey: tyserAIDrivenReviewSystems2024

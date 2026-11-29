@@ -16,7 +16,7 @@ title: "Facet-based LLM re-ranking is critical for identifying the most relevant
 ### Key Papers Making This Claim
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@shahidLiteratureGroundedNoveltyAssessment2025]]
+> [[source/@shahidLiteratureGroundedNoveltyAssessment2025]]
 
 ### Snippet: Quote(s) & Screenshots
 

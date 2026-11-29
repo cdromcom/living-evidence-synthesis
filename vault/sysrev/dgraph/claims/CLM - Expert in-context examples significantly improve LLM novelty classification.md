@@ -15,7 +15,7 @@ title: "Expert-annotated in-context examples significantly improve LLM novelty c
 ### Key Papers Making This Claim
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@shahidLiteratureGroundedNoveltyAssessment2025]]
+> [[source/@shahidLiteratureGroundedNoveltyAssessment2025]]
 
 ### Snippet: Quote(s) & Screenshots
 

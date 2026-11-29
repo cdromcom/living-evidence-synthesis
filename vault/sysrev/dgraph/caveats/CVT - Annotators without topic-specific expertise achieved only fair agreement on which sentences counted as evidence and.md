@@ -14,8 +14,8 @@ appliesTo:
   - "[[sysrev/dgraph/evidence/EVD - Human raters, the screening benchmark, agreed more on citation context than on evidence or accuracy for 30 biomedical|EVD E-F10 · Annotators agreed more on context than accuracy]]"
   - "[[sysrev/dgraph/evidence/EVD - Human raters, the screening benchmark, found fewer errors than accurate citations among 3063 biomedical citations in|EVD E-F11 · Accurate citations outnumbered errors in the sample]]"
   - "[[sysrev/dgraph/evidence/EVD - Human raters classified major and minor errors across 3063 PubMed Central Open Access biomedical citations (major 92|EVD E-F12 · Ambiguous citation style was the most common error]]"
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22514-b553-7582-90fa-ce81d655056c
 draftID: V-V1
 title: "Annotators without topic-specific expertise achieved only fair agreement on which sentences counted as evidence and whether citations were accurate."

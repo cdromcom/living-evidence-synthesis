@@ -15,7 +15,7 @@ title: "How well do LLM-generated peer reviews overlap with human reviewer feedb
 ### Key Papers Asking Question
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@liangCanLargeLanguage2024a]]
+> [[source/@liangCanLargeLanguage2024a]]
 
 ### Snippet: Quote(s) & Screenshots
 

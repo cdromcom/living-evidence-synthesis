@@ -15,7 +15,7 @@ title: "How effectively can LLMs perform expert-level AI research tasks such as 
 ### Key Papers Asking Question
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@louAAAR10AssessingAIs2025]]
+> [[source/@louAAAR10AssessingAIs2025]]
 
 ### Snippet: Quote(s) & Screenshots
 

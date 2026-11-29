@@ -26,7 +26,7 @@ title: "Claude Opus achieved highest ReviewCritique F1 of 21.99% on AAAR across 
 
 ## Source
 
-[[sysrev/dgraph/source/@louAAAR10AssessingAIs2025]]
+[[source/@louAAAR10AssessingAIs2025]]
 
 ## Description
 
@@ -73,7 +73,7 @@ title: "Claude Opus achieved highest ReviewCritique F1 of 21.99% on AAAR across 
 
 Despite being the best model, Claude Opus F1=21.99% is very low in absolute terms, indicating the task is highly challenging. Recall scores are consistently higher than precision across all models, suggesting LLMs over-predict deficiency.
 
-> [!info] TRIPOD-LLM item 17 (Performance), EVD-specific. For Methods (5a–15) and Results (16a, 16b, 16c, 16d, 18) compliance, see [[sysrev/dgraph/source/@louAAAR10AssessingAIs2025#TRIPOD-LLM reporting]].
+> [!info] TRIPOD-LLM item 17 (Performance), EVD-specific. For Methods (5a–15) and Results (16a, 16b, 16c, 16d, 18) compliance, see [[source/@louAAAR10AssessingAIs2025#TRIPOD-LLM reporting]].
 
 | Model × prompt strategy | Precision / Recall / F1 (%) |
 | --- | --- |

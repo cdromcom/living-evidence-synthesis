@@ -11,11 +11,11 @@ supports_EVD:
   - "[[sysrev/dgraph/evidence/EVD - Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B appraised 112 pediatric surgery systematic reviews with|EVD E-F2 · Models trailed humans on review methods]]"
   - "[[sysrev/dgraph/evidence/EVD - Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B agreed more with consensus on AMSTAR for 112 pediatric|EVD E-F6 · Stricter agreement sent most methods items back]]"
   - "[[sysrev/dgraph/evidence/EVD - Claude 3 Opus and human rater 1 appraised 112 pediatric surgery systematic reviews with AMSTAR, beating the rater|EVD E-F9 · Two methods pairings illustrate the trade-off]]"
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a224db-5f75-7b73-b607-1cbc3092fb1d
 draftID: E-F14
-title: "On repeat AMSTAR runs for 112 pediatric surgery reviews, Claude 2 agreed more than humans, GPT-4 and GPT 3.5 about as much, and Claude 3 Opus and Mixtral-8x22B less (Cohen's kappa: 0.91, 0.79, 0.79, 0.68, 0.44 vs. 0.77)."
+title: "Claude repeated methods ratings most consistently"
 summary: "Claude repeated methods ratings most consistently. For AMSTAR methods, repeat-run kappa was 0.91 for Claude-2 and 0.44 for Mixtral-8x22B, versus 0.77 between humans (Table 2, p. 5). GPT-4 and GPT-3.5 were closer to human agreement than Claude-3-Opus was on AMSTAR methods (Section 3.2, p. 8)."
 source: "[[sysrev/dgraph/source/woelfleBenchmarkingHumanAICollaboration2024|Woelfle et al. 2024]]"
 citekey: woelfleBenchmarkingHumanAICollaboration2024

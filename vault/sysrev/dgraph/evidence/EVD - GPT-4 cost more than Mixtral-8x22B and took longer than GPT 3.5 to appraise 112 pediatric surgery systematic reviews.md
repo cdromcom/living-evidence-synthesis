@@ -17,11 +17,11 @@ supports_EVD:
   - "[[sysrev/dgraph/evidence/EVD - Claude 2 and human rater 1 checked 112 pediatric surgery systematic reviews against PRISMA, beating the rater alone|EVD E-F8 · Human and model agreement filtered reporting items]]"
   - "[[sysrev/dgraph/evidence/EVD - Claude 3 Opus and human rater 1 appraised 112 pediatric surgery systematic reviews with AMSTAR, beating the rater|EVD E-F9 · Two methods pairings illustrate the trade-off]]"
   - "[[sysrev/dgraph/evidence/EVD - GPT 3.5 paired with human rater 2 was the only pairing to significantly beat its human rater alone on PRECIS-2|EVD E-F10 · Most trial pragmatism ratings still needed review]]"
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a224db-5f76-79d5-9aa7-8ddfe857e9fb
 draftID: E-F16
-title: "GPT-4 cost more than Mixtral-8x22B and took longer than GPT 3.5 to appraise 112 pediatric surgery systematic reviews and 56 PragMeta trials (median API cost: $1.15 vs. $0.012 per report; response time: 2 minutes vs. about 10 seconds)."
+title: "Model costs and response times differed"
 summary: "Model costs and response times differed. Median API cost per report was $1.15 for GPT-4 versus $0.012 for Mixtral-8x22B (Table 1, p. 3). GPT-4 took about 2 minutes per report, versus about 10 seconds for GPT-3.5 (Table 1, p. 3)."
 source: "[[sysrev/dgraph/source/woelfleBenchmarkingHumanAICollaboration2024|Woelfle et al. 2024]]"
 citekey: woelfleBenchmarkingHumanAICollaboration2024

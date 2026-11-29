@@ -9,11 +9,11 @@ evd_tier_reason: "Evaluates whether augmenting GPT-4 with all venue documents mi
 answers_QUE:
   - "[[sysrev/dgraph/questions/QUE - How closely do LLM review scores match human review scores|QUE Q-Q5 - How closely do LLM review scores match human review scores]]"
 supports_EVD:
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22515-ca77-76c0-9c6b-2f5d280d8150
 draftID: E-F7
-title: "GPT-4 reviewing conference research reports with all venue documents gave slightly lower recommendations but higher confidence scores than humans (mean recommendation: 5.58 vs. 5.92; confidence: 3.85 vs. 3.67)."
+title: "Model recommendations were lower, but confidence higher"
 summary: "Model recommendations were lower, but confidence higher. With all venue documents, the model's mean recommendation was 5.58 versus 5.92 for humans (Figure 31, p. unnumbered). Its mean confidence was 3.85 versus 3.67 for humans (Figure 31, p. unnumbered)."
 source: "[[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]"
 citekey: tyserAIDrivenReviewSystems2024

@@ -26,7 +26,7 @@ title: "Idea Novelty Checker achieved accuracy 0.81 F1 0.79 Cohen kappa 0.59 out
 
 ## Source
 
-[[sysrev/dgraph/source/@shahidLiteratureGroundedNoveltyAssessment2025]]
+[[source/@shahidLiteratureGroundedNoveltyAssessment2025]]
 
 ## Description
 

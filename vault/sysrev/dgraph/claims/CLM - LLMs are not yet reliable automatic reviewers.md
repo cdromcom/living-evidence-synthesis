@@ -17,9 +17,9 @@ title: "Current LLMs are not yet qualified as reliable automatic reviewers for s
 ### Key Papers Making This Claim
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@zhouLLMReliableReviewer2024]]
+> [[source/@zhouLLMReliableReviewer2024]]
 >
-> [[sysrev/dgraph/source/@louAAAR10AssessingAIs2025]]
+> [[source/@louAAAR10AssessingAIs2025]]
 
 ### Snippet: Quote(s) & Screenshots
 

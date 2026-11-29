@@ -22,7 +22,7 @@ title: ChatGPT evaluation was restricted to abstracts only due to token length c
 
 ## Source
 
-[[sysrev/dgraph/source/@robertsComparativeStudyChatGPT2023]]
+[[source/@robertsComparativeStudyChatGPT2023]]
 
 ### Limitation
 

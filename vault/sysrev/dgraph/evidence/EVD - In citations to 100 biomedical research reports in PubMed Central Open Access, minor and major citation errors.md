@@ -8,11 +8,11 @@ evd_tier: tertiary
 evd_tier_reason: "Corpus-level statistical comparison of minor versus major citation error frequencies per paper."
 answers_QUE:
 supports_EVD:
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22514-af31-7933-ad42-8ed2cf701933
 draftID: E-F14
-title: "In citations to 100 biomedical research reports in PubMed Central Open Access, minor and major citation errors differed significantly in frequency per report (Student's t-test, p = 0.0085)."
+title: "Minor errors were more frequent than major errors"
 summary: "Minor errors were more frequent than major errors. (tertiary). Minor errors accounted for 21.16% of citations, versus 18.02% for major errors (Table 1, p. 5). The difference in frequency per reference article was statistically significant by Student’s t-test, with p = 0.0085 (Section 3.1, p. 5)."
 source: "[[sysrev/dgraph/source/sarolAssessingCitationIntegrity2024|Sarol et al. 2024]]"
 citekey: sarolAssessingCitationIntegrity2024

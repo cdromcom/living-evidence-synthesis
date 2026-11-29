@@ -15,11 +15,11 @@ supports_EVD:
   - "[[sysrev/dgraph/evidence/EVD - MultiVerS checked biomedical citations against human labels with top 5, top 10 or top 20 plus training annotations|EVD E-F5 · Other evidence setups did not improve MultiVerS]]"
   - "[[sysrev/dgraph/evidence/EVD - GPT-4 used 4-shot prompting to check biomedical citations from a corpus of 3063 with 5 retrieved sentences, scoring|EVD E-F6 · GPT-4 scored higher overall but missed errors]]"
   - "[[sysrev/dgraph/evidence/EVD - GPT-3.5-turbo-0613 used 4-shot prompting to check biomedical citations from a corpus of 3063 and did not differ|EVD E-F7 · The smaller prompted model rarely detected errors]]"
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22514-acfa-7d8e-aa90-cdf36db2231f
 draftID: E-F10
-title: "Human raters, the screening benchmark, agreed more on citation context than on evidence or accuracy for 30 biomedical research reports (Cohen's kappa: context 0.96; evidence 0.20 to 0.37; accuracy 0.18 to 0.31 from phase one to two)."
+title: "Annotators agreed more on context than accuracy"
 summary: "Annotators agreed more on context than accuracy. (secondary). For citation context, average pairwise Cohen’s kappa, which measures agreement beyond chance, was 0.96 across the first two phases (Section 3.2, p. 5). From phase one to phase two, kappa rose from 0.20 to 0.37 for evidence selection and from 0.18 to 0.31 for accuracy labels (Section 3.2, p. 5)."
 source: "[[sysrev/dgraph/source/sarolAssessingCitationIntegrity2024|Sarol et al. 2024]]"
 citekey: sarolAssessingCitationIntegrity2024

@@ -21,7 +21,7 @@ title: The LimitGen-Syn perturbation approach introduced artificial limitations 
 
 ## Source
 
-[[sysrev/dgraph/source/@xuCanLLMsIdentify2025]]
+[[source/@xuCanLLMsIdentify2025]]
 
 ### Limitation
 

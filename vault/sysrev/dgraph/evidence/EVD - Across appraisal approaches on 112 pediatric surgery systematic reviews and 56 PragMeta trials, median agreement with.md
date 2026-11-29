@@ -17,11 +17,11 @@ supports_EVD:
   - "[[sysrev/dgraph/evidence/EVD - Claude 2 and human rater 1 checked 112 pediatric surgery systematic reviews against PRISMA, beating the rater alone|EVD E-F8 · Human and model agreement filtered reporting items]]"
   - "[[sysrev/dgraph/evidence/EVD - Claude 3 Opus and human rater 1 appraised 112 pediatric surgery systematic reviews with AMSTAR, beating the rater|EVD E-F9 · Two methods pairings illustrate the trade-off]]"
   - "[[sysrev/dgraph/evidence/EVD - GPT 3.5 paired with human rater 2 was the only pairing to significantly beat its human rater alone on PRECIS-2|EVD E-F10 · Most trial pragmatism ratings still needed review]]"
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a224db-5f7a-7193-a6fb-a7c77ea0d062
 draftID: E-F19
-title: "Across appraisal approaches on 112 pediatric surgery systematic reviews and 56 PragMeta trials, median agreement with human consensus and the share of judgments deferred, calculated by report or item, were similar to pooled results."
+title: "Results looked similar by report or item"
 summary: "Results looked similar by report or item. Median agreement with consensus by report or item was similar to pooled agreement. The same held for the share of ratings deferred."
 source: "[[sysrev/dgraph/source/woelfleBenchmarkingHumanAICollaboration2024|Woelfle et al. 2024]]"
 citekey: woelfleBenchmarkingHumanAICollaboration2024

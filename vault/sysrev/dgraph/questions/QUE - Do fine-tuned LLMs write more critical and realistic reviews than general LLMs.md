@@ -15,7 +15,7 @@ title: "Do specialized fine-tuned LLMs generate more critical and realistic peer
 ### Key Papers Asking Question
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@idahlOpenReviewerSpecializedLarge2025]]
+> [[source/@idahlOpenReviewerSpecializedLarge2025]]
 
 ### Snippet: Quote(s) & Screenshots
 

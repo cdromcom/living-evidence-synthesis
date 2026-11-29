@@ -24,7 +24,7 @@ title: The Zhou RR-MCQ dataset was constructed from only 14 ICLR papers limiting
 do
 ## Source
 
-[[sysrev/dgraph/source/@zhouLLMReliableReviewer2024]]
+[[source/@zhouLLMReliableReviewer2024]]
 
 ### Limitation
 

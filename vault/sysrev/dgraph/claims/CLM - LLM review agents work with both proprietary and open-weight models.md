@@ -4,13 +4,13 @@ human_reviewed: no
 status: "test, not validated"
 TruthValue: 0.5
 aliases:
-  - "CLM - LLM-generated reviews can approach human review quality, with GPT-4o leading the tested models and sometimes scoring above human experts."
-created: 2026-11-28
-updated: 2026-11-28
-nodeID: 01a22515-52d9-7c93-9898-9cf63ba36250
-draftID: C-C2
-title: "LLM-generated reviews can approach human review quality, with GPT-4o leading the tested models and sometimes scoring above human experts."
-summary: "GAR ranked just above human reviews in the human preference test, and the strongest tested backend led on acceptance prediction. Neither result establishes that GAR reviews are generally better than expert reviews."
+  - "CLM - LLM review agents work with both proprietary and open-weight models."
+created: 2026-11-29
+updated: 2026-11-29
+nodeID: 01a22608-ec1a-7dbc-9ce4-88a2a9e6a2dc
+draftID: C-C3
+title: "LLM review agents work with both proprietary and open-weight models."
+summary: "LLM review agents work with both proprietary and open-weight models."
 source: "[[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a|Bougie and Watanabe 2024]]"
 citekey: bougieGenerativeAdversarialReviews2024a
 run_id: 2026-11-27_batch02
@@ -18,10 +18,9 @@ tags:
   - "dg/clm"
   - "paper/bougieGenerativeAdversarialReviews2024a"
 page: "18"
-check_detail_check: "pass (supported; by another model)"
-check_writing_rules: "pass"
-check_review_status: "pass"
-drafted_by: "sol"
+check_writing_rules: "flagged"
+check_review_status: "rewritten, approved by JP"
+drafted_by: "sol (rewritten by Claude Sonnet 5.5 at JP's request)"
 checked_by: "scripts and decision models only; no human has read this page"
 ---
 
@@ -35,40 +34,31 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > [!info] Quotes
 >
-> "We developed an automated paper review framework, which demonstrates that LLMs, while still evolving, can provide review quality close to human standards. GPT-4o consistently produced the best results, occasionally reaching scores above human experts." (Bougie and Watanabe, 2024, p. 18, Discussion)
+> "Our approach, therefore, remains model-agnostic, balancing the high performance of closed models like GPT-4o with the flexibility, lower cost, and transparency of open models such as Llama-3." (Bougie and Watanabe, 2024, p. 18, Discussion)
 
 > [!grounding]- Grounding screenshot: quote, p. 18
 > **Caption:** The quote from Bougie and Watanabe, 2024, p. 18, Discussion, highlighted on the page.
 >
-> ![[bougieGenerativeAdversarialReviews2024a-clm-C-C2-quote.png]]
+> ![[bougieGenerativeAdversarialReviews2024a-clm-C-C3-quote.png]]
 
 ### Supporting Evidence
 
 > [!info] EVDs from the cited paper (drafted from the paper; verify before citing)
 
-- [[sysrev/dgraph/evidence/EVD - GAR reviewing 200 OpenReview research reports ranked first ahead of human reviewers and four AI systems in pairwise|EVD E-F1 · The model judge ranked GAR first]]
-- [[sysrev/dgraph/evidence/EVD - GAR reviewing 200 OpenReview research reports ranked just ahead of human reviewers and above four AI systems in|EVD E-F3 · Human judges gave GAR a narrow lead]]
-- [[sysrev/dgraph/evidence/EVD - GAR used a score threshold of 6 to predict acceptance for 1,000 research reports per NeurIPS and ICLR dataset|EVD E-F4 · A fixed cutoff improved acceptance prediction]]
 - [[sysrev/dgraph/evidence/EVD - GPT-4o rated its own GAR reviews of NeurIPS and ICLR research reports as more human-like than GPT-4o-mini's or any|EVD E-F17 · The judge favored its own model family]]
 - [[sysrev/dgraph/evidence/EVD - GPT-4o led all tested GAR models in predicting acceptance at NeurIPS and ICLR, but a fixed cutoff lowered its scores|EVD E-F18 · The cutoff hurt the strongest backend]]
+- [[sysrev/dgraph/evidence/EVD - Llama-3.1 running GAR through Ollama on an NVIDIA A100 40 GB GPU took about 20 minutes per run, with no runtime|EVD E-F19 · Only one backend had reported timing]]
 
 ### Answers Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How well can LLMs review research reports|QUE Q-Q1 - How well can LLMs review research reports]]
-- [[sysrev/dgraph/questions/QUE - How do LLM-generated peer reviews compare to human-generated peer reviews in quality|QUE Q-Q3 - How do LLM-generated peer reviews compare to human-generated peer reviews in quality]]
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs predict whether conferences will accept research reports|QUE Q-Q4 - How accurately can LLMs predict whether conferences will accept research reports]]
-- [[sysrev/dgraph/questions/QUE - How consistent is LLM-generated peer-review feedback compared with feedback from human reviewers|QUE Q-Q5 - How consistent is LLM-generated peer-review feedback compared with feedback from human reviewers]]
 
 ### Caveats
 
 > [!info] Caveats that apply to the evidence under this claim
 
-- [[sysrev/dgraph/caveats/CVT - GAR struggles to recognize groundbreaking ideas because its novelty module evaluates individual papers rather than the|CVT V-V1 - GAR struggles to recognize groundbreaking ideas because its novelty module evaluates individual papers rather than the wider research field.]]
-- [[sysrev/dgraph/caveats/CVT - Training-data bias can skew GAR evaluations against some research fields or authors|CVT V-V2 - Training-data bias can skew GAR evaluations against some research fields or authors.]]
 - [[sysrev/dgraph/caveats/CVT - The LLMs may have seen the benchmark papers during training, which could skew their evaluations|CVT V-V3 - The LLMs may have seen the benchmark papers during training, which could skew their evaluations.]]
-- [[sysrev/dgraph/caveats/CVT - GAR starts with a limited set of papers in memory, which may restrict the range and depth of references its reviewers|CVT V-V4 - GAR starts with a limited set of papers in memory, which may restrict the range and depth of references its reviewers can draw on.]]
-- [[sysrev/dgraph/caveats/CVT - Historical human reviews can be superficial because reviewing is time-intensive and usually unpaid, limiting what GAR|CVT V-V5 - Historical human reviews can be superficial because reviewing is time-intensive and usually unpaid, limiting what GAR can learn from them.]]
-- [[sysrev/dgraph/caveats/CVT - LLM-generated reviews can supplement human feedback but still need human oversight and should not replace reviewers|CVT V-V6 - LLM-generated reviews can supplement human feedback but still need human oversight and should not replace reviewers.]]
 - [[sysrev/dgraph/caveats/CVT - The tested open-weight models produced slightly lower-quality reviews than proprietary models such as GPT-4o|CVT V-V7 - The tested open-weight models produced slightly lower-quality reviews than proprietary models such as GPT-4o.]]
 
 

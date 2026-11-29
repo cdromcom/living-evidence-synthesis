@@ -9,8 +9,8 @@ appliesTo:
   - "[[sysrev/dgraph/evidence/EVD - GAR reviewing 200 OpenReview research reports ranked just ahead of human reviewers and above four AI systems in|EVD E-F3 · Human judges gave GAR a narrow lead]]"
   - "[[sysrev/dgraph/evidence/EVD - Bespoke GAR predicted ICLR acceptance better with neural network personas than with historical or random ones under a|EVD E-F8 · Learned personas usually beat random selection]]"
   - "[[sysrev/dgraph/evidence/EVD - GAR predicting acceptance for NeurIPS and ICLR research reports got higher balanced accuracy with expert than with|EVD E-F12 · Expert personas improved balanced accuracy, not every metric]]"
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22515-723a-78b8-a3ce-f8abfaec78ea
 draftID: V-V5
 title: "Historical human reviews can be superficial because reviewing is time-intensive and usually unpaid, limiting what GAR can learn from them."

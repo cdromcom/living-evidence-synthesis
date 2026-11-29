@@ -10,11 +10,11 @@ answers_QUE:
   - "[[sysrev/dgraph/questions/QUE - How does reviewer expertise affect the quality of LLM-generated peer reviews|QUE Q-Q2 - How does reviewer expertise affect the quality of LLM-generated peer reviews]]"
   - "[[sysrev/dgraph/questions/QUE - How fair are human peer reviews of research reports|QUE Q-Q6 - How fair are human peer reviews of research reports]]"
 supports_EVD:
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22515-0b45-7de2-8f4d-1a1b828e51af
 draftID: E-F12
-title: "GAR predicting acceptance for NeurIPS and ICLR research reports got higher balanced accuracy with expert than with other fixed personas, but experts trailed intermediate personas with the threshold on ICLR 22 (F1 score: 0.63 vs. 0.64)."
+title: "Expert personas improved balanced accuracy, not every metric"
 summary: "Expert personas improved balanced accuracy, not every metric. Expert personas beat novice and intermediate personas on balanced accuracy for acceptance prediction across datasets (Table 6, p. 14). With the cutoff, expert acceptance F1 on ICLR 2022 was 0.63 versus 0.64 for intermediate personas (Table 6, p. 14). The authors describe expert feedback as more detailed than novice feedback, but do not ..."
 source: "[[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a|Bougie and Watanabe 2024]]"
 citekey: bougieGenerativeAdversarialReviews2024a

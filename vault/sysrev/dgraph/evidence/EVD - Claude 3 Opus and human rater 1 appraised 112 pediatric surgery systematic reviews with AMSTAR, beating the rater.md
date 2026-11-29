@@ -11,11 +11,11 @@ answers_QUE:
   - "[[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q4 - How accurately can LLMs evaluate research reports' methodological rigor]]"
   - "[[sysrev/dgraph/questions/QUE - Can pairing a human rater with an LLM make evidence appraisal more efficient than using two human raters|QUE Q-Q8 - Can pairing a human rater with an LLM make evidence appraisal more efficient than using two human raters]]"
 supports_EVD:
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a224db-5f70-7ce0-97a5-5a6a411505a6
 draftID: E-F9
-title: "Claude 3 Opus and human rater 1 appraised 112 pediatric surgery systematic reviews with AMSTAR, beating the rater alone on items where they agreed (Cohen's kappa: 0.92; accuracy: 95%; deferred to a second rater: 30%)."
+title: "Two methods pairings illustrate the trade-off"
 summary: "Two methods pairings illustrate the trade-off. With the first rater, Claude-3-Opus matched AMSTAR methods consensus on 95% of retained ratings and GPT-3.5 on 96% (Table 3, p. 7). Claude-3-Opus deferred 30% of AMSTAR items, compared with 52% for GPT-3.5 (Table 3, p. 7). The results prose gives 95% as the upper figure for retained AMSTAR agreement (Section 3.1.4, p. 8)."
 source: "[[sysrev/dgraph/source/woelfleBenchmarkingHumanAICollaboration2024|Woelfle et al. 2024]]"
 citekey: woelfleBenchmarkingHumanAICollaboration2024
@@ -109,7 +109,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > [!info] Claims this evidence supports (drafted from the paper; verify before citing)
 
-- [[sysrev/dgraph/claims/CLM - Pairing the first human rater with an LLM may reduce the second rater's workload while keeping accuracy high for PRISMA|CLM C-C4 - Pairing the first human rater with an LLM may reduce the second rater's workload while keeping accuracy high for PRISMA and AMSTAR, but not for PRECIS-2.]]
+- [[sysrev/dgraph/claims/CLM - A human-LLM pair can reduce second-rater workload for methodological appraisal|CLM C-C4b - A human-LLM pair can reduce second-rater workload for methodological appraisal.]]
 
 ## Answers Question(s)
 

@@ -15,7 +15,7 @@ title: "Proprietary reasoning models substantially outperform open-source models
 ### Key Papers Making This Claim
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@sonWhenAICoScientists2025]]
+> [[source/@sonWhenAICoScientists2025]]
 
 ### Snippet: Quote(s) & Screenshots
 

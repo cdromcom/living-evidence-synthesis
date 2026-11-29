@@ -15,7 +15,7 @@ title: "Is LLM a reliable reviewer for automatic paper reviewing tasks?"
 ### Key Papers Asking Question
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@zhouLLMReliableReviewer2024]]
+> [[source/@zhouLLMReliableReviewer2024]]
 
 ### Snippet: Quote(s) & Screenshots
 

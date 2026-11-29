@@ -23,7 +23,7 @@ title: Training data cutoff differences across LLM versions confounded performan
 
 ## Source
 
-[[sysrev/dgraph/source/@akyonEvaluatingCapabilitiesGenerative2024]]
+[[source/@akyonEvaluatingCapabilitiesGenerative2024]]
 
 ### Limitation
 

@@ -18,9 +18,9 @@ title: "AI tools can augment IRB decision-making and improve review efficiency b
 ### Key Papers Making This Claim
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@sridharanAssessingDecisionMakingCapabilities2024]]
+> [[source/@sridharanAssessingDecisionMakingCapabilities2024]]
 >
-> [[sysrev/dgraph/source/@sridharanLeveragingArtificialIntelligence2025]]
+> [[source/@sridharanLeveragingArtificialIntelligence2025]]
 
 ### Snippet: Quote(s) & Screenshots
 

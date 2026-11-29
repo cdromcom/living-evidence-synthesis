@@ -17,7 +17,7 @@ title: "Targeted question prompting elicits substantially better LLM performance
 ### Key Papers Making This Claim
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@liuReviewerGPTExploratoryStudy2023]]
+> [[source/@liuReviewerGPTExploratoryStudy2023]]
 
 ### Snippet: Quote(s) & Screenshots
 

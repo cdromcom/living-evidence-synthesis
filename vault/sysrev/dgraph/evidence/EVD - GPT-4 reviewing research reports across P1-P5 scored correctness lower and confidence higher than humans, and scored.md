@@ -10,11 +10,11 @@ answers_QUE:
   - "[[sysrev/dgraph/questions/QUE - How closely do LLM review scores match human review scores|QUE Q-Q5 - How closely do LLM review scores match human review scores]]"
 supports_EVD:
   - "[[sysrev/dgraph/evidence/EVD - GPT-4 reviewing conference research reports scored them above humans with the first prompts, below humans after|EVD E-F5 · Venue documents moved scores toward human ratings]]"
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22516-0fdd-76ba-a545-b670b6a8fda7
 draftID: E-F6
-title: "GPT-4 reviewing research reports across P1-P5 scored correctness lower and confidence higher than humans, and scored both novelty measures higher except at P4 (correctness: 2.74-3.07 vs. 3.18; confidence: 3.80-3.86 vs. 3.67)."
+title: "Prompt changes did not remove higher model confidence"
 summary: "Prompt changes did not remove higher model confidence. Across the venue prompts, the model rated its confidence higher and report correctness lower than human reviewers did."
 source: "[[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]"
 citekey: tyserAIDrivenReviewSystems2024

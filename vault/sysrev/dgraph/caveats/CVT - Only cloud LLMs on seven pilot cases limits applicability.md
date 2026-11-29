@@ -23,7 +23,7 @@ title: LLM evaluation used only cloud-based models on pilot sample of seven case
 
 ## Source
 
-[[sysrev/dgraph/source/@sridharanLeveragingArtificialIntelligence2025]]
+[[source/@sridharanLeveragingArtificialIntelligence2025]]
 
 ### Limitation
 

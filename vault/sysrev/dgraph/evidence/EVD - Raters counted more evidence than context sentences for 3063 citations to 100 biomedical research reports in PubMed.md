@@ -8,11 +8,11 @@ evd_tier: tertiary
 evd_tier_reason: "Descriptive statistics of the constructed citation integrity corpus."
 answers_QUE:
 supports_EVD:
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22514-af1e-719f-91ad-23b73dd88b03
 draftID: E-F13
-title: "Raters counted more evidence than context sentences for 3063 citations to 100 biomedical research reports in PubMed Central Open Access (3791 vs. 3420; 1.24 vs. 1.12 per citation; medians per report: 27 citations and 22 citing reports)."
+title: "Annotators marked more evidence than context sentences"
 summary: "Annotators marked more evidence than context sentences. (tertiary). Across 3,063 citations, annotators marked 3,791 evidence sentences versus 3,420 context sentences (Section 3.1, p. 5). The median reference article had 27 citation instances and 22 citing articles (Section 3.1, p. 5)."
 source: "[[sysrev/dgraph/source/sarolAssessingCitationIntegrity2024|Sarol et al. 2024]]"
 citekey: sarolAssessingCitationIntegrity2024

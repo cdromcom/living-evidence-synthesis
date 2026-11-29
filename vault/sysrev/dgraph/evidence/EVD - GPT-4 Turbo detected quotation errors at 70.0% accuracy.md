@@ -24,7 +24,7 @@ title: "GPT-4 Turbo achieved 70.0% overall accuracy on quotation error detection
 
 ## Source
 
-[[sysrev/dgraph/source/@zhangDetectingReferenceErrors2024]]
+[[source/@zhangDetectingReferenceErrors2024]]
 
 ## Description
 
@@ -76,7 +76,7 @@ title: "GPT-4 Turbo achieved 70.0% overall accuracy on quotation error detection
 
 - PDF check 2026-11-24: every number and quote on this page was checked against the vault PDF (arXiv:2411.06101v1, 9 Nov 2024; rendered Table 3 on PDF p. 4); no number changed. This preprint prints no page numbers, so citations now read "PDF p. N". A published version exists (AMIA Annu Symp Proc 2024:1549-1556, published 22 May 2025; PMC12919499). Its Table 3 values are the same as this page's table (checked in the PMC web text), but its PDF could not be downloaded automatically, so quotes, page numbers and screenshots have not been moved to it (listed for JP).
 
-> [!info] TRIPOD-LLM item 17 (Performance), EVD-specific. For Methods (5a–15) and Results (16a, 16b, 16c, 16d, 18) compliance, see [[sysrev/dgraph/source/@zhangDetectingReferenceErrors2024#TRIPOD-LLM reporting]].
+> [!info] TRIPOD-LLM item 17 (Performance), EVD-specific. For Methods (5a–15) and Results (16a, 16b, 16c, 16d, 18) compliance, see [[source/@zhangDetectingReferenceErrors2024#TRIPOD-LLM reporting]].
 
 | Setting | Unsubstantiated acc. | Partially acc. | Fully acc. | Overall acc. |
 | --- | --- | --- | --- | --- |

@@ -11,11 +11,11 @@ answers_QUE:
   - "[[sysrev/dgraph/questions/QUE - How closely do LLMs agree with human evaluators when ranking peer reviews|QUE Q-Q2 - How closely do LLMs agree with human evaluators when ranking peer reviews]]"
   - "[[sysrev/dgraph/questions/QUE - How well can LLMs review research reports|QUE Q-Q6 - How well can LLMs review research reports]]"
 supports_EVD:
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22515-e48c-7bdf-9288-54b95a54cc46
 draftID: E-F11
-title: "GPT-4 reviews of a random 5% of conference research reports scored higher than human reviews for paper-specific content with experts but lower with GPT-4 (means on a 0-5 scale: 4.68 vs. 4.53 from experts; 4.95 vs. 4.97 from GPT-4)."
+title: "Judges differed on which reviews were more specific"
 summary: "Judges differed on which reviews were more specific. Experts rated model reviews 4.68 and human reviews 4.53 for report-specific content (Table 5, p. unnumbered). The model judge rated model reviews 4.95 and human reviews 4.97 on the same task (Table 5, p. unnumbered)."
 source: "[[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]"
 citekey: tyserAIDrivenReviewSystems2024
@@ -95,7 +95,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > [!info] Claims this evidence supports (drafted from the paper; verify before citing)
 
-- [[sysrev/dgraph/claims/CLM - LLM-generated reviews aligned well with human reviews in both blind human evaluations and automated GPT-4 comparisons|CLM C-C1 - LLM-generated reviews aligned well with human reviews in both blind human evaluations and automated GPT-4 comparisons.]]
+- [[sysrev/dgraph/claims/CLM - LLM reviews align well with human reviews in automated LLM comparison|CLM C-C1b - LLM reviews align well with human reviews in automated LLM comparison.]]
 
 ## Answers Question(s)
 

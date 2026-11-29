@@ -9,11 +9,11 @@ evd_tier_reason: "Directly evaluates how augmenting GPT-4 with venue-specific re
 answers_QUE:
   - "[[sysrev/dgraph/questions/QUE - How closely do LLM review scores match human review scores|QUE Q-Q5 - How closely do LLM review scores match human review scores]]"
 supports_EVD:
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22515-c1c8-7468-a950-21d21a6f3029
 draftID: E-F5
-title: "GPT-4 reviewing conference research reports scored them above humans with the first prompts, below humans after adding area chair guidelines, and closest with prior conference statistics (means: 7.21, 7.58, 7.62, 4.61, and 5.56 vs. 5.88)."
+title: "Venue documents moved scores toward human ratings"
 summary: "Venue documents moved scores toward human ratings. The paper and review form yielded a model mean recommendation of 7.21, compared with 5.88 for humans (Figure 14, p. unnumbered). Adding area chair guidelines lowered the model mean to 4.61, and adding prior conference statistics brought it to 5.56 (Figure 14, p. unnumbered)."
 source: "[[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]"
 citekey: tyserAIDrivenReviewSystems2024

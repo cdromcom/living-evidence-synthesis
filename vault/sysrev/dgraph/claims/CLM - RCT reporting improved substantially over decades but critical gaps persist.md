@@ -16,7 +16,7 @@ title: "RCT reporting quality has improved substantially over decades but critic
 ### Key Papers Making This Claim
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@srinivasanEvaluatingReportingQuality2025a]]
+> [[source/@srinivasanEvaluatingReportingQuality2025a]]
 
 ### Snippet: Quote(s) & Screenshots
 

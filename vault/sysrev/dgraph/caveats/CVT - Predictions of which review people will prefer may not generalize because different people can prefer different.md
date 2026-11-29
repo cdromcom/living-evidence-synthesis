@@ -9,8 +9,8 @@ appliesTo:
   - "[[sysrev/dgraph/evidence/EVD - GPT-4 Turbo reviews ranked first overall but lost to human reviews when experts compared the two head-to-head (win|EVD E-F2 · Experts preferred human reviews head-to-head]]"
   - "[[sysrev/dgraph/evidence/EVD - GPT-4 Turbo judging reviews of 150 OpenReview research reports ranked itself above humans, Claude 3 Opus, Gemini Pro|EVD E-F3 · The model judge matched the top ranks]]"
   - "[[sysrev/dgraph/evidence/EVD - GPT-4 Turbo judging reviews of 150 OpenReview research reports preferred human reviews to its own, but preferred its|EVD E-F4 · The model judge also preferred human reviews head-to-head]]"
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22516-67af-76be-9c25-70359be87133
 draftID: V-V2
 title: "Predictions of which review people will prefer may not generalize because different people can prefer different reviews."

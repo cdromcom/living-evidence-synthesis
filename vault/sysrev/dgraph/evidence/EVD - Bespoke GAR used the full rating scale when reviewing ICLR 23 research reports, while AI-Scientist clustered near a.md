@@ -9,11 +9,11 @@ evd_tier_reason: "Characterizes score distribution calibration of GAR versus LLM
 answers_QUE:
 supports_EVD:
   - "[[sysrev/dgraph/evidence/EVD - GAR predicting acceptance for 1,000 ICLR 2023 research reports beat GAR and a historical human benchmark (balanced|EVD E-F7 · The cutoff raised ICLR acceptance scores]]"
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22515-21ce-7437-bcc1-46424695ca95
 draftID: E-F11
-title: "Bespoke GAR used the full rating scale when reviewing ICLR 23 research reports, while AI-Scientist clustered near a low score and ReviewerGPT and OpenReviewer skewed higher (GAR: 1-10; AI-Scientist: around 4)."
+title: "GAR used more of the rating scale"
 summary: "GAR used more of the rating scale. GAR’s ICLR review scores spanned 1 to 10, while AI-Scientist scores clustered around 4 (Figure 3, p. 13; Section 5.6, p. 14). ReviewerGPT and OpenReviewer skewed toward higher scores than GAR (Figure 3, p. 13)."
 source: "[[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a|Bougie and Watanabe 2024]]"
 citekey: bougieGenerativeAdversarialReviews2024a

@@ -25,7 +25,7 @@ title: The AAAR data leakage problem from LLM training corpus was not resolved
 
 ## Source
 
-[[sysrev/dgraph/source/@louAAAR10AssessingAIs2025]]
+[[source/@louAAAR10AssessingAIs2025]]
 
 ### Limitation
 

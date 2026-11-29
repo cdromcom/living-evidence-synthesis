@@ -22,7 +22,7 @@ title: The Roberts study used only GPT-3.5 and did not test GPT-4 or other LLMs
 
 ## Source
 
-[[sysrev/dgraph/source/@robertsComparativeStudyChatGPT2023]]
+[[source/@robertsComparativeStudyChatGPT2023]]
 
 ### Limitation
 

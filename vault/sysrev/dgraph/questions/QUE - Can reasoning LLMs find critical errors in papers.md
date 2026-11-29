@@ -13,7 +13,7 @@ title: "Can reasoning LLMs identify critical errors and unsoundness problems in 
 ### Key Papers Asking Question
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@zhangReviewingScientificPapers2025a]]
+> [[source/@zhangReviewingScientificPapers2025a]]
 
 ### Snippet: Quote(s) & Screenshots
 

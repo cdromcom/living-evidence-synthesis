@@ -9,11 +9,11 @@ evd_tier_reason: "Directly measures user perceptions of the overall quality of L
 answers_QUE:
   - "[[sysrev/dgraph/questions/QUE - How do users rate LLM-generated peer reviews|QUE Q-Q7 - How do users rate LLM-generated peer reviews]]"
 supports_EVD:
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22516-0728-7a98-b8a8-0e152acab313
 draftID: E-F17
-title: "OpenReviewer reviews scored at the high end of the user feedback scale on Papers with Reviews, with no human review comparison (observed scores: 5-7 on a 1-7 scale)."
+title: "Submitted user ratings were all high"
 summary: "Submitted user ratings were all high. Users gave model reviews scores of 5 to 7 on a scale of 1 to 7 (Figure 10, p. unnumbered). The survey included no comparison with human-written reviews."
 source: "[[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]"
 citekey: tyserAIDrivenReviewSystems2024

@@ -24,7 +24,7 @@ title: "GPT-4 correctly detected errors in 7 of 13 constructed short CS papers"
 
 ## Source
 
-[[sysrev/dgraph/source/@liuReviewerGPTExploratoryStudy2023]]
+[[source/@liuReviewerGPTExploratoryStudy2023]]
 
 ## Description
 
@@ -75,7 +75,7 @@ title: "GPT-4 correctly detected errors in 7 of 13 constructed short CS papers"
 - For all 6 papers where GPT-4 failed, the short paper did not contain a complete proof, so detection would have required external knowledge rather than a deductive check.
 - Per-prompt totals: `Prompt-Direct` 5✓ / 8✗ / 1!; `Prompt-OneShot` 6✓ / 7✗ / 1!; `Prompt-Parts` 7✓ / 6✗ / 1!; `Overall` 7✓ / 6✗ / 2!.
 
-> [!info] TRIPOD-LLM item 17 (Performance), EVD-specific. For Methods (5a–15) and Results (16a, 16b, 16c, 16d, 18) compliance, see [[sysrev/dgraph/source/@liuReviewerGPTExploratoryStudy2023#TRIPOD-LLM reporting]].
+> [!info] TRIPOD-LLM item 17 (Performance), EVD-specific. For Methods (5a–15) and Results (16a, 16b, 16c, 16d, 18) compliance, see [[source/@liuReviewerGPTExploratoryStudy2023#TRIPOD-LLM reporting]].
 
 | Prompt strategy | ✓ detected | ✗ missed | ! false alarms |
 | --- | --- | --- | --- |

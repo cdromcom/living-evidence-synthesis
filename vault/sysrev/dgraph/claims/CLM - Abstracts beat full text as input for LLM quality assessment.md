@@ -15,7 +15,7 @@ title: "Abstracts are the optimal input for LLM-based research quality assessmen
 ### Key Papers Making This Claim
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@thelwallEvaluatingResearchQuality2024]]
+> [[source/@thelwallEvaluatingResearchQuality2024]]
 
 ### Snippet: Quote(s) & Screenshots
 

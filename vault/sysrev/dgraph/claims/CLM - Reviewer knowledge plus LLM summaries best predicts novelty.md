@@ -17,7 +17,7 @@ title: "Combining human reviewer knowledge with LLM-generated method summaries i
 ### Key Papers Making This Claim
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@wuAutomatedNoveltyEvaluationa]]
+> [[source/@wuAutomatedNoveltyEvaluationa]]
 
 ### Snippet: Quote(s) & Screenshots
 

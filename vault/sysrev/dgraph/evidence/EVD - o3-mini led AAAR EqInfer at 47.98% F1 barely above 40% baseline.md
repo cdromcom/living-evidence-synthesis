@@ -26,7 +26,7 @@ title: "o3-mini achieved best F1 of 47.98% on AAAR EqInfer barely above the 40% 
 
 ## Source
 
-[[sysrev/dgraph/source/@louAAAR10AssessingAIs2025]]
+[[source/@louAAAR10AssessingAIs2025]]
 
 ## Description
 
@@ -73,7 +73,7 @@ title: "o3-mini achieved best F1 of 47.98% on AAAR EqInfer barely above the 40% 
 
 The EQINFER task is deliberately challenging: even expert human researchers require substantial research accumulation to solve these tasks. Figure 4 shows context-length scaling has limited effect: GPT-4o F1 stays ~40 across 100–1,500 words; Llama-3.1 peaks ~35 at 700 words; Qwen-2.5 stays ~26.
 
-> [!info] TRIPOD-LLM item 17 (Performance), EVD-specific. For Methods (5a–15) and Results (16a, 16b, 16c, 16d, 18) compliance, see [[sysrev/dgraph/source/@louAAAR10AssessingAIs2025#TRIPOD-LLM reporting]].
+> [!info] TRIPOD-LLM item 17 (Performance), EVD-specific. For Methods (5a–15) and Results (16a, 16b, 16c, 16d, 18) compliance, see [[source/@louAAAR10AssessingAIs2025#TRIPOD-LLM reporting]].
 
 | Model | F1 (%) | Precision (%) | Recall (%) |
 | --- | --- | --- | --- |

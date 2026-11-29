@@ -8,11 +8,11 @@ evd_tier: tertiary
 evd_tier_reason: "Descriptive statistics of the primary ICLR 2023 corpus and train/memory-versus-test split."
 answers_QUE:
 supports_EVD:
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22515-3807-7218-bba7-267088a185e7
 draftID: E-F20
-title: "Bespoke GAR held out some OpenReview research reports from ICLR 2023 for testing and used reviews of the rest to initialize memory (3,797 reports total; at least 3 human reviewers per report; 1,000 test vs. 2,797 memory)."
+title: "The test reports stayed out of memory"
 summary: "The test reports stayed out of memory. Of 3,797 ICLR 2023 reports, 1,000 were held out for testing, while reviews of the other 2,797 initialized GAR’s memory (Section 5, p. 9; Section 5.3, pp. 11–12). That split does not establish whether the underlying language model had seen the reports during training."
 source: "[[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a|Bougie and Watanabe 2024]]"
 citekey: bougieGenerativeAdversarialReviews2024a

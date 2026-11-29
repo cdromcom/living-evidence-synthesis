@@ -8,11 +8,11 @@ evd_tier: tertiary
 evd_tier_reason: "Descriptive breakdown of fine-grained citation error categories in the annotated corpus."
 answers_QUE:
 supports_EVD:
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22514-ae6c-70e5-b4f4-9d6b2c8c1bcd
 draftID: E-F12
-title: "Human raters classified major and minor errors across 3063 PubMed Central Open Access biomedical citations (major: 92 contradict, 243 not substantiate, 217 irrelevant; minor: 38 misquote, 111 oversimplify, 82 indirect, 417 etiquette)."
+title: "Ambiguous citation style was the most common error"
 summary: "Ambiguous citation style was the most common error. (tertiary). Among minor errors, annotators recorded 417 ambiguous-style cases, 111 oversimplifications, 82 indirect citations, and 38 misquotes (Table 1, p. 5). Among major errors, insufficient support was most common at 243, versus 217 irrelevant citations and 92 contradictions (Table 1, p. 5)."
 source: "[[sysrev/dgraph/source/sarolAssessingCitationIntegrity2024|Sarol et al. 2024]]"
 citekey: sarolAssessingCitationIntegrity2024

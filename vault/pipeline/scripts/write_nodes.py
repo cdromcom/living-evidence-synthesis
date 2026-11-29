@@ -126,7 +126,8 @@ def build(n, nodes, notes, ck, short, pic, pdf, pdir, run_id, nid, today, dry, c
     if t == 'EVD':
         fm += [f'evd_tier: {n.get("tier", "")}', f'evd_tier_reason: {q((f or {}).get("tier_reason", ""))}', 'answers_QUE:'] + yl(ids(n.get('answers_QUE') or [])) + ['supports_EVD:'] + yl(ids(n.get('supports_EVD') or []))
     if t == 'CVT': fm += ['appliesTo:'] + yl(ids(n.get('applies_to') or []))
-    fm += [f'created: {today}', f'updated: {today}', f'nodeID: {nid}', f'draftID: {i}', f'title: {q(title)}']
+    short_title = (nt.get('headline') or '').strip().rstrip('.') if t == 'EVD' else ''   # an EVD page is titled with the short headline of its link (JP, 2026-11-29); the complete statement stays in aliases
+    fm += [f'created: {today}', f'updated: {today}', f'nodeID: {nid}', f'draftID: {i}', f'title: {q(short_title or title)}']
     if summ: fm.append(f'summary: {q(summ)}')
     fm += [f'source: {q(src)}', f'citekey: {ck}', f'run_id: {run_id}', 'tags:', f'  - "dg/{t.lower()}"', f'  - "paper/{ck}"']
     if pg: fm.append(f'page: {q(pg)}')

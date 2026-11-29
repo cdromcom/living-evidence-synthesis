@@ -24,7 +24,7 @@ title: "GPT-4o-mini achieved F1 0.85 precision 0.96 on CONSORT-TM outperforming 
 
 ## Source
 
-[[sysrev/dgraph/source/@srinivasanEvaluatingReportingQuality2025a]]
+[[source/@srinivasanEvaluatingReportingQuality2025a]]
 
 ## Description
 
@@ -69,7 +69,7 @@ title: "GPT-4o-mini achieved F1 0.85 precision 0.96 on CONSORT-TM outperforming 
 
 ## Other Notes
 
-> [!info] TRIPOD-LLM item 17 (Performance), EVD-specific. For Methods (5a–15) and Results (16a, 16b, 16c, 16d, 18) compliance, see [[sysrev/dgraph/source/@srinivasanEvaluatingReportingQuality2025a#TRIPOD-LLM reporting]].
+> [!info] TRIPOD-LLM item 17 (Performance), EVD-specific. For Methods (5a–15) and Results (16a, 16b, 16c, 16d, 18) compliance, see [[source/@srinivasanEvaluatingReportingQuality2025a#TRIPOD-LLM reporting]].
 
 | Model | Accuracy | Precision | Recall | F1 | Micro-F1 |
 | --- | :---: | :---: | :---: | :---: | :---: |

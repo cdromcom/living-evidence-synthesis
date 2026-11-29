@@ -13,7 +13,7 @@ title: "Can LLMs identify errors in scientific papers?"
 ### Key Papers Asking Question
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@liuReviewerGPTExploratoryStudy2023]]
+> [[source/@liuReviewerGPTExploratoryStudy2023]]
 
 ### Snippet: Quote(s) & Screenshots
 

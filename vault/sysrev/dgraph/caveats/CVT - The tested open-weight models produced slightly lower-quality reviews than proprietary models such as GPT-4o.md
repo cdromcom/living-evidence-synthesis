@@ -7,8 +7,8 @@ aliases:
 appliesTo:
   - "[[sysrev/dgraph/evidence/EVD - GPT-4o rated its own GAR reviews of NeurIPS and ICLR research reports as more human-like than GPT-4o-mini's or any|EVD E-F17 · The judge favored its own model family]]"
   - "[[sysrev/dgraph/evidence/EVD - GPT-4o led all tested GAR models in predicting acceptance at NeurIPS and ICLR, but a fixed cutoff lowered its scores|EVD E-F18 · The cutoff hurt the strongest backend]]"
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22515-7b4d-7f7b-aaca-9beff83e719c
 draftID: V-V7
 title: "The tested open-weight models produced slightly lower-quality reviews than proprietary models such as GPT-4o."

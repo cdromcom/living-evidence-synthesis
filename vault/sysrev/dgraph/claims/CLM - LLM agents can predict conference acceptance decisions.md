@@ -4,13 +4,13 @@ human_reviewed: no
 status: "test, not validated"
 TruthValue: 0.5
 aliases:
-  - "CLM - LLM agents show promise for giving human-like feedback and predicting acceptance at major machine learning conferences."
-created: 2026-11-28
-updated: 2026-11-28
-nodeID: 01a22515-52c8-7427-8ae0-adcdc072e72e
-draftID: C-C1
-title: "LLM agents show promise for giving human-like feedback and predicting acceptance at major machine learning conferences."
-summary: "GAR can produce human-like feedback and predict some past conference decisions. These are separate outcomes: a preferred review is not necessarily a correct one."
+  - "CLM - LLM agents can predict conference acceptance decisions."
+created: 2026-11-29
+updated: 2026-11-29
+nodeID: 01a22595-c0f5-7242-903f-98913fef8e70
+draftID: C-C1b
+title: "LLM agents can predict conference acceptance decisions."
+summary: "LLM agents can predict conference acceptance decisions."
 source: "[[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a|Bougie and Watanabe 2024]]"
 citekey: bougieGenerativeAdversarialReviews2024a
 run_id: 2026-11-27_batch02
@@ -18,10 +18,9 @@ tags:
   - "dg/clm"
   - "paper/bougieGenerativeAdversarialReviews2024a"
 page: "17"
-check_detail_check: "pass (supported; by another model)"
 check_writing_rules: "pass"
-check_review_status: "pass"
-drafted_by: "sol"
+check_review_status: "rewritten, approved by JP"
+drafted_by: "sol (rewritten by Claude Sonnet 5.5 at JP's request)"
 checked_by: "scripts and decision models only; no human has read this page"
 ---
 
@@ -35,21 +34,19 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > [!info] Quotes
 >
-> "As a demonstration, the proposed method has been applied to major machine learning conferences, showcasing its potential to provide human-like feedback and determine which papers meet the quality standards for publication." (Bougie and Watanabe, 2024, p. 17, Discussion)
+> "We then demonstrate the potential of generative reviewers to achieve human-level feedback and accurately predict acceptance outcomes." (Bougie and Watanabe, 2024, p. 17, Discussion)
 
 > [!grounding]- Grounding screenshot: quote, p. 17
 > **Caption:** The quote from Bougie and Watanabe, 2024, p. 17, Discussion, highlighted on the page.
 >
-> ![[bougieGenerativeAdversarialReviews2024a-clm-C-C1-quote.png]]
+> ![[bougieGenerativeAdversarialReviews2024a-clm-C-C1b-quote.png]]
 
 ### Supporting Evidence
 
 > [!info] EVDs from the cited paper (drafted from the paper; verify before citing)
 
-- [[sysrev/dgraph/evidence/EVD - GAR reviewing 200 OpenReview research reports ranked first ahead of human reviewers and four AI systems in pairwise|EVD E-F1 · The model judge ranked GAR first]]
-- [[sysrev/dgraph/evidence/EVD - GAR reviewing 200 OpenReview research reports ranked just ahead of human reviewers and above four AI systems in|EVD E-F3 · Human judges gave GAR a narrow lead]]
 - [[sysrev/dgraph/evidence/EVD - GAR used a score threshold of 6 to predict acceptance for 1,000 research reports per NeurIPS and ICLR dataset|EVD E-F4 · A fixed cutoff improved acceptance prediction]]
-- [[sysrev/dgraph/evidence/EVD - GAR reviewing NeurIPS and ICLR research reports scored higher for human-likeness than all four AI baselines in GPT-4o|EVD E-F14 · GAR sounded more human to the judge]]
+- [[sysrev/dgraph/evidence/EVD - GPT-4o led all tested GAR models in predicting acceptance at NeurIPS and ICLR, but a fixed cutoff lowered its scores|EVD E-F18 · The cutoff hurt the strongest backend]]
 
 ### Answers Question(s)
 
@@ -62,12 +59,11 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > [!info] Caveats that apply to the evidence under this claim
 
-- [[sysrev/dgraph/caveats/CVT - GAR struggles to recognize groundbreaking ideas because its novelty module evaluates individual papers rather than the|CVT V-V1 - GAR struggles to recognize groundbreaking ideas because its novelty module evaluates individual papers rather than the wider research field.]]
 - [[sysrev/dgraph/caveats/CVT - Training-data bias can skew GAR evaluations against some research fields or authors|CVT V-V2 - Training-data bias can skew GAR evaluations against some research fields or authors.]]
 - [[sysrev/dgraph/caveats/CVT - The LLMs may have seen the benchmark papers during training, which could skew their evaluations|CVT V-V3 - The LLMs may have seen the benchmark papers during training, which could skew their evaluations.]]
 - [[sysrev/dgraph/caveats/CVT - GAR starts with a limited set of papers in memory, which may restrict the range and depth of references its reviewers|CVT V-V4 - GAR starts with a limited set of papers in memory, which may restrict the range and depth of references its reviewers can draw on.]]
-- [[sysrev/dgraph/caveats/CVT - Historical human reviews can be superficial because reviewing is time-intensive and usually unpaid, limiting what GAR|CVT V-V5 - Historical human reviews can be superficial because reviewing is time-intensive and usually unpaid, limiting what GAR can learn from them.]]
 - [[sysrev/dgraph/caveats/CVT - LLM-generated reviews can supplement human feedback but still need human oversight and should not replace reviewers|CVT V-V6 - LLM-generated reviews can supplement human feedback but still need human oversight and should not replace reviewers.]]
+- [[sysrev/dgraph/caveats/CVT - The tested open-weight models produced slightly lower-quality reviews than proprietary models such as GPT-4o|CVT V-V7 - The tested open-weight models produced slightly lower-quality reviews than proprietary models such as GPT-4o.]]
 
 
 > [!info]- AI use: Gemini 4 Neon, GPT-6.2 Sol, Sonnet 5.5 · 2026-11-28 · not yet human-checked

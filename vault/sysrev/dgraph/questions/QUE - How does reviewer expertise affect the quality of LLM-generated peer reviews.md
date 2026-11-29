@@ -4,8 +4,8 @@ human_reviewed: no
 status: "test, not validated"
 aliases:
   - "QUE - How does reviewer expertise affect the quality of LLM-generated peer reviews?"
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22515-40f8-755a-a5e7-38805a7197cb
 draftID: Q-Q2
 title: "How does reviewer expertise affect the quality of LLM-generated peer reviews?"

@@ -22,7 +22,7 @@ title: The error detection dataset was rich in math and physics papers and may n
 
 ## Source
 
-[[sysrev/dgraph/source/@zhangReviewingScientificPapers2025a]]
+[[source/@zhangReviewingScientificPapers2025a]]
 
 ### Limitation
 

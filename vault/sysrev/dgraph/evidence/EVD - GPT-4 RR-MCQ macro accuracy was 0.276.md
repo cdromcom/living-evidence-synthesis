@@ -26,7 +26,7 @@ title: "GPT-4 RR-MCQ macro accuracy was 0.276 and micro accuracy 0.710 on 196 re
 
 ## Source
 
-[[sysrev/dgraph/source/@zhouLLMReliableReviewer2024]]
+[[source/@zhouLLMReliableReviewer2024]]
 
 ## Description
 
@@ -81,7 +81,7 @@ title: "GPT-4 RR-MCQ macro accuracy was 0.276 and micro accuracy 0.710 on 196 re
 
 Macro accuracy (0.276) means only ~28% of questions were answered completely correctly. The task requires both logic reasoning and domain knowledge.
 
-> [!info] TRIPOD-LLM item 17 (Performance), EVD-specific. For Methods (5a–15) and Results (16a, 16b, 16c, 16d, 18) compliance, see [[sysrev/dgraph/source/@zhouLLMReliableReviewer2024#TRIPOD-LLM reporting]].
+> [!info] TRIPOD-LLM item 17 (Performance), EVD-specific. For Methods (5a–15) and Results (16a, 16b, 16c, 16d, 18) compliance, see [[source/@zhouLLMReliableReviewer2024#TRIPOD-LLM reporting]].
 
 | Pipeline (step1 → step2) | Macro acc ↑ | Macro prec | Macro recall | Macro F1 | Micro acc ↑ | Micro prec | Micro recall | Micro F1 |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |

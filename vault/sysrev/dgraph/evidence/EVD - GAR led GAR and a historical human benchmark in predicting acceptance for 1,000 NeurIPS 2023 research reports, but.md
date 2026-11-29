@@ -11,11 +11,11 @@ answers_QUE:
   - "[[sysrev/dgraph/questions/QUE - How accurately can LLMs predict whether conferences will accept research reports|QUE Q-Q4 - How accurately can LLMs predict whether conferences will accept research reports]]"
   - "[[sysrev/dgraph/questions/QUE - How consistent is LLM-generated peer-review feedback compared with feedback from human reviewers|QUE Q-Q5 - How consistent is LLM-generated peer-review feedback compared with feedback from human reviewers]]"
 supports_EVD:
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22515-0241-7bc8-9e36-bc93d033a443
 draftID: E-F5
-title: "GAR> led GAR and a historical human benchmark in predicting acceptance for 1,000 NeurIPS 2023 research reports, but GAR trailed humans on balanced accuracy (balanced accuracy: 0.68 vs. 0.64 vs. 0.66; F1 score: 0.62 vs. 0.61 vs. 0.49)."
+title: "The NeurIPS result depended on the metric"
 summary: "The NeurIPS result depended on the metric. For NeurIPS acceptance, balanced accuracy, which weights accepted and rejected classes equally, was 0.68 with the cutoff, 0.64 without it, and 0.66 historically for humans (Table 3, p. 12). Acceptance F1 was 0.62 with the cutoff, 0.61 without it, and 0.49 for that human benchmark (Table 3, p. 12)."
 source: "[[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a|Bougie and Watanabe 2024]]"
 citekey: bougieGenerativeAdversarialReviews2024a

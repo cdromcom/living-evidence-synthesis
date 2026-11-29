@@ -4,8 +4,8 @@ human_reviewed: no
 status: "test, not validated"
 aliases:
   - "QUE - How do users rate LLM-generated peer reviews?"
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22516-3bce-7f06-942f-7667b65ddc70
 draftID: Q-Q7
 title: "How do users rate LLM-generated peer reviews?"

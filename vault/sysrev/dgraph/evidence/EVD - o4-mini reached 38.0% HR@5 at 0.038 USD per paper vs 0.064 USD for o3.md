@@ -24,7 +24,7 @@ title: "o4-mini achieved 38.0% HR@5 as a scientific paper quality checker at a c
 
 ## Source
 
-[[sysrev/dgraph/source/@zhangReviewingScientificPapers2025a]]
+[[source/@zhangReviewingScientificPapers2025a]]
 
 ## Description
 
@@ -87,7 +87,7 @@ title: "o4-mini achieved 38.0% HR@5 as a scientific paper quality checker at a c
 - PDF check 2026-11-24: reasoning summary "detailed" -> "auto" (v3 Appendix B, p. 11); pricing early May 2025 -> June 2025 (v3 p. 4)
 - PDF check 2026-11-24: Description quote "o4-mini seems to be the most cost-effective choice for this task." (v1 p. 3) and the "Considering the high cost of o3..." sentence are not in v3; replaced with v3 Section 3 sentences on p. 4 (the pricing sentence and "o3 achieved the highest estimated hit rate among all models at a modest cost"). How quote now cited p. 3 (unchanged page; "these steps" -> "these latter two steps" and "LLM quality checker" -> "LLM checker" in v3).
 
-> [!info] TRIPOD-LLM item 17 (Performance), EVD-specific. For Methods (5a–15) and Results (16a, 16b, 16c, 16d, 18) compliance, see [[sysrev/dgraph/source/@zhangReviewingScientificPapers2025a#TRIPOD-LLM reporting]].
+> [!info] TRIPOD-LLM item 17 (Performance), EVD-specific. For Methods (5a–15) and Results (16a, 16b, 16c, 16d, 18) compliance, see [[source/@zhangReviewingScientificPapers2025a#TRIPOD-LLM reporting]].
 
 *Figures reproduced from Zhang & Abernethy, arXiv v3 (1 Apr 2026), Table 2, p. 5; the $ ratio column is our calculation.*
 | Model × ingestion | HR@5 | Input tok | Think tok | Output tok | $/paper | $ vs. o4-mini |

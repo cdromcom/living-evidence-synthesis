@@ -11,11 +11,11 @@ answers_QUE:
   - "[[sysrev/dgraph/questions/QUE - How accurately can LLMs predict whether conferences will accept research reports|QUE Q-Q4 - How accurately can LLMs predict whether conferences will accept research reports]]"
   - "[[sysrev/dgraph/questions/QUE - How consistent is LLM-generated peer-review feedback compared with feedback from human reviewers|QUE Q-Q5 - How consistent is LLM-generated peer-review feedback compared with feedback from human reviewers]]"
 supports_EVD:
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22515-06ce-7b70-a351-6fa783547d25
 draftID: E-F7
-title: "GAR> predicting acceptance for 1,000 ICLR 2023 research reports beat GAR and a historical human benchmark (balanced accuracy: 0.70 vs. 0.66 vs. 0.66; F1 score: 0.69 vs. 0.60 vs. 0.49)."
+title: "The cutoff raised ICLR acceptance scores"
 summary: "The cutoff raised ICLR acceptance scores. For ICLR 2023 acceptance, balanced accuracy was 0.70 with the cutoff and 0.66 without it, matching the historical human benchmark without the cutoff (Table 3, p. 12). Acceptance F1 was 0.69 with the cutoff, 0.60 without it, and 0.49 for that human benchmark (Table 3, p. 12)."
 source: "[[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a|Bougie and Watanabe 2024]]"
 citekey: bougieGenerativeAdversarialReviews2024a

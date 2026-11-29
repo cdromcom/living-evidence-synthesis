@@ -8,11 +8,11 @@ evd_tier: tertiary
 evd_tier_reason: "Reports descriptive counts of the open-review conference paper corpus collected for the study."
 answers_QUE:
 supports_EVD:
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22516-2162-75f2-b16a-29d822cad2c8
 draftID: E-F18
-title: "The open-review dataset contained more research reports per NeurIPS year than per ICLR year (NeurIPS 2023: 12,345; NeurIPS 2022: 10,411; ICLR 2024: 7,404; ICLR 2023: 4,955)."
+title: "The NeurIPS collections were larger than ICLR's"
 summary: "The NeurIPS collections were larger than ICLR's. Each listed NeurIPS year contributed more reports than either listed ICLR year. These are corpus counts, not the number of reports in the preference experiment."
 source: "[[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]"
 citekey: tyserAIDrivenReviewSystems2024

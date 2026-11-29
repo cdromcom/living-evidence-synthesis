@@ -7,8 +7,8 @@ aliases:
 appliesTo:
   - "[[sysrev/dgraph/evidence/EVD - The model reviewing edited research reports penalized overclaiming most and technical errors least relative to the|EVD E-F13 · Overclaiming drew larger penalties than technical errors]]"
   - "[[sysrev/dgraph/evidence/EVD - GPT-4 reviewing one research report flagged a flipped inequality and scored edits below the original (7 vs. 5 for|EVD E-F14 · The model spotted a flipped inequality]]"
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22516-8a75-7f6c-aa8d-8c1e2b032f44
 draftID: V-V8
 title: "GPT-4 struggled to identify when authors had not followed expected scientific norms."

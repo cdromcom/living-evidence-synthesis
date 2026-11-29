@@ -4,13 +4,13 @@ human_reviewed: no
 status: "test, not validated"
 TruthValue: 0.5
 aliases:
-  - "CLM - The LLM detected some problems, such as overclaiming, more reliably than failures to follow expected scientific norms."
-created: 2026-11-28
-updated: 2026-11-28
-nodeID: 01a22516-44c3-7187-89e6-2fdfd59213cb
+  - "CLM - LLM reviewers detect some problems, such as overclaiming, better than others."
+created: 2026-11-29
+updated: 2026-11-29
+nodeID: 01a22609-cbad-7a2d-9d64-cafcbafdbb60
 draftID: C-C3
-title: "The LLM detected some problems, such as overclaiming, more reliably than failures to follow expected scientific norms."
-summary: "The model responded more consistently to overclaiming than to technical mistakes or departures from expected research norms."
+title: "LLM reviewers detect some problems, such as overclaiming, better than others."
+summary: "LLM reviewers detect some problems, such as overclaiming, better than others."
 source: "[[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]"
 citekey: tyserAIDrivenReviewSystems2024
 run_id: 2026-11-27_batch04
@@ -18,10 +18,9 @@ tags:
   - "dg/clm"
   - "paper/tyserAIDrivenReviewSystems2024"
 page: "7"
-check_detail_check: "pass (supported; by another model)"
 check_writing_rules: "pass"
-check_review_status: "pass"
-drafted_by: "sol"
+check_review_status: "rewritten, approved by JP"
+drafted_by: "sol (rewritten by Claude Sonnet 5.5 at JP's request)"
 checked_by: "scripts and decision models only; no human has read this page"
 ---
 

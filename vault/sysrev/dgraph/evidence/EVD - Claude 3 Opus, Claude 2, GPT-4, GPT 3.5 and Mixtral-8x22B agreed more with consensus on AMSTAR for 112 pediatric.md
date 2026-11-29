@@ -12,11 +12,11 @@ answers_QUE:
   - "[[sysrev/dgraph/questions/QUE - How does LLM accuracy change as evidence appraisal tasks get harder|QUE Q-Q6 - How does LLM accuracy change as evidence appraisal tasks get harder]]"
   - "[[sysrev/dgraph/questions/QUE - Does combining multiple LLMs improve accuracy in evidence appraisal|QUE Q-Q7 - Does combining multiple LLMs improve accuracy in evidence appraisal]]"
 supports_EVD:
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a224db-5f6e-7719-bff7-ff9e60339a24
 draftID: E-F6
-title: "Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B agreed more with consensus on AMSTAR for 112 pediatric surgery systematic reviews when all 9 ratings matched vs. 5 (Cohen's kappa: 0.82 vs. 0.56; deferred: 84% vs. 6%)."
+title: "Stricter agreement sent most methods items back"
 summary: "Stricter agreement sent most methods items back. Requiring nine matching ratings instead of five raised retained AMSTAR methods agreement with consensus from 74% to 89% (Table 3, p. 7). The share of AMSTAR items deferred rose from 6% to 84% (Table 3, p. 7)."
 source: "[[sysrev/dgraph/source/woelfleBenchmarkingHumanAICollaboration2024|Woelfle et al. 2024]]"
 citekey: woelfleBenchmarkingHumanAICollaboration2024
@@ -109,7 +109,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > [!info] Claims this evidence supports (drafted from the paper; verify before citing)
 
-- [[sysrev/dgraph/claims/CLM - Combined LLM judgments matched human accuracy only when strict agreement thresholds left most items unrated|CLM C-C3 - Combined LLM judgments matched human accuracy only when strict agreement thresholds left most items unrated.]]
+- [[sysrev/dgraph/claims/CLM - Combined LLM ratings match human accuracy only when most items are deferred to humans|CLM C-C3 - Combined LLM ratings match human accuracy only when most items are deferred to humans.]]
 
 ## Answers Question(s)
 

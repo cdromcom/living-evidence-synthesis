@@ -15,7 +15,7 @@ title: "LLMs can help automate appraisal of medical literature for reporting sta
 ### Key Papers Making This Claim
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@robertsComparativeStudyChatGPT2023]]
+> [[source/@robertsComparativeStudyChatGPT2023]]
 
 ### Snippet: Quote(s) & Screenshots
 

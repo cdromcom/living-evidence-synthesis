@@ -15,7 +15,7 @@ title: "LLMs do not yet serve as reliable repositories of causal knowledge for c
 ### Key Papers Making This Claim
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@huntington-kleinLLMsActRepositories2024]]
+> [[source/@huntington-kleinLLMsActRepositories2024]]
 
 ### Snippet: Quote(s) & Screenshots
 

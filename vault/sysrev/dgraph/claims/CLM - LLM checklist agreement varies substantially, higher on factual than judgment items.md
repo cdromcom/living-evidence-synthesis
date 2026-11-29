@@ -16,11 +16,11 @@ title: "LLM performance on structured checklist tasks varies substantially by it
 ### Key Papers Making This Claim
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@alharbiAutomatedAssessmentReporting2024]]
+> [[source/@alharbiAutomatedAssessmentReporting2024]]
 >
-> [[sysrev/dgraph/source/@leucutaRiskBiasAssessment2025]]
+> [[source/@leucutaRiskBiasAssessment2025]]
 >
-> [[sysrev/dgraph/source/@akyonEvaluatingCapabilitiesGenerative2024]]
+> [[source/@akyonEvaluatingCapabilitiesGenerative2024]]
 
 ### Snippet: Quote(s) & Screenshots
 

@@ -40,7 +40,7 @@ doi: "10.1016/j.jclinepi.2024.111533"
 license: "http://creativecommons.org/licenses/by/4.0/"
 license_source: "provenance link check"
 oa_status: "not available"
-citationCount: 60
+citationCount: 61
 citationCountSource: "OpenAlex"
 predatoryPublisherFlag: "not available"
 critiqueStatus: "not available"
@@ -225,15 +225,23 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 ### 💡 Claims
 
-- [[sysrev/dgraph/claims/CLM - Individual LLMs performed worse than humans on all three tools, doing best on reporting, less well on methodological|CLM C-C1 - Individual LLMs performed worse than humans on all three tools, doing best on reporting, less well on methodological rigor, and too poorly on trial pragmatism to be useful in research practice.]]
+- [[sysrev/dgraph/claims/CLM - LLMs alone appraise reporting quality less accurately than human raters|CLM C-C1a - LLMs alone appraise reporting quality less accurately than human raters.]]
 
-- [[sysrev/dgraph/claims/CLM - Newer and larger LLMs did not always appraise evidence more accurately than older or smaller models|CLM C-C2 - Newer and larger LLMs did not always appraise evidence more accurately than older or smaller models.]]
+- [[sysrev/dgraph/claims/CLM - LLMs alone appraise review methodology less accurately than human raters|CLM C-C1b - LLMs alone appraise review methodology less accurately than human raters.]]
 
-- [[sysrev/dgraph/claims/CLM - Combined LLM judgments matched human accuracy only when strict agreement thresholds left most items unrated|CLM C-C3 - Combined LLM judgments matched human accuracy only when strict agreement thresholds left most items unrated.]]
+- [[sysrev/dgraph/claims/CLM - LLMs alone are too inaccurate to appraise trial pragmatism|CLM C-C1c - LLMs alone are too inaccurate to appraise trial pragmatism.]]
 
-- [[sysrev/dgraph/claims/CLM - Pairing the first human rater with an LLM may reduce the second rater's workload while keeping accuracy high for PRISMA|CLM C-C4 - Pairing the first human rater with an LLM may reduce the second rater's workload while keeping accuracy high for PRISMA and AMSTAR, but not for PRECIS-2.]]
+- [[sysrev/dgraph/claims/CLM - Newer and larger LLMs do not always appraise evidence more accurately than older or smaller models|CLM C-C2 - Newer and larger LLMs do not always appraise evidence more accurately than older or smaller models.]]
 
-- [[sysrev/dgraph/claims/CLM - Multimodal Claude 3 Opus averaged 63% accuracy versus 59% for text-only Claude 2, a modest gap the authors attributed|CLM C-C5 - Multimodal Claude 3 Opus averaged 63% accuracy versus 59% for text-only Claude 2, a modest gap the authors attributed more to model differences than to input format.]]
+- [[sysrev/dgraph/claims/CLM - Combined LLM ratings match human accuracy only when most items are deferred to humans|CLM C-C3 - Combined LLM ratings match human accuracy only when most items are deferred to humans.]]
+
+- [[sysrev/dgraph/claims/CLM - A human-LLM pair can reduce second-rater workload for reporting appraisal|CLM C-C4a - A human-LLM pair can reduce second-rater workload for reporting appraisal.]]
+
+- [[sysrev/dgraph/claims/CLM - A human-LLM pair can reduce second-rater workload for methodological appraisal|CLM C-C4b - A human-LLM pair can reduce second-rater workload for methodological appraisal.]]
+
+- [[sysrev/dgraph/claims/CLM - A human-LLM pair does not reduce workload for trial pragmatism appraisal|CLM C-C4c - A human-LLM pair does not reduce workload for trial pragmatism appraisal.]]
+
+- [[sysrev/dgraph/claims/CLM - Page-image input gives LLMs only a modest advantage in evidence appraisal|CLM C-C5 - Page-image input gives LLMs only a modest advantage in evidence appraisal.]]
 
 ### 🛑 Caveats
 
@@ -309,9 +317,9 @@ checked_by: "write_src.py checks only; no human has read this page"
 | Openness | **Protocol** | ❌ Not reported | TRIPOD-LLM table, item 14c | Same value as TRIPOD-LLM item 14c [S-49] |
 | Openness | **Code Check** | ✅ Fully reported | TRIPOD-LLM table, item 14f | Same value as TRIPOD-LLM item 14f [S-52] |
 | Openness | **Dataset check** | ✅ Fully reported | TRIPOD-LLM table, item 14e | Same value as TRIPOD-LLM item 14e [S-51] |
-| Openness | **Code link live** | 🟢 Live | script: link opened now | https://github.com/timwoelfle/Evidence-Appraisal-AI live (HTTP 200) (checked 2026-11-28) |
-| Openness | **Dataset link live** | 🟢 Live | script: link opened now | https://github.com/timwoelfle/Evidence-Appraisal-AI live (HTTP 200) (checked 2026-11-28) |
-| Openness | **Registration or protocol link live** | ➖ No link in the paper | script: link opened now | No registration link was found in the main text (checked 2026-11-28). |
+| Openness | **Code link live** | 🟢 Live | script: link opened now | https://github.com/timwoelfle/Evidence-Appraisal-AI live (HTTP 200) (checked 2026-11-29) |
+| Openness | **Dataset link live** | 🟢 Live | script: link opened now | https://github.com/timwoelfle/Evidence-Appraisal-AI live (HTTP 200) (checked 2026-11-29) |
+| Openness | **Registration or protocol link live** | ➖ No link in the paper | script: link opened now | No registration link was found in the main text (checked 2026-11-29). |
 | Openness | **Code Quality** | 1 of 5 (howfairis) | script (howfairis) | https://github.com/timwoelfle/Evidence-Appraisal-AI meets 3 of 6 indicators (public, licence, archived, CITATION.cff, README instructions, release or tag): public, archived_with_identifier ... |
 | Openness | **Data Quality** | 1 of 5 (repository data check) | script (repository data check) | https://github.com/timwoelfle/Evidence-Appraisal-AI scores 1 of 5 on the repository data check: (1) open-format data files: yes (764 data files, 763 open format); (2) data description: no; (3) licence: none recognised; (4) release or tag: no; (5) archived with a DOI: no; (6) 764 data files, 55,218,865 bytes in total. |
 | Statistics | **Statistical Accuracy** | 🟢 Nothing flagged | script (stat_checks) | Examined 148 passages with 18 scripted checks; nothing to flag. This is not proof the numbers are right. |
@@ -428,10 +436,10 @@ checked_by: "write_src.py checks only; no human has read this page"
 | S-12 | Confidence Intervals | Addressed | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.99 · Liquid d1.2-ultra 0.95 | Methods, 2.3.1. Agreement with human consensus; PDF p. 3 | "Bootstrapping with 1000 resamples on the publicationlevel was performed to derive 95% CIs." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/confidence-intervals__neon.jpg|image]] |
 | S-13 | Chance-Corrected Metrics | Addressed | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.90 · Liquid d1.2-ultra 0.92 | Methods, 2.3.1. Agreement with human consensus; PDF p. 3 | "Our main outcome was agreement with human consensus measured by accuracy (agreement fraction, i.e., the proportion of identical ratings between rater and human consensus) and Cohen’s kappa." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/chance-corrected-metrics__neon.jpg|image]] |
 | S-14 | Hype/spin | Addressed | Gemini 4 Neon (medium) | Perplexity Decider 1.3 0.62 · Liquid d1.2-ultra 0.60 | 5. Conclusion; PDF p. 10 | "Current LLMs alone appraised evidence substantially worse than humans. Pairing a first human rater with an LLM as humaneAI collaboration may reduce workload for the second human rater for the assessment of reporting (PRISMA) and methodological rigor (AMSTAR) while maintaining very high accuracy but not for more complex tasks such as assessing pragmatism of clinical trials (PRE- CIS-2)." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/spin__neon.jpg|image]] |
-| S-15 | Statistical Accuracy | script result | script, no model | n/a |  | Examined 148 passages with 18 scripted checks; nothing to flag. This is not proof the numbers are right. Checks: Statistical accuracy (scripted) (ok, stat_checks.py and stat_checks_more.py, 2026-11-28) | none |
+| S-15 | Statistical Accuracy | script result | script, no model | n/a |  | Examined 148 passages with 18 scripted checks; nothing to flag. This is not proof the numbers are right. Checks: Statistical accuracy (scripted) (ok, stat_checks.py and stat_checks_more.py, 2026-11-29) | none |
 | S-16 | Ablation Experiment(s) | Partial | Gemini 4 Neon (medium) | Perplexity Decider 1.3 0.77 · Liquid d1.2-ultra 0.80 | Results, 3.1.3. Combined LLMs: consistency approach; PDF p. 7 | "By consecutively increasing the consistency threshold from 5/9 to finally 9/9, accuracies and deferring fractions increased gradually (Fig 3)." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/ablation-experiments__neon.jpg|image]] |
-| S-17 | Code Quality | script result | script, no model | n/a |  | https://github.com/timwoelfle/Evidence-Appraisal-AI meets 3 of 6 indicators (public, licence, archived, CITATION.cff, README instructions, release or tag): public, archived_with_identifier, readme_instructions. howfairis second opinion: 1 of 5. Checks: Code FAIR indicators (flag, GitHub API, Software Heritage, Zenodo, howfairis, 2026-11-28); Code repository (flag, GitHub API, Software Heritage, Zenodo, 2026-11-28) | none |
-| S-18 | Data Quality | script result | script, no model | n/a |  | Only GitHub-hosted data was found; FAIR-Checker was not run on a code repository. Checks: Data FAIR indicators (unavailable, FAIR-Checker, DataCite, 2026-11-28); Data repository (flag, DataCite, Zenodo, OSF, Hugging Face, Dryad, 2026-11-28) | none |
+| S-17 | Code Quality | script result | script, no model | n/a |  | https://github.com/timwoelfle/Evidence-Appraisal-AI meets 3 of 6 indicators (public, licence, archived, CITATION.cff, README instructions, release or tag): public, archived_with_identifier, readme_instructions. howfairis second opinion: 1 of 5. Checks: Code FAIR indicators (flag, GitHub API, Software Heritage, Zenodo, howfairis, 2026-11-29); Code repository (flag, GitHub API, Software Heritage, Zenodo, 2026-11-29) | none |
+| S-18 | Data Quality | script result | script, no model | n/a |  | Only GitHub-hosted data was found; FAIR-Checker was not run on a code repository. Checks: Data FAIR indicators (unavailable, FAIR-Checker, DataCite, 2026-11-29); Data repository (flag, DataCite, Zenodo, OSF, Hugging Face, Dryad, 2026-11-29) | none |
 | S-19 | 1: Title | Partial | Gemini 4 Neon (high) | n/a | Title | "Benchmarking Human–AI collaboration for common evidence appraisal tools ... Benchmarking Human–AI collaboration for common evidence appraisal tools" | none |
 | S-20 | 3a: Background: context + rationale | Fully | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.67 · Liquid d1.2-ultra 0.52 | Introduction; PDF p. 2 | "While their potential to facilitate systematic reviews is generally acknowledged, there is an increasing discussion of their limitations and of the need for caution in using these tools [10]. The efficacy of LLMs for screening and data extraction for systematic reviews has been highly mixed, but there appear to be scenarios where they can help with these tasks [11,12]." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-3a__neon.jpg|image]] |
 | S-21 | 3b: Background: target population | Fully | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.15 · Liquid d1.2-ultra 0.20 | Introduction; PDF p. 2 | "Finally, we aimed to combine individual human raters with LLMs and to evaluate whether such humaneAI collaboration might outperform a traditional consensus process of multiple human raters in efficiency." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-3b__neon.jpg|image]] |
