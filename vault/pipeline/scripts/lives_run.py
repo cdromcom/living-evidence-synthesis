@@ -507,6 +507,7 @@ def main():
         if 'qs' not in a.skip and 'qs_export' not in a.skip:   # JP, 2026-11-26: quality signals after every batch: provenance, links and statistics (code only), then export for the sheet and the web app
             import qs_export as QX; QX.run(M)
         cleanup_files(M); finish(M)
+        import timing as TM; print(TM.report(M.m['run_id']))   # JP, 2026-11-28: always report the times
     except Halt as e: halt(M, str(e))
     except KeyboardInterrupt:
         M.m['status'] = 'interrupted'; M.event(f"interrupted; resume with: python3 lives_run.py --resume {M.m['run_id']}"); sys.exit(130)

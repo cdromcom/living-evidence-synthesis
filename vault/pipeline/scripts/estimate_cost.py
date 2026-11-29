@@ -4,8 +4,9 @@
 It reads each run's calls.jsonl (tokens in and out per call) and re-prices the same token counts at the models that the roles name now, at batch prices, step by step.
 THIS IS AN ESTIMATE, NOT A MEASUREMENT. Assumptions that can be wrong (printed again under the table):
   1. Token counts are those of the old models. A new model may write more or fewer tokens (thinking tokens in particular), and tokenizers differ between providers.
-  2. Quality signals: the one rater (roles.raters) is priced from the old Neon calls; the fallback rater (roles.qs_fallback) is priced as one request per rating group that sends the
-     whole PDF again (input = the Neon input) and writes --low-conf (default 0.2) of the Neon output. The share of rows that the rater reports with low confidence is NOT known yet.
+  2. Quality signals (updated 2026-11-28): each rater in roles.raters (Neon medium, Opus 5.5 medium) is priced from the old one-rater Neon calls (same input, same output, times 59/67 because 8 TRIPOD-derived rows are no longer rated);
+     the adjudicator (roles.qs_adjudicator, Sol medium) is priced as one request per rating group that sends the whole PDF again and writes --low-conf (default 0.2) of the Neon output.
+     --low-conf now means the share of rows on which the two raters differ. That share is NOT known yet. Thinking tokens of the new models are not known either (medium effort writes more than the logged old calls).
   3. Drafting: the critic sees one draft instead of three (the old input is used, so the estimate is on the high side); the vote and the node-detail check are re-priced from
      the old calls. Since 2026-11-27 (one author) there is no critique, vote or tiebreak: only the first drafts and the one-model draft of everything else are counted.
   4. Verification judge: calls of the old verify_sonnet step are re-priced at roles.verify_judge, with the output set to the mean output of a Sol medium call in the run's checks_vision
@@ -54,7 +55,7 @@ def latest_cluster(recs, minutes=10):
 
 STAGE_OF = {'extraction (picost)': 'picost', 'recheck': 'recheck', 'adjudicate': 'adjudicate', 'checks_vision': 'checks_vision', 'checks_opus': 'checks_opus', 'quote_check': 'quote_check',
             'draft_r0 (first drafts)': 'draft_r0', 'draft_r0 (rest, one draft)': 'draft_r0', 'draft_r1 (critique)': 'draft_r1', 'draft_vote': 'draft_vote', 'draft_tie': 'draft_tie', 'draft_check (node details)': 'draft_check',
-            'draft_rework': 'draft_rework', 'quality signals + TRIPOD (rater)': 'qs', 'quality signals + TRIPOD (fallback rater)': 'qs_fallback', 'verify (judge)': 'verify_sonnet'}   # label -> stage key in the config's standard_stages
+            'draft_rework': 'draft_rework', 'quality signals + TRIPOD (rater)': 'qs', 'quality signals + TRIPOD (adjudicator)': 'qs_fallback', 'verify (judge)': 'verify_sonnet'}   # label -> stage key in the config's standard_stages
 
 
 def cost(model, tin, tout, batch=True):
@@ -102,11 +103,13 @@ def new_calls(run, recs, old_raters, low_conf):
     for r in by_step['draft_tie'] if debate else []: out.append((paper_of(r), 'draft_tie', R.get('tiebreak') or voters[0][1], r['tokens_in'], r['tokens_out']))
     for r in by_step['draft_check']: out.append((paper_of(r), 'draft_check (node details)', chk[0][1], r['tokens_in'], r['tokens_out']))
     for r in by_step['draft_rework']: out.append((paper_of(r), 'draft_rework', C.role_model(R['evd_rework']), r['tokens_in'], r['tokens_out']))
-    fb = R.get('qs_fallback')
+    fb = R.get('qs_adjudicator') or R.get('qs_fallback')   # since 2026-11-28 Sol (roles.qs_adjudicator) decides the rows where the two raters differ; low_conf is then the assumed share of rows they differ on
+    ROWS = 59 / 67   # 8 TRIPOD-derived rows are no longer rated (67 rows before, 59 now); input tokens stay (the whole PDF is sent per request), output tokens scale with the rows
+    ref = raters[0][1] if any(r['model_id'] == raters[0][1] for r in by_step['qs']) else (by_step['qs'][0]['model_id'] if by_step['qs'] else None)   # the old calls of the first new rater (Neon) are the token reference for every new rater
     for r in by_step['qs']:
-        if r['model_id'] in {a[1] for a in raters}:
-            out.append((paper_of(r), 'quality signals + TRIPOD (rater)', r['model_id'], r['tokens_in'], r['tokens_out']))
-            if fb: out.append((paper_of(r), 'quality signals + TRIPOD (fallback rater)', fb['model'], r['tokens_in'], int(r['tokens_out'] * low_conf)))
+        if r['model_id'] != ref: continue
+        for a in raters: out.append((paper_of(r), 'quality signals + TRIPOD (rater)', a[1], r['tokens_in'], int(r['tokens_out'] * ROWS)))
+        if fb: out.append((paper_of(r), 'quality signals + TRIPOD (adjudicator)', fb['model'], r['tokens_in'], int(r['tokens_out'] * low_conf * ROWS)))
     for r in by_step['verify_sonnet']: out.append((paper_of(r), 'verify (judge)', judge, r['tokens_in'], judge_out))
     scale = len(raters) / max(old_raters, 1)
     alt = C.role_model(R['verify_judge_alt']) if R.get('verify_judge_alt') else judge
@@ -118,7 +121,7 @@ def new_calls(run, recs, old_raters, low_conf):
 
 def old_calls(recs):
     """The old procedure, same logs, same batch pricing: reruns of the quality-signal stage removed, verify_methods (a rerun) left out. Steps get the same labels as the new roles so the table lines up."""
-    lab = {'picost': 'extraction (picost)', 'draft_r1': 'draft_r1 (critique)', 'draft_check': 'draft_check (node details)', 'qs': 'quality signals + TRIPOD (rater)', 'qs_adjudicate': 'quality signals + TRIPOD (fallback rater)', 'verify_sonnet': 'verify (judge)', 'verify_quality': 'verify (judge)'}
+    lab = {'picost': 'extraction (picost)', 'draft_r1': 'draft_r1 (critique)', 'draft_check': 'draft_check (node details)', 'qs': 'quality signals + TRIPOD (rater)', 'qs_adjudicate': 'quality signals + TRIPOD (adjudicator)', 'verify_sonnet': 'verify (judge)', 'verify_quality': 'verify (judge)'}
     out = []
     for r in recs:
         if r['step'] == 'verify_methods': continue
@@ -160,7 +163,7 @@ def main():
         tot = lambda d, p: sum(d[p].values())
         print(f'  {"TOTAL per paper (mean)":46s} {sum(tot(old, p) for p in papers) / len(papers):10.3f} {sum(tot(new, p) for p in papers) / len(papers):10.3f}')
         for p in papers: print(f'    {p[:46]:46s} {tot(old, p):10.3f} {tot(new, p):10.3f}')
-        narrow = ('extraction (picost)', 'recheck', 'adjudicate', 'quality signals + TRIPOD (rater)', 'quality signals + TRIPOD (fallback rater)')
+        narrow = ('extraction (picost)', 'recheck', 'adjudicate', 'quality signals + TRIPOD (rater)', 'quality signals + TRIPOD (adjudicator)')
         print(f'  of which extraction + recheck + adjudication + quality signals + TRIPOD only (no drafting, screenshot checks, quote check or verification): old {sum(sum(old[p][s] for s in narrow) for p in papers) / len(papers):.3f}, new {sum(sum(new[p][s] for s in narrow) for p in papers) / len(papers):.3f}')
         asconf = per_paper(new_calls(run, recs, old_raters, a.low_conf), papers, batch_only=False)
         print(f'  as configured (standard stages at list price, the rest batch): mean {sum(tot(asconf, p) for p in papers) / len(papers):.3f} per paper')

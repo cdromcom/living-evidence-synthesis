@@ -14,17 +14,17 @@ Goal: a human can follow every step of a run, see each model's work, and add gro
 |---|---|---|
 | ABOUT | the run, the steps in order, how to review, the flags | none |
 | Papers | one row per paper: status, pages, findings per tier, flagged, disagreements, cost | none |
-| Findings | one row per extracted finding: tier and why, supports, statement, PICOST slots, numbers with locators, confidence, flags, recheck result, Opus verdict | tier right?, correct tier, statement and numbers right?, missed finding, notes |
+| Findings | one row per extracted finding: tier and why, supports, statement, PICOST slots, numbers with locators, confidence, flags, recheck result, adjudication verdict (Sonnet 5.5; Opus 5.5 before 2026-11-27) | tier right?, correct tier, statement and numbers right?, missed finding, notes |
 | Checks | one row per quoted span: found in the PDF text, pages, word boxes | quote correct?, notes |
-| Rechecks | Neon numbers against Sol numbers and Opus's verdict | who is right?, notes |
+| Rechecks | Neon numbers against Sol numbers and the adjudicator's verdict (Sonnet 5.5; Opus 5.5 before 2026-11-27) | who is right?, notes |
 | Calls and cost | every model call: step, model, effort, tokens, cost | none |
 
 ### Added tabs (built 2026-11-25)
 | Tab | Content | JP columns |
 |---|---|---|
 | Checks (decision models) | per finding: mean probability for relevancy, fidelity, numbers-in-source and table-cell match, the score (lowest mean), the spread between the three models, why Sol looked, Sol's vision verdict and reason, Opus on disputes, result | is the finding right?, notes |
-| Drafts and debate | per node (EVD, QUE, CLM, CVT): winner and how it was decided (Sol and Sonnet agree, or Neon tie-break), text, characters, writing-rules check, node-detail check and suggested fix, decision-model score, status, the three first drafts | best text or your own, fidelity, style, notes |
-| Quality signals (raw) | one row per paper, signal and rater: rating, verbatim quote, locator, quote found in the PDF; Neon (High) and Opus rate; Sol adds a third rating only where they disagreed | none |
+| Drafts and debate | per node (EVD, QUE, CLM, CVT): winner and how it was decided (for runs before 2026-11-27: Sol and Sonnet agree, or Neon tie-break; since then Sol drafts alone, with no debate), text, characters, writing-rules check, node-detail check and suggested fix, decision-model score, status, the three first drafts | best text or your own, fidelity, style, notes |
+| Quality signals (raw) | one row per paper, signal and rater: rating, verbatim quote, locator, quote found in the PDF; Neon and Opus 5.5 rate (both Medium, JP 2026-11-28); Sol (Medium) adjudicates only where they disagreed | none |
 | Metrics | time, cost, accuracy according to the checkers, per stage and overall (a plain list, no labels) | none |
 | Question groups | unified, nested questions proposed from the papers' own questions (`consolidate_questions.py`) | group right, better wording |
 | Quality signals (vote) | per paper and signal: votes, majority, agreement, quotes not found | correct rating, notes |
@@ -32,7 +32,7 @@ Goal: a human can follow every step of a run, see each model's work, and add gro
 ## 3. Quality Signals benchmark sheet (specified; raw and vote tabs exist per run, the cross-paper benchmark is to build)
 | Tab | Content |
 |---|---|
-| Raw ratings | the raw tab above, stacked over all runs. Raters: Neon (High) and Opus 5.5, with Sol only for disagreements |
+| Raw ratings | the raw tab above, stacked over all runs. Raters: Neon and Opus 5.5 (both Medium), with Sol (Medium) only for disagreements |
 | Aggregate | the vote tab stacked over all runs |
 | Benchmark | per model and for the majority: accuracy against JP's labels, Cohen's kappa, false-positive and false-negative rate, cost per correct rating, time; updated as soon as JP fills the label column |
 | JP labels | JP's ground-truth rating per paper and signal, with a note |
@@ -46,7 +46,7 @@ Goal: a human can follow every step of a run, see each model's work, and add gro
 
 ## Where the sheets live and how they look (JP, 2026-11-26)
 
-**Drive folder** (private; shared only with JP's collaborator, 2026-11-26): `SysRev LLMApp (LIVES)`, with subfolders `01 Screening`, `02 Pipeline review sheets`, `03 AI raters and quality signals`, `04 Vault review`, `05 AAA Benchmarking` (JP's benchmarking sheets; the folder is shared with JP's one collaborator, so it is no longer owner-only) and `99 Archive (superseded)`.
+**Drive folder** (private; shared only with JP's collaborator, 2026-11-26): `SysRev LLMApp (LIVES)`, with subfolders `01 Screening`, `02 Pipeline review sheets`, `03 AI raters and quality signals`, `04 Vault review`, `05 AAA Benchmarking` (JP's benchmarking sheets; the folder is shared with JP's one collaborator, so it is no longer owner-only), `06 Screenshots` (added 2026-11-27: full-size screenshots in `06 Screenshots/<run>/<paper>/<kind>/`) and `99 Archive (superseded)`.
 
 **File names** follow one pattern: `LIVES - <Area> - <YYYY-MM-DD> - <what it is>`. Areas: Screening, Pipeline review (add the batch id), Quality signals, AI rater, Vault review, Archive (replaces the area for superseded sheets and says what superseded it).
 
@@ -61,10 +61,12 @@ A new builder calls `polish(ws, jp_from=..., image_cols=...)` after the rows are
 
 **Macros for any Google Sheet:** `pipeline/apps-script/LivesStyle.gs` applies the same look inside Google Sheets (Extensions > Apps Script, paste, save, reload; a LIVES style menu appears, and Extensions > Macros > Import macro makes them macros). Functions: `applyLivesStyle` (everything on the active sheet), `applyLivesStyleAllSheets`, `styleFontsAndHeader`, `alignByContent`, `fitColumnWidths`, `fitRowHeights`, `addZebraStripes`, `markJpColumns`. Not yet run inside Google Sheets (written without a way to execute it), so test it on a copy first.
 
+**Screenshots are linked, not embedded (JP, 2026-11-27).** Upload the full-size screenshots to nested folders in the Drive folder `SysRev LLMApp (LIVES)` (one subfolder per run, paper and kind) and link each cell to its file ('open screenshot'). Do not embed, auto-shrink or compress them; the 6.5 MB step-down in `run_to_gsheet.py` applies only to the old embed mode. Build with `--link-images DIR --link-map JSON`, upload DIR, then replace the placeholder URL with each file's Drive URL.
+
 **Quote screenshots:** highlight only, no outline box (JP, 2026-11-26); crops are cut to the quote's column. In the quality-signal tab the quote comes from the PDF itself (anchors), and its screenshot is column I of "Quality signals (raw ratings)".
 
 **Header notes (JP, 2026-11-26).** Every column header of every table tab carries a hover note that explains the column in plain sentences for a reader outside the project. The notes are written in `pipeline/scripts/column_notes.py` (one place; `note_for(tab, header)`); `run_to_gsheet.py` writes them as cell comments (they appear as notes in Google Sheets) and `apply_notes_requests()` builds the Sheets API requests that add them to an existing sheet without regenerating it. A new column needs a note there.
 
 ## Update 2026-11-27 (lean model plan, local aim, tables, verification)
 
-Drive layout (checked 2026-11-27): folder `SysRev LLMApp (LIVES)` has 01 Screening, 02 Pipeline review sheets, 03, 04 Vault review, 05 AAA Benchmarking, 99 Archive. Name new sheets 'LIVES - <Area> - <date> - <what>'. The verification tab has a last column for the bison-1 shadow score (not in any vote). Regenerated sheets lose the LIVES style menu; paste `apps-script/LivesStyle.gs` into the new sheet.
+Drive layout (checked 2026-11-27): folder `SysRev LLMApp (LIVES)` has 01 Screening, 02 Pipeline review sheets, 03 AI raters and quality signals, 04 Vault review, 05 AAA Benchmarking, 06 Screenshots (added 2026-11-27), 99 Archive. Name new sheets 'LIVES - <Area> - <date> - <what>'. The verification tab has a last column for the bison-1 shadow score (not in any vote). Regenerated sheets lose the LIVES style menu; paste `apps-script/LivesStyle.gs` into the new sheet.

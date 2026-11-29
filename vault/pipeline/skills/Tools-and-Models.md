@@ -2,7 +2,7 @@
 author: Claude (Opus 5.5), [[Jay Patel]]
 page_type: index/methods
 created: 2026-11-20
-updated: 2026-11-20
+updated: 2026-11-28
 generated_by: human-collaborated authoring
 prompt_source: "pipeline/misc/prompts/2026-11-11-evd-validation-gsheet-prompt-log.md (prompts 51-52)"
 vault: living-synthesis
@@ -41,7 +41,7 @@ Checked against `Skill.md`, `Skill-references.md`, `Skill-templates.md`, `Histor
 | Claude Sonnet 4.6 (Claude Code; Opus 4.7 only appears in a welcome banner, not as the model used) | Built the vault in April 2026 (correction 2026-11-24 from `Log.md`: banner reads "Sonnet 4.6", orchestrator messages are stamped `claude-sonnet-4-6`; the 2026-04-17 run created 52 EVD, 12 CLM and 45 CVT nodes; the model of the batch agents and of the roughly 22 earlier EVDs is not recorded): first extraction of QUE, EVD, CLM and CVT nodes, EVD rewrites, subagent batches | `Log.md`; `History.md` (`author: Claude (Opus 4.7 / Sonnet 4.6)`; the April notes were "Claude 4.7, per user recollection, only partly sure") |
 | "Claude Sonnet 5" | Recorded as the curation model on 27 source pages | `curatedWithModel` in source frontmatter; convention in `Skill-references.md` |
 | Claude Opus 5.5 (Claude Code) | All work from 2026-11-11 to 2026-11-20: EVD drafts, PDF number audit, Fidelity/Grounding grading, version comparisons | AI Prompt Log tab in the GSheet; `pipeline/misc/prompts/2026-11-11-evd-validation-gsheet-prompt-log.md` |
-| Pangram `pangram-4` (API) | AI-writing detection on the source PDFs (text only) | `pipeline/scripts/pangram_check.py` |
+| Pangram `pangram-4` (API) | AI-writing detection on the source PDFs (text only); runs with every Quality Signals run, once per paper (JP, 2026-11-28) | `pipeline/scripts/provenance/ai_writing.py`; older bulk script `pipeline/scripts/pangram_check.py` |
 
 Model names such as GPT-4 or o3-mini that appear in these files are models studied by the papers, not tools used here.
 
@@ -59,7 +59,7 @@ Model names such as GPT-4 or o3-mini that appear in these files are models studi
 | Crop and highlight | PyMuPDF word coordinates and `pdftoppm` | cross-checked against the parsed table cells; printed page numbers from the page map |
 | Bulk extraction, question splitting and restyling, alt text, link repair | **GPT-6.2 Sol** (High for extraction; Medium for restyling, alt text, link repair) | Max only if a pilot shows it removes errors High leaves (5 papers at Medium, High and Max, scored on the 147 audit corrections); no independent extraction benchmark found |
 | Alt text from screenshots | GPT-6.2 Sol vision (Medium) | reads each image; replaces Gemini 4 Argon |
-| Writing nodes (EVD, QUE, CLM, CVT) by debate | **Claude Sonnet 5.5**, **GPT-6.2 Sol** and **Gemini 4 Neon (Medium thinking)** draft, critique and revise; **Sol and Sonnet vote**, Neon breaks ties; **Inkling 2 Small** votes for benchmarking only; **Claude Opus 5.5** ($4 and $20; batch $2 and $10) on escalation (JP, 2026-11-25) | Sonnet $2 and $10; Sol $2 and $10 (unverified); Neon $3 and $15 | fallbacks to compare: Opus 5.5 as sole author. Fable 5.2 is not used (JP, 2026-11-24: too costly) |
+| Writing nodes (EVD, QUE, CLM, CVT) | Current (JP, 2026-11-27, `config/models.json`): **GPT-6.2 Sol (Medium)** drafts alone, **Gemini 4 Neon (Medium)** checks node details. The 2026-11-25 debate design that follows is the earlier pilot: **Claude Sonnet 5.5**, **GPT-6.2 Sol** and **Gemini 4 Neon (Medium thinking)** draft, critique and revise; **Sol and Sonnet vote**, Neon breaks ties; **Inkling 2 Small** votes for benchmarking only; **Claude Opus 5.5** ($4 and $20; batch $2 and $10) on escalation | Sonnet $2 and $10; Sol $2 and $10 (unverified); Neon $3 and $15 | fallbacks to compare: Opus 5.5 as sole author. Fable 5.2 is not used (JP, 2026-11-24: too costly) |
 | QA of PICOST extractions | decision models (Liquid d1.2-ultra, Perplexity Decider 1.3): relevancy, fidelity, numbers-in-source, table and figure grounding | shadow mode until calibrated (JP, 2026-11-24); low-confidence and multi-page items go to GPT-6.2 Sol and Opus 5.5; Opus 5.5 also checks parser disagreements plus a 10% sample |
 | Unattended runs | **Batch APIs** (Anthropic, OpenAI) | about half price; cached Skill instructions; standard API only for pilots |
 | EVD candidate voting | GPT-6.2 Sol and Claude Sonnet 5.5 vote (Neon breaks ties) | JP dropped Inkling 2 Small on 2026-11-25 (not useful in the pilot) | |
@@ -78,8 +78,8 @@ Open: Anthropic and OpenAI API keys are not set (Google dropped: no key availabl
    - Dropped on 2026-11-20 under the earlier US-only policy: GLM-OCR (Zhipu), PaddleOCR-VL-1.6 (Baidu), LightOnOCR-3-4B (LightOn, France). **Since 2026-11-25 these are eligible again** if they are near the state of the art for OCR and run locally; they are not back in the plan until tested. olmOCR 2 is no longer in the plan.
 2. **Fallbacks.** If those tools fail on a paper, use other tools.
 3. **Highlights and screenshots.** Once the OCR models agree on the text and tables, use **PyMuPDF** and **`pdftoppm`** to locate the agreed quotes, highlight them and take the screenshots. The screenshot pipeline needs exact word coordinates, which these two provide for born-digital PDFs.
-4. **Writing the nodes.** Sonnet 5.5, Sol and Neon (Medium) draft the primary EVDs from the checked extractions (Sonnet 5.5 alone drafts everything else) and the Skill files, critique one another and revise (two rounds at most); Sol and Sonnet vote, Neon breaks ties; the cheaper of Sol and Sonnet checks the claims; Opus 5.5 only on escalation. Same loop for EVD, QUE, CLM and CVT (`Skill-controls.md`, "Drafting by debate").
-5. **Quality signals (optional, later).** JP may run **Pangram 4.1** to detect AI-generated text and images and plagiarism, alone or with Claude's help. It could become part of a later-stage Quality Signals check pipeline. The existing `pipeline/scripts/pangram_check.py` calls `pangram-4` and checks text only; it would need updating for 4.1 and images.
+4. **Writing the nodes.** (Earlier pilot design; current: Sol drafts alone and Neon checks details, see `Skill-controls.md`.) Sonnet 5.5, Sol and Neon (Medium) draft the primary EVDs from the checked extractions (Sonnet 5.5 alone drafts everything else) and the Skill files, critique one another and revise (two rounds at most); Sol and Sonnet vote, Neon breaks ties; the cheaper of Sol and Sonnet checks the claims; Opus 5.5 only on escalation. Same loop for EVD, QUE, CLM and CVT (`Skill-controls.md`, "Drafting by debate").
+5. **Quality signals (now part of the run, once per paper, JP 2026-11-28).** `ai_writing.py` runs **Pangram 4.1** to detect AI-generated text and images and plagiarism, alone or with Claude's help. It could become part of a later-stage Quality Signals check pipeline. The existing `pipeline/scripts/pangram_check.py` calls `pangram-4` and checks text only; it would need updating for 4.1 and images.
 
 ### Model ensembles: 2-3 open models for each closed model (JP, 2026-11-20)
 
@@ -103,13 +103,13 @@ Every step that uses a closed model also runs open models, and their outputs are
 > - Record each model's developer, base model, licence and where it runs in the model registry (implementation notes below).
 
 > [!note] Decision 2026-11-25 (JP): no local extraction stack
-> Frontier hosted models do the reading and extraction (Gemini 4 Neon, GPT-6.2 Sol, Claude Opus 5.5), checked by PyMuPDF and the decision models. The local models listed below (Chandra OCR 2, OXR-1.0, Inkling 2 Mini, Gemma 4 and the backups) are **not planned**: they were never installed and may not reach the needed accuracy. Accuracy comes first. Inkling 2 Small on Tinker stays for picking between EVD drafts and merge judgments, run in parallel because it has no batch mode. Batch calls go through `pipeline/scripts/llm_batch.py` (Anthropic Message Batches, OpenAI Batch, Gemini Batch).
+> Frontier hosted models do the reading and extraction (Gemini 4 Neon, GPT-6.2 Sol, Claude Sonnet 5.5; Claude Opus 5.5 only as second quality-signal rater), checked by PyMuPDF and the decision models. The local models listed below (Chandra OCR 2, OXR-1.0, Inkling 2 Mini, Gemma 4 and the backups) are **not planned**: they were never installed and may not reach the needed accuracy. Accuracy comes first. Inkling 2 Small on Tinker stays for picking between EVD drafts and merge judgments, run in parallel because it has no batch mode. Batch calls go through `pipeline/scripts/llm_batch.py` (Anthropic Message Batches, OpenAI Batch, Gemini Batch).
 
 > [!note] Models for each role (JP, 2026-11-20)
 > | Role | Model | Open or closed | Runs |
 > |---|---|---|---|
 > | Reading, extracting, drafting | **Gemini 4 Neon** (Google) | Closed | API |
-> | Adjudicating, demanding judgments, EVD node-detail check | **Claude Opus 5.5** (Anthropic) | Closed | API |
+> | Adjudicating, demanding judgments | **Claude Sonnet 5.5** (Anthropic; `adjudicate` role); the EVD node-detail check is Gemini 4 Neon (Medium); Claude Opus 5.5 only rates quality signals (second rater) | Closed | API |
 > | First extraction pass | **Inkling 2 Mini** (Thinking Machines Lab) and **Gemma 4** (Google) | Open | Locally on JP's Framework PC |
 > | Extraction backups (only if needed later, for speed or quality) | **Ripple-65B Preview** (Ricursive Intelligence) and **Reflection Beam** (Reflection AI) | Open | Called through hosted APIs (Beam is too large to run locally; JP, 2026-11-20) |
 > | OCR | **Chandra OCR 2** (Datalab) and **OXR-1.0**, plus the PDF text layer | Open | Locally |
@@ -300,10 +300,10 @@ Measured on the 27 seed PDFs (`pdf_pages.py` text, the Claude and Gemini token c
 |---|---|---|---|---|
 | PICOST extraction | Gemini 4 Neon, High thinking | whole PDF, 7,000 to 84,000 | 24,000 + 1,000 per page, at most 64,000 (34,000 at 10 pages, 42,000 at the 18-page median, 64,000 from 40 pages) | measured at 10 pages with 12 findings: 27,317 tokens (about 11,000 visible JSON, 16,000 thinking); the per-page growth is an extrapolation to check on the first batch of four |
 | Independent recheck | GPT-6.2 Sol | only the cited pages plus one on each side (usually 3 to 9 pages) | 3,000 + 1,000 per flagged finding, at most 16,000 | measured about 670 per finding |
-| Adjudication | Claude Opus 5.5 | the same excerpt plus both readings | 1,000 + 450 per disputed finding, at most 8,000 | measured about 226 per finding |
+| Adjudication | Claude Sonnet 5.5 (was Opus 5.5 before 2026-11-27) | the same excerpt plus both readings | 1,000 + 450 per disputed finding, at most 8,000 | measured about 226 per finding |
 | EVD draft, critique and revision (three authors, up to two rounds) | Claude Sonnet 5.5, GPT-6.2 Sol, Gemini 4 Neon (Medium) | card about 3,000 (a critique round adds the three drafts, about 5,000) | draft 3,000; critique plus revision 4,000 | about 0.5k visible plus thinking |
 | Draft vote | Sol and Sonnet 5.5 decide (Neon breaks ties) | card, three drafts, span about 3,500 | 2,000 each; Inkling 3,000 (includes its reasoning) | |
-| Node-detail check | Claude Opus 5.5 | draft, span, crop about 4,000 | 4,000 | |
+| Node-detail check | Gemini 4 Neon (was Opus 5.5 before 2026-11-27) | draft, span, crop about 4,000 | 4,000 | |
 | Crop QA | GPT-6.2 Sol (vision) | one image, checklist | 1,500 | |
 | Decision models | d1.2-ultra (text and images), Decider 1.3 (text) | page image or passage | not applicable | priced per call |
 
@@ -314,12 +314,12 @@ Two changes follow from the measurements. (1) The extraction prompt now sorts fi
 |---|---|---|---|
 | Checks, decision models | Perplexity Decider 1.3, Liquid d1.2-ultra | not applicable | two calls per finding; cents per paper |
 | Checks, vision | GPT-6.2 Sol (images) | 1,500 | every finding (pass, fail or cannot verify) |
-| Checks, disputes | Claude Opus 5.5 (image) | 3,000 | only where Sol and the checks disagree |
+| Checks, disputes | Claude Sonnet 5.5 (image; was Opus 5.5 before 2026-11-27) | 3,000 | only where Sol and the checks disagree |
 | Draft, round 0 | Sonnet 5.5, Sol, Neon (Medium) | 9,000 | all nodes of a paper in one request per model |
 | Draft, critique and revision | Sonnet 5.5, Sol, Neon (Medium) | 14,000 | each sees all three first drafts, anonymous and shuffled |
 | Draft, vote | Sol and Sonnet | 5,000 | Neon tie-break 3,000, only for split nodes |
 | Draft, node-detail check | the cheaper of Sol and Sonnet that did not write the winner | 6,000 | one request per checker per paper |
-| Quality signals | Opus 5.5, Sol, Neon (Medium) | 9,000 | 25 signals per paper, one request per rater |
+| Quality signals | Neon and Opus 5.5 rate, Sol adjudicates (all Medium; JP, 2026-11-28) | 9,000 | 25 signals per paper, one request per rater |
 
 Cost so far (measured only on a one-page synthetic paper, standard mode): $0.61 for extraction, checks, drafting of 4 nodes and 25 quality signals. Rough planning figures per paper in standard mode: checks about $0.15, drafting about $1.9 (it grows with the number of nodes), quality signals about $0.25 plus $0.015 per page; batch mode is half. For the four-paper seed pilot the full pipeline is therefore about $6.7 in batch mode and $13 in standard mode, above the $5.55 cap. The pilot replaces these guesses with measurements.
 
@@ -343,6 +343,10 @@ Cost so far (measured only on a one-page synthetic paper, standard mode): $0.61 
 
 **LIVES-DP Explorer (2026-11-27).** An interactive page (30 steps in 7 phases; tool type, cost per paper, time and the evidence behind each accuracy figure) is at https://claude.ai/artifact/L5EBs2wZX1fiRkXUJH7WnA (private; source `pipeline/docs/lives-dp-explorer.html`). No step is scored against JP's labels yet.
 
+**Superseded in part 2026-11-28 (JP): quality-signal and TRIPOD rows are rated by Neon and Opus 5.5 (both medium), Sol (medium) adjudicates differences, and Opus 5.5 has no other role. Where the paragraph below says Neon alone rates or that the Opus role is gone, this note applies.**
+
 **Model procedure now in config (JP, 2026-11-27, later; supersedes the lean plan above where they differ; still pending validation by JP's labels).** Extraction Neon; second reading Sol; settling disagreements Sonnet 5.5; the Opus 5.5 role is gone (no role uses it; vision disputes go to Sonnet 5.5). Quality-signal and TRIPOD rows: Neon (high) rates, a low-confidence row goes to Sol (high), and if Sol is also unsure the row is marked needs_human. Drafting: Sol drafts alone (no critique, no vote, no tiebreak); Neon (medium) runs the node-detail check; EVD rework by Neon (medium) fixes errors only and lists each change. Verification: Perplexity Decider 1.3, Liquid d1.2-ultra (d1.3-ultra when available) and bison-1 (shadow) score every item; the judge is never the model that produced the item (Sol judges Neon's items and Neon's ratings; Neon judges Sol's fallback ratings); quote screenshots are read by Sol (low), not by the extractor. Items are flagged for human examination when the judge scores below 0.75, when a decision model scores below 0.5 and the judge does not pass it, or when the judge and the decision-model majority disagree. Grouping: EmbeddingGemma 2 plus Neon (medium). Sorting of sampled revisions to note: Neon (low), on request only. The local Gemma 4 12B QAT test was dropped: on the 24 GB laptop it needed 435 and 508 seconds for two items (2,500 tokens each, about 5 tokens per second) and slowed the machine. Inkling 2 Mini is 16.1 GB at 4-bit (MLX) and was not tried. Estimated cost per paper with these roles, from old token logs, batch prices: $2.32 pooled over four papers (range 1.79 to 2.98); about $2.91 when the stages configured as standard mode are priced at list price. Target: at most $2.49.
 
 **Table checks and PyMuPDF version (2026-11-27).** `scripts/methods_table_check.py` compares a Methods table copied into a vault page with the source cells (MinerU first, PyMuPDF and python-docx as fallback) and writes an audit record per table (PDF hash, page, box, parser per cell, repair rules, per-cell result, crop). In the test, a planted one-digit change was caught and reformatted correct copies (0.4, .9, an en dash) were not flagged. It has not been run on a real vault page yet. PyMuPDF 1.27.2.3 finds only 232 of 463 verified table values; PyMuPDF 2.2 with pymupdf-layout finds 463. `requirements.txt` now pins 2.2, and the table work must run under that version (the selftest passes under it).
+
+| Dataset host APIs (Figshare, Dataverse, OpenNeuro, Mendeley Data, Kaggle, Zenodo, OSF, Hugging Face, Dryad), GitHub, GitLab and Codeberg APIs | Dataset and repository checks without keys (GitHub uses `gh auth token`, 5,000 calls an hour) | `pipeline/scripts/provenance/data_checker.py`, `github_data_checker.py`, `code_checker.py` (JP, 2026-11-28) |

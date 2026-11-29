@@ -55,7 +55,7 @@ def polish(ws, header_row=1, jp_from=None, image_cols=(), keep_widths=(), header
     top, bottom = header_row + 1, ws.max_row; ncol = ws.max_column
     thin = Side(style='medium', color=RULE); stripe = PatternFill('solid', fgColor=STRIPE); jpf = PatternFill('solid', fgColor=JP_FILL)
     for col in range(1, ncol + 1):
-        letter = get_column_letter(col); head = ws.cell(header_row, col).value; vals = [ws.cell(r, col).value for r in range(top, bottom + 1)]
+        letter = get_column_letter(col); head = ws.cell(header_row, col).value; vals = [(0 if isinstance(v, str) and v.startswith('=') else v) for v in (ws.cell(r, col).value for r in range(top, bottom + 1))]   # a formula counts as a number (its text is not what is shown)
         is_img = col in image_cols; kind = 'brief' if is_img else kind_of(vals); is_jp = bool(jp_from and col >= jp_from)
         if is_jp and kind == 'number': kind = 'brief'
         h = 'center' if kind in ('number', 'brief') else 'left'; indent = 1 if h == 'left' else 0
@@ -82,7 +82,7 @@ def polish(ws, header_row=1, jp_from=None, image_cols=(), keep_widths=(), header
         lines = 1
         for c in range(1, ncol + 1):
             v = ws.cell(r, c).value
-            if c in image_cols or not isinstance(v, str) or not ws.cell(r, c).alignment.wrap_text: continue
+            if c in image_cols or not isinstance(v, str) or v.startswith('=') or not ws.cell(r, c).alignment.wrap_text: continue
             lines = max(lines, sum(max(1, math.ceil(len(par) / max(widths[c] * 0.95, 5))) for par in v.split('\n')))
         if lines > 1: ws.row_dimensions[r].height = min(lines, max_lines) * 15 + 6
     return ws

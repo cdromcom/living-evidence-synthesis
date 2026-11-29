@@ -27,6 +27,8 @@ QS_FALLBACK = [(R['qs_fallback']['key'], R['qs_fallback']['model'], R['qs_fallba
 QS_MAX = bool(C.PIPE.get('quality_signals', {}).get('max_accuracy'))   # JP, 2026-11-27: true = maximum accuracy (three raters, every verifier judges every rating)
 QS_CASCADE = len(RATERS) == 1 and bool(QS_FALLBACK) and not QS_MAX      # one rater; low confidence goes to the fallback rater; low again goes to JP
 QS_ADJ = R['qs_adjudicator']
+# JP, 2026-11-28: these rows take their answer from the TRIPOD-LLM table (src_sections.signals_table), so the raters no longer rate them again; the definitions stay for older runs and the table generator.
+DERIVED = {'registration', 'protocol', 'ethical-approval', 'funding-disclosure', 'coi-disclosure', 'code-check', 'data-repo-check', 'prompt-engineering'}
 QC_MODEL = C.role_model(R['quote_check']); QC_EFFORT = C.role_effort(R['quote_check'], 'low')   # reads the screenshot of each quote
 short_name = C.short   # 'Sol', 'Neon', 'Sonnet 5.5'
 DM_LOW = CK['dm_low']; DM_SPREAD = CK['dm_spread']; SAMPLE = CK['sample']    # first guesses; calibrate on JP's labels (pipeline/config/pipeline.json)
@@ -538,11 +540,10 @@ SIGNALS = {  # signal id: (what it asks, allowed values)
     'chance-corrected-metrics': ('Are chance-corrected metrics (kappa, MCC) used where the classes are imbalanced?', 'addressed | partial | not-addressed'),
     'multiple-comparisons': ('Is multiple testing handled?', 'addressed | partial | not-addressed'),
     'data-leakage': ('Is leakage of test data into training or prompts ruled out?', 'addressed | partial | not-addressed | unresolved'),
-    'statistical-power': ('Is there a power analysis showing the sample is adequate? (rate adequate only if the paper has one)', 'adequate | not-addressed'),
+    'statistical-power': ('Sample Size Justification: does the paper give any justification for the sample size it used (a power analysis, a stated rule, a practical constraint, a reference to an earlier study)? Rate justified if any justification is given; do not judge whether it is good.', 'justified | not-justified'),
     'effect-size': ('Are effect sizes reported?', 'addressed | partial | not-addressed'),
     'exact-p-values': ('Are exact p-values reported?', 'addressed | partial | not-addressed'),
     'spin': ('Do the abstract and conclusions claim more than the results support?', 'addressed | partial | not-addressed'),
-    'sample-size-estimation': ('Was the sample size estimated or justified before the study (a stated calculation or rule)?', 'done | not-done'),
     'study-type': ('Is the study exploratory (no pre-stated hypotheses or analysis plan) or confirmatory (pre-stated hypotheses tested)?', 'exploratory | confirmatory'),
     'registration': ('Was the study preregistered?', 'not-applicable | not-disclosed | disclosed'),
     'protocol': ('Is a study protocol available?', 'not-applicable | not-disclosed | disclosed'),
@@ -577,7 +578,7 @@ def stage_qs(M, mode):
     key = 'qs'; st = M.m['stage_log'].setdefault(key, {})
     if st.get('status') == 'done': return
     t0 = time.time(); st.setdefault('started_utc', time.strftime('%Y-%m-%dT%H:%M:%S+00:00', time.gmtime()))
-    GROUPS = {'q': [k for k in SIGNALS if not k.startswith('tripod-')], 't': [k for k in SIGNALS if k.startswith('tripod-')]}   # two requests per rater: one thinking budget for the 27 quality signals and one for the 40 TRIPOD-LLM rows (a single request ran out of tokens on a long paper)
+    GROUPS = {'q': [k for k in SIGNALS if not k.startswith('tripod-') and k not in DERIVED], 't': [k for k in SIGNALS if k.startswith('tripod-')]}   # two requests per rater: one thinking budget for the 27 quality signals and one for the 40 TRIPOD-LLM rows (a single request ran out of tokens on a long paper)
     def sysfor(ks): return prompt('rate-signals-v3.md').replace('{SIGNALS}', '\n'.join(f'- `{k}`: {SIGNALS[k][0]} Allowed values: {SIGNALS[k][1]}.' for k in ks))
     sysg = {g: sysfor(ks) for g, ks in GROUPS.items()}; st['prompt'] = 'pipeline/prompts/rate-signals-v3.md'; reqs = []
     for ck, p in M.m['papers'].items():
@@ -592,6 +593,7 @@ def stage_qs(M, mode):
             j = safe_json(res_.get(kk) or L.Res('', False)); got.update({x.get('signal'): x for x in (j or {}).get('ratings', []) if isinstance(x, dict)})
         rows = []
         for sg in SIGNALS:
+            if sg in DERIVED: continue
             if only and sg not in only: continue
             x = got.get(sg); qstart = ((x or {}).get('quote_start') or '').strip(); qend = ((x or {}).get('quote_end') or '').strip(); raw_q = ''; src = 'quote'; pg_ = (x or {}).get('page')
             if qstart:   # anchors (rate-signals-v2 and v3): the quote is the PDF's own text between the two anchors
@@ -612,7 +614,7 @@ def stage_qs(M, mode):
         doc = fitz.open(ex(p['pdf'])); raw = []
         for r in [x[0] for x in RATERS]: raw += read(ck, p, res, r, doc, [f'{ck}__qs-{r}-{g}' for g in GROUPS])
         doc.close(); raws[ck] = raw
-        disputes[ck] = [] if (len(RATERS) >= 3 or QS_CASCADE) else [sg for sg in SIGNALS if len({x['rating'] for x in raw if x['signal'] == sg}) > 1 or any(x['rating'] not in allowed[sg] for x in raw if x['signal'] == sg)]   # the two raters differ (or one gave no valid rating)
+        disputes[ck] = [] if (len(RATERS) >= 3 or QS_CASCADE) else [sg for sg in SIGNALS if sg not in DERIVED and len({x['rating'] for x in raw if x['signal'] == sg}) > 1 or any(x['rating'] not in allowed[sg] for x in raw if x['signal'] == sg)]   # the two raters differ (or one gave no valid rating)
     fb_need = {}; fb_by = {}
     if QS_CASCADE:   # the one rater's low-confidence (or invalid) ratings go to the fallback rater, blind (it does not see the first rating)
         fb_key, fb_model, fb_eff = QS_FALLBACK[0]; reqs = []
@@ -639,6 +641,7 @@ def stage_qs(M, mode):
             doc = fitz.open(ex(p['pdf'])); raw += read(ck, p, res3, QS_ADJ['key'], doc, [f'{ck}__qs-{QS_ADJ["key"]}'], only=set(disputes[ck])); doc.close()
         agg = []
         for sg in SIGNALS:
+            if sg in DERIVED: continue
             if QS_CASCADE:
                 first = next(x for x in raw if x['signal'] == sg and x['rater'] == RATERS[0][0]); fb = next((x for x in raw if x['signal'] == sg and x['rater'] == QS_FALLBACK[0][0]), None) if sg in fb_need[ck] else None
                 if sg in fb_need[ck] and fb is None: fb = {'rating': 'no answer', 'confidence': ''}

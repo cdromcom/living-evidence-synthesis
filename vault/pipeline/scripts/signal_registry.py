@@ -15,7 +15,7 @@ SIGNAL_TAGS = {
     'baseline-adequacy': 'rigor/baseline-adequacy', 'human-baseline': 'rigor/human-baseline', 'train-dev-test': 'rigor/train-dev-test',
     'ablation-experiments': 'rigor/ablation-experiments', 'prompt-engineering': 'rigor/prompt-engineering', 'confidence-intervals': 'rigor/confidence-intervals',
     'chance-corrected-metrics': 'rigor/chance-corrected-metrics', 'multiple-comparisons': 'rigor/multiple-comparisons', 'data-leakage': 'rigor/data-leakage',
-    'statistical-power': 'rigor/statistical-power', 'sample-size-estimation': 'rigor/sample-size-estimation', 'study-type': 'rigor/study-type',
+    'statistical-power': 'rigor/statistical-power', 'study-type': 'rigor/study-type',
     'effect-size': 'transparency/effect-size', 'exact-p-values': 'transparency/exact-p-values', 'spin': 'integrity/spin',
     'registration': 'top/study-registration', 'protocol': 'top/study-protocol', 'ethical-approval': 'integrity/ethical-approval',
     'funding-disclosure': 'integrity/funding-disclosure', 'coi-disclosure': 'integrity/coi-disclosure', 'code-check': 'top/code-check', 'data-repo-check': 'top/repository-check',
@@ -25,10 +25,10 @@ TOOL_SIGNAL_TAGS = {'code-quality-fair': 'top/code-quality-fair', 'data-quality-
 # provenance item ids (provenance/store.py) that bear on each signal
 TOOL_CHECKS = {
     'registration': ['registration', 'links'], 'protocol': ['registration', 'links'], 'code-check': ['code-repo', 'links'], 'code-quality-fair': ['fair-code', 'code-repo'],
-    'data-repo-check': ['data-repo', 'links'], 'data-quality-fair': ['fair-data', 'data-repo'], 'funding-disclosure': ['funding-affiliations'], 'coi-disclosure': ['funding-affiliations'],
-    'statistic-accuracy': ['stat-checks'], 'reproducibility': ['code-repo', 'links'], 'prompt-engineering': ['links'],
+    'data-repo-check': ['data-repo', 'links'], 'data-quality-fair': ['fair-data', 'fair-data-github', 'data-repo'], 'funding-disclosure': ['funding-affiliations'], 'coi-disclosure': ['funding-affiliations'],
+    'statistic-accuracy': ['stat-checks'], 'ai-writing-check': ['ai-writing'], 'reproducibility': ['code-repo', 'links'], 'prompt-engineering': ['links'],
 }
-OPTIONAL_TAGS = {'rigor/statistical-power'}   # only written when the paper has a power analysis (Quality-signals-spec.md)
+OPTIONAL_TAGS = set()   # Sample Size Justification (rigor/statistical-power) is rated for every paper since 2026-11-28
 REQUIRED = sorted(set(SIGNAL_TAGS.values()) - OPTIONAL_TAGS)
 
 
@@ -40,7 +40,7 @@ def labels():
 def label_for(sig):
     if sig.startswith('tripod-'):
         import tripod_items; return tripod_items.label(sig)
-    return labels().get(sig) or {'data-repo-check': 'Dataset check', 'sample-size-estimation': 'Sample-size estimation', 'study-type': 'Study type'}.get(sig) or sig.replace('-', ' ').capitalize()
+    return labels().get(sig) or {'data-repo-check': 'Dataset check', 'study-type': 'Study type'}.get(sig) or sig.replace('-', ' ').capitalize()
 
 
 def vault_tags(citekey):
@@ -55,16 +55,15 @@ def vault_tags(citekey):
     return out
 
 
-def resolve_citekey(folder_name, title='', year=''):
-    """Vault citekey for a run folder such as 'Sarol-et-al-2024-Assessing-citation-integrity' (first author, year, title words)."""
-    first = re.match(r'([A-Za-zÀ-ɏ]+)', folder_name).group(1).lower(); ym = re.search(r'(20\d\d)', folder_name) or re.search(r'(20\d\d)', str(year)); yr = ym.group(1) if ym else ''
-    words = {w for w in re.findall(r'[a-z]{4,}', (title or folder_name).lower())}; best = (0, None)
-    for p in [q for d in SRC_DIRS for q in d.glob('@*.md')]:
-        ck = p.stem[1:]
-        if not ck.lower().startswith(first) or (yr and yr not in ck): continue
-        score = sum(1 for w in words if w in ck.lower()) + 0.5
-        if score > best[0]: best = (score, ck)
-    return best[1]
+def resolve_citekey(folder_name, title='', year='', doi='', authors=''):
+    """Vault citekey of a paper (shared with write_src.py): an existing source page by DOI or by <first author><title words><year>, then OpenAlex and Crossref, then a new key made with the vault convention; None only when there is no author, title or year (citekey_resolver.py)."""
+    import citekey_resolver as CR
+    if not authors:   # a run folder such as 'Sarol-et-al-2024-Assessing-citation-integrity' names the first author
+        m = re.match(r'([A-Za-zÀ-ɏ\-]+)-et-al', folder_name); authors = m.group(1) if m else ''
+    m = re.match(r'.*?-et-al-(20\d\d)-(.+)$', folder_name)   # the folder name also carries the year and the first title words
+    if m:
+        year = year or m.group(1); title = title or m.group(2).replace('-', ' ')
+    return CR.resolve({'title': title, 'authors': authors, 'year': year, 'doi': doi}, folder_name)['citekey']
 
 
 def vault_tripod(citekey):

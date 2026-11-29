@@ -63,7 +63,7 @@ Every EVD has a tier against the research question: **primary** (answers the RQ 
 
 Quotes and screenshots are required not only for EVD results but for **every table, figure or design detail cited anywhere**: EVD Methods Context (What / How / Who), EVD Other Notes tables, SRC pages (the TRIPOD-LLM table's Quote column, the Quality Appraisal rows, methods summaries) and any other node. The earlier pages cited method and sample numbers without grounding them; do not repeat that. For each:
 - a verbatim quote with its printed page, and, when the evidence is a table or figure, a line `> Grounding table (Table N, p. X): <one-line caption>` followed by the crop `> ![[<citekey>-table<N>-p<PDFpage>-<idx>.png]]` (cropped to the table or figure and its caption, all rows, columns and panels, per the grounding rules below);
-- the same crop QA as EVD crops (Sol checks it; Opus 5.5 also checks multi-page crops);
+- the same crop QA as EVD crops (Sol checks it; Sonnet 5.5 settles disputes);
 - on SRC tables, the cited `(Table N, p. X)` next to each value and the crop embedded under the table, so a reader can verify every row.
 
 ### EVD template body
