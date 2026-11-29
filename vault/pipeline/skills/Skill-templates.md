@@ -94,6 +94,8 @@ nodeID: <UUIDv7 — generate with `python3 -c "import uuid; print(uuid.uuid7())"
 
 ## Methods Context
 
+**Line breaks (JP, 2026-11-29):** when a callout in Methods Context carries several PICOST elements (design, outcome, tools, comparison, timeframe, population), each element is its own paragraph inside the callout, separated by a `>` line, so the box is easy to skim. Never run them together on one line. `write_nodes.py` does this.
+
 ### What?
 
 > **Study design:** <e.g., RCT / cross-sectional benchmark / corpus-annotation study / few-shot LLM evaluation>. **Method type:** <how the measurement was made>. **Tools:** <models, frameworks, instruments, datasets>. **Dependent variable(s):** <outcome measured>. **Independent variable(s) / covariates:** <conditions varied or controlled>.
