@@ -69,7 +69,7 @@ check('good page: no flag for a human to examine', flags == [], flags)
 check('the Summary has 100 to 125 words and no citation', v['summary']['ok'] and 100 <= v['summary']['words'] <= 125 and v['summary']['citations'] == 0, v['summary'])
 check('good page: every number found in the paper, the quote located on the cited page, the table matched', all(x['status'] == 'found_in_paper' for x in v['numbers']) and v['quotes'][0]['found'] and v['quotes'][0]['page_ok'] is True and v['tables'][0]['matched'] == v['tables'][0]['cells'] == 12, (v['numbers'], v['quotes'], v['tables']))
 check('good page: the three node ids are linked', v['links']['used'] == ['E-F1', 'Q-Q1', 'V-V1'] and not v['links']['unknown_ids'])
-check('node links become vault links with the type and the id (an EVD is linked by its short headline)', '[[sysrev/dgraph/evidence/EVD - Design|EVD E-F1 - Alpha reached 0.90 accuracy on PRISMA reviews.]]' in body and '[[sysrev/dgraph/questions/QUE - How accurate is Alpha|QUE Q-Q1 - How accurate is Alpha]]' in body)
+check('node links become vault links with the type and the id (an EVD is linked by its short headline)', '[[sysrev/dgraph/evidence/EVD - Alpha beat Beta|EVD E-F1 - Alpha reached 0.90 accuracy on PRISMA reviews.]]' in body and '[[sysrev/dgraph/questions/QUE - How accurate is Alpha|QUE Q-Q1 - How accurate is Alpha]]' in body)
 check('a good page passes the style rules', v['style'] == [], v['style'])
 
 wrong = GOOD.replace('112 reviews in total', '121 reviews in total')
@@ -137,7 +137,7 @@ jt = json.loads(W.judge_text(bl, {'E-F1': {'id': 'E-F1', 'source_id': 'F1', 'sta
 check('the judge input holds the bullet, the EVD node, the finding numbers and the spans', jt['bullets'][0]['finding']['spans'] == ['span'] and jt['bullets'][0]['evd_node']['statement'] == 'S' and 'Alpha beat Beta' in jt['bullets'][0]['bullet'])
 import node_names as NN
 long_evd = {'id': 'E-F2', 'type': 'EVD', 'statement': 'word ' * 80}
-check('node_names: the vault path stays at 150 characters or less, the stem starts with the type, the link carries the type, the id and the full title', len(f'sysrev/dgraph/evidence/{NN.node_stem(long_evd)}.md') <= 150 and NN.node_stem(long_evd).startswith('EVD - ') and NN.node_link(NODES['E-F1']) == '[[sysrev/dgraph/evidence/EVD - Alpha reached 0.90 accuracy on PRISMA reviews|EVD E-F1 - Alpha reached 0.90 accuracy on PRISMA reviews.]]')
+check('node_names: the vault path stays at 150 characters or less, the stem starts with the type, the link carries the type, the id and the full title', len(f'sysrev/dgraph/evidence/{NN.node_stem(long_evd)}.md') <= 150 and NN.node_stem(long_evd).startswith('EVD - ') and NN.node_link(NODES['E-F1']) == '[[sysrev/dgraph/evidence/EVD - Alpha beat Beta|EVD E-F1 - Alpha reached 0.90 accuracy on PRISMA reviews.]]')
 check('write_src links use the same node_names function', W.N is NN and '[[sysrev/dgraph/questions/' in W.resolve_links_keep_embeds('[[Q-Q1]]', NODES)[0])
 # one batch for all papers, saved answers reused, manifest label with a note, calls.jsonl note
 import json as _j, shutil
