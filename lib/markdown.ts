@@ -32,6 +32,7 @@ const CALLOUT_LABELS: Record<string, string> = {
   quote: "Quote",
   abstract: "Summary",
   example: "Example",
+  grounding: "Grounding screenshot",
 };
 
 /**
@@ -53,6 +54,8 @@ const CALLOUT_ICONS: Record<string, string> = {
   quote: '<path d="M7 8.5c-1.7 0-3 1.3-3 3v1c0 1.7 1.3 3 3 3M7 8.5v7M17 8.5c-1.7 0-3 1.3-3 3v1c0 1.7 1.3 3 3 3M17 8.5v7"/>',
   abstract: '<path d="M6 4.5h9l3 3V19a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V5.5a1 1 0 0 1 1-1Z"/><path d="M8.5 9.5h7M8.5 13h7M8.5 16.5h4"/>',
   example: '<rect x="4" y="5.5" width="16" height="12" rx="1.5"/><path d="M4 9h16M9 9v8.5"/>',
+  // a spade (shovel) for "grounding": the screenshot dug out of the source paper
+  grounding: '<path d="M14.5 3.5l6 6M13 5l6 6-2.5 2.5-6-6z"/><path d="M11 8.5L4 15.5a2.1 2.1 0 0 0 0 3l1.5 1.5a2.1 2.1 0 0 0 3 0L15.5 13"/>',
 };
 
 function calloutIconSvg(type: string): string {
@@ -165,7 +168,7 @@ function transformCallouts(md: string): string {
       i++;
       continue;
     }
-    const [, rawType, , titleRest] = m;
+    const [, rawType, marker, titleRest] = m;
     const type = rawType.toLowerCase();
     const label = CALLOUT_LABELS[type] || rawType;
     const title = titleRest.trim();
@@ -177,21 +180,33 @@ function transformCallouts(md: string): string {
     }
     // allow a single blank line to continue the callout as blockquote
     // (already handled by the >? regex requiring '>' prefix)
-    const innerHtml = marked.parse(bodyLines.join("\n").trim(), {
+    let innerHtml = marked.parse(bodyLines.join("\n").trim(), {
       async: false,
     }) as string;
+    // A grounding screenshot sits inside its own foldable callout, so it must not also be folded as a figure embed.
+    if (type === "grounding") innerHtml = innerHtml.replace(/<p>\s*(<img [^>]*>)\s*<\/p>/g, '<figure class="grounding-img">$1</figure>');
     // Titles can carry inline markdown (e.g. `> [!success] **TL;DR**`) — parse
     // it instead of escaping, so it renders as `<strong>TL;DR</strong>`
     // rather than literal asterisks.
-    const titleHtml = title ? (marked.parseInline(title, { async: false }) as string) : "";
-    out.push(
-      `<div class="callout callout-${escapeAttr(type)}">` +
-        `<div class="callout-title">${calloutIconSvg(type)}<span>${escapeHtml(label)}${
-          title ? `: ${titleHtml}` : ""
-        }</span></div>` +
-        `<div class="callout-body">${innerHtml}</div>` +
-        `</div>`
-    );
+    const titleHtml = title ? (marked.parseInline(title.replace(/^🪏\s*/, ""), { async: false }) as string) : ""; // the spade emoji is for Obsidian; the page draws its own icon
+    const titleInner = `${calloutIconSvg(type)}<span>${type === "grounding" ? "" : escapeHtml(label) + (title ? ": " : "")}${titleHtml || (type === "grounding" ? escapeHtml(label) : "")}</span>`;
+    // Obsidian's fold marker: `[!type]-` starts collapsed, `[!type]+` starts open, no marker is a plain box.
+    // A foldable callout is a native <details>, so it opens and closes without script.
+    if (marker === "-" || marker === "+") {
+      out.push(
+        `<details class="callout callout-${escapeAttr(type)} callout-foldable"${marker === "+" ? " open" : ""}>` +
+          `<summary class="callout-title">${titleInner}</summary>` +
+          `<div class="callout-body">${innerHtml}</div>` +
+          `</details>`
+      );
+    } else {
+      out.push(
+        `<div class="callout callout-${escapeAttr(type)}">` +
+          `<div class="callout-title">${titleInner}</div>` +
+          `<div class="callout-body">${innerHtml}</div>` +
+          `</div>`
+      );
+    }
   }
   return out.join("\n");
 }
