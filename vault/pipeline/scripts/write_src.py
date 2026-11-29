@@ -117,7 +117,7 @@ def system_prompt(file=None):
 # ------------------------------------------------------------------ links
 def resolve_links(text, nodes):
     """Turns [[E-F4]] into a vault link to the node, written as [[sysrev/dgraph/evidence/EVD - <title>|EVD E-F4]]. Returns (text, used ids, unknown links). Unknown ids stay as typed so a reader sees them."""
-    used, unknown = [], []
+    used, unknown = [], []; N.set_headlines(nodes, text)   # EVD and CVT files are named by their short headline
     def sub(m):
         i = m.group(1).strip()
         if i in nodes: used.append(i); return N.node_link(nodes[i])

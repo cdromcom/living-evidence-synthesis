@@ -13,7 +13,7 @@ title: "Can state-of-the-art LLMs reliably detect errors in published scientific
 ### Key Papers Asking Question
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@sonWhenAICoScientists2025]]
+> [[source/@sonWhenAICoScientists2025]]
 
 ### Snippet: Quote(s) & Screenshots
 

@@ -21,7 +21,7 @@ title: The novelty prediction dataset was limited to ICLR machine learning confe
 
 ## Source
 
-[[sysrev/dgraph/source/@wuAutomatedNoveltyEvaluationa]]
+[[source/@wuAutomatedNoveltyEvaluationa]]
 
 ### Limitation
 

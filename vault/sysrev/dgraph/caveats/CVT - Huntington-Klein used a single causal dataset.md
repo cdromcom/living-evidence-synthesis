@@ -22,7 +22,7 @@ title: The Huntington-Klein study used a single causal dataset limiting the scop
 
 ## Source
 
-[[sysrev/dgraph/source/@huntington-kleinLLMsActRepositories2024]]
+[[source/@huntington-kleinLLMsActRepositories2024]]
 
 ### Limitation
 

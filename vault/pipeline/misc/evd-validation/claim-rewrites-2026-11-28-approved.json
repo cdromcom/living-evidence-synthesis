@@ -1,0 +1,165 @@
+{
+ "papers": [
+  {
+   "run": "2026-11-27_batch02",
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "citekey": "woelfleBenchmarkingHumanAICollaboration2024",
+   "rewrites": [
+    {
+     "replaces": [
+      "C-C1"
+     ],
+     "new": [
+      {
+       "id": "C-C1a",
+       "statement": "LLMs alone appraise reporting quality less accurately than human raters.",
+       "supports": [
+        "E-F1"
+       ],
+       "answers_QUE": [
+        "Q-Q1",
+        "Q-Q3",
+        "Q-Q6"
+       ]
+      },
+      {
+       "id": "C-C1b",
+       "statement": "LLMs alone appraise review methodology less accurately than human raters.",
+       "supports": [
+        "E-F2"
+       ],
+       "answers_QUE": [
+        "Q-Q1",
+        "Q-Q4",
+        "Q-Q6"
+       ]
+      },
+      {
+       "id": "C-C1c",
+       "statement": "LLMs alone are too inaccurate to appraise trial pragmatism.",
+       "supports": [
+        "E-F3",
+        "E-F12"
+       ],
+       "answers_QUE": [
+        "Q-Q1",
+        "Q-Q5",
+        "Q-Q6"
+       ]
+      }
+     ]
+    },
+    {
+     "replaces": [
+      "C-C4"
+     ],
+     "new": [
+      {
+       "id": "C-C4a",
+       "statement": "A human-LLM pair can reduce second-rater workload for reporting appraisal.",
+       "supports": [
+        "E-F8"
+       ]
+      },
+      {
+       "id": "C-C4b",
+       "statement": "A human-LLM pair can reduce second-rater workload for methodological appraisal.",
+       "supports": [
+        "E-F9"
+       ]
+      },
+      {
+       "id": "C-C4c",
+       "statement": "A human-LLM pair does not reduce workload for trial pragmatism appraisal.",
+       "supports": [
+        "E-F10"
+       ]
+      }
+     ]
+    },
+    {
+     "replaces": [
+      "C-C5"
+     ],
+     "new": [
+      {
+       "id": "C-C5",
+       "statement": "Page-image input gives LLMs only a modest advantage in evidence appraisal.",
+       "supports": [
+        "E-F4"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "run": "2026-11-27_batch02",
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "citekey": "bougieGenerativeAdversarialReviews2024a",
+   "rewrites": [
+    {
+     "replaces": [
+      "C-C1",
+      "C-C4"
+     ],
+     "new": [
+      {
+       "id": "C-C1a",
+       "statement": "LLM agents can give human-like review feedback.",
+       "supports": [
+        "E-F1",
+        "E-F2",
+        "E-F3",
+        "E-F13",
+        "E-F14"
+       ],
+       "quote_from": "C-C1"
+      },
+      {
+       "id": "C-C1b",
+       "statement": "LLM agents can predict conference acceptance decisions.",
+       "supports": [
+        "E-F4",
+        "E-F18"
+       ],
+       "quote_from": "C-C4"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "run": "2026-11-27_batch04",
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "citekey": "tyserAIDrivenReviewSystems2024",
+   "rewrites": [
+    {
+     "replaces": [
+      "C-C1"
+     ],
+     "new": [
+      {
+       "id": "C-C1a",
+       "statement": "LLM reviews align well with human reviews in blind human evaluation.",
+       "supports": [
+        "E-F1"
+       ]
+      },
+      {
+       "id": "C-C1b",
+       "statement": "LLM reviews align well with human reviews in automated LLM comparison.",
+       "supports": [
+        "E-F3",
+        "E-F9",
+        "E-F10",
+        "E-F11",
+        "E-F15"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

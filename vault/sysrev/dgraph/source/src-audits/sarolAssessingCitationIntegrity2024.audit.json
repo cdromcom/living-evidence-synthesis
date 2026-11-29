@@ -47,7 +47,7 @@
   "judge_usd_batch_price": 0.0,
   "seconds_submit_to_answer": null
  },
- "date_utc": "2026-11-29T02:40:07+00:00",
+ "date_utc": "2026-11-29T06:56:34+00:00",
  "summary": {
   "flags_for_human_examination": 31,
   "numbers": {
@@ -244,8 +244,6 @@
   },
   "links": {
    "used": [
-    "C-C1",
-    "C-C2",
     "C-C3",
     "C-C4",
     "E-F1",
@@ -2017,7 +2015,7 @@
    },
    "E-F1": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - Fine-tuned PubMedBERT identified citation contexts in PMC-OA biomedical research reports but scored slightly below",
+    "target": "sysrev/dgraph/evidence/EVD - The citation sentence beat the trained selector",
     "label": "EVD E-F1 - Fine-tuned PubMedBERT identified citation contexts in PMC-OA biomedical research reports but scored slightly below the baseline that selected only the citation sentence (F1 score 0.93 vs. 0.94).",
     "headline": "The citation sentence beat the trained selector",
     "level": null,
@@ -2025,7 +2023,7 @@
    },
    "E-F2": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - GPT-3.5-turbo used 5-shot prompting to identify citation contexts in PMC-OA biomedical research reports but scored",
+    "target": "sysrev/dgraph/evidence/EVD - Prompting did not improve context selection",
     "label": "EVD E-F2 - GPT-3.5-turbo used 5-shot prompting to identify citation contexts in PMC-OA biomedical research reports but scored below the baseline that selected only the citation sentence (F1 score 0.89 vs. 0.94).",
     "headline": "Prompting did not improve context selection",
     "level": null,
@@ -2033,7 +2031,7 @@
    },
    "E-F3": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - BM25 with MonoT5 retrieved evidence in PMC-OA biomedical research reports, with full-context queries ahead of",
+    "target": "sysrev/dgraph/evidence/EVD - Longer queries retrieved slightly more evidence",
     "label": "EVD E-F3 - BM25 with MonoT5 retrieved evidence in PMC-OA biomedical research reports, with full-context queries ahead of annotated context and citance alone (recall at 20 0.55 vs. 0.54 vs. 0.53; mean reciprocal rank 0.33 vs. 0.31 vs. 0.32).",
     "headline": "Longer queries retrieved slightly more evidence",
     "level": null,
@@ -2041,7 +2039,7 @@
    },
    "E-F4": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - MultiVerS checked biomedical citations from a corpus of 3063; 20 retrieved sentences did not significantly beat title",
+    "target": "sysrev/dgraph/evidence/EVD - Retrieved evidence raised MultiVerS scores numerically",
     "label": "EVD E-F4 - MultiVerS checked biomedical citations from a corpus of 3063; 20 retrieved sentences did not significantly beat title and abstract (F1 score 0.59 vs. 0.56; accurate 0.69 vs. 0.69; not accurate 0.43 vs. 0.38; irrelevant 0.42 vs. 0.20).",
     "headline": "Retrieved evidence raised MultiVerS scores numerically",
     "level": null,
@@ -2049,7 +2047,7 @@
    },
    "E-F5": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - MultiVerS checked biomedical citations against human labels with top 5, top 10 or top 20 plus training annotations",
+    "target": "sysrev/dgraph/evidence/EVD - Other evidence setups did not improve MultiVerS",
     "label": "EVD E-F5 - MultiVerS checked biomedical citations against human labels with top 5, top 10 or top 20 plus training annotations (F1 score overall, accurate, not accurate, irrelevant 0.58, 0.69, 0.43, 0.37; 0.56, 0.67, 0.41, 0.36; 0.58, 0.69, 0.43, 0.38).",
     "headline": "Other evidence setups did not improve MultiVerS",
     "level": null,
@@ -2057,7 +2055,7 @@
    },
    "E-F6": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - GPT-4 used 4-shot prompting to check biomedical citations from a corpus of 3063 with 5 retrieved sentences, scoring",
+    "target": "sysrev/dgraph/evidence/EVD - GPT-4 scored higher overall but missed errors",
     "label": "EVD E-F6 - GPT-4 used 4-shot prompting to check biomedical citations from a corpus of 3063 with 5 retrieved sentences, scoring higher overall than MultiVerS (F1 score 0.65 overall; 0.80 accurate; 0.09 not accurate; 0.48 irrelevant).",
     "headline": "GPT-4 scored higher overall but missed errors",
     "level": null,
@@ -2065,7 +2063,7 @@
    },
    "E-F7": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - GPT-3.5-turbo-0613 used 4-shot prompting to check biomedical citations from a corpus of 3063 and did not differ",
+    "target": "sysrev/dgraph/evidence/EVD - The smaller prompted model rarely detected errors",
     "label": "EVD E-F7 - GPT-3.5-turbo-0613 used 4-shot prompting to check biomedical citations from a corpus of 3063 and did not differ significantly from MultiVerS (F1 score 0.57 overall; 0.73 accurate; 0.05 not accurate; 0.34 irrelevant).",
     "headline": "The smaller prompted model rarely detected errors",
     "level": null,
@@ -2073,7 +2071,7 @@
    },
    "E-F8": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - MultiVerS checked biomedical citations better with gold evidence than top-20 retrieval, and improved with added gold",
+    "target": "sysrev/dgraph/evidence/EVD - Human-selected evidence improved classification more than context",
     "label": "EVD E-F8 - MultiVerS checked biomedical citations better with gold evidence than top-20 retrieval, and improved with added gold context (F1 score, overall 0.75 to 0.78; accurate 0.79 to 0.80; not accurate 0.52 to 0.57; irrelevant 0.93 to 0.96).",
     "headline": "Human-selected evidence improved classification more than context",
     "level": null,
@@ -2081,7 +2079,7 @@
    },
    "E-F9": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - MultiVerS checked biomedical citations more accurately when its top-20 retriever found at least one human-annotated",
+    "target": "sysrev/dgraph/evidence/EVD - Finding annotated evidence went with more correct predictions",
     "label": "EVD E-F9 - MultiVerS checked biomedical citations more accurately when its top-20 retriever found at least one human-annotated evidence sentence than when it found none (accuracy 63% vs. 51%).",
     "headline": "Finding annotated evidence went with more correct predictions",
     "level": null,
@@ -2089,7 +2087,7 @@
    },
    "E-F10": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - Human raters, the screening benchmark, agreed more on citation context than on evidence or accuracy for 30 biomedical",
+    "target": "sysrev/dgraph/evidence/EVD - Annotators agreed more on context than accuracy",
     "label": "EVD E-F10 - Human raters, the screening benchmark, agreed more on citation context than on evidence or accuracy for 30 biomedical research reports (Cohen's kappa context 0.96; evidence 0.20 to 0.37; accuracy 0.18 to 0.31 from phase one to two).",
     "headline": "Annotators agreed more on context than accuracy",
     "level": null,
@@ -2097,7 +2095,7 @@
    },
    "E-F11": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - Human raters, the screening benchmark, found fewer errors than accurate citations among 3063 biomedical citations in",
+    "target": "sysrev/dgraph/evidence/EVD - Accurate citations outnumbered errors in the sample",
     "label": "EVD E-F11 - Human raters, the screening benchmark, found fewer errors than accurate citations among 3063 biomedical citations in PubMed Central Open Access (1200 errors, 39.18% vs. 1863 accurate, 60.82%; 552 major, 18.02%; 648 minor, 21.16%).",
     "headline": "Accurate citations outnumbered errors in the sample",
     "level": null,
@@ -2105,7 +2103,7 @@
    },
    "E-F12": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - Human raters classified major and minor errors across 3063 PubMed Central Open Access biomedical citations (major 92",
+    "target": "sysrev/dgraph/evidence/EVD - Ambiguous citation style was the most common error",
     "label": "EVD E-F12 - Human raters classified major and minor errors across 3063 PubMed Central Open Access biomedical citations (major 92 contradict, 243 not substantiate, 217 irrelevant; minor 38 misquote, 111 oversimplify, 82 indirect, 417 etiquette).",
     "headline": "Ambiguous citation style was the most common error",
     "level": null,
@@ -2113,7 +2111,7 @@
    },
    "E-F13": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - Raters counted more evidence than context sentences for 3063 citations to 100 biomedical research reports in PubMed",
+    "target": "sysrev/dgraph/evidence/EVD - Annotators marked more evidence than context sentences",
     "label": "EVD E-F13 - Raters counted more evidence than context sentences for 3063 citations to 100 biomedical research reports in PubMed Central Open Access (3791 vs. 3420; 1.24 vs. 1.12 per citation; medians per report 27 citations and 22 citing reports).",
     "headline": "Annotators marked more evidence than context sentences",
     "level": null,
@@ -2121,7 +2119,7 @@
    },
    "E-F14": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - In citations to 100 biomedical research reports in PubMed Central Open Access, minor and major citation errors",
+    "target": "sysrev/dgraph/evidence/EVD - Minor errors were more frequent than major errors",
     "label": "EVD E-F14 - In citations to 100 biomedical research reports in PubMed Central Open Access, minor and major citation errors differed significantly in frequency per report (Student's t-test, p = 0.0085).",
     "headline": "Minor errors were more frequent than major errors",
     "level": null,
@@ -2129,39 +2127,27 @@
    },
    "E-F15": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - Biomedical reviews in PubMed Central Open Access had a slightly lower citation error rate than original research",
+    "target": "sysrev/dgraph/evidence/EVD - Reviews had slightly fewer errors than original reports",
     "label": "EVD E-F15 - Biomedical reviews in PubMed Central Open Access had a slightly lower citation error rate than original research reports, but not significantly so (mean error rate 0.37 vs. 0.4, p = 0.095; mean error types 0.52 vs. 0.54, both 0-4).",
     "headline": "Reviews had slightly fewer errors than original reports",
     "level": null,
     "result": "(tertiary). The mean error rate for citations to reviews was 0.37 versus 0.4 for original research, a nonsignificant difference (p = 0.095; Section 3.1, p. 5). Reviews averaged 0.52 error types per reference article versus 0.54 for original research (Section 3.1, p. 5)."
    },
-   "C-C1": {
-    "type": "CLM",
-    "target": "sysrev/dgraph/claims/CLM - The authors favored fine-tuned MultiVerS with the top 20 retrieved sentences because it performed best on the not",
-    "label": "CLM C-C1 - The authors favored fine-tuned MultiVerS with the top 20 retrieved sentences because it performed best on the not accurate class and second best on the irrelevant class.",
-    "prose": "The authors preferred MultiVerS with the largest retrieved sentence set. It tied for best on not accurate citations and ranked second on irrelevant citations."
-   },
-   "C-C2": {
-    "type": "CLM",
-    "target": "sysrev/dgraph/claims/CLM - GPT-4 performed too poorly on the not accurate class for practical citation screening in the tested setup",
-    "label": "CLM C-C2 - GPT-4 performed too poorly on the not accurate class for practical citation screening in the tested setup.",
-    "prose": "The authors judged the stronger prompted model unsuitable for practical screening in this setup because it rarely identified inaccurate citations."
-   },
    "C-C3": {
     "type": "CLM",
-    "target": "sysrev/dgraph/claims/CLM - MultiVerS classified citation accuracy better when it received human-annotated citation context as well as",
-    "label": "CLM C-C3 - MultiVerS classified citation accuracy better when it received human-annotated citation context as well as human-annotated evidence, suggesting that more precise context selection could help.",
-    "prose": "MultiVerS classified citations better when it received human-selected citation context as well as human-selected evidence. The authors suggest that selecting precise passages could help."
+    "target": "sysrev/dgraph/claims/CLM - Giving NLP models precisely selected citation context improves citation accuracy classification",
+    "label": "CLM C-C3 - Giving NLP models precisely selected citation context improves citation accuracy classification.",
+    "prose": "Giving NLP models precisely selected citation context improves citation accuracy classification."
    },
    "C-C4": {
     "type": "CLM",
-    "target": "sysrev/dgraph/claims/CLM - The tested NLP models were not yet accurate enough for routine citation screening",
-    "label": "CLM C-C4 - The tested NLP models were not yet accurate enough for routine citation screening.",
-    "prose": "The tested models were not accurate enough for routine citation screening. In practice, a future tool could flag citations for human review rather than decide whether they are correct."
+    "target": "sysrev/dgraph/claims/CLM - Current NLP models are not accurate enough for routine citation screening",
+    "label": "CLM C-C4 - Current NLP models are not accurate enough for routine citation screening.",
+    "prose": "Current NLP models are not accurate enough for routine citation screening."
    },
    "V-V1": {
     "type": "CVT",
-    "target": "sysrev/dgraph/caveats/CVT - Annotators without topic-specific expertise achieved only fair agreement on which sentences counted as evidence and",
+    "target": "sysrev/dgraph/caveats/CVT - Limited agreement on the benchmark",
     "label": "CVT V-V1 - Annotators without topic-specific expertise achieved only fair agreement on which sentences counted as evidence and whether citations were accurate.",
     "quote": "\"Our annotation yielded fair inter-annotator agreement for evidence sentence annotation and citation accuracy classification.\" (p. 7)",
     "headline": "Limited agreement on the benchmark",
@@ -2169,7 +2155,7 @@
    },
    "V-V2": {
     "type": "CVT",
-    "target": "sysrev/dgraph/caveats/CVT - The study did not distinguish citations that mattered to the citing report from those included in passing",
+    "target": "sysrev/dgraph/caveats/CVT - Citation importance was not assessed",
     "label": "CVT V-V2 - The study did not distinguish citations that mattered to the citing report from those included in passing.",
     "quote": "\"We did not consider whether or not a citation is significant for the citing article\" (p. 7)",
     "headline": "Citation importance was not assessed",
@@ -2177,7 +2163,7 @@
    },
    "V-V3": {
     "type": "CVT",
-    "target": "sysrev/dgraph/caveats/CVT - The study excluded citations whose relevant evidence appeared in tables, figures, or supplementary material",
+    "target": "sysrev/dgraph/caveats/CVT - Some evidence sources were excluded",
     "label": "CVT V-V3 - The study excluded citations whose relevant evidence appeared in tables, figures, or supplementary material.",
     "quote": "\"We excluded cases in which the relevant evidence was in tables/figures or in Supplementary Material\" (p. 7)",
     "headline": "Some evidence sources were excluded",
@@ -2185,7 +2171,7 @@
    },
    "V-V4": {
     "type": "CVT",
-    "target": "sysrev/dgraph/caveats/CVT - The model evaluation used only three broad classes rather than testing whether models could distinguish specific",
+    "target": "sysrev/dgraph/caveats/CVT - The model labels were broad",
     "label": "CVT V-V4 - The model evaluation used only three broad classes rather than testing whether models could distinguish specific citation errors.",
     "quote": "\"We focused on a three-way classification, whereas our annotation consists of fine-grained labels.\" (p. 7)",
     "headline": "The model labels were broad",
@@ -2193,7 +2179,7 @@
    },
    "V-V5": {
     "type": "CVT",
-    "target": "sysrev/dgraph/caveats/CVT - GPT-3.5-turbo and GPT-4 were tested with only the top five retrieved sentences and slight variations on one",
+    "target": "sysrev/dgraph/caveats/CVT - The prompting comparison was narrow",
     "label": "CVT V-V5 - GPT-3.5-turbo and GPT-4 were tested with only the top five retrieved sentences and slight variations on one hand-written prompt.",
     "quote": "\"However, we only experimented with slight variations on a manual prompt\" (p. 7)",
     "headline": "The prompting comparison was narrow",
@@ -2201,7 +2187,7 @@
    },
    "V-V6": {
     "type": "CVT",
-    "target": "sysrev/dgraph/caveats/CVT - The sentence retriever was not trained on the annotated evidence and missed nearly half of those sentences even when",
+    "target": "sysrev/dgraph/caveats/CVT - The retriever missed annotated evidence",
     "label": "CVT V-V6 - The sentence retriever was not trained on the annotated evidence and missed nearly half of those sentences even when returning its top 20 results.",
     "quote": "\"further improvements might be possible by training a dense retriever using the annotated evidence sentences.\" (p. 7)",
     "headline": "The retriever missed annotated evidence",
@@ -2383,7 +2369,7 @@
  "timing_seconds": {
   "src_write_wait": 0.0,
   "src_judge_wait": 0.0,
-  "src_local": 4.0,
-  "src_paper": 4.0
+  "src_local": 3.8,
+  "src_paper": 3.8
  }
 }

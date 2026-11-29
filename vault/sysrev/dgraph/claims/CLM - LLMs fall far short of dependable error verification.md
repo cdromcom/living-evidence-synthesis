@@ -15,7 +15,7 @@ title: "Current LLMs fall far short of requirements for dependable AI-assisted a
 ### Key Papers Making This Claim
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@sonWhenAICoScientists2025]]
+> [[source/@sonWhenAICoScientists2025]]
 
 ### Snippet: Quote(s) & Screenshots
 

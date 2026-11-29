@@ -15,7 +15,7 @@ title: "RAG augmentation improves LLM limitation identification by grounding gen
 ### Key Papers Making This Claim
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@xuCanLLMsIdentify2025]]
+> [[source/@xuCanLLMsIdentify2025]]
 
 ### Snippet: Quote(s) & Screenshots
 

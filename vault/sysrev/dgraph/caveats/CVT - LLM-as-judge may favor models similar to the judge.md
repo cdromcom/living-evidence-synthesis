@@ -24,7 +24,7 @@ title: The evaluation used LLM-as-judge which may favor outputs from models simi
 
 ## Source
 
-[[sysrev/dgraph/source/@idahlOpenReviewerSpecializedLarge2025]]
+[[source/@idahlOpenReviewerSpecializedLarge2025]]
 
 ### Limitation
 

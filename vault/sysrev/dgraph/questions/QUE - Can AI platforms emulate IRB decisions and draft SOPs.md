@@ -13,7 +13,7 @@ title: "Can AI platforms emulate IRB member decision-making and draft standard o
 ### Key Papers Asking Question
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@sridharanAssessingDecisionMakingCapabilities2024]]
+> [[source/@sridharanAssessingDecisionMakingCapabilities2024]]
 
 ### Snippet: Quote(s) & Screenshots
 

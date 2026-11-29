@@ -22,7 +22,7 @@ title: Prompts and data entry processes for GPT-4 ROBINS-I assessment were devel
 
 ## Source
 
-[[sysrev/dgraph/source/@hasanIntegratingLargeLanguage2024]]
+[[source/@hasanIntegratingLargeLanguage2024]]
 
 ### Limitation
 

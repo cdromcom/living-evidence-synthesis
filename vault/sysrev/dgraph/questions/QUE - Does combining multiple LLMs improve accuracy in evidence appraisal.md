@@ -4,8 +4,8 @@ human_reviewed: no
 status: "test, not validated"
 aliases:
   - "QUE - Does combining multiple LLMs improve accuracy in evidence appraisal?"
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a224db-5f7d-7605-a645-6a8d4abeb2ab
 draftID: Q-Q7
 title: "Does combining multiple LLMs improve accuracy in evidence appraisal?"
@@ -43,10 +43,10 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > [!info] Claims that answer this question, with the evidence under each claim (drafted from the paper; verify before citing)
 
-- [[sysrev/dgraph/claims/CLM - Combined LLM judgments matched human accuracy only when strict agreement thresholds left most items unrated|CLM C-C3 - Combined LLM judgments matched human accuracy only when strict agreement thresholds left most items unrated.]]
-    - [[sysrev/dgraph/evidence/EVD - Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B agreed more with consensus on PRISMA for 112 pediatric|EVD E-F5 · Stricter model agreement improved reporting ratings]]
-    - [[sysrev/dgraph/evidence/EVD - Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B agreed more with consensus on AMSTAR for 112 pediatric|EVD E-F6 · Stricter agreement sent most methods items back]]
-    - [[sysrev/dgraph/evidence/EVD - Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B agreed more with consensus on PRECIS-2 for 56 randomized|EVD E-F7 · Unanimity left few pragmatism ratings to use]]
+- [[sysrev/dgraph/claims/CLM - Combined LLM ratings match human accuracy only when most items are deferred to humans|CLM C-C3 - Combined LLM ratings match human accuracy only when most items are deferred to humans.]]
+    - [[sysrev/dgraph/evidence/EVD - Stricter model agreement improved reporting ratings|EVD E-F5 · Stricter model agreement improved reporting ratings]]
+    - [[sysrev/dgraph/evidence/EVD - Stricter agreement sent most methods items back|EVD E-F6 · Stricter agreement sent most methods items back]]
+    - [[sysrev/dgraph/evidence/EVD - Unanimity left few pragmatism ratings to use|EVD E-F7 · Unanimity left few pragmatism ratings to use]]
 
 ## Refuted By
 

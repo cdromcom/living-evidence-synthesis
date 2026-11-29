@@ -17,7 +17,7 @@ title: "Specialized fine-tuning on peer review data overcomes LLM tendency towar
 ### Key Papers Making This Claim
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@idahlOpenReviewerSpecializedLarge2025]]
+> [[source/@idahlOpenReviewerSpecializedLarge2025]]
 
 ### Snippet: Quote(s) & Screenshots
 

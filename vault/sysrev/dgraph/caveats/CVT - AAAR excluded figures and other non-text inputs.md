@@ -25,7 +25,7 @@ title: The AAAR benchmark excluded non-textual inputs such as figures that are i
 
 ## Source
 
-[[sysrev/dgraph/source/@louAAAR10AssessingAIs2025]]
+[[source/@louAAAR10AssessingAIs2025]]
 
 ### Limitation
 

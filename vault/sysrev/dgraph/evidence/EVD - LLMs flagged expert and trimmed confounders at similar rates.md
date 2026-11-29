@@ -24,7 +24,7 @@ title: "LLMs designated expert-selected confounders in CDP as confounders at sim
 
 ## Source
 
-[[sysrev/dgraph/source/@huntington-kleinLLMsActRepositories2024]]
+[[source/@huntington-kleinLLMsActRepositories2024]]
 
 ## Description
 
@@ -107,7 +107,7 @@ title: "LLMs designated expert-selected confounders in CDP as confounders at sim
 
 LLM confounder designation was highly inconsistent across prompts and models. Cohen's kappa between direct and indirect methods ranged from 0.16 (GPT-o1) to 0.24 (GPT-4o), indicating poor agreement (Fig 9, p. 17). The conclusions (p. 19) add that Trimmed and Non-Confounders variables "are often designated at the same rate, and in some cases at higher rates" than expert confounders.
 
-> [!info] TRIPOD-LLM item 17 (Performance), EVD-specific. For Methods (5a–15) and Results (16a, 16b, 16c, 16d, 18) compliance, see [[sysrev/dgraph/source/@huntington-kleinLLMsActRepositories2024#TRIPOD-LLM reporting]].
+> [!info] TRIPOD-LLM item 17 (Performance), EVD-specific. For Methods (5a–15) and Results (16a, 16b, 16c, 16d, 18) compliance, see [[source/@huntington-kleinLLMsActRepositories2024#TRIPOD-LLM reporting]].
 
 Direct method (with reasoning), share of variables designated as confounder in all 10 iterations (Fig 2, p. 9):
 

@@ -22,7 +22,7 @@ title: Only publicly available web-based LLM interfaces were used rather than AP
 
 ## Source
 
-[[sysrev/dgraph/source/@leucutaRiskBiasAssessment2025]]
+[[source/@leucutaRiskBiasAssessment2025]]
 
 ### Limitation
 

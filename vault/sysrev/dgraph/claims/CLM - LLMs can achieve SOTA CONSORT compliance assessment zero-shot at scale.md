@@ -16,7 +16,7 @@ title: "LLMs can achieve state-of-the-art CONSORT compliance assessment performa
 ### Key Papers Making This Claim
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@srinivasanEvaluatingReportingQuality2025a]]
+> [[source/@srinivasanEvaluatingReportingQuality2025a]]
 
 ### Snippet: Quote(s) & Screenshots
 

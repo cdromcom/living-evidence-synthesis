@@ -17,9 +17,9 @@ title: "General-purpose LLMs produce overly positive peer review recommendations
 ### Key Papers Making This Claim
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@idahlOpenReviewerSpecializedLarge2025]]
+> [[source/@idahlOpenReviewerSpecializedLarge2025]]
 >
-> [[sysrev/dgraph/source/@zhouLLMReliableReviewer2024]]
+> [[source/@zhouLLMReliableReviewer2024]]
 
 ### Snippet: Quote(s) & Screenshots
 

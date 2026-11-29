@@ -22,7 +22,7 @@ title: The LimitGen benchmark focused only on AI research limiting applicability
 
 ## Source
 
-[[sysrev/dgraph/source/@xuCanLLMsIdentify2025]]
+[[source/@xuCanLLMsIdentify2025]]
 
 ### Limitation
 

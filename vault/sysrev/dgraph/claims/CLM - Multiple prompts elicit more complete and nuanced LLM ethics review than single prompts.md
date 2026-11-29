@@ -18,7 +18,7 @@ title: "Multiple prompts elicit more complete and nuanced LLM outputs for ethica
 ### Key Papers Making This Claim
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@sridharanLeveragingArtificialIntelligence2025]]
+> [[source/@sridharanLeveragingArtificialIntelligence2025]]
 
 ### Snippet: Quote(s) & Screenshots
 

@@ -16,7 +16,7 @@ title: "More capable GPT-class LLMs can detect quotation errors in scientific pa
 ### Key Papers Making This Claim
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@zhangDetectingReferenceErrors2024]]
+> [[source/@zhangDetectingReferenceErrors2024]]
 
 ### Snippet: Quote(s) & Screenshots
 

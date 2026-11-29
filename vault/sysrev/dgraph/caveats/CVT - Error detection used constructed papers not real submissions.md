@@ -22,7 +22,7 @@ title: The error detection study used constructed short papers rather than real 
 
 ## Source
 
-[[sysrev/dgraph/source/@liuReviewerGPTExploratoryStudy2023]]
+[[source/@liuReviewerGPTExploratoryStudy2023]]
 
 ### Limitation
 

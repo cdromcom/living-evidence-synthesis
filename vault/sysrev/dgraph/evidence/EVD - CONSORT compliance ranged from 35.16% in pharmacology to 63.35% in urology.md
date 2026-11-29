@@ -24,7 +24,7 @@ title: "CONSORT compliance varied from 35.16 percent in pharmacology to 63.35 pe
 
 ## Source
 
-[[sysrev/dgraph/source/@srinivasanEvaluatingReportingQuality2025a]]
+[[source/@srinivasanEvaluatingReportingQuality2025a]]
 
 ## Description
 
@@ -67,7 +67,7 @@ title: "CONSORT compliance varied from 35.16 percent in pharmacology to 63.35 pe
 
 ## Other Notes
 
-> [!info] TRIPOD-LLM item 17 (Performance), EVD-specific. For Methods (5a–15) and Results (16a, 16b, 16c, 16d, 18) compliance, see [[sysrev/dgraph/source/@srinivasanEvaluatingReportingQuality2025a#TRIPOD-LLM reporting]].
+> [!info] TRIPOD-LLM item 17 (Performance), EVD-specific. For Methods (5a–15) and Results (16a, 16b, 16c, 16d, 18) compliance, see [[source/@srinivasanEvaluatingReportingQuality2025a#TRIPOD-LLM reporting]].
 
 | Discipline | Mean % CONSORT items reported |
 | --- | :---: |

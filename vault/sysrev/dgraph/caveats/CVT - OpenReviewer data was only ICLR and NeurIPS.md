@@ -24,7 +24,7 @@ title: The OpenReviewer training and test data were limited to ICLR and NeurIPS 
 
 ## Source
 
-[[sysrev/dgraph/source/@idahlOpenReviewerSpecializedLarge2025]]
+[[source/@idahlOpenReviewerSpecializedLarge2025]]
 
 ### Limitation
 

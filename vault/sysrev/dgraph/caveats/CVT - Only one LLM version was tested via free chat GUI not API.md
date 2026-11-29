@@ -24,7 +24,7 @@ title: Only a single LLM version was tested via free chat GUI rather than API li
 
 ## Source
 
-[[sysrev/dgraph/source/@alharbiAutomatedAssessmentReporting2024]]
+[[source/@alharbiAutomatedAssessmentReporting2024]]
 
 ### Limitation
 

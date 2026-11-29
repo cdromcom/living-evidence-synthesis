@@ -22,7 +22,7 @@ title: The quotation error dataset was predominantly from natural science journa
 
 ## Source
 
-[[sysrev/dgraph/source/@zhangDetectingReferenceErrors2024]]
+[[source/@zhangDetectingReferenceErrors2024]]
 
 ### Limitation
 

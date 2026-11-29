@@ -17,9 +17,9 @@ title: "LLMs cannot reliably identify scientific paper limitations at the level 
 ### Key Papers Making This Claim
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@xuCanLLMsIdentify2025]]
+> [[source/@xuCanLLMsIdentify2025]]
 >
-> [[sysrev/dgraph/source/@louAAAR10AssessingAIs2025]]
+> [[source/@louAAAR10AssessingAIs2025]]
 
 ### Snippet: Quote(s) & Screenshots
 

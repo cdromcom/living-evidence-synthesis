@@ -17,9 +17,9 @@ title: "LLM review quality is comparable to human review quality when provided w
 ### Key Papers Making This Claim
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@tyserAIDrivenReviewSystems2024]]
+> [[source/@tyserAIDrivenReviewSystems2024]]
 >
-> [[sysrev/dgraph/source/@liangCanLargeLanguage2024a]]
+> [[source/@liangCanLargeLanguage2024a]]
 
 ### Snippet: Quote(s) & Screenshots
 

@@ -13,7 +13,7 @@ title: "How accurately does ChatGPT score medical literature abstracts compared 
 ### Key Papers Asking Question
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@robertsComparativeStudyChatGPT2023]]
+> [[source/@robertsComparativeStudyChatGPT2023]]
 
 ### Snippet: Quote(s) & Screenshots
 

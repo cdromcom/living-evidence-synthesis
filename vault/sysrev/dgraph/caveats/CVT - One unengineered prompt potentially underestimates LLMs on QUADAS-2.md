@@ -22,7 +22,7 @@ title: A single standardized prompt was used across all LLMs without prompt engi
 
 ## Source
 
-[[sysrev/dgraph/source/@leucutaRiskBiasAssessment2025]]
+[[source/@leucutaRiskBiasAssessment2025]]
 
 ### Limitation
 

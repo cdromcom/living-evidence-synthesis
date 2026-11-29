@@ -24,7 +24,7 @@ title: "Full text input produced lower Spearman correlations than abstracts for 
 
 ## Source
 
-[[sysrev/dgraph/source/@thelwallEvaluatingResearchQuality2024]]
+[[source/@thelwallEvaluatingResearchQuality2024]]
 
 ## Description
 
@@ -91,7 +91,7 @@ title: "Full text input produced lower Spearman correlations than abstracts for 
 - PDF check 2026-11-24: cross-cell correlation abstract vs truncated text "0.754" -> "0.757" (Table 1, p. 15; the paper's own text on p. 15 says 0.754, the table is used)
 - PDF check 2026-11-24: table cell GPT-4o Titles "0.539" -> "—" (not run; 0.539 is GPT-3.5 titles vs GPT-4o abstracts)
 
-> [!info] TRIPOD-LLM item 17 (Performance), EVD-specific. For Methods (5a–15) and Results (16a, 16b, 16c, 16d, 18) compliance, see [[sysrev/dgraph/source/@thelwallEvaluatingResearchQuality2024#TRIPOD-LLM reporting]].
+> [!info] TRIPOD-LLM item 17 (Performance), EVD-specific. For Methods (5a–15) and Results (16a, 16b, 16c, 16d, 18) compliance, see [[source/@thelwallEvaluatingResearchQuality2024#TRIPOD-LLM reporting]].
 
 | Model | Titles (r) | Abstracts (r) | Truncated text (r) | Δ Abstract − Truncated |
 | --- | :---: | :---: | :---: | :---: |

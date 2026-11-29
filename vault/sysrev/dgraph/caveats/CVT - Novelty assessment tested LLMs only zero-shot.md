@@ -21,7 +21,7 @@ title: LLMs were evaluated only under zero-shot conditions without prompt optimi
 
 ## Source
 
-[[sysrev/dgraph/source/@wuAutomatedNoveltyEvaluationa]]
+[[source/@wuAutomatedNoveltyEvaluationa]]
 
 ### Limitation
 

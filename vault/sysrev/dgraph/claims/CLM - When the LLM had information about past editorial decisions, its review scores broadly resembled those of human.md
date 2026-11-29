@@ -5,8 +5,8 @@ status: "test, not validated"
 TruthValue: 0.5
 aliases:
   - "CLM - When the LLM had information about past editorial decisions, its review scores broadly resembled those of human reviewers."
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22516-3bf8-7648-9b0c-8074ba379ead
 draftID: C-C2
 title: "When the LLM had information about past editorial decisions, its review scores broadly resembled those of human reviewers."
@@ -46,10 +46,10 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > [!info] EVDs from the cited paper (drafted from the paper; verify before citing)
 
-- [[sysrev/dgraph/evidence/EVD - GPT-4 reviewing conference research reports scored them above humans with the first prompts, below humans after|EVD E-F5 · Venue documents moved scores toward human ratings]]
-- [[sysrev/dgraph/evidence/EVD - GPT-4 reviewing research reports across P1-P5 scored correctness lower and confidence higher than humans, and scored|EVD E-F6 · Prompt changes did not remove higher model confidence]]
-- [[sysrev/dgraph/evidence/EVD - GPT-4 reviewing conference research reports with all venue documents gave slightly lower recommendations but higher|EVD E-F7 · Model recommendations were lower, but confidence higher]]
-- [[sysrev/dgraph/evidence/EVD - GPT-4 reviewing conference research reports with all venue documents scored correctness lower and novelty higher than|EVD E-F8 · The fully prompted model rated novelty higher]]
+- [[sysrev/dgraph/evidence/EVD - Venue documents moved scores toward human ratings|EVD E-F5 · Venue documents moved scores toward human ratings]]
+- [[sysrev/dgraph/evidence/EVD - Prompt changes did not remove higher model confidence|EVD E-F6 · Prompt changes did not remove higher model confidence]]
+- [[sysrev/dgraph/evidence/EVD - Model recommendations were lower, but confidence higher|EVD E-F7 · Model recommendations were lower, but confidence higher]]
+- [[sysrev/dgraph/evidence/EVD - The fully prompted model rated novelty higher|EVD E-F8 · The fully prompted model rated novelty higher]]
 
 ### Answers Question(s)
 
@@ -59,9 +59,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > [!info] Caveats that apply to the evidence under this claim
 
-- [[sysrev/dgraph/caveats/CVT - The venue documents used to bring LLM review scores closer to human scores need yearly updates|CVT V-V1 - The venue documents used to bring LLM review scores closer to human scores need yearly updates.]]
-- [[sysrev/dgraph/caveats/CVT - GPT-4 often gave high confidence scores despite uneven error detection across papers and a tendency to miss ethical|CVT V-V4 - GPT-4 often gave high confidence scores despite uneven error detection across papers and a tendency to miss ethical concerns and technical errors.]]
-- [[sysrev/dgraph/caveats/CVT - Even with all venue documents, GPT-4 gave higher confidence ratings more often than human reviewers did|CVT V-V5 - Even with all venue documents, GPT-4 gave higher confidence ratings more often than human reviewers did.]]
+- [[sysrev/dgraph/caveats/CVT - Venue guidance needs upkeep|CVT V-V1 - The venue documents used to bring LLM review scores closer to human scores need yearly updates.]]
+- [[sysrev/dgraph/caveats/CVT - Error detection varied by report|CVT V-V4 - GPT-4 often gave high confidence scores despite uneven error detection across papers and a tendency to miss ethical concerns and technical errors.]]
+- [[sysrev/dgraph/caveats/CVT - Calibration did not fix confidence|CVT V-V5 - Even with all venue documents, GPT-4 gave higher confidence ratings more often than human reviewers did.]]
 
 
 > [!info]- AI use: Gemini 4 Neon, GPT-6.2 Sol, Sonnet 5.5 · 2026-11-28 · not yet human-checked

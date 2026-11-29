@@ -26,7 +26,7 @@ title: "AI Scientist achieved accuracy 0.47 F1 0.44 kappa 0.05 on same novelty e
 
 ## Source
 
-[[sysrev/dgraph/source/@shahidLiteratureGroundedNoveltyAssessment2025]]
+[[source/@shahidLiteratureGroundedNoveltyAssessment2025]]
 
 ## Description
 

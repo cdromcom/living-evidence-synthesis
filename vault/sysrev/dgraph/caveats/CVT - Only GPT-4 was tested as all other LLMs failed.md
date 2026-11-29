@@ -21,7 +21,7 @@ title: Only GPT-4 was tested for error detection as all other LLMs failed entire
 
 ## Source
 
-[[sysrev/dgraph/source/@liuReviewerGPTExploratoryStudy2023]]
+[[source/@liuReviewerGPTExploratoryStudy2023]]
 
 ### Limitation
 

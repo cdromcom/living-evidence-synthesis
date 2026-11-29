@@ -47,7 +47,7 @@
   "judge_usd_batch_price": 0.0,
   "seconds_submit_to_answer": null
  },
- "date_utc": "2026-11-29T02:40:25+00:00",
+ "date_utc": "2026-11-29T06:56:52+00:00",
  "summary": {
   "flags_for_human_examination": 28,
   "numbers": {
@@ -230,10 +230,10 @@
   },
   "links": {
    "used": [
-    "C-C1",
+    "C-C1a",
+    "C-C1b",
     "C-C2",
     "C-C3",
-    "C-C4",
     "E-F1",
     "E-F10",
     "E-F11",
@@ -2397,7 +2397,7 @@
    },
    "E-F1": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - GAR reviewing 200 OpenReview research reports ranked first ahead of human reviewers and four AI systems in pairwise",
+    "target": "sysrev/dgraph/evidence/EVD - The model judge ranked GAR first",
     "label": "EVD E-F1 - GAR reviewing 200 OpenReview research reports ranked first ahead of human reviewers and four AI systems in pairwise judgments by GPT-4o, called GPT-4 in Table 1 (Bradley-Terry score 0.684 vs. 0.523 for humans).",
     "headline": "The model judge ranked GAR first",
     "level": "Primary evidence",
@@ -2405,7 +2405,7 @@
    },
    "E-F2": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - GAR reviewing 200 OpenReview research reports beat human reviewers and four AI systems in GPT-4 pairwise judgments",
+    "target": "sysrev/dgraph/evidence/EVD - GAR led in head-to-head model judgments",
     "label": "EVD E-F2 - GAR reviewing 200 OpenReview research reports beat human reviewers and four AI systems in GPT-4 pairwise judgments (win rates 0.56 vs. humans; 0.62 vs. AI-Scientist; 0.65 vs. ReviewerGPT; 0.77 vs. AI-Review; 0.80 vs. OpenReviewer).",
     "headline": "GAR led in head-to-head model judgments",
     "level": "Primary evidence, not yet confirmed by a human",
@@ -2413,7 +2413,7 @@
    },
    "E-F3": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - GAR reviewing 200 OpenReview research reports ranked just ahead of human reviewers and above four AI systems in",
+    "target": "sysrev/dgraph/evidence/EVD - Human judges gave GAR a narrow lead",
     "label": "EVD E-F3 - GAR reviewing 200 OpenReview research reports ranked just ahead of human reviewers and above four AI systems in pairwise judgments by 5 human experts (Bradley-Terry score 0.143 vs. 0.112 for humans).",
     "headline": "Human judges gave GAR a narrow lead",
     "level": "Primary evidence",
@@ -2421,7 +2421,7 @@
    },
    "E-F4": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - GAR used a score threshold of 6 to predict acceptance for 1,000 research reports per NeurIPS and ICLR dataset",
+    "target": "sysrev/dgraph/evidence/EVD - A fixed cutoff improved acceptance prediction",
     "label": "EVD E-F4 - GAR used a score threshold of 6 to predict acceptance for 1,000 research reports per NeurIPS and ICLR dataset, beating AI-Scientist and a historical human benchmark (mean F1 score 0.66 vs. 0.54 vs. 0.49).",
     "headline": "A fixed cutoff improved acceptance prediction",
     "level": "Primary evidence",
@@ -2429,7 +2429,7 @@
    },
    "E-F5": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - GAR led GAR and a historical human benchmark in predicting acceptance for 1,000 NeurIPS 2023 research reports, but",
+    "target": "sysrev/dgraph/evidence/EVD - The NeurIPS result depended on the metric",
     "label": "EVD E-F5 - GAR led GAR and a historical human benchmark in predicting acceptance for 1,000 NeurIPS 2023 research reports, but GAR trailed humans on balanced accuracy (balanced accuracy 0.68 vs. 0.64 vs. 0.66; F1 score 0.62 vs. 0.61 vs. 0.49).",
     "headline": "The NeurIPS result depended on the metric",
     "level": "Primary evidence",
@@ -2437,7 +2437,7 @@
    },
    "E-F6": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - GAR predicting acceptance for 1,000 ICLR 2022 research reports beat GAR and a historical human benchmark (balanced",
+    "target": "sysrev/dgraph/evidence/EVD - Cutoff GAR led on both ICLR metrics",
     "label": "EVD E-F6 - GAR predicting acceptance for 1,000 ICLR 2022 research reports beat GAR and a historical human benchmark (balanced accuracy 0.71 vs. 0.68 vs. 0.66; F1 score 0.67 vs. 0.66 vs. 0.49).",
     "headline": "Cutoff GAR led on both ICLR metrics",
     "level": "Primary evidence",
@@ -2445,7 +2445,7 @@
    },
    "E-F7": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - GAR predicting acceptance for 1,000 ICLR 2023 research reports beat GAR and a historical human benchmark (balanced",
+    "target": "sysrev/dgraph/evidence/EVD - The cutoff raised ICLR acceptance scores",
     "label": "EVD E-F7 - GAR predicting acceptance for 1,000 ICLR 2023 research reports beat GAR and a historical human benchmark (balanced accuracy 0.70 vs. 0.66 vs. 0.66; F1 score 0.69 vs. 0.60 vs. 0.49).",
     "headline": "The cutoff raised ICLR acceptance scores",
     "level": "Primary evidence",
@@ -2453,7 +2453,7 @@
    },
    "E-F12": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - GAR predicting acceptance for NeurIPS and ICLR research reports got higher balanced accuracy with expert than with",
+    "target": "sysrev/dgraph/evidence/EVD - Expert personas improved balanced accuracy, not every metric",
     "label": "EVD E-F12 - GAR predicting acceptance for NeurIPS and ICLR research reports got higher balanced accuracy with expert than with other fixed personas, but experts trailed intermediate personas with the threshold on ICLR 22 (F1 score 0.63 vs. 0.64).",
     "headline": "Expert personas improved balanced accuracy, not every metric",
     "level": "Primary evidence, not yet confirmed by a human",
@@ -2461,7 +2461,7 @@
    },
    "E-F13": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - GAR scoring 1,000 ICLR 2023 research reports correlated more closely with human scores than four other AI reviewers",
+    "target": "sysrev/dgraph/evidence/EVD - GAR matched presentation scores most closely",
     "label": "EVD E-F13 - GAR scoring 1,000 ICLR 2023 research reports correlated more closely with human scores than four other AI reviewers did (Pearson correlation 0.72 for soundness; 0.78 for presentation; 0.62 for contribution).",
     "headline": "GAR matched presentation scores most closely",
     "level": "Primary evidence, not yet confirmed by a human",
@@ -2469,7 +2469,7 @@
    },
    "E-F14": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - GAR reviewing NeurIPS and ICLR research reports scored higher for human-likeness than all four AI baselines in GPT-4o",
+    "target": "sysrev/dgraph/evidence/EVD - GAR sounded more human to the judge",
     "label": "EVD E-F14 - GAR reviewing NeurIPS and ICLR research reports scored higher for human-likeness than all four AI baselines in GPT-4o ratings (5-point scale 3.89 for NeurIPS; 4.02 for ICLR 22; 3.99 for ICLR 23).",
     "headline": "GAR sounded more human to the judge",
     "level": "Primary evidence",
@@ -2477,7 +2477,7 @@
    },
    "E-F15": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - GAR reviews mentioned research implications and requests for more datasets more often than human reviews, but missing",
+    "target": "sysrev/dgraph/evidence/EVD - GAR discussed novelty less than humans did",
     "label": "EVD E-F15 - GAR reviews mentioned research implications and requests for more datasets more often than human reviews, but missing citations and novelty less often (log frequency ratios 0.3; 0.13; -0.11; -0.33, respectively).",
     "headline": "GAR discussed novelty less than humans did",
     "level": "Primary evidence",
@@ -2485,7 +2485,7 @@
    },
    "E-F8": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - Bespoke GAR predicted ICLR acceptance better with neural network personas than with historical or random ones under a",
+    "target": "sysrev/dgraph/evidence/EVD - Learned personas usually beat random selection",
     "label": "EVD E-F8 - Bespoke GAR predicted ICLR acceptance better with neural network personas than with historical or random ones under a fixed cutoff, but tied random on ICLR 22 (ICLR 23 F1 score 0.70 vs. 0.69 vs. 0.65; ICLR 22 F1 score both 0.69).",
     "headline": "Learned personas usually beat random selection",
     "level": "Secondary evidence, not yet confirmed by a human",
@@ -2493,7 +2493,7 @@
    },
    "E-F9": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - Bespoke GAR predicted acceptance of 1,000 machine learning research reports per conference less accurately without",
+    "target": "sysrev/dgraph/evidence/EVD - Removing memory reduced acceptance prediction performance",
     "label": "EVD E-F9 - Bespoke GAR predicted acceptance of 1,000 machine learning research reports per conference less accurately without memory than with it (fixed-cutoff F1 score for NeurIPS, ICLR 22 and ICLR 23 0.54, 0.58 and 0.54 vs. 0.62, 0.67 and 0.69).",
     "headline": "Removing memory reduced acceptance prediction performance",
     "level": "Secondary evidence",
@@ -2501,7 +2501,7 @@
    },
    "E-F10": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - Bespoke GAR predicted acceptance of NeurIPS, ICLR 22 and ICLR 23 reports best with community descriptors, ahead of",
+    "target": "sysrev/dgraph/evidence/EVD - Graph summaries beat both alternative inputs",
     "label": "EVD E-F10 - Bespoke GAR predicted acceptance of NeurIPS, ICLR 22 and ICLR 23 reports best with community descriptors, ahead of graph nodes and edges or raw text (fixed-cutoff F1 score 0.62, 0.67, 0.69 vs. 0.60, 0.63, 0.57 vs. 0.53, 0.59, 0.64).",
     "headline": "Graph summaries beat both alternative inputs",
     "level": "Secondary evidence",
@@ -2509,7 +2509,7 @@
    },
    "E-F11": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - Bespoke GAR used the full rating scale when reviewing ICLR 23 research reports, while AI-Scientist clustered near a",
+    "target": "sysrev/dgraph/evidence/EVD - GAR used more of the rating scale",
     "label": "EVD E-F11 - Bespoke GAR used the full rating scale when reviewing ICLR 23 research reports, while AI-Scientist clustered near a low score and ReviewerGPT and OpenReviewer skewed higher (GAR 1-10; AI-Scientist around 4).",
     "headline": "GAR used more of the rating scale",
     "level": "Secondary evidence, not yet confirmed by a human",
@@ -2517,7 +2517,7 @@
    },
    "E-F16": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - OpenReviewer, ReviewerGPT and AI-Review mentioned novelty less than human reviewers in annotated peer reviews, though",
+    "target": "sysrev/dgraph/evidence/EVD - Other automated reviewers also underplayed novelty",
     "label": "EVD E-F16 - OpenReviewer, ReviewerGPT and AI-Review mentioned novelty less than human reviewers in annotated peer reviews, though AI-Review's ablation and soundness results differed in sign between text and plot (novelty log ratios -0.63, -0.85, -0.79).",
     "headline": "Other automated reviewers also underplayed novelty",
     "level": "Secondary evidence, not yet confirmed by a human",
@@ -2525,7 +2525,7 @@
    },
    "E-F17": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - GPT-4o rated its own GAR reviews of NeurIPS and ICLR research reports as more human-like than GPT-4o-mini's or any",
+    "target": "sysrev/dgraph/evidence/EVD - The judge favored its own model family",
     "label": "EVD E-F17 - GPT-4o rated its own GAR reviews of NeurIPS and ICLR research reports as more human-like than GPT-4o-mini's or any tested open-weight model's (5-point ratings 3.91-4.11 vs. 3.89-4.02 vs. 3.33-3.73).",
     "headline": "The judge favored its own model family",
     "level": "Secondary evidence, not yet confirmed by a human",
@@ -2533,7 +2533,7 @@
    },
    "E-F18": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - GPT-4o led all tested GAR models in predicting acceptance at NeurIPS and ICLR, but a fixed cutoff lowered its scores",
+    "target": "sysrev/dgraph/evidence/EVD - The cutoff hurt the strongest backend",
     "label": "EVD E-F18 - GPT-4o led all tested GAR models in predicting acceptance at NeurIPS and ICLR, but a fixed cutoff lowered its scores and raised the others' (GPT-4o F1 score without vs. with cutoff 0.71-0.73 vs. 0.68-0.71).",
     "headline": "The cutoff hurt the strongest backend",
     "level": "Secondary evidence, not yet confirmed by a human",
@@ -2541,7 +2541,7 @@
    },
    "E-F19": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - Llama-3.1 running GAR through Ollama on an NVIDIA A100 40 GB GPU took about 20 minutes per run, with no runtime",
+    "target": "sysrev/dgraph/evidence/EVD - Only one backend had reported timing",
     "label": "EVD E-F19 - Llama-3.1 running GAR through Ollama on an NVIDIA A100 40 GB GPU took about 20 minutes per run, with no runtime reported for other backends (8b model; results averaged over 20 independent runs).",
     "headline": "Only one backend had reported timing",
     "level": "Secondary evidence, not yet confirmed by a human",
@@ -2549,39 +2549,39 @@
    },
    "E-F20": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - Bespoke GAR held out some OpenReview research reports from ICLR 2023 for testing and used reviews of the rest to",
+    "target": "sysrev/dgraph/evidence/EVD - The test reports stayed out of memory",
     "label": "EVD E-F20 - Bespoke GAR held out some OpenReview research reports from ICLR 2023 for testing and used reviews of the rest to initialize memory (3,797 reports total; at least 3 human reviewers per report; 1,000 test vs. 2,797 memory).",
     "headline": "The test reports stayed out of memory",
     "level": "Tertiary evidence",
     "result": "Of 3,797 ICLR 2023 reports, 1,000 were held out for testing, while reviews of the other 2,797 initialized GAR’s memory (Section 5, p. 9; Section 5.3, pp. 11–12). That split does not establish whether the underlying language model had seen the reports during training."
    },
-   "C-C1": {
+   "C-C1a": {
     "type": "CLM",
-    "target": "sysrev/dgraph/claims/CLM - LLM agents show promise for giving human-like feedback and predicting acceptance at major machine learning conferences",
-    "label": "CLM C-C1 - LLM agents show promise for giving human-like feedback and predicting acceptance at major machine learning conferences.",
-    "prose": "GAR can produce human-like feedback and predict some past conference decisions. These are separate outcomes: a preferred review is not necessarily a correct one."
+    "target": "sysrev/dgraph/claims/CLM - LLM agents can give human-like review feedback",
+    "label": "CLM C-C1a - LLM agents can give human-like review feedback.",
+    "prose": "LLM agents can give human-like review feedback."
+   },
+   "C-C1b": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLM agents can predict conference acceptance decisions",
+    "label": "CLM C-C1b - LLM agents can predict conference acceptance decisions.",
+    "prose": "LLM agents can predict conference acceptance decisions."
    },
    "C-C2": {
     "type": "CLM",
-    "target": "sysrev/dgraph/claims/CLM - LLM-generated reviews can approach human review quality, with GPT-4o leading the tested models and sometimes scoring",
-    "label": "CLM C-C2 - LLM-generated reviews can approach human review quality, with GPT-4o leading the tested models and sometimes scoring above human experts.",
-    "prose": "GAR ranked just above human reviews in the human preference test, and the strongest tested backend led on acceptance prediction. Neither result establishes that GAR reviews are generally better than expert reviews."
+    "target": "sysrev/dgraph/claims/CLM - LLM-generated reviews can approach human review quality",
+    "label": "CLM C-C2 - LLM-generated reviews can approach human review quality.",
+    "prose": "LLM-generated reviews can approach human review quality."
    },
    "C-C3": {
     "type": "CLM",
-    "target": "sysrev/dgraph/claims/CLM - GAR can use proprietary models such as GPT-4o for higher performance or open-weight models such as Llama-3 for greater",
-    "label": "CLM C-C3 - GAR can use proprietary models such as GPT-4o for higher performance or open-weight models such as Llama-3 for greater flexibility and transparency.",
-    "prose": "GAR worked with proprietary and open-weight models, but the proprietary models led the reported comparisons. The paper does not quantify the cost tradeoff."
-   },
-   "C-C4": {
-    "type": "CLM",
-    "target": "sysrev/dgraph/claims/CLM - Generative reviewers show promise for matching human feedback quality and accurately predicting acceptance decisions",
-    "label": "CLM C-C4 - Generative reviewers show promise for matching human feedback quality and accurately predicting acceptance decisions.",
-    "prose": "GAR’s scores tracked human scores more closely than the other automated reviewers’ scores did. The acceptance results show agreement with past decisions, not independent proof of research quality."
+    "target": "sysrev/dgraph/claims/CLM - LLM review agents work with both proprietary and open-weight models",
+    "label": "CLM C-C3 - LLM review agents work with both proprietary and open-weight models.",
+    "prose": "LLM review agents work with both proprietary and open-weight models."
    },
    "V-V1": {
     "type": "CVT",
-    "target": "sysrev/dgraph/caveats/CVT - GAR struggles to recognize groundbreaking ideas because its novelty module evaluates individual papers rather than the",
+    "target": "sysrev/dgraph/caveats/CVT - Novelty remains hard to judge",
     "label": "CVT V-V1 - GAR struggles to recognize groundbreaking ideas because its novelty module evaluates individual papers rather than the wider research field.",
     "quote": "\"One remaining challenge is identifying genuinely groundbreaking or paradigm-shifting ideas.\" (p. 17)",
     "headline": "Novelty remains hard to judge",
@@ -2589,7 +2589,7 @@
    },
    "V-V2": {
     "type": "CVT",
-    "target": "sysrev/dgraph/caveats/CVT - Training-data bias can skew GAR evaluations against some research fields or authors",
+    "target": "sysrev/dgraph/caveats/CVT - Fairness was not tested directly",
     "label": "CVT V-V2 - Training-data bias can skew GAR evaluations against some research fields or authors.",
     "quote": "\"AI models like GAR are not immune to inherent biases present in training data\" (p. 18)",
     "headline": "Fairness was not tested directly",
@@ -2597,7 +2597,7 @@
    },
    "V-V3": {
     "type": "CVT",
-    "target": "sysrev/dgraph/caveats/CVT - The LLMs may have seen the benchmark papers during training, which could skew their evaluations",
+    "target": "sysrev/dgraph/caveats/CVT - Prior exposure could affect the results",
     "label": "CVT V-V3 - The LLMs may have seen the benchmark papers during training, which could skew their evaluations.",
     "quote": "\"Are we certain that these papers are not already part of the LLMs’ training corpus?\" (p. 18)",
     "headline": "Prior exposure could affect the results",
@@ -2605,7 +2605,7 @@
    },
    "V-V4": {
     "type": "CVT",
-    "target": "sysrev/dgraph/caveats/CVT - GAR starts with a limited set of papers in memory, which may restrict the range and depth of references its reviewers",
+    "target": "sysrev/dgraph/caveats/CVT - Memory covers a limited set of reports",
     "label": "CVT V-V4 - GAR starts with a limited set of papers in memory, which may restrict the range and depth of references its reviewers can draw on.",
     "quote": "\"Currently, it is initialized with a limited set of papers, which may restrict the diversity and depth of contextual references available to reviewer agents.\" (p. 18)",
     "headline": "Memory covers a limited set of reports",
@@ -2613,7 +2613,7 @@
    },
    "V-V5": {
     "type": "CVT",
-    "target": "sysrev/dgraph/caveats/CVT - Historical human reviews can be superficial because reviewing is time-intensive and usually unpaid, limiting what GAR",
+    "target": "sysrev/dgraph/caveats/CVT - Historical reviews vary in depth",
     "label": "CVT V-V5 - Historical human reviews can be superficial because reviewing is time-intensive and usually unpaid, limiting what GAR can learn from them.",
     "quote": "\"peer reviewing is typically unpaid and time-intensive, this demanding role can sometimes lead to superficial assessments\" (p. 18)",
     "headline": "Historical reviews vary in depth",
@@ -2621,7 +2621,7 @@
    },
    "V-V6": {
     "type": "CVT",
-    "target": "sysrev/dgraph/caveats/CVT - LLM-generated reviews can supplement human feedback but still need human oversight and should not replace reviewers",
+    "target": "sysrev/dgraph/caveats/CVT - Humans still need to oversee reviews",
     "label": "CVT V-V6 - LLM-generated reviews can supplement human feedback but still need human oversight and should not replace reviewers.",
     "quote": "\"Although LLM-generated reviews can offer supplementary feedback, we advise against their use as replacements for human reviewers.\" (p. 18)",
     "headline": "Humans still need to oversee reviews",
@@ -2629,7 +2629,7 @@
    },
    "V-V7": {
     "type": "CVT",
-    "target": "sysrev/dgraph/caveats/CVT - The tested open-weight models produced slightly lower-quality reviews than proprietary models such as GPT-4o",
+    "target": "sysrev/dgraph/caveats/CVT - Backend choice affects performance",
     "label": "CVT V-V7 - The tested open-weight models produced slightly lower-quality reviews than proprietary models such as GPT-4o.",
     "quote": "\"Although open models currently show slightly lower quality, they hold the potential for cost-effective and adaptable AI systems.\" (p. 18)",
     "headline": "Backend choice affects performance",
@@ -3003,7 +3003,7 @@
  "timing_seconds": {
   "src_write_wait": 0.0,
   "src_judge_wait": 0.0,
-  "src_local": 13.7,
-  "src_paper": 13.7
+  "src_local": 14.1,
+  "src_paper": 14.1
  }
 }

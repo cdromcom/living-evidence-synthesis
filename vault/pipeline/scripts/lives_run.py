@@ -11,7 +11,9 @@ Stages (one request per paper, or per paper with flagged findings, per stage; th
   3 recheck     GPT-6.2 Sol re-extracts the flagged findings independently, without seeing Neon's values (prompts/recheck-v2.md)
   4 adjudicate  roles.adjudicate (Claude Sonnet 5.5 since 2026-11-27) decides, from the PDF, where Neon and Sol disagree (prompts/adjudicate-v2.md)
   5 checks      decision models score every finding (relevancy, fidelity, quote and table grounding); Sol vision on flagged, low-confidence and 10% sampled crops; Opus on rare disputes
+  2b qmerge     (JP, 2026-11-28) question_merges.py proposes merges (EmbeddingGemma 2 candidates, a cheap model's judgement); STOP FOR REVIEW question_merges: the run stops before draft until JP has decided each proposal
   6 draft       EVD, QUE, CLM, CVT nodes: roles.authors draft, roles.critics revise, roles.voters vote, roles.tiebreak breaks ties (see config/models.json); drafts stay in the run folder
+  6b            STOP FOR REVIEW node_review: the run stops after draft until a human expert has approved or revised every node name (node_review.py; then --resume RUN --approve node_review)
   7 qs          quality signals and TRIPOD-LLM rows: roles.raters rate with a confidence, roles.qs_fallback re-rates low-confidence rows, still low = needs_human (--skip checks draft qs leaves stages out)
   then STOP: status awaiting_spot_check_a. A person reviews review.md; writing nodes and the decision-model gates are separate, later steps.
 
@@ -395,6 +397,33 @@ def halt(M, reason):
     M.m['status'] = 'stopped'; M.m['stop_reason'] = reason; M.event(f'STOPPED: {reason}'); sys.exit(2)
 
 
+# ---------------------------------------------------------------- stops for human review (JP, 2026-11-28; a "gate" in the code is a stop where the run waits for a person)
+GATE_TEXT = {'question_merges': ('awaiting_question_merges', 'JP decides the question merges before any node is drafted: see {d}/question_merge_proposals.tsv (if the proposal step failed, compare the questions by hand and approve with --approve question_merges). For each group: python3 question_merges.py --decide QM-nn merge [--wording "..."] or --decide QM-nn separate. Then: python3 lives_run.py --resume {r}'),
+             'node_review': ('awaiting_node_review', 'A human expert reviews the drafted QUE, CLM, EVD and CVT nodes (the Drafts tab of the review workbook; the decision models and judges have already looked and restyled) before quality signals, verification, SRC pages and node pages. Apply JP\'s edits with apply_node_edits.py, then: python3 lives_run.py --resume {r} --approve node_review')}
+
+
+def gate_status(M, name): return (M.m.get('gates') or {}).get(name, {}).get('status')
+
+
+def open_gate(M, name, note='', manual=False):
+    g = M.m.setdefault('gates', {})
+    if name not in g: g[name] = {'status': 'pending', 'opened': now(), 'note': note, **({'manual': True} if manual else {})}; M.event(f'review stop {name} opened: {note}'); M.save()
+
+
+def approve_gate(M, name, by='JP'):
+    g = M.m.setdefault('gates', {}).setdefault(name, {'opened': now()}); g.update(status='approved', approved=now(), by=by); M.event(f'review stop {name} approved by {by}'); M.save()
+
+
+def wait_for_gate(M, name):
+    """Stops the run (not a failure: no batch job is running) until the person has approved this review stop. question_merges counts as approved when no merge proposal is waiting for a decision."""
+    if name == 'question_merges' and gate_status(M, name) != 'approved' and not (M.m.get('gates') or {}).get(name, {}).get('manual'):
+        import question_merges as QM
+        if not QM.pending(): approve_gate(M, name, 'no proposal waiting')
+    if gate_status(M, name) == 'approved': return
+    status, msg = GATE_TEXT[name]; cleanup_files(M); M.m['status'] = status; M.event(f'PAUSED for review ({name}): a person decides first'); M.save()
+    print('\nPAUSED (' + status + '): ' + msg.format(d=M.dir, r=M.m['run_id'])); sys.exit(3)
+
+
 def unreviewed_batches():
     """Earlier batches whose review JP has not marked done (jp_review is 'pending' or missing). Test runs and superseded batches do not count."""
     out = []
@@ -435,6 +464,7 @@ def recheck_numbers_list(run):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); ap.add_argument('pdfs', nargs='*'); ap.add_argument('--mode', choices=['standard', 'batch'], default='batch', help='batch (default, JP 2026-11-26: standard mode is too expensive) is about half price and slower; standard answers now at full price')
     ap.add_argument('--cap', type=float, default=CAP); ap.add_argument('--question', default=C.PIPE.get('project_question', ''), help='the overarching project question (default: project_question in pipeline.json); every question found in a paper is taken to fit under it. Pass "" to leave it out'); ap.add_argument('--dry-run', action='store_true'); ap.add_argument('--resume'); ap.add_argument('--new-batch', action='store_true', help='with --resume: start a new batch of the same run with a fresh cap (the earlier spend is kept in spent_previous_batches)'); ap.add_argument('--run-id')
+    ap.add_argument('--approve', nargs='+', choices=['question_merges', 'node_review'], metavar='REVIEW', help='with --resume: record JP\'s approval of a review stop (question_merges is approved by deciding every proposal; node_review after the expert review of the drafted nodes)')
     ap.add_argument('--extract-effort', choices=['medium', 'high'], default='high', help='Gemini thinking level for the extraction; use medium for a long, table-heavy paper whose extraction ends with finishReason CONTINUATION (the thinking tokens leave too little room for the answer)'); ap.add_argument('--recheck-numbers-list', metavar='RUN', help='apply the numbers-list check to a finished run (local, free) and print what it finds'); ap.add_argument('--mark-reviewed', nargs='+', metavar='RUN', help='record that JP has reviewed these batches (spot checks A and B, drafts, rework and question groups). Run this only when JP says so'); ap.add_argument('--review-status', choices=['done', 'superseded'], default='done'); ap.add_argument('--waive-review', metavar='REASON', help='start a new batch although an earlier one is not reviewed; only when JP says so, and the reason is recorded in the manifest'); ap.add_argument('--fast', action='store_true', help='standard mode for every stage, and drafting and quality signals at the same time: about 25 minutes for four papers, at about twice the cost'); ap.add_argument('--skip', nargs='*', default=[], choices=['checks', 'draft', 'qs', 'verify', 'qs_export'], help='leave out the later stages'); ap.add_argument('--allow-repeat', action='store_true'); ap.add_argument('--flag-medium', action='store_true', help='also send medium-confidence findings to the independent recheck (more cost, fewer misses)'); a = ap.parse_args()
     cl.load_env()
     if a.recheck_numbers_list: return recheck_numbers_list(a.recheck_numbers_list)
@@ -444,6 +474,11 @@ def main():
         if not M.m: sys.exit('no such run')
         mode = M.m['mode']
         M.m['status'] = 'running'; M.m.pop('stop_reason', None)
+        for g_ in (a.approve or []):
+            if g_ == 'node_review':
+                import node_review as NR
+                if any((v['node'].get('jp_review') or {}).get('decision') == 'disapproved' for f_ in M.dir.glob('*/drafts.json') for v in json.loads(f_.read_text(encoding='utf-8'))['finals'].values()): sys.exit('Refused: some nodes are disapproved without a revision (node_review.py status).')
+            approve_gate(M, g_)
         if a.new_batch:
             M.m.setdefault('spent_previous_batches', []).append({'spent_usd': M.m['spent_usd'], 'ended': now(), 'cap_usd': M.m['cap_usd']}); M.m['spent_usd'] = 0.0; M.m['cap_usd'] = min(a.cap, CAP) if a.cap else CAP; M.save()
     else:
@@ -490,19 +525,22 @@ def main():
     try:
         run_stage('picost', M, mode)
         if 'spans' not in M.m['stage_log'] or M.m['stage_log']['spans'].get('status') != 'done': stage_spans(M, M.dir); M.m['stage_log']['spans'] = {'status': 'done'}; M.save()
+        if not gate_status(M, 'question_merges'):   # JP, 2026-11-28: question merging is decided early: proposals now, the run goes on with stages that do not need questions, and stops before draft until JP has decided
+            try:
+                import question_merges as QM; pend = QM.propose_for_run(M); open_gate(M, 'question_merges', f'{len(pend)} proposal(s) for JP')
+                if not pend: approve_gate(M, 'question_merges', 'no proposals')
+                else: print(f"\nQUESTION MERGES: {len(pend)} proposal(s) wait for JP ({M.dir}/question_merge_proposals.tsv). The run continues until the drafting stage.")
+            except Exception as e_:
+                M.event(f'question merge proposals failed ({type(e_).__name__}: {str(e_)[:150]}); JP is asked to compare the questions by hand before drafting'); open_gate(M, 'question_merges', 'proposal step failed; decide by hand', manual=True)
         S.stage_quote_check(M, mode)   # roles.quote_check reads a screenshot of every quote; a quote whose differences change the meaning flags its finding for the Sol recheck
         run_stage('recheck', M, mode); run_stage('adjudicate', M, mode)
         if 'checks' not in a.skip: S.stage_checks(M, mode)
-        if a.fast and 'draft' not in a.skip and 'qs' not in a.skip:   # drafting and quality signals do not depend on each other: run them at the same time
-            import threading; errs = []
-            def _go(fn):
-                try: fn(M, mode)
-                except Exception as e_: errs.append(e_)
-            ts = [threading.Thread(target=_go, args=(S.stage_draft,)), threading.Thread(target=_go, args=(S.stage_qs,))]; [t_.start() for t_ in ts]; [t_.join() for t_ in ts]
-            if errs: raise errs[0]
-        else:
-            if 'draft' not in a.skip: S.stage_draft(M, mode)
-            if 'qs' not in a.skip: S.stage_qs(M, mode)
+        if 'draft' not in a.skip:
+            wait_for_gate(M, 'question_merges')   # before any node is drafted
+            S.stage_draft(M, mode); open_gate(M, 'node_review', 'the drafted nodes wait for a human expert')
+            if gate_status(M, 'node_review') != 'approved': import node_review as NR; NR.write_tsv(M)   # the names the human reads: first draft, name after restyling, automatic checks, empty JP columns
+            wait_for_gate(M, 'node_review')       # JP, 2026-11-28: a human expert reviews QUE, CLM, EVD and CVT before the downstream steps (decision models and judges have looked first)
+        if 'qs' not in a.skip: S.stage_qs(M, mode)
         if 'verify' not in a.skip: import lives_verify as V; V.stage_verify(M, mode); V.add_image_scores(M); import numbers_on_pages as NP; NP.run_numbers_check(M)   # roles.verify_judge and the three decision models (Perplexity, Liquid, bison-1; roles.decision_models) verify every extracted item; bison-1 votes in the first pass since 2026-11-27 evening, so the old shadow pass (V.add_bison_shadow) is not run
         if 'qs' not in a.skip and 'qs_export' not in a.skip:   # JP, 2026-11-26: quality signals after every batch: provenance, links and statistics (code only), then export for the sheet and the web app
             import qs_export as QX; QX.run(M)

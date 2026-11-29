@@ -94,6 +94,8 @@ nodeID: <UUIDv7 — generate with `python3 -c "import uuid; print(uuid.uuid7())"
 
 ## Methods Context
 
+**Line breaks (JP, 2026-11-29):** when a callout in Methods Context carries several PICOST elements (design, outcome, tools, comparison, timeframe, population), each element is its own paragraph inside the callout, separated by a `>` line, so the box is easy to skim. Never run them together on one line. `write_nodes.py` does this.
+
 ### What?
 
 > **Study design:** <e.g., RCT / cross-sectional benchmark / corpus-annotation study / few-shot LLM evaluation>. **Method type:** <how the measurement was made>. **Tools:** <models, frameworks, instruments, datasets>. **Dependent variable(s):** <outcome measured>. **Independent variable(s) / covariates:** <conditions varied or controlled>.
@@ -380,6 +382,30 @@ Derived from the benchmark of the 77 EVD pages (`benchmarking-validation/` in th
 - Do not draw Mermaid diagrams of the Methods in a node page; the screenshot is the evidence.
 
 **Alt text.** Every screenshot needs a real description of what it shows (what table or passage, with its label), never the filename. The alt-text map `vault/_alt/alt-text.json` is filled by a vision model and checked.
+
+### CLM statement (headline) style (JP, 2026-11-28; applies to every new draft)
+
+A claim is a general conclusion that several evidence items add up to. It is not a restatement of one result, and it is not the authors' whole Discussion sentence. Written in the style of the older claims (April to September; median 72 characters), for example "LLMs are not yet reliable automatic reviewers", "RAG improves LLM limitation identification by grounding in relevant literature", "Reasoning LLMs substantially outperform non-reasoning LLMs at finding paper errors".
+1. **Abstract over the EVDs.** Say what the evidence shows in general. No statistics: no numbers, percentages, scores, sample sizes, p-values, kappas or F1 scores (those belong in the EVDs the claim links to). Name a kind of model ("LLMs", "reasoning LLMs", "proprietary models"), not a version, unless the claim is about one named system.
+2. **One focus.** One task, one capability, one relation per claim. If the paper's claim covers several tasks (for example reporting, methods and trial pragmatism), several outcomes (accuracy and cost) or several evaluation methods, write one CLM for each, each linked only to the EVDs that bear on it. Pieces of the paper's claim C1 are C-C1a, C-C1b and so on (source_id stays C1).
+3. **Short and plain.** 10 to 200 characters, roughly (aim for 60 to 110; not a strict limit), one sentence, present tense, active voice, everyday words, a hedge only where the evidence needs it ("not yet", "can", "may").
+4. **A conclusion, not a method choice.** "The authors favored model X because it scored best" is a design decision, not a claim; state the conclusion it implies, or leave it out.
+5. **Tags.** Each claim carries a `task/<slug>` tag (the task the claim is about, see the taxonomy in Step 3) and the 5C tags of its EVDs.
+6. **Quote.** The verbatim span of the paper that states the conclusion (a fragment of it for a split claim). The statement must not be stronger than the quote.
+Checked by `lives_stages.writing_rules` (`no_statistics`, `single_focus`, `length_ok` 10 to 200 characters) from the first run with `draft-nodes-v5`; a flagged claim goes to the human review queue.
+Splitting example (the pilot claim Woelfle C-C1, 193 characters, three tasks, rejected): "LLMs alone appraise reporting quality less accurately than human raters." (rests on the PRISMA EVD), "LLMs alone appraise review methodology less accurately than human raters." (AMSTAR EVD), "LLMs alone are too inaccurate to appraise trial pragmatism." (PRECIS-2 EVD).
+
+### QUE statement style (JP, 2026-11-28)
+A question is one thing a reader of the whole corpus could ask, in the words of a person who does not know the paper. One capability or one relation per question ("How well can LLMs identify errors in research reports?", "Can LLMs detect quotation errors without fine-tuning?", "What input format works best for LLM quality assessment?"). Starts with How, Can, What, Does or Do; ends with a question mark; 40 to 130 characters; everyday words, no method or tool unless the question is about it; keep "LLMs", "NLP models" and similar terms exactly. Questions asked by several papers are merged by a person (see "Question merging"); a split compound question gets one QUE per part.
+
+### CVT statement style (JP, 2026-11-28)
+A caveat is one limiting fact. One limitation per caveat; 20 to 200 characters; concrete: what is limited and by what (the scope, the data, the models or raters used), as in "Only 20 RCTs and 20 reviews limited statistical power", "Novelty prediction dataset was only ICLR papers", "GPT-4 was both reviewer and judge in GAR preference ranking". Plain words, no blame, no results statistics (the numbers of the sample are allowed), and no hedging ("may", "could") unless the paper itself hedges. A caveat that applies to several EVDs links to all of them.
+
+### Short form in the file name, long form in the properties (JP, 2026-11-29)
+A node page's file name is the short form of its name (the whole path stays within 150 characters, so a long statement is cut at a word). The full-length, official statement is never cut: it is in the properties of the page, as `title` and as the first `aliases` entry ("EVD - <full statement>"), so search and links find the page by either form. A statement short enough for the file name appears whole in both places. **An EVD or CVT page is named and titled with its short headline**, the bold sentence after its link in the SRC page (for example "Models trailed humans on reporting checks", JP, 2026-11-29): the file name is `EVD - <headline>` or `CVT - <headline>`, `title` is the headline, and `aliases[0]` is the complete long-form statement (never cut). `write_src.py` reads the headlines (`node_names.set_headlines`) and `write_nodes.py` writes them. QUE and CLM keep the statement itself as file name and title because the writing rules keep them short.
+
+### Human review of node names (JP, 2026-11-28)
+The decision models and judges look at the drafted nodes first and the pipeline restyles what they flag (EVD rework, node-detail check). Then the run stops for review (`node_review` in `lives_run.py`): a human expert reads every QUE, CLM, EVD and CVT name (`<run>/node_name_review.tsv`, shown with the first draft, the name after restyling and the automatic checks; the same rows go to the Drafts tab of the review workbook), approves or disapproves each, and writes a revision where wanted. `node_review.py apply RUN FILE.tsv` writes JP's decisions into `drafts.json` (revisions replace the name, `edited by JP`); `lives_run.py --resume RUN --approve node_review` lets the run go on to quality signals, verification, SRC pages and node pages. Nothing downstream starts before this approval. The same applies to question merging, which JP decides earlier (review stop `question_merges`, after the extraction and before drafting).
 
 ### CLM template body
 

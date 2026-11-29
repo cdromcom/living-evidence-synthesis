@@ -4,8 +4,8 @@ human_reviewed: no
 status: "test, not validated"
 aliases:
   - "QUE - How closely do LLM review scores match human review scores?"
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22516-3b99-76a8-8bb7-3e15890be42c
 draftID: Q-Q5
 title: "How closely do LLM review scores match human review scores?"
@@ -44,12 +44,12 @@ checked_by: "scripts and decision models only; no human has read this page"
 > [!info] Claims that answer this question, with the evidence under each claim (drafted from the paper; verify before citing)
 
 - [[sysrev/dgraph/claims/CLM - When the LLM had information about past editorial decisions, its review scores broadly resembled those of human|CLM C-C2 - When the LLM had information about past editorial decisions, its review scores broadly resembled those of human reviewers.]]
-    - [[sysrev/dgraph/evidence/EVD - GPT-4 reviewing conference research reports scored them above humans with the first prompts, below humans after|EVD E-F5 · Venue documents moved scores toward human ratings]]
-    - [[sysrev/dgraph/evidence/EVD - GPT-4 reviewing research reports across P1-P5 scored correctness lower and confidence higher than humans, and scored|EVD E-F6 · Prompt changes did not remove higher model confidence]]
-    - [[sysrev/dgraph/evidence/EVD - GPT-4 reviewing conference research reports with all venue documents gave slightly lower recommendations but higher|EVD E-F7 · Model recommendations were lower, but confidence higher]]
-    - [[sysrev/dgraph/evidence/EVD - GPT-4 reviewing conference research reports with all venue documents scored correctness lower and novelty higher than|EVD E-F8 · The fully prompted model rated novelty higher]]
+    - [[sysrev/dgraph/evidence/EVD - Venue documents moved scores toward human ratings|EVD E-F5 · Venue documents moved scores toward human ratings]]
+    - [[sysrev/dgraph/evidence/EVD - Prompt changes did not remove higher model confidence|EVD E-F6 · Prompt changes did not remove higher model confidence]]
+    - [[sysrev/dgraph/evidence/EVD - Model recommendations were lower, but confidence higher|EVD E-F7 · Model recommendations were lower, but confidence higher]]
+    - [[sysrev/dgraph/evidence/EVD - The fully prompted model rated novelty higher|EVD E-F8 · The fully prompted model rated novelty higher]]
 
-- [[sysrev/dgraph/evidence/EVD - GPT-4 reviewing conference research reports made more false rejections than false acceptances against mean human|EVD E-F12 · Model scores disagreed more often toward rejection]]
+- [[sysrev/dgraph/evidence/EVD - Model scores disagreed more often toward rejection|EVD E-F12 · Model scores disagreed more often toward rejection]]
 
 ## Refuted By
 

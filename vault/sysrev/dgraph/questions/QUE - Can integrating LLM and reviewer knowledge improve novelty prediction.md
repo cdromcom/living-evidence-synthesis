@@ -13,7 +13,7 @@ title: "Can integrating LLM knowledge with human reviewer knowledge improve auto
 ### Key Papers Asking Question
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@wuAutomatedNoveltyEvaluationa]]
+> [[source/@wuAutomatedNoveltyEvaluationa]]
 
 ### Snippet: Quote(s) & Screenshots
 

@@ -15,7 +15,7 @@ title: "Reasoning LLMs substantially outperform non-reasoning models at identify
 ### Key Papers Making This Claim
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@zhangReviewingScientificPapers2025a]]
+> [[source/@zhangReviewingScientificPapers2025a]]
 
 ### Snippet: Quote(s) & Screenshots
 

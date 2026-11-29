@@ -1,297 +1,301 @@
 {
-  "_about": "The single registry of models (JP, 2026-11-25). To swap or add a model: edit this file (and, for a new provider, add a route in scripts/llm_batch.py). Scripts read prices, names, providers, roles and the origin policy from here. Prices are USD per million tokens, list prices; check 'price_source' and 'verified' before trusting one. Run scripts/selftest.py after any edit.",
-  "policy": {
-    "_about": "Model-origin policy of 2026-11-25: hosted APIs only from developers in the allowed countries; open-weight models from any country may run locally if near the frontier. Change it here, not in code.",
-    "hosted_api_allowed_countries": [
-      "US"
-    ],
-    "local_open_weight_allowed_countries": [
-      "any"
-    ]
+ "_about": "The single registry of models (JP, 2026-11-25). To swap or add a model: edit this file (and, for a new provider, add a route in scripts/llm_batch.py). Scripts read prices, names, providers, roles and the origin policy from here. Prices are USD per million tokens, list prices; check 'price_source' and 'verified' before trusting one. Run scripts/selftest.py after any edit.",
+ "policy": {
+  "_about": "Model-origin policy of 2026-11-25: hosted APIs only from developers in the allowed countries; open-weight models from any country may run locally if near the frontier. Change it here, not in code.",
+  "hosted_api_allowed_countries": [
+   "US"
+  ],
+  "local_open_weight_allowed_countries": [
+   "any"
+  ]
+ },
+ "models": {
+  "gemini-4-neon": {
+   "display": "Gemini 4 Neon",
+   "provider": "google",
+   "developer": "Google",
+   "country": "US",
+   "weights": "closed",
+   "runs": "api",
+   "price_in": 3,
+   "price_out": 15,
+   "max_output_tokens": 65536,
+   "batch_discount": 0.5,
+   "pdf_input": true,
+   "price_source": "third-party pages, 2026-11-25; confirm on Google's pricing page",
+   "verified": null,
+   "notes": "Thinking tokens are billed as output."
   },
-  "models": {
-    "gemini-4-neon": {
-      "display": "Gemini 4 Neon",
-      "provider": "google",
-      "developer": "Google",
-      "country": "US",
-      "weights": "closed",
-      "runs": "api",
-      "price_in": 3,
-      "price_out": 15,
-      "max_output_tokens": 65536,
-      "batch_discount": 0.5,
-      "pdf_input": true,
-      "price_source": "third-party pages, 2026-11-25; confirm on Google's pricing page",
-      "verified": null,
-      "notes": "Thinking tokens are billed as output."
-    },
-    "claude-opus-5-5": {
-      "display": "Claude Opus 5.5",
-      "provider": "anthropic",
-      "developer": "Anthropic",
-      "country": "US",
-      "weights": "closed",
-      "runs": "api",
-      "price_in": 4,
-      "price_out": 20,
-      "max_output_tokens": 64000,
-      "batch_discount": 0.5,
-      "pdf_input": true,
-      "price_source": "Anthropic API reference, 2026-11",
-      "verified": "2026-11-25"
-    },
-    "claude-sonnet-5-5": {
-      "display": "Claude Sonnet 5.5",
-      "provider": "anthropic",
-      "developer": "Anthropic",
-      "country": "US",
-      "weights": "closed",
-      "runs": "api",
-      "price_in": 2,
-      "price_out": 10,
-      "max_output_tokens": 64000,
-      "batch_discount": 0.5,
-      "pdf_input": true,
-      "price_source": "Anthropic API reference, 2026-11",
-      "verified": "2026-11-25"
-    },
-    "gpt-6.2-sol": {
-      "display": "GPT-6.2 Sol",
-      "provider": "openai",
-      "developer": "OpenAI",
-      "country": "US",
-      "weights": "closed",
-      "runs": "api",
-      "price_in": 2,
-      "price_out": 10,
-      "max_output_tokens": 100000,
-      "batch_discount": 0.5,
-      "pdf_input": true,
-      "price_source": "OpenAI pricing page https://developers.openai.com/api/docs/pricing, read 2026-11-26: gpt-6.2-sol standard $2.00 in / $10.00 out, batch $1.00 in / $5.00 out per million tokens (short context, up to 272K); the page shows no increase, so the 25% rise JP mentioned earlier today is not visible there",
-      "verified": null
-    },
-    "thinkingmachines/Inkling-2-Small": {
-      "display": "Inkling 2 Small",
-      "provider": "tinker",
-      "developer": "Thinking Machines Lab",
-      "country": "US",
-      "weights": "open",
-      "runs": "api",
-      "price_in": 0.3,
-      "price_out": 1.0,
-      "batch_discount": 1.0,
-      "pdf_input": false,
-      "price_source": "model-extracted summary of Tinker's pricing page; verify",
-      "verified": null,
-      "notes": "Text only (no PDF input); no batch mode, so it runs in parallel."
-    },
-    "claude-fable-5-2": {
-      "display": "Claude Fable 5.2",
-      "provider": "anthropic",
-      "developer": "Anthropic",
-      "country": "US",
-      "weights": "closed",
-      "runs": "api",
-      "price_in": 8,
-      "price_out": 40,
-      "batch_discount": 0.5,
-      "pdf_input": true,
-      "price_source": "list price 2026-11",
-      "verified": null,
-      "notes": "Not used (too costly, JP 2026-11-24)."
-    },
-    "claude-haiku-5-5": {
-      "display": "Claude Haiku 5.5",
-      "provider": "anthropic",
-      "developer": "Anthropic",
-      "country": "US",
-      "weights": "closed",
-      "runs": "api",
-      "price_in": 0.1,
-      "price_out": 0.5,
-      "batch_discount": 0.5,
-      "pdf_input": true,
-      "price_source": "list price 2026-11",
-      "verified": null,
-      "notes": "Not used."
-    },
-    "pplx-decider-v1.3": {
-      "display": "Perplexity Decider 1.3",
-      "provider": "decision",
-      "developer": "Perplexity",
-      "country": "US",
-      "weights": "closed",
-      "runs": "api",
-      "price_in": 0.02,
-      "price_out": 0,
-      "batch_discount": 1.0,
-      "pdf_input": false,
-      "price_source": "list price 2026-11-23",
-      "verified": null
-    },
-    "d1-ultra": {
-      "display": "Liquid d1-ultra",
-      "provider": "decision",
-      "developer": "Liquid AI",
-      "country": "US",
-      "weights": "closed",
-      "runs": "api",
-      "price_in": 0.042,
-      "price_out": 0,
-      "batch_discount": 1.0,
-      "pdf_input": false,
-      "price_source": "list price 2026-11-23",
-      "verified": null
-    },
-    "d1.2-ultra": {
-      "display": "Liquid d1.2-ultra",
-      "provider": "decision",
-      "developer": "Liquid AI",
-      "country": "US",
-      "weights": "closed",
-      "runs": "api",
-      "price_in": 0.042,
-      "price_out": 0,
-      "batch_discount": 1.0,
-      "pdf_input": false,
-      "price_source": "Liquid blog d1.2, 2026-11-16 ($0.042 per million input tokens)",
-      "verified": null
-    },
-    "decision-models/baseten-bison-latest": {
-      "display": "Baseten bison-1",
-      "provider": "decision",
-      "developer": "Baseten (Base Labs)",
-      "country": "US",
-      "weights": "open",
-      "runs": "api",
-      "price_in": 0.1,
-      "price_out": 0,
-      "batch_discount": 1.0,
-      "pdf_input": false,
-      "price_source": "Hugging Face model card baselabs/bison-1, read 2026-11-27 ($0.10 per million tokens on Baseten Model APIs); weights are 65 GB, run locally later on another device",
-      "verified": null
-    },
-    "d1.3-ultra": {
-      "display": "Liquid d1.3-ultra",
-      "provider": "decision",
-      "developer": "Liquid AI",
-      "country": "US",
-      "weights": "closed",
-      "runs": "api",
-      "price_in": 0.042,
-      "price_out": 0,
-      "batch_discount": 1.0,
-      "pdf_input": false,
-      "price_source": "press coverage 2026-11-27 ($0.042 per million input tokens, not confirmed on Liquid pages; the API returned \"model does not exist\" for id d1.3-ultra on 2026-11-27 12:00)",
-      "verified": null
-    }
+  "claude-opus-5-5": {
+   "display": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "developer": "Anthropic",
+   "country": "US",
+   "weights": "closed",
+   "runs": "api",
+   "price_in": 4,
+   "price_out": 20,
+   "max_output_tokens": 64000,
+   "batch_discount": 0.5,
+   "pdf_input": true,
+   "price_source": "Anthropic API reference, 2026-11",
+   "verified": "2026-11-25"
   },
-  "roles": {
-    "_about": "Which model does which job. Change a role here to swap a model everywhere. Model procedure chosen by JP on 2026-11-27 (pending validation): quality signals and TRIPOD-LLM rows have two raters, Neon, Opus 5.5 and Sol all at medium effort (JP, 2026-11-28), and Sol (medium) adjudicates the rows where they differ (changed by JP on 2026-11-28; roles.qs_fallback is not used while there are two raters); Sol writes the first drafts and there is no critique, vote or tiebreak for drafts; Neon checks node details; Neon fixes errors only in EVDs with low decision-model scores; a model never checks its own work (items produced by Neon are judged by verify_judge, Sol; items produced by Sol are judged by verify_judge_alt, Neon; a quality rating is judged by the one of the two that did not rate it); Sol reads quote screenshots because Neon extracted the quotes. Claude Opus 5.5 is used only as the second quality-signal rater (JP, 2026-11-28); it is not used anywhere else. A role is a model id, or an object {key, model, effort}; the *_effort roles give an effort to a plain model id. Decision models (JP, 2026-11-27): roles.decision_models lists three voting models, Perplexity Decider 1.3, Liquid (d1.3-ultra when the API accepts it, d1.2-ultra until then) and Baseten bison-1; bison-1 and Perplexity read text only. max_output_tokens (per model, 2026-11-27) is the largest output budget (answer plus thinking) used for a request; Neon 65536 is the Gemini limit, the other three values are conservative and not yet confirmed against the providers' pages.",
-    "extract": "gemini-4-neon",
-    "recheck": "gpt-6.2-sol",
-    "adjudicate": "claude-sonnet-5-5",
-    "vision_check": "gpt-6.2-sol",
-    "vision_dispute": "claude-sonnet-5-5",
-    "authors": [
-      {
-        "key": "sol",
-        "model": "gpt-6.2-sol",
-        "effort": "medium"
-      }
-    ],
-    "raters": [
-      {
-        "key": "neon",
-        "model": "gemini-4-neon",
-        "effort": "medium"
-      },
-      {
-        "key": "opus",
-        "model": "claude-opus-5-5",
-        "effort": "medium"
-      }
-    ],
-    "qs_fallback": {
-      "key": "sol",
-      "model": "gpt-6.2-sol",
-      "effort": "high"
-    },
-    "decision_models": [
-      "perplexity",
-      "liquid",
-      "baseten"
-    ],
-    "qs_adjudicator": {
-      "key": "sol",
-      "model": "gpt-6.2-sol",
-      "effort": "medium"
-    },
-    "node_check": [
-      {
-        "key": "neon",
-        "model": "gemini-4-neon",
-        "effort": "medium"
-      }
-    ],
-    "evd_rework": "gemini-4-neon",
-    "evd_rework_effort": "medium",
-    "verify_judge": {
-      "model": "gpt-6.2-sol",
-      "effort": "medium"
-    },
-    "quote_check": {
-      "model": "gpt-6.2-sol",
-      "effort": "low"
-    },
-    "src_writer": {
-      "model": "gpt-6.2-sol",
-      "effort": "medium",
-      "_about": "Writes the SRC (source) page of a paper from the run's findings, drafted nodes and PDF text (scripts/write_src.py, stage src_write, prompt src-write-v1). Batch API only (JP, 2026-11-27)."
-    },
-    "src_judge": {
-      "model": "gemini-4-neon",
-      "effort": "medium",
-      "_about": "Judges each Findings bullet of a written SRC page against its EVD node and the extraction (write_src.py, stage src_judge, prompt src-judge-v1). Not the model that wrote the page (Sol). Batch API only (JP, 2026-11-27)."
-    },
-    "grouping": {
-      "model": "gemini-4-neon",
-      "effort": "medium"
-    },
-    "classifier": {
-      "model": "gemini-4-neon",
-      "effort": "low"
-    },
-    "verify_judge_alt": {
-      "model": "gemini-4-neon",
-      "effort": "medium"
-    }
+  "claude-sonnet-5-5": {
+   "display": "Claude Sonnet 5.5",
+   "provider": "anthropic",
+   "developer": "Anthropic",
+   "country": "US",
+   "weights": "closed",
+   "runs": "api",
+   "price_in": 2,
+   "price_out": 10,
+   "max_output_tokens": 64000,
+   "batch_discount": 0.5,
+   "pdf_input": true,
+   "price_source": "Anthropic API reference, 2026-11",
+   "verified": "2026-11-25"
   },
-  "embedding_models": {
-    "_about": "Local open-weight models for screening (scripts/screen_all.py reads its list from here in a later step; the paths are folders under ~/.cache/lives-bench/models).",
-    "list": [
-      {
-        "name": "EmbeddingGemma 2",
-        "folder": "embeddinggemma-2",
-        "prompt": null,
-        "dtype": "float32",
-        "batch": 32
-      },
-      {
-        "name": "harrier-oss-v1-0.6b",
-        "folder": "harrier-oss-v1-0.6b",
-        "prompt": "sts_query",
-        "dtype": "float32",
-        "batch": 32
-      },
-      {
-        "name": "DNA-VL-STEER-2B",
-        "folder": "DNA-VL-STEER-2B",
-        "prompt": null,
-        "dtype": "float16",
-        "batch": 16
-      }
-    ]
+  "gpt-6.2-sol": {
+   "display": "GPT-6.2 Sol",
+   "provider": "openai",
+   "developer": "OpenAI",
+   "country": "US",
+   "weights": "closed",
+   "runs": "api",
+   "price_in": 2,
+   "price_out": 10,
+   "max_output_tokens": 100000,
+   "batch_discount": 0.5,
+   "pdf_input": true,
+   "price_source": "OpenAI pricing page https://developers.openai.com/api/docs/pricing, read 2026-11-26: gpt-6.2-sol standard $2.00 in / $10.00 out, batch $1.00 in / $5.00 out per million tokens (short context, up to 272K); the page shows no increase, so the 25% rise JP mentioned earlier today is not visible there",
+   "verified": null
+  },
+  "thinkingmachines/Inkling-2-Small": {
+   "display": "Inkling 2 Small",
+   "provider": "tinker",
+   "developer": "Thinking Machines Lab",
+   "country": "US",
+   "weights": "open",
+   "runs": "api",
+   "price_in": 0.3,
+   "price_out": 1.0,
+   "batch_discount": 1.0,
+   "pdf_input": false,
+   "price_source": "model-extracted summary of Tinker's pricing page; verify",
+   "verified": null,
+   "notes": "Text only (no PDF input); no batch mode, so it runs in parallel."
+  },
+  "claude-fable-5-2": {
+   "display": "Claude Fable 5.2",
+   "provider": "anthropic",
+   "developer": "Anthropic",
+   "country": "US",
+   "weights": "closed",
+   "runs": "api",
+   "price_in": 8,
+   "price_out": 40,
+   "batch_discount": 0.5,
+   "pdf_input": true,
+   "price_source": "list price 2026-11",
+   "verified": null,
+   "notes": "Not used (too costly, JP 2026-11-24)."
+  },
+  "claude-haiku-5-5": {
+   "display": "Claude Haiku 5.5",
+   "provider": "anthropic",
+   "developer": "Anthropic",
+   "country": "US",
+   "weights": "closed",
+   "runs": "api",
+   "price_in": 0.1,
+   "price_out": 0.5,
+   "batch_discount": 0.5,
+   "pdf_input": true,
+   "price_source": "list price 2026-11",
+   "verified": null,
+   "notes": "Not used."
+  },
+  "pplx-decider-v1.3": {
+   "display": "Perplexity Decider 1.3",
+   "provider": "decision",
+   "developer": "Perplexity",
+   "country": "US",
+   "weights": "closed",
+   "runs": "api",
+   "price_in": 0.02,
+   "price_out": 0,
+   "batch_discount": 1.0,
+   "pdf_input": false,
+   "price_source": "list price 2026-11-23",
+   "verified": null
+  },
+  "d1-ultra": {
+   "display": "Liquid d1-ultra",
+   "provider": "decision",
+   "developer": "Liquid AI",
+   "country": "US",
+   "weights": "closed",
+   "runs": "api",
+   "price_in": 0.042,
+   "price_out": 0,
+   "batch_discount": 1.0,
+   "pdf_input": false,
+   "price_source": "list price 2026-11-23",
+   "verified": null
+  },
+  "d1.2-ultra": {
+   "display": "Liquid d1.2-ultra",
+   "provider": "decision",
+   "developer": "Liquid AI",
+   "country": "US",
+   "weights": "closed",
+   "runs": "api",
+   "price_in": 0.042,
+   "price_out": 0,
+   "batch_discount": 1.0,
+   "pdf_input": false,
+   "price_source": "Liquid blog d1.2, 2026-11-16 ($0.042 per million input tokens)",
+   "verified": null
+  },
+  "decision-models/baseten-bison-latest": {
+   "display": "Baseten bison-1",
+   "provider": "decision",
+   "developer": "Baseten (Base Labs)",
+   "country": "US",
+   "weights": "open",
+   "runs": "api",
+   "price_in": 0.1,
+   "price_out": 0,
+   "batch_discount": 1.0,
+   "pdf_input": false,
+   "price_source": "Hugging Face model card baselabs/bison-1, read 2026-11-27 ($0.10 per million tokens on Baseten Model APIs); weights are 65 GB, run locally later on another device",
+   "verified": null
+  },
+  "d1.3-ultra": {
+   "display": "Liquid d1.3-ultra",
+   "provider": "decision",
+   "developer": "Liquid AI",
+   "country": "US",
+   "weights": "closed",
+   "runs": "api",
+   "price_in": 0.042,
+   "price_out": 0,
+   "batch_discount": 1.0,
+   "pdf_input": false,
+   "price_source": "press coverage 2026-11-27 ($0.042 per million input tokens, not confirmed on Liquid pages; the API returned \"model does not exist\" for id d1.3-ultra on 2026-11-27 12:00)",
+   "verified": null
   }
+ },
+ "roles": {
+  "_about": "Which model does which job. Change a role here to swap a model everywhere. Model procedure chosen by JP on 2026-11-27 (pending validation): quality signals and TRIPOD-LLM rows have two raters, Neon, Opus 5.5 and Sol all at medium effort (JP, 2026-11-28), and Sol (medium) adjudicates the rows where they differ (changed by JP on 2026-11-28; roles.qs_fallback is not used while there are two raters); Sol writes the first drafts and there is no critique, vote or tiebreak for drafts; Neon checks node details; Neon fixes errors only in EVDs with low decision-model scores; a model never checks its own work (items produced by Neon are judged by verify_judge, Sol; items produced by Sol are judged by verify_judge_alt, Neon; a quality rating is judged by the one of the two that did not rate it); Sol reads quote screenshots because Neon extracted the quotes. Claude Opus 5.5 is used only as the second quality-signal rater (JP, 2026-11-28); it is not used anywhere else. A role is a model id, or an object {key, model, effort}; the *_effort roles give an effort to a plain model id. Decision models (JP, 2026-11-27): roles.decision_models lists three voting models, Perplexity Decider 1.3, Liquid (d1.3-ultra when the API accepts it, d1.2-ultra until then) and Baseten bison-1; bison-1 and Perplexity read text only. max_output_tokens (per model, 2026-11-27) is the largest output budget (answer plus thinking) used for a request; Neon 65536 is the Gemini limit, the other three values are conservative and not yet confirmed against the providers' pages.",
+  "extract": "gemini-4-neon",
+  "recheck": "gpt-6.2-sol",
+  "adjudicate": "claude-sonnet-5-5",
+  "vision_check": "gpt-6.2-sol",
+  "vision_dispute": "claude-sonnet-5-5",
+  "authors": [
+   {
+    "key": "sol",
+    "model": "gpt-6.2-sol",
+    "effort": "medium"
+   }
+  ],
+  "raters": [
+   {
+    "key": "neon",
+    "model": "gemini-4-neon",
+    "effort": "medium"
+   },
+   {
+    "key": "opus",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+   }
+  ],
+  "qs_fallback": {
+   "key": "sol",
+   "model": "gpt-6.2-sol",
+   "effort": "high"
+  },
+  "decision_models": [
+   "perplexity",
+   "liquid",
+   "baseten"
+  ],
+  "qs_adjudicator": {
+   "key": "sol",
+   "model": "gpt-6.2-sol",
+   "effort": "medium"
+  },
+  "node_check": [
+   {
+    "key": "neon",
+    "model": "gemini-4-neon",
+    "effort": "medium"
+   }
+  ],
+  "evd_rework": "gemini-4-neon",
+  "evd_rework_effort": "medium",
+  "verify_judge": {
+   "model": "gpt-6.2-sol",
+   "effort": "medium"
+  },
+  "quote_check": {
+   "model": "gpt-6.2-sol",
+   "effort": "low"
+  },
+  "src_writer": {
+   "model": "gpt-6.2-sol",
+   "effort": "medium",
+   "_about": "Writes the SRC (source) page of a paper from the run's findings, drafted nodes and PDF text (scripts/write_src.py, stage src_write, prompt src-write-v1). Batch API only (JP, 2026-11-27)."
+  },
+  "src_judge": {
+   "model": "gemini-4-neon",
+   "effort": "medium",
+   "_about": "Judges each Findings bullet of a written SRC page against its EVD node and the extraction (write_src.py, stage src_judge, prompt src-judge-v1). Not the model that wrote the page (Sol). Batch API only (JP, 2026-11-27)."
+  },
+  "grouping": {
+   "model": "gemini-4-neon",
+   "effort": "medium"
+  },
+  "classifier": {
+   "model": "gemini-4-neon",
+   "effort": "low"
+  },
+  "verify_judge_alt": {
+   "model": "gemini-4-neon",
+   "effort": "medium"
+  },
+  "question_merge": {
+   "model": "claude-sonnet-5-5",
+   "effort": "medium"
+  }
+ },
+ "embedding_models": {
+  "_about": "Local open-weight models for screening (scripts/screen_all.py reads its list from here in a later step; the paths are folders under ~/.cache/lives-bench/models).",
+  "list": [
+   {
+    "name": "EmbeddingGemma 2",
+    "folder": "embeddinggemma-2",
+    "prompt": null,
+    "dtype": "float32",
+    "batch": 32
+   },
+   {
+    "name": "harrier-oss-v1-0.6b",
+    "folder": "harrier-oss-v1-0.6b",
+    "prompt": "sts_query",
+    "dtype": "float32",
+    "batch": 32
+   },
+   {
+    "name": "DNA-VL-STEER-2B",
+    "folder": "DNA-VL-STEER-2B",
+    "prompt": null,
+    "dtype": "float16",
+    "batch": 16
+   }
+  ]
+ }
 }

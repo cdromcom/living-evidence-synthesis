@@ -13,7 +13,7 @@ title: "Can LLMs act as repositories of causal knowledge for selecting confounde
 ### Key Papers Asking Question
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@huntington-kleinLLMsActRepositories2024]]
+> [[source/@huntington-kleinLLMsActRepositories2024]]
 
 ### Snippet: Quote(s) & Screenshots
 

@@ -25,7 +25,7 @@ title: "LLM confounder designation was highly inconsistent with Cohen kappa as l
 
 ## Source
 
-[[sysrev/dgraph/source/@huntington-kleinLLMsActRepositories2024]]
+[[source/@huntington-kleinLLMsActRepositories2024]]
 
 ## Description
 
@@ -97,7 +97,7 @@ title: "LLM confounder designation was highly inconsistent with Cohen kappa as l
 
 Option-ordering sensitivity: 16.3% of GPT-4o variables switched between Never and Always designation solely based on option order, and 5.8% of Claude variables did the same (Fig 11, p. 18; the paper's text on p. 18 gives 4.6% for Claude). The authors describe this as a heavy impact of an irrelevant prompt detail, and the conclusions (p. 20) say the sensitivity holds "for one prompting method": it does not extend to the pick-from-list method (p. 18, Fig 12).
 
-> [!info] TRIPOD-LLM item 17 (Performance), EVD-specific. For Methods (5a–15) and Results (16a, 16b, 16c, 16d, 18) compliance, see [[sysrev/dgraph/source/@huntington-kleinLLMsActRepositories2024#TRIPOD-LLM reporting]].
+> [!info] TRIPOD-LLM item 17 (Performance), EVD-specific. For Methods (5a–15) and Results (16a, 16b, 16c, 16d, 18) compliance, see [[source/@huntington-kleinLLMsActRepositories2024#TRIPOD-LLM reporting]].
 
 Cross-method agreement (Cohen's κ on Never/Mixed/Always designations; Figs 9–11, pp. 17–18):
 

@@ -16,7 +16,7 @@ title: "A structured protocol for integrating LLMs into systematic reviews must 
 ### Key Papers Making This Claim
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@hasanIntegratingLargeLanguage2024]]
+> [[source/@hasanIntegratingLargeLanguage2024]]
 
 ### Snippet: Quote(s) & Screenshots
 

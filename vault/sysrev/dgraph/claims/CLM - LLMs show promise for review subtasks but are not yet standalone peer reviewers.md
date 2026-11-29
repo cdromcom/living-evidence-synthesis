@@ -17,7 +17,7 @@ title: "LLMs show promise for targeted reviewing subtasks but are not yet capabl
 ### Key Papers Making This Claim
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@liuReviewerGPTExploratoryStudy2023]]
+> [[source/@liuReviewerGPTExploratoryStudy2023]]
 
 ### Snippet: Quote(s) & Screenshots
 

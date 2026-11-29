@@ -27,7 +27,7 @@ title: "Pairwise GPT-4 feedback overlap dropped from 30.85% to 0.43% after shuff
 
 ## Source
 
-[[sysrev/dgraph/source/@liangCanLargeLanguage2024a]]
+[[source/@liangCanLargeLanguage2024a]]
 
 ## Description
 
@@ -74,7 +74,7 @@ title: "Pairwise GPT-4 feedback overlap dropped from 30.85% to 0.43% after shuff
 - The shuffled control was within stratum (same journal + same Nature category, or same ICLR year), so the drop is not attributable to topic-distribution mismatch, only to paper-specificity.
 - Note: the original quote in the Description fixed a typo ("A significant decreased" → "the pairwise overlap significantly decreased") to match the verbatim source text.
 
-> [!info] TRIPOD-LLM item 17 (Performance), EVD-specific. For Methods (5a–15) and Results (16a, 16b, 16c, 16d, 18) compliance, see [[sysrev/dgraph/source/@liangCanLargeLanguage2024a#TRIPOD-LLM reporting]].
+> [!info] TRIPOD-LLM item 17 (Performance), EVD-specific. For Methods (5a–15) and Results (16a, 16b, 16c, 16d, 18) compliance, see [[source/@liangCanLargeLanguage2024a#TRIPOD-LLM reporting]].
 
 | Dataset | Real LLM hit rate | Shuffled LLM hit rate | Drop | Sig. |
 | --- | :---: | :---: | :---: | :---: |

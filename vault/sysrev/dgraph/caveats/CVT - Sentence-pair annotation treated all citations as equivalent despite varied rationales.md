@@ -21,7 +21,7 @@ title: The simple sentence-pair annotation scheme treated all reference pairs as
 
 ## Source
 
-[[sysrev/dgraph/source/@zhangDetectingReferenceErrors2024]]
+[[source/@zhangDetectingReferenceErrors2024]]
 
 ### Limitation
 

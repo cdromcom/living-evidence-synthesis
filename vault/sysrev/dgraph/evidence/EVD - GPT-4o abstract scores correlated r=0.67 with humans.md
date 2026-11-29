@@ -24,7 +24,7 @@ title: "GPT-4o abstracts achieved Spearman r=0.67 with human quality scores on 5
 
 ## Source
 
-[[sysrev/dgraph/source/@thelwallEvaluatingResearchQuality2024]]
+[[source/@thelwallEvaluatingResearchQuality2024]]
 
 ## Description
 
@@ -93,7 +93,7 @@ title: "GPT-4o abstracts achieved Spearman r=0.67 with human quality scores on 5
 - PDF check 2026-11-24: single-iteration r "~0.40" and "averaging 30 iterations roughly doubles correlation" -> "about 0.44 (GPT-4o), 0.38-0.39 (other two), about 1.5 times at 30 iterations" (read from Figure 2, p. 16; approximate, figure values not tabulated)
 - PDF check 2026-11-24: added the Table 3 screenshot (p. 18) that backs the Direct MAD, regression intercept, coefficient, MAD and improvement columns; every value in those columns matches Table 3 (no change)
 
-> [!info] TRIPOD-LLM item 17 (Performance), EVD-specific. For Methods (5a–15) and Results (16a, 16b, 16c, 16d, 18) compliance, see [[sysrev/dgraph/source/@thelwallEvaluatingResearchQuality2024#TRIPOD-LLM reporting]].
+> [!info] TRIPOD-LLM item 17 (Performance), EVD-specific. For Methods (5a–15) and Results (16a, 16b, 16c, 16d, 18) compliance, see [[source/@thelwallEvaluatingResearchQuality2024#TRIPOD-LLM reporting]].
 
 | Model × Input (n=51, 30 iters averaged) | Spearman r vs. human | Direct MAD | Regression intercept | Regression coefficient | Regression MAD | MAD improvement vs. baseline |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: |

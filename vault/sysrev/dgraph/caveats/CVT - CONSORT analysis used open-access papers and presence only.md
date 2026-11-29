@@ -23,7 +23,7 @@ title: CONSORT analysis restricted to open-access articles and assessed presence
 
 ## Source
 
-[[sysrev/dgraph/source/@srinivasanEvaluatingReportingQuality2025a]]
+[[source/@srinivasanEvaluatingReportingQuality2025a]]
 
 ### Limitation
 

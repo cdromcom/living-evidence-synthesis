@@ -22,7 +22,7 @@ title: Only closed-source reasoning LLMs were evaluated as scientific paper qual
 
 ## Source
 
-[[sysrev/dgraph/source/@zhangReviewingScientificPapers2025a]]
+[[source/@zhangReviewingScientificPapers2025a]]
 
 ### Limitation
 

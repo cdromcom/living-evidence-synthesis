@@ -23,7 +23,7 @@ title: Study used only three AI platforms evaluated on ten case studies limiting
 
 ## Source
 
-[[sysrev/dgraph/source/@sridharanAssessingDecisionMakingCapabilities2024]]
+[[source/@sridharanAssessingDecisionMakingCapabilities2024]]
 
 ### Limitation
 

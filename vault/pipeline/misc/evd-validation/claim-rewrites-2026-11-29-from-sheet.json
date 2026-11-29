@@ -1,0 +1,122 @@
+{
+ "papers": [
+  {
+   "run": "2026-11-27_batch02",
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "citekey": "sarolAssessingCitationIntegrity2024",
+   "rewrites": [
+    {
+     "replaces": [
+      "C-C2"
+     ],
+     "new": []
+    },
+    {
+     "replaces": [
+      "C-C3"
+     ],
+     "new": [
+      {
+       "id": "C-C3",
+       "statement": "Giving NLP models precisely selected citation context improves citation accuracy classification.",
+       "supports": [
+        "E-F3",
+        "E-F8",
+        "E-F9"
+       ]
+      }
+     ]
+    },
+    {
+     "replaces": [
+      "C-C4"
+     ],
+     "new": [
+      {
+       "id": "C-C4",
+       "statement": "Current NLP models are not accurate enough for routine citation screening.",
+       "supports": [
+        "E-F1",
+        "E-F2",
+        "E-F3",
+        "E-F4",
+        "E-F5",
+        "E-F6",
+        "E-F7"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "run": "2026-11-27_batch02",
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "citekey": "bougieGenerativeAdversarialReviews2024a",
+   "rewrites": [
+    {
+     "replaces": [
+      "C-C2"
+     ],
+     "new": [
+      {
+       "id": "C-C2",
+       "statement": "LLM-generated reviews can approach human review quality.",
+       "supports": [
+        "E-F1",
+        "E-F3",
+        "E-F4",
+        "E-F17",
+        "E-F18"
+       ]
+      }
+     ]
+    },
+    {
+     "replaces": [
+      "C-C3"
+     ],
+     "new": [
+      {
+       "id": "C-C3",
+       "statement": "LLM review agents work with both proprietary and open-weight models.",
+       "supports": [
+        "E-F17",
+        "E-F18",
+        "E-F19"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "run": "2026-11-27_batch04",
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "citekey": "tyserAIDrivenReviewSystems2024",
+   "rewrites": [
+    {
+     "replaces": [
+      "C-C3"
+     ],
+     "new": [
+      {
+       "id": "C-C3",
+       "statement": "LLM reviewers detect some problems, such as overclaiming, better than others.",
+       "supports": [
+        "E-F13",
+        "E-F14"
+       ]
+      }
+     ]
+    },
+    {
+     "replaces": [
+      "C-C5"
+     ],
+     "new": []
+    }
+   ]
+  }
+ ]
+}

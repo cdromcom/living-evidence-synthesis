@@ -22,7 +22,7 @@ title: SPOT only included papers with explicitly author-confirmed errors potenti
 
 ## Source
 
-[[sysrev/dgraph/source/@sonWhenAICoScientists2025]]
+[[source/@sonWhenAICoScientists2025]]
 
 ### Limitation
 

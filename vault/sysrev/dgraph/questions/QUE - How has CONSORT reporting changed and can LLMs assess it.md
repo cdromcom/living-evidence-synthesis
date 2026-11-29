@@ -13,7 +13,7 @@ title: "How has CONSORT reporting quality changed over time across medical disci
 ### Key Papers Asking Question
 
 > [!info] Papers
-> [[sysrev/dgraph/source/@srinivasanEvaluatingReportingQuality2025a]]
+> [[source/@srinivasanEvaluatingReportingQuality2025a]]
 
 ### Snippet: Quote(s) & Screenshots
 

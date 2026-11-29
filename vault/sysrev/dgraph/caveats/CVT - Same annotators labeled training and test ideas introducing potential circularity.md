@@ -21,7 +21,7 @@ title: Same expert annotators who labeled training examples also classified test
 
 ## Source
 
-[[sysrev/dgraph/source/@shahidLiteratureGroundedNoveltyAssessment2025]]
+[[source/@shahidLiteratureGroundedNoveltyAssessment2025]]
 
 ### Limitation
 

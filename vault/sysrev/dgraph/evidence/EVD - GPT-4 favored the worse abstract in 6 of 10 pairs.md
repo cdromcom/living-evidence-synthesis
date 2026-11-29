@@ -24,7 +24,7 @@ title: "GPT-4 made errors in 6 of 10 abstract comparison pairs favoring the infe
 
 ## Source
 
-[[sysrev/dgraph/source/@liuReviewerGPTExploratoryStudy2023]]
+[[source/@liuReviewerGPTExploratoryStudy2023]]
 
 ## Description
 
@@ -72,7 +72,7 @@ title: "GPT-4 made errors in 6 of 10 abstract comparison pairs favoring the infe
 - For the bombastic-language pair, GPT-4 was swayed in 2 of 3 responses.
 - The authors caveat that the LLM's verbal explanations may not reflect its actual decision process (citing Turpin et al. 2023).
 
-> [!info] TRIPOD-LLM item 17 (Performance), EVD-specific. For Methods (5a–15) and Results (16a, 16b, 16c, 16d, 18) compliance, see [[sysrev/dgraph/source/@liuReviewerGPTExploratoryStudy2023#TRIPOD-LLM reporting]].
+> [!info] TRIPOD-LLM item 17 (Performance), EVD-specific. For Methods (5a–15) and Results (16a, 16b, 16c, 16d, 18) compliance, see [[source/@liuReviewerGPTExploratoryStudy2023#TRIPOD-LLM reporting]].
 
 | Intervention type (Table 3) | Per-response | Overall |
 | --- | --- | --- |

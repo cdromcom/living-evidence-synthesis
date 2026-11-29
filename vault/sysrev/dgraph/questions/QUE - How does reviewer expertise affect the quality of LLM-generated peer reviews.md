@@ -4,8 +4,8 @@ human_reviewed: no
 status: "test, not validated"
 aliases:
   - "QUE - How does reviewer expertise affect the quality of LLM-generated peer reviews?"
-created: 2026-11-28
-updated: 2026-11-28
+created: 2026-11-29
+updated: 2026-11-29
 nodeID: 01a22515-40f8-755a-a5e7-38805a7197cb
 draftID: Q-Q2
 title: "How does reviewer expertise affect the quality of LLM-generated peer reviews?"
@@ -43,7 +43,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > [!info] Claims that answer this question, with the evidence under each claim (drafted from the paper; verify before citing)
 
-- [[sysrev/dgraph/evidence/EVD - GAR predicting acceptance for NeurIPS and ICLR research reports got higher balanced accuracy with expert than with|EVD E-F12 · Expert personas improved balanced accuracy, not every metric]]
+- [[sysrev/dgraph/evidence/EVD - Expert personas improved balanced accuracy, not every metric|EVD E-F12 · Expert personas improved balanced accuracy, not every metric]]
 
 ## Refuted By
 
