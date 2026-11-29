@@ -44,7 +44,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 > [!info] Claims that answer this question, with the evidence under each claim (drafted from the paper; verify before citing)
 
 - [[sysrev/dgraph/claims/CLM - Users who gave feedback generally rated OpenReviewer reviews as very good to exceptional|CLM C-C4 - Users who gave feedback generally rated OpenReviewer reviews as very good to exceptional.]]
-    - [[sysrev/dgraph/evidence/EVD - OpenReviewer reviews scored at the high end of the user feedback scale on Papers with Reviews, with no human review|EVD E-F17 · Submitted user ratings were all high]]
+    - [[sysrev/dgraph/evidence/EVD - Submitted user ratings were all high|EVD E-F17 · Submitted user ratings were all high]]
 
 ## Refuted By
 

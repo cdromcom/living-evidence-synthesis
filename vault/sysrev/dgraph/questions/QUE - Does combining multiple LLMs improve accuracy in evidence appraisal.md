@@ -44,9 +44,9 @@ checked_by: "scripts and decision models only; no human has read this page"
 > [!info] Claims that answer this question, with the evidence under each claim (drafted from the paper; verify before citing)
 
 - [[sysrev/dgraph/claims/CLM - Combined LLM ratings match human accuracy only when most items are deferred to humans|CLM C-C3 - Combined LLM ratings match human accuracy only when most items are deferred to humans.]]
-    - [[sysrev/dgraph/evidence/EVD - Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B agreed more with consensus on PRISMA for 112 pediatric|EVD E-F5 · Stricter model agreement improved reporting ratings]]
-    - [[sysrev/dgraph/evidence/EVD - Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B agreed more with consensus on AMSTAR for 112 pediatric|EVD E-F6 · Stricter agreement sent most methods items back]]
-    - [[sysrev/dgraph/evidence/EVD - Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B agreed more with consensus on PRECIS-2 for 56 randomized|EVD E-F7 · Unanimity left few pragmatism ratings to use]]
+    - [[sysrev/dgraph/evidence/EVD - Stricter model agreement improved reporting ratings|EVD E-F5 · Stricter model agreement improved reporting ratings]]
+    - [[sysrev/dgraph/evidence/EVD - Stricter agreement sent most methods items back|EVD E-F6 · Stricter agreement sent most methods items back]]
+    - [[sysrev/dgraph/evidence/EVD - Unanimity left few pragmatism ratings to use|EVD E-F7 · Unanimity left few pragmatism ratings to use]]
 
 ## Refuted By
 

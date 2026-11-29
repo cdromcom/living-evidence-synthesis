@@ -45,8 +45,8 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > [!info] EVDs from the cited paper (drafted from the paper; verify before citing)
 
-- [[sysrev/dgraph/evidence/EVD - The model reviewing edited research reports penalized overclaiming most and technical errors least relative to the|EVD E-F13 · Overclaiming drew larger penalties than technical errors]]
-- [[sysrev/dgraph/evidence/EVD - GPT-4 reviewing one research report flagged a flipped inequality and scored edits below the original (7 vs. 5 for|EVD E-F14 · The model spotted a flipped inequality]]
+- [[sysrev/dgraph/evidence/EVD - Overclaiming drew larger penalties than technical errors|EVD E-F13 · Overclaiming drew larger penalties than technical errors]]
+- [[sysrev/dgraph/evidence/EVD - The model spotted a flipped inequality|EVD E-F14 · The model spotted a flipped inequality]]
 
 ### Answers Question(s)
 
@@ -57,8 +57,8 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > [!info] Caveats that apply to the evidence under this claim
 
-- [[sysrev/dgraph/caveats/CVT - GPT-4 often gave high confidence scores despite uneven error detection across papers and a tendency to miss ethical|CVT V-V4 - GPT-4 often gave high confidence scores despite uneven error detection across papers and a tendency to miss ethical concerns and technical errors.]]
-- [[sysrev/dgraph/caveats/CVT - GPT-4 struggled to identify when authors had not followed expected scientific norms|CVT V-V8 - GPT-4 struggled to identify when authors had not followed expected scientific norms.]]
+- [[sysrev/dgraph/caveats/CVT - Error detection varied by report|CVT V-V4 - GPT-4 often gave high confidence scores despite uneven error detection across papers and a tendency to miss ethical concerns and technical errors.]]
+- [[sysrev/dgraph/caveats/CVT - Missing research norms were harder to spot|CVT V-V8 - GPT-4 struggled to identify when authors had not followed expected scientific norms.]]
 
 
 > [!info]- AI use: Gemini 4 Neon, GPT-6.2 Sol, Sonnet 5.5 · 2026-11-28 · not yet human-checked

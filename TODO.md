@@ -1,5 +1,9 @@
 # Lagging tasks
 
+## Bottom-up claims (JP, 2026-11-29)
+
+Claims are drafted top-down today: the model reads the paper and states its conclusions as claims (CLM), each with a verbatim quote. Several of those turned out to be evidence items in disguise (Sarol C-C1, C-C2, Tyser C-C2). JP will try the other direction later: propose a claim only when at least two EVDs (from one paper or several) support it, keeping a grounding quote. Needs a change to the draft prompt and one check in `writing_rules`. Not started.
+
 Outstanding work flagged during recent sessions but not yet done. Not a
 roadmap — just a landing spot so these don't get lost between sessions.
 

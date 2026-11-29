@@ -47,7 +47,7 @@
   "judge_usd_batch_price": 0.0,
   "seconds_submit_to_answer": null
  },
- "date_utc": "2026-11-29T06:41:00+00:00",
+ "date_utc": "2026-11-29T06:57:31+00:00",
  "summary": {
   "flags_for_human_examination": 39,
   "numbers": {
@@ -1734,7 +1734,7 @@
    },
    "E-F1": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - In blind review comparisons for 150 OpenReview research reports, experts ranked GPT-4 Turbo ahead of humans, Command",
+    "target": "sysrev/dgraph/evidence/EVD - Experts ranked GPT-4 Turbo first overall",
     "label": "EVD E-F1 - In blind review comparisons for 150 OpenReview research reports, experts ranked GPT-4 Turbo ahead of humans, Command R+, Claude 3 Opus, and Gemini Pro (Bard) (Bradley-Terry scores 0.558 vs. 0.501, 0.277, 0.000, and -0.522).",
     "headline": "Experts ranked GPT-4 Turbo first overall",
     "level": "Primary evidence",
@@ -1742,7 +1742,7 @@
    },
    "E-F2": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - GPT-4 Turbo reviews ranked first overall but lost to human reviews when experts compared the two head-to-head (win",
+    "target": "sysrev/dgraph/evidence/EVD - Experts preferred human reviews head-to-head",
     "label": "EVD E-F2 - GPT-4 Turbo reviews ranked first overall but lost to human reviews when experts compared the two head-to-head (win rates 27% vs. 73%).",
     "headline": "Experts preferred human reviews head-to-head",
     "level": "Primary evidence, not yet confirmed by a human",
@@ -1750,7 +1750,7 @@
    },
    "E-F3": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - GPT-4 Turbo judging reviews of 150 OpenReview research reports ranked itself above humans, Claude 3 Opus, Gemini Pro",
+    "target": "sysrev/dgraph/evidence/EVD - The model judge matched the top ranks",
     "label": "EVD E-F3 - GPT-4 Turbo judging reviews of 150 OpenReview research reports ranked itself above humans, Claude 3 Opus, Gemini Pro (Bard), and Command R+ (Bradley-Terry scores 0.179, 0.119, 0.000, -0.819, and -1.267).",
     "headline": "The model judge matched the top ranks",
     "level": "Primary evidence",
@@ -1758,7 +1758,7 @@
    },
    "E-F4": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - GPT-4 Turbo judging reviews of 150 OpenReview research reports preferred human reviews to its own, but preferred its",
+    "target": "sysrev/dgraph/evidence/EVD - The model judge also preferred human reviews head-to-head",
     "label": "EVD E-F4 - GPT-4 Turbo judging reviews of 150 OpenReview research reports preferred human reviews to its own, but preferred its own to Claude 3 Opus, Command R+, and Gemini Pro (Bard) (own win rates 40% vs. humans; 67%, 73%, and 80% vs. the models).",
     "headline": "The model judge also preferred human reviews head-to-head",
     "level": "Primary evidence, not yet confirmed by a human",
@@ -1766,7 +1766,7 @@
    },
    "E-F5": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - GPT-4 reviewing conference research reports scored them above humans with the first prompts, below humans after",
+    "target": "sysrev/dgraph/evidence/EVD - Venue documents moved scores toward human ratings",
     "label": "EVD E-F5 - GPT-4 reviewing conference research reports scored them above humans with the first prompts, below humans after adding area chair guidelines, and closest with prior conference statistics (means 7.21, 7.58, 7.62, 4.61, and 5.56 vs. 5.88).",
     "headline": "Venue documents moved scores toward human ratings",
     "level": "Primary evidence, not yet confirmed by a human",
@@ -1774,7 +1774,7 @@
    },
    "E-F7": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - GPT-4 reviewing conference research reports with all venue documents gave slightly lower recommendations but higher",
+    "target": "sysrev/dgraph/evidence/EVD - Model recommendations were lower, but confidence higher",
     "label": "EVD E-F7 - GPT-4 reviewing conference research reports with all venue documents gave slightly lower recommendations but higher confidence scores than humans (mean recommendation 5.58 vs. 5.92; confidence 3.85 vs. 3.67).",
     "headline": "Model recommendations were lower, but confidence higher",
     "level": "Primary evidence",
@@ -1782,7 +1782,7 @@
    },
    "E-F9": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - GPT-4 reviews of a random 5% of conference research reports explained scores slightly less well than human reviews to",
+    "target": "sysrev/dgraph/evidence/EVD - Judges differed on which reviews explained scores better",
     "label": "EVD E-F9 - GPT-4 reviews of a random 5% of conference research reports explained scores slightly less well than human reviews to experts but better to GPT-4 (mean ratings on a 0-5 scale 4.76 vs. 4.80 from experts; 4.65 vs. 4.27 from GPT-4).",
     "headline": "Judges differed on which reviews explained scores better",
     "level": "Primary evidence, not yet confirmed by a human",
@@ -1790,7 +1790,7 @@
    },
    "E-F10": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - GPT-4 reviews of a random 5% of conference research reports scored slightly higher than human reviews for guiding",
+    "target": "sysrev/dgraph/evidence/EVD - Both judges rated model revision guidance higher",
     "label": "EVD E-F10 - GPT-4 reviews of a random 5% of conference research reports scored slightly higher than human reviews for guiding revisions with both judges (mean ratings on a 0-5 scale 4.79 vs. 4.66 from experts; 4.27 vs. 4.14 from GPT-4).",
     "headline": "Both judges rated model revision guidance higher",
     "level": "Primary evidence, not yet confirmed by a human",
@@ -1798,7 +1798,7 @@
    },
    "E-F11": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - GPT-4 reviews of a random 5% of conference research reports scored higher than human reviews for paper-specific",
+    "target": "sysrev/dgraph/evidence/EVD - Judges differed on which reviews were more specific",
     "label": "EVD E-F11 - GPT-4 reviews of a random 5% of conference research reports scored higher than human reviews for paper-specific content with experts but lower with GPT-4 (means on a 0-5 scale 4.68 vs. 4.53 from experts; 4.95 vs. 4.97 from GPT-4).",
     "headline": "Judges differed on which reviews were more specific",
     "level": "Primary evidence, not yet confirmed by a human",
@@ -1806,7 +1806,7 @@
    },
    "E-F12": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - GPT-4 reviewing conference research reports made more false rejections than false acceptances against mean human",
+    "target": "sysrev/dgraph/evidence/EVD - Model scores disagreed more often toward rejection",
     "label": "EVD E-F12 - GPT-4 reviewing conference research reports made more false rejections than false acceptances against mean human ratings (4 vs. 1 with accept at 7 or higher and reject at 3 or lower; 22 vs. 8 with accept at 6 or higher and reject at 4 or lower).",
     "headline": "Model scores disagreed more often toward rejection",
     "level": "Primary evidence",
@@ -1814,7 +1814,7 @@
    },
    "E-F13": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - The model reviewing edited research reports penalized overclaiming most and technical errors least relative to the",
+    "target": "sysrev/dgraph/evidence/EVD - Overclaiming drew larger penalties than technical errors",
     "label": "EVD E-F13 - The model reviewing edited research reports penalized overclaiming most and technical errors least relative to the originals, though some edits left scores unchanged or raised them (mean changes about -3.4 vs. -1.7 points).",
     "headline": "Overclaiming drew larger penalties than technical errors",
     "level": "Primary evidence, not yet confirmed by a human",
@@ -1822,7 +1822,7 @@
    },
    "E-F15": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - GPT-4 matching summary points in reviews of research reports found more overlap between its own reviews and human",
+    "target": "sysrev/dgraph/evidence/EVD - The model found more shared points with humans",
     "label": "EVD E-F15 - GPT-4 matching summary points in reviews of research reports found more overlap between its own reviews and human reviews than between human reviews (means 3.67 vs. 3.05 points; standard deviations 1.58 vs. 1.56).",
     "headline": "The model found more shared points with humans",
     "level": "Primary evidence",
@@ -1830,7 +1830,7 @@
    },
    "E-F17": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - OpenReviewer reviews scored at the high end of the user feedback scale on Papers with Reviews, with no human review",
+    "target": "sysrev/dgraph/evidence/EVD - Submitted user ratings were all high",
     "label": "EVD E-F17 - OpenReviewer reviews scored at the high end of the user feedback scale on Papers with Reviews, with no human review comparison (observed scores 5-7 on a 1-7 scale).",
     "headline": "Submitted user ratings were all high",
     "level": "Primary evidence, not yet confirmed by a human",
@@ -1838,7 +1838,7 @@
    },
    "E-F6": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - GPT-4 reviewing research reports across P1-P5 scored correctness lower and confidence higher than humans, and scored",
+    "target": "sysrev/dgraph/evidence/EVD - Prompt changes did not remove higher model confidence",
     "label": "EVD E-F6 - GPT-4 reviewing research reports across P1-P5 scored correctness lower and confidence higher than humans, and scored both novelty measures higher except at P4 (correctness 2.74-3.07 vs. 3.18; confidence 3.80-3.86 vs. 3.67).",
     "headline": "Prompt changes did not remove higher model confidence",
     "level": "Secondary evidence, not yet confirmed by a human",
@@ -1846,7 +1846,7 @@
    },
    "E-F8": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - GPT-4 reviewing conference research reports with all venue documents scored correctness lower and novelty higher than",
+    "target": "sysrev/dgraph/evidence/EVD - The fully prompted model rated novelty higher",
     "label": "EVD E-F8 - GPT-4 reviewing conference research reports with all venue documents scored correctness lower and novelty higher than humans (mean correctness 2.81 vs. 3.22; technical novelty 2.83 vs. 2.64; empirical novelty 2.86 vs. 2.67).",
     "headline": "The fully prompted model rated novelty higher",
     "level": "Secondary evidence, not yet confirmed by a human",
@@ -1854,7 +1854,7 @@
    },
    "E-F14": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - GPT-4 reviewing one research report flagged a flipped inequality and scored edits below the original (7 vs. 5 for",
+    "target": "sysrev/dgraph/evidence/EVD - The model spotted a flipped inequality",
     "label": "EVD E-F14 - GPT-4 reviewing one research report flagged a flipped inequality and scored edits below the original (7 vs. 5 for deleting related work, removing citations or changing equations; 4 for removing baseline comparisons; 3 for overclaiming).",
     "headline": "The model spotted a flipped inequality",
     "level": "Secondary evidence",
@@ -1862,7 +1862,7 @@
    },
    "E-F16": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - GPT-4 matched review summary points to compare what human reviewer pairs had in common with what human and model",
+    "target": "sysrev/dgraph/evidence/EVD - Review overlap sets had limited similarity",
     "label": "EVD E-F16 - GPT-4 matched review summary points to compare what human reviewer pairs had in common with what human and model reviewer pairs had in common (weighted Jaccard similarity across all overlap-set pairs mean 0.214, range 0.17-0.26).",
     "headline": "Review overlap sets had limited similarity",
     "level": "Secondary evidence, not yet confirmed by a human",
@@ -1870,7 +1870,7 @@
    },
    "E-F18": {
     "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - The open-review dataset contained more research reports per NeurIPS year than per ICLR year (NeurIPS 2023 12,345",
+    "target": "sysrev/dgraph/evidence/EVD - The NeurIPS collections were larger than ICLR's",
     "label": "EVD E-F18 - The open-review dataset contained more research reports per NeurIPS year than per ICLR year (NeurIPS 2023 12,345; NeurIPS 2022 10,411; ICLR 2024 7,404; ICLR 2023 4,955).",
     "headline": "The NeurIPS collections were larger than ICLR's",
     "level": "Tertiary evidence",
@@ -1908,7 +1908,7 @@
    },
    "V-V1": {
     "type": "CVT",
-    "target": "sysrev/dgraph/caveats/CVT - The venue documents used to bring LLM review scores closer to human scores need yearly updates",
+    "target": "sysrev/dgraph/caveats/CVT - Venue guidance needs upkeep",
     "label": "CVT V-V1 - The venue documents used to bring LLM review scores closer to human scores need yearly updates.",
     "quote": "\"These venue-dependent documents result in our review score distributions being similar to human distributions and yielding quality reviews using the full range of scores; however, they require yearly updates.\" (p. unnumbered)",
     "headline": "Venue guidance needs upkeep",
@@ -1916,7 +1916,7 @@
    },
    "V-V2": {
     "type": "CVT",
-    "target": "sysrev/dgraph/caveats/CVT - Predictions of which review people will prefer may not generalize because different people can prefer different",
+    "target": "sysrev/dgraph/caveats/CVT - Preferences depend on the judge",
     "label": "CVT V-V2 - Predictions of which review people will prefer may not generalize because different people can prefer different reviews.",
     "quote": "\"A problem with applying the prediction of human preferences to reviews is that different people may prefer different reviews.\" (p. unnumbered)",
     "headline": "Preferences depend on the judge",
@@ -1924,7 +1924,7 @@
    },
    "V-V3": {
     "type": "CVT",
-    "target": "sysrev/dgraph/caveats/CVT - LLM evaluators can favor the first option or a longer review regardless of quality",
+    "target": "sysrev/dgraph/caveats/CVT - Order and length can sway judges",
     "label": "CVT V-V3 - LLM evaluators can favor the first option or a longer review regardless of quality.",
     "quote": "\"longer, more detailed responses are preferred irrespective of quality\" (p. unnumbered)",
     "headline": "Order and length can sway judges",
@@ -1932,7 +1932,7 @@
    },
    "V-V4": {
     "type": "CVT",
-    "target": "sysrev/dgraph/caveats/CVT - GPT-4 often gave high confidence scores despite uneven error detection across papers and a tendency to miss ethical",
+    "target": "sysrev/dgraph/caveats/CVT - Error detection varied by report",
     "label": "CVT V-V4 - GPT-4 often gave high confidence scores despite uneven error detection across papers and a tendency to miss ethical concerns and technical errors.",
     "quote": "\"The ability of the LLM also varies for different papers.\" (p. unnumbered)",
     "headline": "Error detection varied by report",
@@ -1940,7 +1940,7 @@
    },
    "V-V5": {
     "type": "CVT",
-    "target": "sysrev/dgraph/caveats/CVT - Even with all venue documents, GPT-4 gave higher confidence ratings more often than human reviewers did",
+    "target": "sysrev/dgraph/caveats/CVT - Calibration did not fix confidence",
     "label": "CVT V-V5 - Even with all venue documents, GPT-4 gave higher confidence ratings more often than human reviewers did.",
     "quote": "\"however, they were skewed to higher values compared with the human distributions for confidence.\" (p. unnumbered)",
     "headline": "Calibration did not fix confidence",
@@ -1948,7 +1948,7 @@
    },
    "V-V6": {
     "type": "CVT",
-    "target": "sysrev/dgraph/caveats/CVT - Some users wanted more detailed explanations in review sections such as correctness",
+    "target": "sysrev/dgraph/caveats/CVT - Some users wanted fuller explanations",
     "label": "CVT V-V6 - Some users wanted more detailed explanations in review sections such as correctness.",
     "quote": "\"A few responses suggest that certain sections, such as correctness, could benefit from more detailed explanations or elaboration.\" (p. unnumbered)",
     "headline": "Some users wanted fuller explanations",
@@ -1956,7 +1956,7 @@
    },
    "V-V7": {
     "type": "CVT",
-    "target": "sysrev/dgraph/caveats/CVT - Relying on LLMs alone for peer review risks bias against some user groups, favoritism toward outputs from similar",
+    "target": "sysrev/dgraph/caveats/CVT - Model-only review introduces further risks",
     "label": "CVT V-V7 - Relying on LLMs alone for peer review risks bias against some user groups, favoritism toward outputs from similar models, and false or fabricated information.",
     "quote": "\"the risk of LLMs favoring results from similar LLMs\" (p. unnumbered)",
     "headline": "Model-only review introduces further risks",
@@ -1964,7 +1964,7 @@
    },
    "V-V8": {
     "type": "CVT",
-    "target": "sysrev/dgraph/caveats/CVT - GPT-4 struggled to identify when authors had not followed expected scientific norms",
+    "target": "sysrev/dgraph/caveats/CVT - Missing research norms were harder to spot",
     "label": "CVT V-V8 - GPT-4 struggled to identify when authors had not followed expected scientific norms.",
     "quote": "\"detecting cases in which the authors needed to follow expected norms.\" (p. unnumbered)",
     "headline": "Missing research norms were harder to spot",
@@ -2232,7 +2232,7 @@
  "timing_seconds": {
   "src_write_wait": 0.0,
   "src_judge_wait": 0.0,
-  "src_local": 11.9,
-  "src_paper": 11.9
+  "src_local": 11.8,
+  "src_paper": 11.8
  }
 }

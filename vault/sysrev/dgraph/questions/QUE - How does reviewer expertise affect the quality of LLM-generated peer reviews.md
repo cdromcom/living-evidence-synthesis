@@ -43,7 +43,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > [!info] Claims that answer this question, with the evidence under each claim (drafted from the paper; verify before citing)
 
-- [[sysrev/dgraph/evidence/EVD - GAR predicting acceptance for NeurIPS and ICLR research reports got higher balanced accuracy with expert than with|EVD E-F12 · Expert personas improved balanced accuracy, not every metric]]
+- [[sysrev/dgraph/evidence/EVD - Expert personas improved balanced accuracy, not every metric|EVD E-F12 · Expert personas improved balanced accuracy, not every metric]]
 
 ## Refuted By
 

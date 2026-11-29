@@ -167,7 +167,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 ### 📊 Evidence
 
-- [[sysrev/dgraph/evidence/EVD - Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B checked 112 pediatric surgery systematic reviews against|EVD E-F1 · Models trailed humans on reporting checks]]
+- [[sysrev/dgraph/evidence/EVD - Models trailed humans on reporting checks|EVD E-F1 · Models trailed humans on reporting checks]]
 
 > [!grounding]- Grounding screenshot: Table 2, p. 5
 > **Caption:** Comparison of agreement between human consensus and (1) individual human rater 1; and (2) individual LLMs (Claude-3-Opus, Claude-2, GPT-4, GPT-3.5, Mixtral-8x22B) and their reliability
@@ -178,13 +178,13 @@ checked_by: "write_src.py checks only; no human has read this page"
 >
 > ![[woelfleBenchmarkingHumanAICollaboration2024-src-table2-p5.png]]
 
-- [[sysrev/dgraph/evidence/EVD - Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B appraised 112 pediatric surgery systematic reviews with|EVD E-F2 · Models trailed humans on review methods]]
+- [[sysrev/dgraph/evidence/EVD - Models trailed humans on review methods|EVD E-F2 · Models trailed humans on review methods]]
 
-- [[sysrev/dgraph/evidence/EVD - Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B rated 56 randomized trials from PragMeta with PRECIS-2 and|EVD E-F3 · Models struggled most with trial pragmatism]]
+- [[sysrev/dgraph/evidence/EVD - Models struggled most with trial pragmatism|EVD E-F3 · Models struggled most with trial pragmatism]]
 
-- [[sysrev/dgraph/evidence/EVD - Claude 3 Opus led Claude 2, GPT-4, Mixtral-8x22B and GPT 3.5 on PRISMA, AMSTAR and PRECIS-2 across 112 pediatric|EVD E-F4 · Claude led on average, not everywhere]]
+- [[sysrev/dgraph/evidence/EVD - Claude led on average, not everywhere|EVD E-F4 · Claude led on average, not everywhere]]
 
-- [[sysrev/dgraph/evidence/EVD - Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B agreed more with consensus on PRISMA for 112 pediatric|EVD E-F5 · Stricter model agreement improved reporting ratings]]
+- [[sysrev/dgraph/evidence/EVD - Stricter model agreement improved reporting ratings|EVD E-F5 · Stricter model agreement improved reporting ratings]]
 
 > [!grounding]- Grounding screenshot: Table 3, p. 7
 > **Caption:** Comparison of agreement between human consensus and (3) combined LLMs (consistent in 5 to 9 of 9 LLM ratings), (4) human-AI collaboration for each of the 3 tools.
@@ -195,33 +195,33 @@ checked_by: "write_src.py checks only; no human has read this page"
 >
 > ![[woelfleBenchmarkingHumanAICollaboration2024-src-table3-p7.png]]
 
-- [[sysrev/dgraph/evidence/EVD - Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B agreed more with consensus on AMSTAR for 112 pediatric|EVD E-F6 · Stricter agreement sent most methods items back]]
+- [[sysrev/dgraph/evidence/EVD - Stricter agreement sent most methods items back|EVD E-F6 · Stricter agreement sent most methods items back]]
 
-- [[sysrev/dgraph/evidence/EVD - Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B agreed more with consensus on PRECIS-2 for 56 randomized|EVD E-F7 · Unanimity left few pragmatism ratings to use]]
+- [[sysrev/dgraph/evidence/EVD - Unanimity left few pragmatism ratings to use|EVD E-F7 · Unanimity left few pragmatism ratings to use]]
 
-- [[sysrev/dgraph/evidence/EVD - Claude 2 and human rater 1 checked 112 pediatric surgery systematic reviews against PRISMA, beating the rater alone|EVD E-F8 · Human and model agreement filtered reporting items]]
+- [[sysrev/dgraph/evidence/EVD - Human and model agreement filtered reporting items|EVD E-F8 · Human and model agreement filtered reporting items]]
 
-- [[sysrev/dgraph/evidence/EVD - Claude 3 Opus and human rater 1 appraised 112 pediatric surgery systematic reviews with AMSTAR, beating the rater|EVD E-F9 · Two methods pairings illustrate the trade-off]]
+- [[sysrev/dgraph/evidence/EVD - Two methods pairings illustrate the trade-off|EVD E-F9 · Two methods pairings illustrate the trade-off]]
 
-- [[sysrev/dgraph/evidence/EVD - GPT 3.5 paired with human rater 2 was the only pairing to significantly beat its human rater alone on PRECIS-2|EVD E-F10 · Most trial pragmatism ratings still needed review]]
+- [[sysrev/dgraph/evidence/EVD - Most trial pragmatism ratings still needed review|EVD E-F10 · Most trial pragmatism ratings still needed review]]
 
-- [[sysrev/dgraph/evidence/EVD - Two human raters appraising 112 pediatric surgery systematic reviews and 56 PragMeta trials matched consensus less|EVD E-F11 · Both humans matched consensus least on pragmatism]]
+- [[sysrev/dgraph/evidence/EVD - Both humans matched consensus least on pragmatism|EVD E-F11 · Both humans matched consensus least on pragmatism]]
 
-- [[sysrev/dgraph/evidence/EVD - Human raters appraising 97 systematic reviews and 56 trials agreed less with each other on PRECIS-2 than on AMSTAR or|EVD E-F12 · Humans agreed least with each other on pragmatism]]
+- [[sysrev/dgraph/evidence/EVD - Humans agreed least with each other on pragmatism|EVD E-F12 · Humans agreed least with each other on pragmatism]]
 
-- [[sysrev/dgraph/evidence/EVD - Across repeat PRISMA runs on 112 pediatric surgery systematic reviews, GPT 3.5, GPT-4, and Claude 2 agreed about as|EVD E-F13 · Repeatability varied across models on reporting]]
+- [[sysrev/dgraph/evidence/EVD - Repeatability varied across models on reporting|EVD E-F13 · Repeatability varied across models on reporting]]
 
-- [[sysrev/dgraph/evidence/EVD - On repeat AMSTAR runs for 112 pediatric surgery reviews, Claude 2 agreed more than humans, GPT-4 and GPT 3.5 about as|EVD E-F14 · Claude repeated methods ratings most consistently]]
+- [[sysrev/dgraph/evidence/EVD - Claude repeated methods ratings most consistently|EVD E-F14 · Claude repeated methods ratings most consistently]]
 
-- [[sysrev/dgraph/evidence/EVD - On repeat PRECIS-2 runs for 56 PragMeta trials, GPT 3.5, Claude 2, Claude 3 Opus, and GPT-4 agreed more than humans|EVD E-F15 · Repeatable pragmatism ratings could still miss consensus]]
+- [[sysrev/dgraph/evidence/EVD - Repeatable pragmatism ratings could still miss consensus|EVD E-F15 · Repeatable pragmatism ratings could still miss consensus]]
 
-- [[sysrev/dgraph/evidence/EVD - GPT-4 cost more than Mixtral-8x22B and took longer than GPT 3.5 to appraise 112 pediatric surgery systematic reviews|EVD E-F16 · Model costs and response times differed]]
+- [[sysrev/dgraph/evidence/EVD - Model costs and response times differed|EVD E-F16 · Model costs and response times differed]]
 
-- [[sysrev/dgraph/evidence/EVD - Claude 2 processed all 112 pediatric surgery reviews and 56 PragMeta trials, but Claude 3 Opus, GPT-4, GPT 3.5, and|EVD E-F17 · Some models could not rate every report]]
+- [[sysrev/dgraph/evidence/EVD - Some models could not rate every report|EVD E-F17 · Some models could not rate every report]]
 
-- [[sysrev/dgraph/evidence/EVD - LLMs appraising 112 systematic reviews and 56 RCTs quoted text close to the original (99% median similarity; median|EVD E-F18 · Quotes closely matched source wording overall]]
+- [[sysrev/dgraph/evidence/EVD - Quotes closely matched source wording overall|EVD E-F18 · Quotes closely matched source wording overall]]
 
-- [[sysrev/dgraph/evidence/EVD - Across appraisal approaches on 112 pediatric surgery systematic reviews and 56 PragMeta trials, median agreement with|EVD E-F19 · Results looked similar by report or item]]
+- [[sysrev/dgraph/evidence/EVD - Results looked similar by report or item|EVD E-F19 · Results looked similar by report or item]]
 
 ### 💡 Claims
 
@@ -245,23 +245,23 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 ### 🛑 Caveats
 
-- [[sysrev/dgraph/caveats/CVT - Different prompts make it hard to compare the models directly|CVT V-V1 - Different prompts make it hard to compare the models directly.]]
+- [[sysrev/dgraph/caveats/CVT - Prompts differed by model|CVT V-V1 - Different prompts make it hard to compare the models directly.]]
 
-- [[sysrev/dgraph/caveats/CVT - Workload savings may be small if the second rater still needs to read items not assigned to them to understand the|CVT V-V2 - Workload savings may be small if the second rater still needs to read items not assigned to them to understand the items they must assess.]]
+- [[sysrev/dgraph/caveats/CVT - Fewer ratings may not mean less reading|CVT V-V2 - Workload savings may be small if the second rater still needs to read items not assigned to them to understand the items they must assess.]]
 
-- [[sysrev/dgraph/caveats/CVT - Because the consensus ratings were public, the authors could not rule out their presence in training data without|CVT V-V3 - Because the consensus ratings were public, the authors could not rule out their presence in training data without retesting on new datasets.]]
+- [[sysrev/dgraph/caveats/CVT - Public ratings could have entered training data|CVT V-V3 - Because the consensus ratings were public, the authors could not rule out their presence in training data without retesting on new datasets.]]
 
-- [[sysrev/dgraph/caveats/CVT - The PRECIS-2 dataset contained mostly pragmatic trials, and the smaller models' advantage might not hold in a more|CVT V-V4 - The PRECIS-2 dataset contained mostly pragmatic trials, and the smaller models' advantage might not hold in a more balanced sample.]]
+- [[sysrev/dgraph/caveats/CVT - The trial sample favored pragmatic designs|CVT V-V4 - The PRECIS-2 dataset contained mostly pragmatic trials, and the smaller models' advantage might not hold in a more balanced sample.]]
 
-- [[sysrev/dgraph/caveats/CVT - Results from older versions of the tools may only partly apply to PRISMA 2020 and AMSTAR-2|CVT V-V5 - Results from older versions of the tools may only partly apply to PRISMA 2020 and AMSTAR-2.]]
+- [[sysrev/dgraph/caveats/CVT - The reporting and methods tools have changed|CVT V-V5 - Results from older versions of the tools may only partly apply to PRISMA 2020 and AMSTAR-2.]]
 
-- [[sysrev/dgraph/caveats/CVT - Only Claude 3 Opus could process images, so the other models could miss evidence in flowcharts or tables presented as|CVT V-V6 - Only Claude 3 Opus could process images, so the other models could miss evidence in flowcharts or tables presented as images.]]
+- [[sysrev/dgraph/caveats/CVT - Most models could not see images|CVT V-V6 - Only Claude 3 Opus could process images, so the other models could miss evidence in flowcharts or tables presented as images.]]
 
-- [[sysrev/dgraph/caveats/CVT - The reference standard was consensus between only two experts per dataset, not a definitive ground truth|CVT V-V7 - The reference standard was consensus between only two experts per dataset, not a definitive ground truth.]]
+- [[sysrev/dgraph/caveats/CVT - Consensus was not ground truth|CVT V-V7 - The reference standard was consensus between only two experts per dataset, not a definitive ground truth.]]
 
-- [[sysrev/dgraph/caveats/CVT - Without measurements of the time humans spent appraising items and reaching consensus, the study could not quantify|CVT V-V8 - Without measurements of the time humans spent appraising items and reaching consensus, the study could not quantify time savings.]]
+- [[sysrev/dgraph/caveats/CVT - The study did not time human work|CVT V-V8 - Without measurements of the time humans spent appraising items and reaching consensus, the study could not quantify time savings.]]
 
-- [[sysrev/dgraph/caveats/CVT - The standalone accuracy results apply to the tested prompts and may differ with other prompts or fine-tuned models|CVT V-V9 - The standalone accuracy results apply to the tested prompts and may differ with other prompts or fine-tuned models.]]
+- [[sysrev/dgraph/caveats/CVT - The results apply to the tested setup|CVT V-V9 - The standalone accuracy results apply to the tested prompts and may differ with other prompts or fine-tuned models.]]
 
 ### 📄 Not reported
 

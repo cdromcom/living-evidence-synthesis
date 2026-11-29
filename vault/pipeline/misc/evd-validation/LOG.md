@@ -456,3 +456,6 @@ Woelfle C-C2 and C-C3 rewritten as proposed (approved by JP). Sarol C-C1: the qu
 
 ## 2026-11-29 pull request 55 merged, Sarol C-C1 dropped, EVD titles
 Pull request 55 (question merges, April nodes archived, LOG) merged after its Vercel build passed. Sarol C-C1 dropped as JP agreed (spec `claim-rewrites-2026-11-29-drop-sarol-c1.json`; Sarol has 26 node pages). EVD pages now have `title` = the short headline of their link and `aliases[0]` = the complete statement (`write_nodes.py`; all four papers rebuilt). The emoji pull request 56 had conflicts with 55; main merged into it, emoji removed again, data regenerated. Local only, not pushed: the EVD titles, the Sarol drop, the claim rewrites and the stops for review in the runner.
+
+## 2026-11-29 EVD and CVT file names
+EVD and CVT pages (72 + 30) now have the short headline as file name and `title`; `aliases` keeps the complete statement. 102 files renamed with node ids kept, 1410 links in the test pages resolve. Methods Context lines (What? and How?) now put each PICOST element in its own paragraph inside the callout. Bottom-up claims (built from the EVDs) are a TODO in the repo TODO.md.

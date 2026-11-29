@@ -38,11 +38,18 @@ def group_of(n):
     return merges().get((n.get('_paper'), n['id'])) if n.get('type') == 'QUE' and n.get('_paper') else None
 
 
+def set_headlines(nodes, text):
+    """The short headline of each EVD and CVT is the bold text that follows its link in the SRC answer, '- [[E-F5]] **Venue documents moved scores toward human ratings.** ...'. It becomes the file name and the title of the node page (JP, 2026-11-29); the complete statement stays in aliases."""
+    for m in re.finditer(r'^\s*-\s*\[\[([^\]|\n]+)\]\]\s*\*\*(.+?)\*\*', text, re.M):
+        n = nodes.get(m.group(1).strip())
+        if n and n.get('type') in ('EVD', 'CVT'): n['headline'] = m.group(2).strip().rstrip('.')
+
+
 def node_stem(n):
     g = group_of(n)
     if g: n = {'type': 'QUE', 'id': g['canonical']['id'], 'title': g['canonical_title']}   # a merged question is written under its canonical question's file name
     typ = n['type']; room = MAX_PATH - len(f'sysrev/dgraph/{FOLDER[typ]}/') - len('.md') - len(f'{typ} - ')
-    t = clean(node_title(n))
+    t = clean(n['headline'] if typ in ('EVD', 'CVT') and n.get('headline') else node_title(n))   # EVD and CVT: the short headline
     if len(t) > room: t = t[:room].rsplit(' ', 1)[0]
     return f"{typ} - {t.rstrip('.,;: ')}"
 

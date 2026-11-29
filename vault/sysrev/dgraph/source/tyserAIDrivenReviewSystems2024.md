@@ -132,7 +132,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 ### 🔬 Methods
 
-- [[sysrev/dgraph/evidence/EVD - In blind review comparisons for 150 OpenReview research reports, experts ranked GPT-4 Turbo ahead of humans, Command|EVD E-F1 - In blind review comparisons for 150 OpenReview research reports, experts ranked GPT-4 Turbo ahead of humans, Command R+, Claude 3 Opus, and Gemini Pro (Bard) (Bradley-Terry scores 0.558 vs. 0.501, 0.277, 0.000, and -0.522).]] **Design.** The authors randomly matched anonymous reviews of the same report and compared the preferences of expert and model judges.
+- [[sysrev/dgraph/evidence/EVD - Experts ranked GPT-4 Turbo first overall|EVD E-F1 - In blind review comparisons for 150 OpenReview research reports, experts ranked GPT-4 Turbo ahead of humans, Command R+, Claude 3 Opus, and Gemini Pro (Bard) (Bradley-Terry scores 0.558 vs. 0.501, 0.277, 0.000, and -0.522).]] **Design.** The authors randomly matched anonymous reviews of the same report and compared the preferences of expert and model judges.
 
 > [!grounding]- Grounding screenshot: Table 1, p. None
 > **Caption:** Human preference ranking of reviewers.
@@ -178,9 +178,9 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 ### 📊 Evidence
 
-- [[sysrev/dgraph/evidence/EVD - In blind review comparisons for 150 OpenReview research reports, experts ranked GPT-4 Turbo ahead of humans, Command|EVD E-F1 · Experts ranked GPT-4 Turbo first overall]]
+- [[sysrev/dgraph/evidence/EVD - Experts ranked GPT-4 Turbo first overall|EVD E-F1 · Experts ranked GPT-4 Turbo first overall]]
 
-- [[sysrev/dgraph/evidence/EVD - GPT-4 Turbo reviews ranked first overall but lost to human reviews when experts compared the two head-to-head (win|EVD E-F2 · Experts preferred human reviews head-to-head]]
+- [[sysrev/dgraph/evidence/EVD - Experts preferred human reviews head-to-head|EVD E-F2 · Experts preferred human reviews head-to-head]]
 
 > [!grounding]- Grounding screenshot: Figure 4, p. None
 > **Caption:** Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on hu- man preferences.
@@ -191,9 +191,9 @@ checked_by: "write_src.py checks only; no human has read this page"
 >
 > ![[tyserAIDrivenReviewSystems2024-src-figure4-p4.png]]
 
-- [[sysrev/dgraph/evidence/EVD - GPT-4 Turbo judging reviews of 150 OpenReview research reports ranked itself above humans, Claude 3 Opus, Gemini Pro|EVD E-F3 · The model judge matched the top ranks]]
+- [[sysrev/dgraph/evidence/EVD - The model judge matched the top ranks|EVD E-F3 · The model judge matched the top ranks]]
 
-- [[sysrev/dgraph/evidence/EVD - GPT-4 Turbo judging reviews of 150 OpenReview research reports preferred human reviews to its own, but preferred its|EVD E-F4 · The model judge also preferred human reviews head-to-head]]
+- [[sysrev/dgraph/evidence/EVD - The model judge also preferred human reviews head-to-head|EVD E-F4 · The model judge also preferred human reviews head-to-head]]
 
 > [!grounding]- Grounding screenshot: Figure 5, p. None
 > **Caption:** Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on GPT 4 Turbo preferences.
@@ -204,7 +204,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 >
 > ![[tyserAIDrivenReviewSystems2024-src-figure5-p5.png]]
 
-- [[sysrev/dgraph/evidence/EVD - GPT-4 reviewing conference research reports scored them above humans with the first prompts, below humans after|EVD E-F5 · Venue documents moved scores toward human ratings]]
+- [[sysrev/dgraph/evidence/EVD - Venue documents moved scores toward human ratings|EVD E-F5 · Venue documents moved scores toward human ratings]]
 
 > [!grounding]- Grounding screenshot: Figure 14, p. None
 > **Caption:** Ablation of in-context LLM review scores: Average and standard deviation scores of the human reviewers and LLM review for paper correctness, technical novelty and significance, empirical novelty and significance ...
@@ -215,7 +215,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 >
 > ![[tyserAIDrivenReviewSystems2024-src-figure14-p13.png]]
 
-- [[sysrev/dgraph/evidence/EVD - GPT-4 reviewing conference research reports with all venue documents gave slightly lower recommendations but higher|EVD E-F7 · Model recommendations were lower, but confidence higher]]
+- [[sysrev/dgraph/evidence/EVD - Model recommendations were lower, but confidence higher|EVD E-F7 · Model recommendations were lower, but confidence higher]]
 
 > [!grounding]- Grounding screenshot: Figure 31, p. None
 > **Caption:** Comparison of score distributions of human reviews and GPT-4 with all documents (P5) for overall recommendation and confidence.
@@ -226,7 +226,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 >
 > ![[tyserAIDrivenReviewSystems2024-src-figure31-p36.png]]
 
-- [[sysrev/dgraph/evidence/EVD - GPT-4 reviews of a random 5% of conference research reports explained scores slightly less well than human reviews to|EVD E-F9 · Judges differed on which reviews explained scores better]]
+- [[sysrev/dgraph/evidence/EVD - Judges differed on which reviews explained scores better|EVD E-F9 · Judges differed on which reviews explained scores better]]
 
 > [!grounding]- Grounding screenshot: Table 5, p. None
 > **Caption:** The human review evaluator evaluates human and P5 written reviews of papers.
@@ -237,17 +237,17 @@ checked_by: "write_src.py checks only; no human has read this page"
 >
 > ![[tyserAIDrivenReviewSystems2024-src-table5-p14.png]]
 
-- [[sysrev/dgraph/evidence/EVD - GPT-4 reviews of a random 5% of conference research reports scored slightly higher than human reviews for guiding|EVD E-F10 · Both judges rated model revision guidance higher]]
+- [[sysrev/dgraph/evidence/EVD - Both judges rated model revision guidance higher|EVD E-F10 · Both judges rated model revision guidance higher]]
 
-- [[sysrev/dgraph/evidence/EVD - GPT-4 reviews of a random 5% of conference research reports scored higher than human reviews for paper-specific|EVD E-F11 · Judges differed on which reviews were more specific]]
+- [[sysrev/dgraph/evidence/EVD - Judges differed on which reviews were more specific|EVD E-F11 · Judges differed on which reviews were more specific]]
 
-- [[sysrev/dgraph/evidence/EVD - GPT-4 reviewing conference research reports made more false rejections than false acceptances against mean human|EVD E-F12 · Model scores disagreed more often toward rejection]]
+- [[sysrev/dgraph/evidence/EVD - Model scores disagreed more often toward rejection|EVD E-F12 · Model scores disagreed more often toward rejection]]
 
-- [[sysrev/dgraph/evidence/EVD - The model reviewing edited research reports penalized overclaiming most and technical errors least relative to the|EVD E-F13 · Overclaiming drew larger penalties than technical errors]]
+- [[sysrev/dgraph/evidence/EVD - Overclaiming drew larger penalties than technical errors|EVD E-F13 · Overclaiming drew larger penalties than technical errors]]
 
-- [[sysrev/dgraph/evidence/EVD - GPT-4 matching summary points in reviews of research reports found more overlap between its own reviews and human|EVD E-F15 · The model found more shared points with humans]]
+- [[sysrev/dgraph/evidence/EVD - The model found more shared points with humans|EVD E-F15 · The model found more shared points with humans]]
 
-- [[sysrev/dgraph/evidence/EVD - OpenReviewer reviews scored at the high end of the user feedback scale on Papers with Reviews, with no human review|EVD E-F17 · Submitted user ratings were all high]]
+- [[sysrev/dgraph/evidence/EVD - Submitted user ratings were all high|EVD E-F17 · Submitted user ratings were all high]]
 
 > [!grounding]- Grounding screenshot: Figure 10, p. None
 > **Caption:** User feedback: Histogram of the scores for the overall quality of the reviews.
@@ -258,9 +258,9 @@ checked_by: "write_src.py checks only; no human has read this page"
 >
 > ![[tyserAIDrivenReviewSystems2024-src-figure10-p11.png]]
 
-- [[sysrev/dgraph/evidence/EVD - GPT-4 reviewing research reports across P1-P5 scored correctness lower and confidence higher than humans, and scored|EVD E-F6 · Prompt changes did not remove higher model confidence]]
+- [[sysrev/dgraph/evidence/EVD - Prompt changes did not remove higher model confidence|EVD E-F6 · Prompt changes did not remove higher model confidence]]
 
-- [[sysrev/dgraph/evidence/EVD - GPT-4 reviewing conference research reports with all venue documents scored correctness lower and novelty higher than|EVD E-F8 · The fully prompted model rated novelty higher]]
+- [[sysrev/dgraph/evidence/EVD - The fully prompted model rated novelty higher|EVD E-F8 · The fully prompted model rated novelty higher]]
 
 > [!grounding]- Grounding screenshot: Figure 30, p. None
 > **Caption:** Comparison of score distributions of human reviews and GPT-4 with all documents (P5) for correctness, technical and empirical novelty, and significance.
@@ -271,11 +271,11 @@ checked_by: "write_src.py checks only; no human has read this page"
 >
 > ![[tyserAIDrivenReviewSystems2024-src-figure30-p36.png]]
 
-- [[sysrev/dgraph/evidence/EVD - GPT-4 reviewing one research report flagged a flipped inequality and scored edits below the original (7 vs. 5 for|EVD E-F14 · The model spotted a flipped inequality]]
+- [[sysrev/dgraph/evidence/EVD - The model spotted a flipped inequality|EVD E-F14 · The model spotted a flipped inequality]]
 
-- [[sysrev/dgraph/evidence/EVD - GPT-4 matched review summary points to compare what human reviewer pairs had in common with what human and model|EVD E-F16 · Review overlap sets had limited similarity]]
+- [[sysrev/dgraph/evidence/EVD - Review overlap sets had limited similarity|EVD E-F16 · Review overlap sets had limited similarity]]
 
-- [[sysrev/dgraph/evidence/EVD - The open-review dataset contained more research reports per NeurIPS year than per ICLR year (NeurIPS 2023 12,345|EVD E-F18 · The NeurIPS collections were larger than ICLR's]]
+- [[sysrev/dgraph/evidence/EVD - The NeurIPS collections were larger than ICLR's|EVD E-F18 · The NeurIPS collections were larger than ICLR's]]
 
 ### 💡 Claims
 
@@ -291,21 +291,21 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 ### 🛑 Caveats
 
-- [[sysrev/dgraph/caveats/CVT - The venue documents used to bring LLM review scores closer to human scores need yearly updates|CVT V-V1 - The venue documents used to bring LLM review scores closer to human scores need yearly updates.]]
+- [[sysrev/dgraph/caveats/CVT - Venue guidance needs upkeep|CVT V-V1 - The venue documents used to bring LLM review scores closer to human scores need yearly updates.]]
 
-- [[sysrev/dgraph/caveats/CVT - Predictions of which review people will prefer may not generalize because different people can prefer different|CVT V-V2 - Predictions of which review people will prefer may not generalize because different people can prefer different reviews.]]
+- [[sysrev/dgraph/caveats/CVT - Preferences depend on the judge|CVT V-V2 - Predictions of which review people will prefer may not generalize because different people can prefer different reviews.]]
 
-- [[sysrev/dgraph/caveats/CVT - LLM evaluators can favor the first option or a longer review regardless of quality|CVT V-V3 - LLM evaluators can favor the first option or a longer review regardless of quality.]]
+- [[sysrev/dgraph/caveats/CVT - Order and length can sway judges|CVT V-V3 - LLM evaluators can favor the first option or a longer review regardless of quality.]]
 
-- [[sysrev/dgraph/caveats/CVT - GPT-4 often gave high confidence scores despite uneven error detection across papers and a tendency to miss ethical|CVT V-V4 - GPT-4 often gave high confidence scores despite uneven error detection across papers and a tendency to miss ethical concerns and technical errors.]]
+- [[sysrev/dgraph/caveats/CVT - Error detection varied by report|CVT V-V4 - GPT-4 often gave high confidence scores despite uneven error detection across papers and a tendency to miss ethical concerns and technical errors.]]
 
-- [[sysrev/dgraph/caveats/CVT - Even with all venue documents, GPT-4 gave higher confidence ratings more often than human reviewers did|CVT V-V5 - Even with all venue documents, GPT-4 gave higher confidence ratings more often than human reviewers did.]]
+- [[sysrev/dgraph/caveats/CVT - Calibration did not fix confidence|CVT V-V5 - Even with all venue documents, GPT-4 gave higher confidence ratings more often than human reviewers did.]]
 
-- [[sysrev/dgraph/caveats/CVT - Some users wanted more detailed explanations in review sections such as correctness|CVT V-V6 - Some users wanted more detailed explanations in review sections such as correctness.]]
+- [[sysrev/dgraph/caveats/CVT - Some users wanted fuller explanations|CVT V-V6 - Some users wanted more detailed explanations in review sections such as correctness.]]
 
-- [[sysrev/dgraph/caveats/CVT - Relying on LLMs alone for peer review risks bias against some user groups, favoritism toward outputs from similar|CVT V-V7 - Relying on LLMs alone for peer review risks bias against some user groups, favoritism toward outputs from similar models, and false or fabricated information.]]
+- [[sysrev/dgraph/caveats/CVT - Model-only review introduces further risks|CVT V-V7 - Relying on LLMs alone for peer review risks bias against some user groups, favoritism toward outputs from similar models, and false or fabricated information.]]
 
-- [[sysrev/dgraph/caveats/CVT - GPT-4 struggled to identify when authors had not followed expected scientific norms|CVT V-V8 - GPT-4 struggled to identify when authors had not followed expected scientific norms.]]
+- [[sysrev/dgraph/caveats/CVT - Missing research norms were harder to spot|CVT V-V8 - GPT-4 struggled to identify when authors had not followed expected scientific norms.]]
 
 ### 📄 Not reported
 

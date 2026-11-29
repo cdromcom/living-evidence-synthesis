@@ -46,7 +46,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > [!info] EVDs from the cited paper (drafted from the paper; verify before citing)
 
-- [[sysrev/dgraph/evidence/EVD - OpenReviewer reviews scored at the high end of the user feedback scale on Papers with Reviews, with no human review|EVD E-F17 · Submitted user ratings were all high]]
+- [[sysrev/dgraph/evidence/EVD - Submitted user ratings were all high|EVD E-F17 · Submitted user ratings were all high]]
 
 ### Answers Question(s)
 
@@ -56,7 +56,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 > [!info] Caveats that apply to the evidence under this claim
 
-- [[sysrev/dgraph/caveats/CVT - Some users wanted more detailed explanations in review sections such as correctness|CVT V-V6 - Some users wanted more detailed explanations in review sections such as correctness.]]
+- [[sysrev/dgraph/caveats/CVT - Some users wanted fuller explanations|CVT V-V6 - Some users wanted more detailed explanations in review sections such as correctness.]]
 
 
 > [!info]- AI use: Gemini 4 Neon, GPT-6.2 Sol, Sonnet 5.5 · 2026-11-28 · not yet human-checked

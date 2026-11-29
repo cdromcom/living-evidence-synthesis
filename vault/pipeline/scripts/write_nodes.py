@@ -126,7 +126,7 @@ def build(n, nodes, notes, ck, short, pic, pdf, pdir, run_id, nid, today, dry, c
     if t == 'EVD':
         fm += [f'evd_tier: {n.get("tier", "")}', f'evd_tier_reason: {q((f or {}).get("tier_reason", ""))}', 'answers_QUE:'] + yl(ids(n.get('answers_QUE') or [])) + ['supports_EVD:'] + yl(ids(n.get('supports_EVD') or []))
     if t == 'CVT': fm += ['appliesTo:'] + yl(ids(n.get('applies_to') or []))
-    short_title = (nt.get('headline') or '').strip().rstrip('.') if t == 'EVD' else ''   # an EVD page is titled with the short headline of its link (JP, 2026-11-29); the complete statement stays in aliases
+    short_title = (n.get('headline') or '').strip() if t in ('EVD', 'CVT') else ''   # an EVD or CVT page is titled (and its file named) with the short headline; the complete statement stays in aliases (JP, 2026-11-29)
     fm += [f'created: {today}', f'updated: {today}', f'nodeID: {nid}', f'draftID: {i}', f'title: {q(short_title or title)}']
     if summ: fm.append(f'summary: {q(summ)}')
     fm += [f'source: {q(src)}', f'citekey: {ck}', f'run_id: {run_id}', 'tags:', f'  - "dg/{t.lower()}"', f'  - "paper/{ck}"']
@@ -150,8 +150,8 @@ def build(n, nodes, notes, ck, short, pic, pdf, pdir, run_id, nid, today, dry, c
     if t == 'EVD':
         out += ['## Source', '', src, '', '## Description', ''] + qlines + table_grounding(ck, short, nt)
         if f:
-            what = f"> **Study design:** {f.get('S', '')}. **Outcome measured:** {f.get('O', '')}. **Tools or models:** {f.get('I', '')}."
-            out += ['## Methods Context', '', '> [!info] From the extraction card; the quotes behind these lines are in the extraction sheet, not yet on this page.', '', '### What?', '', what, '', '### How?', '', f"> **Comparison:** {f.get('C', '')}. **Timeframe:** {f.get('T', '')}.", '', '### Who?', '', f"> **Population:** {f.get('P', '')}.", '']
+            what = f"> **Study design:** {f.get('S', '')}.\n>\n> **Outcome measured:** {f.get('O', '')}.\n>\n> **Tools or models:** {f.get('I', '')}."
+            out += ['## Methods Context', '', '> [!info] From the extraction card; the quotes behind these lines are in the extraction sheet, not yet on this page.', '', '### What?', '', what, '', '### How?', '', f"> **Comparison:** {f.get('C', '')}.\n>\n> **Timeframe:** {f.get('T', '')}.", '', '### Who?', '', f"> **Population:** {f.get('P', '')}.", '']
             nums = f.get('numbers') or []
             out += ['## Other Notes', '', f'> [!info] TRIPOD-LLM item 17 (Performance), EVD-specific. For the other items see [[sysrev/dgraph/source/{ck}#TRIPOD-LLM reporting|the TRIPOD-LLM table of the source page]].', '']
             if nums: out += ['| Measure | Value | Unit | PDF page |', '| --- | --- | --- | --- |'] + [f"| {x.get('label', '')} | {x.get('value', '')} | {x.get('unit', '')} | {x.get('pdf_page', '')} |" for x in nums] + ['']
@@ -200,6 +200,8 @@ def main():
     for k, v in dr['finals'].items():
         n = dict(v['node']); n['_author'] = v.get('author', ''); n['_detail_check'] = v.get('detail_check'); n['_dm'] = v.get('dm'); n['_rules'] = v.get('writing_rules'); n['_status'] = v.get('status'); n['_paper'] = a.paper; nodes[n['id']] = n
     p = pic['paper']; short = SL.readable_title(p.get('authors', ''), p.get('year', ''), '').strip(' -') or a.citekey; today = datetime.now().strftime('%Y-%m-%d'); res = {'written': 0, 'replaced_empty': 0, 'kept_ours': 0, 'skipped_foreign': [], 'screenshots': 0}
+    for i, n in nodes.items():
+        if n['type'] in ('EVD', 'CVT') and (notes.get(i) or {}).get('headline'): n['headline'] = notes[i]['headline']
     for i, n in nodes.items():
         g = N.group_of(n)
         if g and g['canonical']['paper'] == a.paper and g['canonical']['id'] != n['id']: continue   # an approved merge: this wording is written on the canonical page of its paper
