@@ -1,0 +1,245 @@
+{
+  "checks": [
+    {
+      "node": "E-F4",
+      "claims": [
+        {"claim": "The benchmark used 400 held-out papers from NeurIPS 2024 and ICLR 2025.", "verdict": "supported", "words": "400 held-out papers and their human expert reviews from NeurIPS 2024 and ICLR 2025"},
+        {"claim": "GPT-4o judged pairwise alignment with human expert reviews and favored OpenReviewer over each baseline.", "verdict": "supported", "words": "determined by GPT-4o (2024-11-20) as an LLM-as-a-judge evaluating section-by-section alignment (excluding summary) with human expert reviews"},
+        {"claim": "OpenReviewer won 60% against GPT-4o.", "verdict": "supported", "words": "60% against GPT4o"},
+        {"claim": "OpenReviewer won 69% against Claude-3.5-Sonnet.", "verdict": "supported", "words": "OpenReviewer wins vs Claude-3.5-Sonnet: 69% (Figure 2 numeric entry)"},
+        {"claim": "OpenReviewer won 70% against Llama-3.1-8B-Instruct.", "verdict": "supported", "words": "OpenReviewer wins vs Llama-3.1-8B-Instr.: 70% (Figure 2 numeric entry)"},
+        {"claim": "OpenReviewer won 76% against Llama-3.1-70B-Instruct.", "verdict": "supported", "words": "76% against Llama-3.1-70B-Instruct"},
+        {"claim": "The quotation is verified on page 5.", "verdict": "supported", "words": "According to the LLM judge, OpenReviewer wins against other LLMs for most papers, achieving win rates ranging from 60% against GPT4o to 76% against Llama-3.1-70B-Instruct."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F2",
+      "claims": [
+        {"claim": "The benchmark used 400 held-out papers from NeurIPS 2024 and ICLR 2025.", "verdict": "supported", "words": "400 held-out papers and their human reviews from NeurIPS 2024 and ICLR 2025"},
+        {"claim": "The metric is the average absolute difference from mean human recommendations on a normalized 1–10 scale.", "verdict": "supported", "words": "The average error is the average absolute difference between the LLM’s recommendations and the human reviewers’ average recommendation."},
+        {"claim": "OpenReviewer scored 0.96, lower than all four baselines.", "verdict": "supported", "words": "OpenReviewer 55.5 0.96 ± 0.85"},
+        {"claim": "GPT-4o scored 2.34.", "verdict": "supported", "words": "GPT-4o (2024-11-20) 23.8 2.34 ± 1.17"},
+        {"claim": "Claude-3.5-Sonnet scored 2.77.", "verdict": "supported", "words": "Claude-3.5-Sonnet 15.5 2.77 ± 1.27"},
+        {"claim": "Llama-3.1-8B-Instruct scored 2.95.", "verdict": "supported", "words": "Llama-3.1-8B-Instruct 14.0 2.95 ± 1.19"},
+        {"claim": "Llama-3.1-70B-Instruct scored 3.03.", "verdict": "supported", "words": "Llama-3.1-70B-Instruct 11.5 3.03 ± 1.34"},
+        {"claim": "The quoted rows are verified on page 4.", "verdict": "supported", "words": "Llama-3.1-8B-Instruct 14.0 2.95 ± 1.19\nLlama-3.1-70B-Instruct 11.5 3.03 ± 1.34\nClaude-3.5-Sonnet 15.5 2.77 ± 1.27\nGPT-4o (2024-11-20) 23.8 2.34 ± 1.17\nOpenReviewer 55.5 0.96 ± 0.85"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F3",
+      "claims": [
+        {"claim": "The benchmark used 400 papers from NeurIPS 2024 and ICLR 2025 and a normalized 1–10 scale.", "verdict": "supported", "words": "400 held-out papers and their human reviews from NeurIPS 2024 and ICLR 2025; Average recommendation score normalized to a scale from 1 (strong reject) to 10 (strong accept)"},
+        {"claim": "OpenReviewer and the human reviewers both averaged 5.4.", "verdict": "supported", "words": "While OpenReviewer matches the human reviewers with an average recommendation of 5.4 out of 10"},
+        {"claim": "Llama-3.1-70B-Instruct averaged 6.9, higher than the human mean.", "verdict": "supported", "words": "Llama-3.1-70B-Instruct 6.9 ± 2.8"},
+        {"claim": "Claude-3.5-Sonnet averaged 7.6, higher than the human mean.", "verdict": "supported", "words": "Claude-3.5-Sonnet 7.6 ± 1.7"},
+        {"claim": "GPT-4o averaged 7.7, higher than the human mean.", "verdict": "supported", "words": "GPT-4o (2024-11-20) 7.7 ± 0.8"},
+        {"claim": "Llama-3.1-8B-Instruct averaged 8.1, higher than the human mean.", "verdict": "supported", "words": "Llama-3.1-8B-Instruct 8.1 ± 1.4"},
+        {"claim": "The quoted rows are verified on page 5.", "verdict": "supported", "words": "Llama-3.1-8B-Instruct 8.1 ± 1.4\nLlama-3.1-70B-Instruct 6.9 ± 2.8\nClaude-3.5-Sonnet 7.6 ± 1.7\nGPT-4o (2024-11-20) 7.7 ± 0.8\nOpenReviewer 5.4 ± 1.1\nHuman Reviewers 5.4 ± 1.2"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F5",
+      "claims": [
+        {"claim": "The training collection contained 36K machine learning research reports.", "verdict": "unsupported", "words": ""},
+        {"claim": "The training collection contained 141K reviews.", "verdict": "unsupported", "words": ""},
+        {"claim": "The training collection came from ICLR and NeurIPS from 2022 onward.", "verdict": "unsupported", "words": ""},
+        {"claim": "OpenReviewer was trained on approximately 79K reviews.", "verdict": "supported", "words": "full fine-tune of Llama-3.1-8B-Instruct on ~79K reviews"},
+        {"claim": "The retained reviews were high-confidence and selected using length and confidence filters.", "verdict": "partly", "words": "full fine-tune of Llama-3.1-8B-Instruct on ~79K reviews"},
+        {"claim": "The filtering quotation appears on page 3.", "verdict": "unsupported", "words": ""}
+      ],
+      "overall": "fail",
+      "fix": "Retain only the approximately 79K-review fine-tuning detail, or add a verified page 3 extraction for the collection counts, venues, years, filters, and quotation. F5 is absent from the supplied extraction."
+    },
+    {
+      "node": "E-F6",
+      "claims": [
+        {"claim": "The authors fully fine-tuned Llama-3.1-8B-Instruct.", "verdict": "supported", "words": "full fine-tune of Llama-3.1-8B-Instruct on ~79K reviews"},
+        {"claim": "The fine-tuning set was filtered.", "verdict": "unsupported", "words": ""},
+        {"claim": "Fine-tuning ran for 3 epochs.", "verdict": "unsupported", "words": ""},
+        {"claim": "Fine-tuning took approximately 34 hours.", "verdict": "unsupported", "words": ""},
+        {"claim": "Fine-tuning used 64 GPUs.", "verdict": "unsupported", "words": ""},
+        {"claim": "The GPUs were NVIDIA A100s with 80GB of memory.", "verdict": "unsupported", "words": ""},
+        {"claim": "The paper reports no inference time or cost per review.", "verdict": "unsupported", "words": ""},
+        {"claim": "The training-time quotation appears on page 3.", "verdict": "unsupported", "words": ""}
+      ],
+      "overall": "fail",
+      "fix": "Add verified source evidence for the training details. Say that the supplied extraction contains no inference time or per-review cost, rather than claiming the paper does not report them. F6 is absent from the supplied extraction."
+    },
+    {
+      "node": "Q-Q1",
+      "claims": [
+        {"claim": "The title asks a question addressed by the benchmark: how well LLMs review research reports.", "verdict": "supported", "words": "Held-out benchmark evaluation comparing fine-tuned and general-purpose LLMs against human peer review ratings"},
+        {"claim": "OpenReviewer generates peer reviews of ML/AI conference papers.", "verdict": "supported", "words": "OpenReviewer (Llama-OpenReviewer-8B) generated structured reviews; 400 held-out papers and their human expert reviews from NeurIPS 2024 and ICLR 2025"},
+        {"claim": "OpenReviewer is open-source.", "verdict": "unsupported", "words": ""},
+        {"claim": "The system generates high-quality reviews.", "verdict": "partly", "words": "OpenReviewer matches at least one human reviewer for 55.5% of its generated reviews and has an average recommendation error of 0.96."},
+        {"claim": "The original_wording field reproduces a source passage verbatim.", "verdict": "unsupported", "words": ""}
+      ],
+      "overall": "fail",
+      "fix": "Keep the benchmark question, limiting its scope to ML/AI conference papers if it is meant to describe this study. Verify the original wording and open-source claim separately; describe the measured outcome as agreement with human reviews, not established review quality."
+    },
+    {
+      "node": "Q-Q2",
+      "claims": [
+        {"claim": "The benchmark compares LLM-generated reviews with human reviews.", "verdict": "supported", "words": "evaluating section-by-section alignment (excluding summary) with human expert reviews"},
+        {"claim": "The evaluation directly compares review quality.", "verdict": "partly", "words": "evaluating section-by-section alignment (excluding summary) with human expert reviews"},
+        {"claim": "The evaluation used 400 test papers.", "verdict": "supported", "words": "400 held-out papers and their human expert reviews from NeurIPS 2024 and ICLR 2025"},
+        {"claim": "OpenReviewer produced considerably more critical and realistic reviews than the baselines.", "verdict": "partly", "words": "While OpenReviewer matches the human reviewers with an average recommendation of 5.4 out of 10, the baseline LLMs produce average recommendations of 6.9 and higher"},
+        {"claim": "The baselines included GPT-4 and Claude-3.5.", "verdict": "partly", "words": "Claude-3.5-Sonnet (Oct. 22) and GPT-4o (2024-11-20)"},
+        {"claim": "The original_wording field reproduces a source passage verbatim.", "verdict": "unsupported", "words": ""}
+      ],
+      "overall": "fail",
+      "fix": "Ask how closely LLM reviews align with human reviews. Use GPT-4o and Claude-3.5-Sonnet in the paraphrase, and replace or independently verify the original wording. Lower scores and closer alignment do not directly measure criticality or realism."
+    },
+    {
+      "node": "Q-Q3",
+      "claims": [
+        {"claim": "The title asks a question addressed by the benchmark: how well LLMs review research reports.", "verdict": "supported", "words": "Held-out benchmark evaluation comparing fine-tuned and general-purpose LLMs against human peer review ratings"},
+        {"claim": "OpenReviewer is designed to generate reviews of machine learning and AI papers.", "verdict": "supported", "words": "OpenReviewer (Llama-OpenReviewer-8B) generated structured reviews; 400 held-out papers and their human expert reviews from NeurIPS 2024 and ICLR 2025"},
+        {"claim": "OpenReviewer is open-source.", "verdict": "unsupported", "words": ""},
+        {"claim": "The model targets human-like, high-quality reviews.", "verdict": "partly", "words": "evaluating section-by-section alignment (excluding summary) with human expert reviews"},
+        {"claim": "The original_wording field reproduces a source passage verbatim.", "verdict": "unsupported", "words": ""}
+      ],
+      "overall": "fail",
+      "fix": "Verify the original wording and open-source claim separately. If paraphrasing the extraction, say that the model generates reviews of ML/AI conference papers and was evaluated for alignment with human reviewers."
+    },
+    {
+      "node": "Q-Q4",
+      "claims": [
+        {"claim": "The benchmark compares LLM-generated reviews with human-generated reviews.", "verdict": "supported", "words": "evaluating section-by-section alignment (excluding summary) with human expert reviews"},
+        {"claim": "The evaluation directly compares review quality.", "verdict": "partly", "words": "Win, tie, and loss rates (%) determined by GPT-4o (2024-11-20) as an LLM-as-a-judge evaluating section-by-section alignment (excluding summary) with human expert reviews"},
+        {"claim": "OpenReviewer aligned better with human reviews than GPT-4o and Claude-3.5-Sonnet on the reported metrics.", "verdict": "supported", "words": "OpenReviewer 55.5 0.96 ± 0.85; GPT-4o (2024-11-20) 23.8 2.34 ± 1.17; Claude-3.5-Sonnet 15.5 2.77 ± 1.27"},
+        {"claim": "The baseline models are state-of-the-art.", "verdict": "unsupported", "words": ""},
+        {"claim": "The original_wording field reproduces a source passage verbatim.", "verdict": "unsupported", "words": ""}
+      ],
+      "overall": "fail",
+      "fix": "Frame the question around measured alignment with human reviews. Name the baselines without the state-of-the-art designation, and verify the original wording separately."
+    },
+    {
+      "node": "C-C1",
+      "claims": [
+        {"claim": "OpenReviewer's recommendation scores aligned more closely with human ratings than those of the evaluated general-purpose LLMs.", "verdict": "supported", "words": "OpenReviewer matches at least one human reviewer for 55.5% of its generated reviews and has an average recommendation error of 0.96. In contrast, GPT4o matches at least one reviewer only in 23.8% of reviews with a higher average recommendation error of 2.34."},
+        {"claim": "OpenReviewer's review text was judged more aligned with human expert reviews.", "verdict": "supported", "words": "According to the LLM judge, OpenReviewer wins against other LLMs for most papers, achieving win rates ranging from 60% against GPT4o to 76% against Llama-3.1-70B-Instruct."},
+        {"claim": "The advantage applies to general-purpose LLMs as a class.", "verdict": "partly", "words": "Llama-3.1-8B-Instruct, Llama-3.1-70B-Instruct, Claude-3.5-Sonnet (Oct. 22), and GPT-4o (2024-11-20)"},
+        {"claim": "The supplied quotation is verbatim.", "verdict": "unsupported", "words": ""}
+      ],
+      "overall": "fail",
+      "fix": "Limit the comparison to the four tested baselines and identify GPT-4o as the judge of review-text alignment. Replace the quotation with a verified span or add a source span for it."
+    },
+    {
+      "node": "C-C2",
+      "claims": [
+        {"claim": "The general-purpose baselines gave higher mean recommendations than human reviewers on this benchmark.", "verdict": "supported", "words": "While OpenReviewer matches the human reviewers with an average recommendation of 5.4 out of 10, the baseline LLMs produce average recommendations of 6.9 and higher"},
+        {"claim": "Fine-tuning on peer-review data may help reduce that tendency.", "verdict": "supported", "words": "full fine-tune of Llama-3.1-8B-Instruct on ~79K reviews; Llama-3.1-8B-Instruct 8.1 ± 1.4\nOpenReviewer 5.4 ± 1.1\nHuman Reviewers 5.4 ± 1.2"},
+        {"claim": "The supplied quotation is verbatim and supports the constructive-feedback assertion.", "verdict": "unsupported", "words": ""}
+      ],
+      "overall": "fail",
+      "fix": "Retain the tentative interpretation and tie it to the benchmark's recommendation scores. Replace or verify the quotation; the extraction does not measure whether the reviews helped improve papers."
+    },
+    {
+      "node": "C-C3",
+      "claims": [
+        {"claim": "The fine-tuned 8B model outperformed the tested 70B baseline on agreement with human recommendations.", "verdict": "supported", "words": "Llama-3.1-70B-Instruct 11.5 3.03 ± 1.34\nOpenReviewer 55.5 0.96 ± 0.85"},
+        {"claim": "Peer-review training could matter more than model size for review quality.", "verdict": "partly", "words": "Llama-3.1-70B-Instruct 11.5 3.03 ± 1.34\nOpenReviewer 55.5 0.96 ± 0.85"},
+        {"claim": "Larger models might do better still.", "verdict": "unsupported", "words": ""},
+        {"claim": "The supplied quotation is verbatim.", "verdict": "unsupported", "words": ""}
+      ],
+      "overall": "fail",
+      "fix": "Report that the fine-tuned 8B model beat the untuned 70B baseline on this benchmark. The extraction does not isolate training from scale or test a larger model with the same fine-tuning. Verify the quotation before attributing that interpretation to the authors."
+    },
+    {
+      "node": "C-C4",
+      "claims": [
+        {"claim": "OpenReviewer was fine-tuned on peer-review data.", "verdict": "supported", "words": "full fine-tune of Llama-3.1-8B-Instruct on ~79K reviews"},
+        {"claim": "OpenReviewer was evaluated against multiple general-purpose baselines.", "verdict": "supported", "words": "Llama-3.1-8B-Instruct, Llama-3.1-70B-Instruct, Claude-3.5-Sonnet (Oct. 22), and GPT-4o (2024-11-20)"},
+        {"claim": "Fine-tuning made the reviews more realistic and critical.", "verdict": "partly", "words": "While OpenReviewer matches the human reviewers with an average recommendation of 5.4 out of 10, the baseline LLMs produce average recommendations of 6.9 and higher"},
+        {"claim": "The supplied quotation is verbatim.", "verdict": "unsupported", "words": ""}
+      ],
+      "overall": "fail",
+      "fix": "Replace the causal quality claim with the measured result: the fine-tuned model gave less favorable recommendations and aligned more closely with human reviews than the tested baselines. Verify or replace the quotation."
+    },
+    {
+      "node": "V-V1",
+      "claims": [
+        {"claim": "The evaluation uses agreement or similarity to human reviews as a benchmark.", "verdict": "supported", "words": "evaluating section-by-section alignment (excluding summary) with human expert reviews"},
+        {"claim": "The paper explicitly assumes that similarity is equivalent to quality.", "verdict": "partly", "words": "evaluating section-by-section alignment (excluding summary) with human expert reviews"},
+        {"claim": "Human reviews have limited quality control.", "verdict": "unsupported", "words": ""},
+        {"claim": "The supplied limitation quotation is verbatim.", "verdict": "unsupported", "words": ""}
+      ],
+      "overall": "fail",
+      "fix": "State as an evidence-based caveat that agreement with human reviews does not independently establish review quality. Verify the quotation and the claim about human-review quality control before attributing them to the paper."
+    },
+    {
+      "node": "V-V2",
+      "claims": [
+        {"claim": "The test set contained 400 papers.", "verdict": "supported", "words": "400 held-out papers and their human expert reviews from NeurIPS 2024 and ICLR 2025"},
+        {"claim": "API costs limited the test set to 400 papers.", "verdict": "unsupported", "words": ""},
+        {"claim": "The extracted evaluations use automated metrics rather than direct human scoring of generated reviews.", "verdict": "supported", "words": "Exact Match (EM, %); Average absolute difference between the LLM's recommendation and the human reviewers' average recommendation; Arena-style pairwise preference evaluation using an LLM-as-a-judge"},
+        {"claim": "The study as a whole focused primarily on automated metrics rather than detailed human analysis.", "verdict": "partly", "words": "Arena-style pairwise preference evaluation using an LLM-as-a-judge"},
+        {"claim": "The benchmark compared four baseline models.", "verdict": "supported", "words": "Llama-3.1-8B-Instruct, Llama-3.1-70B-Instruct, Claude-3.5-Sonnet (Oct. 22), and GPT-4o (2024-11-20)"},
+        {"claim": "Resource constraints explain the number of baselines.", "verdict": "unsupported", "words": ""},
+        {"claim": "The supplied limitation quotation is verbatim.", "verdict": "unsupported", "words": ""}
+      ],
+      "overall": "fail",
+      "fix": "Report the 400 papers, four baselines, automated score metrics, and GPT-4o judging. Remove the explanations about costs and resource constraints unless a verified source span is added."
+    },
+    {
+      "node": "V-V3",
+      "claims": [
+        {"claim": "The extracted test set was limited to papers from NeurIPS 2024 and ICLR 2025.", "verdict": "supported", "words": "400 held-out papers and their human reviews from NeurIPS 2024 and ICLR 2025"},
+        {"claim": "The training set was also restricted to ICLR and NeurIPS papers from 2022 onward.", "verdict": "unsupported", "words": ""},
+        {"claim": "The benchmark does not establish transfer to other venues, disciplines, or review formats.", "verdict": "supported", "words": "400 held-out papers and their human reviews from NeurIPS 2024 and ICLR 2025; fixed system prompt and venue-specific review template"},
+        {"claim": "The supplied limitation quotation is verbatim.", "verdict": "unsupported", "words": ""}
+      ],
+      "overall": "fail",
+      "fix": "Base the generalizability caveat on the two test venues and venue-specific templates. Add verified training provenance and original wording before making claims about the training set."
+    },
+    {
+      "node": "V-V4",
+      "claims": [
+        {"claim": "Some papers were not anonymized.", "verdict": "unsupported", "words": ""},
+        {"claim": "Partial non-anonymization introduced a possible information-leakage concern in this study.", "verdict": "unsupported", "words": ""},
+        {"claim": "The supplied limitation quotation is verbatim.", "verdict": "unsupported", "words": ""}
+      ],
+      "overall": "fail",
+      "fix": "Add a verified source span documenting partial non-anonymization and the resulting leakage concern, or omit the node."
+    },
+    {
+      "node": "V-V5",
+      "claims": [
+        {"claim": "OpenReviewer used PDF-to-markdown conversion.", "verdict": "supported", "words": "converted from PDF to markdown with appendix content discarded"},
+        {"claim": "Conversion accuracy affects the quality of OpenReviewer's results.", "verdict": "partly", "words": "converted from PDF to markdown with appendix content discarded"},
+        {"claim": "OpenReviewer is an 8B model and a 70B baseline was tested.", "verdict": "supported", "words": "Llama-OpenReviewer-8B, full fine-tune of Llama-3.1-8B-Instruct; Llama-3.1-70B-Instruct"},
+        {"claim": "Larger models may understand documents better than OpenReviewer.", "verdict": "unsupported", "words": ""},
+        {"claim": "The supplied limitation quotation is verbatim.", "verdict": "unsupported", "words": ""}
+      ],
+      "overall": "fail",
+      "fix": "Keep the documented input preprocessing, appendix omission, and 8B model size. Present conversion errors as a possible input limitation, not a measured effect. Verify the quotation and any claim about larger models' document understanding."
+    },
+    {
+      "node": "V-V6",
+      "claims": [
+        {"claim": "OpenReviewer is intended for pre-submission feedback.", "verdict": "unsupported", "words": ""},
+        {"claim": "The authors did not intend OpenReviewer to replace human peer review.", "verdict": "unsupported", "words": ""},
+        {"claim": "The supplied intended-use quotation is verbatim.", "verdict": "unsupported", "words": ""}
+      ],
+      "overall": "fail",
+      "fix": "Add a verified passage on intended use, or omit the attribution. The supplied benchmark does not establish that OpenReviewer can replace human peer review."
+    },
+    {
+      "node": "V-V7",
+      "claims": [
+        {"claim": "Training data came primarily from reviews at top ML/AI conferences.", "verdict": "partly", "words": "full fine-tune of Llama-3.1-8B-Instruct on ~79K reviews"},
+        {"claim": "The training data may carry over the field's biases about what constitutes good research.", "verdict": "unsupported", "words": ""},
+        {"claim": "The supplied limitation quotation is verbatim.", "verdict": "unsupported", "words": ""}
+      ],
+      "overall": "fail",
+      "fix": "Verify the training venues and the authors' bias caveat. The extraction confirms fine-tuning on reviews but does not establish their venue distribution or assess inherited bias."
+    }
+  ]
+}

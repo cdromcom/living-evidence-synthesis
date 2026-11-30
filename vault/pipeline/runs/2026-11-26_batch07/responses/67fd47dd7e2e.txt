@@ -1,0 +1,8 @@
+```json
+{
+  "who_is_right": "unclear",
+  "failure_type": "value_outside_shown_passage",
+  "reason": "The shown text supports '112 systematic reviews' (page 1 abstract) and '27 items × 112 publications = up to 3024 ratings' (Table 2, page 5), but nothing shown supports 'in pediatric surgery' or 'and meta-analyses'. The page 1 excerpt is cut off and the Methods data-source section is missing, so these qualifiers may sit in the unshown Methods or may be invented.",
+  "fix": "Send the Methods dataset/data-source section (2.1) to the verifier. If it does not name pediatric surgery, drop 'in pediatric surgery' and 'and meta-analyses' from the Population slot."
+}
+```

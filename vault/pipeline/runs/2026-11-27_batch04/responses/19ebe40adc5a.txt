@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F18",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The table caption and column header are not shown, so the crop does not independently identify the dataset as open-review or label the counts as papers.",
+      "reason": "All four quoted rows are fully visible, and each count matches the stated conference and year."
+    }
+  ]
+}

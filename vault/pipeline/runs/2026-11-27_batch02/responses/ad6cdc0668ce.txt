@@ -1,0 +1,366 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "tripod-1",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "AI-Driven Review Systems: Evaluating LLMs in Scalable",
+      "quote_end": "LLMs in Scalable and Bias-Aware Academic Reviews",
+      "locator": "Title",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-3a",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "Why do the Artificial Intelligence, Machine Learning, and",
+      "quote_end": "fields, as shown in Figure 9 in Appendix A.",
+      "locator": "Section 1 Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-3b",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "We provide the value of reviews made available",
+      "quote_end": "adequately citing related work, clarity, soundness etc.",
+      "locator": "Section 1 Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-4",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "Our key contributions are: 1. Three AI review",
+      "quote_end": "Reviewer Arena for evaluating reviewers by preferences.",
+      "locator": "Section 1 Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5a",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "To evaluate the quality of the LLM-generated reviews,",
+      "quote_end": "The human reviews were obtained from OpenReview submissions.",
+      "locator": "Section 3 Review Evaluation Methods",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5b",
+      "rating": "partial",
+      "page": 10,
+      "quote_start": "Table 3: Number of papers collected by venue,",
+      "quote_end": "NeurIPS 2023 12345 NeurIPS 2022 10411",
+      "locator": "Appendix B, Table 3",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5c",
+      "rating": "partial",
+      "page": 10,
+      "quote_start": "Table 3: Number of papers collected by venue,",
+      "quote_end": "NeurIPS 2023 12345 NeurIPS 2022 10411",
+      "locator": "Appendix B, Table 3",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-5d",
+      "rating": "partial",
+      "page": 38,
+      "quote_start": "We generate three datasets by data augmentation applied",
+      "quote_end": "while keeping the associated responses unchanged.",
+      "locator": "Appendix N",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-5e",
+      "rating": "not-reported",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Not reported",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6a",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "Each paper was randomly assigned two reviewers from",
+      "quote_end": "3 Opus, Gemini Pro (Bard), and Command R+.",
+      "locator": "Section 3 Review Evaluation Methods",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6b",
+      "rating": "fully",
+      "page": 38,
+      "quote_start": "We experimented with three open weight LLMs: Gemma-2-9b-it,",
+      "quote_end": "We perform data augmentation, hyperparameter tuning, and bias correction.",
+      "locator": "Appendix N",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6c",
+      "rating": "partial",
+      "page": 38,
+      "quote_start": "Inference. We optimize sequence lengths between 512 to",
+      "quote_end": "each model to explore the hyperparameter space.",
+      "locator": "Appendix N",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6d",
+      "rating": "partial",
+      "page": 6,
+      "quote_start": "We use GPT-4 function calling to get structured",
+      "quote_end": "providing a measure for comparison (Appendix I).",
+      "locator": "Section 4 Review Generation Methods",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-6e",
+      "rating": "fully",
+      "page": 14,
+      "quote_start": "One paper that the LLM accepted with a",
+      "quote_end": "human reviewers with a score of at most 3.",
+      "locator": "Appendix E",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7a",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "This work quantifies and ranks reviewers based on",
+      "quote_end": "Bradley-Terry (BT) model coefficients, and logistic regression.",
+      "locator": "Section 3 Review Evaluation Methods",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7b",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "Our work introduces a live, dynamic source of",
+      "quote_end": "to reflect real-world academic review evaluation more accurately.",
+      "locator": "Section 2 Review Systems",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7c",
+      "rating": "fully",
+      "page": 14,
+      "quote_start": "Considering the average human review rating as ground",
+      "quote_end": "truth, we analyze false positives and negatives.",
+      "locator": "Appendix E",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7d",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "To evaluate the quality of the LLM-generated reviews,",
+      "quote_end": "with two anonymous reviews for each paper.",
+      "locator": "Section 3 Review Evaluation Methods",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-7e",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "Each paper was randomly assigned two reviewers from",
+      "quote_end": "The human reviews were obtained from OpenReview submissions.",
+      "locator": "Section 3 Review Evaluation Methods",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8a",
+      "rating": "partial",
+      "page": 14,
+      "quote_start": "The evaluation is on a scale of 0-5",
+      "quote_end": "a score of 0 indicates a content-free review.",
+      "locator": "Appendix E, Table 5",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-8b",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "To evaluate the quality of the LLM-generated reviews,",
+      "quote_end": "with two anonymous reviews for each paper.",
+      "locator": "Section 3 Review Evaluation Methods",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8c",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "To evaluate the quality of the LLM-generated reviews,",
+      "quote_end": "with two anonymous reviews for each paper.",
+      "locator": "Section 3 Review Evaluation Methods",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-9a",
+      "rating": "fully",
+      "page": 30,
+      "quote_start": "The LLM is set to play different roles:",
+      "quote_end": "process time from human months to machine minutes.",
+      "locator": "Appendix J",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-9b",
+      "rating": "not-reported",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Not reported",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-10",
+      "rating": "not-reported",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Not reported",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-11",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "Our fine-tuned model is adapted to address these",
+      "quote_end": "and incorporating a series of alignment techniques.",
+      "locator": "Section 3 Review Evaluation Methods",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-12",
+      "rating": "not-reported",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Not reported",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-13",
+      "rating": "not-reported",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Not reported",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14a",
+      "rating": "not-reported",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Not reported",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14b",
+      "rating": "not-reported",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Not reported",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14c",
+      "rating": "not-reported",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Not reported",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14d",
+      "rating": "not-reported",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Not reported",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14e",
+      "rating": "partial",
+      "page": 2,
+      "quote_start": "We review arXiv papers and make the reviews",
+      "quote_end": "the reviews and scores publicly available online.",
+      "locator": "Section 1 Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14f",
+      "rating": "partial",
+      "page": 40,
+      "quote_start": "P Code of Key Functions in Reviewer Arena",
+      "quote_end": "Listing 1: Compute win rate matrix from preferences.",
+      "locator": "Appendix P",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-15",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "User feedback is used to assess the quality",
+      "quote_end": "We collect feedback from users in Papers with Reviews.",
+      "locator": "Section 5 User Feedback and Limitations",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-16a",
+      "rating": "not-reported",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Not reported",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-16b",
+      "rating": "partial",
+      "page": 10,
+      "quote_start": "Table 4: Nature journal IDs and their corresponding",
+      "quote_end": "43247 Communications Earth & Environment 43856 Communications Medicine",
+      "locator": "Appendix B, Table 4",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-16c",
+      "rating": "not-reported",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Not reported",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16d",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "To evaluate the quality of the LLM-generated reviews,",
+      "quote_end": "with two anonymous reviews for each paper.",
+      "locator": "Section 3 Review Evaluation Methods",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-18",
+      "rating": "not-reported",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Not reported",
+      "confidence": "high"
+    }
+  ]
+}
+```

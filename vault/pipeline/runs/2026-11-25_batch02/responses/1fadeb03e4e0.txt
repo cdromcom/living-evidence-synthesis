@@ -1,0 +1,13 @@
+{
+  "checks": [
+    {
+      "id": "F20",
+      "whole_quote": false,
+      "quote_matches": false,
+      "table_or_figure_supports": "not applicable",
+      "supports_statement": false,
+      "overall": "cannot_verify",
+      "reason": "The two visible highlights match the quoted model, quantization, and trial-count text, but the crop omits the third quoted span and does not verify the task, augmentation counts, or order-swapped samples."
+    }
+  ]
+}

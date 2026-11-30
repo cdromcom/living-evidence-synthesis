@@ -1,0 +1,13 @@
+{
+  "checks": [
+    {
+      "id": "F3",
+      "whole_quote": true,
+      "quote_matches": false,
+      "table_or_figure_supports": false,
+      "supports_statement": false,
+      "overall": "fail",
+      "reason": "All three quoted spans are visible, but the shading includes unquoted rows and columns, and the crop lacks the headers and the Mixtral-8x22B and Human Rater 2 results needed to verify the full finding."
+    }
+  ]
+}

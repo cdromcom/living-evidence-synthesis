@@ -1,0 +1,2711 @@
+{
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F1__1": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F1__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"(1) Human Rater 1 0.81 (0.78–0.83) 2686/3024 (89%, 87%–90%)\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"The en dash in 0.78–0.83 is replaced by e.\", \"The en dash in 87%–90% is replaced by e.\"]\n}",
+  "tin": 616,
+  "tout": 121,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F1__2": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F1__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"(2) Claude-3-Opus 0.51 (0.47–0.55)ᵇ 2073/2943 (70%, 68%–72%)ᵇ\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"Both superscript footnote markers ᵇ are written as baseline b.\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"Both superscript footnote markers ᵇ are written as baseline b.\"]\n}",
+  "tin": 628,
+  "tout": 128,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F1__3": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F1__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"(2) Claude-2 0.51 (0.47–0.55) 2116/3024 (70%, 68%–72%)\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"Both range en dashes are replaced by 'e'.\"]\n}",
+  "tin": 612,
+  "tout": 98,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F1__4": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F1__4",
+  "ok": true,
+  "text": "{\n  \"printed\": \"(2) GPT-4 0.45 (0.42–0.48)ᵇ 2018/2943 (69%, 66%–71%)ᵇ\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"Footnote b after (0.42–0.48) is not superscripted\", \"Footnote b after (69%, 66%–71%) is not superscripted\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"Footnote b after (0.42–0.48) is not superscripted\", \"Footnote b after (69%, 66%–71%) is not superscripted\"]\n}",
+  "tin": 622,
+  "tout": 170,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F1__5": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F1__5",
+  "ok": true,
+  "text": "{\n  \"printed\": \"(2) GPT-3.5 0.40 (0.37–0.44)ᵇ 1868/2943 (63%, 62%–66%)ᵇ\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"Both superscript b footnote markers are written as baseline b.\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"Both superscript b footnote markers are written as baseline b.\"]\n}",
+  "tin": 626,
+  "tout": 121,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F1__6": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F1__6",
+  "ok": true,
+  "text": "{\n  \"printed\": \"(2) Mixtral-8x22B 0.42 (0.37–0.47)ᵇ 1922/2997 (64%, 61%–67%)ᵇ\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"Both superscript ᵇ footnote markers are written as baseline b.\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"Both superscript ᵇ footnote markers are written as baseline b.\"]\n}",
+  "tin": 630,
+  "tout": 129,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F2__1": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F2__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"(1) Human Rater 1 0.80 (0.76–0.83) 1096/1232 (89%, 87%–91%)\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"Uses 'e' instead of an en dash between 0.76 and 0.83\", \"Uses 'e' instead of an en dash between 87% and 91%\"]\n}",
+  "tin": 616,
+  "tout": 127,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F2__2": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F2__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"(2) Claude-3-Opus 0.56 (0.52–0.60)ᵇ 888/1199 (74%, 72%–76%)ᵇ\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"Both footnote markers are plain b instead of superscript ᵇ.\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"Both footnote markers are plain b instead of superscript ᵇ.\"]\n}",
+  "tin": 620,
+  "tout": 127,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F2__3": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F2__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"(2) Claude-2 0.39 (0.34–0.43) 777/1232 (63%, 60%–66%)\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\n    \"e replaces the en dash between 0.34 and 0.43\",\n    \"e replaces the en dash between 60% and 66%\"\n  ]\n}",
+  "tin": 610,
+  "tout": 120,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F2__4": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F2__4",
+  "ok": true,
+  "text": "{\n  \"printed\": \"(2) GPT-4 0.45 (0.40–0.51)ᵇ 836/1199 (70%, 67%–73%)ᵇ\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"Both superscript ᵇ footnote markers are baseline b.\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"Both superscript ᵇ footnote markers are baseline b.\"]\n}",
+  "tin": 614,
+  "tout": 120,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F2__5": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F2__5",
+  "ok": true,
+  "text": "{\n  \"printed\": \"(2) GPT-3.5 0.27 (0.22–0.32) 652/1232 (53%, 50%–56%)\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\n    \"En dash replaced by 'e' in 0.22–0.32\",\n    \"En dash replaced by 'e' in 50%–56%\"\n  ]\n}",
+  "tin": 614,
+  "tout": 124,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F2__6": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F2__6",
+  "ok": true,
+  "text": "{\n  \"printed\": \"(2) Mixtral-8x22B 0.34 (0.29-0.39)ᵇ 726/1221 (59%, 56%-63%)ᵇ\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"Both footnote markers b are superscript in print, not baseline.\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"Both footnote markers b are superscript in print, not baseline.\"]\n}",
+  "tin": 620,
+  "tout": 123,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F3__1": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F3__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"(1) Human Rater 1 0.57 (0.48–0.65) 379/504 (75%, 70%–80%)\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"En dash replaced by e in 0.48–0.65\", \"En dash replaced by e in 70%–80%\"]\n}",
+  "tin": 612,
+  "tout": 115,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F3__2": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F3__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"(2) Claude-3-Opus 0.12 (0.06–0.19) 225/504 (45%, 40%–49%)\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\n    \"The en dash in 0.06–0.19 is replaced by e.\",\n    \"The en dash in 40%–49% is replaced by e.\"\n  ]\n}",
+  "tin": 614,
+  "tout": 125,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F3__3": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F3__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"(2) Claude-2 0.01 (−0.08 to 0.08) 222/504 (44%, 39%–49%)\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\n    \"Control character U+0004 replaces the minus sign before 0.08\",\n    \"Letter e replaces the en dash between 39% and 49%\"\n  ]\n}",
+  "tin": 612,
+  "tout": 122,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F3__4": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F3__4",
+  "ok": true,
+  "text": "{\n  \"printed\": \"(2) GPT-4 0.02 (−0.04 to 0.08) 193/504 (38%, 33%–43%)\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"Control character replaces the minus sign before 0.04\", \"Letter e replaces the en dash between 33% and 43%\"]\n}",
+  "tin": 612,
+  "tout": 114,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F3__5": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F3__5",
+  "ok": true,
+  "text": "{\n  \"printed\": \"(2) GPT-3.5 0.04 (−0.05 to 0.12)ᵇ 265/486 (55%, 50%–58%)ᵇ\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"Both superscript footnote markers ᵇ are written as baseline b.\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"Both superscript footnote markers ᵇ are written as baseline b.\"]\n}",
+  "tin": 620,
+  "tout": 127,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F3__6": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F3__6",
+  "ok": true,
+  "text": "{\n  \"printed\": \"(2) Mixtral-8x22B 0.05 (−0.03 to 0.13) 244/504 (48%, 43%–54%)\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\n    \"U+0004 replaces the minus sign before 0.03\",\n    \"The letter e replaces the en dash between 43% and 54%\"\n  ]\n}",
+  "tin": 620,
+  "tout": 125,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F4__1": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F4__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"The best average accuracy was achieved by Claude-3-Opus (63%), followed by Claude-2 (59%), GPT-4 (59%), Mixtral-8x22B (57%), and GPT-3.5 (57%).\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 711,
+  "tout": 102,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F4__2": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F4__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"reflected by their average kappas: 0.40, 0.30, 0.31, 0.27, and 0.24, respectively.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"Uses the ﬂ ligature instead of separate f and l in “reflected”.\"]\n}",
+  "tin": 633,
+  "tout": 106,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F5__1": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F5__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"(3) Combined LLMs (consistent in 9/9) 0.77 (0.72–0.81) 679/776 (88%, 85%–90%) 2248/3024 (74%, 72%–77%)\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\n    \"‘e’ replaces the en dash in 0.72–0.81\",\n    \"‘e’ replaces the en dash in 85%–90%\",\n    \"‘e’ replaces the en dash in 72%–77%\"\n  ]\n}",
+  "tin": 751,
+  "tout": 161,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F5__2": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F5__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"(3) Combined LLMs (consistent in 5/9) 0.59 (0.55–0.62) 2180/2899 (75%, 73%–77%) 125/3024 (4%, 3%–5%)\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\n    \"En dash replaced by e in 0.55–0.62\",\n    \"En dash replaced by e in 73%–77%\",\n    \"En dash replaced by e in 3%–5%\"\n  ]\n}",
+  "tin": 747,
+  "tout": 156,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F5__3": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F5__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"The performance of combined LLMs at high-consistency thresholds (9/9 for PRISMA and AMSTAR and ≥8/9 for PRECIS-2) was statistically indifferent from human performance, evidenced by overlapping CIs for both accuracy and kappa, Table 3.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"U+0005 replaces ≥ before 8/9\"]\n}",
+  "tin": 757,
+  "tout": 121,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F6__1": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F6__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"(3) Combined LLMs (consistent in 9/9) 0.82 (0.75–0.89) 173/194 (89%, 85%–94%) 1038/1232 (84%, 82%–87%)\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"En dash replaced by 'e' in 0.75–0.89\", \"En dash replaced by 'e' in 85%–94%\", \"En dash replaced by 'e' in 82%–87%\"]\n}",
+  "tin": 751,
+  "tout": 156,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F6__2": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F6__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"(3) Combined LLMs (consistent in 5/9) 0.56 (0.52–0.60) 863/1164 (74%, 72%–76%) 68/1232 (6%, 4%–7%)\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"Uses e instead of an en dash in all three ranges: 0.52–0.60, 72%–76%, and 4%–7%.\"]\n}",
+  "tin": 739,
+  "tout": 143,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F7__1": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F7__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"(3) Combined LLMs (consistent in 9/9) 0.49 (0.20–0.73) 49/62 (79%, 67%–89%) 442/504 (88%, 84%–91%)\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\n    \"'e' replaces the en dash in 0.20–0.73\",\n    \"'e' replaces the en dash in 67%–89%\",\n    \"'e' replaces the en dash in 84%–91%\"\n  ]\n}",
+  "tin": 747,
+  "tout": 156,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F7__2": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F7__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"(3) Combined LLMs (consistent in 5/9) 0.11 (0.01–0.22) 266/415 (64%, 58%–69%) 89/504 (18%, 14%–21%)\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\n    \"e replaces the en dash in 0.01–0.22\",\n    \"e replaces the en dash in 58%–69%\",\n    \"e replaces the en dash in 14%–21%\"\n  ]\n}",
+  "tin": 741,
+  "tout": 153,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F8__1": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F8__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"(4) Human Rater 1 & Claude-2 0.92 (0.90–0.94) 1883/1970 (96%, 94%–97%) 1054/3024 (35%, 33%–37%)\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\n    \"Uses e instead of an en dash between 0.90 and 0.94\",\n    \"Uses e instead of an en dash between 94% and 97%\",\n    \"Uses e instead of an en dash between 33% and 37%\"\n  ]\n}",
+  "tin": 749,
+  "tout": 163,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F8__2": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F8__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"(4) Human Rater 1 & GPT-4 0.81 (0.78-0.83)ᵃ 1955/2194 (89%, 87%-91%)ᵃ 749/2943 (25%, 23%-28%)ᵃ\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"All three superscript ᵃ footnote markers are baseline a.\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"All three superscript ᵃ footnote markers are baseline a.\"]\n}",
+  "tin": 750,
+  "tout": 144,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F8__3": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F8__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Human−AI collaboration with Claude-3-Opus, Claude-2, GPT-3.5, and Mixtral-8x22B led to significantly more accurate responses than either human rater 1 or 2 alone (8 of 10 possible human−AI pairs, Table 3, Figure 2, Supplementary Table 2, Supplementary Figures 37-41).\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"“HumaneAI” for “Human−AI”\", \"“humaneAI” for “human−AI”\"],\n  \"a_changes_meaning\": true,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"“HumaneAI” for “Human−AI”\", \"“humaneAI” for “human−AI”\"]\n}",
+  "tin": 837,
+  "tout": 183,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F9__1": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F9__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"(4) Human Rater 1 & Claude-3-Opus 0.92 (0.89–0.94)ᵃ 798/837 (95%, 94%–97%)ᵃ 362/1199 (30%, 28%–33%)ᵃ\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"All three footnote markers are baseline a instead of superscript ᵃ.\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"All three footnote markers are baseline a instead of superscript ᵃ.\"]\n}",
+  "tin": 756,
+  "tout": 151,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F9__2": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F9__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"(4) Human Rater 1 & GPT-3.5 0.93 (0.90–0.96) 563/587 (96%, 94%–97%) 645/1232 (52%, 49%–56%)\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\n    \"Uses e instead of an en dash in 0.90–0.96\",\n    \"Uses e instead of an en dash in 94%–97%\",\n    \"Uses e instead of an en dash in 49%–56%\"\n  ]\n}",
+  "tin": 741,
+  "tout": 159,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F9__3": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F9__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"(4) Human Rater 1 & GPT-4 0.83 (0.80–0.87)ᵃ 793/872 (91%, 89%–93%)ᵃ 327/1199 (27%, 25%–30%)ᵃ\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"All three superscript footnote markers ᵃ appear as baseline a.\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"All three superscript footnote markers ᵃ appear as baseline a.\"]\n}",
+  "tin": 750,
+  "tout": 146,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F9__4": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F9__4",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Conversely, this would spare the second human rater 70% responses when accepting 95% accuracy, that is, 1 wrong response for every ~20 responses spared.\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"Uses ≈ instead of ~.\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"Uses | instead of ~.\"]\n}",
+  "tin": 660,
+  "tout": 102,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F10__1": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F10__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"(4) Human Rater 1 & GPT-3.5 0.68 (0.49–0.83)ᵃ 119/139 (86%, 79%–91%)ᵃ 347/486 (71%, 68%–75%)ᵃ\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"All three superscript footnote markers ᵃ are written as baseline a.\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"All three superscript footnote markers ᵃ are written as baseline a.\"]\n}",
+  "tin": 752,
+  "tout": 149,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F10__2": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F10__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"(4) Human Rater 1 & GPT-4 0.63 (0.49–0.76) 98/123 (80%, 72%–87%) 381/504 (76%, 72%–80%)\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\n    \"Uses 'e' instead of an en dash in 0.49–0.76.\",\n    \"Uses 'e' instead of an en dash in 72%–87%.\",\n    \"Uses 'e' instead of an en dash in 72%–80%.\"\n  ]\n}",
+  "tin": 741,
+  "tout": 164,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F10__3": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F10__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Only the combination of human rater 2 with GPT-3.5 led to significantly more accurate responses than human rater 2 alone (1 of 10 possible human–AI pairs, Table 3, Figure 2, Supplementary Table 2, Supplementary Figures 47-51).\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"“humaneAI” instead of “human–AI”: an e replaces the en dash.\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"“humaneAI” instead of “human–AI”: an e replaces the en dash.\"]\n}",
+  "tin": 766,
+  "tout": 153,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F11__1": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F11__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Accuracies of human raters 1 and 2 were 89% and 90% for PRISMA, 89% and 89% for AMSTAR, and 75% and\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 642,
+  "tout": 94,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F11__2": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F11__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"73% for PRECIS-2, respectively (Table 2, Fig 2, Supplementary Figs 1-6).\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 613,
+  "tout": 80,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F12__1": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F12__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Human inter-rater reliability measured by agreement was 91%, 88%, and 57% and by kappa 0.84, 0.77, nd 0.29 for PRISMA, AMSTAR, and PRECIS-2, respectively.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 693,
+  "tout": 106,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F12__2": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F12__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"ᵃ For human rater 2 ratings for 15 publications missing for PRISMA and AMSTAR.\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"Superscript footnote marker ᵃ is written as baseline a.\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"Superscript footnote marker ᵃ is written as baseline a.\"]\n}",
+  "tin": 593,
+  "tout": 108,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F13__1": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F13__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"For PRISMA, intrarater reliability of LLMs was similar to human inter-rater-reliability for Claude-2, GPT-4, and GPT-3.5 but worse for Claude-3-Opus and Mixtral-8x22B.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 725,
+  "tout": 108,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F13__2": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F13__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"(2) GPT-3.5 0.40 (0.37–0.44)ᵇ 1868/2943 (63%, 62%–66%)ᵇ 0.90 (0.87–0.93)ᵇ 2762/2943 (94%, 92%–96%)ᵇ\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"All four superscript footnote markers ᵇ are plain b.\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"All four superscript footnote markers ᵇ are plain b.\"]\n}",
+  "tin": 780,
+  "tout": 159,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F13__3": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F13__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"(2) Mixtral-8x22B 0.42 (0.37–0.47)ᵇ 1922/2997 (64%, 61%–67%)ᵇ 0.46 (0.40–0.52)ᵇ 1997/2997 (67%, 63%–70%)ᵇ\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"All four superscript footnote markers ᵇ are rendered as baseline b.\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"All four superscript footnote markers ᵇ are rendered as baseline b.\"]\n}",
+  "tin": 784,
+  "tout": 165,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F14__1": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F14__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"For AMSTAR, it was better than humans for Claude-2, similar for GPT-4 and GPT-3.5, but worse for Claude-3-Opus and Mixtral-8x22B.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 673,
+  "tout": 96,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F14__2": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F14__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"(2) Claude-2 0.39 (0.34–0.43) 777/1232 (63%, 60%–66%) 0.91 (0.87–0.94) 1163/1232 (94%, 92%–96%)\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\n    \"Replaces the en dash with 'e' in 0.34–0.43.\",\n    \"Replaces the en dash with 'e' in 60%–66%.\",\n    \"Replaces the en dash with 'e' in 0.87–0.94.\",\n    \"Replaces the en dash with 'e' in 92%–96%.\"\n  ]\n}",
+  "tin": 761,
+  "tout": 195,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F14__3": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F14__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"(2) Mixtral-8x22B 0.34 (0.29-0.39)ᵇ 726/1221 (59%, 56%-63%)ᵇ 0.44 (0.38-0.50)ᵇ 784/1221 (64%, 60%–68%)ᵇ\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"All four superscript footnote markers ᵇ are written as baseline b.\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"All four superscript footnote markers ᵇ are written as baseline b.\"]\n}",
+  "tin": 772,
+  "tout": 162,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F15__1": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F15__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"For PRECIS-2, it was better than humans for Claude-3-Opus, Claude-2, GPT-4, and GPT-3.5, and similar for Mixtral-8x22B (Table 2).\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 683,
+  "tout": 102,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F15__2": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F15__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"(2) GPT-3.5 0.04 (−0.05 to 0.12)ᵇ 265/486 (55%, 50%–58%)ᵇ 0.62 (0.52–0.71)ᵇ 370/477 (78%, 71%–84%)ᵇ\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"All four footnote markers are baseline b instead of superscript ᵇ.\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"All four footnote markers are baseline b instead of superscript ᵇ.\"]\n}",
+  "tin": 770,
+  "tout": 161,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F15__3": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F15__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"(2) Mixtral-8x22B 0.05 (−0.03 to 0.13) 244/504 (48%, 43%–54%) 0.40 (0.29–0.50) 305/504 (61%, 54%–67%)\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\n    \"Control character U+0004 replaces the minus sign before 0.03.\",\n    \"An 'e' replaces the en dash in 43%–54%.\",\n    \"An 'e' replaces the en dash in 0.29–0.50.\",\n    \"An 'e' replaces the en dash in 54%–67%.\"\n  ]\n}",
+  "tin": 767,
+  "tout": 192,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F16__1": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F16__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Mixtral-8x22B was the most affordable model with a\\nmedian of $1.20 per 100 papers and GPT-4 the most expen-\\nsive one with a median of $115.00.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 670,
+  "tout": 98,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F16__2": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F16__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Model response speeds were ranging from ~10 seconds (GPT-3.5) to 2 minutes (GPT-4) per paper (Table 1).\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"Uses ≈ instead of ~ before 10.\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"Uses | instead of ~ before 10.\"]\n}",
+  "tin": 650,
+  "tout": 105,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F16__3": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F16__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Anthropic: Claude-3-Opus (claude-3-opus-20240229) 200k (~150k) April 2024 via Anthropic $ 0.40 (0.14-0.78) ~1-2 mins\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"≈ instead of ~ before 150k\", \"≈ instead of ~ before 1-2 mins\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"| instead of ~ before 150k\", \"| instead of ~ before 1-2 mins\"]\n}",
+  "tin": 801,
+  "tout": 148,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F17__1": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F17__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Claude-3-Opus could persistently not process 3 of 112 (2.7%) publications for PRISMA and AMSTAR because of the output being blocked by Anthropic’s content filtering policy or being too long.\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"Straight apostrophe instead of curly apostrophe in Anthropic’s\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"Uses the single-character ﬁ ligature instead of separate f and i in filtering\"]\n}",
+  "tin": 708,
+  "tout": 128,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F17__2": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F17__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"GPT-4 could not process 3 lengthy publica-\\ntions (2.7%) for PRISMA and AMSTAR combined due to\\nits context length.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 645,
+  "tout": 85,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F17__3": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F17__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"GPT-3.5 could persistently not process 3 of 112 publications (2.7%) for PRISMA and 2 of 56 publications (3.6%) for PRECIS-2.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 674,
+  "tout": 95,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F17__4": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F17__4",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Mixtral-8x22B could persistently not process 1/112 publications (1%) for PRISMA and AMSTAR. Claude-3-Opus, GPT-3.5, and Mixtral-8x22B had to be reprompted several times for up to 13% of publications until success.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 776,
+  "tout": 120,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F18__1": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F18__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"For PRISMA (27 items), a median of 14 quotes (range 5-17) were provided per publication, 0.5 quotes/item. For AMSTAR (11 items), a median of 7 quotes (range 4-8) were provided per publi-\\ncation, 0.6 quotes/item. For PRECIS-2 (9 domains), a me-\\ndian of 10 quotes (range 9-10) were provided per publication, 1 quote/domain.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 864,
+  "tout": 155,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F18__2": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F18__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"The median quote similarity with the original full text was 99%, with some quotes slightly shortened (eg, removing references or brackets) or rephrased (Supplementary Table 3).\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 689,
+  "tout": 90,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F19__1": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__F19__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"In all cases, median agreements with human consensus and deferring fractions for individual publications and for individual items were very similar to the overall metrics (Supplementary Figures 1-51).\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 684,
+  "tout": 89,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__questions__Q1": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__questions__Q1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"The objective was to quantify the agreement of LLMs with human consensus in appraisal of scientific reporting (Preferred Reporting Items for Systematic reviews and Meta-Analyses [PRISMA]) and methodological rigor (A MeaSurement Tool to Assess systematic Reviews [AMSTAR]) of systematic reviews and design of clinical trials (PRagmatic Explanatory Continuum Indicator Summary 2 [PRECIS-2]) and to identify areas where collaboration between humans and artificial intelligence (AI) would outperform the traditional consensus process of human raters in efficiency.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 1020,
+  "tout": 160,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__questions__Q2": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__questions__Q2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"The objective was to quantify the agreement of LLMs with human consensus in appraisal of scientific reporting (Preferred Reporting Items for Systematic reviews and Meta-Analyses [PRISMA]) and methodological rigor (A MeaSurement Tool to Assess systematic Reviews [AMSTAR]) of systematic reviews and design of clinical trials (PRagmatic Explanatory Continuum Indicator Summary 2 [PRECIS-2]) and to identify areas where collaboration between humans and artificial intelligence (AI) would outperform the traditional consensus process of human raters in efficiency.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 1020,
+  "tout": 160,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__questions__Q3": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__questions__Q3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Our objectives were to quantify the agreement of 5 individual LLMs with human consensus in the assessment of evidence appraisal tools of different levels of complexity: reporting (PRISMA) and methodological rigor (AMSTAR) of systematic reviews, and degree of pragmatism of clinical trials (PRECIS-2).\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 765,
+  "tout": 115,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__questions__Q4": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__questions__Q4",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Our objectives were to quantify the agreement of 5 individual LLMs with human consensus in the assessment of evidence appraisal tools of different levels of complexity: reporting (PRISMA) and methodological rigor (AMSTAR) of systematic reviews, and degree of pragmatism of clinical trials (PRECIS-2).\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 765,
+  "tout": 115,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__questions__Q5": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__questions__Q5",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Our objectives were to quantify the agreement of 5 individual LLMs with human consensus in the assessment of evidence appraisal tools of different levels of complexity: reporting (PRISMA) and methodological rigor (AMSTAR) of systematic reviews, and degree of pragmatism of clinical trials (PRECIS-2).\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 765,
+  "tout": 115,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__questions__Q6": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__questions__Q6",
+  "ok": true,
+  "text": "{\n  \"printed\": \"We aimed to assess how much complexity of assessment can be handled by current LLMs and whether their combination increases accuracy.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 633,
+  "tout": 76,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__questions__Q7": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__questions__Q7",
+  "ok": true,
+  "text": "{\n  \"printed\": \"We aimed to assess how much complexity of assessment can be handled by current LLMs and whether their combination increases accuracy.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 633,
+  "tout": 76,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__questions__Q8": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__questions__Q8",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Finally, we aimed to combine individual human raters with LLMs and to evaluate whether such human−AI collaboration might outperform a traditional consensus process of multiple human raters in efficiency.\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"“humaneAI” has an e instead of the dash in “human−AI”\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"“humaneAI” has an e instead of the dash in “human−AI”\"]\n}",
+  "tin": 2167,
+  "tout": 127,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__claims__C1": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__claims__C1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Individual LLMs performed significantly worse than humans for all three evidence appraisal tools. They generally performed best for reporting assessment with PRISMA, followed by the assessment of systematic review methodological rigor with AMSTAR. For the assessment of clinical trial pragmatism through PRECIS-2, the accuracy was poor and not useful in research practice.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"Uses the ﬁ ligature instead of separate f and i in “significantly”.\"]\n}",
+  "tin": 812,
+  "tout": 137,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__claims__C2": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__claims__C2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"This highlights that newer and larger LLMs do not always perform better.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 589,
+  "tout": 67,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__claims__C3": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__claims__C3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"At the highest consistency-thresholds, perfor-\\nmance reached that of human raters, albeit only for few re-\\nsponses due to very high deferring fractions.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 649,
+  "tout": 87,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__claims__C4": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__claims__C4",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Pairing a first human rater with an LLM as human−AI collaboration may reduce workload for the second human rater for the assessment of reporting (PRISMA) and methodological rigor (AMSTAR) while maintaining very high accuracy but not for more complex tasks such as assessing pragmatism of clinical trials (PRECIS-2).\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"“humaneAI” has an “e” in place of the dash in “human−AI”.\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"“humaneAI” has an “e” in place of the dash in “human−AI”.\"]\n}",
+  "tin": 2807,
+  "tout": 166,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__claims__C5": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__claims__C5",
+  "ok": true,
+  "text": "{\n  \"printed\": \"However, the difference in average accuracy between Claude-3-Opus (multimodal, 63%) and Claude-2 (text-only, 59%) was not major, and only a part of this difference is due to multimodality of the input data—the presumably bigger part is due to LLM-properties.\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"Em dash replaced by ‘d’ in ‘data—the’.\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"Em dash replaced by ‘d’ in ‘data—the’.\"]\n}",
+  "tin": 770,
+  "tout": 144,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__caveats__V1": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__caveats__V1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"While differences in the prompts used complicate com-\\nparisons between individual LLMs, averaging their perfor-\\nmance nevertheless gives a broad overview:\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 639,
+  "tout": 83,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__caveats__V2": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__caveats__V2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"We cannot exclude that the reduction may not be\\nthat substantial, for example, if the context of the nonde-\\nferred items needs to be read and understood anyway\\nbefore the deferred items are also appraised.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 694,
+  "tout": 96,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__caveats__V3": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__caveats__V3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Nevertheless, only prospective replication of these results with new human consensus datasets would eliminate the risk of train/test contamination.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 656,
+  "tout": 74,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__caveats__V4": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__caveats__V4",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Second, as discussed above, the dataset used in this study to assess PRECIS-2 contains mostly pragmatic trials and few explanatory ones. A more balanced dataset could complement the current findings and challenge the surprising superiority of GPT-3.5 and Mixtral-8x22B compared to larger models.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"Uses the ﬁ ligature instead of separate f and i in “findings”.\"]\n}",
+  "tin": 762,
+  "tout": 129,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__caveats__V5": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__caveats__V5",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Third, 2 of the 3 tools used have seen updates in recent years: PRISMA 2020 [33] and AMSTAR-2 [34], meaning the current results might only partly apply to them.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 675,
+  "tout": 97,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__caveats__V6": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__caveats__V6",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Fourth, except Claude-3-Opus, the LLMs used could only process text and were blind to images. Figures potentially relevant for PRISMA, AMSTAR, and PRECIS-2 include flowcharts and sometimes tables are also presented as images.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"Uses the ﬂ ligature instead of fl in “flowcharts”.\"]\n}",
+  "tin": 752,
+  "tout": 120,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__caveats__V7": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__caveats__V7",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Fifth, the presented datasets contain ratings from only two human experts, whereas a higher number would make the human consensus more robust and eventually\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 640,
+  "tout": 80,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__caveats__V8": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__caveats__V8",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Finally, the presented datasets do not contain information on how long it took the human raters to assess each publication and item individually and how long the consensus process took (“time on task”). This means the efficiency and potential time savings cannot be quantified.\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"Two straight apostrophes replace each curly double quotation mark.\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"Pairs of curly single quotation marks replace the curly double quotation marks.\"]\n}",
+  "tin": 748,
+  "tout": 127,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__caveats__V9": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__qc__caveats__V9",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Overall, these levels of accuracy suggest that individual and combined LLMs with our prompts are not yet good enough to be used alone in these evidence appraisals, and their performance is worse in more complex situations.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 698,
+  "tout": 95,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F1__1": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F1__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Baseline (citance) 1.00 0.90 0.94\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 568,
+  "tout": 70,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F1__2": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F1__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Fine-tuned BERT model 0.97 0.90 0.93\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 570,
+  "tout": 71,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F1__3": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F1__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Fine-tuned PubMedBERT model was un-\\nable to improve on this simple baseline due to lower\\nprecision.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 629,
+  "tout": 76,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F2__1": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F2__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"An additional experiment of 5-shot in-context learning with GPT-3.5-turbo also did not improve results over baseline (0.89 F₁ score).\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"F1 uses a baseline digit instead of subscript ₁.\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"F1 uses a baseline digit instead of subscript ₁.\"]\n}",
+  "tin": 653,
+  "tout": 116,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F2__2": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F2__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Baseline (citance) 1.00 0.90 0.94\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 568,
+  "tout": 70,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F3__1": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F3__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Recall@1 0.09 0.09 0.10\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 558,
+  "tout": 68,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F3__2": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F3__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Recall@5 0.29 0.28 0.31\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 558,
+  "tout": 68,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F3__3": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F3__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Recall@10 0.41 0.40 0.44\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 558,
+  "tout": 68,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F3__4": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F3__4",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Recall@20 0.54 0.53 0.55\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 558,
+  "tout": 68,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F3__5": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F3__5",
+  "ok": true,
+  "text": "{\n  \"printed\": \"MRR 0.31 0.32 0.33\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 556,
+  "tout": 67,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F3__6": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F3__6",
+  "ok": true,
+  "text": "{\n  \"printed\": \"The results show that even with top-20 sentence retrieval, almost half of the sentences annotated as relevant were missed.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 631,
+  "tout": 75,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F4__1": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F4__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"For MultiVerS models, the micro-averaged F₁ score for all experiments ranged from 0.56 to 0.59 and the macro-averaged F₁ from 0.43 to 0.52.\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"Both occurrences of F₁ are written as F1.\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"Both occurrences of F₁ are written as F1.\"]\n}",
+  "tin": 679,
+  "tout": 126,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F4__2": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F4__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"However, the differences of model performances from the baseline were not statistically significant.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 589,
+  "tout": 67,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F4__3": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F4__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Title+abstract ACC 0.69 N_ACC 0.38 0.56/0.43 IRR 0.20\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"“þ” instead of “+” in “Title+abstract”\"]\n}",
+  "tin": 609,
+  "tout": 96,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F4__4": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F4__4",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Top 20 sentences ACC 0.69 N_ACC 0.43 0.59/0.52 IRR 0.42\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 611,
+  "tout": 82,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F5__1": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F5__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Top 5 sentences ACC 0.69\\nN_ACC 0.43 0.58/0.50\\nIRR 0.37\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 611,
+  "tout": 84,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F5__2": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F5__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Top 10 sentences ACC 0.67 N_ACC 0.41 0.56/0.48 IRR 0.36\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 611,
+  "tout": 82,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F5__3": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F5__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Top 20 sentences + annotated evidence ACC 0.69 N_ACC 0.43 0.58/0.50 IRR 0.38\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"þ instead of +\"]\n}",
+  "tin": 617,
+  "tout": 90,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F6__1": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F6__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"GPT-4 ACC 0.80 N_ACC 0.09 0.65/0.45 IRR 0.48\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 609,
+  "tout": 81,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F6__2": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F6__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"GPT-4 has a strong performance with 0.80 F₁ score and 0.90 recall.\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"Plain 1 instead of subscript ₁ in F₁\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"Plain 1 instead of subscript ₁ in F₁\"]\n}",
+  "tin": 606,
+  "tout": 105,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F6__3": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F6__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"The performance differences between GPT-4 and the baseline MultiVerS and the best MultiVers model (top-20) were statistically significant (McNemar’s test: P ≤ .001 and P ≤ .05, respectively).\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\n    \"Straight apostrophe instead of curly apostrophe in McNemar’s\",\n    \"Both ≤ symbols written as <=\"\n  ],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\n    \"Decimal points replaced by colons in .001 and .05\"\n  ]\n}",
+  "tin": 704,
+  "tout": 143,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F7__1": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F7__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"GPT-3.5-turbo ACC 0.73 N_ACC 0.05 0.57/0.38 IRR 0.34\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 617,
+  "tout": 85,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F7__2": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F7__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"The differences between GPT-3.5-turbo and the MultiverS models were not statistically significant.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 631,
+  "tout": 73,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F8__1": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F8__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Oracle (gold evidence) ACC 0.79 N_ACC 0.52 0.73/0.75 IRR 0.93\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 613,
+  "tout": 83,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F8__2": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F8__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Oracle (gold citation + gold evidence) ACC 0.80 N_ACC 0.57 0.75/0.78 IRR 0.96\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"þ instead of +\"]\n}",
+  "tin": 619,
+  "tout": 91,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F9__1": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F9__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Examining the model predictions, we find that in cases where some gold evidence sentences are retrieved by the sentence retriever, 63% of the predictions are correct.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 678,
+  "tout": 85,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F9__2": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F9__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"On the other hand, when\\nno gold evidence sentence is retrieved, 51% are correctly pre-\\ndicted, which suggests that a trained sentence retriever could\\nfurther improve the results.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 683,
+  "tout": 92,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F10__1": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F10__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"We calculated average pairwise inter-annotator agreement using Cohen’s κ for citation context, evidence sentence, and citation accuracy annotations over the first two phases of annotation (30 reference articles).\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"Straight apostrophe instead of curly apostrophe in Cohen’s\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 661,
+  "tout": 102,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F10__2": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F10__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"We obtained high agreement on citation context annotation (κ = 0.96), as expected, as the agreement was measured at the sentence level and in most cases, citation context sentences are simply the citances.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"¼ instead of =\"]\n}",
+  "tin": 670,
+  "tout": 99,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F10__3": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F10__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Agreement was lower on evidence sentence and accuracy la-\\nbel annotations, although the agreement improved in the sec-\\nond phase to fair agreement levels (evidence sentence: 0.20 in\\nthe first phase to 0.37 in the second; accuracy labels:\\n0.18–0.31).\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 730,
+  "tout": 118,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F11__1": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F11__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"ACCURATE 1863 60.82\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 554,
+  "tout": 63,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F11__2": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F11__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"MAJOR 552 18.02\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 550,
+  "tout": 61,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F11__3": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F11__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"MINOR 648 21.16\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 550,
+  "tout": 61,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F11__4": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F11__4",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Total errors 1200 39.18\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 552,
+  "tout": 62,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F11__5": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F11__5",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Total 3063 100\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 540,
+  "tout": 59,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F12__1": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F12__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"CONTRADICT 92 3.00\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 548,
+  "tout": 63,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F12__2": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F12__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"NOT_SUBSTANTIATE 243 7.93\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 548,
+  "tout": 63,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F12__3": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F12__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"IRRELEVANT 217 7.08\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 548,
+  "tout": 63,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F12__4": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F12__4",
+  "ok": true,
+  "text": "{\n  \"printed\": \"MISQUOTE 38 1.24\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 544,
+  "tout": 61,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F12__5": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F12__5",
+  "ok": true,
+  "text": "{\n  \"printed\": \"OVERSIMPLIFY 111 3.62\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 550,
+  "tout": 64,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F12__6": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F12__6",
+  "ok": true,
+  "text": "{\n  \"printed\": \"INDIRECT 82 2.68\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 544,
+  "tout": 61,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F12__7": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F12__7",
+  "ok": true,
+  "text": "{\n  \"printed\": \"ETIQUETTE 417 13.61\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 550,
+  "tout": 64,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F13__1": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F13__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"We collected 100 highly-cited research articles available in full text from the PubMed Central Open Access Subset (PMC-OA) to form our reference article set.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 653,
+  "tout": 86,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F13__2": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F13__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"A total of 3063 citation instances corresponding 3420 citation context sentences and 3791 evidence sentences were annotated (1.12 context and 1.24 evidence sentences per citation).\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 693,
+  "tout": 91,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F13__3": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F13__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"The median number of citations per reference arti-\\ncle was 27 (range: 11–74, IQR: 8.25).\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 615,
+  "tout": 83,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F13__4": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F13__4",
+  "ok": true,
+  "text": "{\n  \"printed\": \"The median number of citing articles per reference article was 22 (range: 5–29, IQR: 6).\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 637,
+  "tout": 79,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F14__1": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F14__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Per paper, there was a statistically significant difference between the occurrence of minor and errors (Student’s t-test, P = .0085).\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"Straight apostrophe instead of curly apostrophe in Student’s\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"¼ instead of =\"]\n}",
+  "tin": 645,
+  "tout": 98,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F15__1": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F15__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"On average, review articles had fewer citation errors than original articles (0.37 versus 0.4), although the difference was not statistically significant (Student’s t-test, P = .095).\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"Straight apostrophe instead of curly apostrophe in Student’s\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"¼ instead of =\"]\n}",
+  "tin": 2548,
+  "tout": 110,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__F15__2": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__F15__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"The average number of error\\ntypes per paper was 0.52 in review articles and 0.54 in origi-\\nnal papers (both ranging from 0 to 4).\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 656,
+  "tout": 93,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__questions__Q1": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__questions__Q1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"We construct a corpus and propose natural language processing (NLP) methods to identify such errors in biomedical publications.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 740,
+  "tout": 74,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__questions__Q2": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__questions__Q2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"In this article, we pose the question of whether natural language processing (NLP) techniques can help address the problem of inaccurate citations in a scalable manner.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 647,
+  "tout": 83,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__questions__Q3": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__questions__Q3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"In this study, we aim to address this gap by developing an\\nannotated corpus and NLP models toward automating cita-\\ntion integrity screening.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 637,
+  "tout": 82,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__claims__C1": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__claims__C1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"The best MultiVerS model (top-20) yielded the highest F₁ for the NOT_ACCURATE class (0.43) and the second highest F₁ for the IRRELEVANT class after GPT-4 (0.42 versus 0.48). Therefore, we consider this model our best model.\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"Both instances of F₁ are written as F1.\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"Both instances of F₁ are written as F1.\"]\n}",
+  "tin": 742,
+  "tout": 144,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__claims__C2": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__claims__C2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"On the other hand, its performance on NOT_ACCURATE class is quite poor, which makes it unsuitable for practical use as this is arguably the most im-\\nportant label.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 680,
+  "tout": 89,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__claims__C3": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__claims__C3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Using gold citation contexts in addition to gold evidence segments\\ndid improve citation accuracy classification (Table 4), sug-\\ngesting that span-level citation context classification could\\nbenefit the accuracy classification task.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 683,
+  "tout": 93,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__claims__C4": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__claims__C4",
+  "ok": true,
+  "text": "{\n  \"printed\": \"While the\\nperformance of the models are not yet high for practical use,\\nwith further improvements, such models could help authors\\nin improving their citation practices and journals in scrutiniz-\\ning submitted manuscripts more effectively for citation integ-\\nrity errors.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 728,
+  "tout": 103,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__caveats__V1": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__caveats__V1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Our annotation yielded fair inter-annotator agreement for ev-\\nidence sentence annotation and citation accuracy classifica-\\ntion. Hiring annotators with specific expertise in the topic\\nareas of the reference papers could have improved agreement,\\nbut was not feasible.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 702,
+  "tout": 103,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__caveats__V2": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__caveats__V2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"We did not consider whether or not a citation is significant for the citing article; it may be less important to assess the citation accuracy if a given citation is perfunctory.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 655,
+  "tout": 87,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__caveats__V3": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__caveats__V3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"We excluded cases in which the relevant evidence was in tables/figures or in Supplementary Material, which is fairly common.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 635,
+  "tout": 77,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__caveats__V4": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__caveats__V4",
+  "ok": true,
+  "text": "{\n  \"printed\": \"The performance of our models on citation errors was low,\\nalthough this is not entirely surprising given the challenging\\nnature of the task even for humans. We focused on a three-\\nway classification, whereas our annotation consists of\\nfine-grained labels.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 705,
+  "tout": 103,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__caveats__V5": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__caveats__V5",
+  "ok": true,
+  "text": "{\n  \"printed\": \"However, we only experimented with slight variations on a manual prompt and better prompting strategies, specifically focusing on NOT_ACCURATE, could yield better results.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 675,
+  "tout": 82,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__qc__caveats__V6": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__qc__caveats__V6",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Based on our preliminary experiments, we decided to use a pre-trained model for sentence retrieval, but further improvements might be possible by training a dense retriever using the annotated evidence sentences.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 3228,
+  "tout": 88,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F1__1": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F1__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"To evaluate the quality of the LLM-generated reviews, five expert evaluators were provided with 150 papers together with two anonymous reviews for each paper.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 645,
+  "tout": 82,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F1__2": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F1__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"1 GPT-4 Turbo (April 9, 2024) 0.558\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 558,
+  "tout": 71,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F1__3": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F1__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"2 Human 0.501\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 534,
+  "tout": 59,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F1__4": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F1__4",
+  "ok": true,
+  "text": "{\n  \"printed\": \"3 Command R+ 0.277\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 538,
+  "tout": 61,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F1__5": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F1__5",
+  "ok": true,
+  "text": "{\n  \"printed\": \"4 Claude 3 Opus 0.000\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 542,
+  "tout": 63,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F1__6": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F1__6",
+  "ok": true,
+  "text": "{\n  \"printed\": \"5 Gemini Pro (Bard) -0.522\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 544,
+  "tout": 64,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F2__1": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F2__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"The resultant win matrix for our experiment is show in Figure 4.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 587,
+  "tout": 66,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F2__2": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F2__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Figure 4: Win rates between five reviewers (three closed\\nLLMs, an open LLM, and a human reviewer) based on hu-\\nman preferences.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 649,
+  "tout": 85,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F3__1": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F3__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Inspired by autoevaluation we repeat our evaluation using GPT-4 for providing preferences. Figure 5 and in Table 2.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 635,
+  "tout": 77,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F3__2": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F3__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"1 GPT-4 Turbo (April 9, 2024) 0.179\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 558,
+  "tout": 71,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F3__3": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F3__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"2 Human 0.119\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 534,
+  "tout": 59,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F3__4": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F3__4",
+  "ok": true,
+  "text": "{\n  \"printed\": \"3 Claude 3 Opus 0.000\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 542,
+  "tout": 63,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F3__5": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F3__5",
+  "ok": true,
+  "text": "{\n  \"printed\": \"4 Gemini Pro (Bard) -0.819\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 544,
+  "tout": 64,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F3__6": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F3__6",
+  "ok": true,
+  "text": "{\n  \"printed\": \"5 Command R+ -1.267\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 538,
+  "tout": 61,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F4__1": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F4__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Figure 5: Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on GPT 4 Turbo preferences.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 653,
+  "tout": 86,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F5__1": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F5__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"The human reviewers have an average recommendation score of 5.88, with a standard deviation 1.61.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 651,
+  "tout": 75,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F5__2": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F5__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"With the context of the entire paper text and the conference review form (P1), the LLM has an average recommendation of 7.21, higher than the human reviewers. The standard deviation of 1.03 is less than that of the human reviewers.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 851,
+  "tout": 105,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F5__3": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F5__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Adding the reviewer guide to the context (P2) slightly increases the recommendation score to 7.58.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 740,
+  "tout": 74,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F5__4": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F5__4",
+  "ok": true,
+  "text": "{\n  \"printed\": \"With the addition of the code of ethics and code of conduct to the context (P3), the recommendation score slightly increases to 7.62, similar to P2, and the standard deviation remains the same.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 782,
+  "tout": 95,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F5__5": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F5__5",
+  "ok": true,
+  "text": "{\n  \"printed\": \"After adding guidelines for the area chair (P4), the recommendation score decreases to 4.61, indicating that this context makes the LLM more critical or stringent in its evaluations due to the knowledge of expected outcomes.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 833,
+  "tout": 96,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F6__1": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F6__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Figure 14 shows the average and standard deviation scores of the human reviewers and LLM review for paper correctness, technical novelty and significance, empirical novelty and significance, overall recommendation score, and confidence.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 774,
+  "tout": 91,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F7__1": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F7__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Figures 30 and 31 show that GPT-4 P5 score distributions are similar to human scores for correctness, technical and empirical novelty, and significance; however, they are skewed to higher values compared with the human distributions for confidence.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 792,
+  "tout": 100,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F7__2": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F7__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"The overall recommendations of P5 and human reviews have a similar mean and standard deviation.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 730,
+  "tout": 69,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F8__1": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F8__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Table 5 shows the average evaluation results on a randomized sample of 5% of the papers evaluated by human experts.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 744,
+  "tout": 76,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F8__2": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F8__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"How well does the review explain the score? 4.80±0.39 4.76±0.51 4.27±0.65 4.65±0.52\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 724,
+  "tout": 94,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F9__1": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F9__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"How well does the review guide the authors to improve the paper? 4.66±0.51 4.79±0.71 4.14±0.50 4.27±0.45\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 732,
+  "tout": 98,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F10__1": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F10__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Does the review contain content specific to the paper? 4.53±0.79 4.68±0.82 4.97±0.16 4.95±0.22\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 726,
+  "tout": 95,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F11__1": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F11__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"One paper that the LLM accepted with a score of at least 7 was rejected by the average of the human reviewers with a score of at most 3.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 762,
+  "tout": 85,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F11__2": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F11__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Four papers that the LLM rejected with a score of at most 3 were accepted by the human reviewers with a score of at least 7.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 756,
+  "tout": 82,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F11__3": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F11__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Eight papers that the LLM accepted with a score of at least 6 were rejected by the average of the human reviewers with a score of at most 4.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 762,
+  "tout": 85,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F11__4": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F11__4",
+  "ok": true,
+  "text": "{\n  \"printed\": \"22 papers that the LLM rejected with a score of at most 4 were accepted by the human reviewers with a score of at least 6.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 756,
+  "tout": 82,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F12__1": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F12__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Most of the data points are positive, indicating correct error detection. The categories with the highest detection are overclaiming across most of the papers.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 754,
+  "tout": 81,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F12__2": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F12__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Figure 16: Heatmap of difference between LLM review scores with and without errors, by magnitude over errors categories and papers (green is better).\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 756,
+  "tout": 83,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F12__3": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F12__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Figure 17: Average LLM review score penalty for different types of errors or shortcomings. The LLM review detects the different types of errors and markedly penalizes overclaiming.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 768,
+  "tout": 88,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F13__1": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F13__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Figures 18, 19, 20, 21, 22, 23, 24, 25, 26 show side-by-side examples of an original paper (which received a review score of 7) and edits deleting related work (reducing the score to 5), removing baseline comparisons (reducing the score to 4), removing citations (reducing the score to 5), modifying equations (reducing the score to 5), and over-claiming (reducing the score to 3).\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 961,
+  "tout": 161,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F13__2": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F13__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"In the example shown in Figures 21 and 22, the LLM detects that the inequality in the proof of Theorem 3 is flipped:\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 689,
+  "tout": 82,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F14__1": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F14__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"The average overlap between human reviewers is 3.05, with a standard deviation of 1.56, which indicates a slight consensus among human reviewers about specific aspects of the papers they reviewed.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 774,
+  "tout": 91,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F14__2": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F14__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"The average overlap between human reviewers and the LLM is 3.67, with a standard deviation of 1.58, which is higher than the human-human average, suggesting that the LLM often aligns better with multiple points raised by human reviewers.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 798,
+  "tout": 103,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F14__3": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F14__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"The overlaps between human reviewers and LLM are diverse, with some papers having up to 6 points of overlap with the LLM.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 750,
+  "tout": 79,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F15__1": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F15__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"The average weighted Jaccard similarity across all pairs is 0.214. Overall, the Human-LLM Jaccard similarities are higher than the Human-Human values.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 768,
+  "tout": 88,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F15__2": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F15__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Figure 27: Weighted Jaccard similarity heatmap between human and LLM reviews summary points.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 639,
+  "tout": 72,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F16__1": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F16__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"The histogram shows the distribution of human feedback scores collected from the site Papers with Reviews. The scores range from 5 to 7, indicating that most reviews are rated very good to exceptional.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 821,
+  "tout": 90,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F16__2": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F16__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Figure 10: User feedback: Histogram of the scores for the overall quality of the reviews.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 619,
+  "tout": 71,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F17__1": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F17__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"ICLR 2024 7404\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 538,
+  "tout": 61,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F17__2": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F17__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"ICLR 2023 4955\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 538,
+  "tout": 61,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F17__3": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F17__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"NeurIPS 2023 12345\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 540,
+  "tout": 62,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F17__4": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F17__4",
+  "ok": true,
+  "text": "{\n  \"printed\": \"NeurIPS 2022 10411\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 540,
+  "tout": 62,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F17__5": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__F17__5",
+  "ok": true,
+  "text": "{\n  \"printed\": \"We deploy a system called Papers with Reviews illustrated\\nin Figure 2 that collects around five hundred academic pa-\\npers daily from arXiv and around a thousand open-access\\nNature journal papers monthly.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 686,
+  "tout": 93,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__questions__Q1": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__questions__Q1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"We evaluate the alignment of automatic paper reviews with human reviews using an arena of human preferences by pairwise comparisons.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 590,
+  "tout": 74,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__questions__Q2": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__questions__Q2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Gathering human preference may be time-\\nconsuming; therefore, we also use an LLM to automatically\\nevaluate reviews to increase sample efficiency while reducing\\nbias.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 628,
+  "tout": 87,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__questions__Q3": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__questions__Q3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"In addition to evaluating human and LLM preferences among LLM reviews, we fine-tune an LLM to predict human preferences, predicting which reviews humans will prefer in a head-to-head battle between LLMs.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 655,
+  "tout": 95,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__questions__Q4": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__questions__Q4",
+  "ok": true,
+  "text": "{\n  \"printed\": \"We artificially introduce errors into papers and analyze the LLM’s responses to iden-\\ntify limitations, use adaptive review questions, meta prompt-\\ning, role-playing, integrate visual and textual analysis, use\\nvenue-specific reviewing materials, and predict human pref-\\nerences, improving upon the limitations of the traditional re-\\nview processes.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 738,
+  "tout": 120,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__questions__Q5": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__questions__Q5",
+  "ok": true,
+  "text": "{\n  \"printed\": \"We mitigate the risks of misuse, inflated review scores, overconfident ratings, and skewed score distributions by augmenting the LLM with multiple documents, including the review form, reviewer guide, code of ethics and conduct, area chair guidelines, and previous year statistics, by finding which errors and shortcomings of the paper may be detected by automated reviews, and evaluating pairwise reviewer preferences.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 798,
+  "tout": 129,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__questions__Q6": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__questions__Q6",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Four evaluation methods: (i) Human evaluation; (ii) Au-\\ntomatic LLM evaluation; (iii) Automatic LLM prediction\\nof human preferences; and (iv) Automatic discovery of\\nLLM review limitations, using synthesis and analysis to\\nmap errors and shortcomings in LLM based reviewing.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 717,
+  "tout": 114,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__questions__Q7": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__questions__Q7",
+  "ok": true,
+  "text": "{\n  \"printed\": \"User feedback: Evaluating quality and trustworthiness.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 541,
+  "tout": 62,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__claims__C1": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__claims__C1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"LLM-generated reviews align well with human reviewers when evaluated by blind human evaluation and an automatic GPT-4 comparison.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 660,
+  "tout": 75,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__claims__C2": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__claims__C2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"When supplied with information about previous\\neditorial decisions, the LLM aligns well with human review-\\ners.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 623,
+  "tout": 74,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__claims__C3": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__claims__C3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Furthermore, the LLM performs well in detecting spe-\\ncific errors and shortcomings, such as overclaiming, but not\\nothers, such as detecting cases in which the authors needed\\nto follow expected norms.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 691,
+  "tout": 96,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__claims__C4": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__claims__C4",
+  "ok": true,
+  "text": "{\n  \"printed\": \"We find that iterative design and large-scale empirical evaluation are essential to calibrate the application of LLMs.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 629,
+  "tout": 74,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__claims__C5": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__claims__C5",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Finally, fully automated reviewing may be beneficial in automating the entire scientific process, but it is unsuitable for the current academic review process.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 799,
+  "tout": 79,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__caveats__V1": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__caveats__V1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"These venue-dependent documents\\nresult in our review score distributions being similar to hu-\\nman distributions and yielding quality reviews using the full\\nrange of scores; however, they require yearly updates.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 680,
+  "tout": 89,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__caveats__V2": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__caveats__V2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"A\\nproblem with applying the prediction of human preferences\\nto reviews is that different people may prefer different re-\\nviews.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 654,
+  "tout": 78,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__caveats__V3": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__caveats__V3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"LLMs exhibit various biases that can affect their judgment. For instance, models may exhibit position bias, favoring the first option presented, or verbosity bias, where longer, more detailed responses are preferred irrespective of quality (Liu et al. 2024); (Saito et al. 2023).\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 736,
+  "tout": 115,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__caveats__V4": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__caveats__V4",
+  "ok": true,
+  "text": "{\n  \"printed\": \"The LLM usually give itself a high confidence score in its rating, therefore knowing these difference values for each paper is essential for understanding which parts of the review can be trusted.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 815,
+  "tout": 87,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__caveats__V5": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__caveats__V5",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Technical has mostly low values across papers, suggesting that the technical errors in many paper reviews are not detected.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 738,
+  "tout": 73,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__caveats__V6": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__caveats__V6",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Problems with solely using LLMs include\\nevaluation bias, the risk of LLMs favoring results from similar LLMs, potential bias against specific user groups, misinfor-\\nmation, and hallucinations.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 828,
+  "tout": 98,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__caveats__V7": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__qc__caveats__V7",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Overall, the feedback reflects an appreciation for the depth and constructiveness of the reviews while also suggesting areas for improvement, such as providing more detailed critiques in certain sections and balancing suggestions for additions with the need for focus and conciseness in the papers.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 845,
+  "tout": 102,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F1__1": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F1__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"In order to assess the quality of reviews generated by large language models, five expert evaluators were given 200 papers, each with two anonymous reviews.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 698,
+  "tout": 82,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F1__2": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F1__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"GAR leads with a score of 0.684, outperforming the human reviewer at 0.523.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 613,
+  "tout": 74,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F1__3": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F1__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"AI-Scientist and ReviewerGPT achieve scores of 0.242 and 0.000, respectively, while OpenReviewer records the lowest score of -0.632.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 748,
+  "tout": 87,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F1__4": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F1__4",
+  "ok": true,
+  "text": "{\n  \"printed\": \"5 AI-Review -0.365\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 538,
+  "tout": 61,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F2__1": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F2__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Figure 2: Win rates between six types of reviews (five LLM-generated and a human reviewer) based on GPT-4 preferences.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 694,
+  "tout": 80,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F2__2": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F2__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"The win matrix generated in our experiment is displayed in Figure 2.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 666,
+  "tout": 66,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F3__1": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F3__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Similarly with LLM preferences, GAR achieves a top score of 0.143, higher than the human re-\\nviewers.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 686,
+  "tout": 79,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F3__2": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F3__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"On the other hand, baseline methods underperformed (≤ 0) compared to human reviewers (0.112).\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 683,
+  "tout": 76,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F3__3": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F3__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"3 AI-Scientist 0.000\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 540,
+  "tout": 62,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F3__4": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F3__4",
+  "ok": true,
+  "text": "{\n  \"printed\": \"4 AI-Review -0.245\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 538,
+  "tout": 61,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F3__5": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F3__5",
+  "ok": true,
+  "text": "{\n  \"printed\": \"5 ReviewerGPT -0.764\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 536,
+  "tout": 60,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F3__6": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F3__6",
+  "ok": true,
+  "text": "{\n  \"printed\": \"6 OpenReviewer -1.461\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 536,
+  "tout": 60,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F4__1": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F4__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Our method outperforms previ-\\nous state-of-the-art methods, including AI-Scientist (0.54) with an average f1 score of 0.66.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 709,
+  "tout": 89,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F4__2": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F4__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"This f1\\nscore is significantly higher than the 0.49 achieved by human reviewers in the NeurIPS 2023 con-\\nsistency study Beygelzimer et al. (2021), as indicated by paired t-tests at 95% confidence level (p\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 786,
+  "tout": 109,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F4__3": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F4__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"0.002). In GAR⁾, we set the decision threshold at a score of 6, aligned with the ”Weak Accept” category from ICLR’s review standards, and compare this threshold-based reviewers with vanilla GAR.\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"Adds the unhighlighted leading less-than sign\", \"Flattens the superscript > after GAR\", \"Uses straight quotation marks around Weak Accept\", \"Uses a straight apostrophe in ICLR’s\"],\n  \"a_changes_meaning\": true,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"Omits the superscript > after GAR\"]\n}",
+  "tin": 768,
+  "tout": 148,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F4__4": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F4__4",
+  "ok": true,
+  "text": "{\n  \"printed\": \"The improvement of GAR over baselines is statistically significant (measured by student’s t-test at p < 0.05).\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"Straight apostrophe instead of curly apostrophe in student’s\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 689,
+  "tout": 91,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F5__1": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F5__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Human* 0.66 0.49 0.66 0.49 0.66 0.49\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 640,
+  "tout": 79,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F5__2": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F5__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"AI-Scientist 0.58± 0.04 0.51± 0.06 0.65± 0.04 0.57± 0.05 0.63± 0.05 0.55± 0.06\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 710,
+  "tout": 111,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F5__3": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F5__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"GAR 0.64±0.05 0.61±0.04 0.68±0.03 0.66±0.05 0.66±0.04 0.60±0.04\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 692,
+  "tout": 102,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F5__4": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F5__4",
+  "ok": true,
+  "text": "{\n  \"printed\": \"GAR^{>} 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"The > after GAR is on the baseline instead of in superscript.\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"The superscript > after GAR is missing.\"]\n}",
+  "tin": 693,
+  "tout": 128,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F6__1": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F6__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Table 3: Performance comparison of GAR and baselines on three datasets, each consisting of 1,000 papers.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 686,
+  "tout": 76,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F6__2": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F6__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"GAR 0.64±0.05 0.61±0.04 0.68±0.03 0.66±0.05 0.66±0.04 0.60±0.04\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 692,
+  "tout": 102,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F6__3": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F6__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"GAR⁾ 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"The greater-than sign is on the baseline rather than superscripted.\"],\n  \"a_changes_meaning\": true,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"The superscript greater-than sign after GAR is missing.\"]\n}",
+  "tin": 693,
+  "tout": 130,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F7__1": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F7__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"OpenReviewer 0.39± 0.05 0.39± 0.04 0.49± 0.05 0.47± 0.05 0.50± 0.06 0.45 ± 0.05\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 706,
+  "tout": 109,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F7__2": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F7__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"ReviewerGPT 0.41±0.06 0.40±0.05 0.54±0.04 0.52±0.06 0.55±0.07 0.51±0.05\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 694,
+  "tout": 103,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F7__3": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F7__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"AI-Review 0.59±0.04 0.49±0.05 0.64±0.06 0.55±0.04 0.61±0.06 0.53±0.07\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 696,
+  "tout": 104,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F7__4": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F7__4",
+  "ok": true,
+  "text": "{\n  \"printed\": \"GAR⁾ 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"Greater-than sign is on the baseline instead of superscript.\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"Missing superscript greater-than sign after GAR.\"]\n}",
+  "tin": 693,
+  "tout": 126,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F8__1": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F8__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"GARᐳ (random persona) 0.62±0.05 0.59±0.04 0.63±0.04 0.69±0.05 0.64±0.06 0.65±0.06\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"The variant marker > is on the baseline instead of superscript.\"],\n  \"a_changes_meaning\": true,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"The superscript > variant marker is missing.\"]\n}",
+  "tin": 700,
+  "tout": 132,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F8__2": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F8__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"GAR⁾ (historical persona) 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"Uses a baseline > instead of the printed superscript closing parenthesis.\"],\n  \"a_changes_meaning\": true,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"Omits the superscript closing parenthesis after GAR.\"]\n}",
+  "tin": 702,
+  "tout": 135,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F8__3": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F8__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"GAR⁾ (NN selected) 0.70±0.06 0.63±0.05 0.74±0.05 0.69±0.04 0.74±0.05 0.70±0.06\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"Baseline > replaces the superscript variant marker ⁾.\"],\n  \"a_changes_meaning\": true,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"Superscript variant marker ⁾ is missing.\"]\n}",
+  "tin": 701,
+  "tout": 130,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F8__4": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F8__4",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Results (Table 4) depict that Neural Network-Optimized Persona and historical data initialization produce the most consistent results, achieving a 0.74 and 0.70 on ICLR 23, respectively.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 724,
+  "tout": 95,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F9__1": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F9__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"GAR (w/o memory) 0.54±0.04 0.54±0.06 0.61±0.05 0.53±0.04 0.61±0.05 0.52±0.06\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 702,
+  "tout": 107,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F9__2": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F9__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"GAR﹥ (w/o memory) 0.59±0.04 0.54±0.05 0.65±0.04 0.58±0.06 0.64±0.05 0.54±0.05\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"Greater-than sign is on the baseline rather than superscripted.\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"Superscript greater-than sign is missing.\"]\n}",
+  "tin": 702,
+  "tout": 132,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F9__3": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F9__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"GAR⁾ 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"The greater-than sign after GAR is superscript in print but baseline in TEXT A.\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"The superscript greater-than sign after GAR is missing.\"]\n}",
+  "tin": 693,
+  "tout": 133,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F10__1": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F10__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"GAR⁾ 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"The printed superscript > is written inline\", \"Extra (♦) marker\"],\n  \"a_changes_meaning\": true,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"Missing superscript > after GAR\"]\n}",
+  "tin": 696,
+  "tout": 127,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F10__2": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F10__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"GAR⁾ (♠) 0.63±0.05 0.60±0.06 0.67±0.04 0.63±0.05 0.63±0.05 0.57±0.05\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"Superscript > is written at baseline.\"],\n  \"a_changes_meaning\": true,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"Superscript > is missing.\"]\n}",
+  "tin": 701,
+  "tout": 125,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F10__3": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F10__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"GAR⁾ (♥) 0.58±0.05 0.53±0.04 0.65±0.06 0.59±0.04 0.61±0.06 0.64±0.06\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"The superscript > is written at baseline\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"Missing superscript > after GAR\"]\n}",
+  "tin": 699,
+  "tout": 123,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F11__1": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F11__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"AI-Scientist exhibits a concentrated distribution around 4, indicating moderate alignment, while GAR showed greater variability.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 682,
+  "tout": 74,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F11__2": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F11__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"ReviewerGPT and Open-\\nReviewer skewed higher, suggesting a higher inclination to accept manuscripts.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 673,
+  "tout": 71,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F11__3": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F11__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"GAR demonstrates consistent scores between 1 and 10, with the ability to accept high-quality papers (score >7) while strongly rejecting papers (≤3) that do not meet the quality standards for publication.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 722,
+  "tout": 94,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F12__1": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F12__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Novice Reviewersᐳ 0.59±0.05 0.56±0.05 0.63±0.04 0.60±0.05 0.61±0.04 0.58±0.05\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"The > is on the baseline instead of superscript.\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"The superscript > after Reviewers is missing.\"]\n}",
+  "tin": 699,
+  "tout": 130,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F12__2": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F12__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Intermediate Reviewers<sup>></sup> 0.62±0.05 0.59±0.05 0.66±0.04 0.64±0.05 0.64±0.04 0.62±0.05\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"The > marker is on the baseline instead of superscript.\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"The superscript > marker is missing.\"]\n}",
+  "tin": 697,
+  "tout": 131,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F12__3": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F12__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Expert Reviewersᐳ 0.66±0.05 0.61±0.03 0.68±0.05 0.63±0.05 0.67±0.05 0.62±0.04\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"Variant marker > is on the baseline instead of superscript.\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"Superscript variant marker > is missing.\"]\n}",
+  "tin": 697,
+  "tout": 129,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F12__4": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F12__4",
+  "ok": true,
+  "text": "{\n  \"printed\": \"GAR⁾ 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"The > after GAR is superscript in print, not baseline.\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"Missing superscript > after GAR.\"]\n}",
+  "tin": 693,
+  "tout": 125,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F13__1": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F13__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"A subset of 1,000 papers from ICLR 2023 was selected, with both human and LLM-based reviewers providing scores for each criterion on a scale from 1 (Poor) to 4 (Excellent).\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 768,
+  "tout": 98,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F13__2": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F13__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"As illustrated in Figure 4, GAR demonstrates high correlation coefficients across all criteria, sug-\\ngesting that the LLM-based reviewer aligns closely with human reviewers.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 699,
+  "tout": 84,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F13__3": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F13__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Figure 4: Alignment Between Human and LLM Reviewer Scores.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 565,
+  "tout": 65,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F14__1": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F14__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"A 5-point Likert scale was used, where higher scores indicate a stronger resemblance to human reviewers’ style and consistency.\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"Straight apostrophe instead of curly apostrophe in “reviewers’”\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 688,
+  "tout": 92,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F14__2": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F14__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"GAR 3.89 ± 0.11* 4.02 ± 0.10* 3.99 ± 0.09*\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 601,
+  "tout": 84,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F14__3": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F14__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"AI-Scientist 3.34 ± 0.09 3.39 ± 0.11 3.38 ± 0.08\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 596,
+  "tout": 84,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F14__4": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F14__4",
+  "ok": true,
+  "text": "{\n  \"printed\": \"AI-Review 3.30 ± 0.09 3.42 ± 0.11 3.38 ± 0.08\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 594,
+  "tout": 83,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F14__5": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F14__5",
+  "ok": true,
+  "text": "{\n  \"printed\": \"OpenReviewer 2.45 ± 0.10 2.43 ± 0.09 2.43 ± 0.09\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 592,
+  "tout": 82,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F15__1": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F15__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"To understand whether some aspects of reviews are more/less likely to be discussed by agent and human reviewers, we analyze 11 aspects of comments.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 696,
+  "tout": 81,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F15__2": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F15__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Notably, GAR emphasizes Implications of the Research with a log frequency ratio of 0.3, indicating a slightly higher likelihood compared to human reviewers, and maintains moderate alignment for Add experiments on more datasets (0.13).\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 770,
+  "tout": 99,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F15__3": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F15__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"However, GAR underrepresents aspects such as Missing Citations (-0.11) and Novelty (-0.33), sug-\\ngesting a more cautious focus on experimental and technical aspects over broad or less measurable\\ncategories.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 765,
+  "tout": 98,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F16__1": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F16__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"AI-Scientist demonstrates a strong focus on Implications of the Research (0.51) but shows limited attention to Clarity and Presentation (-0.22) and Theoretical Soundness (-0.39).\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 724,
+  "tout": 96,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F16__2": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F16__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"OpenReviewer, in contrast, highlights Add experiments on more datasets (0.61) and Implications of the Research (0.60), while underemphasizing Add ablations experiments (-0.54) and Novelty (-0.63).\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 778,
+  "tout": 103,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F16__3": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F16__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Review-\\nerGPT prioritizes Add experiments on more datasets with the highest log frequency ratio (0.91) and\\nprovides moderate emphasis on Clarity and Presentation (0.30), but significantly underrepresents\\nNovelty (-0.85).\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 772,
+  "tout": 104,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F16__4": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F16__4",
+  "ok": true,
+  "text": "{\n  \"printed\": \"AI-Review shares similarities with OpenReviewer, placing strong emphasis on Im-\\nplications of the Research (0.82) and moderate focus on Add ablations experiments (0.26), while\\nunderrepresenting Theoretical Soundness (-0.38) and Novelty (-0.79).\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 794,
+  "tout": 113,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F17__1": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F17__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"GPT-4o 3.91 ± 0.10 4.08 ± 0.10 4.11 ± 0.10\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 602,
+  "tout": 84,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F17__2": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F17__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Mistral-7b Instruct 3.59 ± 0.08 3.67 ± 0.10 3.68 ± 0.11\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 610,
+  "tout": 88,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F17__3": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F17__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Llama-3.1 (8b) 3.33 ± 0.08 3.64 ± 0.11 3.64 ± 0.12\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 614,
+  "tout": 90,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F17__4": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F17__4",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Llama-3.1 (70b) 3.66 ± 0.09 3.63 ± 0.10 3.73 ± 0.07\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 614,
+  "tout": 90,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F17__5": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F17__5",
+  "ok": true,
+  "text": "{\n  \"printed\": \"GPT-4o-mini 3.89 ± 0.11 4.02 ± 0.10 3.99 ± 0.09\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 604,
+  "tout": 85,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F18__1": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F18__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"GPT-4o 0.73 ± 0.03 0.71 ± 0.03 0.75 ± 0.03 0.72 ± 0.03 0.74 ± 0.03 0.73 ± 0.03\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 710,
+  "tout": 111,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F18__2": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F18__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"GPT-4o⁾ 0.70 ± 0.03 0.68 ± 0.03 0.73 ± 0.03 0.70 ± 0.03 0.72 ± 0.03 0.71 ± 0.03\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"The greater-than sign is on the baseline instead of superscript.\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"The superscript greater-than sign is missing.\"]\n}",
+  "tin": 711,
+  "tout": 136,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F18__3": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F18__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Llama-3.1 (70b)ᐳ 0.67 ± 0.04 0.65 ± 0.04 0.69 ± 0.04 0.67 ± 0.03 0.70 ± 0.05 0.68 ± 0.06\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"The > variant marker is on the baseline rather than superscripted.\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": false,\n  \"b_differences\": [\"The superscript > variant marker is missing.\"]\n}",
+  "tin": 722,
+  "tout": 144,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F18__4": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F18__4",
+  "ok": true,
+  "text": "{\n  \"printed\": \"While GPT-4o exhibits significantly higher F1-score scores (t-test p < 0.05), GPT-4o-mini achieves similar performance but with a lower inference time.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 712,
+  "tout": 89,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F19__1": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F19__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"For each experimental run with Llama-3.1 (8b), we utilize a single NVIDIA A100 40G GPU.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 692,
+  "tout": 79,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F19__2": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F19__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Each run on Llama-3.1 (8b) takes approximately 20 minutes, and all results reported are averaged over 20 independent runs to ensure reliability and robustness of the findings.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 756,
+  "tout": 91,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F20__1": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F20__1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"We primary conduct the experiments on the ICLR 2023 dataset, which consists of 3,797 papers obtained from Openreview.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 692,
+  "tout": 79,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F20__2": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F20__2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Each paper was retrieved by at least three reviewers.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 541,
+  "tout": 62,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F20__3": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__F20__3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"The remaining reviews (e.g., 2,797 for ICLR 23) in each dataset were utilized to initialize the memory module.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 694,
+  "tout": 80,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__questions__Q1": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__questions__Q1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"In light of this, we introduce Generative Agent Reviewers (GAR), leveraging LLM-empowered agents to simulate faithful peer reviewers.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 692,
+  "tout": 80,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__questions__Q2": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__questions__Q2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Beyond mere performance comparison, we conduct insightful experiments, such as evaluating the impact of reviewer expertise and examining fairness in reviews.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 684,
+  "tout": 76,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__questions__Q3": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__questions__Q3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"GAR is designed to address two key challenges in the peer review pro-\\ncess: (1) providing researchers with early-stage, high-quality feedback across several aspects, such\\nas novelty, significance, technical soundness, and clarity, and (2) predicting acceptance likelihood\\nat major conferences.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 827,
+  "tout": 111,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__questions__Q4": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__questions__Q4",
+  "ok": true,
+  "text": "{\n  \"printed\": \"GAR is designed to address two key challenges in the peer review pro-\\ncess: (1) providing researchers with early-stage, high-quality feedback across several aspects, such\\nas novelty, significance, technical soundness, and clarity, and (2) predicting acceptance likelihood\\nat major conferences.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 827,
+  "tout": 111,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__questions__Q5": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__questions__Q5",
+  "ok": true,
+  "text": "{\n  \"printed\": \"We validate the framework through experiments comparing its performance to human re-\\nviewers, highlighting its potential to improve both feedback quality and consistency.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 674,
+  "tout": 80,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__questions__Q6": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__questions__Q6",
+  "ok": true,
+  "text": "{\n  \"printed\": \"We further explore insightful experiments, such as evaluating the impact of reviewer expertise levels and examining fairness in human reviews.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 705,
+  "tout": 74,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__claims__C1": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__claims__C1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"As a demonstration, the proposed method has been applied to major machine learning conferences, showcasing its potential to provide human-like feedback and determine which papers meet the quality standards for publication.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 748,
+  "tout": 87,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__claims__C2": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__claims__C2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"We developed an automated paper review framework, which demonstrates that LLMs, while still evolving, can provide review quality close to human standards. GPT-4o consistently produced the best results, occasionally reaching scores above human experts.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 768,
+  "tout": 97,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__claims__C3": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__claims__C3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Our approach, therefore, remains model-agnostic, balancing the high performance of closed models like GPT-4o with the flexibility, lower cost, and transparency of open models such as Llama-3.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 762,
+  "tout": 94,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__claims__C4": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__claims__C4",
+  "ok": true,
+  "text": "{\n  \"printed\": \"We then demonstrate the potential of generative reviewers to achieve human-level feedback and accurately predict acceptance outcomes.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 718,
+  "tout": 72,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__caveats__V1": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__caveats__V1",
+  "ok": true,
+  "text": "{\n  \"printed\": \"One remaining challenge is identi-\\nfying genuinely groundbreaking or paradigm-shifting ideas.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 668,
+  "tout": 69,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__caveats__V2": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__caveats__V2",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Despite efforts to reduce bias, AI models like GAR are not immune to inherent biases present in training data, which can impact the evaluation process and potentially disadvantage certain research fields or authors Gallegos et al. (2024).\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 768,
+  "tout": 98,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__caveats__V3": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__caveats__V3",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Furthermore, we must question: Are we certain that these papers are not already part of the LLMs’ training corpus?\",\n  \"a_equals_print\": false,\n  \"a_differences\": [\"Straight apostrophe instead of curly apostrophe in LLMs’\"],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 688,
+  "tout": 91,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__caveats__V4": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__caveats__V4",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Currently, it is initialized with a limited set of papers, which may restrict the diversity and depth of contextual references available to reviewer agents.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 732,
+  "tout": 79,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__caveats__V5": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__caveats__V5",
+  "ok": true,
+  "text": "{\n  \"printed\": \"However, given that peer reviewing is typically unpaid and time-intensive, this demanding role can sometimes lead to superficial assessments, potentially impacting the consistency and depth of reviews.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 742,
+  "tout": 84,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__caveats__V6": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__caveats__V6",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Although LLM-generated reviews can offer supplementary feedback, we advise against their use as replacements for human reviewers.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 680,
+  "tout": 73,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__caveats__V7": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__qc__caveats__V7",
+  "ok": true,
+  "text": "{\n  \"printed\": \"Although open models currently show slightly lower quality, they hold the potential for cost-effective and adaptable AI systems.\",\n  \"a_equals_print\": true,\n  \"a_differences\": [],\n  \"a_changes_meaning\": false,\n  \"b_equals_print\": true,\n  \"b_differences\": []\n}",
+  "tin": 720,
+  "tout": 73,
+  "finish": "completed",
+  "err": ""
+ }
+}

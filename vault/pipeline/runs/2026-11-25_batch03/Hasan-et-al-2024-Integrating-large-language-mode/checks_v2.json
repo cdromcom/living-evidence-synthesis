@@ -1,0 +1,704 @@
+[
+ {
+  "ck": "Hasan-et-al-2024-Integrating-large-language-mode",
+  "id": "F1",
+  "tier": "primary",
+  "statement": "Across 307 non-randomised studies, agreement between GPT-4 and Cochrane reviewers on overall ROBINS-I risk of bias was 61% raw per cent agreement, 0.13 weighted Cohen's kappa, and 0.35 Kendall's τ coefficient, indicating fair overall agreement by Kendall's τ and slight agreement by kappa.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9872440373320485,
+    "fidelity": 0.8727003865556635,
+    "quote_grounding": 0.8656170563322243,
+    "table_figure_grounding": 0.9533671752878236,
+    "_tokens": 756
+   },
+   "liquid": {
+    "relevancy": 0.9379093632007285,
+    "fidelity": 0.8553419807322797,
+    "quote_grounding": 0.8553419938386166,
+    "table_figure_grounding": 0.9459945668020245,
+    "_tokens": 667
+   },
+   "jev": {
+    "relevancy": 0.97,
+    "fidelity": 0.59,
+    "quote_grounding": 0.67,
+    "table_figure_grounding": 0.78,
+    "_tokens": 931
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.965,
+    "fidelity": 0.773,
+    "quote_grounding": 0.797,
+    "table_figure_grounding": 0.893
+   },
+   "score": 0.773,
+   "spread": 0.283
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Hasan-et-al-2024-Integrating-large-language-mode/crops/F1.png",
+  "sol": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": false,
+   "table_or_figure_supports": true,
+   "supports_statement": false,
+   "overall": "cannot_verify",
+   "reason": "The highlighted sentence matches the prose quote, and the three quoted but unhighlighted table rows confirm the overall values of 61%, 0.13, and 0.35, but the crop does not establish the 307-study sample, the Cochrane reviewer comparator, the exact coefficient variants, or the interpretation of kappa as slight."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Hasan-et-al-2024-Integrating-large-language-mode",
+  "id": "F2",
+  "tier": "primary",
+  "statement": "For ROBINS-I Domain 1 (confounding), GPT-4 and Cochrane reviewers achieved 47% raw per cent agreement, 0.07 weighted Cohen's kappa (slight), and 0.38 Kendall's τ coefficient (fair).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9886256223699526,
+    "fidelity": 0.930178506869126,
+    "quote_grounding": 0.9454287759285042,
+    "table_figure_grounding": 0.970067262424322,
+    "_tokens": 729
+   },
+   "liquid": {
+    "relevancy": 0.9349716816032462,
+    "fidelity": 0.8977110475269453,
+    "quote_grounding": 0.9218847361366029,
+    "table_figure_grounding": 0.9319050992759406,
+    "_tokens": 640
+   },
+   "jev": {
+    "relevancy": 0.97,
+    "fidelity": 0.73,
+    "quote_grounding": 0.47,
+    "table_figure_grounding": 0.73,
+    "_tokens": 907
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.965,
+    "fidelity": 0.853,
+    "quote_grounding": 0.779,
+    "table_figure_grounding": 0.877
+   },
+   "score": 0.779,
+   "spread": 0.475
+  },
+  "why_vision": [
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Hasan-et-al-2024-Integrating-large-language-mode/crops/F2.png",
+  "sol": {
+   "id": "F2",
+   "whole_quote": true,
+   "quote_matches": true,
+   "table_or_figure_supports": null,
+   "supports_statement": null,
+   "overall": "cannot_verify",
+   "reason": "The three quoted rows match and show 47%, 0.07, and 0.38 in the first numeric column, but the crop omits the column header and caption needed to verify that these values refer to Domain 1 (confounding) for GPT-4 versus Cochrane reviewers, and does not show the coefficient definitions or labels."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Hasan-et-al-2024-Integrating-large-language-mode",
+  "id": "F3",
+  "tier": "primary",
+  "statement": "For ROBINS-I Domain 2 (participant selection), GPT-4 and Cochrane reviewers achieved 46% raw per cent agreement, 0.28 weighted Cohen's kappa (fair, highest kappa across all domains), and 0.54 Kendall's τ coefficient (moderate, highest Kendall's τ across all domains).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9790778017975711,
+    "fidelity": 0.37061437966210053,
+    "quote_grounding": 0.8416335486793701,
+    "table_figure_grounding": 0.9462311270493052,
+    "_tokens": 775
+   },
+   "liquid": {
+    "relevancy": 0.8930882547306663,
+    "fidelity": 0.6770987087182544,
+    "quote_grounding": 0.8553419865573185,
+    "table_figure_grounding": 0.9021558247666503,
+    "_tokens": 693
+   },
+   "jev": {
+    "relevancy": 0.96,
+    "fidelity": 0.45,
+    "quote_grounding": 0.42,
+    "table_figure_grounding": 0.76,
+    "_tokens": 949
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.944,
+    "fidelity": 0.499,
+    "quote_grounding": 0.706,
+    "table_figure_grounding": 0.869
+   },
+   "score": 0.499,
+   "spread": 0.435
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Hasan-et-al-2024-Integrating-large-language-mode/crops/F3.png",
+  "sol": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "table_or_figure_supports": false,
+   "supports_statement": false,
+   "overall": "cannot_verify",
+   "reason": "The quoted prose and table rows are visible, but the column headers and methodological context are missing, so the crop cannot confirm that the values belong to Domain 2 or that they describe the stated GPT-4–Cochrane comparison and agreement measures."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Hasan-et-al-2024-Integrating-large-language-mode",
+  "id": "F4",
+  "tier": "primary",
+  "statement": "For ROBINS-I Domain 3 (classification of interventions), GPT-4 and Cochrane reviewers achieved the highest raw per cent agreement of any domain at 71%, alongside a weighted Cohen's kappa of 0.10 (slight) and the lowest Kendall's τ coefficient across domains at 0.23 (fair).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9682111510703011,
+    "fidelity": 0.6140975304172899,
+    "quote_grounding": 0.8886520163291163,
+    "table_figure_grounding": 0.917223333384914,
+    "_tokens": 764
+   },
+   "liquid": {
+    "relevancy": 0.893088261473269,
+    "fidelity": 0.8071467619137316,
+    "quote_grounding": 0.8426924822708843,
+    "table_figure_grounding": 0.9253664254175461,
+    "_tokens": 678
+   },
+   "jev": {
+    "relevancy": 0.95,
+    "fidelity": 0.67,
+    "quote_grounding": 0.68,
+    "table_figure_grounding": 0.79,
+    "_tokens": 937
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.937,
+    "fidelity": 0.697,
+    "quote_grounding": 0.804,
+    "table_figure_grounding": 0.878
+   },
+   "score": 0.697,
+   "spread": 0.209
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Hasan-et-al-2024-Integrating-large-language-mode/crops/F4.png",
+  "sol": {
+   "id": "F4",
+   "whole_quote": true,
+   "quote_matches": true,
+   "table_or_figure_supports": true,
+   "supports_statement": false,
+   "overall": "cannot_verify",
+   "reason": "The highlighted sentence matches the prose quote, and Table 1 confirms all three D3 values and both rankings, but the crop does not explicitly identify the Cochrane reviewers as the comparator, specify weighted Cohen’s kappa or Kendall’s τ, or establish the 'slight' and 'fair' labels for D3."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Hasan-et-al-2024-Integrating-large-language-mode",
+  "id": "F5",
+  "tier": "primary",
+  "statement": "For ROBINS-I Domain 4 (deviations from intended interventions), GPT-4 and Cochrane reviewers achieved the lowest raw per cent agreement (31%) and lowest weighted Cohen's kappa (0.02, slight) across all domains, but a Kendall's τ coefficient of 0.43 (moderate).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9817486960559051,
+    "fidelity": 0.8147971195895966,
+    "quote_grounding": 0.9494989326185744,
+    "table_figure_grounding": 0.9706982686378992,
+    "_tokens": 750
+   },
+   "liquid": {
+    "relevancy": 0.8491262231273289,
+    "fidelity": 0.8071467765700858,
+    "quote_grounding": 0.8491262216195331,
+    "table_figure_grounding": 0.9253664201340928,
+    "_tokens": 662
+   },
+   "jev": {
+    "relevancy": 0.96,
+    "fidelity": 0.63,
+    "quote_grounding": 0.64,
+    "table_figure_grounding": 0.79,
+    "_tokens": 925
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.93,
+    "fidelity": 0.751,
+    "quote_grounding": 0.813,
+    "table_figure_grounding": 0.895
+   },
+   "score": 0.751,
+   "spread": 0.309
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Hasan-et-al-2024-Integrating-large-language-mode/crops/F5.png",
+  "sol": {
+   "id": "F5",
+   "whole_quote": true,
+   "quote_matches": true,
+   "table_or_figure_supports": null,
+   "supports_statement": null,
+   "overall": "cannot_verify",
+   "reason": "The three quoted rows are fully visible and match, and the fourth numeric column shows 31% and 0.02 as the row minima and 0.43 as the Kendall coefficient, but the crop lacks the headers and context needed to confirm Domain 4, the GPT-4–Cochrane comparison, the specific statistic variants, and the qualitative ratings."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Hasan-et-al-2024-Integrating-large-language-mode",
+  "id": "F6",
+  "tier": "primary",
+  "statement": "For ROBINS-I Domain 5 (missing data), GPT-4 and Cochrane reviewers achieved 37% raw per cent agreement, 0.14 weighted Cohen's kappa (slight), and 0.49 Kendall's τ coefficient (moderate, second highest across domains).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9766457177231116,
+    "fidelity": 0.2115453188135232,
+    "quote_grounding": 0.6466872963551099,
+    "table_figure_grounding": 0.9048393234612833,
+    "_tokens": 767
+   },
+   "liquid": {
+    "relevancy": 0.9144721666882187,
+    "fidelity": 0.6770987190111669,
+    "quote_grounding": 0.814714630399465,
+    "table_figure_grounding": 0.902155833077837,
+    "_tokens": 679
+   },
+   "jev": {
+    "relevancy": 0.97,
+    "fidelity": 0.6,
+    "quote_grounding": 0.58,
+    "table_figure_grounding": 0.77,
+    "_tokens": 940
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.954,
+    "fidelity": 0.496,
+    "quote_grounding": 0.68,
+    "table_figure_grounding": 0.859
+   },
+   "score": 0.496,
+   "spread": 0.466
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Hasan-et-al-2024-Integrating-large-language-mode/crops/F6.png",
+  "sol": {
+   "id": "F6",
+   "whole_quote": true,
+   "quote_matches": true,
+   "table_or_figure_supports": false,
+   "supports_statement": false,
+   "overall": "cannot_verify",
+   "reason": "The highlighted sentence matches the quoted prose and the three values are visible, but the crop omits the column headers and methods context needed to confirm that the values belong to Domain 5 and describe GPT-4 versus Cochrane reviewers using weighted Cohen’s kappa."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Hasan-et-al-2024-Integrating-large-language-mode",
+  "id": "F7",
+  "tier": "primary",
+  "statement": "For ROBINS-I Domain 6 (measurement of outcomes), GPT-4 and Cochrane reviewers achieved 42% raw per cent agreement, 0.15 weighted Cohen's kappa (slight), and 0.46 Kendall's τ coefficient (moderate, third highest across domains).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9772732743393607,
+    "fidelity": 0.43090841881830444,
+    "quote_grounding": 0.7213783933090542,
+    "table_figure_grounding": 0.8702961421726255,
+    "_tokens": 772
+   },
+   "liquid": {
+    "relevancy": 0.8781030170672187,
+    "fidelity": 0.6662128596620659,
+    "quote_grounding": 0.8426924791505214,
+    "table_figure_grounding": 0.9253664258239658,
+    "_tokens": 686
+   },
+   "jev": {
+    "relevancy": 0.97,
+    "fidelity": 0.45,
+    "quote_grounding": 0.53,
+    "table_figure_grounding": 0.77,
+    "_tokens": 945
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.942,
+    "fidelity": 0.516,
+    "quote_grounding": 0.698,
+    "table_figure_grounding": 0.855
+   },
+   "score": 0.516,
+   "spread": 0.313
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Hasan-et-al-2024-Integrating-large-language-mode/crops/F7.png",
+  "sol": {
+   "id": "F7",
+   "whole_quote": true,
+   "quote_matches": true,
+   "table_or_figure_supports": false,
+   "supports_statement": false,
+   "overall": "cannot_verify",
+   "reason": "The quote names Measurement of Outcomes and the sixth numeric column shows 42%, 0.15, and 0.46, but the crop omits the column headers and methods context needed to confirm the Domain 6 mapping, the GPT-4–Cochrane comparison, and the weighted Cohen’s kappa specification."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Hasan-et-al-2024-Integrating-large-language-mode",
+  "id": "F8",
+  "tier": "primary",
+  "statement": "For ROBINS-I Domain 7 (selective reporting), GPT-4 and Cochrane reviewers achieved 36% raw per cent agreement, 0.03 weighted Cohen's kappa (slight), and 0.38 Kendall's τ coefficient (fair).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9868505180560646,
+    "fidelity": 0.9221796271413619,
+    "quote_grounding": 0.9413686269434194,
+    "table_figure_grounding": 0.9478765816845448,
+    "_tokens": 731
+   },
+   "liquid": {
+    "relevancy": 0.9319051056243031,
+    "fidelity": 0.8832890796285461,
+    "quote_grounding": 0.8832890687087779,
+    "table_figure_grounding": 0.9182549579996951,
+    "_tokens": 642
+   },
+   "jev": {
+    "relevancy": 0.97,
+    "fidelity": 0.73,
+    "quote_grounding": 0.39,
+    "table_figure_grounding": 0.77,
+    "_tokens": 906
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.963,
+    "fidelity": 0.845,
+    "quote_grounding": 0.738,
+    "table_figure_grounding": 0.879
+   },
+   "score": 0.738,
+   "spread": 0.551
+  },
+  "why_vision": [
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Hasan-et-al-2024-Integrating-large-language-mode/crops/F8.png",
+  "sol": {
+   "id": "F8",
+   "whole_quote": true,
+   "quote_matches": true,
+   "table_or_figure_supports": false,
+   "supports_statement": false,
+   "overall": "cannot_verify",
+   "reason": "The three quoted rows match and show 36%, 0.03, and 0.38 in the seventh numeric column, but the crop omits the header and context needed to confirm that the column represents ROBINS-I Domain 7 for the GPT-4–Cochrane comparison or to verify the metric definitions and qualitative labels."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Hasan-et-al-2024-Integrating-large-language-mode",
+  "id": "F9",
+  "tier": "primary",
+  "statement": "The framework has four domains: rationale, protocol, execution, and reporting. The rationale explains why an LLM is needed and whether it is likely to perform the task. The protocol defines the task, identifies the model and version and how it is accessed, describes prompt testing and refinement and the data-entry method, and prespecifies human oversight, verification, remediation, and success metrics. Figure 1 pairs five task types with evaluation methods: selection with recall and precision; data extraction with the proportion of correct items; judgement with statistical agreement; analysis with comparison against human analysis; and narration or writing with human review, appraisal, and editing. During execution, reviewers identify unexpected challenges, refine prompts or procedures, and document protocol revisions. Beyond usual PRISMA reporting, the authors recommend describing these elements in the manuscript, explicitly identifying the model and interface and timestamping its use, and informing peer reviewers and editors about the details of LLM use.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9935064782860942,
+    "fidelity": 0.5520454488041822,
+    "quote_grounding": 0.9955914900990388,
+    "table_figure_grounding": 0.5345672002638339,
+    "_tokens": 816
+   },
+   "liquid": {
+    "relevancy": 0.9759282900315367,
+    "fidelity": 0.9349716776675623,
+    "quote_grounding": 0.9508220455186434,
+    "table_figure_grounding": 0.4876613324012321,
+    "_tokens": 778
+   },
+   "jev": {
+    "relevancy": 0.97,
+    "fidelity": 0.71,
+    "quote_grounding": 0.81,
+    "table_figure_grounding": 0.52,
+    "_tokens": 991
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.98,
+    "fidelity": 0.732,
+    "quote_grounding": 0.919,
+    "table_figure_grounding": 0.514
+   },
+   "score": 0.514,
+   "spread": 0.383
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": null,
+  "sol": {
+   "overall": "no answer"
+  },
+  "dispute": false,
+  "final": "needs JP"
+ },
+ {
+  "ck": "Hasan-et-al-2024-Integrating-large-language-mode",
+  "id": "F10",
+  "tier": "primary",
+  "statement": "The framework identifies five basic LLM task types in systematic reviews and links each to evaluation metrics: selection (recall, precision), data extraction (proportion of correct items), judgment such as RoB assessment (statistical agreement measures), analysis (comparison with human analysis), and narration/writing (human review, appraisal, editing).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9871803548029044,
+    "fidelity": 0.7268595960484606,
+    "quote_grounding": 0.9911783778656057,
+    "table_figure_grounding": 0.41431115853892175,
+    "_tokens": 484
+   },
+   "liquid": {
+    "relevancy": 0.910531390218197,
+    "fidelity": 0.8291578065318888,
+    "quote_grounding": 0.9218847251183577,
+    "table_figure_grounding": 0.6551469107189953,
+    "_tokens": 438
+   },
+   "jev": {
+    "relevancy": 0.96,
+    "fidelity": 0.76,
+    "quote_grounding": 0.86,
+    "table_figure_grounding": 0.74,
+    "_tokens": 654
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.953,
+    "fidelity": 0.772,
+    "quote_grounding": 0.924,
+    "table_figure_grounding": 0.603
+   },
+   "score": 0.603,
+   "spread": 0.326
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Hasan-et-al-2024-Integrating-large-language-mode/crops/F10.png",
+  "sol": {
+   "id": "F10",
+   "whole_quote": true,
+   "quote_matches": true,
+   "table_or_figure_supports": null,
+   "supports_statement": null,
+   "overall": "cannot_verify",
+   "reason": "The full highlighted quote identifies all five task types, but Figure 1 and the task-specific evaluation metrics are not visible in the crop."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Hasan-et-al-2024-Integrating-large-language-mode",
+  "id": "F11",
+  "tier": "secondary",
+  "statement": "The initial Scopus search identified 98 Cochrane systematic reviews citing the ROBINS-I paper, of which 36 provided full ROBINS-I assessments, yielding a deduplicated final sample of 307 unique non-randomised studies.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.05398300832189203,
+    "fidelity": 0.9033919650399075,
+    "quote_grounding": 0.9839343812330992,
+    "_tokens": 655
+   },
+   "liquid": {
+    "relevancy": 0.07811526979629818,
+    "fidelity": 0.8553419778197603,
+    "quote_grounding": 0.8930882648445702,
+    "_tokens": 598
+   },
+   "jev": {
+    "relevancy": 0.04,
+    "fidelity": 0.8,
+    "quote_grounding": 0.89,
+    "_tokens": 859
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.057,
+    "fidelity": 0.853,
+    "quote_grounding": 0.922
+   },
+   "score": 0.057,
+   "spread": 0.103
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Hasan-et-al-2024-Integrating-large-language-mode/crops/F11.png",
+  "sol": {
+   "id": "F11",
+   "whole_quote": true,
+   "quote_matches": true,
+   "table_or_figure_supports": "not applicable",
+   "supports_statement": false,
+   "overall": "cannot_verify",
+   "reason": "The crop confirms the counts of 98 reviews, 36 with full ROBINS-I assessments, and 307 unique studies after deduplication, but does not show that the search used Scopus, that the reviews were Cochrane reviews citing the ROBINS-I paper, or that the studies were non-randomised."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Hasan-et-al-2024-Integrating-large-language-mode",
+  "id": "F12",
+  "tier": "secondary",
+  "statement": "Pilot testing showed that directly uploading study PDFs to GPT-4 via Code Interpreter failed due to fragmented PDF text and poor quality of older PDFs, and pasting full study texts failed due to GPT-4's estimated 2500-word prompt limit, requiring PDF-to-Word conversion and extraction of only Methods and Results sections with truncation where necessary.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.6953422891194327,
+    "fidelity": 0.930358839677117,
+    "quote_grounding": 0.9861969653768169,
+    "_tokens": 705
+   },
+   "liquid": {
+    "relevancy": 0.620965177756194,
+    "fidelity": 0.8930882581019677,
+    "quote_grounding": 0.9573023615778916,
+    "_tokens": 668
+   },
+   "jev": {
+    "relevancy": 0.55,
+    "fidelity": 0.61,
+    "quote_grounding": 0.84,
+    "_tokens": 892
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.622,
+    "fidelity": 0.811,
+    "quote_grounding": 0.928
+   },
+   "score": 0.622,
+   "spread": 0.32
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Hasan-et-al-2024-Integrating-large-language-mode/crops/F12.png",
+  "sol": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": true,
+   "table_or_figure_supports": "not applicable",
+   "supports_statement": false,
+   "overall": "cannot_verify",
+   "reason": "The crop confirms the upload and pasting failures and the estimated 2,500-word limit, but does not show the PDF-to-Word conversion, extraction of only the Methods and Results sections, or truncation."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Hasan-et-al-2024-Integrating-large-language-mode",
+  "id": "F13",
+  "tier": "secondary",
+  "statement": "Applying the proposed framework to the case study documented that GPT-4 was accessed via ChatGPT Plus and executed between 14 August 2023 and 21 August 2023, with peer reviewers and editorial staff informed of LLM use.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.45157070592221304,
+    "fidelity": 0.9664500664250635,
+    "quote_grounding": 0.9697699838933872,
+    "_tokens": 552
+   },
+   "liquid": {
+    "relevancy": 0.4386055069579756,
+    "fidelity": 0.8613434919567317,
+    "quote_grounding": 0.8291578098662978,
+    "_tokens": 494
+   },
+   "jev": {
+    "relevancy": 0.19,
+    "fidelity": 0.43,
+    "quote_grounding": 0.66,
+    "_tokens": 740
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.36,
+    "fidelity": 0.753,
+    "quote_grounding": 0.82
+   },
+   "score": 0.36,
+   "spread": 0.536
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Hasan-et-al-2024-Integrating-large-language-mode/crops/F13.png",
+  "sol": {
+   "id": "F13",
+   "whole_quote": true,
+   "quote_matches": true,
+   "table_or_figure_supports": true,
+   "supports_statement": false,
+   "overall": "cannot_verify",
+   "reason": "The visible table confirms GPT-4 access via ChatGPT Plus and AI use between 14 and 21 August 2023, but does not show whether peer reviewers and editorial staff were informed."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ }
+]

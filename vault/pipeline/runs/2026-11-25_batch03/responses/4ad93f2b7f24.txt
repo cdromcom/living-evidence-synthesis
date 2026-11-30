@@ -1,0 +1,31 @@
+```json
+{"picks": [
+{"node": "E-F1", "pick": "A", "reason": "Names the three categories and is accurate; B is also accurate but less complete."},
+{"node": "E-F2", "pick": "A", "reason": "Accurate with explicit 0.68 vs 0.64 comparison and the same design details as B."},
+{"node": "E-F6", "pick": "B", "reason": "Reports all five metrics from the table row and the 32-idea setup, all supported."},
+{"node": "E-F7", "pick": "B", "reason": "Gives all four metrics plus the full-checker comparator; A omits precision and recall."},
+{"node": "E-F8", "pick": "B", "reason": "Reports all four metrics and the OpenReview comparator."},
+{"node": "E-F9", "pick": "B", "reason": "Reports all four zero-shot metrics and the checker comparator."},
+{"node": "E-F10", "pick": "B", "reason": "Has all four metrics and correctly states the manual prompt tied on accuracy with F1 0.65."},
+{"node": "E-F11", "pick": "B", "reason": "Reports all four metrics with the checker comparator."},
+{"node": "E-F12", "pick": "B", "reason": "Reports all four metrics and the without-reasoning comparator."},
+{"node": "E-F13", "pick": "B", "reason": "Gives all four metrics and the no-improvement result, with a quote that backs the numbers."},
+{"node": "E-F14", "pick": "B", "reason": "All four metrics plus the expert-example comparator, all accurate."},
+{"node": "E-F15", "pick": "A", "reason": "Captures the over-10x kappa gap with F1 comparison, which is the paper's key finding."},
+{"node": "E-F17", "pick": "A", "reason": "Captures the roughly 13% kappa advantage with F1 comparison, both supported."},
+{"node": "E-F18", "pick": "A", "reason": "Passes lint and compares Claude with gpt-4o; B fails lint on the '3.5' number."},
+{"node": "E-F19", "pick": "A", "reason": "Includes the 13 test-set and 45 published-paper composition and the 'highest of five' claim."},
+{"node": "E-F20", "pick": "A", "reason": "Accurate and concise; equal to B in substance."},
+{"node": "E-F21", "pick": "A", "reason": "Accurate and concise; equal to B in substance."},
+{"node": "E-F22", "pick": "A", "reason": "Accurate with the full-system comparator and shorter."},
+{"node": "E-F23", "pick": "A", "reason": "Adds the 'lowest of five versions' claim that B omits."},
+{"node": "E-F24", "pick": "A", "reason": "Equivalent numbers to B, stated clearly."},
+{"node": "E-F25", "pick": "A", "reason": "Equivalent numbers to B, stated clearly."},
+{"node": "E-F26", "pick": "A", "reason": "Equivalent numbers to B, stated clearly."},
+{"node": "E-F27", "pick": "A", "reason": "Equivalent numbers to B, stated clearly."},
+{"node": "E-F28", "pick": "A", "reason": "Faithfully includes the paper's statement that no optimized prompt improved on the original."},
+{"node": "E-F29", "pick": "A", "reason": "Specifies the shared instructions that make the 0 vs 0.6 contrast meaningful."}
+]}
+```
+
+Only versions A and B were supplied, so there was no C to consider.

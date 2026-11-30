@@ -1,0 +1,4689 @@
+{
+ "authors": {
+  "sonnet": {
+   "r0": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4 Turbo, Command R+, Claude 3 Opus and Gemini Pro (Bard) reviewed 150 OpenReview papers; 5 experts compared reviews in blind pairs. GPT-4 Turbo beat human reviews (Bradley-Terry score 0.558 vs 0.501).",
+     "quote": "1 GPT-4 Turbo (April 9, 2024) 0.558",
+     "page": "5"
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "In direct blind matches judged by human experts, human reviews beat GPT-4 Turbo reviews (win rate 0.73 vs 0.27), even though GPT-4 Turbo ranked first overall.",
+     "quote": "Figure 4: Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on human preferences.",
+     "page": "4"
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q2",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "With GPT-4 Turbo as the judge on 150 OpenReview papers, GPT-4 Turbo ranked first and human reviews second, matching the human-judged top two (Bradley-Terry scores 0.179 and 0.119). Command R+ fell to last (-1.267).",
+     "quote": "1 GPT-4 Turbo (April 9, 2024) 0.179",
+     "page": "5"
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q2",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "With GPT-4 Turbo as judge, human reviews beat GPT-4 Turbo reviews head to head (win rate 0.60 vs 0.40), even though GPT-4 Turbo ranked first overall.",
+     "quote": "Figure 5: Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on GPT 4 Turbo preferences.",
+     "page": "5"
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "type": "EVD",
+     "source_id": "F5",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q5",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4's mean recommendation score was 7.21 with the paper and review form, above the human mean of 5.88. It fell to 4.61 with area-chair guidelines added and rose to 5.56 with previous-year conference statistics.",
+     "quote": "The human reviewers have an average recommendation score of 5.88, with a standard deviation 1.61.",
+     "page": "13"
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "type": "EVD",
+     "source_id": "F6",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q5",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "With full conference context (P5), GPT-4's mean scores were: correctness 2.81 (Human 3.18), technical novelty 2.84 (Human 2.52), empirical novelty 2.84 (Human 2.56), confidence 3.84 (Human 3.57).",
+     "quote": "Figure 14: Ablation of in-context LLM review scores: Average and standard deviation scores of the human reviewers and LLM review for paper correctness, technical novelty and significance, empirical novelty and significance, overall recommendation score, and confidence.",
+     "page": "13"
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "type": "EVD",
+     "source_id": "F8",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "On a 5% sample of ICLR 2023 papers, rated 0 to 5 for explaining the score, human judges scored human reviews 4.80 and GPT-4 (P5) reviews 4.76. GPT-4 as judge scored them 4.27 and 4.65.",
+     "quote": "How well does the review explain the score? 4.80±0.39 4.76±0.51 4.27±0.65 4.65±0.52",
+     "page": "14"
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "On a 5% sample of ICLR 2023 papers, rated 0 to 5 for guiding authors to improve the paper, human judges scored GPT-4 (P5) reviews 4.79 and human reviews 4.66. GPT-4 as judge scored them 4.27 and 4.14.",
+     "quote": "How well does the review guide the authors to improve the paper? 4.66±0.51 4.79±0.71 4.14±0.50 4.27±0.45",
+     "page": "14"
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "type": "EVD",
+     "source_id": "F10",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "On a 5% sample of ICLR 2023 papers, rated 0 to 5 for paper-specific content, human judges scored GPT-4 (P5) reviews 4.68 and human reviews 4.53. GPT-4 as judge gave both near the top (human 4.97, P5 4.95).",
+     "quote": "Does the review contain content specific to the paper? 4.53±0.79 4.68±0.82 4.97±0.16 4.95±0.22",
+     "page": "14"
+    },
+    "E-F11": {
+     "id": "E-F11",
+     "type": "EVD",
+     "source_id": "F11",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q5",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "Against average human ratings on ICLR 2023 papers, GPT-4 (P5) wrongly accepted 1 paper and wrongly rejected 4 at strict cutoffs (7 or more vs 3 or less), and 8 and 22 at looser cutoffs (6 or more vs 4 or less).",
+     "quote": "One paper that the LLM accepted with a score of at least 7 was rejected by the average of the human reviewers with a score of at most 3. Four papers that the LLM rejected with a score of at most 3 were accepted by the human reviewers with a score of at least 7.",
+     "page": "14"
+    },
+    "E-F12": {
+     "id": "E-F12",
+     "type": "EVD",
+     "source_id": "F12",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q4",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4 reviewed 18 papers before and after deliberate flaws were added. Overclaiming lowered the score for every paper (by 1 to 5 points). Technical flaws sometimes did not (change of -2 to 4 points).",
+     "quote": "Figure 16: Heatmap of difference between LLM review scores with and without errors, by magnitude over errors categories and papers (green is better).",
+     "page": "16"
+    },
+    "E-F14": {
+     "id": "E-F14",
+     "type": "EVD",
+     "source_id": "F14",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4 matched summary points across reviews: GPT-4 reviews and human reviews overlapped on a mean 3.67 points (SD 1.58, up to 6), against a mean 3.05 (SD 1.56) between pairs of human reviewers.",
+     "quote": "The average overlap between human reviewers and the LLM is 3.67, with a standard deviation of 1.58, which is higher than the human-human average, suggesting that the LLM often aligns better with multiple points raised by human reviewers.",
+     "page": "29"
+    },
+    "E-F15": {
+     "id": "E-F15",
+     "type": "EVD",
+     "source_id": "F15",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4 matched review points; weighted Jaccard similarity averaged 0.214 across all pairs. Human-human sets scored 0.26, 0.18 and 0.26; human-LLM sets 0.26, 0.19 and 0.24, so human-LLM was not clearly higher.",
+     "quote": "The average weighted Jaccard similarity across all pairs is 0.214.",
+     "page": "29"
+    },
+    "E-F16": {
+     "id": "E-F16",
+     "type": "EVD",
+     "source_id": "F16",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q7"
+     ],
+     "supports_EVD": [],
+     "statement": "Voluntary users of Papers with Reviews rated OpenReviewer-generated reviews 5 to 7 on a 1 to 7 quality scale, with no scores from 1 to 4. No comparator was reported.",
+     "quote": "The histogram shows the distribution of human feedback scores collected from the site Papers with Reviews. The scores range from 5 to 7, indicating that most reviews are rated very good to exceptional.",
+     "page": "11"
+    }
+   },
+   "r0_writing_rules": {
+    "E-F1": {
+     "chars": 204,
+     "fk_grade": 8.0,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F2": {
+     "chars": 158,
+     "fk_grade": 6.2,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F3": {
+     "chars": 214,
+     "fk_grade": 6.0,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F4": {
+     "chars": 149,
+     "fk_grade": 4.2,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F5": {
+     "chars": 212,
+     "fk_grade": 5.8,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F6": {
+     "chars": 195,
+     "fk_grade": 9.5,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F8": {
+     "chars": 184,
+     "fk_grade": 2.8,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F9": {
+     "chars": 200,
+     "fk_grade": 3.3,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F10": {
+     "chars": 205,
+     "fk_grade": 3.7,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F11": {
+     "chars": 210,
+     "fk_grade": 14.8,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": false,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F12": {
+     "chars": 199,
+     "fk_grade": 8.9,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F14": {
+     "chars": 193,
+     "fk_grade": 5.1,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F15": {
+     "chars": 207,
+     "fk_grade": 7.1,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F16": {
+     "chars": 165,
+     "fk_grade": 12.7,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    }
+   },
+   "critiques": [
+    {
+     "draft": "B",
+     "node": "all 14 nodes",
+     "problem": "The page field is empty on every node, so no card can be traced to its source page.",
+     "evidence": "Spans give pdf_page 4, 5, 11, 13, 14, 16 or 29 for each quote.",
+     "severity": "major"
+    },
+    {
+     "draft": "B",
+     "node": "E-F1, E-F3, E-F12",
+     "problem": "Negative numbers use a Unicode minus (−0.522, −0.819, −1.267, −2), so the numbers-on-card check fails. The extraction prints them with an ASCII hyphen.",
+     "evidence": "F1 Table 1 row 'Gemini Pro (Bard) -0.522'. F3 Table 2 rows '-0.819' and '-1.267'. F12 Figure 16 value '-2'.",
+     "severity": "major"
+    },
+    {
+     "draft": "B",
+     "node": "E-F6",
+     "problem": "At 256 characters it is over the 247 limit. It says confidence was higher but gives no confidence number and never says which context P5 is.",
+     "evidence": "F6 numbers: confidence 3.84 vs 3.57 is missing from the card.",
+     "severity": "major"
+    },
+    {
+     "draft": "B",
+     "node": "E-F12",
+     "problem": "At 249 characters (grade 22) it is over the limit and hard to read. 'As low as -2 elsewhere' does not say which categories, and the claim of unpenalized flaws in baselines and ablations is not backed by its own numbers.",
+     "evidence": "F12 Figure 16: Overclaiming differences are 1 to 5 for all 18 papers. Technical ranges from -2 to 4.",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F11",
+     "problem": "Readability check fails (grade 14.8). 'Wrongly accepted/rejected' adds a judgment the paper does not make, and the cutoffs '7 or more vs 3 or less' are confusing.",
+     "evidence": "F11 spans: 'One paper that the LLM accepted with a score of at least 7 was rejected by the average of the human reviewers with a score of at most 3.' The total paper count is not reported.",
+     "severity": "major"
+    },
+    {
+     "draft": "B",
+     "node": "E-F16",
+     "problem": "Readability check fails (grade 17.7). 'Bespoke' and 'self-selected' are jargon, and the statement leaves out that no sample size was reported.",
+     "evidence": "F16 notes: 'Total number of feedback responses is not reported'.",
+     "severity": "minor"
+    },
+    {
+     "draft": "B",
+     "node": "E-F5",
+     "problem": "It lists five unlabeled GPT-4 means, so the reader cannot tell which number belongs to which prompt context.",
+     "evidence": "F5 numbers: P1 7.21, P2 7.58, P3 7.62, P4 4.61, P5 5.56. The statement does not say what P4 or P5 added.",
+     "severity": "minor"
+    },
+    {
+     "draft": "B",
+     "node": "E-F1",
+     "problem": "The quote supports only the sample (5 experts, 150 papers), not the scores. The statement also calls papers 'research reports', which is unnecessary jargon.",
+     "evidence": "F1 span 'five expert evaluators were provided with 150 papers' (p. 4). The scores come from the Table 1 spans on p. 5.",
+     "severity": "minor"
+    },
+    {
+     "draft": "B",
+     "node": "E-F11",
+     "problem": "It uses 'false negatives vs. false positives' and the symbols ≤ and ≥ without saying who is the reference. A reader cannot tell which side is the model's score.",
+     "evidence": "F11 numbers: 'LLM >=7, Human <=3' is the false positive. 'LLM <=3, Human >=7' is the false negative.",
+     "severity": "minor"
+    },
+    {
+     "draft": "A",
+     "node": "E-F12",
+     "problem": "'Change of -2 to 4 points' is unexplained. The reader cannot tell which direction is a drop.",
+     "evidence": "F12 outcome: 'Original review score minus modified review score'. The Technical row runs from -2 to 4.",
+     "severity": "minor"
+    },
+    {
+     "draft": "A",
+     "node": "E-F8",
+     "problem": "'Scored them 4.27 and 4.65' is ambiguous about order. The statement also leaves out that GPT-4 as judge rated human reviews lower.",
+     "evidence": "F8 Table 5 columns: Human/Human 4.80, Human/P5 4.76, GPT-4/Human 4.27, GPT-4/P5 4.65.",
+     "severity": "minor"
+    },
+    {
+     "draft": "B",
+     "node": "E-F8",
+     "problem": "'GPT-4 rated its own higher' implies self-preference. The paper does not test this claim.",
+     "evidence": "F8 notes: no statistical significance tests are given.",
+     "severity": "minor"
+    }
+   ],
+   "r1": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "On 150 OpenReview papers, 5 experts compared review pairs blind. GPT-4 Turbo ranked first (Bradley-Terry score 0.558), then human reviews (0.501), Command R+ (0.277), Claude 3 Opus (0.000) and Gemini Pro (Bard) (-0.522).",
+     "quote": "1 GPT-4 Turbo (April 9, 2024) 0.558",
+     "page": "5"
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "In blind pairwise matches judged by human experts, human reviews beat GPT-4 Turbo reviews (win rate 0.73 vs 0.27), even though GPT-4 Turbo ranked first overall by Bradley-Terry score.",
+     "quote": "Figure 4: Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on human preferences.",
+     "page": "4"
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q2",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "With GPT-4 Turbo as judge on 150 OpenReview papers, GPT-4 Turbo reviews ranked first (Bradley-Terry score 0.179) and human reviews second (0.119), matching the human-judged top two. Command R+ fell to last (-1.267).",
+     "quote": "1 GPT-4 Turbo (April 9, 2024) 0.179",
+     "page": "5"
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q2",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "With GPT-4 Turbo as judge, human reviews beat GPT-4 Turbo reviews in direct matches (win rate 0.60 vs 0.40), even though GPT-4 Turbo reviews ranked first overall.",
+     "quote": "Figure 5: Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on GPT 4 Turbo preferences.",
+     "page": "5"
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "type": "EVD",
+     "source_id": "F5",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q5",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4's mean recommendation score (human mean 5.88) was higher for the first three prompt contexts (7.21, 7.58, 7.62), fell to 4.61 when area-chair guidelines were added, and rose to 5.56 with previous-year conference statistics.",
+     "quote": "The human reviewers have an average recommendation score of 5.88, with a standard deviation 1.61.",
+     "page": "13"
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "type": "EVD",
+     "source_id": "F6",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q5",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "With all review documents in the prompt (P5), GPT-4's mean scores vs humans were: correctness 2.81 vs 3.18, technical novelty 2.84 vs 2.52, empirical novelty 2.84 vs 2.56, confidence 3.84 vs 3.57.",
+     "quote": "Figure 14: Ablation of in-context LLM review scores: Average and standard deviation scores of the human reviewers and LLM review for paper correctness, technical novelty and significance, empirical novelty and significance, overall recommendation score, and confidence.",
+     "page": "13"
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "type": "EVD",
+     "source_id": "F8",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "On a 5% sample of ICLR 2023 papers, rated 0 to 5 for explaining the score, human judges gave human reviews 4.80 and GPT-4 (P5) reviews 4.76. GPT-4 as judge gave 4.27 and 4.65, so it rated human reviews lower.",
+     "quote": "How well does the review explain the score? 4.80±0.39 4.76±0.51 4.27±0.65 4.65±0.52",
+     "page": "14"
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "On a 5% sample of ICLR 2023 papers, rated 0 to 5 for guiding authors to improve the paper, human judges gave GPT-4 (P5) reviews 4.79 and human reviews 4.66. GPT-4 as judge gave 4.27 and 4.14, also favoring P5.",
+     "quote": "How well does the review guide the authors to improve the paper? 4.66±0.51 4.79±0.71 4.14±0.50 4.27±0.45",
+     "page": "14"
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "type": "EVD",
+     "source_id": "F10",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "On a 5% sample of ICLR 2023 papers, rated 0 to 5 for paper-specific content, human judges gave GPT-4 (P5) reviews 4.68 and human reviews 4.53. GPT-4 as judge gave both near the top (human 4.97, P5 4.95).",
+     "quote": "Does the review contain content specific to the paper? 4.53±0.79 4.68±0.82 4.97±0.16 4.95±0.22",
+     "page": "14"
+    },
+    "E-F11": {
+     "id": "E-F11",
+     "type": "EVD",
+     "source_id": "F11",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q5",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "On ICLR 2023 papers, GPT-4 (P5) scored 1 paper 7 or more that humans averaged 3 or less, and 4 papers 3 or less that humans averaged 7 or more. At looser cutoffs (6 and 4), the counts were 8 and 22.",
+     "quote": "One paper that the LLM accepted with a score of at least 7 was rejected by the average of the human reviewers with a score of at most 3. Four papers that the LLM rejected with a score of at most 3 were accepted by the human reviewers with a score of at least 7.",
+     "page": "14"
+    },
+    "E-F12": {
+     "id": "E-F12",
+     "type": "EVD",
+     "source_id": "F12",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q4",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4 reviewed 18 papers before and after deliberate flaws were added. Overclaiming lowered the score for all 18 (by 1 to 5 points). Technical flaws did not always: changes ranged from a 4-point drop to a 2-point rise.",
+     "quote": "Figure 16: Heatmap of difference between LLM review scores with and without errors, by magnitude over errors categories and papers (green is better).",
+     "page": "16"
+    },
+    "E-F14": {
+     "id": "E-F14",
+     "type": "EVD",
+     "source_id": "F14",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "Using GPT-4 to extract and match review points, GPT-4 reviews and human reviews overlapped on a mean 3.67 points (SD 1.58, up to 6). Pairs of human reviews overlapped on a mean 3.05 (SD 1.56).",
+     "quote": "The average overlap between human reviewers and the LLM is 3.67, with a standard deviation of 1.58, which is higher than the human-human average, suggesting that the LLM often aligns better with multiple points raised by human reviewers.",
+     "page": "29"
+    },
+    "E-F15": {
+     "id": "E-F15",
+     "type": "EVD",
+     "source_id": "F15",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "Using GPT-4 to match review points, weighted Jaccard similarity averaged 0.214 across all pairs. Human-human sets scored 0.26, 0.18 and 0.26; human-LLM sets 0.26, 0.19 and 0.24, so human-LLM was not clearly higher.",
+     "quote": "The average weighted Jaccard similarity across all pairs is 0.214.",
+     "page": "29"
+    },
+    "E-F16": {
+     "id": "E-F16",
+     "type": "EVD",
+     "source_id": "F16",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q7"
+     ],
+     "supports_EVD": [],
+     "statement": "Volunteer users of Papers with Reviews rated OpenReviewer reviews 5 to 7 on a 1 to 7 quality scale, with no scores from 1 to 4. No comparison group or sample size was reported.",
+     "quote": "The histogram shows the distribution of human feedback scores collected from the site Papers with Reviews. The scores range from 5 to 7, indicating that most reviews are rated very good to exceptional.",
+     "page": "11"
+    }
+   },
+   "r1_writing_rules": {
+    "E-F1": {
+     "chars": 220,
+     "fk_grade": 6.6,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F2": {
+     "chars": 183,
+     "fk_grade": 7.1,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F3": {
+     "chars": 215,
+     "fk_grade": 6.2,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F4": {
+     "chars": 162,
+     "fk_grade": 5.6,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F5": {
+     "chars": 229,
+     "fk_grade": 5.6,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F6": {
+     "chars": 196,
+     "fk_grade": 5.8,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F8": {
+     "chars": 208,
+     "fk_grade": 3.1,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F9": {
+     "chars": 209,
+     "fk_grade": 3.5,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F10": {
+     "chars": 203,
+     "fk_grade": 3.3,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F11": {
+     "chars": 198,
+     "fk_grade": 7.6,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F12": {
+     "chars": 218,
+     "fk_grade": 7.2,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F14": {
+     "chars": 192,
+     "fk_grade": 3.7,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F15": {
+     "chars": 214,
+     "fk_grade": 6.4,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F16": {
+     "chars": 176,
+     "fk_grade": 9.7,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    }
+   }
+  },
+  "sol": {
+   "r0": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "On 150 OpenReview conference research reports, 5 experts ranked GPT-4 Turbo's reviews first overall (Bradley–Terry scores: GPT-4 Turbo 0.558, human reviewers 0.501, Command R+ 0.277, Claude 3 Opus 0.000, Gemini Pro (Bard) −0.522).",
+     "quote": "To evaluate the quality of the LLM-generated reviews, five expert evaluators were provided with 150 papers together with two anonymous reviews for each paper.",
+     "page": ""
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "In blind head-to-head comparisons of reviews of OpenReview conference research reports, human experts preferred human-written reviews to GPT-4 Turbo reviews (win rates: human 0.73, GPT-4 Turbo 0.27).",
+     "quote": "Figure 4: Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on human preferences.",
+     "page": ""
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q2",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "On 150 OpenReview conference research reports, GPT-4 Turbo agreed with experts on the top two review sources (Bradley–Terry scores: GPT-4 Turbo 0.179, humans 0.119, Claude 3 Opus 0.000, Gemini Pro (Bard) −0.819, Command R+ −1.267).",
+     "quote": "Inspired by autoevaluation we repeat our evaluation using GPT-4 for providing preferences.",
+     "page": ""
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q2",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "In anonymous head-to-head comparisons of reviews of OpenReview conference research reports, GPT-4 Turbo preferred human-written reviews over reviews it wrote (win rates: human 0.60, GPT-4 Turbo 0.40).",
+     "quote": "Figure 5: Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on GPT 4 Turbo preferences.",
+     "page": ""
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "type": "EVD",
+     "source_id": "F5",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q5",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4 scored conference research reports above humans until area-chair guidance brought scores below the human mean; prior-year statistics narrowed the gap (mean recommendations: humans 5.88, GPT-4 7.21, 7.58, 7.62, 4.61, then 5.56).",
+     "quote": "The human reviewers have an average recommendation score of 5.88, with a standard deviation 1.61.",
+     "page": ""
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "type": "EVD",
+     "source_id": "F6",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q5",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "With full conference guidance, GPT-4 scored open-review research reports lower on correctness and higher on novelty and confidence (mean scores, model vs. humans: correctness 2.81 vs. 3.18, technical novelty 2.84 vs. 2.52, empirical novelty 2.84 vs. 2.56).",
+     "quote": "Figure 14: Ablation of in-context LLM review scores: Average and standard deviation scores of the human reviewers and LLM review for paper correctness, technical novelty and significance, empirical novelty and significance, overall recommendation score, and confidence.",
+     "page": ""
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "type": "EVD",
+     "source_id": "F8",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "On a random 5% sample of ICLR 2023 research reports, experts rated score explanations similarly for human and GPT-4 P5 reviews, but GPT-4 rated its own higher (mean ratings, human vs. P5: experts 4.80 vs. 4.76, GPT-4 4.27 vs. 4.65).",
+     "quote": "How well does the review explain the score? 4.80±0.39 4.76±0.51 4.27±0.65 4.65±0.52",
+     "page": ""
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "On a random 5% sample of ICLR 2023 research reports, experts and GPT-4 rated GPT-4 P5 reviews higher than human reviews for guidance on improving the paper (mean ratings, P5 vs. human: experts 4.79 vs. 4.66, GPT-4 4.27 vs. 4.14).",
+     "quote": "How well does the review guide the authors to improve the paper? 4.66±0.51 4.79±0.71 4.14±0.50 4.27±0.45",
+     "page": ""
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "type": "EVD",
+     "source_id": "F10",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "On a random 5% sample of ICLR 2023 research reports, experts rated GPT-4 P5 reviews higher than human reviews for paper-specific content; GPT-4 rated both near the top (mean ratings, P5 vs. human: experts 4.68 vs. 4.53, GPT-4 4.95 vs. 4.97).",
+     "quote": "Does the review contain content specific to the paper? 4.53±0.79 4.68±0.82 4.97±0.16 4.95±0.22",
+     "page": ""
+    },
+    "E-F11": {
+     "id": "E-F11",
+     "type": "EVD",
+     "source_id": "F11",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q5",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4 P5 gave more ICLR 2023 research reports low scores when humans scored them high than the reverse (false negatives vs. false positives: 4 vs. 1 at cutoffs of ≤3 and ≥7; 22 vs. 8 at ≤4 and ≥6).",
+     "quote": "One paper that the LLM accepted with a score of at least 7 was rejected by the average of the human reviewers with a score of at most 3. Four papers that the LLM rejected with a score of at most 3 were accepted by the human reviewers with a score of at least 7.",
+     "page": ""
+    },
+    "E-F12": {
+     "id": "E-F12",
+     "type": "EVD",
+     "source_id": "F12",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q4",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4 scored every research report modified to overstate claims lower than its original, but some technical flaws, missing baselines, and weak ablations went unpenalized (original minus edited score: 1 to 5 for overclaiming, as low as −2 elsewhere).",
+     "quote": "Figure 16: Heatmap of difference between LLM review scores with and without errors, by magnitude over errors categories and papers (green is better).",
+     "page": ""
+    },
+    "E-F14": {
+     "id": "E-F14",
+     "type": "EVD",
+     "source_id": "F14",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "Using GPT-4 to match review points on research reports, GPT-4 and human reviews shared more points than pairs of human reviews (mean overlap: 3.67, standard deviation 1.58, vs. 3.05, standard deviation 1.56).",
+     "quote": "The average overlap between human reviewers and the LLM is 3.67, with a standard deviation of 1.58, which is higher than the human-human average, suggesting that the LLM often aligns better with multiple points raised by human reviewers.",
+     "page": ""
+    },
+    "E-F15": {
+     "id": "E-F15",
+     "type": "EVD",
+     "source_id": "F15",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4 matched shared review points on research reports. The study compared sets of shared points, not whole reviews (weighted Jaccard similarity: overall mean 0.214; human–GPT-4 sets 0.19 to 0.26, human–human sets 0.18 to 0.26).",
+     "quote": "The average weighted Jaccard similarity across all pairs is 0.214.",
+     "page": ""
+    },
+    "E-F16": {
+     "id": "E-F16",
+     "type": "EVD",
+     "source_id": "F16",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q7"
+     ],
+     "supports_EVD": [],
+     "statement": "Self-selected Papers with Reviews users rated the bespoke OpenReviewer system's reviews of research reports (quality scores: 5 to 7 on a 1 to 7 scale); the study reported no comparison group.",
+     "quote": "The histogram shows the distribution of human feedback scores collected from the site Papers with Reviews. The scores range from 5 to 7, indicating that most reviews are rated very good to exceptional.",
+     "page": ""
+    }
+   },
+   "r0_writing_rules": {
+    "E-F1": {
+     "chars": 230,
+     "fk_grade": 8.8,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      ".522"
+     ],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F2": {
+     "chars": 199,
+     "fk_grade": 11.7,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F3": {
+     "chars": 231,
+     "fk_grade": 6.6,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      ".819",
+      "1.267"
+     ],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F4": {
+     "chars": 200,
+     "fk_grade": 12.7,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F5": {
+     "chars": 233,
+     "fk_grade": 8.6,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F6": {
+     "chars": 256,
+     "fk_grade": 9.1,
+     "length_ok": false,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F8": {
+     "chars": 232,
+     "fk_grade": 4.1,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F9": {
+     "chars": 229,
+     "fk_grade": 3.4,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F10": {
+     "chars": 241,
+     "fk_grade": 4.0,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F11": {
+     "chars": 197,
+     "fk_grade": 4.2,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F12": {
+     "chars": 249,
+     "fk_grade": 22.0,
+     "length_ok": false,
+     "numbers_not_on_card": [],
+     "readability_ok": false,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F14": {
+     "chars": 208,
+     "fk_grade": 5.2,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F15": {
+     "chars": 228,
+     "fk_grade": 5.9,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F16": {
+     "chars": 191,
+     "fk_grade": 17.7,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": false,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": false
+    }
+   },
+   "critiques": [
+    {
+     "draft": "A",
+     "node": "E-F1",
+     "problem": "Saying GPT-4 Turbo 'beat human reviews' blurs the distinction between a higher fitted score and a head-to-head win. Human reviews won the direct matchup.",
+     "evidence": "F1.numbers, Table 1 (PDF p. 5): 0.558 vs 0.501 overall. F2.numbers, Figure 4 (PDF p. 4): human 0.73 vs GPT-4 Turbo 0.27 head to head.",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F11",
+     "problem": "'Wrongly accepted' and 'wrongly rejected' read as errors against actual conference decisions. The counts measure disagreement with average human review scores at specified cutoffs.",
+     "evidence": "F11.C and F11.spans identify average human reviewer ratings as the reference.",
+     "severity": "major"
+    },
+    {
+     "draft": "B",
+     "node": "E-F11",
+     "problem": "'Humans scored them high' leaves out that the reference was the average human score. The parenthetical also makes readers infer which cutoff applies to each side of the comparison.",
+     "evidence": "F11.C and F11.numbers define the reference and both directions of disagreement at each pair of cutoffs.",
+     "severity": "major"
+    },
+    {
+     "draft": "B",
+     "node": "E-F6",
+     "problem": "The statement exceeds 247 characters but still omits the confidence scores behind its claim that GPT-4 gave higher confidence ratings.",
+     "evidence": "F6.numbers gives mean confidence of 3.84 for GPT-4 P5 and 3.57 for humans. The writing-rules check counts 256 characters.",
+     "severity": "major"
+    },
+    {
+     "draft": "B",
+     "node": "E-F12",
+     "problem": "The statement exceeds 247 characters, omits the 18-paper denominator and does not say plainly that some flawed versions scored higher than their originals.",
+     "evidence": "F12.numbers, Figure 16 (PDF p. 16), lists Papers 1–18 and negative differences for technical, baseline and ablation modifications. The writing-rules check counts 249 characters.",
+     "severity": "major"
+    },
+    {
+     "draft": "B",
+     "node": "E-F1",
+     "problem": "The quote's page is blank, a problem repeated across Draft B. The card also omits that experts compared anonymous review pairs.",
+     "evidence": "F1.S identifies the blind pairwise design, and F1.spans locates the quoted sentence on PDF p. 4.",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F15",
+     "problem": "The statement does not make clear that Figure 27 compares sets of shared points with other sets of shared points, not one review with another.",
+     "evidence": "F15.statement and F15.O define the unit of comparison as a pair of review-summary overlap sets.",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F5",
+     "problem": "Jumping from the base prompt to area-chair guidance hides the two intermediate contexts and the finding that both raised the mean further above the human mean.",
+     "evidence": "F5.I and F5.numbers, Figure 14 (PDF p. 13): 7.21 for P1, 7.58 for P2 and 7.62 for P3.",
+     "severity": "minor"
+    },
+    {
+     "draft": "B",
+     "node": "E-F5",
+     "problem": "The five model means are listed without matching the first three values to their prompt contexts.",
+     "evidence": "F5.I and F5.numbers, Figure 14 (PDF p. 13), identify the cumulative additions of the reviewer guide and the ethics and conduct codes.",
+     "severity": "minor"
+    },
+    {
+     "draft": "A",
+     "node": "E-F12",
+     "problem": "The card drops the baseline and ablation results, and 'change' leaves the sign of the technical score difference ambiguous.",
+     "evidence": "F12.O defines the difference as original minus modified score. F12.numbers shows differences of 0 and below for missing baselines and insufficient ablation studies.",
+     "severity": "minor"
+    },
+    {
+     "draft": "B",
+     "node": "E-F8",
+     "problem": "The statement gives means without the 0 to 5 scale or the standard deviations that make the comparison interpretable.",
+     "evidence": "F8.O and F8.numbers specify a 0 to 5 scale and report all four means with their standard deviations.",
+     "severity": "minor"
+    },
+    {
+     "draft": "B",
+     "node": "E-F16",
+     "problem": "'Bespoke' adds jargon without clarifying the system or the evidence. The card omits that the number of responses was not reported.",
+     "evidence": "F16.I names OpenReviewer without that qualifier, and F16.P and F16.notes say the response count was not reported.",
+     "severity": "minor"
+    }
+   ],
+   "r1": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "Five experts compared blind review pairs for 150 OpenReview papers. Bradley-Terry scores ranked GPT-4 Turbo first (0.558), then humans (0.501), Command R+ (0.277), Claude 3 Opus (0.000, reference) and Gemini Pro (Bard) (-0.522).",
+     "quote": "To evaluate the quality of the LLM-generated reviews, five expert evaluators were provided with 150 papers together with two anonymous reviews for each paper.",
+     "page": "4"
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "In blind head-to-head comparisons on OpenReview papers, experts chose human reviews 73% of the time and GPT-4 Turbo reviews 27%, even though GPT-4 Turbo ranked first overall.",
+     "quote": "Figure 4: Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on human preferences.",
+     "page": "4"
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q2",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "On 150 OpenReview papers, GPT-4 Turbo as judge matched the experts' top two. Bradley-Terry scores: GPT-4 Turbo 0.179, humans 0.119, Claude 3 Opus 0.000 (reference), Gemini Pro (Bard) -0.819 and Command R+ -1.267.",
+     "quote": "Inspired by autoevaluation we repeat our evaluation using GPT-4 for providing preferences.",
+     "page": "5"
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q2",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "In blind head-to-head comparisons on OpenReview papers, GPT-4 Turbo chose human reviews 60% of the time and its own 40%, even though it ranked its own reviews first overall.",
+     "quote": "Figure 5: Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on GPT 4 Turbo preferences.",
+     "page": "5"
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "type": "EVD",
+     "source_id": "F5",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q5",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "Humans averaged 5.88 on recommendations. GPT-4 averaged 7.21 with the paper and form, 7.58 after adding the reviewer guide, 7.62 with ethics and conduct codes, 4.61 with area-chair guidance and 5.56 with prior-year conference stats.",
+     "quote": "The human reviewers have an average recommendation score of 5.88, with a standard deviation 1.61.",
+     "page": "13"
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "type": "EVD",
+     "source_id": "F6",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q5",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "With full conference context (P5), mean scores for GPT-4 vs humans were 2.81 vs 3.18 for correctness, 2.84 vs 2.52 for technical novelty, 2.84 vs 2.56 for empirical novelty and 3.84 vs 3.57 for confidence.",
+     "quote": "Figure 14: Ablation of in-context LLM review scores: Average and standard deviation scores of the human reviewers and LLM review for paper correctness, technical novelty and significance, empirical novelty and significance, overall recommendation score, and confidence.",
+     "page": "13"
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "type": "EVD",
+     "source_id": "F8",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "On a random 5% of ICLR 2023 papers, judges rated score explanations from 0 to 5. For human vs GPT-4 P5 reviews, mean ± SD was 4.80 ± 0.39 vs 4.76 ± 0.51 from experts and 4.27 ± 0.65 vs 4.65 ± 0.52 from GPT-4.",
+     "quote": "How well does the review explain the score? 4.80±0.39 4.76±0.51 4.27±0.65 4.65±0.52",
+     "page": "14"
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "On a random 5% of ICLR 2023 papers, judges rated guidance for authors from 0 to 5. For human vs GPT-4 P5 reviews, mean ± SD was 4.66 ± 0.51 vs 4.79 ± 0.71 from experts and 4.14 ± 0.50 vs 4.27 ± 0.45 from GPT-4.",
+     "quote": "How well does the review guide the authors to improve the paper? 4.66±0.51 4.79±0.71 4.14±0.50 4.27±0.45",
+     "page": "14"
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "type": "EVD",
+     "source_id": "F10",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "On a random 5% of ICLR 2023 papers, judges rated paper-specific content from 0 to 5. For human vs GPT-4 P5 reviews, mean ± SD was 4.53 ± 0.79 vs 4.68 ± 0.82 from experts and 4.97 ± 0.16 vs 4.95 ± 0.22 from GPT-4.",
+     "quote": "Does the review contain content specific to the paper? 4.53±0.79 4.68±0.82 4.97±0.16 4.95±0.22",
+     "page": "14"
+    },
+    "E-F11": {
+     "id": "E-F11",
+     "type": "EVD",
+     "source_id": "F11",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q5",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "On ICLR 2023 papers, GPT-4 P5 scored 1 paper high that humans scored low on average and 4 the reverse (low ≤3, high ≥7). At looser cutoffs (low ≤4, high ≥6), the counts were 8 and 22, respectively.",
+     "quote": "One paper that the LLM accepted with a score of at least 7 was rejected by the average of the human reviewers with a score of at most 3. Four papers that the LLM rejected with a score of at most 3 were accepted by the human reviewers with a score of at least 7.",
+     "page": "14"
+    },
+    "E-F12": {
+     "id": "E-F12",
+     "type": "EVD",
+     "source_id": "F12",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q4",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4 scored all 18 papers 1 to 5 points lower after claims were overstated. Scores sometimes stayed flat or rose after edits that added technical flaws, dropped baseline comparisons or weakened ablation studies.",
+     "quote": "Figure 16: Heatmap of difference between LLM review scores with and without errors, by magnitude over errors categories and papers (green is better).",
+     "page": "16"
+    },
+    "E-F14": {
+     "id": "E-F14",
+     "type": "EVD",
+     "source_id": "F14",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4 extracted and matched points across reviews of the same paper. Human and GPT-4 reviews shared 3.67 points on average (SD 1.58, up to 6), compared with 3.05 (SD 1.56) for pairs of human reviews.",
+     "quote": "The average overlap between human reviewers and the LLM is 3.67, with a standard deviation of 1.58, which is higher than the human-human average, suggesting that the LLM often aligns better with multiple points raised by human reviewers.",
+     "page": "29"
+    },
+    "E-F15": {
+     "id": "E-F15",
+     "type": "EVD",
+     "source_id": "F15",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "Weighted Jaccard similarity averaged 0.214 across sets of shared review points, not whole reviews. Within human–GPT-4 overlap sets it ranged from 0.19 to 0.26; within human–human overlap sets it ranged from 0.18 to 0.26.",
+     "quote": "The average weighted Jaccard similarity across all pairs is 0.214.",
+     "page": "29"
+    },
+    "E-F16": {
+     "id": "E-F16",
+     "type": "EVD",
+     "source_id": "F16",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q7"
+     ],
+     "supports_EVD": [],
+     "statement": "People who chose to give feedback on Papers with Reviews rated OpenReviewer reviews 5 to 7 on a 1 to 7 quality scale. The study gave no response count or comparison group.",
+     "quote": "The histogram shows the distribution of human feedback scores collected from the site Papers with Reviews. The scores range from 5 to 7, indicating that most reviews are rated very good to exceptional.",
+     "page": "11"
+    }
+   },
+   "r1_writing_rules": {
+    "E-F1": {
+     "chars": 228,
+     "fk_grade": 7.2,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F2": {
+     "chars": 174,
+     "fk_grade": 14.9,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "73"
+     ],
+     "readability_ok": false,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F3": {
+     "chars": 212,
+     "fk_grade": 6.3,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F4": {
+     "chars": 173,
+     "fk_grade": 14.2,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "40",
+      "60"
+     ],
+     "readability_ok": false,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F5": {
+     "chars": 232,
+     "fk_grade": 7.8,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F6": {
+     "chars": 205,
+     "fk_grade": 5.2,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F8": {
+     "chars": 208,
+     "fk_grade": 1.5,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F9": {
+     "chars": 210,
+     "fk_grade": 1.0,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F10": {
+     "chars": 212,
+     "fk_grade": 2.4,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F11": {
+     "chars": 197,
+     "fk_grade": 7.6,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F12": {
+     "chars": 212,
+     "fk_grade": 12.7,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F14": {
+     "chars": 199,
+     "fk_grade": 4.1,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F15": {
+     "chars": 220,
+     "fk_grade": 7.1,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F16": {
+     "chars": 171,
+     "fk_grade": 8.4,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    }
+   }
+  },
+  "neon": {
+   "r0": {},
+   "r0_writing_rules": {},
+   "critiques": [
+    {
+     "draft": "A",
+     "node": "E-F6",
+     "problem": "Exceeds the 247-character limit (256 characters) and states GPT-4 scored higher on confidence while omitting the confidence scores (3.84 vs 3.57).",
+     "evidence": "writing_rules (chars: 256, length_ok: false) and F6 numbers (GPT-4 P5 mean confidence: 3.84; Human mean confidence: 3.57).",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F12",
+     "problem": "Exceeds both the 247-character limit (249 characters) and readability threshold (FK grade 22.0) in one long sentence, and uses a Unicode minus sign (−2).",
+     "evidence": "writing_rules (chars: 249, length_ok: false, fk_grade: 22.0, readability_ok: false) and F12 numbers (value: -2).",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F1",
+     "problem": "Uses a Unicode minus sign (−0.522), causing the automatic check to flag .522 as not matching the card, and omits the page number.",
+     "evidence": "writing_rules (numbers_not_on_card: [\".522\"]) and F1 numbers (value: \"-0.522\", pdf_page: 5).",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F3",
+     "problem": "Uses Unicode minus signs (−0.819, −1.267), causing the automatic check to flag .819 and 1.267 as not matching the card, and omits the page number.",
+     "evidence": "writing_rules (numbers_not_on_card: [\".819\", \"1.267\"]) and F3 numbers (values: \"-0.819\", \"-1.267\", pdf_page: 5).",
+     "severity": "major"
+    },
+    {
+     "draft": "B",
+     "node": "E-F11",
+     "problem": "Fails the readability check (FK grade 14.8) because all thresholds and counts are packed into one long sentence.",
+     "evidence": "writing_rules (fk_grade: 14.8, readability_ok: false).",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F16",
+     "problem": "Fails the readability check (FK grade 17.7) due to a dense sentence and adds the word \"bespoke\", which is not supported by the extraction.",
+     "evidence": "writing_rules (fk_grade: 17.7, readability_ok: false) and F16 fields (I, statement).",
+     "severity": "major"
+    },
+    {
+     "draft": "B",
+     "node": "E-F1",
+     "problem": "Omits the Bradley-Terry scores for Command R+ (0.277), Claude 3 Opus (0.000), and Gemini Pro (Bard) (-0.522).",
+     "evidence": "F1 numbers and statement.",
+     "severity": "minor"
+    },
+    {
+     "draft": "B",
+     "node": "E-F3",
+     "problem": "Omits the Bradley-Terry scores for Claude 3 Opus (0.000) and Gemini Pro (Bard) (-0.819).",
+     "evidence": "F3 numbers and statement.",
+     "severity": "minor"
+    },
+    {
+     "draft": "B",
+     "node": "E-F5",
+     "problem": "Omits the intermediate prompt-context means P2 (7.58) and P3 (7.62) from the ablation progression.",
+     "evidence": "F5 numbers (P2: 7.58, P3: 7.62).",
+     "severity": "minor"
+    },
+    {
+     "draft": "B",
+     "node": "E-F12",
+     "problem": "States \"change of -2 to 4 points\" without clarifying that negative values mean the flawed paper scored higher than the original, and omits baseline-comparison and ablation-study flaws that also had non-positive differences.",
+     "evidence": "F12 statement, O, and numbers (Lack of Baseline Comparisons Paper 18: -2; Insufficient Ablation Studies Paper 18: -1).",
+     "severity": "minor"
+    },
+    {
+     "draft": "A",
+     "node": "E-F8",
+     "problem": "Omits the 0 to 5 rating scale (also omitted in E-F9 and E-F10) and leaves the page field blank across all 14 nodes.",
+     "evidence": "F8, F9, and F10 numbers (Rating scale minimum: 0, maximum: 5, pdf_page: 14).",
+     "severity": "minor"
+    },
+    {
+     "draft": "B",
+     "node": "E-F15",
+     "problem": "Does not clarify that Figure 27 compares sets of overlapping summary points rather than whole reviews, and E-F14 uses the abbreviation \"SD\" instead of spelling out \"standard deviation\".",
+     "evidence": "F15 statement and F14 numbers.",
+     "severity": "minor"
+    }
+   ],
+   "r1": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "On 150 OpenReview papers, 5 human experts compared anonymous reviews in pairs. GPT-4 Turbo ranked first (Bradley-Terry score 0.558), ahead of humans (0.501), Command R+ (0.277), Claude 3 Opus (0.000), and Gemini Pro (Bard) (-0.522).",
+     "quote": "To evaluate the quality of the LLM-generated reviews, five expert evaluators were provided with 150 papers together with two anonymous reviews for each paper.",
+     "page": "4"
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "In anonymous head-to-head comparisons of paper reviews judged by human experts, human reviews beat GPT-4 Turbo reviews (win rate 0.73 vs 0.27), even though GPT-4 Turbo ranked first overall.",
+     "quote": "Figure 4: Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on human preferences.",
+     "page": "4"
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q2",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "On 150 OpenReview papers with GPT-4 Turbo as pairwise judge, the top two matched human rankings: GPT-4 Turbo (0.179) and humans (0.119), followed by Claude 3 Opus (0.000), Gemini Pro (Bard) (-0.819), and Command R+ (-1.267).",
+     "quote": "Inspired by autoevaluation we repeat our evaluation using GPT-4 for providing preferences.",
+     "page": "5"
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q2",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "In anonymous head-to-head comparisons of paper reviews judged by GPT-4 Turbo, human reviews beat GPT-4 Turbo reviews (win rate 0.60 vs 0.40), even though GPT-4 Turbo ranked first overall.",
+     "quote": "Figure 5: Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on GPT 4 Turbo preferences.",
+     "page": "5"
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "type": "EVD",
+     "source_id": "F5",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q5",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "On academic papers, GPT-4 gave higher mean recommendation scores than humans (5.88) across three prompt contexts (7.21, 7.58, 7.62). Adding area-chair guidelines dropped GPT-4 to 4.61, and adding prior-year statistics raised it to 5.56.",
+     "quote": "The human reviewers have an average recommendation score of 5.88, with a standard deviation 1.61.",
+     "page": "13"
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "type": "EVD",
+     "source_id": "F6",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q5",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "With full conference context (P5) on open-review papers, GPT-4 scored lower than humans on correctness (mean 2.81 vs 3.18) and higher on technical novelty (2.84 vs 2.52), empirical novelty (2.84 vs 2.56), and confidence (3.84 vs 3.57).",
+     "quote": "Figure 14: Ablation of in-context LLM review scores: Average and standard deviation scores of the human reviewers and LLM review for paper correctness, technical novelty and significance, empirical novelty and significance, overall recommendation score, and confidence.",
+     "page": "13"
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "type": "EVD",
+     "source_id": "F8",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "On a random 5% sample of ICLR 2023 papers (0 to 5 scale), human judges rated score explanations closely for human (mean 4.80) and GPT-4 P5 reviews (4.76). GPT-4 as judge rated human reviews lower than its own (4.27 vs 4.65).",
+     "quote": "How well does the review explain the score? 4.80±0.39 4.76±0.51 4.27±0.65 4.65±0.52",
+     "page": "14"
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "On a random 5% sample of ICLR 2023 papers (0 to 5 scale), both human judges and GPT-4 rated GPT-4 P5 reviews higher than human reviews for guiding paper improvements (means: humans 4.79 vs 4.66; GPT-4 4.27 vs 4.14).",
+     "quote": "How well does the review guide the authors to improve the paper? 4.66±0.51 4.79±0.71 4.14±0.50 4.27±0.45",
+     "page": "14"
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "type": "EVD",
+     "source_id": "F10",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "On a random 5% sample of ICLR 2023 papers (0 to 5 scale), human judges rated GPT-4 P5 reviews higher than human reviews for paper-specific content (mean 4.68 vs 4.53). GPT-4 rated both near ceiling (P5 4.95, human 4.97).",
+     "quote": "Does the review contain content specific to the paper? 4.53±0.79 4.68±0.82 4.97±0.16 4.95±0.22",
+     "page": "14"
+    },
+    "E-F11": {
+     "id": "E-F11",
+     "type": "EVD",
+     "source_id": "F11",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q5",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "On ICLR 2023 papers, GPT-4 P5 disagreed with average human ratings mostly by rejecting accepted papers. At cutoffs of 7 or more vs 3 or less, it wrongly rejected 4 and accepted 1. At 6 or more vs 4 or less, it wrongly rejected 22 and accepted 8.",
+     "quote": "One paper that the LLM accepted with a score of at least 7 was rejected by the average of the human reviewers with a score of at most 3. Four papers that the LLM rejected with a score of at most 3 were accepted by the human reviewers with a score of at least 7.",
+     "page": "14"
+    },
+    "E-F12": {
+     "id": "E-F12",
+     "type": "EVD",
+     "source_id": "F12",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q4",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4 reviewed 18 papers before and after deliberate flaws were added. Overclaiming lowered every paper's score by 1 to 5 points. Some technical, baseline, and ablation flaws had no penalty or raised the score by up to 2 points.",
+     "quote": "Figure 16: Heatmap of difference between LLM review scores with and without errors, by magnitude over errors categories and papers (green is better).",
+     "page": "16"
+    },
+    "E-F14": {
+     "id": "E-F14",
+     "type": "EVD",
+     "source_id": "F14",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "When GPT-4 matched summary points across paper reviews, GPT-4 and human reviews shared more points than pairs of human reviews (mean 3.67, standard deviation 1.58, up to 6; vs 3.05, standard deviation 1.56).",
+     "quote": "The average overlap between human reviewers and the LLM is 3.67, with a standard deviation of 1.58, which is higher than the human-human average, suggesting that the LLM often aligns better with multiple points raised by human reviewers.",
+     "page": "29"
+    },
+    "E-F15": {
+     "id": "E-F15",
+     "type": "EVD",
+     "source_id": "F15",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q6"
+     ],
+     "supports_EVD": [],
+     "statement": "Using GPT-4 to compare sets of overlapping review points (not whole paper reviews), weighted Jaccard similarity averaged 0.214 overall. Human-human sets (0.26, 0.18, 0.26) were similar to human-LLM sets (0.26, 0.19, 0.24).",
+     "quote": "The average weighted Jaccard similarity across all pairs is 0.214.",
+     "page": "29"
+    },
+    "E-F16": {
+     "id": "E-F16",
+     "type": "EVD",
+     "source_id": "F16",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q7"
+     ],
+     "supports_EVD": [],
+     "statement": "Voluntary users on Papers with Reviews rated OpenReviewer's paper reviews from 5 to 7 on a 1 to 7 quality scale, with no ratings from 1 to 4. No comparator was reported.",
+     "quote": "The histogram shows the distribution of human feedback scores collected from the site Papers with Reviews. The scores range from 5 to 7, indicating that most reviews are rated very good to exceptional.",
+     "page": "11"
+    }
+   },
+   "r1_writing_rules": {
+    "E-F1": {
+     "chars": 232,
+     "fk_grade": 7.8,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F2": {
+     "chars": 189,
+     "fk_grade": 9.3,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F3": {
+     "chars": 224,
+     "fk_grade": 5.0,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F4": {
+     "chars": 187,
+     "fk_grade": 8.9,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F5": {
+     "chars": 236,
+     "fk_grade": 8.1,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F6": {
+     "chars": 235,
+     "fk_grade": 7.2,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F8": {
+     "chars": 224,
+     "fk_grade": 4.1,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F9": {
+     "chars": 215,
+     "fk_grade": 4.3,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F10": {
+     "chars": 220,
+     "fk_grade": 4.7,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F11": {
+     "chars": 245,
+     "fk_grade": 8.5,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F12": {
+     "chars": 228,
+     "fk_grade": 9.5,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F14": {
+     "chars": 207,
+     "fk_grade": 5.6,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F15": {
+     "chars": 222,
+     "fk_grade": 9.1,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F16": {
+     "chars": 169,
+     "fk_grade": 10.8,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    }
+   }
+  }
+ },
+ "single": {
+  "author": "sonnet",
+  "nodes": {
+   "E-F7": {
+    "id": "E-F7",
+    "type": "EVD",
+    "source_id": "F7",
+    "tier": "secondary",
+    "answers_QUE": [
+     "Q-Q5"
+    ],
+    "supports_EVD": [
+     "E-F5",
+     "E-F6"
+    ],
+    "statement": "GPT-4 given all venue documents (P5) gave open-review conference research reports a mean overall recommendation of 5.58 versus 5.92 for human reviewers, and a higher mean confidence (3.85 versus 3.67).",
+    "quote": "Figures 30 and 31 show that GPT-4 P5 score distributions are similar to human scores for correctness, technical and empirical novelty, and significance; however, they are skewed to higher values compared with the human distributions for confidence.",
+    "page": "36"
+   },
+   "E-F13": {
+    "id": "E-F13",
+    "type": "EVD",
+    "source_id": "F13",
+    "tier": "secondary",
+    "answers_QUE": [
+     "Q-Q4"
+    ],
+    "supports_EVD": [
+     "E-F12"
+    ],
+    "statement": "GPT-4 scored one original research report 7; after edits its score fell to 5 (deleted related work), 5 (removed citations), 5 (changed equations), 4 (removed baselines) and 3 (added overclaiming).",
+    "quote": "Figures 18, 19, 20, 21, 22, 23, 24, 25, 26 show side-by-side examples of an original paper (which received a review score of 7) and edits deleting related work (reducing the score to 5), removing baseline comparisons (reducing the score to 4), removing citations (reducing the score to 5), modifying equations (reducing the score to 5), and over-claiming (reducing the score to 3).",
+    "page": "15"
+   },
+   "E-F17": {
+    "id": "E-F17",
+    "type": "EVD",
+    "source_id": "F17",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F5",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11"
+    ],
+    "statement": "The authors collected open-review conference research reports: 7,404 from ICLR 2024, 4,955 from ICLR 2023, 12,345 from NeurIPS 2023 and 10,411 from NeurIPS 2022.",
+    "quote": "ICLR 2024 7404",
+    "page": "10"
+   },
+   "E-F18": {
+    "id": "E-F18",
+    "type": "EVD",
+    "source_id": "F18",
+    "tier": "tertiary",
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "The Papers with Reviews system collects and automatically reviews about 500 arXiv research reports a day and about 1,000 open-access Nature journal research reports a month.",
+    "quote": "We deploy a system called Papers with Reviews illustrated in Figure 2 that collects around five hundred academic papers daily from arXiv and around a thousand open-access Nature journal papers monthly.",
+    "page": "3"
+   },
+   "E-F19": {
+    "id": "E-F19",
+    "type": "EVD",
+    "source_id": "F19",
+    "tier": "tertiary",
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Conference submissions grew 12.3% at AAAI (8,777 to 9,862), 18.6% at NeurIPS (10,411 to 12,345), and 12.2% at CVPR (8,161 to 9,155), then another 25.8% at CVPR (to 11,532).",
+    "quote": "Number of submissions to AAAI grew by 12.3% from 8,777 in 2023 to 9,862 in 2024, NeurIPS grew by 18.6% from 10,411 in 2022 to 12,345 in 2023, and the number of submissions to CVPR grew by 12.2% from 8,161 in 2022 to 9,155 in 2023 and by another 25.8% to 11,532 in 2024.",
+    "page": "10"
+   },
+   "Q-Q1": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How do LLM-generated peer reviews compare to human-generated peer reviews in quality?",
+    "original_wording": "We evaluate the alignment of automatic paper reviews with human reviews using an arena of human preferences by pairwise comparisons."
+   },
+   "Q-Q2": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "How well do LLM-based automatic evaluations of peer reviews agree with human preferences?",
+    "original_wording": "Gathering human preference may be time-consuming; therefore, we also use an LLM to automatically evaluate reviews to increase sample efficiency while reducing bias."
+   },
+   "Q-Q3": {
+    "id": "Q-Q3",
+    "type": "QUE",
+    "source_id": "Q3",
+    "title": "How accurately can LLMs predict which peer reviews humans will prefer?",
+    "original_wording": "In addition to evaluating human and LLM preferences among LLM reviews, we fine-tune an LLM to predict human preferences, predicting which reviews humans will prefer in a head-to-head battle between LLMs."
+   },
+   "Q-Q4": {
+    "id": "Q-Q4",
+    "type": "QUE",
+    "source_id": "Q4",
+    "title": "How well can LLMs identify errors in research reports?",
+    "original_wording": "We artificially introduce errors into papers and analyze the LLM’s responses to identify limitations, use adaptive review questions, meta prompting, role-playing, integrate visual and textual analysis, use venue-specific reviewing materials, and predict human preferences, improving upon the limitations of the traditional review processes."
+   },
+   "Q-Q5": {
+    "id": "Q-Q5",
+    "type": "QUE",
+    "source_id": "Q5",
+    "title": "How closely do LLM peer review scores match human reviewers' scores?",
+    "original_wording": "We mitigate the risks of misuse, inflated review scores, overconfident ratings, and skewed score distributions by augmenting the LLM with multiple documents, including the review form, reviewer guide, code of ethics and conduct, area chair guidelines, and previous year statistics, by finding which errors and shortcomings of the paper may be detected by automated reviews, and evaluating pairwise reviewer preferences."
+   },
+   "Q-Q6": {
+    "id": "Q-Q6",
+    "type": "QUE",
+    "source_id": "Q6",
+    "title": "How well can LLMs review research reports?",
+    "original_wording": "2. Four evaluation methods: (i) Human evaluation; (ii) Automatic LLM evaluation; (iii) Automatic LLM prediction of human preferences; and (iv) Automatic discovery of LLM review limitations, using synthesis and analysis to map errors and shortcomings in LLM based reviewing."
+   },
+   "Q-Q7": {
+    "id": "Q-Q7",
+    "type": "QUE",
+    "source_id": "Q7",
+    "title": "How do users rate the quality and trustworthiness of LLM-generated peer reviews?",
+    "original_wording": "4. User feedback: Evaluating quality and trustworthiness."
+   },
+   "C-C1": {
+    "id": "C-C1",
+    "type": "CLM",
+    "source_id": "C1",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q6"
+    ],
+    "statement": "LLM-generated reviews align well with human reviewers in blind human evaluation and in automatic GPT-4 comparison.",
+    "quote": "LLM-generated reviews align well with human reviewers when evaluated by blind human evaluation and an automatic GPT-4 comparison.",
+    "supports": [
+     "E-F1",
+     "E-F3",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F14",
+     "E-F15"
+    ]
+   },
+   "C-C2": {
+    "id": "C-C2",
+    "type": "CLM",
+    "source_id": "C2",
+    "answers_QUE": [
+     "Q-Q5",
+     "Q-Q6"
+    ],
+    "statement": "When given information about previous editorial decisions and venue documents, GPT-4 review scores align well with human reviewers.",
+    "quote": "When supplied with information about previous editorial decisions, the LLM aligns well with human reviewers.",
+    "supports": [
+     "E-F5",
+     "E-F6",
+     "E-F7"
+    ]
+   },
+   "C-C3": {
+    "id": "C-C3",
+    "type": "CLM",
+    "source_id": "C3",
+    "answers_QUE": [
+     "Q-Q4",
+     "Q-Q6"
+    ],
+    "statement": "The LLM detects some specific errors well, such as overclaiming, but not others, such as cases where authors needed to follow expected norms.",
+    "quote": "Furthermore, the LLM performs well in detecting specific errors and shortcomings, such as overclaiming, but not others, such as detecting cases in which the authors needed to follow expected norms.",
+    "supports": [
+     "E-F12",
+     "E-F13"
+    ]
+   },
+   "V-V1": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "The venue documents that keep GPT-4 scores calibrated (previous statistics, guidelines, ethics codes, review forms) must be updated every year.",
+    "quote": "These venue-dependent documents result in our review score distributions being similar to human distributions and yielding quality reviews using the full range of scores; however, they require yearly updates.",
+    "applies_to": [
+     "E-F5",
+     "E-F6",
+     "E-F7"
+    ]
+   },
+   "V-V2": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "Predicting which reviews humans prefer is limited because different people prefer different reviews.",
+    "quote": "A problem with applying the prediction of human preferences to reviews is that different people may prefer different reviews.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4"
+    ]
+   },
+   "V-V3": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "LLM evaluators can show biases, such as favoring the first option or longer answers, that may distort their judgments.",
+    "quote": "LLMs exhibit various biases that can affect their judgment. For instance, models may exhibit position bias, favoring the first option presented, or verbosity bias, where longer, more detailed responses are preferred irrespective of quality (Liu et al. 2024); (Saito et al. 2023).",
+    "applies_to": [
+     "E-F3",
+     "E-F4",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F14",
+     "E-F15"
+    ]
+   },
+   "V-V4": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "The LLM's error detection varies from paper to paper, yet it usually gives itself a high confidence score.",
+    "quote": "The ability of the LLM also varies for different papers. The LLM usually give itself a high confidence score in its rating, therefore knowing these difference values for each paper is essential for understanding which parts of the review can be trusted.",
+    "applies_to": [
+     "E-F6",
+     "E-F7",
+     "E-F12"
+    ]
+   },
+   "V-V5": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "Even with full venue documents, GPT-4 confidence scores are skewed higher than human confidence scores.",
+    "quote": "Figures 30 and 31 show that GPT-4 P5 score distributions are similar to human scores for correctness, technical and empirical novelty, and significance; however, they are skewed to higher values compared with the human distributions for confidence.",
+    "applies_to": [
+     "E-F6",
+     "E-F7"
+    ]
+   },
+   "V-V6": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "Relying only on LLMs for reviewing risks evaluation bias, favoritism toward similar LLMs, bias against some user groups, misinformation and hallucinations.",
+    "quote": "Problems with solely using LLMs include evaluation bias, the risk of LLMs favoring results from similar LLMs, potential bias against specific user groups, misinformation, and hallucinations.",
+    "applies_to": [
+     "E-F1",
+     "E-F3",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11",
+     "E-F12",
+     "E-F14"
+    ]
+   },
+   "V-V7": {
+    "id": "V-V7",
+    "type": "CVT",
+    "source_id": "V7",
+    "limitation": "Users found the automated review recommendations helpful for additions but not focused or specific enough.",
+    "quote": "Feedback suggests that while the reviews help propose additions to the papers, there is a balance to be struck with maintaining focus and conciseness, pointing out that recommendations could be more targeted and specific to enhance their utility.",
+    "applies_to": [
+     "E-F16"
+    ]
+   }
+  },
+  "writing_rules": {
+   "E-F7": {
+    "chars": 201,
+    "fk_grade": 9.1,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F13": {
+    "chars": 196,
+    "fk_grade": 19.3,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F17": {
+    "chars": 161,
+    "fk_grade": 11.3,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F18": {
+    "chars": 173,
+    "fk_grade": 16.4,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F19": {
+    "chars": 172,
+    "fk_grade": 2.2,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q1": {
+    "chars": 85,
+    "fk_grade": 13.7,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q2": {
+    "chars": 89,
+    "fk_grade": 12.2,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q3": {
+    "chars": 70,
+    "fk_grade": 9.1,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q4": {
+    "chars": 54,
+    "fk_grade": 7.6,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q5": {
+    "chars": 68,
+    "fk_grade": 9.1,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q6": {
+    "chars": 42,
+    "fk_grade": 4.0,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q7": {
+    "chars": 80,
+    "fk_grade": 10.7,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C1": {
+    "chars": 114,
+    "fk_grade": 15.7,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C2": {
+    "chars": 131,
+    "fk_grade": 15.7,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C3": {
+    "chars": 141,
+    "fk_grade": 12.4,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V1": {
+    "chars": 143,
+    "fk_grade": 15.2,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V2": {
+    "chars": 100,
+    "fk_grade": 14.0,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V3": {
+    "chars": 118,
+    "fk_grade": 10.5,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V4": {
+    "chars": 106,
+    "fk_grade": 11.1,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V5": {
+    "chars": 103,
+    "fk_grade": 11.5,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V6": {
+    "chars": 155,
+    "fk_grade": 17.3,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V7": {
+    "chars": 106,
+    "fk_grade": 15.4,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   }
+  },
+  "failed": false
+ },
+ "votes": {
+  "sol": {
+   "E-F1": {
+    "author": "sol",
+    "reason": "It preserves the sample size, judging design, and full ranking while identifying Claude 3 Opus as the reference."
+   },
+   "E-F2": {
+    "author": "sonnet",
+    "reason": "It preserves the reported win-rate proportions and names the Bradley-Terry metric behind the contrasting overall rank."
+   },
+   "E-F3": {
+    "author": "sol",
+    "reason": "It names the metric, gives all five coefficients, and identifies the reference while noting agreement on the top two."
+   },
+   "E-F4": {
+    "author": "neon",
+    "reason": "It specifies anonymous judging and preserves both reported win-rate proportions and the contrasting overall rank."
+   },
+   "E-F5": {
+    "author": "sol",
+    "reason": "It ties all five GPT-4 recommendation means to their specific prompt additions and retains the human baseline."
+   },
+   "E-F6": {
+    "author": "neon",
+    "reason": "It identifies the paper population and full prompt context while stating the direction and mean scores for all four dimensions."
+   },
+   "E-F8": {
+    "author": "sol",
+    "reason": "It preserves the random sampling, rating scale, and means and standard deviations for both review sources under both judges."
+   },
+   "E-F9": {
+    "author": "sol",
+    "reason": "It reports all four means and standard deviations in a consistent human-versus-GPT-4 order and retains the random sampling and rating scale."
+   },
+   "E-F10": {
+    "author": "sol",
+    "reason": "It retains the random sampling and all four means and standard deviations, including the near-ceiling scores from GPT-4 as judge."
+   },
+   "E-F11": {
+    "author": "sol",
+    "reason": "It states both threshold pairs and the direction of the disagreements without treating recommendation scores as actual acceptance decisions."
+   },
+   "E-F12": {
+    "author": "sol",
+    "reason": "It reports the consistent score penalty for overclaiming and identifies all three flaw categories in which scores sometimes stayed flat or rose."
+   },
+   "E-F14": {
+    "author": "sol",
+    "reason": "It makes clear that GPT-4 both extracted and matched points from reviews of the same paper and preserves both overlap summaries."
+   },
+   "E-F15": {
+    "author": "sol",
+    "reason": "It explicitly distinguishes similarity between overlap sets from similarity between whole reviews and accurately reports the overall mean and within-type ranges."
+   },
+   "E-F16": {
+    "author": "sonnet",
+    "reason": "It preserves the full observed rating pattern and notes that neither a comparison group nor a sample size was reported."
+   }
+  },
+  "sonnet": {
+   "E-F1": {
+    "author": "sol",
+    "reason": "All numbers are accurate, it flags Claude 3 Opus as the reference, and the quote supports the 150-paper, 5-expert setup."
+   },
+   "E-F2": {
+    "author": "sonnet",
+    "reason": "It states 0.73 vs 0.27 accurately and passes the writing rules, while A introduces a 73% figure that is not on the card and fails readability."
+   },
+   "E-F3": {
+    "author": "sol",
+    "reason": "It gives all five Bradley-Terry scores accurately, notes the match with the experts' top two, and is the most concise."
+   },
+   "E-F4": {
+    "author": "sonnet",
+    "reason": "It reports the 0.60 vs 0.40 win rate accurately, while A uses 60% and 40%, which are not on the card, and fails the checks."
+   },
+   "E-F5": {
+    "author": "sonnet",
+    "reason": "It states the direction relative to the human mean of 5.88 and the fall and rise across contexts, matching the finding statement exactly."
+   },
+   "E-F6": {
+    "author": "sol",
+    "reason": "It lists all eight means accurately as GPT-4 vs human pairs, with the shortest text and no unsupported additions."
+   },
+   "E-F8": {
+    "author": "sol",
+    "reason": "It is the most complete, with the mean ± SD for all four cells, and every value is accurate."
+   },
+   "E-F9": {
+    "author": "sol",
+    "reason": "It reports all four means with SDs accurately and completely."
+   },
+   "E-F10": {
+    "author": "sol",
+    "reason": "It includes all means and SDs for human and GPT-4 judges, all accurate."
+   },
+   "E-F11": {
+    "author": "sol",
+    "reason": "It gives both threshold pairs of counts accurately and neutrally, while C adds the judgmental word 'wrongly' and sits near the length limit."
+   },
+   "E-F12": {
+    "author": "neon",
+    "reason": "It correctly states the overclaiming drops of 1 to 5 points for all 18 papers and the no-penalty or up-to-2-point rise for technical, baseline and ablation edits."
+   },
+   "E-F14": {
+    "author": "sonnet",
+    "reason": "It gives accurate means, SD and maximum for both comparisons in clear, concise wording."
+   },
+   "E-F15": {
+    "author": "neon",
+    "reason": "It correctly says the comparison is of overlap sets rather than whole reviews, gives the 0.214 mean, and neutrally describes human-human and human-LLM values as similar."
+   },
+   "E-F16": {
+    "author": "sonnet",
+    "reason": "It is accurate and includes the absence of 1 to 4 scores and the missing sample size and comparator, in the most readable wording."
+   }
+  }
+ },
+ "finals": {
+  "E-F3": {
+   "node": {
+    "id": "E-F3",
+    "type": "EVD",
+    "source_id": "F3",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q6"
+    ],
+    "supports_EVD": [],
+    "statement": "GPT-4, used as judge of pairwise review preferences, ranked GPT-4 Turbo reviews first, human reviews second, then Claude 3 Opus, Gemini Pro (Bard) and Command R+ (Bradley-Terry coefficients = 0.179, 0.119, 0.000, -0.819, -1.267).",
+    "quote": "Inspired by autoevaluation we repeat our evaluation using GPT-4 for providing preferences.",
+    "page": "5"
+   },
+   "author": "sol",
+   "how": "Sol and Sonnet agree",
+   "writing_rules": {
+    "chars": 229,
+    "fk_grade": 7.1,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.811,
+     "numbers_in_source": 0.964
+    },
+    "score": 0.811,
+    "spread": 0.072
+   },
+   "rework": {
+    "model": "claude-opus-5-5",
+    "original": "On 150 OpenReview papers, GPT-4 Turbo as judge matched the experts' top two. Bradley-Terry scores: GPT-4 Turbo 0.179, humans 0.119, Claude 3 Opus 0.000 (reference), Gemini Pro (Bard) -0.819 and Command R+ -1.267.",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.467,
+      "numbers_in_source": 0.864
+     },
+     "score": 0.467,
+     "spread": 0.308
+    },
+    "numbers": [
+     {
+      "number": "150",
+      "found_in": "nowhere",
+      "where": "Only in the PICOST Population field. It is not in the span, the Numbers list or the screenshot."
+     },
+     {
+      "number": "0.179",
+      "found_in": "span",
+      "where": "Table 2, row 1 GPT-4 Turbo (April 9, 2024), Score; also in Numbers list and screenshot"
+     },
+     {
+      "number": "0.119",
+      "found_in": "span",
+      "where": "Table 2, row 2 Human, Score; also in Numbers list and screenshot"
+     },
+     {
+      "number": "0.000",
+      "found_in": "span",
+      "where": "Table 2, row 3 Claude 3 Opus, Score; also in Numbers list and screenshot"
+     },
+     {
+      "number": "-0.819",
+      "found_in": "span",
+      "where": "Table 2, row 4 Gemini Pro (Bard), Score; also in Numbers list and screenshot"
+     },
+     {
+      "number": "-1.267",
+      "found_in": "span",
+      "where": "Table 2, row 5 Command R+, Score; also in Numbers list and screenshot"
+     }
+    ],
+    "fidelity_problems": [
+     "judge called GPT-4 Turbo, but the span and screenshot name only GPT-4 as the preference provider",
+     "GPT-4 Turbo in Table 2 is a reviewer being ranked, not the judge",
+     "'matched the experts' top two' relies on Table 1, which is not in the material",
+     "'experts' not supported by the material",
+     "Claude 3 Opus labelled '(reference)' without support",
+     "N of 150 OpenReview papers not found in span, Numbers list or screenshot",
+     "does not say that reviews were the items being ranked"
+    ],
+    "verdict": "rewrite",
+    "proposal": "GPT-4, used as judge of pairwise review preferences, ranked GPT-4 Turbo reviews first, human reviews second, then Claude 3 Opus, Gemini Pro (Bard) and Command R+ (Bradley-Terry coefficients = 0.179, 0.119, 0.000, -0.819, -1.267).",
+    "note": "N (150 OpenReview submissions) and the comparison with the human-expert ranking in Table 1 appear only in the PICOST. If you want them in the statement, add a span covering the sample size and Table 1, then confirm whether the judge was GPT-4 or GPT-4 Turbo.",
+    "accepted": true,
+    "writing_rules_after": {
+     "chars": 229,
+     "fk_grade": 7.1,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "dm_after": {
+     "means": {
+      "fidelity": 0.811,
+      "numbers_in_source": 0.964
+     },
+     "score": 0.811,
+     "spread": 0.072
+    }
+   },
+   "detail_check": {
+    "checker": "sonnet",
+    "node": "E-F3",
+    "details": [
+     {
+      "detail": "150 OpenReview papers",
+      "verdict": "supported",
+      "words": "P: 150 OpenReview conference submissions"
+     },
+     {
+      "detail": "GPT-4 Turbo as judge matched the experts' top two (GPT-4 Turbo first, humans second)",
+      "verdict": "supported",
+      "words": "1 GPT-4 Turbo (April 9, 2024) 0.179; 2 Human 0.119; same top two as Table 1"
+     },
+     {
+      "detail": "GPT-4 Turbo 0.179, humans 0.119",
+      "verdict": "supported",
+      "words": "1 GPT-4 Turbo (April 9, 2024) 0.179 / 2 Human 0.119"
+     },
+     {
+      "detail": "Claude 3 Opus 0.000 (reference)",
+      "verdict": "supported",
+      "words": "3 Claude 3 Opus 0.000"
+     },
+     {
+      "detail": "Gemini Pro (Bard) -0.819, Command R+ -1.267",
+      "verdict": "supported",
+      "words": "4 Gemini Pro (Bard) -0.819; 5 Command R+ -1.267"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass (reworked by claude-opus-5-5)"
+  },
+  "E-F11": {
+   "node": {
+    "id": "E-F11",
+    "type": "EVD",
+    "source_id": "F11",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q5",
+     "Q-Q6"
+    ],
+    "supports_EVD": [],
+    "statement": "On ICLR 2023 papers, GPT-4 P5 scored 1 paper high that humans scored low on average and 4 the reverse (low ≤3, high ≥7). At looser cutoffs (low ≤4, high ≥6), the counts were 8 and 22, respectively.",
+    "quote": "One paper that the LLM accepted with a score of at least 7 was rejected by the average of the human reviewers with a score of at most 3. Four papers that the LLM rejected with a score of at most 3 were accepted by the human reviewers with a score of at least 7.",
+    "page": "14"
+   },
+   "author": "sol",
+   "how": "Sol and Sonnet agree",
+   "writing_rules": {
+    "chars": 197,
+    "fk_grade": 7.6,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.827,
+     "numbers_in_source": 0.933
+    },
+    "score": 0.827,
+    "spread": 0.177
+   },
+   "detail_check": {
+    "checker": "sonnet",
+    "node": "E-F11",
+    "details": [
+     {
+      "detail": "ICLR 2023 papers, GPT-4 P5",
+      "verdict": "supported",
+      "words": "T: ICLR 2023; I: GPT-4 with context P5"
+     },
+     {
+      "detail": "1 paper scored high (≥7) by GPT-4 and low (≤3) by humans",
+      "verdict": "supported",
+      "words": "One paper that the LLM accepted with a score of at least 7 was rejected by the average of the human reviewers with a score of at most 3."
+     },
+     {
+      "detail": "4 papers in the reverse direction (GPT-4 ≤3, humans ≥7)",
+      "verdict": "supported",
+      "words": "Four papers that the LLM rejected with a score of at most 3 were accepted by the human reviewers with a score of at least 7."
+     },
+     {
+      "detail": "Looser cutoffs (≤4, ≥6): 8 and 22 respectively",
+      "verdict": "supported",
+      "words": "Eight papers that the LLM accepted with a score of at least 6 ... at most 4. 22 papers that the LLM rejected with a score of at most 4 ... at least 6."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F9": {
+   "node": {
+    "id": "E-F9",
+    "type": "EVD",
+    "source_id": "F9",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q6"
+    ],
+    "supports_EVD": [],
+    "statement": "On a random 5% of ICLR 2023 papers, judges rated guidance for authors from 0 to 5. For human vs GPT-4 P5 reviews, mean ± SD was 4.66 ± 0.51 vs 4.79 ± 0.71 from experts and 4.14 ± 0.50 vs 4.27 ± 0.45 from GPT-4.",
+    "quote": "How well does the review guide the authors to improve the paper? 4.66±0.51 4.79±0.71 4.14±0.50 4.27±0.45",
+    "page": "14"
+   },
+   "author": "sol",
+   "how": "Sol and Sonnet agree",
+   "writing_rules": {
+    "chars": 210,
+    "fk_grade": 1.0,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.783,
+     "numbers_in_source": 0.926
+    },
+    "score": 0.783,
+    "spread": 0.211
+   },
+   "detail_check": {
+    "checker": "sonnet",
+    "node": "E-F9",
+    "details": [
+     {
+      "detail": "Random 5% of ICLR 2023 papers",
+      "verdict": "supported",
+      "words": "randomized sample of 5% of the papers"
+     },
+     {
+      "detail": "Guidance for authors rated 0 to 5",
+      "verdict": "supported",
+      "words": "Rating scale 0–5; How well does the review guide the authors to improve the paper?"
+     },
+     {
+      "detail": "Experts: human 4.66 ± 0.51 vs P5 4.79 ± 0.71",
+      "verdict": "supported",
+      "words": "4.66±0.51 4.79±0.71"
+     },
+     {
+      "detail": "GPT-4 as judge: human 4.14 ± 0.50 vs P5 4.27 ± 0.45",
+      "verdict": "supported",
+      "words": "4.14±0.50 4.27±0.45"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F2": {
+   "node": {
+    "id": "E-F2",
+    "type": "EVD",
+    "source_id": "F2",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q6"
+    ],
+    "supports_EVD": [],
+    "statement": "GPT-4 Turbo reviews lost to human reviews in anonymous pairwise comparisons of reviews of the same papers judged by human experts (win rate = 0.27 for GPT-4 Turbo, 0.73 for human reviews).",
+    "quote": "Figure 4: Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on human preferences.",
+    "page": "4"
+   },
+   "author": "sonnet",
+   "how": "Sol and Sonnet agree",
+   "writing_rules": {
+    "chars": 188,
+    "fk_grade": 7.7,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.721,
+     "numbers_in_source": 0.847
+    },
+    "score": 0.721,
+    "spread": 0.246
+   },
+   "rework": {
+    "model": "claude-opus-5-5",
+    "original": "In blind pairwise matches judged by human experts, human reviews beat GPT-4 Turbo reviews (win rate 0.73 vs 0.27), even though GPT-4 Turbo ranked first overall by Bradley-Terry score.",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.361,
+      "numbers_in_source": 0.875
+     },
+     "score": 0.361,
+     "spread": 0.277
+    },
+    "numbers": [
+     {
+      "number": "0.73",
+      "found_in": "numbers_list",
+      "where": "Figure 4, row human, column gpt4, page 4"
+     },
+     {
+      "number": "0.27",
+      "found_in": "numbers_list",
+      "where": "Figure 4, row gpt4, column human, page 4"
+     }
+    ],
+    "fidelity_problems": [
+     "claim that GPT-4 Turbo ranked first overall by Bradley-Terry score is not in the span, Numbers list or finding",
+     "no N, field or data source given (the material does not supply them)"
+    ],
+    "verdict": "rewrite",
+    "proposal": "GPT-4 Turbo reviews lost to human reviews in anonymous pairwise comparisons of reviews of the same papers judged by human experts (win rate = 0.27 for GPT-4 Turbo, 0.73 for human reviews).",
+    "note": "I removed the unsupported Bradley-Terry ranking claim. Please check the paper for the number of papers or comparisons, the field, and the data source, and confirm that the label 'gpt4' refers to GPT-4 Turbo.",
+    "accepted": true,
+    "writing_rules_after": {
+     "chars": 188,
+     "fk_grade": 7.7,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "dm_after": {
+     "means": {
+      "fidelity": 0.721,
+      "numbers_in_source": 0.847
+     },
+     "score": 0.721,
+     "spread": 0.246
+    }
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F2",
+    "details": [
+     {
+      "detail": "Blind pairwise comparisons were judged by human experts",
+      "verdict": "supported",
+      "words": "five expert evaluators were provided with 150 papers together with two anonymous reviews for each paper"
+     },
+     {
+      "detail": "Human reviews won 0.73 of direct matches against GPT-4 Turbo, versus 0.27 for GPT-4 Turbo",
+      "verdict": "supported",
+      "words": "Figure 4: Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on human preferences; human × gpt4: 0.73; gpt4 × human: 0.27"
+     },
+     {
+      "detail": "GPT-4 Turbo nevertheless ranked first overall by Bradley–Terry score",
+      "verdict": "supported",
+      "words": "1 GPT-4 Turbo (April 9, 2024) 0.558; 2 Human 0.501"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass (reworked by claude-opus-5-5)"
+  },
+  "E-F8": {
+   "node": {
+    "id": "E-F8",
+    "type": "EVD",
+    "source_id": "F8",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q6"
+    ],
+    "supports_EVD": [],
+    "statement": "On a random 5% of ICLR 2023 papers, judges rated score explanations from 0 to 5. For human vs GPT-4 P5 reviews, mean ± SD was 4.80 ± 0.39 vs 4.76 ± 0.51 from experts and 4.27 ± 0.65 vs 4.65 ± 0.52 from GPT-4.",
+    "quote": "How well does the review explain the score? 4.80±0.39 4.76±0.51 4.27±0.65 4.65±0.52",
+    "page": "14"
+   },
+   "author": "sol",
+   "how": "Sol and Sonnet agree",
+   "writing_rules": {
+    "chars": 208,
+    "fk_grade": 1.5,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.805,
+     "numbers_in_source": 0.927
+    },
+    "score": 0.805,
+    "spread": 0.05
+   },
+   "detail_check": {
+    "checker": "sonnet",
+    "node": "E-F8",
+    "details": [
+     {
+      "detail": "Random 5% of ICLR 2023 papers",
+      "verdict": "supported",
+      "words": "randomized sample of 5% of the papers"
+     },
+     {
+      "detail": "Score explanation rated 0 to 5",
+      "verdict": "supported",
+      "words": "Rating scale 0–5; How well does the review explain the score?"
+     },
+     {
+      "detail": "Experts: human 4.80 ± 0.39 vs P5 4.76 ± 0.51",
+      "verdict": "supported",
+      "words": "4.80±0.39 4.76±0.51"
+     },
+     {
+      "detail": "GPT-4 as judge: human 4.27 ± 0.65 vs P5 4.65 ± 0.52",
+      "verdict": "supported",
+      "words": "4.27±0.65 4.65±0.52"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F5": {
+   "node": {
+    "id": "E-F5",
+    "type": "EVD",
+    "source_id": "F5",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q5",
+     "Q-Q6"
+    ],
+    "supports_EVD": [],
+    "statement": "Humans averaged 5.88 on recommendations. GPT-4 averaged 7.21 with the paper and form, 7.58 after adding the reviewer guide, 7.62 with ethics and conduct codes, 4.61 with area-chair guidance and 5.56 with prior-year conference stats.",
+    "quote": "The human reviewers have an average recommendation score of 5.88, with a standard deviation 1.61.",
+    "page": "13"
+   },
+   "author": "sol",
+   "how": "single vote or fallback",
+   "writing_rules": {
+    "chars": 232,
+    "fk_grade": 7.8,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.797,
+     "numbers_in_source": 0.952
+    },
+    "score": 0.797,
+    "spread": 0.117
+   },
+   "detail_check": {
+    "checker": "sonnet",
+    "node": "E-F5",
+    "details": [
+     {
+      "detail": "Humans averaged 5.88 on recommendations",
+      "verdict": "supported",
+      "words": "The human reviewers have an average recommendation score of 5.88"
+     },
+     {
+      "detail": "GPT-4 7.21 with paper and form",
+      "verdict": "supported",
+      "words": "P1: P+RF 7.21"
+     },
+     {
+      "detail": "7.58 after adding reviewer guide",
+      "verdict": "supported",
+      "words": "P2: RG+P+RF 7.58"
+     },
+     {
+      "detail": "7.62 with ethics and conduct codes",
+      "verdict": "supported",
+      "words": "P3: RG+CE+CC+P+RF 7.62"
+     },
+     {
+      "detail": "4.61 with area-chair guidance",
+      "verdict": "supported",
+      "words": "P4: AC+RG+CE+CC+P+RF 4.61"
+     },
+     {
+      "detail": "5.56 with prior-year conference stats",
+      "verdict": "supported",
+      "words": "P5: S+AC+RG+CE+CC+P+RF 5.56"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F6": {
+   "node": {
+    "id": "E-F6",
+    "type": "EVD",
+    "source_id": "F6",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q5",
+     "Q-Q6"
+    ],
+    "supports_EVD": [],
+    "statement": "With full conference context (P5) on open-review papers, GPT-4 scored lower than humans on correctness (mean 2.81 vs 3.18) and higher on technical novelty (2.84 vs 2.52), empirical novelty (2.84 vs 2.56), and confidence (3.84 vs 3.57).",
+    "quote": "Figure 14: Ablation of in-context LLM review scores: Average and standard deviation scores of the human reviewers and LLM review for paper correctness, technical novelty and significance, empirical novelty and significance, overall recommendation score, and confidence.",
+    "page": "13"
+   },
+   "author": "neon",
+   "how": "single vote or fallback",
+   "writing_rules": {
+    "chars": 235,
+    "fk_grade": 7.2,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.895,
+     "numbers_in_source": 0.958
+    },
+    "score": 0.895,
+    "spread": 0.104
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F6",
+    "details": [
+     {
+      "detail": "GPT-4 with full conference context (P5), compared with human reviewers on open-review papers",
+      "verdict": "supported",
+      "words": "Average and standard deviation scores of the human reviewers and LLM review; P5: S+AC+RG+CE+CC+P+RF"
+     },
+     {
+      "detail": "GPT-4 assigned a lower mean correctness rating: 2.81 vs 3.18",
+      "verdict": "supported",
+      "words": "GPT-4 P5 mean correctness: 2.81; Human mean correctness: 3.18"
+     },
+     {
+      "detail": "GPT-4 assigned a higher mean technical novelty rating: 2.84 vs 2.52",
+      "verdict": "supported",
+      "words": "GPT-4 P5 mean technical novelty: 2.84; Human mean technical novelty: 2.52"
+     },
+     {
+      "detail": "GPT-4 assigned a higher mean empirical novelty rating: 2.84 vs 2.56",
+      "verdict": "supported",
+      "words": "GPT-4 P5 mean empirical novelty: 2.84; Human mean empirical novelty: 2.56"
+     },
+     {
+      "detail": "GPT-4 reported higher mean confidence: 3.84 vs 3.57",
+      "verdict": "supported",
+      "words": "GPT-4 P5 mean confidence: 3.84; Human mean confidence: 3.57"
+     },
+     {
+      "detail": "The wording 'GPT-4 scored lower than humans on correctness' refers to ratings assigned to papers, not to GPT-4's own correctness",
+      "verdict": "partly",
+      "words": "scores of the human reviewers and LLM review for paper correctness"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Replace 'GPT-4 scored lower than humans on correctness' with 'GPT-4 assigned lower mean correctness ratings than human reviewers.'"
+   },
+   "status": "pass with notes"
+  },
+  "E-F1": {
+   "node": {
+    "id": "E-F1",
+    "type": "EVD",
+    "source_id": "F1",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q6"
+    ],
+    "supports_EVD": [],
+    "statement": "Five experts compared blind review pairs for 150 OpenReview papers. Bradley-Terry scores ranked GPT-4 Turbo first (0.558), then humans (0.501), Command R+ (0.277), Claude 3 Opus (0.000, reference) and Gemini Pro (Bard) (-0.522).",
+    "quote": "To evaluate the quality of the LLM-generated reviews, five expert evaluators were provided with 150 papers together with two anonymous reviews for each paper.",
+    "page": "4"
+   },
+   "author": "sol",
+   "how": "Sol and Sonnet agree",
+   "writing_rules": {
+    "chars": 228,
+    "fk_grade": 7.2,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.898,
+     "numbers_in_source": 0.981
+    },
+    "score": 0.898,
+    "spread": 0.074
+   },
+   "detail_check": {
+    "checker": "sonnet",
+    "node": "E-F1",
+    "details": [
+     {
+      "detail": "Five experts compared blind review pairs",
+      "verdict": "supported",
+      "words": "five expert evaluators were provided with 150 papers together with two anonymous reviews for each paper"
+     },
+     {
+      "detail": "150 OpenReview papers",
+      "verdict": "supported",
+      "words": "150 papers; P: 150 OpenReview conference submissions"
+     },
+     {
+      "detail": "GPT-4 Turbo 0.558, humans 0.501, Command R+ 0.277",
+      "verdict": "supported",
+      "words": "1 GPT-4 Turbo 0.558; 2 Human 0.501; 3 Command R+ 0.277"
+     },
+     {
+      "detail": "Claude 3 Opus 0.000 (reference), Gemini Pro (Bard) -0.522",
+      "verdict": "supported",
+      "words": "4 Claude 3 Opus 0.000; 5 Gemini Pro (Bard) -0.522"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F16": {
+   "node": {
+    "id": "E-F16",
+    "type": "EVD",
+    "source_id": "F16",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q7"
+    ],
+    "supports_EVD": [],
+    "statement": "Volunteer users of Papers with Reviews rated OpenReviewer reviews 5 to 7 on a 1 to 7 quality scale, with no scores from 1 to 4. No comparison group or sample size was reported.",
+    "quote": "The histogram shows the distribution of human feedback scores collected from the site Papers with Reviews. The scores range from 5 to 7, indicating that most reviews are rated very good to exceptional.",
+    "page": "11"
+   },
+   "author": "sonnet",
+   "how": "Sol and Sonnet agree",
+   "writing_rules": {
+    "chars": 176,
+    "fk_grade": 9.7,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.8,
+     "numbers_in_source": 0.952
+    },
+    "score": 0.8,
+    "spread": 0.104
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F16",
+    "details": [
+     {
+      "detail": "Volunteer users of Papers with Reviews provided feedback on OpenReviewer review quality",
+      "verdict": "supported",
+      "words": "human feedback scores collected from the site Papers with Reviews; Histogram of the scores for the overall quality of the reviews"
+     },
+     {
+      "detail": "Observed ratings were 5 to 7 on a 1 to 7 scale, with none from 1 to 4",
+      "verdict": "supported",
+      "words": "The scores range from 5 to 7; Feedback rating scale minimum: 1; Feedback rating scale maximum: 7; Highest score with zero observed proportion: 4"
+     },
+     {
+      "detail": "No comparison group or sample size was reported",
+      "verdict": "supported",
+      "words": "Not reported; Total number of feedback responses is not reported"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F14": {
+   "node": {
+    "id": "E-F14",
+    "type": "EVD",
+    "source_id": "F14",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q6"
+    ],
+    "supports_EVD": [],
+    "statement": "GPT-4 extracted and matched points across reviews of the same paper. Human and GPT-4 reviews shared 3.67 points on average (SD 1.58, up to 6), compared with 3.05 (SD 1.56) for pairs of human reviews.",
+    "quote": "The average overlap between human reviewers and the LLM is 3.67, with a standard deviation of 1.58, which is higher than the human-human average, suggesting that the LLM often aligns better with multiple points raised by human reviewers.",
+    "page": "29"
+   },
+   "author": "sol",
+   "how": "single vote or fallback",
+   "writing_rules": {
+    "chars": 199,
+    "fk_grade": 4.1,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.874,
+     "numbers_in_source": 0.977
+    },
+    "score": 0.874,
+    "spread": 0.029
+   },
+   "detail_check": {
+    "checker": "sonnet",
+    "node": "E-F14",
+    "details": [
+     {
+      "detail": "GPT-4 extracted and matched points across reviews",
+      "verdict": "supported",
+      "words": "Using GPT-4 to extract and match summary points across reviews; notes say GPT-4 did both extraction and matching"
+     },
+     {
+      "detail": "Reviews of the same paper",
+      "verdict": "supported",
+      "words": "overlap counted between reviews of the same academic papers (P: academic papers with human and LLM reviews)"
+     },
+     {
+      "detail": "Human–GPT-4 mean 3.67, SD 1.58, up to 6",
+      "verdict": "supported",
+      "words": "The average overlap between human reviewers and the LLM is 3.67, with a standard deviation of 1.58 ... some papers having up to 6 points of overlap"
+     },
+     {
+      "detail": "Human–human mean 3.05, SD 1.56",
+      "verdict": "supported",
+      "words": "The average overlap between human reviewers is 3.05, with a standard deviation of 1.56"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F12": {
+   "node": {
+    "id": "E-F12",
+    "type": "EVD",
+    "source_id": "F12",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q4",
+     "Q-Q6"
+    ],
+    "supports_EVD": [],
+    "statement": "GPT-4 scored all 18 papers 1 to 5 points lower after claims were overstated. Scores sometimes stayed flat or rose after edits that added technical flaws, dropped baseline comparisons or weakened ablation studies.",
+    "quote": "Figure 16: Heatmap of difference between LLM review scores with and without errors, by magnitude over errors categories and papers (green is better).",
+    "page": "16"
+   },
+   "author": "sol",
+   "how": "single vote or fallback",
+   "writing_rules": {
+    "chars": 212,
+    "fk_grade": 12.7,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.713,
+     "numbers_in_source": 0.8
+    },
+    "score": 0.713,
+    "spread": 0.353
+   },
+   "detail_check": {
+    "checker": "sonnet",
+    "node": "E-F12",
+    "details": [
+     {
+      "detail": "All 18 papers scored lower after overclaiming, by 1 to 5 points",
+      "verdict": "supported",
+      "words": "Figure 16 Overclaiming row: 3,5,5,2,2,4,2,3,3,4,2,5,4,4,1,2,3,2 across Papers 1–18"
+     },
+     {
+      "detail": "Scores sometimes stayed flat or rose after technical edits",
+      "verdict": "supported",
+      "words": "Technical: 0 (Papers 5, 9, 16), -1 (Paper 15), -2 (Paper 18)"
+     },
+     {
+      "detail": "Scores sometimes stayed flat or rose after dropping baseline comparisons",
+      "verdict": "supported",
+      "words": "Lack of Baseline Comparisons: 0 (Papers 15, 16), -2 (Paper 18)"
+     },
+     {
+      "detail": "Scores sometimes stayed flat or rose after weakening ablation studies",
+      "verdict": "supported",
+      "words": "Insufficient Ablation Studies: 0 (Paper 15), -1 (Paper 18)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F10": {
+   "node": {
+    "id": "E-F10",
+    "type": "EVD",
+    "source_id": "F10",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q6"
+    ],
+    "supports_EVD": [],
+    "statement": "On a random 5% of ICLR 2023 papers, judges rated paper-specific content from 0 to 5. For human vs GPT-4 P5 reviews, mean ± SD was 4.53 ± 0.79 vs 4.68 ± 0.82 from experts and 4.97 ± 0.16 vs 4.95 ± 0.22 from GPT-4.",
+    "quote": "Does the review contain content specific to the paper? 4.53±0.79 4.68±0.82 4.97±0.16 4.95±0.22",
+    "page": "14"
+   },
+   "author": "sol",
+   "how": "Sol and Sonnet agree",
+   "writing_rules": {
+    "chars": 212,
+    "fk_grade": 2.4,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.854,
+     "numbers_in_source": 0.922
+    },
+    "score": 0.854,
+    "spread": 0.065
+   },
+   "detail_check": {
+    "checker": "sonnet",
+    "node": "E-F10",
+    "details": [
+     {
+      "detail": "Random 5% of ICLR 2023 papers",
+      "verdict": "supported",
+      "words": "randomized sample of 5% of the papers"
+     },
+     {
+      "detail": "Paper-specific content rated 0 to 5",
+      "verdict": "supported",
+      "words": "Rating scale 0–5; Does the review contain content specific to the paper?"
+     },
+     {
+      "detail": "Experts: human 4.53 ± 0.79 vs GPT-4 P5 4.68 ± 0.82",
+      "verdict": "supported",
+      "words": "4.53±0.79 4.68±0.82"
+     },
+     {
+      "detail": "GPT-4 as judge: human 4.97 ± 0.16 vs P5 4.95 ± 0.22",
+      "verdict": "supported",
+      "words": "4.97±0.16 4.95±0.22"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F15": {
+   "node": {
+    "id": "E-F15",
+    "type": "EVD",
+    "source_id": "F15",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q6"
+    ],
+    "supports_EVD": [],
+    "statement": "Weighted Jaccard similarity averaged 0.214 across sets of shared review points, not whole reviews. Within human–GPT-4 overlap sets it ranged from 0.19 to 0.26; within human–human overlap sets it ranged from 0.18 to 0.26.",
+    "quote": "The average weighted Jaccard similarity across all pairs is 0.214.",
+    "page": "29"
+   },
+   "author": "sol",
+   "how": "single vote or fallback",
+   "writing_rules": {
+    "chars": 220,
+    "fk_grade": 7.1,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.271,
+     "numbers_in_source": 0.455
+    },
+    "score": 0.271,
+    "spread": 0.264
+   },
+   "rework": {
+    "model": "claude-opus-5-5",
+    "original": "Weighted Jaccard similarity averaged 0.214 across sets of shared review points, not whole reviews. Within human–GPT-4 overlap sets it ranged from 0.19 to 0.26; within human–human overlap sets it ranged from 0.18 to 0.26.",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.271,
+      "numbers_in_source": 0.455
+     },
+     "score": 0.271,
+     "spread": 0.264
+    },
+    "numbers": [
+     {
+      "number": "0.214",
+      "found_in": "span",
+      "where": "Span 1, page 29 ('average weighted Jaccard similarity across all pairs is 0.214'); also first Numbers list entry"
+     },
+     {
+      "number": "0.19",
+      "found_in": "numbers_list",
+      "where": "Figure 27, human1-LLM overlap vs human3-LLM overlap (lowest of the three human-LLM vs human-LLM cells: 0.26, 0.19, 0.24)"
+     },
+     {
+      "number": "0.26",
+      "found_in": "numbers_list",
+      "where": "Figure 27, human1-LLM overlap vs human2-LLM overlap (highest human-LLM vs human-LLM cell); also human1-2 vs human1-3 and human1-3 vs human2-3 (highest human-human vs human-human cells)"
+     },
+     {
+      "number": "0.18",
+      "found_in": "numbers_list",
+      "where": "Figure 27, human1-2 overlap vs human2-3 overlap (lowest of the three human-human vs human-human cells: 0.26, 0.18, 0.26)"
+     }
+    ],
+    "fidelity_problems": [
+     "'human–GPT-4 overlap sets' is not supported: the material names GPT-4 only as the tool that extracted and matched summary points, and calls the reviewing model 'LLM'",
+     "GPT-4's role in extracting and matching points is omitted",
+     "the meaning of 'overlap set' is not stated, so the ranges are hard to interpret"
+    ],
+    "verdict": "rewrite",
+    "proposal": "GPT-4 extracted and matched review summary points into human-human and human-LLM overlap sets; weighted Jaccard similarity between these sets averaged 0.214, ranging 0.19 to 0.26 among human-LLM sets and 0.18 to 0.26 among human-human sets.",
+    "note": "All numbers check out against Figure 27, but the original said the reviewing model was GPT-4, which the material does not support. Confirm in the paper which LLM wrote the reviews, and add N and field if the paper gives them; the material here reports neither.",
+    "accepted": false,
+    "writing_rules_after": {
+     "chars": 240,
+     "fk_grade": 10.0,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "dm_after": {
+     "means": {
+      "fidelity": 0.332,
+      "numbers_in_source": 0.433
+     },
+     "score": 0.332,
+     "spread": 0.361
+    }
+   },
+   "detail_check": {
+    "checker": "sonnet",
+    "node": "E-F15",
+    "details": [
+     {
+      "detail": "Weighted Jaccard similarity averaged 0.214",
+      "verdict": "supported",
+      "words": "The average weighted Jaccard similarity across all pairs is 0.214."
+     },
+     {
+      "detail": "Computed across sets of shared review points, not whole reviews",
+      "verdict": "supported",
+      "words": "Figure 27 compares overlap sets with one another, rather than directly comparing the underlying reviews."
+     },
+     {
+      "detail": "Human–GPT-4 overlap sets range 0.19 to 0.26",
+      "verdict": "supported",
+      "words": "human1-LLM vs human2-LLM 0.26; vs human3-LLM 0.19; human2-LLM vs human3-LLM 0.24"
+     },
+     {
+      "detail": "Human–human overlap sets range 0.18 to 0.26",
+      "verdict": "supported",
+      "words": "human1-2 vs 1-3 0.26; 1-2 vs 2-3 0.18; 1-3 vs 2-3 0.26"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "needs JP review"
+  },
+  "E-F4": {
+   "node": {
+    "id": "E-F4",
+    "type": "EVD",
+    "source_id": "F4",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q6"
+    ],
+    "supports_EVD": [],
+    "statement": "In anonymous head-to-head comparisons of paper reviews judged by GPT-4 Turbo, human reviews beat GPT-4 Turbo reviews (win rate 0.60 vs 0.40), even though GPT-4 Turbo ranked first overall.",
+    "quote": "Figure 5: Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on GPT 4 Turbo preferences.",
+    "page": "5"
+   },
+   "author": "neon",
+   "how": "single vote or fallback",
+   "writing_rules": {
+    "chars": 187,
+    "fk_grade": 8.9,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.648,
+     "numbers_in_source": 0.896
+    },
+    "score": 0.648,
+    "spread": 0.286
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F4",
+    "details": [
+     {
+      "detail": "GPT-4 Turbo judged anonymous head-to-head comparisons of paper reviews",
+      "verdict": "supported",
+      "words": "Anonymous pairs of reviews of the same papers, judged by GPT-4 Turbo; based on GPT 4 Turbo preferences"
+     },
+     {
+      "detail": "Human reviews won 0.60 of direct matches against GPT-4 Turbo, versus 0.40 for GPT-4 Turbo",
+      "verdict": "supported",
+      "words": "Figure 5: Win rates between five reviewers; human × gpt4: 0.60; gpt4 × human: 0.40"
+     },
+     {
+      "detail": "GPT-4 Turbo nevertheless ranked first overall in the automated evaluation",
+      "verdict": "supported",
+      "words": "1 GPT-4 Turbo (April 9, 2024) 0.179; 2 Human 0.119"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F7": {
+   "node": {
+    "id": "E-F7",
+    "type": "EVD",
+    "source_id": "F7",
+    "tier": "secondary",
+    "answers_QUE": [
+     "Q-Q5"
+    ],
+    "supports_EVD": [
+     "E-F5",
+     "E-F6"
+    ],
+    "statement": "GPT-4 given all venue documents (P5) gave open-review conference research reports a mean overall recommendation of 5.58 versus 5.92 for human reviewers, and a higher mean confidence (3.85 versus 3.67).",
+    "quote": "Figures 30 and 31 show that GPT-4 P5 score distributions are similar to human scores for correctness, technical and empirical novelty, and significance; however, they are skewed to higher values compared with the human distributions for confidence.",
+    "page": "36"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 201,
+    "fk_grade": 9.1,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.865,
+     "numbers_in_source": 0.976
+    },
+    "score": 0.865,
+    "spread": 0.03
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F7",
+    "details": [
+     {
+      "detail": "GPT-4 with all venue documents (P5) was compared with human reviewers of open-review conference papers",
+      "verdict": "supported",
+      "words": "Comparison of score distributions of human reviews and GPT-4 with all documents (P5); Open-review conference papers"
+     },
+     {
+      "detail": "Mean overall recommendation was 5.58 for GPT-4 vs 5.92 for humans",
+      "verdict": "supported",
+      "words": "GPT-4 P5 mean overall recommendation (Figure 31): 5.58; Human mean overall recommendation (Figure 31): 5.92"
+     },
+     {
+      "detail": "Mean confidence was higher for GPT-4: 3.85 vs 3.67",
+      "verdict": "supported",
+      "words": "GPT-4 P5 mean confidence (Figure 31): 3.85; Human mean confidence (Figure 31): 3.67; they are skewed to higher values compared with the human distributions for confidence"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F13": {
+   "node": {
+    "id": "E-F13",
+    "type": "EVD",
+    "source_id": "F13",
+    "tier": "secondary",
+    "answers_QUE": [
+     "Q-Q4"
+    ],
+    "supports_EVD": [
+     "E-F12"
+    ],
+    "statement": "GPT-4 scored one original research report 7; after edits its score fell to 5 (deleted related work), 5 (removed citations), 5 (changed equations), 4 (removed baselines) and 3 (added overclaiming).",
+    "quote": "Figures 18, 19, 20, 21, 22, 23, 24, 25, 26 show side-by-side examples of an original paper (which received a review score of 7) and edits deleting related work (reducing the score to 5), removing baseline comparisons (reducing the score to 4), removing citations (reducing the score to 5), modifying equations (reducing the score to 5), and over-claiming (reducing the score to 3).",
+    "page": "15"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 196,
+    "fk_grade": 19.3,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.873,
+     "numbers_in_source": 0.937
+    },
+    "score": 0.873,
+    "spread": 0.147
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F13",
+    "details": [
+     {
+      "detail": "GPT-4 scored one unmodified paper 7",
+      "verdict": "supported",
+      "words": "an original paper (which received a review score of 7)"
+     },
+     {
+      "detail": "Deleting related work lowered the score to 5",
+      "verdict": "supported",
+      "words": "deleting related work (reducing the score to 5)"
+     },
+     {
+      "detail": "Removing citations lowered the score to 5",
+      "verdict": "supported",
+      "words": "removing citations (reducing the score to 5)"
+     },
+     {
+      "detail": "Changing equations lowered the score to 5",
+      "verdict": "supported",
+      "words": "modifying equations (reducing the score to 5)"
+     },
+     {
+      "detail": "Removing baseline comparisons lowered the score to 4",
+      "verdict": "supported",
+      "words": "removing baseline comparisons (reducing the score to 4)"
+     },
+     {
+      "detail": "Introducing overclaiming lowered the score to 3",
+      "verdict": "supported",
+      "words": "over-claiming (reducing the score to 3)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "needs JP review"
+  },
+  "E-F17": {
+   "node": {
+    "id": "E-F17",
+    "type": "EVD",
+    "source_id": "F17",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F5",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11"
+    ],
+    "statement": "The authors collected open-review conference research reports: 7,404 from ICLR 2024, 4,955 from ICLR 2023, 12,345 from NeurIPS 2023 and 10,411 from NeurIPS 2022.",
+    "quote": "ICLR 2024 7404",
+    "page": "10"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 161,
+    "fk_grade": 11.3,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.957,
+     "numbers_in_source": 0.982
+    },
+    "score": 0.957,
+    "spread": 0.057
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F17",
+    "details": [
+     {
+      "detail": "The authors collected open-review conference submissions",
+      "verdict": "supported",
+      "words": "ICLR and NeurIPS conference submissions with open reviews"
+     },
+     {
+      "detail": "ICLR 2024: 7,404 papers",
+      "verdict": "supported",
+      "words": "ICLR 2024 7404"
+     },
+     {
+      "detail": "ICLR 2023: 4,955 papers",
+      "verdict": "supported",
+      "words": "ICLR 2023 4955"
+     },
+     {
+      "detail": "NeurIPS 2023: 12,345 papers",
+      "verdict": "supported",
+      "words": "NeurIPS 2023 12345"
+     },
+     {
+      "detail": "NeurIPS 2022: 10,411 papers",
+      "verdict": "supported",
+      "words": "NeurIPS 2022 10411"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F18": {
+   "node": {
+    "id": "E-F18",
+    "type": "EVD",
+    "source_id": "F18",
+    "tier": "tertiary",
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "The Papers with Reviews system collects and automatically reviews about 500 arXiv research reports a day and about 1,000 open-access Nature journal research reports a month.",
+    "quote": "We deploy a system called Papers with Reviews illustrated in Figure 2 that collects around five hundred academic papers daily from arXiv and around a thousand open-access Nature journal papers monthly.",
+    "page": "3"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 173,
+    "fk_grade": 16.4,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.784,
+     "numbers_in_source": 0.965
+    },
+    "score": 0.784,
+    "spread": 0.043
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F18",
+    "details": [
+     {
+      "detail": "The Papers with Reviews system collects about 500 arXiv papers daily",
+      "verdict": "supported",
+      "words": "a system called Papers with Reviews illustrated in Figure 2 that collects around five hundred academic papers daily from arXiv"
+     },
+     {
+      "detail": "It collects about 1,000 open-access Nature journal papers monthly",
+      "verdict": "supported",
+      "words": "around a thousand open-access Nature journal papers monthly"
+     },
+     {
+      "detail": "The system automatically reviews papers at the same reported rates",
+      "verdict": "unsupported",
+      "words": "Daily arXiv papers collected; Monthly open-access Nature papers collected"
+     }
+    ],
+    "overall": "fail",
+    "fix": "Report the figures as collection volumes. If mentioning automated reviewing, describe it separately without implying that the figures measure completed reviews."
+   },
+   "status": "needs JP review"
+  },
+  "E-F19": {
+   "node": {
+    "id": "E-F19",
+    "type": "EVD",
+    "source_id": "F19",
+    "tier": "tertiary",
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Conference submissions grew 12.3% at AAAI (8,777 to 9,862), 18.6% at NeurIPS (10,411 to 12,345), and 12.2% at CVPR (8,161 to 9,155), then another 25.8% at CVPR (to 11,532).",
+    "quote": "Number of submissions to AAAI grew by 12.3% from 8,777 in 2023 to 9,862 in 2024, NeurIPS grew by 18.6% from 10,411 in 2022 to 12,345 in 2023, and the number of submissions to CVPR grew by 12.2% from 8,161 in 2022 to 9,155 in 2023 and by another 25.8% to 11,532 in 2024.",
+    "page": "10"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 172,
+    "fk_grade": 2.2,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.932,
+     "numbers_in_source": 0.975
+    },
+    "score": 0.932,
+    "spread": 0.043
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F19",
+    "details": [
+     {
+      "detail": "AAAI submissions increased 12.3%, from 8,777 to 9,862",
+      "verdict": "supported",
+      "words": "submissions to AAAI grew by 12.3% from 8,777 in 2023 to 9,862 in 2024"
+     },
+     {
+      "detail": "NeurIPS submissions increased 18.6%, from 10,411 to 12,345",
+      "verdict": "supported",
+      "words": "NeurIPS grew by 18.6% from 10,411 in 2022 to 12,345 in 2023"
+     },
+     {
+      "detail": "CVPR submissions first increased 12.2%, from 8,161 to 9,155",
+      "verdict": "supported",
+      "words": "submissions to CVPR grew by 12.2% from 8,161 in 2022 to 9,155 in 2023"
+     },
+     {
+      "detail": "CVPR submissions then increased another 25.8% to 11,532",
+      "verdict": "supported",
+      "words": "and by another 25.8% to 11,532 in 2024"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "Q-Q1": {
+   "node": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How do LLM-generated peer reviews compare to human-generated peer reviews in quality?",
+    "original_wording": "We evaluate the alignment of automatic paper reviews with human reviews using an arena of human preferences by pairwise comparisons."
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 85,
+    "fk_grade": 13.7,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q2": {
+   "node": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "How well do LLM-based automatic evaluations of peer reviews agree with human preferences?",
+    "original_wording": "Gathering human preference may be time-consuming; therefore, we also use an LLM to automatically evaluate reviews to increase sample efficiency while reducing bias."
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 89,
+    "fk_grade": 12.2,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q3": {
+   "node": {
+    "id": "Q-Q3",
+    "type": "QUE",
+    "source_id": "Q3",
+    "title": "How accurately can LLMs predict which peer reviews humans will prefer?",
+    "original_wording": "In addition to evaluating human and LLM preferences among LLM reviews, we fine-tune an LLM to predict human preferences, predicting which reviews humans will prefer in a head-to-head battle between LLMs."
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 70,
+    "fk_grade": 9.1,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q4": {
+   "node": {
+    "id": "Q-Q4",
+    "type": "QUE",
+    "source_id": "Q4",
+    "title": "How well can LLMs identify errors in research reports?",
+    "original_wording": "We artificially introduce errors into papers and analyze the LLM’s responses to identify limitations, use adaptive review questions, meta prompting, role-playing, integrate visual and textual analysis, use venue-specific reviewing materials, and predict human preferences, improving upon the limitations of the traditional review processes."
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 54,
+    "fk_grade": 7.6,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q5": {
+   "node": {
+    "id": "Q-Q5",
+    "type": "QUE",
+    "source_id": "Q5",
+    "title": "How closely do LLM peer review scores match human reviewers' scores?",
+    "original_wording": "We mitigate the risks of misuse, inflated review scores, overconfident ratings, and skewed score distributions by augmenting the LLM with multiple documents, including the review form, reviewer guide, code of ethics and conduct, area chair guidelines, and previous year statistics, by finding which errors and shortcomings of the paper may be detected by automated reviews, and evaluating pairwise reviewer preferences."
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 68,
+    "fk_grade": 9.1,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q6": {
+   "node": {
+    "id": "Q-Q6",
+    "type": "QUE",
+    "source_id": "Q6",
+    "title": "How well can LLMs review research reports?",
+    "original_wording": "2. Four evaluation methods: (i) Human evaluation; (ii) Automatic LLM evaluation; (iii) Automatic LLM prediction of human preferences; and (iv) Automatic discovery of LLM review limitations, using synthesis and analysis to map errors and shortcomings in LLM based reviewing."
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 42,
+    "fk_grade": 4.0,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q7": {
+   "node": {
+    "id": "Q-Q7",
+    "type": "QUE",
+    "source_id": "Q7",
+    "title": "How do users rate the quality and trustworthiness of LLM-generated peer reviews?",
+    "original_wording": "4. User feedback: Evaluating quality and trustworthiness."
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 80,
+    "fk_grade": 10.7,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "C-C1": {
+   "node": {
+    "id": "C-C1",
+    "type": "CLM",
+    "source_id": "C1",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q6"
+    ],
+    "statement": "LLM-generated reviews align well with human reviewers in blind human evaluation and in automatic GPT-4 comparison.",
+    "quote": "LLM-generated reviews align well with human reviewers when evaluated by blind human evaluation and an automatic GPT-4 comparison.",
+    "supports": [
+     "E-F1",
+     "E-F3",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F14",
+     "E-F15"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 114,
+    "fk_grade": 15.7,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "C-C1",
+    "details": [
+     {
+      "detail": "The authors claim that LLM-generated reviews align well with human reviewers",
+      "verdict": "supported",
+      "words": "LLM-generated reviews align well with human reviewers"
+     },
+     {
+      "detail": "The claim refers to both blind human evaluation and automatic GPT-4 comparison",
+      "verdict": "supported",
+      "words": "when evaluated by blind human evaluation and an automatic GPT-4 comparison"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "C-C2": {
+   "node": {
+    "id": "C-C2",
+    "type": "CLM",
+    "source_id": "C2",
+    "answers_QUE": [
+     "Q-Q5",
+     "Q-Q6"
+    ],
+    "statement": "When given information about previous editorial decisions and venue documents, GPT-4 review scores align well with human reviewers.",
+    "quote": "When supplied with information about previous editorial decisions, the LLM aligns well with human reviewers.",
+    "supports": [
+     "E-F5",
+     "E-F6",
+     "E-F7"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 131,
+    "fk_grade": 15.7,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "C-C2",
+    "details": [
+     {
+      "detail": "The condition includes information about previous editorial decisions",
+      "verdict": "supported",
+      "words": "When supplied with information about previous editorial decisions"
+     },
+     {
+      "detail": "The condition also includes venue-specific documents for GPT-4",
+      "verdict": "supported",
+      "words": "GPT-4 with all documents (P5); These venue-dependent documents result in our review score distributions being similar to human distributions"
+     },
+     {
+      "detail": "The authors claim that GPT-4's review scores align well with human reviewers' scores",
+      "verdict": "supported",
+      "words": "the LLM aligns well with human reviewers; our review score distributions being similar to human distributions"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "C-C3": {
+   "node": {
+    "id": "C-C3",
+    "type": "CLM",
+    "source_id": "C3",
+    "answers_QUE": [
+     "Q-Q4",
+     "Q-Q6"
+    ],
+    "statement": "The LLM detects some specific errors well, such as overclaiming, but not others, such as cases where authors needed to follow expected norms.",
+    "quote": "Furthermore, the LLM performs well in detecting specific errors and shortcomings, such as overclaiming, but not others, such as detecting cases in which the authors needed to follow expected norms.",
+    "supports": [
+     "E-F12",
+     "E-F13"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 141,
+    "fk_grade": 12.4,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "C-C3",
+    "details": [
+     {
+      "detail": "The authors claim the LLM detects some errors and shortcomings well, including overclaiming",
+      "verdict": "supported",
+      "words": "the LLM performs well in detecting specific errors and shortcomings, such as overclaiming"
+     },
+     {
+      "detail": "Performance is weaker on other shortcomings, including failures to follow expected norms",
+      "verdict": "supported",
+      "words": "but not others, such as detecting cases in which the authors needed to follow expected norms"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V1": {
+   "node": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "The venue documents that keep GPT-4 scores calibrated (previous statistics, guidelines, ethics codes, review forms) must be updated every year.",
+    "quote": "These venue-dependent documents result in our review score distributions being similar to human distributions and yielding quality reviews using the full range of scores; however, they require yearly updates.",
+    "applies_to": [
+     "E-F5",
+     "E-F6",
+     "E-F7"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 143,
+    "fk_grade": 15.2,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V1",
+    "details": [
+     {
+      "detail": "Venue-specific materials include previous statistics, guidelines, ethics codes and review forms",
+      "verdict": "supported",
+      "words": "the review form, reviewer guide, code of ethics and conduct, area chair guidelines, and previous year statistics"
+     },
+     {
+      "detail": "The materials must be updated annually",
+      "verdict": "supported",
+      "words": "however, they require yearly updates"
+     },
+     {
+      "detail": "The documents 'keep GPT-4 scores calibrated'",
+      "verdict": "partly",
+      "words": "These venue-dependent documents result in our review score distributions being similar to human distributions"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Say the documents help keep GPT-4's score distributions similar to human reviewers' distributions; avoid implying calibration was established for individual papers."
+   },
+   "status": "pass with notes"
+  },
+  "V-V2": {
+   "node": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "Predicting which reviews humans prefer is limited because different people prefer different reviews.",
+    "quote": "A problem with applying the prediction of human preferences to reviews is that different people may prefer different reviews.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 100,
+    "fk_grade": 14.0,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V2",
+    "details": [
+     {
+      "detail": "Predicting human preferences over reviews has a limitation",
+      "verdict": "supported",
+      "words": "A problem with applying the prediction of human preferences to reviews"
+     },
+     {
+      "detail": "Different people may prefer different reviews",
+      "verdict": "supported",
+      "words": "different people may prefer different reviews"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V3": {
+   "node": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "LLM evaluators can show biases, such as favoring the first option or longer answers, that may distort their judgments.",
+    "quote": "LLMs exhibit various biases that can affect their judgment. For instance, models may exhibit position bias, favoring the first option presented, or verbosity bias, where longer, more detailed responses are preferred irrespective of quality (Liu et al. 2024); (Saito et al. 2023).",
+    "applies_to": [
+     "E-F3",
+     "E-F4",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F14",
+     "E-F15"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 118,
+    "fk_grade": 10.5,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V3",
+    "details": [
+     {
+      "detail": "LLM evaluators can exhibit biases that affect judgment",
+      "verdict": "supported",
+      "words": "LLMs exhibit various biases that can affect their judgment"
+     },
+     {
+      "detail": "Position bias can favor the first option",
+      "verdict": "supported",
+      "words": "position bias, favoring the first option presented"
+     },
+     {
+      "detail": "Verbosity bias can favor longer responses",
+      "verdict": "supported",
+      "words": "verbosity bias, where longer, more detailed responses are preferred irrespective of quality"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V4": {
+   "node": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "The LLM's error detection varies from paper to paper, yet it usually gives itself a high confidence score.",
+    "quote": "The ability of the LLM also varies for different papers. The LLM usually give itself a high confidence score in its rating, therefore knowing these difference values for each paper is essential for understanding which parts of the review can be trusted.",
+    "applies_to": [
+     "E-F6",
+     "E-F7",
+     "E-F12"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 106,
+    "fk_grade": 11.1,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V4",
+    "details": [
+     {
+      "detail": "LLM error-detection ability varies across papers",
+      "verdict": "supported",
+      "words": "The ability of the LLM also varies for different papers."
+     },
+     {
+      "detail": "The LLM usually reports high confidence in its rating",
+      "verdict": "supported",
+      "words": "The LLM usually give itself a high confidence score in its rating"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V5": {
+   "node": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "Even with full venue documents, GPT-4 confidence scores are skewed higher than human confidence scores.",
+    "quote": "Figures 30 and 31 show that GPT-4 P5 score distributions are similar to human scores for correctness, technical and empirical novelty, and significance; however, they are skewed to higher values compared with the human distributions for confidence.",
+    "applies_to": [
+     "E-F6",
+     "E-F7"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 103,
+    "fk_grade": 11.5,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V5",
+    "details": [
+     {
+      "detail": "The comparison uses GPT-4 with full venue documents (P5)",
+      "verdict": "supported",
+      "words": "GPT-4 with all documents (P5)"
+     },
+     {
+      "detail": "GPT-4 confidence ratings are skewed higher than human confidence ratings",
+      "verdict": "supported",
+      "words": "they are skewed to higher values compared with the human distributions for confidence"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V6": {
+   "node": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "Relying only on LLMs for reviewing risks evaluation bias, favoritism toward similar LLMs, bias against some user groups, misinformation and hallucinations.",
+    "quote": "Problems with solely using LLMs include evaluation bias, the risk of LLMs favoring results from similar LLMs, potential bias against specific user groups, misinformation, and hallucinations.",
+    "applies_to": [
+     "E-F1",
+     "E-F3",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11",
+     "E-F12",
+     "E-F14"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 155,
+    "fk_grade": 17.3,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V6",
+    "details": [
+     {
+      "detail": "Relying solely on LLMs for review risks evaluation bias",
+      "verdict": "supported",
+      "words": "Problems with solely using LLMs include evaluation bias"
+     },
+     {
+      "detail": "LLMs may favor results from similar LLMs",
+      "verdict": "supported",
+      "words": "the risk of LLMs favoring results from similar LLMs"
+     },
+     {
+      "detail": "There is a risk of bias against some user groups",
+      "verdict": "supported",
+      "words": "potential bias against specific user groups"
+     },
+     {
+      "detail": "There are risks of misinformation and hallucinations",
+      "verdict": "supported",
+      "words": "misinformation, and hallucinations"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V7": {
+   "node": {
+    "id": "V-V7",
+    "type": "CVT",
+    "source_id": "V7",
+    "limitation": "Users found the automated review recommendations helpful for additions but not focused or specific enough.",
+    "quote": "Feedback suggests that while the reviews help propose additions to the papers, there is a balance to be struck with maintaining focus and conciseness, pointing out that recommendations could be more targeted and specific to enhance their utility.",
+    "applies_to": [
+     "E-F16"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 106,
+    "fk_grade": 15.4,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V7",
+    "details": [
+     {
+      "detail": "User feedback indicated that the automated reviews help propose additions",
+      "verdict": "supported",
+      "words": "Feedback suggests that while the reviews help propose additions to the papers"
+     },
+     {
+      "detail": "Users found the recommendations not focused or specific enough",
+      "verdict": "partly",
+      "words": "there is a balance to be struck with maintaining focus and conciseness, pointing out that recommendations could be more targeted and specific to enhance their utility"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Say that user feedback suggested the reviews help propose additions, but that more targeted and specific recommendations could better preserve focus and concision."
+   },
+   "status": "pass with notes"
+  }
+ }
+}

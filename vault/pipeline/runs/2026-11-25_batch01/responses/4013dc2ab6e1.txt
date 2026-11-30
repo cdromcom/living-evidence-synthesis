@@ -1,0 +1,13 @@
+{
+  "checks": [
+    {
+      "id": "F9",
+      "whole_quote": true,
+      "quote_matches": true,
+      "table_or_figure_supports": false,
+      "supports_statement": false,
+      "overall": "fail",
+      "reason": "Both quoted spans are fully visible and match, but the crop omits the dataset and metric headers and does not define the unmarked row as vanilla GAR, so it cannot verify the full finding despite showing GPT-4o ahead in all six visible columns."
+    }
+  ]
+}

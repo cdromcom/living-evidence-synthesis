@@ -1,0 +1,39 @@
+{
+  "ratings": [
+    {
+      "signal": "baseline-adequacy",
+      "rating": "addressed",
+      "quote": "We quantified the agreement between human consensus and (1) individual human raters; (2) individual LLMs; (3) combined LLMs approach; (4) human–AI collaboration.",
+      "locator": "Abstract, p. 1",
+      "reason": "Individual human raters provide a practice-relevant baseline, and the standalone and combined LLM comparisons help establish what human–AI pairing adds."
+    },
+    {
+      "signal": "prompt-engineering",
+      "rating": "partial",
+      "quote": "Details on LLM queries, prompt engineering, and the extraction of ratings and quotes can be found the Supplementary Methods.",
+      "locator": "Methods §2.2, p. 3",
+      "reason": "The paper presents a worked prompt in Box 1 and points to supplementary templates and methods, but the supplied text does not describe how prompts were developed and selected."
+    },
+    {
+      "signal": "effect-size",
+      "rating": "addressed",
+      "quote": "For PRISMA, combining human rater 1 with individual LLMs by only considering ratings consistent between human and LLM led to accuracies ranging from 89% (GPT-4) to 96% (Claude-2) while deferring 25% and 35% of responses to the second human rater, respectively.",
+      "locator": "Results §3.1.4 and Table 3, p. 7",
+      "reason": "The paper quantifies agreement, kappa, and deferral where applicable, with counts and confidence intervals that show both performance and the cost of deferring items."
+    },
+    {
+      "signal": "spin",
+      "rating": "addressed",
+      "quote": "Current LLMs alone appraised evidence substantially worse than humans.",
+      "locator": "Conclusion, p. 10",
+      "reason": "The abstract and conclusion report weaker standalone LLM performance, frame workload reduction as a possibility rather than a measured benefit, and exclude PRECIS-2 from that claim."
+    },
+    {
+      "signal": "code-check",
+      "rating": "partial",
+      "quote": "Codes and data are openly available on GitHub [29].",
+      "locator": "Methods §2.3.3, p. 5",
+      "reason": "The paper reports sharing the analysis code and data but does not document testing or independent verification of the analysis code."
+    }
+  ]
+}

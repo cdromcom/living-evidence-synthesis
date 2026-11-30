@@ -1,0 +1,5078 @@
+{
+ "paper": {
+  "title": "Assessing citation integrity in biomedical publications: corpus annotation and NLP models",
+  "authors": "Maria Janina Sarol, Shufan Ming, Shruthan Radhakrishna, Jodi Schneider, Halil Kilicoglu",
+  "year": "2024",
+  "venue": "Bioinformatics",
+  "doi": "10.1093/bioinformatics/btae420",
+  "version": "published",
+  "printed_page_source": "text"
+ },
+ "questions": [
+  {
+   "id": "Q1",
+   "original_wording": "We construct a corpus and propose natural language processing (NLP) methods to identify such errors in biomedical publications.",
+   "kind": "aim",
+   "section": "Abstract",
+   "pdf_page": 1,
+   "printed_page": "1",
+   "reframed": "How accurately can NLP models identify citation integrity (quotation) errors in biomedical publications?",
+   "found": true
+  },
+  {
+   "id": "Q2",
+   "original_wording": "In this article, we pose the question of whether natural language processing (NLP) techniques can help address the problem of inaccurate citations in a scalable manner.",
+   "kind": "question",
+   "section": "Introduction",
+   "pdf_page": 2,
+   "printed_page": "2",
+   "reframed": "How accurately can NLP techniques detect inaccurate citations in biomedical publications at scale?",
+   "found": true
+  },
+  {
+   "id": "Q3",
+   "original_wording": "In this study, we aim to address this gap by developing an annotated corpus and NLP models toward automating citation integrity screening.",
+   "kind": "aim",
+   "section": "Introduction",
+   "pdf_page": 2,
+   "printed_page": "2",
+   "reframed": "How accurately can NLP models automate citation integrity screening in biomedical publications?",
+   "found": true
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "tier": "tertiary",
+   "tier_reason": "Descriptive statistics of the constructed biomedical citation integrity corpus.",
+   "answers_QUE": [],
+   "supports": [],
+   "section": "Results",
+   "statement": "The annotated corpus comprises 100 highly-cited PMC-OA reference articles with 3063 citation instances, 3420 citation context sentences (mean 1.12 per citation), and 3791 evidence sentences (mean 1.24 per citation), with a median of 27 citations (range 11-74, IQR 8.25) and 22 citing articles (range 5-29, IQR 6) per reference article.",
+   "P": "100 highly-cited biomedical research articles from PMC-OA and citing articles from PMC-OA",
+   "I": "Manual corpus annotation using brat by five life sciences students",
+   "C": "Not reported",
+   "O": "Counts and summary distributions of citation instances, context sentences, evidence sentences, citations per reference article, and citing articles per reference article",
+   "S": "Cross-sectional corpus construction and descriptive analysis",
+   "T": "Not reported",
+   "numbers": [
+    {
+     "label": "Reference articles",
+     "value": "100",
+     "unit": "articles",
+     "printed_page": "2",
+     "pdf_page": 2,
+     "table_or_figure": "None",
+     "row": "",
+     "column": ""
+    },
+    {
+     "label": "Citation instances",
+     "value": "3063",
+     "unit": "instances",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 1",
+     "row": "Total",
+     "column": "Total"
+    },
+    {
+     "label": "Citation context sentences",
+     "value": "3420",
+     "unit": "sentences",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "None",
+     "row": "",
+     "column": ""
+    },
+    {
+     "label": "Evidence sentences",
+     "value": "3791",
+     "unit": "sentences",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "None",
+     "row": "",
+     "column": ""
+    },
+    {
+     "label": "Mean context sentences per citation",
+     "value": "1.12",
+     "unit": "sentences/citation",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "None",
+     "row": "",
+     "column": ""
+    },
+    {
+     "label": "Mean evidence sentences per citation",
+     "value": "1.24",
+     "unit": "sentences/citation",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "None",
+     "row": "",
+     "column": ""
+    },
+    {
+     "label": "Median citations per reference article",
+     "value": "27",
+     "unit": "citations",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "None",
+     "row": "",
+     "column": ""
+    },
+    {
+     "label": "Range of citations per reference article",
+     "value": "11-74",
+     "unit": "citations",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "None",
+     "row": "",
+     "column": ""
+    },
+    {
+     "label": "IQR of citations per reference article",
+     "value": "8.25",
+     "unit": "citations",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "None",
+     "row": "",
+     "column": ""
+    },
+    {
+     "label": "Median citing articles per reference article",
+     "value": "22",
+     "unit": "articles",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "None",
+     "row": "",
+     "column": ""
+    },
+    {
+     "label": "Range of citing articles per reference article",
+     "value": "5-29",
+     "unit": "articles",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "None",
+     "row": "",
+     "column": ""
+    },
+    {
+     "label": "IQR of citing articles per reference article",
+     "value": "6",
+     "unit": "articles",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "None",
+     "row": "",
+     "column": ""
+    }
+   ],
+   "spans": [
+    {
+     "text": "A total of 3063 citation instances corresponding 3420 citation context sentences and 3791 evidence sentences were annotated (1.12 context and 1.24 evidence sentences per citation). The median number of citations per reference article was 27 (range: 11–74, IQR: 8.25). The median number of citing articles per reference article was 22 (range: 5–29, IQR: 6).",
+     "pdf_page": 5,
+     "found": true,
+     "pages_found": [
+      5
+     ],
+     "bbox": [
+      [
+       56.4,
+       422.2,
+       63.1,
+       431.5
+      ],
+      [
+       66.7,
+       422.2,
+       85.1,
+       431.5
+      ],
+      [
+       88.7,
+       422.2,
+       96.9,
+       431.5
+      ],
+      [
+       100.5,
+       422.2,
+       121.0,
+       431.5
+      ],
+      [
+       124.6,
+       422.2,
+       154.8,
+       431.5
+      ],
+      [
+       158.3,
+       422.2,
+       194.2,
+       431.5
+      ],
+      [
+       197.7,
+       422.2,
+       254.6,
+       431.5
+      ],
+      [
+       258.2,
+       422.2,
+       278.7,
+       431.5
+      ],
+      [
+       282.3,
+       422.2,
+       299.7,
+       431.5
+      ],
+      [
+       56.4,
+       433.5,
+       72.3,
+       442.7
+      ],
+      [
+       75.2,
+       433.5,
+       104.9,
+       442.7
+      ],
+      [
+       107.8,
+       433.5,
+       144.6,
+       442.7
+      ],
+      [
+       147.5,
+       433.5,
+       162.4,
+       442.7
+      ],
+      [
+       165.3,
+       433.5,
+       185.8,
+       442.7
+      ],
+      [
+       188.6,
+       433.5,
+       222.4,
+       442.7
+      ],
+      [
+       225.3,
+       433.5,
+       262.1,
+       442.7
+      ],
+      [
+       265.0,
+       433.5,
+       284.0,
+       442.7
+      ],
+      [
+       286.9,
+       433.5,
+       299.7,
+       442.7
+      ],
+      [
+       56.4,
+       444.7,
+       86.6,
+       453.9
+      ],
+      [
+       93.2,
+       444.7,
+       114.2,
+       453.9
+      ],
+      [
+       120.8,
+       444.7,
+       150.5,
+       453.9
+      ],
+      [
+       157.1,
+       444.7,
+       172.0,
+       453.9
+      ],
+      [
+       178.5,
+       444.7,
+       196.5,
+       453.9
+      ],
+      [
+       203.1,
+       444.7,
+       236.9,
+       453.9
+      ],
+      [
+       243.4,
+       444.7,
+       280.3,
+       453.9
+      ],
+      [
+       286.9,
+       444.7,
+       299.7,
+       453.9
+      ],
+      [
+       56.4,
+       456.0,
+       92.2,
+       465.2
+      ],
+      [
+       95.4,
+       456.0,
+       110.7,
+       465.2
+      ],
+      [
+       113.8,
+       456.0,
+       143.0,
+       465.2
+      ],
+      [
+       146.0,
+       456.0,
+       176.8,
+       465.2
+      ],
+      [
+       179.8,
+       456.0,
+       188.0,
+       465.2
+      ],
+      [
+       191.1,
+       456.0,
+       224.9,
+       465.2
+      ],
+      [
+       228.0,
+       456.0,
+       240.8,
+       465.2
+      ],
+      [
+       243.9,
+       456.0,
+       279.7,
+       465.2
+      ],
+      [
+       282.8,
+       456.0,
+       299.7,
+       465.2
+      ],
+      [
+       56.4,
+       467.2,
+       67.2,
+       476.4
+      ],
+      [
+       69.6,
+       467.2,
+       85.0,
+       476.4
+      ],
+      [
+       87.4,
+       467.2,
+       97.7,
+       476.4
+      ],
+      [
+       100.2,
+       467.2,
+       127.8,
+       476.4
+      ],
+      [
+       130.3,
+       467.2,
+       157.9,
+       476.4
+      ],
+      [
+       160.4,
+       467.2,
+       180.3,
+       476.4
+      ],
+      [
+       182.8,
+       467.2,
+       206.4,
+       476.4
+      ],
+      [
+       208.9,
+       467.2,
+       224.2,
+       476.4
+      ],
+      [
+       226.7,
+       467.2,
+       255.8,
+       476.4
+      ],
+      [
+       258.3,
+       467.2,
+       289.0,
+       476.4
+      ],
+      [
+       291.5,
+       467.2,
+       299.7,
+       476.4
+      ],
+      [
+       56.4,
+       478.5,
+       78.4,
+       487.7
+      ],
+      [
+       81.1,
+       478.5,
+       109.3,
+       487.7
+      ],
+      [
+       112.0,
+       478.5,
+       124.8,
+       487.7
+      ],
+      [
+       127.4,
+       478.5,
+       163.3,
+       487.7
+      ],
+      [
+       165.9,
+       478.5,
+       190.5,
+       487.7
+      ],
+      [
+       193.2,
+       478.5,
+       208.6,
+       487.7
+      ],
+      [
+       211.2,
+       478.5,
+       221.5,
+       487.7
+      ],
+      [
+       224.2,
+       478.5,
+       251.8,
+       487.7
+      ],
+      [
+       254.5,
+       478.5,
+       277.0,
+       487.7
+      ],
+      [
+       279.7,
+       478.5,
+       299.7,
+       487.7
+      ],
+      [
+       56.4,
+       489.7,
+       67.2,
+       498.9
+      ]
+     ]
+    }
+   ],
+   "multi_page": true,
+   "confidence": "high",
+   "notes": "100 reference articles is reported in Abstract (p. 1) and Methods 2.1 (p. 2); corpus counts are in Results 3.1 (p. 5).",
+   "flags": [
+    "multi_page"
+   ],
+   "numbers_list_gaps": {
+    "missing": [],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F2",
+   "tier": "secondary",
+   "tier_reason": "Reports the class distribution and prevalence of citation accuracy errors in the corpus, which contextualizes class imbalance and micro vs. macro F1 in downstream NLP evaluation.",
+   "answers_QUE": [],
+   "supports": [
+    "F9",
+    "F11",
+    "F12"
+   ],
+   "section": "Results",
+   "statement": "Of the 3063 annotated citations, 1863 (60.82%) were ACCURATE and 1200 (39.18%) contained accuracy errors, comprising 552 (18.02%) MAJOR errors (CONTRADICT 92 [3.00%], NOT_SUBSTANTIATE 243 [7.93%], IRRELEVANT 217 [7.08%]) and 648 (21.16%) MINOR errors (MISQUOTE 38 [1.24%], OVERSIMPLIFY 111 [3.62%], INDIRECT 82 [2.68%], ETIQUETTE 417 [13.61%]).",
+   "P": "3063 citation instances to 100 highly-cited biomedical reference articles from PMC-OA",
+   "I": "Manual fine-grained citation accuracy annotation (8 categories grouped into ACCURATE, MAJOR, and MINOR)",
+   "C": "Not reported",
+   "O": "Counts and percentages of citations per accuracy and error category",
+   "S": "Cross-sectional corpus annotation study",
+   "T": "Not reported",
+   "numbers": [
+    {
+     "label": "ACCURATE count",
+     "value": "1863",
+     "unit": "citations",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 1",
+     "row": "ACCURATE",
+     "column": "Total"
+    },
+    {
+     "label": "ACCURATE percentage",
+     "value": "60.82",
+     "unit": "%",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 1",
+     "row": "ACCURATE",
+     "column": "Percentage"
+    },
+    {
+     "label": "MAJOR errors count",
+     "value": "552",
+     "unit": "citations",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 1",
+     "row": "MAJOR",
+     "column": "Total"
+    },
+    {
+     "label": "MAJOR errors percentage",
+     "value": "18.02",
+     "unit": "%",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 1",
+     "row": "MAJOR",
+     "column": "Percentage"
+    },
+    {
+     "label": "CONTRADICT count",
+     "value": "92",
+     "unit": "citations",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 1",
+     "row": "CONTRADICT",
+     "column": "Total"
+    },
+    {
+     "label": "CONTRADICT percentage",
+     "value": "3.00",
+     "unit": "%",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 1",
+     "row": "CONTRADICT",
+     "column": "Percentage"
+    },
+    {
+     "label": "NOT_SUBSTANTIATE count",
+     "value": "243",
+     "unit": "citations",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 1",
+     "row": "NOT_SUBSTANTIATE",
+     "column": "Total"
+    },
+    {
+     "label": "NOT_SUBSTANTIATE percentage",
+     "value": "7.93",
+     "unit": "%",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 1",
+     "row": "NOT_SUBSTANTIATE",
+     "column": "Percentage"
+    },
+    {
+     "label": "IRRELEVANT count",
+     "value": "217",
+     "unit": "citations",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 1",
+     "row": "IRRELEVANT",
+     "column": "Total"
+    },
+    {
+     "label": "IRRELEVANT percentage",
+     "value": "7.08",
+     "unit": "%",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 1",
+     "row": "IRRELEVANT",
+     "column": "Percentage"
+    },
+    {
+     "label": "MINOR errors count",
+     "value": "648",
+     "unit": "citations",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 1",
+     "row": "MINOR",
+     "column": "Total"
+    },
+    {
+     "label": "MINOR errors percentage",
+     "value": "21.16",
+     "unit": "%",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 1",
+     "row": "MINOR",
+     "column": "Percentage"
+    },
+    {
+     "label": "MISQUOTE count",
+     "value": "38",
+     "unit": "citations",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 1",
+     "row": "MISQUOTE",
+     "column": "Total"
+    },
+    {
+     "label": "MISQUOTE percentage",
+     "value": "1.24",
+     "unit": "%",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 1",
+     "row": "MISQUOTE",
+     "column": "Percentage"
+    },
+    {
+     "label": "OVERSIMPLIFY count",
+     "value": "111",
+     "unit": "citations",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 1",
+     "row": "OVERSIMPLIFY",
+     "column": "Total"
+    },
+    {
+     "label": "OVERSIMPLIFY percentage",
+     "value": "3.62",
+     "unit": "%",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 1",
+     "row": "OVERSIMPLIFY",
+     "column": "Percentage"
+    },
+    {
+     "label": "INDIRECT count",
+     "value": "82",
+     "unit": "citations",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 1",
+     "row": "INDIRECT",
+     "column": "Total"
+    },
+    {
+     "label": "INDIRECT percentage",
+     "value": "2.68",
+     "unit": "%",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 1",
+     "row": "INDIRECT",
+     "column": "Percentage"
+    },
+    {
+     "label": "ETIQUETTE count",
+     "value": "417",
+     "unit": "citations",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 1",
+     "row": "ETIQUETTE",
+     "column": "Total"
+    },
+    {
+     "label": "ETIQUETTE percentage",
+     "value": "13.61",
+     "unit": "%",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 1",
+     "row": "ETIQUETTE",
+     "column": "Percentage"
+    },
+    {
+     "label": "Total errors count",
+     "value": "1200",
+     "unit": "citations",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 1",
+     "row": "Total errors",
+     "column": "Total"
+    },
+    {
+     "label": "Total errors percentage",
+     "value": "39.18",
+     "unit": "%",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 1",
+     "row": "Total errors",
+     "column": "Percentage"
+    }
+   ],
+   "spans": [
+    {
+     "text": "The majority of citations were deemed accurate (60.82%). There were slightly more minor errors than major errors (21.16% versus 18.02%).",
+     "pdf_page": 5,
+     "found": true,
+     "pages_found": [
+      5
+     ],
+     "bbox": [
+      [
+       284.3,
+       489.7,
+       299.7,
+       498.9
+      ],
+      [
+       56.4,
+       500.9,
+       90.2,
+       510.1
+      ],
+      [
+       93.2,
+       500.9,
+       101.4,
+       510.1
+      ],
+      [
+       104.4,
+       500.9,
+       138.2,
+       510.1
+      ],
+      [
+       141.2,
+       500.9,
+       160.2,
+       510.1
+      ],
+      [
+       163.2,
+       500.9,
+       193.4,
+       510.1
+      ],
+      [
+       196.4,
+       500.9,
+       229.7,
+       510.1
+      ],
+      [
+       232.7,
+       500.9,
+       273.6,
+       510.1
+      ],
+      [
+       276.7,
+       500.9,
+       299.7,
+       510.1
+      ],
+      [
+       56.4,
+       512.2,
+       75.3,
+       521.4
+      ],
+      [
+       78.7,
+       512.2,
+       107.4,
+       521.4
+      ],
+      [
+       110.8,
+       512.2,
+       131.3,
+       521.4
+      ],
+      [
+       134.7,
+       512.2,
+       158.8,
+       521.4
+      ],
+      [
+       162.1,
+       512.2,
+       185.7,
+       521.4
+      ],
+      [
+       189.1,
+       512.2,
+       207.1,
+       521.4
+      ],
+      [
+       210.4,
+       512.2,
+       234.0,
+       521.4
+      ],
+      [
+       237.4,
+       512.2,
+       260.9,
+       521.4
+      ],
+      [
+       264.4,
+       512.2,
+       299.7,
+       521.4
+      ],
+      [
+       56.4,
+       523.4,
+       81.0,
+       532.6
+      ],
+      [
+       84.9,
+       523.4,
+       122.8,
+       532.6
+      ]
+     ]
+    },
+    {
+     "text": "ACCURATE 1863 60.82 MAJOR 552 18.02 CONTRADICT 92 3.00 NOT_SUBSTANTIATE 243 7.93 IRRELEVANT 217 7.08 MINOR 648 21.16 MISQUOTE 38 1.24 OVERSIMPLIFY 111 3.62 INDIRECT 82 2.68 ETIQUETTE 417 13.61 Total errors 1200 39.18 Total 3063 100",
+     "pdf_page": 5,
+     "found": true,
+     "pages_found": [
+      5
+     ],
+     "bbox": [
+      [
+       56.4,
+       614.9,
+       102.0,
+       622.9
+      ],
+      [
+       196.2,
+       614.9,
+       213.9,
+       622.9
+      ],
+      [
+       273.5,
+       614.9,
+       293.5,
+       622.9
+      ],
+      [
+       56.4,
+       624.4,
+       85.6,
+       632.4
+      ],
+      [
+       200.6,
+       624.4,
+       213.9,
+       632.4
+      ],
+      [
+       273.5,
+       624.4,
+       293.5,
+       632.4
+      ],
+      [
+       64.4,
+       633.9,
+       120.2,
+       641.8
+      ],
+      [
+       205.1,
+       633.9,
+       213.9,
+       641.8
+      ],
+      [
+       278.0,
+       633.9,
+       293.5,
+       641.8
+      ],
+      [
+       64.4,
+       643.3,
+       147.1,
+       651.3
+      ],
+      [
+       200.6,
+       643.3,
+       213.9,
+       651.3
+      ],
+      [
+       278.0,
+       643.3,
+       293.5,
+       651.3
+      ],
+      [
+       64.4,
+       652.8,
+       116.6,
+       660.8
+      ],
+      [
+       200.6,
+       652.8,
+       213.9,
+       660.8
+      ],
+      [
+       278.0,
+       652.8,
+       293.5,
+       660.8
+      ],
+      [
+       56.4,
+       662.3,
+       86.1,
+       670.2
+      ],
+      [
+       200.6,
+       662.3,
+       213.9,
+       670.2
+      ],
+      [
+       273.5,
+       662.3,
+       293.5,
+       670.2
+      ],
+      [
+       64.4,
+       671.7,
+       108.2,
+       679.7
+      ],
+      [
+       205.1,
+       671.7,
+       213.9,
+       679.7
+      ],
+      [
+       278.0,
+       671.7,
+       293.5,
+       679.7
+      ],
+      [
+       64.4,
+       681.2,
+       124.2,
+       689.2
+      ],
+      [
+       200.6,
+       681.2,
+       213.9,
+       689.2
+      ],
+      [
+       278.0,
+       681.2,
+       293.5,
+       689.2
+      ],
+      [
+       64.4,
+       690.7,
+       104.2,
+       698.6
+      ],
+      [
+       205.1,
+       690.7,
+       213.9,
+       698.6
+      ],
+      [
+       278.0,
+       690.7,
+       293.5,
+       698.6
+      ],
+      [
+       64.4,
+       700.1,
+       110.0,
+       708.1
+      ],
+      [
+       200.6,
+       700.1,
+       213.9,
+       708.1
+      ],
+      [
+       273.5,
+       700.1,
+       293.5,
+       708.1
+      ],
+      [
+       56.4,
+       709.6,
+       75.4,
+       717.6
+      ],
+      [
+       77.4,
+       709.6,
+       97.8,
+       717.6
+      ],
+      [
+       196.2,
+       709.6,
+       213.9,
+       717.6
+      ],
+      [
+       273.5,
+       709.6,
+       293.5,
+       717.6
+      ],
+      [
+       56.4,
+       719.1,
+       75.4,
+       727.0
+      ],
+      [
+       196.2,
+       719.1,
+       213.9,
+       727.0
+      ],
+      [
+       269.1,
+       719.1,
+       282.4,
+       727.0
+      ]
+     ]
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "In NLP training and evaluation (Section 2.5.3, p. 4), INDIRECT (82 citations) was merged with ACCURATE, while CONTRADICT, NOT_SUBSTANTIATE, OVERSIMPLIFY, MISQUOTE, and ETIQUETTE were merged into NOT_ACCURATE.",
+   "flags": [
+    "number_not_in_numbers_list"
+   ],
+   "numbers_list_gaps": {
+    "missing": [
+     "3063"
+    ],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F3",
+   "tier": "tertiary",
+   "tier_reason": "Exploratory statistical test comparing minor versus major error occurrence per paper in the annotated corpus.",
+   "answers_QUE": [],
+   "supports": [],
+   "section": "Results",
+   "statement": "Per paper, there was a statistically significant difference between the occurrence of minor and major citation errors (Student's t-test, P = .0085).",
+   "P": "Papers in the annotated biomedical citation integrity corpus",
+   "I": "Minor citation errors per paper",
+   "C": "Major citation errors per paper",
+   "O": "Statistical difference in per-paper occurrence (Student's t-test P-value)",
+   "S": "Cross-sectional corpus analysis",
+   "T": "Not reported",
+   "numbers": [
+    {
+     "label": "Student's t-test P-value (minor vs major errors per paper)",
+     "value": ".0085",
+     "unit": "p-value",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "None",
+     "row": "",
+     "column": ""
+    }
+   ],
+   "spans": [
+    {
+     "text": "Per paper, there was a statistically significant difference between the occurrence of minor and errors (Student's t-test, P = .0085).",
+     "pdf_page": 5,
+     "found": false,
+     "pages_found": []
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "The published prose omits the word 'major' before 'errors' ('minor and errors'), which follows the preceding sentence comparing minor errors (21.16%) and major errors (18.02%).",
+   "flags": [
+    "span_not_found"
+   ],
+   "numbers_list_gaps": {
+    "missing": [],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F4",
+   "tier": "tertiary",
+   "tier_reason": "Exploratory subgroup comparison of citation error rates between review articles and original articles.",
+   "answers_QUE": [],
+   "supports": [],
+   "section": "Results",
+   "statement": "Review articles had fewer citation errors on average than original articles (0.37 versus 0.4), though the difference was not statistically significant (Student's t-test, P = .095), and the average number of error types per paper was 0.52 in review articles versus 0.54 in original papers (both ranging from 0 to 4).",
+   "P": "Review articles and original research articles in the annotated biomedical corpus",
+   "I": "Review articles",
+   "C": "Original articles",
+   "O": "Mean citation error rate, Student's t-test P-value, and mean and range of error types per paper",
+   "S": "Cross-sectional subgroup comparison",
+   "T": "Not reported",
+   "numbers": [
+    {
+     "label": "Mean citation errors in review articles",
+     "value": "0.37",
+     "unit": "proportion/rate",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "None",
+     "row": "",
+     "column": ""
+    },
+    {
+     "label": "Mean citation errors in original articles",
+     "value": "0.4",
+     "unit": "proportion/rate",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "None",
+     "row": "",
+     "column": ""
+    },
+    {
+     "label": "Student's t-test P-value (review vs original articles)",
+     "value": ".095",
+     "unit": "p-value",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "None",
+     "row": "",
+     "column": ""
+    },
+    {
+     "label": "Average error types per paper (review articles)",
+     "value": "0.52",
+     "unit": "error types/paper",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "None",
+     "row": "",
+     "column": ""
+    },
+    {
+     "label": "Average error types per paper (original papers)",
+     "value": "0.54",
+     "unit": "error types/paper",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "None",
+     "row": "",
+     "column": ""
+    },
+    {
+     "label": "Range of error types per paper (both article types)",
+     "value": "0-4",
+     "unit": "error types/paper",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "None",
+     "row": "",
+     "column": ""
+    }
+   ],
+   "spans": [
+    {
+     "text": "On average, review articles had fewer citation errors than original articles (0.37 versus 0.4), although the difference was not statistically significant (Student's t-test, P = .095). The average number of error types per paper was 0.52 in review articles and 0.54 in original papers (both ranging from 0 to 4).",
+     "pdf_page": 5,
+     "found": true,
+     "pages_found": [
+      5
+     ],
+     "bbox": []
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Sample sizes of review versus original articles are not reported in the main text.",
+   "flags": [],
+   "numbers_list_gaps": {
+    "missing": [],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F5",
+   "tier": "secondary",
+   "tier_reason": "Measures human inter-annotator agreement on the ground-truth labels used to train and evaluate all NLP models.",
+   "answers_QUE": [],
+   "supports": [
+    "F6",
+    "F7",
+    "F8",
+    "F9",
+    "F10",
+    "F11",
+    "F12"
+   ],
+   "section": "Results",
+   "statement": "Across the first two annotation phases (30 reference articles), average pairwise Cohen's κ was 0.96 for citation context identification, increased from 0.20 in phase 1 to 0.37 in phase 2 for evidence sentence identification, and increased from 0.18 in phase 1 to 0.31 in phase 2 for citation accuracy labels.",
+   "P": "Citations to the first 30 reference articles annotated in phases 1 (10 articles, 5 annotators) and 2 (20 articles, annotator pairs)",
+   "I": "Independent human annotations across 5 life sciences student annotators",
+   "C": "Pairwise comparison between human annotators",
+   "O": "Average pairwise Cohen's kappa (κ) at sentence level (context and evidence) and citation level (accuracy labels)",
+   "S": "Inter-annotator agreement study",
+   "T": "Not reported",
+   "numbers": [
+    {
+     "label": "Reference articles included in IAA",
+     "value": "30",
+     "unit": "articles",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "None",
+     "row": "",
+     "column": ""
+    },
+    {
+     "label": "Citation context annotation Cohen's kappa",
+     "value": "0.96",
+     "unit": "kappa",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "None",
+     "row": "",
+     "column": ""
+    },
+    {
+     "label": "Evidence sentence annotation Cohen's kappa (phase 1)",
+     "value": "0.20",
+     "unit": "kappa",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "None",
+     "row": "",
+     "column": ""
+    },
+    {
+     "label": "Evidence sentence annotation Cohen's kappa (phase 2)",
+     "value": "0.37",
+     "unit": "kappa",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "None",
+     "row": "",
+     "column": ""
+    },
+    {
+     "label": "Citation accuracy labels Cohen's kappa (phase 1)",
+     "value": "0.18",
+     "unit": "kappa",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "None",
+     "row": "",
+     "column": ""
+    },
+    {
+     "label": "Citation accuracy labels Cohen's kappa (phase 2)",
+     "value": "0.31",
+     "unit": "kappa",
+     "printed_page": 5,
+     "pdf_page": 5,
+     "table_or_figure": "None",
+     "row": "",
+     "column": ""
+    }
+   ],
+   "spans": [
+    {
+     "text": "We obtained high agreement on citation context annotation (κ = 0.96), as expected, as the agreement was measured at the sentence level and in most cases, citation context sentences are simply the citances. Agreement was lower on evidence sentence and accuracy label annotations, although the agreement improved in the second phase to fair agreement levels (evidence sentence: 0.20 in the first phase to 0.37 in the second; accuracy labels: 0.18–0.31).",
+     "pdf_page": 5,
+     "found": false,
+     "pages_found": []
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "The remaining 70 articles (phase 3) were annotated individually and double-checked rather than included in IAA calculation.",
+   "flags": [
+    "span_not_found"
+   ],
+   "numbers_list_gaps": {
+    "missing": [],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F6",
+   "tier": "primary",
+   "tier_reason": "Directly evaluates NLP performance on step 1 of the citation integrity pipeline (citation context identification).",
+   "answers_QUE": [
+    "Q1",
+    "Q2",
+    "Q3"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "For sentence-level citation context identification, the simple citance baseline achieved 1.00 precision, 0.90 recall, and 0.94 F1, whereas fine-tuned PubMedBERT achieved 0.97 precision, 0.90 recall, and 0.93 F1.",
+   "P": "Test set of citing paragraphs from the biomedical citation integrity corpus (exact test split size not reported)",
+   "I": "Fine-tuned PubMedBERT binary sentence classifier",
+   "C": "Baseline heuristic labeling only the citance as citation context, evaluated against human-annotated citation contexts",
+   "O": "Precision, recall, and F1 score",
+   "S": "NLP benchmarking experiment",
+   "T": "Not reported",
+   "numbers": [
+    {
+     "label": "Baseline (citance) Precision",
+     "value": "1.00",
+     "unit": "score",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "Baseline (citance)",
+     "column": "Precision"
+    },
+    {
+     "label": "Baseline (citance) Recall",
+     "value": "0.90",
+     "unit": "score",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "Baseline (citance)",
+     "column": "Recall"
+    },
+    {
+     "label": "Baseline (citance) F1 score",
+     "value": "0.94",
+     "unit": "F1",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "Baseline (citance)",
+     "column": "F1 score"
+    },
+    {
+     "label": "Fine-tuned PubMedBERT Precision",
+     "value": "0.97",
+     "unit": "score",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "Fine-tuned BERT model",
+     "column": "Precision"
+    },
+    {
+     "label": "Fine-tuned PubMedBERT Recall",
+     "value": "0.90",
+     "unit": "score",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "Fine-tuned BERT model",
+     "column": "Recall"
+    },
+    {
+     "label": "Fine-tuned PubMedBERT F1 score",
+     "value": "0.93",
+     "unit": "F1",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "Fine-tuned BERT model",
+     "column": "F1 score"
+    }
+   ],
+   "spans": [
+    {
+     "text": "The baseline method (simply labeling the citance as the citation context) yields perfect precision, because citation context always includes the citance, and leads to our best results (0.94 F1). Fine-tuned PubMedBERT model was unable to improve on this simple baseline due to lower precision.",
+     "pdf_page": 5,
+     "found": true,
+     "pages_found": [
+      5
+     ],
+     "bbox": [
+      [
+       353.9,
+       295.0,
+       369.3,
+       304.2
+      ],
+      [
+       372.4,
+       295.0,
+       404.1,
+       304.2
+      ],
+      [
+       407.1,
+       295.0,
+       437.3,
+       304.2
+      ],
+      [
+       440.3,
+       295.0,
+       469.5,
+       304.2
+      ],
+      [
+       472.5,
+       295.0,
+       503.8,
+       304.2
+      ],
+      [
+       506.8,
+       295.0,
+       519.1,
+       304.2
+      ],
+      [
+       522.1,
+       295.0,
+       549.8,
+       304.2
+      ],
+      [
+       552.8,
+       295.0,
+       560.9,
+       304.2
+      ],
+      [
+       317.7,
+       306.0,
+       330.0,
+       315.2
+      ],
+      [
+       332.7,
+       306.0,
+       362.9,
+       315.2
+      ],
+      [
+       365.6,
+       306.0,
+       398.4,
+       315.2
+      ],
+      [
+       401.1,
+       306.0,
+       423.6,
+       315.2
+      ],
+      [
+       426.3,
+       306.0,
+       453.5,
+       315.2
+      ],
+      [
+       456.2,
+       306.0,
+       494.6,
+       315.2
+      ],
+      [
+       497.3,
+       306.0,
+       528.0,
+       315.2
+      ],
+      [
+       530.8,
+       306.0,
+       561.0,
+       315.2
+      ],
+      [
+       317.7,
+       317.0,
+       347.4,
+       326.2
+      ],
+      [
+       351.7,
+       317.0,
+       378.9,
+       326.2
+      ],
+      [
+       383.2,
+       317.0,
+       415.5,
+       326.2
+      ],
+      [
+       419.8,
+       317.0,
+       432.0,
+       326.2
+      ],
+      [
+       436.4,
+       317.0,
+       466.6,
+       326.2
+      ],
+      [
+       470.9,
+       317.0,
+       485.8,
+       326.2
+      ],
+      [
+       490.1,
+       317.0,
+       510.1,
+       326.2
+      ],
+      [
+       514.4,
+       317.0,
+       522.6,
+       326.2
+      ],
+      [
+       527.0,
+       317.0,
+       540.8,
+       326.2
+      ],
+      [
+       545.1,
+       317.0,
+       561.0,
+       326.2
+      ],
+      [
+       317.7,
+       328.0,
+       343.3,
+       337.2
+      ],
+      [
+       347.4,
+       328.0,
+       368.4,
+       337.2
+      ],
+      [
+       372.4,
+       328.0,
+       387.1,
+       338.0
+      ],
+      [
+       391.1,
+       328.0,
+       433.6,
+       337.2
+      ],
+      [
+       437.7,
+       328.0,
+       495.5,
+       337.2
+      ],
+      [
+       499.6,
+       328.0,
+       524.1,
+       337.2
+      ],
+      [
+       528.2,
+       328.0,
+       543.6,
+       337.2
+      ],
+      [
+       547.7,
+       328.0,
+       561.0,
+       337.2
+      ],
+      [
+       317.7,
+       339.1,
+       334.1,
+       348.3
+      ],
+      [
+       340.6,
+       339.1,
+       348.8,
+       348.3
+      ],
+      [
+       355.4,
+       339.1,
+       388.1,
+       348.3
+      ],
+      [
+       394.7,
+       339.1,
+       404.9,
+       348.3
+      ],
+      [
+       411.5,
+       339.1,
+       425.8,
+       348.3
+      ],
+      [
+       432.3,
+       339.1,
+       457.9,
+       348.3
+      ],
+      [
+       464.5,
+       339.1,
+       496.2,
+       348.3
+      ],
+      [
+       502.8,
+       339.1,
+       517.1,
+       348.3
+      ],
+      [
+       523.7,
+       339.1,
+       531.9,
+       348.3
+      ],
+      [
+       538.4,
+       339.1,
+       560.9,
+       348.3
+      ],
+      [
+       317.7,
+       350.1,
+       356.1,
+       359.3
+      ]
+     ]
+    },
+    {
+     "text": "Baseline (citance) 1.00 0.90 0.94 Fine-tuned BERT model 0.97 0.90 0.93",
+     "pdf_page": 5,
+     "found": true,
+     "pages_found": [
+      5
+     ],
+     "bbox": [
+      [
+       317.7,
+       727.0,
+       345.6,
+       735.0
+      ],
+      [
+       347.6,
+       727.0,
+       376.8,
+       735.0
+      ],
+      [
+       435.2,
+       727.0,
+       450.7,
+       735.0
+      ],
+      [
+       488.2,
+       727.0,
+       503.7,
+       735.0
+      ],
+      [
+       539.5,
+       727.0,
+       555.0,
+       735.0
+      ],
+      [
+       317.7,
+       736.5,
+       354.5,
+       744.4
+      ],
+      [
+       356.4,
+       736.5,
+       377.2,
+       744.4
+      ],
+      [
+       379.2,
+       736.5,
+       400.5,
+       744.4
+      ],
+      [
+       435.2,
+       736.5,
+       450.7,
+       744.4
+      ],
+      [
+       488.2,
+       736.5,
+       503.7,
+       744.4
+      ],
+      [
+       539.5,
+       736.5,
+       555.0,
+       744.4
+      ]
+     ]
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Table 2 labels the fine-tuned PubMedBERT model as 'Fine-tuned BERT model'.",
+   "flags": [],
+   "numbers_list_gaps": {
+    "missing": [],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F7",
+   "tier": "primary",
+   "tier_reason": "Directly evaluates an LLM (GPT-3.5-turbo) on step 1 of the citation integrity pipeline (citation context identification).",
+   "answers_QUE": [
+    "Q1",
+    "Q2",
+    "Q3"
+   ],
+   "supports": [],
+   "section": "Discussion",
+   "statement": "In an additional experiment for citation context identification, 5-shot in-context learning with GPT-3.5-turbo achieved 0.89 F1, failing to improve over the citance baseline (0.94 F1).",
+   "P": "Test set of citing paragraphs from the biomedical citation integrity corpus (exact test split size not reported)",
+   "I": "5-shot in-context learning with GPT-3.5-turbo",
+   "C": "Baseline heuristic labeling only the citance as citation context (0.94 F1), evaluated against human-annotated citation contexts",
+   "O": "F1 score",
+   "S": "NLP benchmarking experiment",
+   "T": "Not reported",
+   "numbers": [
+    {
+     "label": "GPT-3.5-turbo 5-shot ICL F1 score",
+     "value": "0.89",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "None",
+     "row": "",
+     "column": ""
+    }
+   ],
+   "spans": [
+    {
+     "text": "An additional experiment of 5-shot in-context learning with GPT-3.5-turbo also did not improve results over baseline (0.89 F1 score).",
+     "pdf_page": 6,
+     "found": true,
+     "pages_found": [
+      6
+     ],
+     "bbox": [
+      [
+       468.8,
+       675.6,
+       480.6,
+       684.8
+      ],
+      [
+       484.0,
+       675.6,
+       524.5,
+       684.8
+      ],
+      [
+       527.9,
+       675.6,
+       555.6,
+       684.8
+      ],
+      [
+       312.3,
+       686.8,
+       332.3,
+       696.0
+      ],
+      [
+       335.7,
+       686.8,
+       343.9,
+       696.0
+      ],
+      [
+       347.4,
+       686.8,
+       372.5,
+       696.0
+      ],
+      [
+       375.9,
+       686.8,
+       416.3,
+       696.0
+      ],
+      [
+       419.8,
+       686.8,
+       452.0,
+       696.0
+      ],
+      [
+       455.5,
+       686.8,
+       473.4,
+       696.0
+      ],
+      [
+       476.8,
+       686.8,
+       536.2,
+       696.0
+      ],
+      [
+       539.7,
+       686.8,
+       555.6,
+       696.0
+      ],
+      [
+       312.3,
+       697.9,
+       325.1,
+       707.1
+      ],
+      [
+       328.5,
+       697.9,
+       341.9,
+       707.1
+      ],
+      [
+       345.3,
+       697.9,
+       378.1,
+       707.1
+      ],
+      [
+       381.5,
+       697.9,
+       407.1,
+       707.1
+      ],
+      [
+       410.6,
+       697.9,
+       428.0,
+       707.1
+      ],
+      [
+       431.4,
+       697.9,
+       463.2,
+       707.1
+      ],
+      [
+       466.6,
+       697.9,
+       487.6,
+       707.1
+      ],
+      [
+       491.1,
+       697.9,
+       500.1,
+       707.9
+      ],
+      [
+       503.5,
+       697.9,
+       529.6,
+       707.1
+      ]
+     ]
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Reported in Discussion Section 4.2 without separate precision or recall values.",
+   "flags": [
+    "number_not_in_numbers_list"
+   ],
+   "numbers_list_gaps": {
+    "missing": [
+     "0.94"
+    ],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F8",
+   "tier": "primary",
+   "tier_reason": "Directly evaluates NLP performance on step 2 of the citation integrity pipeline (evidence sentence retrieval from full-text reference articles).",
+   "answers_QUE": [
+    "Q1",
+    "Q2",
+    "Q3"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "Evidence sentence retrieval with BM25 (top 60) plus MonoT5 reranker achieved Recall@20 of 0.54 (ground truth context query), 0.53 (citance query), and 0.55 (full context query), with corresponding MRR of 0.31, 0.32, and 0.33, missing nearly half of annotated evidence sentences even at top 20.",
+   "P": "Citation-reference article pairs from the biomedical citation integrity corpus (exact test split size not reported)",
+   "I": "BM25 retrieval (top 60 sentences) followed by MonoT5 reranking with three query formulations (ground truth context, citance, full context)",
+   "C": "Human-annotated evidence sentences in reference articles; comparison across the three query formulations",
+   "O": "Recall@1, Recall@5, Recall@10, Recall@20, and MRR (top 20)",
+   "S": "NLP benchmarking experiment",
+   "T": "Not reported",
+   "numbers": [
+    {
+     "label": "Ground truth context Recall@1",
+     "value": "0.09",
+     "unit": "recall",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 3",
+     "row": "Recall@1",
+     "column": "Ground truth context"
+    },
+    {
+     "label": "Citance Recall@1",
+     "value": "0.09",
+     "unit": "recall",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 3",
+     "row": "Recall@1",
+     "column": "Citance"
+    },
+    {
+     "label": "Full context Recall@1",
+     "value": "0.10",
+     "unit": "recall",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 3",
+     "row": "Recall@1",
+     "column": "Full context"
+    },
+    {
+     "label": "Ground truth context Recall@5",
+     "value": "0.29",
+     "unit": "recall",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 3",
+     "row": "Recall@5",
+     "column": "Ground truth context"
+    },
+    {
+     "label": "Citance Recall@5",
+     "value": "0.28",
+     "unit": "recall",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 3",
+     "row": "Recall@5",
+     "column": "Citance"
+    },
+    {
+     "label": "Full context Recall@5",
+     "value": "0.31",
+     "unit": "recall",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 3",
+     "row": "Recall@5",
+     "column": "Full context"
+    },
+    {
+     "label": "Ground truth context Recall@10",
+     "value": "0.41",
+     "unit": "recall",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 3",
+     "row": "Recall@10",
+     "column": "Ground truth context"
+    },
+    {
+     "label": "Citance Recall@10",
+     "value": "0.40",
+     "unit": "recall",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 3",
+     "row": "Recall@10",
+     "column": "Citance"
+    },
+    {
+     "label": "Full context Recall@10",
+     "value": "0.44",
+     "unit": "recall",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 3",
+     "row": "Recall@10",
+     "column": "Full context"
+    },
+    {
+     "label": "Ground truth context Recall@20",
+     "value": "0.54",
+     "unit": "recall",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 3",
+     "row": "Recall@20",
+     "column": "Ground truth context"
+    },
+    {
+     "label": "Citance Recall@20",
+     "value": "0.53",
+     "unit": "recall",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 3",
+     "row": "Recall@20",
+     "column": "Citance"
+    },
+    {
+     "label": "Full context Recall@20",
+     "value": "0.55",
+     "unit": "recall",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 3",
+     "row": "Recall@20",
+     "column": "Full context"
+    },
+    {
+     "label": "Ground truth context MRR",
+     "value": "0.31",
+     "unit": "MRR",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 3",
+     "row": "MRR",
+     "column": "Ground truth context"
+    },
+    {
+     "label": "Citance MRR",
+     "value": "0.32",
+     "unit": "MRR",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 3",
+     "row": "MRR",
+     "column": "Citance"
+    },
+    {
+     "label": "Full context MRR",
+     "value": "0.33",
+     "unit": "MRR",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 3",
+     "row": "MRR",
+     "column": "Full context"
+    }
+   ],
+   "spans": [
+    {
+     "text": "The results show that even with top-20 sentence retrieval, almost half of the sentences annotated as relevant were missed. Using different queries did not have a significant impact on the retrieval results, although using the full context performs slightly better.",
+     "pdf_page": 5,
+     "found": true,
+     "pages_found": [
+      5
+     ],
+     "bbox": [
+      [
+       517.8,
+       393.9,
+       533.1,
+       403.2
+      ],
+      [
+       535.4,
+       393.9,
+       561.0,
+       403.2
+      ],
+      [
+       317.7,
+       405.0,
+       338.7,
+       414.2
+      ],
+      [
+       341.5,
+       405.0,
+       357.4,
+       414.2
+      ],
+      [
+       360.2,
+       405.0,
+       378.1,
+       414.2
+      ],
+      [
+       380.9,
+       405.0,
+       398.8,
+       414.2
+      ],
+      [
+       401.6,
+       405.0,
+       428.2,
+       414.2
+      ],
+      [
+       431.0,
+       405.0,
+       464.3,
+       414.2
+      ],
+      [
+       467.1,
+       405.0,
+       502.4,
+       414.2
+      ],
+      [
+       505.2,
+       405.0,
+       531.8,
+       414.2
+      ],
+      [
+       534.6,
+       405.0,
+       550.0,
+       414.2
+      ],
+      [
+       552.8,
+       405.0,
+       560.9,
+       414.2
+      ],
+      [
+       317.7,
+       416.0,
+       330.0,
+       425.2
+      ],
+      [
+       336.2,
+       416.0,
+       373.0,
+       425.2
+      ],
+      [
+       379.3,
+       416.0,
+       419.2,
+       425.2
+      ],
+      [
+       425.5,
+       416.0,
+       433.7,
+       425.2
+      ],
+      [
+       439.9,
+       416.0,
+       471.6,
+       425.2
+      ],
+      [
+       477.9,
+       416.0,
+       496.8,
+       425.2
+      ],
+      [
+       503.0,
+       416.0,
+       532.2,
+       425.2
+      ],
+      [
+       538.4,
+       416.0,
+       560.9,
+       425.2
+      ],
+      [
+       317.7,
+       427.1,
+       351.5,
+       436.3
+      ],
+      [
+       354.6,
+       427.1,
+       382.7,
+       436.3
+      ],
+      [
+       385.8,
+       427.1,
+       398.6,
+       436.3
+      ],
+      [
+       401.7,
+       427.1,
+       415.0,
+       436.3
+      ],
+      [
+       418.1,
+       427.1,
+       436.5,
+       436.3
+      ],
+      [
+       439.6,
+       427.1,
+       444.2,
+       436.3
+      ],
+      [
+       447.3,
+       427.1,
+       488.3,
+       436.3
+      ],
+      [
+       491.3,
+       427.1,
+       518.4,
+       436.3
+      ],
+      [
+       521.5,
+       427.1,
+       531.8,
+       436.3
+      ],
+      [
+       534.8,
+       427.1,
+       547.1,
+       436.3
+      ],
+      [
+       550.2,
+       427.1,
+       560.9,
+       436.3
+      ],
+      [
+       317.7,
+       438.1,
+       342.8,
+       447.3
+      ],
+      [
+       348.8,
+       438.1,
+       377.0,
+       447.3
+      ],
+      [
+       383.1,
+       438.1,
+       418.4,
+       447.3
+      ],
+      [
+       424.5,
+       438.1,
+       445.5,
+       447.3
+      ],
+      [
+       451.6,
+       438.1,
+       463.9,
+       447.3
+      ],
+      [
+       470.0,
+       438.1,
+       483.3,
+       447.3
+      ],
+      [
+       489.4,
+       438.1,
+       519.1,
+       447.3
+      ],
+      [
+       525.1,
+       438.1,
+       561.0,
+       447.3
+      ],
+      [
+       317.7,
+       449.1,
+       346.4,
+       458.3
+      ],
+      [
+       348.7,
+       449.1,
+       374.3,
+       458.3
+      ]
+     ]
+    },
+    {
+     "text": "Recall@1 0.09 0.09 0.10 Recall@5 0.29 0.28 0.31 Recall@10 0.41 0.40 0.44 Recall@20 0.54 0.53 0.55 MRR 0.31 0.32 0.33",
+     "pdf_page": 6,
+     "found": true,
+     "pages_found": [
+      6
+     ],
+     "bbox": [
+      [
+       51.0,
+       96.6,
+       83.1,
+       104.6
+      ],
+      [
+       138.7,
+       96.6,
+       154.2,
+       104.6
+      ],
+      [
+       210.6,
+       96.6,
+       226.1,
+       104.6
+      ],
+      [
+       266.1,
+       96.6,
+       281.6,
+       104.6
+      ],
+      [
+       51.0,
+       106.0,
+       83.1,
+       114.0
+      ],
+      [
+       138.7,
+       106.0,
+       154.2,
+       114.0
+      ],
+      [
+       210.6,
+       106.0,
+       226.1,
+       114.0
+      ],
+      [
+       266.1,
+       106.0,
+       281.6,
+       114.0
+      ],
+      [
+       51.0,
+       115.5,
+       87.5,
+       123.5
+      ],
+      [
+       138.7,
+       115.5,
+       154.2,
+       123.5
+      ],
+      [
+       210.6,
+       115.5,
+       226.1,
+       123.5
+      ],
+      [
+       266.1,
+       115.5,
+       281.6,
+       123.5
+      ],
+      [
+       51.0,
+       125.0,
+       87.5,
+       133.0
+      ],
+      [
+       138.7,
+       125.0,
+       154.2,
+       133.0
+      ],
+      [
+       210.6,
+       125.0,
+       226.1,
+       133.0
+      ],
+      [
+       266.1,
+       125.0,
+       281.6,
+       133.0
+      ],
+      [
+       51.0,
+       134.5,
+       70.5,
+       142.4
+      ],
+      [
+       138.7,
+       134.5,
+       154.2,
+       142.4
+      ],
+      [
+       210.6,
+       134.5,
+       226.1,
+       142.4
+      ],
+      [
+       266.1,
+       134.5,
+       281.6,
+       142.4
+      ]
+     ]
+    }
+   ],
+   "multi_page": true,
+   "confidence": "high",
+   "notes": "Methods Section 2.6 (p. 5) states 'High recall@k and low MRR are preferred', although standard MRR is higher when relevant results rank closer to 1.",
+   "merged_screenshot": "F8_merged_p5-6.png",
+   "flags": [
+    "multi_page",
+    "number_not_in_numbers_list"
+   ],
+   "numbers_list_gaps": {
+    "missing": [
+     "60"
+    ],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F9",
+   "tier": "primary",
+   "tier_reason": "Directly evaluates end-to-end fine-tuned MultiVerS models on three-way citation accuracy classification across evidence retrieval strategies.",
+   "answers_QUE": [
+    "Q1",
+    "Q2",
+    "Q3"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "Across five automatic evidence retrieval strategies, fine-tuned MultiVerS achieved 0.56-0.59 micro-F1 and 0.43-0.52 macro-F1, with top-20 BM25+MonoT5 sentences performing best overall (0.59 micro-F1, 0.52 macro-F1; F1 of 0.69 ACCURATE, 0.43 NOT_ACCURATE, 0.42 IRRELEVANT), though differences from the title+abstract baseline (0.56 micro-F1, 0.43 macro-F1) were not statistically significant.",
+   "P": "Test set of biomedical citation instances from the annotated corpus (exact test split size not reported)",
+   "I": "Fine-tuned MultiVerS (HealthVER checkpoint, Longformer encoder) using citance as context with BM25+MonoT5 retrieved evidence (Top 5, Top 10, Top 20, Top 20 + annotated evidence in training)",
+   "C": "Baseline MultiVerS using title+abstract as evidence, evaluated against human-annotated consolidated three-way labels (ACCURATE, NOT_ACCURATE, IRRELEVANT); compared also with GPT-3.5-turbo and GPT-4 in Table 4",
+   "O": "Per-class F1 (ACCURATE, NOT_ACCURATE, IRRELEVANT), micro-F1, macro-F1, and McNemar's test statistical significance",
+   "S": "NLP benchmarking experiment",
+   "T": "Not reported",
+   "numbers": [
+    {
+     "label": "MultiVerS Title+abstract ACC F1",
+     "value": "0.69",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "Title+abstract / ACC",
+     "column": "F1"
+    },
+    {
+     "label": "MultiVerS Title+abstract N_ACC F1",
+     "value": "0.38",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "Title+abstract / N_ACC",
+     "column": "F1"
+    },
+    {
+     "label": "MultiVerS Title+abstract IRR F1",
+     "value": "0.20",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "Title+abstract / IRR",
+     "column": "F1"
+    },
+    {
+     "label": "MultiVerS Title+abstract Micro-F1",
+     "value": "0.56",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "Title+abstract",
+     "column": "Micro/Macro-F1"
+    },
+    {
+     "label": "MultiVerS Title+abstract Macro-F1",
+     "value": "0.43",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "Title+abstract",
+     "column": "Micro/Macro-F1"
+    },
+    {
+     "label": "MultiVerS Top 5 ACC F1",
+     "value": "0.69",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "Top 5 sentences / ACC",
+     "column": "F1"
+    },
+    {
+     "label": "MultiVerS Top 5 N_ACC F1",
+     "value": "0.43",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "Top 5 sentences / N_ACC",
+     "column": "F1"
+    },
+    {
+     "label": "MultiVerS Top 5 IRR F1",
+     "value": "0.37",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "Top 5 sentences / IRR",
+     "column": "F1"
+    },
+    {
+     "label": "MultiVerS Top 5 Micro-F1",
+     "value": "0.58",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "Top 5 sentences",
+     "column": "Micro/Macro-F1"
+    },
+    {
+     "label": "MultiVerS Top 5 Macro-F1",
+     "value": "0.50",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "Top 5 sentences",
+     "column": "Micro/Macro-F1"
+    },
+    {
+     "label": "MultiVerS Top 10 ACC F1",
+     "value": "0.67",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "Top 10 sentences / ACC",
+     "column": "F1"
+    },
+    {
+     "label": "MultiVerS Top 10 N_ACC F1",
+     "value": "0.41",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "Top 10 sentences / N_ACC",
+     "column": "F1"
+    },
+    {
+     "label": "MultiVerS Top 10 IRR F1",
+     "value": "0.36",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "Top 10 sentences / IRR",
+     "column": "F1"
+    },
+    {
+     "label": "MultiVerS Top 10 Micro-F1",
+     "value": "0.56",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "Top 10 sentences",
+     "column": "Micro/Macro-F1"
+    },
+    {
+     "label": "MultiVerS Top 10 Macro-F1",
+     "value": "0.48",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "Top 10 sentences",
+     "column": "Micro/Macro-F1"
+    },
+    {
+     "label": "MultiVerS Top 20 ACC F1",
+     "value": "0.69",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "Top 20 sentences / ACC",
+     "column": "F1"
+    },
+    {
+     "label": "MultiVerS Top 20 N_ACC F1",
+     "value": "0.43",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "Top 20 sentences / N_ACC",
+     "column": "F1"
+    },
+    {
+     "label": "MultiVerS Top 20 IRR F1",
+     "value": "0.42",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "Top 20 sentences / IRR",
+     "column": "F1"
+    },
+    {
+     "label": "MultiVerS Top 20 Micro-F1",
+     "value": "0.59",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "Top 20 sentences",
+     "column": "Micro/Macro-F1"
+    },
+    {
+     "label": "MultiVerS Top 20 Macro-F1",
+     "value": "0.52",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "Top 20 sentences",
+     "column": "Micro/Macro-F1"
+    },
+    {
+     "label": "MultiVerS Top 20 + annotated evidence ACC F1",
+     "value": "0.69",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "Top 20 sentences + annotated evidence / ACC",
+     "column": "F1"
+    },
+    {
+     "label": "MultiVerS Top 20 + annotated evidence N_ACC F1",
+     "value": "0.43",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "Top 20 sentences + annotated evidence / N_ACC",
+     "column": "F1"
+    },
+    {
+     "label": "MultiVerS Top 20 + annotated evidence IRR F1",
+     "value": "0.38",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "Top 20 sentences + annotated evidence / IRR",
+     "column": "F1"
+    },
+    {
+     "label": "MultiVerS Top 20 + annotated evidence Micro-F1",
+     "value": "0.58",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "Top 20 sentences + annotated evidence",
+     "column": "Micro/Macro-F1"
+    },
+    {
+     "label": "MultiVerS Top 20 + annotated evidence Macro-F1",
+     "value": "0.50",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "Top 20 sentences + annotated evidence",
+     "column": "Micro/Macro-F1"
+    }
+   ],
+   "spans": [
+    {
+     "text": "For MultiVerS models, the micro-averaged F1 score for all experiments ranged from 0.56 to 0.59 and the macro-averaged F1 from 0.43 to 0.52. The model that used as input the top 20 evidence sentences yielded the best overall results, while the baseline model yielded the lowest performance. However, the differences of model performances from the baseline were not statistically significant.",
+     "pdf_page": 5,
+     "found": true,
+     "pages_found": [
+      5
+     ],
+     "bbox": [
+      [
+       326.9,
+       603.1,
+       340.7,
+       612.3
+      ],
+      [
+       343.7,
+       603.1,
+       385.2,
+       612.3
+      ],
+      [
+       388.1,
+       603.1,
+       418.8,
+       612.3
+      ],
+      [
+       421.7,
+       603.1,
+       434.0,
+       612.3
+      ],
+      [
+       436.9,
+       603.1,
+       498.4,
+       612.3
+      ],
+      [
+       501.3,
+       603.1,
+       510.2,
+       613.2
+      ],
+      [
+       513.1,
+       603.1,
+       533.6,
+       612.3
+      ],
+      [
+       536.5,
+       603.1,
+       548.3,
+       612.3
+      ],
+      [
+       551.2,
+       603.1,
+       561.0,
+       612.3
+      ],
+      [
+       317.7,
+       614.1,
+       365.8,
+       623.4
+      ],
+      [
+       372.0,
+       614.1,
+       399.1,
+       623.4
+      ],
+      [
+       405.2,
+       614.1,
+       424.7,
+       623.4
+      ],
+      [
+       430.9,
+       614.1,
+       448.8,
+       623.4
+      ],
+      [
+       455.0,
+       614.1,
+       463.2,
+       623.4
+      ],
+      [
+       469.3,
+       614.1,
+       487.2,
+       623.4
+      ],
+      [
+       493.4,
+       614.1,
+       508.3,
+       623.4
+      ],
+      [
+       514.4,
+       614.1,
+       526.7,
+       623.4
+      ],
+      [
+       532.9,
+       614.1,
+       561.0,
+       623.4
+      ],
+      [
+       317.7,
+       625.1,
+       353.0,
+       634.4
+      ],
+      [
+       355.7,
+       625.1,
+       364.7,
+       635.2
+      ],
+      [
+       367.4,
+       625.1,
+       386.9,
+       634.4
+      ],
+      [
+       389.6,
+       625.1,
+       407.5,
+       634.4
+      ],
+      [
+       410.3,
+       625.1,
+       418.5,
+       634.4
+      ],
+      [
+       421.2,
+       625.1,
+       441.7,
+       634.4
+      ],
+      [
+       444.4,
+       625.1,
+       459.8,
+       634.4
+      ],
+      [
+       462.5,
+       625.1,
+       487.1,
+       634.4
+      ],
+      [
+       489.8,
+       625.1,
+       505.6,
+       634.4
+      ],
+      [
+       508.4,
+       625.1,
+       526.3,
+       634.4
+      ],
+      [
+       529.1,
+       625.1,
+       537.3,
+       634.4
+      ],
+      [
+       539.9,
+       625.1,
+       560.9,
+       634.4
+      ],
+      [
+       317.7,
+       636.2,
+       330.0,
+       645.4
+      ],
+      [
+       332.8,
+       636.2,
+       346.1,
+       645.4
+      ],
+      [
+       348.9,
+       636.2,
+       359.1,
+       645.4
+      ],
+      [
+       361.9,
+       636.2,
+       395.7,
+       645.4
+      ],
+      [
+       398.5,
+       636.2,
+       435.3,
+       645.4
+      ],
+      [
+       438.2,
+       636.2,
+       466.3,
+       645.4
+      ],
+      [
+       469.1,
+       636.2,
+       481.4,
+       645.4
+      ],
+      [
+       484.2,
+       636.2,
+       500.1,
+       645.4
+      ],
+      [
+       502.9,
+       636.2,
+       530.0,
+       645.4
+      ],
+      [
+       532.8,
+       636.2,
+       561.0,
+       645.4
+      ],
+      [
+       317.7,
+       647.2,
+       339.2,
+       656.4
+      ],
+      [
+       344.1,
+       647.2,
+       356.4,
+       656.4
+      ],
+      [
+       361.3,
+       647.2,
+       393.1,
+       656.4
+      ],
+      [
+       398.0,
+       647.2,
+       422.6,
+       656.4
+      ],
+      [
+       427.5,
+       647.2,
+       455.6,
+       656.4
+      ],
+      [
+       460.5,
+       647.2,
+       472.8,
+       656.4
+      ],
+      [
+       477.8,
+       647.2,
+       503.4,
+       656.4
+      ],
+      [
+       508.3,
+       647.2,
+       561.0,
+       656.4
+      ],
+      [
+       317.7,
+       658.3,
+       356.6,
+       667.5
+      ],
+      [
+       361.1,
+       658.3,
+       373.4,
+       667.5
+      ],
+      [
+       377.9,
+       658.3,
+       420.3,
+       667.5
+      ],
+      [
+       424.8,
+       658.3,
+       433.0,
+       667.5
+      ],
+      [
+       437.5,
+       658.3,
+       462.1,
+       667.5
+      ],
+      [
+       466.5,
+       658.3,
+       520.3,
+       667.5
+      ],
+      [
+       524.7,
+       658.3,
+       544.2,
+       667.5
+      ],
+      [
+       548.7,
+       658.3,
+       561.0,
+       667.5
+      ],
+      [
+       317.7,
+       669.2,
+       349.5,
+       678.5
+      ],
+      [
+       353.3,
+       669.2,
+       372.2,
+       678.5
+      ],
+      [
+       376.2,
+       669.2,
+       389.5,
+       678.5
+      ],
+      [
+       393.4,
+       669.2,
+       437.9,
+       678.5
+      ],
+      [
+       441.8,
+       669.2,
+       485.3,
+       678.5
+      ]
+     ]
+    },
+    {
+     "text": "The best MultiVerS model (top-20) yielded the highest F1 for the NOT_ACCURATE class (0.43) and the second highest F1 for the IRRELEVANT class after GPT-4 (0.42 versus 0.48).",
+     "pdf_page": 6,
+     "found": true,
+     "pages_found": [
+      6
+     ],
+     "bbox": [
+      [
+       511.8,
+       64.5,
+       527.1,
+       73.7
+      ],
+      [
+       539.7,
+       64.5,
+       555.6,
+       73.7
+      ],
+      [
+       312.3,
+       75.6,
+       353.8,
+       84.8
+      ],
+      [
+       359.1,
+       75.6,
+       383.7,
+       84.8
+      ],
+      [
+       389.1,
+       75.6,
+       421.9,
+       84.8
+      ],
+      [
+       427.2,
+       75.6,
+       455.3,
+       84.8
+      ],
+      [
+       460.7,
+       75.6,
+       473.0,
+       84.8
+      ],
+      [
+       478.3,
+       75.6,
+       506.5,
+       84.8
+      ],
+      [
+       511.8,
+       75.6,
+       520.8,
+       85.6
+      ],
+      [
+       526.2,
+       75.6,
+       537.9,
+       84.8
+      ],
+      [
+       543.3,
+       75.6,
+       555.6,
+       84.8
+      ],
+      [
+       312.3,
+       86.8,
+       390.1,
+       96.0
+      ],
+      [
+       392.5,
+       86.8,
+       411.0,
+       96.0
+      ],
+      [
+       413.5,
+       86.8,
+       437.5,
+       96.0
+      ],
+      [
+       440.0,
+       86.8,
+       454.8,
+       96.0
+      ],
+      [
+       457.3,
+       86.8,
+       469.6,
+       96.0
+      ],
+      [
+       472.1,
+       86.8,
+       499.2,
+       96.0
+      ],
+      [
+       501.7,
+       86.8,
+       529.9,
+       96.0
+      ],
+      [
+       532.3,
+       86.8,
+       541.3,
+       96.8
+      ],
+      [
+       543.8,
+       86.8,
+       555.6,
+       96.0
+      ],
+      [
+       312.3,
+       97.9,
+       324.6,
+       107.1
+      ],
+      [
+       330.0,
+       97.9,
+       390.4,
+       107.1
+      ],
+      [
+       395.8,
+       97.9,
+       414.3,
+       107.1
+      ],
+      [
+       419.7,
+       97.9,
+       438.1,
+       107.1
+      ],
+      [
+       443.5,
+       97.9,
+       470.1,
+       107.1
+      ],
+      [
+       475.6,
+       97.9,
+       496.6,
+       107.1
+      ],
+      [
+       502.0,
+       97.9,
+       526.6,
+       107.1
+      ],
+      [
+       532.0,
+       97.9,
+       555.6,
+       107.1
+      ]
+     ]
+    }
+   ],
+   "multi_page": true,
+   "confidence": "high",
+   "notes": "Top 5 sentences and Top 20 sentences + annotated evidence tied Top 20 sentences on NOT_ACCURATE F1 (0.43), while GPT-4 had higher micro-F1 (0.65), ACCURATE F1 (0.80), and IRRELEVANT F1 (0.48).",
+   "merged_screenshot": "F9_merged_p5-6.png",
+   "flags": [
+    "multi_page"
+   ],
+   "numbers_list_gaps": {
+    "missing": [],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F10",
+   "tier": "secondary",
+   "tier_reason": "Oracle upper-bound sensitivity analysis showing how much end-to-end MultiVerS accuracy classification improves when supplied with gold evidence sentences and gold citation contexts.",
+   "answers_QUE": [],
+   "supports": [
+    "F8",
+    "F9"
+   ],
+   "section": "Results",
+   "statement": "Oracle MultiVerS using gold evidence sentences with the citance achieved 0.73 micro-F1 and 0.75 macro-F1 (14 and 23 percentage points higher than top-20 MultiVerS; F1 of 0.79 ACCURATE, 0.52 NOT_ACCURATE, 0.93 IRRELEVANT), and adding gold citation contexts further raised performance to 0.75 micro-F1 and 0.78 macro-F1 (F1 of 0.80 ACCURATE, 0.57 NOT_ACCURATE, 0.96 IRRELEVANT).",
+   "P": "Test set of biomedical citation instances from the annotated corpus (exact test split size not reported)",
+   "I": "Oracle MultiVerS models supplied with gold evidence sentences alone (with citance) or gold citation context plus gold evidence sentences",
+   "C": "End-to-end MultiVerS using automatically retrieved top-20 sentences and citance (0.59 micro-F1, 0.52 macro-F1)",
+   "O": "Per-class F1 (ACCURATE, NOT_ACCURATE, IRRELEVANT), micro-F1, macro-F1, and percentage-point gain over automatic retrieval",
+   "S": "Oracle ablation / sensitivity experiment",
+   "T": "Not reported",
+   "numbers": [
+    {
+     "label": "Oracle (gold evidence) ACC F1",
+     "value": "0.79",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "Oracle (gold evidence) / ACC",
+     "column": "F1"
+    },
+    {
+     "label": "Oracle (gold evidence) N_ACC F1",
+     "value": "0.52",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "Oracle (gold evidence) / N_ACC",
+     "column": "F1"
+    },
+    {
+     "label": "Oracle (gold evidence) IRR F1",
+     "value": "0.93",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "Oracle (gold evidence) / IRR",
+     "column": "F1"
+    },
+    {
+     "label": "Oracle (gold evidence) Micro-F1",
+     "value": "0.73",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "Oracle (gold evidence)",
+     "column": "Micro/Macro-F1"
+    },
+    {
+     "label": "Oracle (gold evidence) Macro-F1",
+     "value": "0.75",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "Oracle (gold evidence)",
+     "column": "Micro/Macro-F1"
+    },
+    {
+     "label": "Oracle (gold citation + gold evidence) ACC F1",
+     "value": "0.80",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "Oracle (gold citation + gold evidence) / ACC",
+     "column": "F1"
+    },
+    {
+     "label": "Oracle (gold citation + gold evidence) N_ACC F1",
+     "value": "0.57",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "Oracle (gold citation + gold evidence) / N_ACC",
+     "column": "F1"
+    },
+    {
+     "label": "Oracle (gold citation + gold evidence) IRR F1",
+     "value": "0.96",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "Oracle (gold citation + gold evidence) / IRR",
+     "column": "F1"
+    },
+    {
+     "label": "Oracle (gold citation + gold evidence) Micro-F1",
+     "value": "0.75",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "Oracle (gold citation + gold evidence)",
+     "column": "Micro/Macro-F1"
+    },
+    {
+     "label": "Oracle (gold citation + gold evidence) Macro-F1",
+     "value": "0.78",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "Oracle (gold citation + gold evidence)",
+     "column": "Micro/Macro-F1"
+    },
+    {
+     "label": "Micro-F1 gain of gold evidence oracle over top-20 MultiVerS",
+     "value": "14",
+     "unit": "percentage points",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "None",
+     "row": "",
+     "column": ""
+    },
+    {
+     "label": "Macro-F1 gain of gold evidence oracle over top-20 MultiVerS",
+     "value": "23",
+     "unit": "percentage points",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "None",
+     "row": "",
+     "column": ""
+    }
+   ],
+   "spans": [
+    {
+     "text": "The oracle model that used gold evidence sentences along with the citance yielded 0.73 micro-F1 and 0.75 macro-F1, while the model that also used gold citation contexts provided further improvement: 0.75 micro-F1 and 0.78 macro-F1.",
+     "pdf_page": 6,
+     "found": false,
+     "pages_found": []
+    },
+    {
+     "text": "Using gold evidence sentences (oracle in Table 4) yields 14% and 23% points higher micro- and macro-F1, respectively.",
+     "pdf_page": 7,
+     "found": true,
+     "pages_found": [
+      7
+     ],
+     "bbox": [
+      [
+       256.4,
+       426.6,
+       279.0,
+       435.8
+      ],
+      [
+       282.3,
+       426.6,
+       299.7,
+       435.8
+      ],
+      [
+       56.4,
+       437.9,
+       90.2,
+       447.2
+      ],
+      [
+       93.6,
+       437.9,
+       130.5,
+       447.2
+      ],
+      [
+       133.9,
+       437.9,
+       161.0,
+       447.2
+      ],
+      [
+       164.5,
+       437.9,
+       172.2,
+       447.2
+      ],
+      [
+       175.5,
+       437.9,
+       198.0,
+       447.2
+      ],
+      [
+       201.5,
+       437.9,
+       209.7,
+       447.2
+      ],
+      [
+       213.1,
+       437.9,
+       235.6,
+       447.2
+      ],
+      [
+       239.1,
+       437.9,
+       258.5,
+       447.2
+      ],
+      [
+       261.9,
+       437.9,
+       276.8,
+       447.2
+      ],
+      [
+       280.2,
+       437.9,
+       299.7,
+       447.2
+      ],
+      [
+       56.4,
+       449.3,
+       81.0,
+       458.5
+      ],
+      [
+       84.5,
+       449.3,
+       109.6,
+       458.5
+      ],
+      [
+       113.2,
+       449.3,
+       139.3,
+       458.5
+      ],
+      [
+       142.9,
+       449.3,
+       157.7,
+       458.5
+      ],
+      [
+       161.2,
+       449.3,
+       200.9,
+       459.3
+      ],
+      [
+       204.5,
+       449.3,
+       253.1,
+       458.5
+      ]
+     ]
+    }
+   ],
+   "multi_page": true,
+   "confidence": "high",
+   "notes": "The sentence beginning 'The oracle model' starts at the bottom of page 5 and continues onto page 6; Table 4 is on page 6 and the percentage-point gains are reported on page 7.",
+   "flags": [
+    "multi_page",
+    "span_not_found"
+   ],
+   "numbers_list_gaps": {
+    "missing": [],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F11",
+   "tier": "primary",
+   "tier_reason": "Directly evaluates few-shot in-context learning with GPT-3.5-turbo-0613 on three-way citation accuracy classification.",
+   "answers_QUE": [
+    "Q1",
+    "Q2",
+    "Q3"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "Four-shot in-context learning with GPT-3.5-turbo-0613 using top-5 retrieved evidence sentences achieved 0.57 micro-F1 and 0.38 macro-F1 (0.73 ACCURATE, 0.05 NOT_ACCURATE, 0.34 IRRELEVANT), and differences from the MultiVerS models were not statistically significant.",
+   "P": "Test set of biomedical citation instances from the annotated corpus (exact test split size not reported)",
+   "I": "GPT-3.5-turbo-0613 with 4-shot chain-of-thought in-context learning (1 ACCURATE, 1 IRRELEVANT, 2 NOT_ACCURATE demonstrations), citance, and top-5 BM25+MonoT5 retrieved sentences",
+   "C": "Fine-tuned MultiVerS models (baseline Title+abstract and retrieval variants) and GPT-4, evaluated against human-annotated three-way labels",
+   "O": "Per-class F1 (ACCURATE, NOT_ACCURATE, IRRELEVANT), micro-F1, macro-F1, and McNemar's test statistical significance",
+   "S": "NLP benchmarking experiment",
+   "T": "Evaluated in February 2024",
+   "numbers": [
+    {
+     "label": "GPT-3.5-turbo ACC F1",
+     "value": "0.73",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "GPT-3.5-turbo / ACC",
+     "column": "F1"
+    },
+    {
+     "label": "GPT-3.5-turbo N_ACC F1",
+     "value": "0.05",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "GPT-3.5-turbo / N_ACC",
+     "column": "F1"
+    },
+    {
+     "label": "GPT-3.5-turbo IRR F1",
+     "value": "0.34",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "GPT-3.5-turbo / IRR",
+     "column": "F1"
+    },
+    {
+     "label": "GPT-3.5-turbo Micro-F1",
+     "value": "0.57",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "GPT-3.5-turbo",
+     "column": "Micro/Macro-F1"
+    },
+    {
+     "label": "GPT-3.5-turbo Macro-F1",
+     "value": "0.38",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "GPT-3.5-turbo",
+     "column": "Micro/Macro-F1"
+    }
+   ],
+   "spans": [
+    {
+     "text": "The differences between GPT-3.5-turbo and the MultiverS models were not statistically significant.",
+     "pdf_page": 6,
+     "found": true,
+     "pages_found": [
+      6
+     ],
+     "bbox": [
+      [
+       195.9,
+       720.1,
+       211.2,
+       729.3
+      ],
+      [
+       215.1,
+       720.1,
+       257.6,
+       729.3
+      ],
+      [
+       261.5,
+       720.1,
+       294.3,
+       729.3
+      ],
+      [
+       51.0,
+       731.3,
+       110.4,
+       740.5
+      ],
+      [
+       114.4,
+       731.3,
+       129.3,
+       740.5
+      ],
+      [
+       133.2,
+       731.3,
+       145.5,
+       740.5
+      ],
+      [
+       149.4,
+       731.3,
+       188.9,
+       740.5
+      ],
+      [
+       192.8,
+       731.3,
+       221.0,
+       740.5
+      ],
+      [
+       225.0,
+       731.3,
+       243.9,
+       740.5
+      ],
+      [
+       247.9,
+       731.3,
+       261.2,
+       740.5
+      ],
+      [
+       265.2,
+       731.3,
+       294.3,
+       740.5
+      ],
+      [
+       51.0,
+       742.4,
+       69.5,
+       751.7
+      ],
+      [
+       71.8,
+       742.4,
+       115.3,
+       751.7
+      ]
+     ]
+    },
+    {
+     "text": "GPT-3.5-turbo ACC 0.73 N_ACC 0.05 0.57/0.38 IRR 0.34",
+     "pdf_page": 6,
+     "found": true,
+     "pages_found": [
+      6
+     ],
+     "bbox": [
+      [
+       51.0,
+       435.8,
+       102.4,
+       443.8
+      ],
+      [
+       151.0,
+       435.8,
+       168.3,
+       443.8
+      ],
+      [
+       200.0,
+       435.8,
+       215.5,
+       443.8
+      ],
+      [
+       151.0,
+       445.3,
+       178.9,
+       453.3
+      ],
+      [
+       200.0,
+       445.3,
+       215.5,
+       453.3
+      ],
+      [
+       248.8,
+       445.3,
+       282.0,
+       453.3
+      ],
+      [
+       151.0,
+       454.8,
+       165.2,
+       462.7
+      ],
+      [
+       200.0,
+       454.8,
+       215.5,
+       462.7
+      ]
+     ]
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Exact model identifier GPT-3.5-turbo-0613 and February 2024 evaluation date are reported in Methods 2.5.4 (pp. 4-5).",
+   "flags": [],
+   "numbers_list_gaps": {
+    "missing": [],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F12",
+   "tier": "primary",
+   "tier_reason": "Directly evaluates few-shot in-context learning with GPT-4 on three-way citation accuracy classification against MultiVerS baselines.",
+   "answers_QUE": [
+    "Q1",
+    "Q2",
+    "Q3"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "Four-shot in-context learning with GPT-4 using top-5 retrieved sentences achieved the highest non-oracle micro-F1 (0.65), ACCURATE F1 (0.80, 0.90 recall), and IRRELEVANT F1 (0.48), but lagged on NOT_ACCURATE (0.09 F1) and macro-F1 (0.45), with statistically significant differences versus baseline MultiVerS (P <= .001) and top-20 MultiVerS (P <= .05, McNemar's test).",
+   "P": "Test set of biomedical citation instances from the annotated corpus (exact test split size not reported)",
+   "I": "GPT-4 with 4-shot chain-of-thought in-context learning (1 ACCURATE, 1 IRRELEVANT, 2 NOT_ACCURATE demonstrations), citance, and top-5 BM25+MonoT5 retrieved sentences",
+   "C": "Baseline MultiVerS (Title+abstract: 0.56 micro-F1, 0.43 macro-F1), top-20 MultiVerS (0.59 micro-F1, 0.52 macro-F1), and GPT-3.5-turbo, evaluated against human-annotated three-way labels",
+   "O": "Per-class F1 (ACCURATE, NOT_ACCURATE, IRRELEVANT), ACCURATE recall, micro-F1, macro-F1, and McNemar's test P-values",
+   "S": "NLP benchmarking experiment",
+   "T": "Evaluated in February 2024",
+   "numbers": [
+    {
+     "label": "GPT-4 ACC F1",
+     "value": "0.80",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "GPT-4 / ACC",
+     "column": "F1"
+    },
+    {
+     "label": "GPT-4 ACC Recall",
+     "value": "0.90",
+     "unit": "recall",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "None",
+     "row": "",
+     "column": ""
+    },
+    {
+     "label": "GPT-4 N_ACC F1",
+     "value": "0.09",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "GPT-4 / N_ACC",
+     "column": "F1"
+    },
+    {
+     "label": "GPT-4 IRR F1",
+     "value": "0.48",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "GPT-4 / IRR",
+     "column": "F1"
+    },
+    {
+     "label": "GPT-4 Micro-F1",
+     "value": "0.65",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "GPT-4",
+     "column": "Micro/Macro-F1"
+    },
+    {
+     "label": "GPT-4 Macro-F1",
+     "value": "0.45",
+     "unit": "F1",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Table 4",
+     "row": "GPT-4",
+     "column": "Micro/Macro-F1"
+    },
+    {
+     "label": "McNemar's test P-value (GPT-4 vs baseline MultiVerS)",
+     "value": "<= .001",
+     "unit": "p-value",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "None",
+     "row": "",
+     "column": ""
+    },
+    {
+     "label": "McNemar's test P-value (GPT-4 vs top-20 MultiVerS)",
+     "value": "<= .05",
+     "unit": "p-value",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "None",
+     "row": "",
+     "column": ""
+    }
+   ],
+   "spans": [
+    {
+     "text": "GPT-4 has a strong performance with 0.80 F1 score and 0.90 recall. However, these models perform poorly on the NOT_ACCURATE category, identifying only a few cases of this category leading to very low recall and F1. The performance differences between GPT-4 and the baseline MultiVerS and the best MultiVers model (top-20) were statistically significant (McNemar's test: P <= .001 and P <= .05, respectively).",
+     "pdf_page": 6,
+     "found": true,
+     "pages_found": [
+      6
+     ],
+     "bbox": [
+      [
+       179.4,
+       642.0,
+       206.0,
+       651.2
+      ],
+      [
+       210.4,
+       642.0,
+       223.8,
+       651.2
+      ],
+      [
+       228.1,
+       642.0,
+       232.7,
+       651.2
+      ],
+      [
+       237.1,
+       642.0,
+       262.2,
+       651.2
+      ],
+      [
+       266.6,
+       642.0,
+       294.3,
+       651.2
+      ],
+      [
+       51.0,
+       653.1,
+       76.6,
+       662.4
+      ],
+      [
+       80.7,
+       653.1,
+       98.6,
+       662.4
+      ],
+      [
+       102.7,
+       653.1,
+       120.6,
+       662.4
+      ],
+      [
+       124.7,
+       653.1,
+       133.7,
+       663.2
+      ],
+      [
+       137.7,
+       653.1,
+       158.2,
+       662.4
+      ],
+      [
+       162.3,
+       653.1,
+       177.1,
+       662.4
+      ],
+      [
+       181.2,
+       653.1,
+       199.1,
+       662.4
+      ],
+      [
+       203.2,
+       653.1,
+       227.2,
+       662.4
+      ],
+      [
+       231.4,
+       653.1,
+       270.3,
+       662.4
+      ],
+      [
+       274.3,
+       653.1,
+       294.3,
+       662.4
+      ],
+      [
+       51.0,
+       664.3,
+       79.2,
+       673.5
+      ],
+      [
+       82.5,
+       664.3,
+       114.8,
+       673.5
+      ],
+      [
+       118.1,
+       664.3,
+       144.3,
+       673.5
+      ],
+      [
+       147.6,
+       664.3,
+       157.8,
+       673.5
+      ],
+      [
+       161.2,
+       664.3,
+       173.5,
+       673.5
+      ],
+      [
+       176.8,
+       664.3,
+       254.6,
+       673.5
+      ],
+      [
+       258.0,
+       664.3,
+       294.3,
+       673.5
+      ],
+      [
+       51.0,
+       675.4,
+       93.5,
+       684.6
+      ],
+      [
+       96.9,
+       675.4,
+       114.4,
+       684.6
+      ],
+      [
+       117.8,
+       675.4,
+       122.4,
+       684.6
+      ],
+      [
+       125.9,
+       675.4,
+       140.2,
+       684.6
+      ],
+      [
+       143.7,
+       675.4,
+       163.6,
+       684.6
+      ],
+      [
+       167.0,
+       675.4,
+       175.2,
+       684.6
+      ],
+      [
+       178.6,
+       675.4,
+       193.0,
+       684.6
+      ],
+      [
+       196.4,
+       675.4,
+       230.2,
+       684.6
+      ],
+      [
+       233.7,
+       675.4,
+       262.4,
+       684.6
+      ],
+      [
+       265.8,
+       675.4,
+       274.0,
+       684.6
+      ],
+      [
+       277.4,
+       675.4,
+       294.3,
+       684.6
+      ],
+      [
+       51.0,
+       686.6,
+       65.9,
+       695.8
+      ],
+      [
+       71.5,
+       686.6,
+       93.0,
+       695.8
+      ],
+      [
+       98.8,
+       686.6,
+       113.6,
+       695.8
+      ],
+      [
+       119.3,
+       686.6,
+       130.8,
+       696.6
+      ],
+      [
+       136.5,
+       686.6,
+       151.9,
+       695.8
+      ],
+      [
+       157.5,
+       686.6,
+       207.7,
+       695.8
+      ],
+      [
+       213.4,
+       686.6,
+       255.9,
+       695.8
+      ],
+      [
+       261.5,
+       686.6,
+       294.3,
+       695.8
+      ],
+      [
+       51.0,
+       697.8,
+       77.6,
+       707.0
+      ],
+      [
+       81.8,
+       697.8,
+       96.6,
+       707.0
+      ],
+      [
+       100.7,
+       697.8,
+       113.0,
+       707.0
+      ],
+      [
+       117.1,
+       697.8,
+       148.8,
+       707.0
+      ],
+      [
+       153.0,
+       697.8,
+       194.4,
+       707.0
+      ],
+      [
+       198.5,
+       697.8,
+       213.4,
+       707.0
+      ],
+      [
+       217.5,
+       697.8,
+       229.8,
+       707.0
+      ],
+      [
+       233.9,
+       697.8,
+       249.7,
+       707.0
+      ],
+      [
+       253.8,
+       697.8,
+       294.3,
+       707.0
+      ],
+      [
+       51.0,
+       708.9,
+       75.6,
+       718.1
+      ],
+      [
+       78.1,
+       708.9,
+       110.8,
+       718.1
+      ],
+      [
+       113.3,
+       708.9,
+       132.3,
+       718.1
+      ],
+      [
+       134.8,
+       708.9,
+       179.3,
+       718.1
+      ],
+      [
+       181.8,
+       708.9,
+       222.8,
+       718.1
+      ],
+      [
+       225.3,
+       708.9,
+       275.4,
+       718.1
+      ],
+      [
+       277.9,
+       708.9,
+       294.3,
+       718.1
+      ],
+      [
+       51.0,
+       719.8,
+       83.6,
+       729.3
+      ],
+      [
+       87.5,
+       720.1,
+       102.4,
+       729.3
+      ],
+      [
+       106.3,
+       719.8,
+       136.3,
+       729.3
+      ],
+      [
+       140.3,
+       720.1,
+       192.0,
+       729.3
+      ]
+     ]
+    },
+    {
+     "text": "GPT-4 ACC 0.80 N_ACC 0.09 0.65/0.45 IRR 0.48",
+     "pdf_page": 6,
+     "found": true,
+     "pages_found": [
+      6
+     ],
+     "bbox": [
+      [
+       51.0,
+       464.2,
+       74.0,
+       472.2
+      ],
+      [
+       151.0,
+       464.2,
+       168.3,
+       472.2
+      ],
+      [
+       200.0,
+       464.2,
+       215.5,
+       472.2
+      ],
+      [
+       151.0,
+       473.7,
+       178.9,
+       481.7
+      ],
+      [
+       200.0,
+       473.7,
+       215.5,
+       481.7
+      ],
+      [
+       248.8,
+       473.7,
+       282.0,
+       481.7
+      ],
+      [
+       151.0,
+       483.2,
+       165.2,
+       491.1
+      ],
+      [
+       200.0,
+       483.2,
+       215.5,
+       491.1
+      ]
+     ]
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Exact GPT-4 checkpoint/version is not specified; evaluated in February 2024 (p. 5).",
+   "flags": [],
+   "numbers_list_gaps": {
+    "missing": [],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F13",
+   "tier": "secondary",
+   "tier_reason": "Failure analysis linking evidence sentence retrieval success to downstream citation accuracy prediction correctness.",
+   "answers_QUE": [],
+   "supports": [
+    "F8",
+    "F9"
+   ],
+   "section": "Discussion",
+   "statement": "In error analysis of model predictions, 63% of citation accuracy predictions were correct when at least some gold evidence sentences were retrieved by the sentence retriever, compared with 51% when no gold evidence sentence was retrieved.",
+   "P": "Test-set predictions from the citation accuracy classification pipeline (exact model subset and N not explicitly restated in paragraph)",
+   "I": "Cases where at least some gold evidence sentences were retrieved by BM25 + MonoT5",
+   "C": "Cases where no gold evidence sentence was retrieved by BM25 + MonoT5",
+   "O": "Percentage of correct citation accuracy predictions",
+   "S": "Post-hoc error / failure analysis",
+   "T": "Not reported",
+   "numbers": [
+    {
+     "label": "Correct predictions when some gold evidence sentences retrieved",
+     "value": "63",
+     "unit": "%",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "None",
+     "row": "",
+     "column": ""
+    },
+    {
+     "label": "Correct predictions when no gold evidence sentence retrieved",
+     "value": "51",
+     "unit": "%",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "None",
+     "row": "",
+     "column": ""
+    }
+   ],
+   "spans": [
+    {
+     "text": "Examining the model predictions, we find that in cases where some gold evidence sentences are retrieved by the sentence retriever, 63% of the predictions are correct. On the other hand, when no gold evidence sentence is retrieved, 51% are correctly predicted, which suggests that a trained sentence retriever could further improve the results.",
+     "pdf_page": 7,
+     "found": true,
+     "pages_found": [
+      7
+     ],
+     "bbox": [
+      [
+       256.6,
+       449.3,
+       299.7,
+       458.5
+      ],
+      [
+       56.4,
+       460.6,
+       68.7,
+       469.8
+      ],
+      [
+       71.4,
+       460.6,
+       96.0,
+       469.8
+      ],
+      [
+       98.7,
+       460.6,
+       145.3,
+       469.8
+      ],
+      [
+       148.0,
+       460.6,
+       159.3,
+       469.8
+      ],
+      [
+       162.0,
+       460.6,
+       177.9,
+       469.8
+      ],
+      [
+       180.6,
+       460.6,
+       196.5,
+       469.8
+      ],
+      [
+       199.2,
+       460.6,
+       206.9,
+       469.8
+      ],
+      [
+       209.6,
+       460.6,
+       229.6,
+       469.8
+      ],
+      [
+       232.3,
+       460.6,
+       256.3,
+       469.8
+      ],
+      [
+       259.1,
+       460.6,
+       279.6,
+       469.8
+      ],
+      [
+       282.3,
+       460.6,
+       299.7,
+       469.8
+      ],
+      [
+       56.4,
+       472.0,
+       90.2,
+       481.2
+      ],
+      [
+       95.1,
+       472.0,
+       132.0,
+       481.2
+      ],
+      [
+       136.9,
+       472.0,
+       149.2,
+       481.2
+      ],
+      [
+       154.1,
+       472.0,
+       188.9,
+       481.2
+      ],
+      [
+       193.8,
+       472.0,
+       203.6,
+       481.2
+      ],
+      [
+       208.5,
+       472.0,
+       220.7,
+       481.2
+      ],
+      [
+       225.7,
+       472.0,
+       259.0,
+       481.2
+      ],
+      [
+       263.8,
+       472.0,
+       299.7,
+       481.2
+      ],
+      [
+       56.4,
+       483.2,
+       75.9,
+       492.5
+      ],
+      [
+       78.5,
+       483.2,
+       86.7,
+       492.5
+      ],
+      [
+       89.4,
+       483.2,
+       101.7,
+       492.5
+      ],
+      [
+       104.4,
+       483.2,
+       148.4,
+       492.5
+      ],
+      [
+       151.1,
+       483.2,
+       163.4,
+       492.5
+      ],
+      [
+       166.0,
+       483.2,
+       196.2,
+       492.5
+      ],
+      [
+       198.9,
+       483.2,
+       211.7,
+       492.5
+      ],
+      [
+       214.4,
+       483.2,
+       226.6,
+       492.5
+      ],
+      [
+       229.3,
+       483.2,
+       250.3,
+       492.5
+      ],
+      [
+       253.0,
+       483.2,
+       275.5,
+       492.5
+      ],
+      [
+       278.2,
+       483.2,
+       299.7,
+       492.5
+      ],
+      [
+       56.4,
+       494.6,
+       66.7,
+       503.8
+      ],
+      [
+       69.2,
+       494.6,
+       86.6,
+       503.8
+      ],
+      [
+       89.1,
+       494.6,
+       122.9,
+       503.8
+      ],
+      [
+       125.4,
+       494.6,
+       158.7,
+       503.8
+      ],
+      [
+       161.2,
+       494.6,
+       167.3,
+       503.8
+      ],
+      [
+       169.9,
+       494.6,
+       207.2,
+       503.8
+      ],
+      [
+       209.7,
+       494.6,
+       229.2,
+       503.8
+      ],
+      [
+       231.7,
+       494.6,
+       244.0,
+       503.8
+      ],
+      [
+       246.5,
+       494.6,
+       281.3,
+       503.8
+      ],
+      [
+       283.8,
+       494.6,
+       299.7,
+       503.8
+      ],
+      [
+       56.4,
+       505.9,
+       83.0,
+       515.1
+      ],
+      [
+       85.9,
+       505.9,
+       110.0,
+       515.1
+      ],
+      [
+       112.9,
+       505.9,
+       145.1,
+       515.1
+      ],
+      [
+       148.0,
+       505.9,
+       163.9,
+       515.1
+      ],
+      [
+       166.8,
+       505.9,
+       171.4,
+       515.1
+      ],
+      [
+       174.3,
+       505.9,
+       202.4,
+       515.1
+      ],
+      [
+       205.3,
+       505.9,
+       238.6,
+       515.1
+      ],
+      [
+       241.5,
+       505.9,
+       274.8,
+       515.1
+      ],
+      [
+       277.7,
+       505.9,
+       299.7,
+       515.1
+      ],
+      [
+       56.4,
+       517.3,
+       84.1,
+       526.5
+      ],
+      [
+       86.3,
+       517.3,
+       119.1,
+       526.5
+      ],
+      [
+       121.4,
+       517.3,
+       133.7,
+       526.5
+      ],
+      [
+       136.0,
+       517.3,
+       164.2,
+       526.5
+      ]
+     ]
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Discussed in context of top-20 BM25 + MonoT5 retrieval (recall 0.53) and the MultiVerS oracle comparison.",
+   "flags": [],
+   "numbers_list_gaps": {
+    "missing": [],
+    "no_location": []
+   }
+  }
+ ],
+ "caveats": [
+  {
+   "id": "V1",
+   "section": "Limitations",
+   "text": "Human inter-annotator agreement was only fair for evidence sentence annotation and citation accuracy classification, and hiring topic-specific domain experts was not feasible.",
+   "applies_to": [
+    "F2",
+    "F5",
+    "F8",
+    "F9",
+    "F10",
+    "F11",
+    "F12"
+   ],
+   "span": {
+    "text": "Our annotation yielded fair inter-annotator agreement for evidence sentence annotation and citation accuracy classification. Hiring annotators with specific expertise in the topic areas of the reference papers could have improved agreement, but was not feasible.",
+    "pdf_page": 7
+   },
+   "found": true
+  },
+  {
+   "id": "V2",
+   "section": "Limitations",
+   "text": "The study did not distinguish between significant and perfunctory citations in the citing articles.",
+   "applies_to": [
+    "F2",
+    "F9",
+    "F11",
+    "F12"
+   ],
+   "span": {
+    "text": "We did not consider whether or not a citation is significant for the citing article; it may be less important to assess the citation accuracy if a given citation is perfunctory.",
+    "pdf_page": 7
+   },
+   "found": true
+  },
+  {
+   "id": "V3",
+   "section": "Limitations",
+   "text": "Citations whose relevant evidence appeared in tables, figures, or Supplementary Material were excluded, even though such citations are fairly common.",
+   "applies_to": [
+    "F1",
+    "F2",
+    "F8",
+    "F9",
+    "F10",
+    "F11",
+    "F12"
+   ],
+   "span": {
+    "text": "We excluded cases in which the relevant evidence was in tables/figures or in Supplementary Material, which is fairly common.",
+    "pdf_page": 7
+   },
+   "found": true
+  },
+  {
+   "id": "V4",
+   "section": "Limitations",
+   "text": "NLP classification models were restricted to a simplified three-way label scheme (merging INDIRECT with ACCURATE and five error types into NOT_ACCURATE) rather than the corpus's fine-grained error categories.",
+   "applies_to": [
+    "F9",
+    "F10",
+    "F11",
+    "F12"
+   ],
+   "span": {
+    "text": "The performance of our models on citation errors was low, although this is not entirely surprising given the challenging nature of the task even for humans. We focused on a three-way classification, whereas our annotation consists of fine-grained labels.",
+    "pdf_page": 7
+   },
+   "found": true
+  },
+  {
+   "id": "V5",
+   "section": "Results",
+   "text": "GPT-3.5-turbo and GPT-4 received only the top 5 retrieved evidence sentences (rather than up to 20 sentences as in MultiVerS) due to computational costs of longer evidence segments.",
+   "applies_to": [
+    "F11",
+    "F12"
+   ],
+   "span": {
+    "text": "GPT models use the top five sentences only, due to computational costs of longer evidence segments.",
+    "pdf_page": 5
+   },
+   "found": true
+  },
+  {
+   "id": "V6",
+   "section": "Discussion",
+   "text": "Only slight variations on a manual prompt were tested for GPT-3.5-turbo and GPT-4; better prompting strategies targeting NOT_ACCURATE could yield higher performance.",
+   "applies_to": [
+    "F11",
+    "F12"
+   ],
+   "span": {
+    "text": "However, we only experimented with slight variations on a manual prompt and better prompting strategies, specifically focusing on NOT_ACCURATE, could yield better results.",
+    "pdf_page": 7
+   },
+   "found": true
+  },
+  {
+   "id": "V7",
+   "section": "Limitations",
+   "text": "Evidence retrieval relied on a pre-trained BM25 + MonoT5 pipeline without training a dense retriever on the annotated evidence sentences, missing nearly half of annotated evidence sentences.",
+   "applies_to": [
+    "F8",
+    "F9",
+    "F11",
+    "F12",
+    "F13"
+   ],
+   "span": {
+    "text": "Based on our preliminary experiments, we decided to use a pre-trained model for sentence retrieval, but further improvements might be possible by training a dense retriever using the annotated evidence sentences.",
+    "pdf_page": 7
+   },
+   "found": true
+  }
+ ],
+ "claims": [
+  {
+   "id": "C1",
+   "section": "Discussion",
+   "text": "This study introduces the first publicly available annotated corpus focused on citation integrity and quotation errors in scientific/biomedical literature.",
+   "answers_QUE": [
+    "Q1",
+    "Q3"
+   ],
+   "supports": [
+    "F1",
+    "F2"
+   ],
+   "span": {
+    "text": "To our knowledge, our annotated corpus is the first focused on citation integrity in scientific literature.",
+    "pdf_page": 6
+   },
+   "found": true
+  },
+  {
+   "id": "C2",
+   "section": "Discussion",
+   "text": "GPT-4 outperforms fine-tuned MultiVerS in recognizing ACCURATE and IRRELEVANT citations, but its poor performance on NOT_ACCURATE makes it unsuitable for practical use, and overall model performance is not yet high enough for practical deployment.",
+   "answers_QUE": [
+    "Q1",
+    "Q2",
+    "Q3"
+   ],
+   "supports": [
+    "F9",
+    "F11",
+    "F12"
+   ],
+   "span": {
+    "text": "GPT-4 performed even better than the fine-tuned MultiVerS models in recognizing ACCURATE and IRRELEVANT citations. On the other hand, its performance on NOT_ACCURATE class is quite poor, which makes it unsuitable for practical use as this is arguably the most important label.",
+    "pdf_page": 7
+   },
+   "found": true
+  },
+  {
+   "id": "C3",
+   "section": "Discussion",
+   "text": "Improving evidence sentence retrieval (e.g., via a trained sentence retriever) and span-level citation context identification could substantially improve citation accuracy classification.",
+   "answers_QUE": [
+    "Q1",
+    "Q2",
+    "Q3"
+   ],
+   "supports": [
+    "F8",
+    "F10",
+    "F13"
+   ],
+   "span": {
+    "text": "Using gold citation contexts in addition to gold evidence segments did improve citation accuracy classification (Table 4), suggesting that span-level citation context classification could benefit the accuracy classification task.",
+    "pdf_page": 6
+   },
+   "found": true
+  },
+  {
+   "id": "C4",
+   "section": "Conclusions",
+   "text": "With further improvements, NLP citation integrity models could assist authors and journals as supplementary aids to human judgment rather than standalone replacements.",
+   "answers_QUE": [
+    "Q2",
+    "Q3"
+   ],
+   "supports": [
+    "F9",
+    "F12"
+   ],
+   "span": {
+    "text": "While the performance of the models are not yet high for practical use, with further improvements, such models could help authors in improving their citation practices and journals in scrutinizing submitted manuscripts more effectively for citation integrity errors.",
+    "pdf_page": 7
+   },
+   "found": true
+  }
+ ],
+ "not_reported": [
+  "Train/validation/test split sizes and exact test-set sample size N for all NLP experiments (Tables 2, 3, and 4)",
+  "Exact GPT-4 model snapshot/version identifier",
+  "Exact P-values for McNemar's tests comparing models in Table 4 (only thresholded as P <= .001, P <= .05, or not statistically significant)",
+  "Per-class precision and recall for citation accuracy classification models in main text (deferred to Supplementary Material, except GPT-4 ACCURATE recall of 0.90)",
+  "Quantitative results for fine-grained 8-class NLP classification and for additional GPT-3.5-turbo fine-tuning and binary classification experiments (deferred to Supplementary Material)",
+  "Runtime/latency and monetary/API costs for all models",
+  "Number of review articles versus original articles in the corpus subgroup comparison",
+  "Corpus collection dates, annotation dates, and evaluation dates for non-LLM models (PubMedBERT, BM25+MonoT5, MultiVerS)"
+ ]
+}

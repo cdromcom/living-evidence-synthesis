@@ -1,0 +1,51 @@
+{"checks":[
+{"node":"E-F3","details":[
+{"detail":"Five experts compared review pairs","verdict":"supported","words":"five expert evaluators were given 200 papers, each with two anonymous reviews"},
+{"detail":"200 OpenReview papers","verdict":"supported","words":"200 papers"},
+{"detail":"GAR (GPT-4o-mini) ranked first","verdict":"supported","words":"GAR leads / Table 2 row '1 GAR'; I field: GAR (powered by GPT-4o-mini)"},
+{"detail":"BT score 0.143 for GAR","verdict":"supported","words":"GAR achieves a top score of 0.143"},
+{"detail":"BT score 0.112 for human-written reviews","verdict":"supported","words":"human reviewers (0.112)"},
+{"detail":"0 or lower for the four AI baselines","verdict":"supported","words":"AI-Scientist 0.000, AI-Review -0.245, ReviewerGPT -0.764, OpenReviewer -1.461; 'baseline methods underperformed (≤ 0)'"}],
+"overall":"pass","fix":""},
+{"node":"E-F6","details":[
+{"detail":"1,000 ICLR 2022 submissions","verdict":"supported","words":"Table 3 caption: 1,000 papers; ICLR 22 column"},
+{"detail":"Fixed-threshold GAR 0.71 balanced accuracy, 0.67 F1, leading","verdict":"supported","words":"GAR> ... 0.71±0.04 0.67±0.06; all other rows are lower"},
+{"detail":"Standard GAR 0.68 and 0.66","verdict":"supported","words":"GAR 0.68±0.03 0.66±0.05"},
+{"detail":"AI-Scientist 0.65 and 0.57","verdict":"supported","words":"AI-Scientist 0.65± 0.04 0.57± 0.05"}],
+"overall":"pass","fix":""},
+{"node":"E-F13","details":[
+{"detail":"1,000 ICLR 2023 papers rated 1 to 4","verdict":"supported","words":"A subset of 1,000 papers from ICLR 2023 ... a scale from 1 (Poor) to 4 (Excellent)"},
+{"detail":"Pearson r of 0.78 presentation, 0.72 soundness, 0.62 contribution for GAR","verdict":"supported","words":"Figure 4 values listed in numbers: 0.78, 0.72, 0.62"},
+{"detail":"GAR had the strongest correlations among the AI reviewers","verdict":"partly","words":"The extraction statement says GAR is highest on all three criteria, surpassing the four baselines. But no baseline value is extracted, the quote only says 'high correlation coefficients across all criteria', and the notes say baseline labels overlap and 'cannot be read with high certainty'."},
+{"detail":"Correlation is with human ratings","verdict":"supported","words":"aligns closely with human reviewers"}],
+"overall":"minor","fix":"Soften the comparative: say GAR's correlations were 0.78, 0.72 and 0.62 and, per the extraction's reading of Figure 4, the highest of the AI reviewers, with baseline values hard to read in the chart. Or drop 'strongest among the AI reviewers' unless a baseline value is extracted."},
+{"node":"E-F7","details":[
+{"detail":"1,000 ICLR 2023 submissions","verdict":"supported","words":"Table 3 caption: 1,000 papers; ICLR 23 column"},
+{"detail":"Fixed-threshold GAR 0.70 balanced accuracy, 0.69 F1, leading","verdict":"supported","words":"GAR> ... 0.70±0.05 0.69±0.05; all other rows are lower"},
+{"detail":"Standard GAR 0.66 and 0.60","verdict":"supported","words":"GAR ... 0.66±0.04 0.60±0.04"},
+{"detail":"AI-Scientist 0.63 and 0.55","verdict":"supported","words":"AI-Scientist ... 0.63± 0.05 0.55± 0.06"}],
+"overall":"pass","fix":""},
+{"node":"E-F2","details":[
+{"detail":"200 OpenReview papers","verdict":"supported","words":"200 papers"},
+{"detail":"GPT-4o as judge","verdict":"supported","words":"Extraction notes: Section 5.1 text specifies GPT-4o, although the Figure 2 caption says 'GPT-4 preferences'"},
+{"detail":"GAR win rates 0.56 / 0.62 / 0.65 / 0.77 / 0.80 against Human / AI-Scientist / ReviewerGPT / AI-Review / OpenReviewer","verdict":"supported","words":"Figure 2 GAR row values 0.56, 0.62, 0.65, 0.77, 0.80"},
+{"detail":"Human reviews beat all four AI baselines","verdict":"supported","words":"Human vs AI-Scientist 0.55, AI-Review 0.64, ReviewerGPT 0.67, OpenReviewer 0.74"}],
+"overall":"pass","fix":""},
+{"node":"E-F4","details":[
+{"detail":"Held-out NeurIPS 2023, ICLR 2022 and 2023 submissions","verdict":"supported","words":"P field; Table 3 datasets"},
+{"detail":"Fixed-threshold GAR, not standard GAR, averaged 0.66 F1","verdict":"supported","words":"0.62, 0.67, 0.69 for GAR> average 0.66; 'we set the decision threshold at a score of 6'"},
+{"detail":"AI-Scientist averaged 0.54","verdict":"supported","words":"including AI-Scientist (0.54) with an average f1 score of 0.66"},
+{"detail":"A separate NeurIPS study reported 0.49 for human reviewers","verdict":"supported","words":"0.49 achieved by human reviewers; C field: separate NeurIPS consistency study"}],
+"overall":"pass","fix":""},
+{"node":"E-F12","details":[
+{"detail":"Expert personas beat novice and intermediate on balanced accuracy on all three test sets","verdict":"supported","words":"Table 6: Expert 0.62/0.65/0.64 vs Intermediate 0.60/0.64/0.62 vs Novice 0.57/0.61/0.59; the same order holds for the fixed-threshold rows"},
+{"detail":"Fixed-threshold GAR with real OpenReview expertise ratings led overall","verdict":"supported","words":"GAR^> row has the highest means across Table 6; 'genuine values from OpenReview'"},
+{"detail":"Balanced accuracy of 0.68 to 0.71","verdict":"supported","words":"GAR^> 0.68 / 0.71 / 0.70"}],
+"overall":"pass","fix":""},
+{"node":"E-F15","details":[
+{"detail":"11 annotated feedback topics","verdict":"supported","words":"we analyze 11 aspects of comments"},
+{"detail":"GAR mentioned research implications more and novelty less than humans","verdict":"supported","words":"Implications of the Research ... 0.3, slightly higher likelihood compared to human reviewers; underrepresents ... Novelty (-0.33)"},
+{"detail":"GAR log frequency ratios 0.30 and -0.33","verdict":"supported","words":"0.3 and -0.33"},
+{"detail":"Closer to human frequencies than AI-Review's 0.82 and -0.79","verdict":"supported","words":"AI-Review: Implications of the Research (0.82), Novelty (-0.79); the extraction statement says GAR stays closer to human balance"}],
+"overall":"pass","fix":""}
+]}

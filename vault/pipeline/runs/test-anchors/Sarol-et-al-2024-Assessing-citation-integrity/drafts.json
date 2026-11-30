@@ -1,0 +1,4642 @@
+{
+ "authors": {
+  "sonnet": {
+   "r0": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "Fine-tuned PubMedBERT classified citation contexts in biomedical papers citing 100 articles, slightly below a citance-only baseline (F1 score 0.93 versus 0.94; precision 0.97 versus 1.00; recall 0.90 versus 0.90).",
+     "quote": "Fine-tuned PubMedBERT model was unable to improve on this simple baseline due to lower precision.",
+     "page": "5"
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-3.5-turbo with 5-shot prompting classified citation contexts in biomedical papers and scored below a citance-only baseline (F1 score 0.89 versus 0.94).",
+     "quote": "An additional experiment of 5-shot in-context learning with GPT-3.5-turbo also did not improve results over baseline (0.89 F1 score).",
+     "page": "6"
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "BM25 with a MonoT5 reranker, using the citance as query, retrieved evidence sentences from full-text biomedical reference articles; against human-annotated sentences, Recall@1 was 0.09, Recall@5 0.28, Recall@10 0.40, Recall@20 0.53 and MRR 0.32.",
+     "quote": "Recall@20 0.54 0.53 0.55",
+     "page": "6"
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "Fine-tuned MultiVerS, given the citance plus reference title and abstract, rated citation accuracy in biomedical papers against human labels: micro-F1 0.56, macro-F1 0.43 (F1 ACCURATE 0.69, NOT_ACCURATE 0.38, IRRELEVANT 0.20).",
+     "quote": "Title+abstract ACC 0.69 N_ACC 0.38 0.56/0.43 IRR 0.20",
+     "page": "6"
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "type": "EVD",
+     "source_id": "F5",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "Fine-tuned MultiVerS with the top 5 retrieved sentences rated citation accuracy: micro-F1 0.58, macro-F1 0.50 (F1 ACCURATE 0.69, NOT_ACCURATE 0.43, IRRELEVANT 0.37), not significantly different from the title-and-abstract baseline.",
+     "quote": "However, the differences of model performances from the\nbaseline were not statistically significant.",
+     "page": "5"
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "type": "EVD",
+     "source_id": "F6",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "Fine-tuned MultiVerS with the top 10 retrieved sentences rated citation accuracy: micro-F1 0.56, macro-F1 0.48 (F1 ACCURATE 0.67, NOT_ACCURATE 0.41, IRRELEVANT 0.36), not significantly different from the title-and-abstract baseline.",
+     "quote": "However, the differences of model performances from the\nbaseline were not statistically significant.",
+     "page": "5"
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "type": "EVD",
+     "source_id": "F7",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "Fine-tuned MultiVerS (top 20 sentences) on citation accuracy: micro-F1 0.59, macro-F1 0.52 (F1 ACCURATE 0.69, NOT_ACCURATE 0.43, IRRELEVANT 0.42); no significant difference from baseline, significant difference from GPT-4 (P ≤ 0.05).",
+     "quote": "However, the differences of model performances from the\nbaseline were not statistically significant.",
+     "page": "5"
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "type": "EVD",
+     "source_id": "F8",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "Fine-tuned MultiVerS with the top 20 retrieved sentences plus annotated evidence added in training rated citation accuracy: micro-F1 0.58, macro-F1 0.50 (F1 ACCURATE 0.69, NOT_ACCURATE 0.43, IRRELEVANT 0.38), not significantly different from baseline.",
+     "quote": "However, the differences of model performances from the\nbaseline were not statistically significant.",
+     "page": "5"
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-3.5-turbo (4-shot, top 5 retrieved sentences) rated citation accuracy: micro-F1 0.57, macro-F1 0.38 (F1 ACCURATE 0.73, NOT_ACCURATE 0.05, IRRELEVANT 0.34); no significant difference from MultiVerS models.",
+     "quote": "GPT-3.5-turbo ACC 0.73 N_ACC 0.05 0.57/0.38 IRR 0.34",
+     "page": "6"
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "type": "EVD",
+     "source_id": "F10",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4 (4-shot, top 5 retrieved sentences) rated citation accuracy: micro-F1 0.65, macro-F1 0.45 (F1 ACCURATE 0.80, NOT_ACCURATE 0.09, IRRELEVANT 0.48); differed significantly from MultiVerS baseline (P ≤ .001) and best MultiVerS (P ≤ .05).",
+     "quote": "The performance differences between GPT-4 and the baseline MultiVerS and the best MultiVers model (top-20) were statistically significant (McNemar’s test: P ≤ .001 and P ≤ .05, respectively).",
+     "page": "6"
+    }
+   },
+   "r0_writing_rules": {
+    "E-F1": {
+     "chars": 213,
+     "fk_grade": 13.5,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F2": {
+     "chars": 155,
+     "fk_grade": 9.4,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F3": {
+     "chars": 245,
+     "fk_grade": 11.5,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F4": {
+     "chars": 226,
+     "fk_grade": 12.4,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F5": {
+     "chars": 231,
+     "fk_grade": 15.0,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": false,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F6": {
+     "chars": 232,
+     "fk_grade": 15.0,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": false,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F7": {
+     "chars": 233,
+     "fk_grade": 13.8,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F8": {
+     "chars": 251,
+     "fk_grade": 14.5,
+     "length_ok": false,
+     "numbers_not_on_card": [],
+     "readability_ok": false,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F9": {
+     "chars": 208,
+     "fk_grade": 12.5,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F10": {
+     "chars": 239,
+     "fk_grade": 12.1,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    }
+   },
+   "critiques": [
+    {
+     "draft": "B",
+     "node": "E-F8",
+     "problem": "Statement is 251 characters (limit 247), and its Flesch-Kincaid grade of 14.5 fails the readability check. The long 'added in training' clause plus all five scores make it dense.",
+     "evidence": "F8 spans: 'annotated sentences are only used in training'; numbers 0.58/0.50 and 0.69/0.43/0.38",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F9",
+     "problem": "Statement is 250 characters, over the 247 limit. It also leaves out the macro-F1 of 0.38 and the ACCURATE and IRRELEVANT F1 scores, so the card is only partly complete.",
+     "evidence": "F9 numbers: macro-F1 0.38, ACCURATE 0.73, IRRELEVANT 0.34",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F8",
+     "problem": "Fails the readability check (grade 15.2). It reports only macro-F1 and leaves out micro-F1 0.58 and the per-class scores. The phrase 'human-marked evidence in training' is also unclear.",
+     "evidence": "F8 numbers: micro-F1 0.58, macro-F1 0.50; I: 'annotated evidence added only during training'",
+     "severity": "major"
+    },
+    {
+     "draft": "B",
+     "node": "E-F7",
+     "problem": "Combines two claims: no significant difference from baseline, and a significant difference from GPT-4. The quote supports only the baseline sentence. The GPT-4 direction is missing, and 'P ≤ 0.05' is attached to GPT-4 even though the F10 card already carries that result.",
+     "evidence": "F7 spans: 'differences of model performances from the baseline were not statistically significant'; GPT-4 micro-F1 0.65 is higher",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F7",
+     "problem": "Drops the per-class F1 scores (0.69, 0.43, 0.42) that the extraction lists. The GPT-4 comparison is also gone, though the F10 card does carry it.",
+     "evidence": "F7 numbers: ACCURATE 0.69, NOT_ACCURATE 0.43, IRRELEVANT 0.42",
+     "severity": "minor"
+    },
+    {
+     "draft": "A",
+     "node": "E-F4",
+     "problem": "Omits ACCURATE F1 0.69 and IRRELEVANT F1 0.20. It also renames NOT_ACCURATE as 'inaccurate citations', which no longer matches the label used in the paper.",
+     "evidence": "F4 numbers: ACCURATE 0.69, NOT_ACCURATE 0.38, IRRELEVANT 0.20",
+     "severity": "minor"
+    },
+    {
+     "draft": "A",
+     "node": "E-F5",
+     "problem": "No per-class F1 scores (0.69, 0.43, 0.37) on the card, though the extraction reports them. This is also inconsistent with Draft A's E-F4 on the same model.",
+     "evidence": "F5 numbers: per-class F1 0.69/0.43/0.37",
+     "severity": "minor"
+    },
+    {
+     "draft": "B",
+     "node": "E-F5",
+     "problem": "Readability fails (grade 15.0), and the same problem appears in E-F6. The long bracketed score list plus the significance clause packs too much into one sentence.",
+     "evidence": "F5 and F6 statements",
+     "severity": "minor"
+    },
+    {
+     "draft": "B",
+     "node": "E-F1",
+     "problem": "'biomedical papers citing 100 articles' is ambiguous. The corpus is paragraphs citing 100 highly-cited reference articles. 'Citance-only' is also not explained.",
+     "evidence": "F1 P: 'citing 100 highly-cited biomedical reference articles'; C: 'labeling only the citation sentence (citance)'",
+     "severity": "minor"
+    },
+    {
+     "draft": "A",
+     "node": "E-F10",
+     "problem": "Gives only micro-F1 and the NOT_ACCURATE F1. It omits the ACCURATE and IRRELEVANT scores and the macro-F1 of 0.45. It leaves out the P ≤ .001 comparison with baseline MultiVerS. The 0.59 for top-20 MultiVerS comes from F7, not F10.",
+     "evidence": "F10 numbers: micro 0.65, macro 0.45, ACC 0.80, N_ACC 0.09, IRR 0.48; P ≤ .001 and P ≤ .05",
+     "severity": "minor"
+    },
+    {
+     "draft": "B",
+     "node": "E-F3",
+     "problem": "At 245 characters it is close to the limit and reads as dense. It does not say that recall is measured on the top 20 retrieved sentences. The quote shows only the Recall@20 row.",
+     "evidence": "F3 O: 'computed on top 20 retrieved sentences'",
+     "severity": "minor"
+    },
+    {
+     "draft": "A",
+     "node": "E-F3",
+     "problem": "The statement lists ranks and values compactly but does not say the evidence sentences come from the reference articles' full text. The quote supports only Recall@20.",
+     "evidence": "F3 C: 'relevant evidence sentences in full-text reference articles'",
+     "severity": "minor"
+    }
+   ],
+   "r1": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "Fine-tuned PubMedBERT found citation context sentences in biomedical papers slightly worse than a baseline using only the citing sentence (F1 score 0.93 versus 0.94; precision 0.97 versus 1.00; recall 0.90 for both).",
+     "quote": "Fine-tuned PubMedBERT model was unable to improve on this simple baseline due to lower precision.",
+     "page": "5"
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-3.5-turbo with 5 examples in the prompt found citation context in biomedical papers worse than the citing-sentence baseline (F1 score 0.89 versus 0.94).",
+     "quote": "An additional experiment of 5-shot in-context learning with GPT-3.5-turbo also did not improve results over baseline (0.89 F1 score).",
+     "page": "6"
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "BM25 with a MonoT5 reranker, using the citing sentence as query, retrieved human-marked evidence sentences from reference articles. Recall at ranks 1, 5, 10 and 20 was 0.09, 0.28, 0.40 and 0.53; mean reciprocal rank was 0.32.",
+     "quote": "Recall@20 0.54 0.53 0.55",
+     "page": "6"
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "Fine-tuned MultiVerS, given the citing sentence plus the reference title and abstract, judged citation accuracy with micro-F1 0.56 and macro-F1 0.43 (F1 score: ACCURATE 0.69, NOT_ACCURATE 0.38, IRRELEVANT 0.20).",
+     "quote": "Title+abstract ACC 0.69 N_ACC 0.38 0.56/0.43 IRR 0.20",
+     "page": "6"
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "type": "EVD",
+     "source_id": "F5",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "With the top 5 retrieved sentences as evidence, fine-tuned MultiVerS scored micro-F1 0.58 and macro-F1 0.50 (F1 score: ACCURATE 0.69, NOT_ACCURATE 0.43, IRRELEVANT 0.37), not significantly different from the baseline.",
+     "quote": "Top 5 sentences                ACC             0.69\n                               N_ACC           0.43            0.58/0.50\n                               IRR             0.37",
+     "page": "6"
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "type": "EVD",
+     "source_id": "F6",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "With the top 10 retrieved sentences as evidence, fine-tuned MultiVerS scored micro-F1 0.56 and macro-F1 0.48 (F1 score: ACCURATE 0.67, NOT_ACCURATE 0.41, IRRELEVANT 0.36), not significantly different from the baseline.",
+     "quote": "Top 10 sentences               ACC             0.67\n                               N_ACC           0.41            0.56/0.48\n                               IRR             0.36",
+     "page": "6"
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "type": "EVD",
+     "source_id": "F7",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "With the top 20 retrieved sentences as evidence, fine-tuned MultiVerS scored micro-F1 0.59 and macro-F1 0.52 (F1 score: ACCURATE 0.69, NOT_ACCURATE 0.43, IRRELEVANT 0.42), not significantly different from the baseline.",
+     "quote": "Top 20 sentences               ACC             0.69\n                               N_ACC           0.43            0.59/0.52\n                               IRR             0.42",
+     "page": "6"
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "type": "EVD",
+     "source_id": "F8",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "MultiVerS trained with the top 20 retrieved sentences plus human-marked evidence scored micro-F1 0.58 and macro-F1 0.50 (F1 score: ACCURATE 0.69, NOT_ACCURATE 0.43, IRRELEVANT 0.38), not significantly different from baseline.",
+     "quote": "Top 20 sentences þ             ACC             0.69\n  annotated evidence           N_ACC           0.43            0.58/0.50\n                               IRR             0.38",
+     "page": "6"
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-3.5-turbo (4 examples, top 5 retrieved sentences) judged citation accuracy: micro-F1 0.57, macro-F1 0.38 (F1 score: ACCURATE 0.73, NOT_ACCURATE 0.05, IRRELEVANT 0.34), not significantly different from MultiVerS.",
+     "quote": "GPT-3.5-turbo ACC 0.73 N_ACC 0.05 0.57/0.38 IRR 0.34",
+     "page": "6"
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "type": "EVD",
+     "source_id": "F10",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "On citation accuracy, GPT-4 (4 examples, top 5 sentences) scored micro-F1 0.65 and macro-F1 0.45 (ACCURATE 0.80, NOT_ACCURATE 0.09, IRRELEVANT 0.48), differing significantly from baseline MultiVerS (P ≤ .001) and top-20 MultiVerS (P ≤ .05).",
+     "quote": "The performance differences between GPT-4 and the baseline MultiVerS and the best MultiVers model (top-20) were statistically significant (McNemar’s test: P ≤ .001 and P ≤ .05, respectively).",
+     "page": "6"
+    }
+   },
+   "r1_writing_rules": {
+    "E-F1": {
+     "chars": 216,
+     "fk_grade": 9.3,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F2": {
+     "chars": 156,
+     "fk_grade": 7.2,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F3": {
+     "chars": 225,
+     "fk_grade": 7.9,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F4": {
+     "chars": 211,
+     "fk_grade": 10.1,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F5": {
+     "chars": 217,
+     "fk_grade": 11.5,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F6": {
+     "chars": 218,
+     "fk_grade": 11.5,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F7": {
+     "chars": 218,
+     "fk_grade": 11.5,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F8": {
+     "chars": 225,
+     "fk_grade": 12.0,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F9": {
+     "chars": 215,
+     "fk_grade": 13.5,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F10": {
+     "chars": 240,
+     "fk_grade": 12.1,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    }
+   }
+  },
+  "sol": {
+   "r0": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "Fine-tuned PubMedBERT identified citation context in PMC-OA biomedical research reports but fell short of the baseline that used only the citing sentence (F1 score = 0.93 vs 0.94; precision = 0.97 vs 1.00; recall = 0.90 for both).",
+     "quote": "Fine-tuned BERT model 0.97 0.90 0.93",
+     "page": "5"
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-3.5-turbo, prompted with 5 examples, identified citation context in PMC-OA biomedical research reports less well than the baseline that used only the citing sentence (F1 score = 0.89 vs 0.94).",
+     "quote": "An additional experiment of 5-shot in-context learning with GPT-3.5-turbo also did not improve results over baseline (0.89 F1 score).",
+     "page": "6"
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "BM25 with MonoT5 used citing sentences to find evidence in PMC-OA biomedical research reports, scored against human annotations (recall at ranks 1, 5, 10, and 20 = 0.09, 0.28, 0.40, and 0.53, respectively; mean reciprocal rank = 0.32).",
+     "quote": "Recall@20 0.54 0.53 0.55",
+     "page": "6"
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "Fine-tuned MultiVerS used reference titles and abstracts to judge citation accuracy in PMC-OA biomedical research reports against human labels (micro F1 score = 0.56; macro F1 score = 0.43; F1 score for inaccurate citations = 0.38).",
+     "quote": "Title+abstract ACC 0.69 N_ACC 0.38 0.56/0.43 IRR 0.20",
+     "page": "6"
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "type": "EVD",
+     "source_id": "F5",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "Fine-tuned MultiVerS used the top 5 retrieved sentences to judge citation accuracy in PMC-OA biomedical research reports. It did not differ significantly from the title-and-abstract baseline (micro F1 score = 0.58; macro F1 score = 0.50).",
+     "quote": "Top 5 sentences                ACC             0.69\n                               N_ACC           0.43            0.58/0.50\n                               IRR             0.37",
+     "page": "6"
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "type": "EVD",
+     "source_id": "F6",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "Fine-tuned MultiVerS used the top 10 retrieved sentences to judge citation accuracy in PMC-OA biomedical research reports. It did not differ significantly from the title-and-abstract baseline (micro F1 score = 0.56; macro F1 score = 0.48).",
+     "quote": "Top 10 sentences               ACC             0.67\n                               N_ACC           0.41            0.56/0.48\n                               IRR             0.36",
+     "page": "6"
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "type": "EVD",
+     "source_id": "F7",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "MultiVerS used the top 20 retrieved sentences to judge citation accuracy in PMC-OA biomedical research reports. It did not differ significantly from the title-and-abstract baseline (micro F1 score = 0.59; macro F1 score = 0.52).",
+     "quote": "Top 20 sentences               ACC             0.69\n                               N_ACC           0.43            0.59/0.52\n                               IRR             0.42",
+     "page": "6"
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "type": "EVD",
+     "source_id": "F8",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "MultiVerS used the top 20 retrieved sentences plus human-marked evidence in training to judge citation accuracy in PMC-OA biomedical research reports, with no significant difference from the title-and-abstract baseline (macro F1 score = 0.50).",
+     "quote": "Top 20 sentences þ             ACC             0.69\n  annotated evidence           N_ACC           0.43            0.58/0.50\n                               IRR             0.38",
+     "page": "6"
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-3.5-turbo used 4 prompt examples and the top 5 retrieved sentences to judge citation accuracy in PMC-OA biomedical research reports. It did not differ significantly from MultiVerS (micro F1 score = 0.57; F1 score for inaccurate citations = 0.05).",
+     "quote": "GPT-3.5-turbo ACC 0.73 N_ACC 0.05 0.57/0.38 IRR 0.34",
+     "page": "6"
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "type": "EVD",
+     "source_id": "F10",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4 used 4 prompt examples and the top 5 retrieved sentences to judge citation accuracy in PMC-OA biomedical research reports. It beat top-20 MultiVerS on micro F1 score (0.65 vs 0.59) but struggled on inaccurate citations (F1 score = 0.09).",
+     "quote": "GPT-4 ACC 0.80 N_ACC 0.09 0.65/0.45 IRR 0.48",
+     "page": "6"
+    }
+   },
+   "r0_writing_rules": {
+    "E-F1": {
+     "chars": 230,
+     "fk_grade": 8.0,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F2": {
+     "chars": 196,
+     "fk_grade": 8.0,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F3": {
+     "chars": 235,
+     "fk_grade": 9.3,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F4": {
+     "chars": 232,
+     "fk_grade": 10.9,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F5": {
+     "chars": 238,
+     "fk_grade": 11.4,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F6": {
+     "chars": 239,
+     "fk_grade": 11.4,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F7": {
+     "chars": 228,
+     "fk_grade": 10.5,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F8": {
+     "chars": 243,
+     "fk_grade": 15.2,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": false,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F9": {
+     "chars": 250,
+     "fk_grade": 9.6,
+     "length_ok": false,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F10": {
+     "chars": 243,
+     "fk_grade": 7.9,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    }
+   },
+   "critiques": [
+    {
+     "draft": "A",
+     "node": "E-F10",
+     "problem": "The micro-F1 comparison omits the trade-off: GPT-4 scored higher on micro-F1 but lower on macro-F1 than top-20 MultiVerS. The card also drops both significance results.",
+     "evidence": "F7 and F10, Table 4: GPT-4 scored 0.65 micro-F1 and 0.45 macro-F1; top-20 MultiVerS scored 0.59 and 0.52. F10 Results: McNemar P ≤ .001 versus baseline and P ≤ .05 versus top-20 MultiVerS.",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F7",
+     "problem": "The card keeps the nonsignificant baseline comparison but drops the separate significant comparison with GPT-4 and the three class scores.",
+     "evidence": "F7, Table 4 and Results: class F1 scores were 0.69, 0.43, and 0.42; McNemar P ≤ .05 versus GPT-4.",
+     "severity": "major"
+    },
+    {
+     "draft": "B",
+     "node": "E-F7",
+     "problem": "The quote covers only the baseline comparison. It does not identify the top-20 model, show its scores, or support the separate GPT-4 comparison.",
+     "evidence": "F7, p. 5 Results span concerns the baseline; the top-20 scores and GPT-4 comparison are on p. 6.",
+     "severity": "major"
+    },
+    {
+     "draft": "B",
+     "node": "E-F8",
+     "problem": "The quote does not identify the training-only evidence variant or show its scores. The statement also exceeds 247 characters and packs the method, results, and comparison into one sentence.",
+     "evidence": "F8, p. 5 methods span limits annotated evidence to training; p. 6, Table 4, gives the scores for that variant.",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F9",
+     "problem": "The card exceeds 247 characters yet leaves out macro-F1 and the scores for accurate and irrelevant citations.",
+     "evidence": "F9, Table 4: macro-F1 was 0.38; class F1 was 0.73 for accurate and 0.34 for irrelevant citations.",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F8",
+     "problem": "The card reports only macro-F1. Its phrasing also leaves room to read both the retrieved sentences and the human-marked evidence as training-only inputs.",
+     "evidence": "F8 intervention and p. 5 methods span: only the annotated evidence was restricted to training. Table 4 also reports micro-F1 and all three class scores.",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F4",
+     "problem": "The card drops the citing sentence from the model inputs and reports only one of the three class F1 scores.",
+     "evidence": "F4 intervention specifies the citance as context. Table 4 also gives 0.69 F1 for accurate and 0.20 for irrelevant citations.",
+     "severity": "minor"
+    },
+    {
+     "draft": "B",
+     "node": "E-F10",
+     "problem": "The card omits recall for accurate citations and calls the second comparator 'best MultiVerS' without naming its top-20 setup in the statement.",
+     "evidence": "F10, p. 6 Results: accurate-class recall was 0.90, and the second comparator was top-20 MultiVerS.",
+     "severity": "minor"
+    },
+    {
+     "draft": "A",
+     "node": "E-F5",
+     "problem": "The card reports aggregate scores but omits all three class F1 scores, including performance on inaccurate citations.",
+     "evidence": "F5, Table 4: class F1 was 0.69 for accurate, 0.43 for inaccurate, and 0.37 for irrelevant citations.",
+     "severity": "minor"
+    },
+    {
+     "draft": "A",
+     "node": "E-F6",
+     "problem": "The card reports aggregate scores but omits all three class F1 scores.",
+     "evidence": "F6, Table 4: class F1 was 0.67 for accurate, 0.41 for inaccurate, and 0.36 for irrelevant citations.",
+     "severity": "minor"
+    },
+    {
+     "draft": "B",
+     "node": "E-F3",
+     "problem": "The card leaves 'citance' and 'MRR' unexplained and does not say that mean reciprocal rank was calculated over the top 20 sentences.",
+     "evidence": "F3 intervention identifies the citing sentence as the query; F3 outcome specifies the top-20 cutoff for MRR.",
+     "severity": "minor"
+    },
+    {
+     "draft": "B",
+     "node": "E-F1",
+     "problem": "The card gives the scores without naming the human reference standard or explaining the citance-only baseline.",
+     "evidence": "F1 comparator and outcome: the baseline labels only the citing sentence as context, and both methods are scored against human-annotated context sentences.",
+     "severity": "minor"
+    }
+   ],
+   "r1": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "Against human labels, fine-tuned PubMedBERT found citation context in biomedical papers with 0.97 precision and 0.93 F1. Using only the citing sentence gave 1.00 precision and 0.94 F1. Both had 0.90 recall.",
+     "quote": "Fine-tuned BERT model 0.97 0.90 0.93",
+     "page": "5"
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "With 5 prompt examples, GPT-3.5-turbo scored 0.89 F1 at finding citation context in biomedical papers. Against the same human labels, using only the citing sentence scored 0.94 F1.",
+     "quote": "An additional experiment of 5-shot in-context learning with GPT-3.5-turbo also did not improve results over baseline (0.89 F1 score).",
+     "page": "6"
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "Using the citing sentence, BM25 and MonoT5 ranked evidence in full-text biomedical papers. Against human labels, recall at ranks 1, 5, 10, and 20 was 0.09, 0.28, 0.40, and 0.53. Mean reciprocal rank over the top 20 was 0.32.",
+     "quote": "Recall@20 0.54 0.53 0.55",
+     "page": "6"
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "Fine-tuned MultiVerS checked the citing sentence against the reference title and abstract. Against human labels, micro-F1 was 0.56 and macro-F1 was 0.43. Class F1: accurate 0.69, inaccurate 0.38, irrelevant 0.20.",
+     "quote": "Title+abstract ACC 0.69 N_ACC 0.38 0.56/0.43 IRR 0.20",
+     "page": "6"
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "type": "EVD",
+     "source_id": "F5",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "MultiVerS checked citations using the top 5 retrieved sentences. Micro-F1 was 0.58 and macro-F1 was 0.50. Class F1: accurate 0.69, inaccurate 0.43, irrelevant 0.37. It did not differ significantly from the title-and-abstract baseline.",
+     "quote": "Top 5 sentences                ACC             0.69\n                               N_ACC           0.43            0.58/0.50\n                               IRR             0.37",
+     "page": "6"
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "type": "EVD",
+     "source_id": "F6",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "MultiVerS checked citations using the top 10 retrieved sentences. Micro-F1 was 0.56 and macro-F1 was 0.48. Class F1: accurate 0.67, inaccurate 0.41, irrelevant 0.36. It did not differ significantly from the title-and-abstract baseline.",
+     "quote": "Top 10 sentences               ACC             0.67\n                               N_ACC           0.41            0.56/0.48\n                               IRR             0.36",
+     "page": "6"
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "type": "EVD",
+     "source_id": "F7",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "MultiVerS checked citations with the top 20 retrieved sentences. Micro-F1 was 0.59 and macro-F1 was 0.52. Class F1: accurate 0.69, inaccurate 0.43, irrelevant 0.42. It differed from GPT-4 (P ≤ .05), but not significantly from baseline.",
+     "quote": "Top 20 sentences               ACC             0.69\n                               N_ACC           0.43            0.59/0.52\n                               IRR             0.42",
+     "page": "6"
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "type": "EVD",
+     "source_id": "F8",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "MultiVerS checked citations with the top 20 retrieved sentences. It used human-marked evidence only in training. Micro-F1 was 0.58 and macro-F1 was 0.50. Class F1: accurate 0.69, inaccurate 0.43, irrelevant 0.38. No significant baseline difference.",
+     "quote": "Top 20 sentences þ             ACC             0.69\n  annotated evidence           N_ACC           0.43            0.58/0.50\n                               IRR             0.38",
+     "page": "6"
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-3.5-turbo checked citations with 4 prompt examples and the top 5 retrieved sentences. Micro-F1 was 0.57 and macro-F1 was 0.38. Class F1: accurate 0.73, inaccurate 0.05, irrelevant 0.34. No significant difference from MultiVerS.",
+     "quote": "GPT-3.5-turbo ACC 0.73 N_ACC 0.05 0.57/0.38 IRR 0.34",
+     "page": "6"
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "type": "EVD",
+     "source_id": "F10",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4 checked citations with 4 examples and the top 5 retrieved sentences. Micro-F1 was 0.65; macro-F1 was 0.45. Class F1: accurate 0.80 (recall 0.90), inaccurate 0.09, irrelevant 0.48. Versus MultiVerS: baseline P ≤ .001, top 20 P ≤ .05.",
+     "quote": "GPT-4 ACC 0.80 N_ACC 0.09 0.65/0.45 IRR 0.48",
+     "page": "6"
+    }
+   },
+   "r1_writing_rules": {
+    "E-F1": {
+     "chars": 206,
+     "fk_grade": 8.0,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F2": {
+     "chars": 180,
+     "fk_grade": 7.3,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F3": {
+     "chars": 224,
+     "fk_grade": 5.8,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F4": {
+     "chars": 212,
+     "fk_grade": 9.2,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F5": {
+     "chars": 234,
+     "fk_grade": 10.5,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F6": {
+     "chars": 235,
+     "fk_grade": 10.5,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F7": {
+     "chars": 235,
+     "fk_grade": 8.7,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F8": {
+     "chars": 248,
+     "fk_grade": 11.2,
+     "length_ok": false,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F9": {
+     "chars": 231,
+     "fk_grade": 9.1,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F10": {
+     "chars": 238,
+     "fk_grade": 8.4,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    }
+   }
+  },
+  "neon": {
+   "r0": {},
+   "r0_writing_rules": {},
+   "critiques": [
+    {
+     "draft": "A",
+     "node": "E-F10",
+     "problem": "Introduces a number (0.59) not present in F10's numbers or spans, omits macro F1 score (0.45), and omits the statistically significant McNemar's test comparisons against baseline MultiVerS (P <= .001) and top-20 MultiVerS (P <= .05).",
+     "evidence": "F10 numbers and spans (page 6)",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F7",
+     "problem": "Omits the statistically significant comparison between top-20 MultiVerS and GPT-4 (McNemar's test, P <= 0.05).",
+     "evidence": "F7 statement, C, numbers, and spans (page 6)",
+     "severity": "major"
+    },
+    {
+     "draft": "B",
+     "node": "E-F8",
+     "problem": "Exceeds the 247-character limit (251 characters), fails the readability check (FK grade 14.5), omits the sample (biomedical citations), and does not specify which baseline was used.",
+     "evidence": "writing_rules E-F8; F8 P and C",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F9",
+     "problem": "Exceeds the 247-character limit (250 characters) and omits macro F1 score (0.38).",
+     "evidence": "writing_rules E-F9; F9 numbers (Table 4, page 6)",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F8",
+     "problem": "Fails the readability check (FK grade 15.2) due to a single long sentence and omits micro F1 score (0.58).",
+     "evidence": "writing_rules E-F8; F8 numbers (Table 4, page 6)",
+     "severity": "major"
+    },
+    {
+     "draft": "B",
+     "node": "E-F5",
+     "problem": "Fails the readability check (FK grade 15.0) and omits the sample (biomedical citations).",
+     "evidence": "writing_rules E-F5; F5 P",
+     "severity": "major"
+    },
+    {
+     "draft": "B",
+     "node": "E-F6",
+     "problem": "Fails the readability check (FK grade 15.0) and omits the sample (biomedical citations).",
+     "evidence": "writing_rules E-F6; F6 P",
+     "severity": "major"
+    },
+    {
+     "draft": "B",
+     "node": "E-F7",
+     "problem": "Uses a sentence fragment instead of an active sentence, omits the sample (biomedical citations), and does not specify the title-and-abstract baseline.",
+     "evidence": "F7 P and C",
+     "severity": "minor"
+    },
+    {
+     "draft": "B",
+     "node": "E-F9",
+     "problem": "Omits the sample (PMC-OA biomedical citations) and leaves '4-shot' and 'NOT_ACCURATE' unexplained.",
+     "evidence": "F9 P and I",
+     "severity": "minor"
+    },
+    {
+     "draft": "B",
+     "node": "E-F10",
+     "problem": "Omits the sample (PMC-OA biomedical citations) and leaves '4-shot' and 'NOT_ACCURATE' unexplained.",
+     "evidence": "F10 P and I",
+     "severity": "minor"
+    },
+    {
+     "draft": "B",
+     "node": "E-F3",
+     "problem": "Uses unexplained jargon ('citance') and unexpanded metric abbreviations ('Recall@1' through 'Recall@20' and 'MRR').",
+     "evidence": "F3 O and spans (Table 3, page 6)",
+     "severity": "minor"
+    },
+    {
+     "draft": "A",
+     "node": "E-F7",
+     "problem": "Uses inconsistent model naming ('MultiVerS' in E-F7 and E-F8 versus 'Fine-tuned MultiVerS' in E-F4 through E-F6).",
+     "evidence": "F7 I and F8 I",
+     "severity": "minor"
+    }
+   ],
+   "r1": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "Fine-tuned PubMedBERT identified citation context in biomedical papers from PMC-OA. It scored slightly below a baseline using only the citing sentence (F1 score 0.93 vs 0.94; precision 0.97 vs 1.00; recall 0.90 for both).",
+     "quote": "Fine-tuned PubMedBERT model was unable to improve on this simple baseline due to lower precision.",
+     "page": "5"
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-3.5-turbo with 5 prompt examples identified citation context in biomedical papers from PMC-OA. It scored below a baseline using only the citing sentence (F1 score 0.89 vs 0.94).",
+     "quote": "An additional experiment of 5-shot in-context learning with GPT-3.5-turbo also did not improve results over baseline (0.89 F1 score).",
+     "page": "6"
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "BM25 with MonoT5 used citing sentences to find evidence in full-text biomedical articles from PMC-OA. Against human labels, recall at ranks 1, 5, 10, and 20 was 0.09, 0.28, 0.40, and 0.53, with a mean reciprocal rank of 0.32.",
+     "quote": "Recall@20 0.54 0.53 0.55",
+     "page": "6"
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "Fine-tuned MultiVerS used reference titles and abstracts to rate citation accuracy in PMC-OA biomedical papers against human labels. Micro F1 score was 0.56 and macro F1 score was 0.43 (accurate 0.69, inaccurate 0.38, irrelevant 0.20).",
+     "quote": "Title+abstract ACC 0.69 N_ACC 0.38 0.56/0.43 IRR 0.20",
+     "page": "6"
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "type": "EVD",
+     "source_id": "F5",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "Fine-tuned MultiVerS used the top 5 retrieved sentences to rate biomedical citation accuracy. It did not differ significantly from the title-and-abstract baseline (micro F1 score 0.58; macro F1 score 0.50; inaccurate 0.43).",
+     "quote": "Top 5 sentences                ACC             0.69\n                               N_ACC           0.43            0.58/0.50\n                               IRR             0.37",
+     "page": "6"
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "type": "EVD",
+     "source_id": "F6",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "Fine-tuned MultiVerS used the top 10 retrieved sentences to rate biomedical citation accuracy. It did not differ significantly from the title-and-abstract baseline (micro F1 score 0.56; macro F1 score 0.48; inaccurate 0.41).",
+     "quote": "Top 10 sentences               ACC             0.67\n                               N_ACC           0.41            0.56/0.48\n                               IRR             0.36",
+     "page": "6"
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "type": "EVD",
+     "source_id": "F7",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "Fine-tuned MultiVerS used the top 20 retrieved sentences to rate biomedical citations (micro F1 score 0.59; macro F1 score 0.52). It did not differ significantly from the title-and-abstract baseline, but differed from GPT-4 (P ≤ 0.05).",
+     "quote": "Top 20 sentences               ACC             0.69\n                               N_ACC           0.43            0.59/0.52\n                               IRR             0.42",
+     "page": "6"
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "type": "EVD",
+     "source_id": "F8",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "Fine-tuned MultiVerS used the top 20 retrieved sentences plus annotated training evidence to rate biomedical citations. It did not differ significantly from the title-and-abstract baseline (micro F1 score 0.58; macro F1 score 0.50).",
+     "quote": "Top 20 sentences þ             ACC             0.69\n  annotated evidence           N_ACC           0.43            0.58/0.50\n                               IRR             0.38",
+     "page": "6"
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-3.5-turbo used 4 prompt examples and the top 5 retrieved sentences to rate citation accuracy in PMC-OA biomedical papers. It did not differ significantly from MultiVerS (micro F1 score 0.57; macro F1 score 0.38; inaccurate 0.05).",
+     "quote": "GPT-3.5-turbo ACC 0.73 N_ACC 0.05 0.57/0.38 IRR 0.34",
+     "page": "6"
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "type": "EVD",
+     "source_id": "F10",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4 used 4 examples and the top 5 retrieved sentences to rate biomedical citation accuracy (micro F1 score 0.65; macro F1 score 0.45; inaccurate 0.09). It differed significantly from baseline (P ≤ .001) and top-20 MultiVerS (P ≤ .05).",
+     "quote": "The performance differences between GPT-4 and the baseline MultiVerS and the best MultiVers model (top-20) were statistically significant (McNemar’s test: P ≤ .001 and P ≤ .05, respectively).",
+     "page": "6"
+    }
+   },
+   "r1_writing_rules": {
+    "E-F1": {
+     "chars": 221,
+     "fk_grade": 8.8,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F2": {
+     "chars": 181,
+     "fk_grade": 7.8,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F3": {
+     "chars": 225,
+     "fk_grade": 5.7,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F4": {
+     "chars": 235,
+     "fk_grade": 10.5,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F5": {
+     "chars": 223,
+     "fk_grade": 12.3,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F6": {
+     "chars": 224,
+     "fk_grade": 12.3,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F7": {
+     "chars": 235,
+     "fk_grade": 9.7,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F8": {
+     "chars": 232,
+     "fk_grade": 12.1,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F9": {
+     "chars": 233,
+     "fk_grade": 9.0,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F10": {
+     "chars": 236,
+     "fk_grade": 9.7,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    }
+   }
+  }
+ },
+ "single": {
+  "author": "sonnet",
+  "nodes": {
+   "E-F11": {
+    "id": "E-F11",
+    "type": "EVD",
+    "source_id": "F11",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F3"
+    ],
+    "statement": "BM25 with MonoT5 reranking retrieved evidence sentences for biomedical citations about equally well with three query types: ground-truth context, citance, full context (Recall@20 = 0.54, 0.53, 0.55; mean reciprocal rank = 0.31, 0.32, 0.33)",
+    "quote": "Recall@1                   0.09                     0.09            0.10\nRecall@5                   0.29                     0.28            0.31\nRecall@10                  0.41                     0.40            0.44\nRecall@20                  0.54                     0.53            0.55\nMRR                        0.31                     0.32            0.33",
+    "page": "6"
+   },
+   "E-F12": {
+    "id": "E-F12",
+    "type": "EVD",
+    "source_id": "F12",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8"
+    ],
+    "statement": "A MultiVerS oracle given human-annotated gold evidence beat MultiVerS given the top 20 retrieved sentences at classifying citation accuracy (micro-F1 score 0.73 vs 0.59; macro-F1 score 0.75 vs 0.52)",
+    "quote": "gold evidence sentences (oracle in Table 4) yields 14% and 23%\npoints higher micro- and macro-F1, respectively.",
+    "page": "7"
+   },
+   "E-F13": {
+    "id": "E-F13",
+    "type": "EVD",
+    "source_id": "F13",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8"
+    ],
+    "statement": "A MultiVerS oracle given gold citation contexts and gold evidence sentences scored micro-F1 0.75 and macro-F1 0.78 on citation accuracy, improving on the gold-evidence-only oracle (F1 score: ACCURATE 0.80, NOT_ACCURATE 0.57, IRRELEVANT 0.96)",
+    "quote": "while the model that also used gold citation contexts provided further improvement: 0.75 micro-F1 and 0.78 macro-F1.",
+    "page": "6"
+   },
+   "E-F14": {
+    "id": "E-F14",
+    "type": "EVD",
+    "source_id": "F14",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F3",
+     "E-F7"
+    ],
+    "statement": "In an error analysis of citation accuracy predictions, 63% were correct when the BM25 with MonoT5 retriever found some gold evidence sentences, versus 51% correct when it found none",
+    "quote": "Examining the model predictions, we find that in cases where some gold evidence sentences are retrieved by the sentence retriever, 63% of the predictions are correct. On the other hand, when no gold evidence sentence is retrieved, 51% are correctly predicted, which suggests that a trained sentence retriever could further improve the results.",
+    "page": "7"
+   },
+   "E-F15": {
+    "id": "E-F15",
+    "type": "EVD",
+    "source_id": "F15",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10"
+    ],
+    "statement": "Five life sciences students annotated 3063 citations to 100 highly-cited biomedical research articles, giving 3420 citation context sentences (1.12 per citation) and 3791 evidence sentences (1.24 per citation)",
+    "quote": "A total of 3063 citation instances corresponding 3420 citation context sentences and 3791 evidence sentences were annotated (1.12 context and 1.24 evidence sentences per citation).",
+    "page": "5"
+   },
+   "E-F16": {
+    "id": "E-F16",
+    "type": "EVD",
+    "source_id": "F16",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10"
+    ],
+    "statement": "Of 3063 annotated citations to 100 biomedical research articles, 1863 (60.82%) were accurate and 1200 (39.18%) had errors: 552 (18.02%) major and 648 (21.16%) minor",
+    "quote": "Total errors 1200 39.18 Total 3063 100",
+    "page": "5"
+   },
+   "E-F17": {
+    "id": "E-F17",
+    "type": "EVD",
+    "source_id": "F17",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2"
+    ],
+    "statement": "Five human annotators agreed almost fully on which sentences give a citation's context, across 30 biomedical research articles (average pairwise Cohen's kappa = 0.96)",
+    "quote": "We obtained high agreement on citation context annotation (κ = 0.96), as expected, as the agreement was measured at the sentence level and in most cases, citation context sentences are simply the citances.",
+    "page": "5"
+   },
+   "E-F18": {
+    "id": "E-F18",
+    "type": "EVD",
+    "source_id": "F18",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10"
+    ],
+    "statement": "Five human annotators agreed only fairly on which sentences are evidence for a citation, across 30 biomedical research articles, though agreement rose from phase one to phase two (average pairwise Cohen's kappa = 0.20 to 0.37)",
+    "quote": "Agreement was lower on evidence sentence and accuracy label annotations, although the agreement improved in the second phase to fair agreement levels (evidence sentence: 0.20 in the first phase to 0.37 in the second; accuracy labels: 0.18–0.31).",
+    "page": "5"
+   },
+   "E-F19": {
+    "id": "E-F19",
+    "type": "EVD",
+    "source_id": "F19",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10"
+    ],
+    "statement": "Five human annotators agreed only fairly on citation accuracy labels, across 30 biomedical research articles, though agreement rose from phase one to phase two (average pairwise Cohen's kappa = 0.18 to 0.31)",
+    "quote": "Agreement was lower on evidence sentence and accuracy label annotations, although the agreement improved in the second phase to fair agreement levels (evidence sentence: 0.20 in the first phase to 0.37 in the second; accuracy labels: 0.18–0.31).",
+    "page": "5"
+   },
+   "E-F20": {
+    "id": "E-F20",
+    "type": "EVD",
+    "source_id": "F20",
+    "tier": "tertiary",
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "The 100 biomedical reference articles each had a median of 27 annotated citations (range 11 to 74, interquartile range 8.25) and a median of 22 citing articles (range 5 to 29, interquartile range 6)",
+    "quote": "The median number of citations per reference article was 27 (range: 11–74, IQR: 8.25). The median number of citing articles per reference article was 22 (range: 5–29, IQR: 6).",
+    "page": "5"
+   },
+   "E-F21": {
+    "id": "E-F21",
+    "type": "EVD",
+    "source_id": "F21",
+    "tier": "tertiary",
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Across 100 biomedical reference articles (3063 annotated citations), minor and major citation errors occurred at significantly different rates per paper (Student's t-test p = .0085)",
+    "quote": "Per paper, there was a statistically significant difference between the occurrence of minor and errors (Student’s t-test, P = .0085).",
+    "page": "5"
+   },
+   "E-F22": {
+    "id": "E-F22",
+    "type": "EVD",
+    "source_id": "F22",
+    "tier": "tertiary",
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Among 100 biomedical reference articles, review articles had fewer citation errors on average than original articles (0.37 versus 0.4), but the difference was not significant (Student's t-test p = .095)",
+    "quote": "On average, review articles had fewer citation errors than original articles (0.37 versus 0.4), although the difference was not statistically significant (Student’s t-test, P = .095).",
+    "page": "5"
+   },
+   "E-F23": {
+    "id": "E-F23",
+    "type": "EVD",
+    "source_id": "F23",
+    "tier": "tertiary",
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Among 100 biomedical reference articles, review articles and original papers had nearly the same average number of citation error types per paper (0.52 versus 0.54, both ranging from 0 to 4), with no statistical test reported",
+    "quote": "The average number of error types per paper was 0.52 in review articles and 0.54 in original papers (both ranging from 0 to 4).",
+    "page": "5"
+   },
+   "Q-Q1": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How well can language models identify citation errors in biomedical research reports?",
+    "original_wording": "We construct a corpus and propose natural language processing (NLP) methods to identify such errors in biomedical publications."
+   },
+   "Q-Q2": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "How well can language models detect inaccurate citations in biomedical research reports?",
+    "original_wording": "In this article, we pose the question of whether natural language processing (NLP) techniques can help address the problem of inaccurate citations in a scalable manner."
+   },
+   "Q-Q3": {
+    "id": "Q-Q3",
+    "type": "QUE",
+    "source_id": "Q3",
+    "title": "How accurately can language models screen the citation integrity of biomedical research reports?",
+    "original_wording": "In this study, we aim to address this gap by developing an annotated corpus and NLP models toward automating citation integrity screening."
+   },
+   "C-C1": {
+    "id": "C-C1",
+    "type": "CLM",
+    "source_id": "C1",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q3"
+    ],
+    "statement": "The study offers the first public annotated corpus of citation quotation errors in biomedical literature, plus baseline NLP models for finding them.",
+    "quote": "We presented the first publicly available corpus that focuses on citation quotation errors and reported NLP models for this task.",
+    "supports": [
+     "E-F15",
+     "E-F16"
+    ]
+   },
+   "C-C2": {
+    "id": "C-C2",
+    "type": "CLM",
+    "source_id": "C2",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "statement": "Fine-tuned MultiVerS with top-20 retrieved evidence was the best overall model, but its results are lower than on claim verification datasets such as SciFACT.",
+    "quote": "Our results with MultiVerS are overall lower than the reported performance on claim verification datasets such as SciFACT, which underscores the challenging nature of citation accuracy classification.",
+    "supports": [
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10"
+    ]
+   },
+   "C-C3": {
+    "id": "C-C3",
+    "type": "CLM",
+    "source_id": "C3",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "statement": "GPT-4 does poorly on the NOT_ACCURATE class, which makes it unsuitable for practical use.",
+    "quote": "On the other hand, its performance on NOT_ACCURATE class is quite poor, which makes it unsuitable for practical use as this is arguably the most important label.",
+    "supports": [
+     "E-F7",
+     "E-F9",
+     "E-F10"
+    ]
+   },
+   "C-C4": {
+    "id": "C-C4",
+    "type": "CLM",
+    "source_id": "C4",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "statement": "Adding gold citation contexts to gold evidence improved citation accuracy classification, which suggests span-level citation context classification could help.",
+    "quote": "Using gold citation contexts in addition to gold evidence segments did improve citation accuracy classification (Table 4), suggesting that span-level citation context classification could benefit the accuracy classification task.",
+    "supports": [
+     "E-F1",
+     "E-F3",
+     "E-F12",
+     "E-F13",
+     "E-F14"
+    ]
+   },
+   "C-C5": {
+    "id": "C-C5",
+    "type": "CLM",
+    "source_id": "C5",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "statement": "With further improvement, such models could help authors cite better and help journals check submitted manuscripts for citation errors.",
+    "quote": "While the performance of the models are not yet high for practical use, with further improvements, such models could help authors in improving their citation practices and journals in scrutinizing submitted manuscripts more effectively for citation integrity errors.",
+    "supports": [
+     "E-F7",
+     "E-F10"
+    ]
+   },
+   "V-V1": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "Annotators agreed only fairly on evidence sentences and citation accuracy labels, and experts in each topic area were not available.",
+    "quote": "Our annotation yielded fair inter-annotator agreement for evidence sentence annotation and citation accuracy classification. Hiring annotators with specific expertise in the topic areas of the reference papers could have improved agreement, but was not feasible.",
+    "applies_to": [
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F18",
+     "E-F19"
+    ]
+   },
+   "V-V2": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "Models were trained and tested on a three-way classification, not on the fine-grained labels used in the annotation.",
+    "quote": "We focused on a three-way classification, whereas our annotation consists of fine-grained labels.",
+    "applies_to": [
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F12",
+     "E-F13"
+    ]
+   },
+   "V-V3": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "Citations whose evidence sat in tables, figures or supplementary material were left out, even though they are fairly common.",
+    "quote": "We excluded cases in which the relevant evidence was in tables/figures or in Supplementary Material, which is fairly common.",
+    "applies_to": [
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F15",
+     "E-F16"
+    ]
+   },
+   "V-V4": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "The study did not ask whether a citation was significant or only perfunctory for the citing article.",
+    "quote": "We did not consider whether or not a citation is significant for the citing article; it may be less important to assess the citation accuracy if a given citation is perfunctory.",
+    "applies_to": [
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F15",
+     "E-F16"
+    ]
+   },
+   "V-V5": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "Only slight variations on one manual prompt were tried, so better prompting, especially for NOT_ACCURATE, could give better results.",
+    "quote": "However, we only experimented with slight variations on a manual prompt and better prompting strategies, specifically focusing on NOT_ACCURATE, could yield better results.",
+    "applies_to": [
+     "E-F9",
+     "E-F10"
+    ]
+   },
+   "V-V6": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "Evidence retrieval used a pre-trained model, and training a dense retriever on the annotated evidence sentences might improve results.",
+    "quote": "Based on our preliminary experiments, we decided to use a pre-trained model for sentence retrieval, but further improvements might be possible by training a dense retriever using the annotated evidence sentences.",
+    "applies_to": [
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F14"
+    ]
+   },
+   "V-V7": {
+    "id": "V-V7",
+    "type": "CVT",
+    "source_id": "V7",
+    "limitation": "NLP models are unlikely to be perfect, so such tools should serve only as supplementary aids to human judgment.",
+    "quote": "Because underlying NLP models are unlikely to be perfect, such tools should be considered as supplementary aids to human judgment.",
+    "applies_to": [
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10"
+    ]
+   }
+  },
+  "writing_rules": {
+   "E-F11": {
+    "chars": 239,
+    "fk_grade": 9.9,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F12": {
+    "chars": 198,
+    "fk_grade": 11.4,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F13": {
+    "chars": 241,
+    "fk_grade": 11.9,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F14": {
+    "chars": 181,
+    "fk_grade": 15.9,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F15": {
+    "chars": 209,
+    "fk_grade": 15.2,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F16": {
+    "chars": 164,
+    "fk_grade": 10.0,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F17": {
+    "chars": 166,
+    "fk_grade": 13.8,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F18": {
+    "chars": 226,
+    "fk_grade": 10.3,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F19": {
+    "chars": 207,
+    "fk_grade": 11.2,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F20": {
+    "chars": 198,
+    "fk_grade": 11.9,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F21": {
+    "chars": 181,
+    "fk_grade": 16.6,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F22": {
+    "chars": 202,
+    "fk_grade": 12.3,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F23": {
+    "chars": 225,
+    "fk_grade": 12.0,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q1": {
+    "chars": 85,
+    "fk_grade": 13.7,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q2": {
+    "chars": 88,
+    "fk_grade": 13.7,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q3": {
+    "chars": 96,
+    "fk_grade": 15.8,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C1": {
+    "chars": 148,
+    "fk_grade": 16.6,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C2": {
+    "chars": 158,
+    "fk_grade": 15.9,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C3": {
+    "chars": 89,
+    "fk_grade": 8.4,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C4": {
+    "chars": 159,
+    "fk_grade": 20.4,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C5": {
+    "chars": 135,
+    "fk_grade": 12.9,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V1": {
+    "chars": 132,
+    "fk_grade": 16.4,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V2": {
+    "chars": 116,
+    "fk_grade": 13.7,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V3": {
+    "chars": 124,
+    "fk_grade": 13.6,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V4": {
+    "chars": 100,
+    "fk_grade": 11.9,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V5": {
+    "chars": 132,
+    "fk_grade": 11.7,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V6": {
+    "chars": 134,
+    "fk_grade": 16.0,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V7": {
+    "chars": 111,
+    "fk_grade": 11.1,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   }
+  },
+  "failed": false
+ },
+ "votes": {
+  "sol": {
+   "E-F1": {
+    "author": "sol",
+    "reason": "It names the human reference standard and clearly reports all three metrics for both PubMedBERT and the citing-sentence baseline."
+   },
+   "E-F2": {
+    "author": "sol",
+    "reason": "It reports the five-example setup and both F1 scores while making clear that they were measured against the same human labels."
+   },
+   "E-F3": {
+    "author": "sol",
+    "reason": "It preserves all four recall values and specifies that mean reciprocal rank was calculated over the top 20 results."
+   },
+   "E-F4": {
+    "author": "sol",
+    "reason": "It identifies the citing sentence and the reference title and abstract as inputs, names the human reference standard, and reports all five F1 scores."
+   },
+   "E-F5": {
+    "author": "sol",
+    "reason": "It reports all five F1 scores and explicitly names the title-and-abstract baseline in the significance comparison."
+   },
+   "E-F6": {
+    "author": "sol",
+    "reason": "It reports all five F1 scores and clearly states that the comparison with the title-and-abstract baseline was not significant."
+   },
+   "E-F7": {
+    "author": "sol",
+    "reason": "It retains all five F1 scores and distinguishes the significant GPT-4 comparison from the nonsignificant baseline comparison."
+   },
+   "E-F8": {
+    "author": "sonnet",
+    "reason": "It places the human-marked evidence in training and retains all five F1 scores and the baseline comparison within the character limit."
+   },
+   "E-F9": {
+    "author": "sol",
+    "reason": "It presents the prompt setup, all five F1 scores, and the nonsignificant MultiVerS comparison in short, readable sentences."
+   },
+   "E-F10": {
+    "author": "sol",
+    "reason": "It includes the accurate-class recall of 0.90 alongside all five F1 scores and both MultiVerS significance thresholds."
+   }
+  },
+  "sonnet": {
+   "E-F1": {
+    "author": "neon",
+    "reason": "Accurate on all numbers and states the direction against the citance baseline, which the quote supports."
+   },
+   "E-F2": {
+    "author": "neon",
+    "reason": "Accurate (0.89 vs 0.94), states the direction and names the PMC-OA corpus."
+   },
+   "E-F3": {
+    "author": "sonnet",
+    "reason": "Accurate and clearest about the task: citance query, human-marked evidence sentences, reference articles, and all recall and MRR values."
+   },
+   "E-F4": {
+    "author": "sonnet",
+    "reason": "Accurate and complete, with micro/macro F1, the three class F1 values and exact class labels."
+   },
+   "E-F5": {
+    "author": "sonnet",
+    "reason": "Gives all three class F1 values plus micro and macro F1 and the non-significance versus baseline; B omits two class F1 values."
+   },
+   "E-F6": {
+    "author": "sonnet",
+    "reason": "Complete and accurate; B omits the ACCURATE and IRRELEVANT class F1 values."
+   },
+   "E-F7": {
+    "author": "sol",
+    "reason": "Only version with all class F1 values plus both significance results (GPT-4 P ≤ .05 and non-significance versus baseline)."
+   },
+   "E-F8": {
+    "author": "sonnet",
+    "reason": "A exceeds the 247-character limit and B omits class F1; C is complete and within the limit."
+   },
+   "E-F9": {
+    "author": "sonnet",
+    "reason": "Complete and accurate with all class F1 values and the non-significance versus MultiVerS, slightly shorter than A."
+   },
+   "E-F10": {
+    "author": "sol",
+    "reason": "Most complete: all class F1 values, the 0.90 ACCURATE recall, and both significance results."
+   }
+  }
+ },
+ "finals": {
+  "E-F3": {
+   "node": {
+    "id": "E-F3",
+    "type": "EVD",
+    "source_id": "F3",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "supports_EVD": [],
+    "statement": "Using the citing sentence, BM25 and MonoT5 ranked evidence in full-text biomedical papers. Against human labels, recall at ranks 1, 5, 10, and 20 was 0.09, 0.28, 0.40, and 0.53. Mean reciprocal rank over the top 20 was 0.32.",
+    "quote": "Recall@20 0.54 0.53 0.55",
+    "page": "6"
+   },
+   "author": "sol",
+   "how": "single vote or fallback",
+   "writing_rules": {
+    "chars": 224,
+    "fk_grade": 5.8,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.868,
+     "numbers_in_source": 0.94
+    },
+    "score": 0.868,
+    "spread": 0.122
+   },
+   "detail_check": {
+    "checker": "sonnet",
+    "node": "E-F3",
+    "details": [
+     {
+      "detail": "Citing sentence (citance) used as query, BM25 then MonoT5 reranking",
+      "verdict": "supported",
+      "words": "BM25 retrieval (top 60 sentences) followed by MonoT5 reranking with citance as query"
+     },
+     {
+      "detail": "Evidence ranked in full-text biomedical papers, scored against human labels",
+      "verdict": "supported",
+      "words": "Human-annotated relevant evidence sentences in full-text reference articles"
+     },
+     {
+      "detail": "Recall at ranks 1, 5, 10, 20 = 0.09, 0.28, 0.40, 0.53",
+      "verdict": "supported",
+      "words": "Recall@1 0.09 0.09 0.10 / Recall@5 0.29 0.28 0.31 / Recall@10 0.41 0.40 0.44 / Recall@20 0.54 0.53 0.55 (Citance column)"
+     },
+     {
+      "detail": "MRR over top 20 = 0.32",
+      "verdict": "supported",
+      "words": "MRR 0.31 0.32 0.33 (Citance column); computed on top 20 retrieved sentences"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F7": {
+   "node": {
+    "id": "E-F7",
+    "type": "EVD",
+    "source_id": "F7",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "supports_EVD": [],
+    "statement": "MultiVerS checked citations with the top 20 retrieved sentences. Micro-F1 was 0.59 and macro-F1 was 0.52. Class F1: accurate 0.69, inaccurate 0.43, irrelevant 0.42. It differed from GPT-4 (P ≤ .05), but not significantly from baseline.",
+    "quote": "Top 20 sentences               ACC             0.69\n                               N_ACC           0.43            0.59/0.52\n                               IRR             0.42",
+    "page": "6"
+   },
+   "author": "sol",
+   "how": "Sol and Sonnet agree",
+   "writing_rules": {
+    "chars": 235,
+    "fk_grade": 8.7,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.652,
+     "numbers_in_source": 0.845
+    },
+    "score": 0.652,
+    "spread": 0.192
+   },
+   "detail_check": {
+    "checker": "sonnet",
+    "node": "E-F7",
+    "details": [
+     {
+      "detail": "MultiVerS using the top 20 retrieved sentences",
+      "verdict": "supported",
+      "words": "top twenty evidence sentences retrieved by BM25 and reranked by MonoT5"
+     },
+     {
+      "detail": "Micro-F1 0.59, macro-F1 0.52",
+      "verdict": "supported",
+      "words": "0.59/0.52"
+     },
+     {
+      "detail": "Class F1: accurate 0.69, inaccurate 0.43, irrelevant 0.42",
+      "verdict": "supported",
+      "words": "ACC 0.69, N_ACC 0.43, IRR 0.42"
+     },
+     {
+      "detail": "Differed from GPT-4 (P ≤ .05)",
+      "verdict": "supported",
+      "words": "best MultiVers model (top-20) were statistically significant (… P ≤ .05)"
+     },
+     {
+      "detail": "Not significantly different from baseline",
+      "verdict": "supported",
+      "words": "the differences of model performances from the baseline were not statistically significant"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F9": {
+   "node": {
+    "id": "E-F9",
+    "type": "EVD",
+    "source_id": "F9",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "supports_EVD": [],
+    "statement": "GPT-3.5-turbo checked citations with 4 prompt examples and the top 5 retrieved sentences. Micro-F1 was 0.57 and macro-F1 was 0.38. Class F1: accurate 0.73, inaccurate 0.05, irrelevant 0.34. No significant difference from MultiVerS.",
+    "quote": "GPT-3.5-turbo ACC 0.73 N_ACC 0.05 0.57/0.38 IRR 0.34",
+    "page": "6"
+   },
+   "author": "sol",
+   "how": "single vote or fallback",
+   "writing_rules": {
+    "chars": 231,
+    "fk_grade": 9.1,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.894,
+     "numbers_in_source": 0.962
+    },
+    "score": 0.894,
+    "spread": 0.054
+   },
+   "detail_check": {
+    "checker": "sonnet",
+    "node": "E-F9",
+    "details": [
+     {
+      "detail": "GPT-3.5-turbo with 4 prompt examples and top 5 retrieved sentences",
+      "verdict": "supported",
+      "words": "4-shot chain-of-thought prompt, citance, and top 5 BM25 + MonoT5 retrieved evidence sentences"
+     },
+     {
+      "detail": "Micro-F1 0.57, macro-F1 0.38",
+      "verdict": "supported",
+      "words": "0.57/0.38"
+     },
+     {
+      "detail": "Class F1: accurate 0.73, inaccurate 0.05, irrelevant 0.34",
+      "verdict": "supported",
+      "words": "ACC 0.73, N_ACC 0.05, IRR 0.34"
+     },
+     {
+      "detail": "No significant difference from MultiVerS",
+      "verdict": "supported",
+      "words": "The differences between GPT-3.5-turbo and the MultiverS models were not statistically significant."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F2": {
+   "node": {
+    "id": "E-F2",
+    "type": "EVD",
+    "source_id": "F2",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "supports_EVD": [],
+    "statement": "With 5 prompt examples, GPT-3.5-turbo scored 0.89 F1 at finding citation context in biomedical papers. Against the same human labels, using only the citing sentence scored 0.94 F1.",
+    "quote": "An additional experiment of 5-shot in-context learning with GPT-3.5-turbo also did not improve results over baseline (0.89 F1 score).",
+    "page": "6"
+   },
+   "author": "sol",
+   "how": "single vote or fallback",
+   "writing_rules": {
+    "chars": 180,
+    "fk_grade": 7.3,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.783,
+     "numbers_in_source": 0.917
+    },
+    "score": 0.783,
+    "spread": 0.111
+   },
+   "detail_check": {
+    "checker": "sonnet",
+    "node": "E-F2",
+    "details": [
+     {
+      "detail": "GPT-3.5-turbo with 5 prompt examples",
+      "verdict": "supported",
+      "words": "5-shot in-context learning with GPT-3.5-turbo"
+     },
+     {
+      "detail": "F1 0.89 for finding citation context",
+      "verdict": "supported",
+      "words": "(0.89 F1 score)"
+     },
+     {
+      "detail": "Citing-sentence-only baseline scored 0.94 F1 on the same human labels",
+      "verdict": "supported",
+      "words": "Baseline (citance) 1.00 0.90 0.94"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F8": {
+   "node": {
+    "id": "E-F8",
+    "type": "EVD",
+    "source_id": "F8",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "supports_EVD": [],
+    "statement": "MultiVerS trained with the top 20 retrieved sentences plus human-marked evidence scored micro-F1 0.58 and macro-F1 0.50 (F1 score: ACCURATE 0.69, NOT_ACCURATE 0.43, IRRELEVANT 0.38), not significantly different from baseline.",
+    "quote": "Top 20 sentences þ             ACC             0.69\n  annotated evidence           N_ACC           0.43            0.58/0.50\n                               IRR             0.38",
+    "page": "6"
+   },
+   "author": "sonnet",
+   "how": "Sol and Sonnet agree",
+   "writing_rules": {
+    "chars": 225,
+    "fk_grade": 12.0,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.914,
+     "numbers_in_source": 0.973
+    },
+    "score": 0.914,
+    "spread": 0.035
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F8",
+    "details": [
+     {
+      "detail": "MultiVerS used the top 20 retrieved sentences plus human-annotated evidence.",
+      "verdict": "supported",
+      "words": "Top 20 sentences þ\n  annotated evidence"
+     },
+     {
+      "detail": "The added human-annotated evidence was used during training.",
+      "verdict": "partly",
+      "words": "annotated sentences are only used in\ntraining."
+     },
+     {
+      "detail": "Micro-F1 was 0.58 and macro-F1 was 0.50.",
+      "verdict": "supported",
+      "words": "0.58/0.50"
+     },
+     {
+      "detail": "Class F1 scores were 0.69 for ACCURATE, 0.43 for NOT_ACCURATE, and 0.38 for IRRELEVANT.",
+      "verdict": "supported",
+      "words": "ACC             0.69\n                               N_ACC           0.43            0.58/0.50\n                               IRR             0.38"
+     },
+     {
+      "detail": "The difference from baseline was not statistically significant.",
+      "verdict": "supported",
+      "words": "However, the differences of model performances from the\nbaseline were not statistically significant."
+     }
+    ],
+    "overall": "minor",
+    "fix": "Specify that human-annotated evidence was added only during training and that the comparator was the title-and-abstract MultiVerS baseline."
+   },
+   "status": "pass with notes"
+  },
+  "E-F5": {
+   "node": {
+    "id": "E-F5",
+    "type": "EVD",
+    "source_id": "F5",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "supports_EVD": [],
+    "statement": "MultiVerS checked citations using the top 5 retrieved sentences. Micro-F1 was 0.58 and macro-F1 was 0.50. Class F1: accurate 0.69, inaccurate 0.43, irrelevant 0.37. It did not differ significantly from the title-and-abstract baseline.",
+    "quote": "Top 5 sentences                ACC             0.69\n                               N_ACC           0.43            0.58/0.50\n                               IRR             0.37",
+    "page": "6"
+   },
+   "author": "sol",
+   "how": "single vote or fallback",
+   "writing_rules": {
+    "chars": 234,
+    "fk_grade": 10.5,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.85,
+     "numbers_in_source": 0.97
+    },
+    "score": 0.85,
+    "spread": 0.043
+   },
+   "detail_check": {
+    "checker": "sonnet",
+    "node": "E-F5",
+    "details": [
+     {
+      "detail": "MultiVerS using the top 5 retrieved sentences",
+      "verdict": "supported",
+      "words": "top five evidence sentences retrieved by BM25 and reranked by MonoT5"
+     },
+     {
+      "detail": "Micro-F1 0.58, macro-F1 0.50",
+      "verdict": "supported",
+      "words": "0.58/0.50"
+     },
+     {
+      "detail": "Class F1: accurate 0.69, inaccurate 0.43, irrelevant 0.37",
+      "verdict": "supported",
+      "words": "ACC 0.69, N_ACC 0.43, IRR 0.37"
+     },
+     {
+      "detail": "No significant difference from title-and-abstract baseline",
+      "verdict": "supported",
+      "words": "the differences of model performances from the baseline were not statistically significant"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F6": {
+   "node": {
+    "id": "E-F6",
+    "type": "EVD",
+    "source_id": "F6",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "supports_EVD": [],
+    "statement": "MultiVerS checked citations using the top 10 retrieved sentences. Micro-F1 was 0.56 and macro-F1 was 0.48. Class F1: accurate 0.67, inaccurate 0.41, irrelevant 0.36. It did not differ significantly from the title-and-abstract baseline.",
+    "quote": "Top 10 sentences               ACC             0.67\n                               N_ACC           0.41            0.56/0.48\n                               IRR             0.36",
+    "page": "6"
+   },
+   "author": "sol",
+   "how": "single vote or fallback",
+   "writing_rules": {
+    "chars": 235,
+    "fk_grade": 10.5,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.832,
+     "numbers_in_source": 0.966
+    },
+    "score": 0.832,
+    "spread": 0.034
+   },
+   "detail_check": {
+    "checker": "sonnet",
+    "node": "E-F6",
+    "details": [
+     {
+      "detail": "MultiVerS using the top 10 retrieved sentences",
+      "verdict": "supported",
+      "words": "top ten evidence sentences retrieved by BM25 and reranked by MonoT5"
+     },
+     {
+      "detail": "Micro-F1 0.56, macro-F1 0.48",
+      "verdict": "supported",
+      "words": "0.56/0.48"
+     },
+     {
+      "detail": "Class F1: accurate 0.67, inaccurate 0.41, irrelevant 0.36",
+      "verdict": "supported",
+      "words": "ACC 0.67, N_ACC 0.41, IRR 0.36"
+     },
+     {
+      "detail": "No significant difference from title-and-abstract baseline",
+      "verdict": "supported",
+      "words": "the differences of model performances from the baseline were not statistically significant"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F1": {
+   "node": {
+    "id": "E-F1",
+    "type": "EVD",
+    "source_id": "F1",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "supports_EVD": [],
+    "statement": "Against human labels, fine-tuned PubMedBERT found citation context in biomedical papers with 0.97 precision and 0.93 F1. Using only the citing sentence gave 1.00 precision and 0.94 F1. Both had 0.90 recall.",
+    "quote": "Fine-tuned BERT model 0.97 0.90 0.93",
+    "page": "5"
+   },
+   "author": "sol",
+   "how": "single vote or fallback",
+   "writing_rules": {
+    "chars": 206,
+    "fk_grade": 8.0,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.902,
+     "numbers_in_source": 0.981
+    },
+    "score": 0.902,
+    "spread": 0.07
+   },
+   "detail_check": {
+    "checker": "sonnet",
+    "node": "E-F1",
+    "details": [
+     {
+      "detail": "Fine-tuned PubMedBERT: precision 0.97, F1 0.93",
+      "verdict": "supported",
+      "words": "Fine-tuned BERT model 0.97 0.90 0.93"
+     },
+     {
+      "detail": "Citance-only baseline: precision 1.00, F1 0.94",
+      "verdict": "supported",
+      "words": "Baseline (citance) 1.00 0.90 0.94"
+     },
+     {
+      "detail": "Both had recall 0.90",
+      "verdict": "supported",
+      "words": "0.90 in both rows"
+     },
+     {
+      "detail": "Compared against human labels on citation context in biomedical papers",
+      "verdict": "supported",
+      "words": "against human-annotated citation context sentences"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F10": {
+   "node": {
+    "id": "E-F10",
+    "type": "EVD",
+    "source_id": "F10",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "supports_EVD": [],
+    "statement": "GPT-4 checked citations with 4 examples and the top 5 retrieved sentences. Micro-F1 was 0.65; macro-F1 was 0.45. Class F1: accurate 0.80 (recall 0.90), inaccurate 0.09, irrelevant 0.48. Versus MultiVerS: baseline P ≤ .001, top 20 P ≤ .05.",
+    "quote": "GPT-4 ACC 0.80 N_ACC 0.09 0.65/0.45 IRR 0.48",
+    "page": "6"
+   },
+   "author": "sol",
+   "how": "Sol and Sonnet agree",
+   "writing_rules": {
+    "chars": 238,
+    "fk_grade": 8.4,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.843,
+     "numbers_in_source": 0.941
+    },
+    "score": 0.843,
+    "spread": 0.103
+   },
+   "detail_check": {
+    "checker": "sonnet",
+    "node": "E-F10",
+    "details": [
+     {
+      "detail": "GPT-4 with 4 examples and top 5 retrieved sentences",
+      "verdict": "supported",
+      "words": "4-shot chain-of-thought prompt, citance, and top 5 BM25 + MonoT5 retrieved evidence sentences"
+     },
+     {
+      "detail": "Micro-F1 0.65, macro-F1 0.45",
+      "verdict": "supported",
+      "words": "0.65/0.45"
+     },
+     {
+      "detail": "Class F1: accurate 0.80 (recall 0.90), inaccurate 0.09, irrelevant 0.48",
+      "verdict": "supported",
+      "words": "GPT-4 has a strong performance with 0.80 F1 score and 0.90 recall; N_ACC 0.09; IRR 0.48"
+     },
+     {
+      "detail": "Versus MultiVerS baseline P ≤ .001, top 20 P ≤ .05",
+      "verdict": "supported",
+      "words": "statistically significant (McNemar's test: P ≤ .001 and P ≤ .05, respectively)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F4": {
+   "node": {
+    "id": "E-F4",
+    "type": "EVD",
+    "source_id": "F4",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "supports_EVD": [],
+    "statement": "Fine-tuned MultiVerS checked the citing sentence against the reference title and abstract. Against human labels, micro-F1 was 0.56 and macro-F1 was 0.43. Class F1: accurate 0.69, inaccurate 0.38, irrelevant 0.20.",
+    "quote": "Title+abstract ACC 0.69 N_ACC 0.38 0.56/0.43 IRR 0.20",
+    "page": "6"
+   },
+   "author": "sol",
+   "how": "single vote or fallback",
+   "writing_rules": {
+    "chars": 212,
+    "fk_grade": 9.2,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.744,
+     "numbers_in_source": 0.932
+    },
+    "score": 0.744,
+    "spread": 0.07
+   },
+   "detail_check": {
+    "checker": "sonnet",
+    "node": "E-F4",
+    "details": [
+     {
+      "detail": "Fine-tuned MultiVerS, citing sentence checked against reference title and abstract",
+      "verdict": "supported",
+      "words": "citance as context and reference title plus abstract as evidence; Using title and abstract as the evidence is considered the baseline."
+     },
+     {
+      "detail": "Micro-F1 0.56, macro-F1 0.43",
+      "verdict": "supported",
+      "words": "0.56/0.43"
+     },
+     {
+      "detail": "Class F1: accurate 0.69, inaccurate 0.38, irrelevant 0.20",
+      "verdict": "supported",
+      "words": "ACC 0.69, N_ACC 0.38, IRR 0.20"
+     },
+     {
+      "detail": "Scored against human labels",
+      "verdict": "supported",
+      "words": "Human-annotated three-way citation accuracy labels"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F11": {
+   "node": {
+    "id": "E-F11",
+    "type": "EVD",
+    "source_id": "F11",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F3"
+    ],
+    "statement": "BM25 with MonoT5 reranking retrieved evidence sentences for biomedical citations about equally well with three query types: ground-truth context, citance, full context (Recall@20 = 0.54, 0.53, 0.55; mean reciprocal rank = 0.31, 0.32, 0.33)",
+    "quote": "Recall@1                   0.09                     0.09            0.10\nRecall@5                   0.29                     0.28            0.31\nRecall@10                  0.41                     0.40            0.44\nRecall@20                  0.54                     0.53            0.55\nMRR                        0.31                     0.32            0.33",
+    "page": "6"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 239,
+    "fk_grade": 9.9,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.876,
+     "numbers_in_source": 0.977
+    },
+    "score": 0.876,
+    "spread": 0.039
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F11",
+    "details": [
+     {
+      "detail": "BM25 with MonoT5 reranking retrieved evidence sentences for biomedical citations.",
+      "verdict": "supported",
+      "words": "Columns correspond to different queries used for sentence retrieval."
+     },
+     {
+      "detail": "The queries were ground-truth context, citance, and full context, in that order.",
+      "verdict": "supported",
+      "words": "Metric            Ground truth context           Citance        Full context"
+     },
+     {
+      "detail": "Recall@20 was 0.54, 0.53, and 0.55, respectively.",
+      "verdict": "supported",
+      "words": "Recall@20                  0.54                     0.53            0.55"
+     },
+     {
+      "detail": "Mean reciprocal rank was 0.31, 0.32, and 0.33, respectively.",
+      "verdict": "supported",
+      "words": "MRR                        0.31                     0.32            0.33"
+     },
+     {
+      "detail": "The three query types performed about equally well.",
+      "verdict": "partly",
+      "words": "Recall@20                  0.54                     0.53            0.55\nMRR                        0.31                     0.32            0.33"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Say the three queries produced similar observed scores. No formal test of differences was reported."
+   },
+   "status": "pass with notes"
+  },
+  "E-F12": {
+   "node": {
+    "id": "E-F12",
+    "type": "EVD",
+    "source_id": "F12",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8"
+    ],
+    "statement": "A MultiVerS oracle given human-annotated gold evidence beat MultiVerS given the top 20 retrieved sentences at classifying citation accuracy (micro-F1 score 0.73 vs 0.59; macro-F1 score 0.75 vs 0.52)",
+    "quote": "gold evidence sentences (oracle in Table 4) yields 14% and 23%\npoints higher micro- and macro-F1, respectively.",
+    "page": "7"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 198,
+    "fk_grade": 11.4,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.813,
+     "numbers_in_source": 0.918
+    },
+    "score": 0.813,
+    "spread": 0.195
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F12",
+    "details": [
+     {
+      "detail": "The MultiVerS oracle used human-annotated gold evidence for citation accuracy classification.",
+      "verdict": "supported",
+      "words": "Oracle (gold evidence)"
+     },
+     {
+      "detail": "The comparator used the top 20 automatically retrieved evidence sentences.",
+      "verdict": "supported",
+      "words": "Top 20 sentences"
+     },
+     {
+      "detail": "Oracle micro-F1 was higher: 0.73 versus 0.59.",
+      "verdict": "supported",
+      "words": "0.73/0.75; 0.59/0.52"
+     },
+     {
+      "detail": "Oracle macro-F1 was higher: 0.75 versus 0.52.",
+      "verdict": "supported",
+      "words": "0.73/0.75; 0.59/0.52"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F13": {
+   "node": {
+    "id": "E-F13",
+    "type": "EVD",
+    "source_id": "F13",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8"
+    ],
+    "statement": "A MultiVerS oracle given gold citation contexts and gold evidence sentences scored micro-F1 0.75 and macro-F1 0.78 on citation accuracy, improving on the gold-evidence-only oracle (F1 score: ACCURATE 0.80, NOT_ACCURATE 0.57, IRRELEVANT 0.96)",
+    "quote": "while the model that also used gold citation contexts provided further improvement: 0.75 micro-F1 and 0.78 macro-F1.",
+    "page": "6"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 241,
+    "fk_grade": 11.9,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.481,
+     "numbers_in_source": 0.588
+    },
+    "score": 0.481,
+    "spread": 0.09
+   },
+   "rework": {
+    "model": "claude-opus-5-5",
+    "original": "A MultiVerS oracle given gold citation contexts and gold evidence sentences scored micro-F1 0.75 and macro-F1 0.78 on citation accuracy, improving on the gold-evidence-only oracle (F1 score: ACCURATE 0.80, NOT_ACCURATE 0.57, IRRELEVANT 0.96)",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.481,
+      "numbers_in_source": 0.588
+     },
+     "score": 0.481,
+     "spread": 0.09
+    },
+    "numbers": [
+     {
+      "number": "0.75",
+      "found_in": "span",
+      "where": "Quoted text '0.75 micro-F1'. Also the Table 4 oracle row, 0.75/0.78."
+     },
+     {
+      "number": "0.78",
+      "found_in": "span",
+      "where": "Quoted text '0.78 macro-F1'. Also the Table 4 oracle row, 0.75/0.78."
+     },
+     {
+      "number": "0.80",
+      "found_in": "span",
+      "where": "Table 4 span, oracle (gold citation + gold evidence) ACC row. Also in the Numbers list."
+     },
+     {
+      "number": "0.57",
+      "found_in": "span",
+      "where": "Table 4 span, oracle (gold citation + gold evidence) N_ACC row. Also in the Numbers list."
+     },
+     {
+      "number": "0.96",
+      "found_in": "span",
+      "where": "Table 4 span, oracle (gold citation + gold evidence) IRR row. Also in the Numbers list."
+     }
+    ],
+    "fidelity_problems": [
+     "The per-class F1 parenthetical follows the comparator clause, so it reads as the gold-evidence-only oracle's scores.",
+     "The comparator's own scores (0.73 micro, 0.75 macro) are not given, so the improvement cannot be seen.",
+     "The data source and field (biomedical PMC-OA citations) are not stated."
+    ],
+    "verdict": "rewrite",
+    "proposal": "Fine-tuned MultiVerS given gold citation contexts and gold evidence classified accuracy of biomedical PMC-OA citations to highly cited articles better than with gold evidence only (micro F1 score = 0.75 vs 0.73, macro F1 score = 0.78 vs 0.75)",
+    "note": "The comparator values 0.73 and 0.75 appear in the screenshot (Table 4 row 'Oracle (gold evidence)' and the text 'yielded 0.73 micro-F1 and 0.75 macro-F1'). The rewrite omits '100 highly-cited' because that number appears only in the PICOST population and not in the spans, Numbers list or screenshot. The per-class F1 values were dropped so that a single comparison stays within 247 characters.",
+    "accepted": false,
+    "writing_rules_after": {
+     "chars": 242,
+     "fk_grade": 9.9,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "dm_after": {
+     "means": {
+      "fidelity": 0.242,
+      "numbers_in_source": 0.251
+     },
+     "score": 0.242,
+     "spread": 0.251
+    }
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F13",
+    "details": [
+     {
+      "detail": "The MultiVerS oracle used both gold citation contexts and gold evidence sentences.",
+      "verdict": "supported",
+      "words": "Oracle (gold citation + gold evidence)"
+     },
+     {
+      "detail": "Citation accuracy micro-F1 was 0.75 and macro-F1 was 0.78.",
+      "verdict": "supported",
+      "words": "0.75 micro-F1 and 0.78 macro-F1."
+     },
+     {
+      "detail": "Both aggregate scores improved on the gold-evidence-only oracle.",
+      "verdict": "supported",
+      "words": "while the model that also used gold citation contexts provided further improvement"
+     },
+     {
+      "detail": "Class F1 scores were 0.80 for ACCURATE, 0.57 for NOT_ACCURATE, and 0.96 for IRRELEVANT.",
+      "verdict": "supported",
+      "words": "ACC 0.80 N_ACC 0.57 0.75/0.78 IRR 0.96"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "needs JP review"
+  },
+  "E-F14": {
+   "node": {
+    "id": "E-F14",
+    "type": "EVD",
+    "source_id": "F14",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F3",
+     "E-F7"
+    ],
+    "statement": "In an error analysis of citation accuracy predictions, 63% were correct when the BM25 with MonoT5 retriever found some gold evidence sentences, versus 51% correct when it found none",
+    "quote": "Examining the model predictions, we find that in cases where some gold evidence sentences are retrieved by the sentence retriever, 63% of the predictions are correct. On the other hand, when no gold evidence sentence is retrieved, 51% are correctly predicted, which suggests that a trained sentence retriever could further improve the results.",
+    "page": "7"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 181,
+    "fk_grade": 15.9,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.805,
+     "numbers_in_source": 0.957
+    },
+    "score": 0.805,
+    "spread": 0.153
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F14",
+    "details": [
+     {
+      "detail": "The study examined citation accuracy predictions by whether the BM25 and MonoT5 retriever found gold evidence.",
+      "verdict": "supported",
+      "words": "Examining the model predictions, we find that in cases where some gold evidence sentences are retrieved by the sentence retriever"
+     },
+     {
+      "detail": "When some gold evidence was retrieved, 63% of predictions were correct.",
+      "verdict": "supported",
+      "words": "63% of the predictions are correct."
+     },
+     {
+      "detail": "When no gold evidence was retrieved, 51% were correct.",
+      "verdict": "supported",
+      "words": "when no gold evidence sentence is retrieved, 51% are correctly predicted"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "needs JP review"
+  },
+  "E-F15": {
+   "node": {
+    "id": "E-F15",
+    "type": "EVD",
+    "source_id": "F15",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10"
+    ],
+    "statement": "Five life sciences students annotated 3063 citations to 100 highly-cited biomedical research articles, giving 3420 citation context sentences (1.12 per citation) and 3791 evidence sentences (1.24 per citation)",
+    "quote": "A total of 3063 citation instances corresponding 3420 citation context sentences and 3791 evidence sentences were annotated (1.12 context and 1.24 evidence sentences per citation).",
+    "page": "5"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 209,
+    "fk_grade": 15.2,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.84,
+     "numbers_in_source": 0.921
+    },
+    "score": 0.84,
+    "spread": 0.022
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F15",
+    "details": [
+     {
+      "detail": "Five life sciences students carried out the annotation.",
+      "verdict": "supported",
+      "words": "Manual multi-phase annotation by five life sciences students using brat"
+     },
+     {
+      "detail": "The corpus contained 3063 annotated citation instances.",
+      "verdict": "supported",
+      "words": "A total of 3063 citation instances"
+     },
+     {
+      "detail": "The citations were to 100 highly cited biomedical research articles.",
+      "verdict": "supported",
+      "words": "We collected 100 highly-cited research articles available in full text from the PubMed Central Open Access Subset (PMC-OA) to form our reference article set."
+     },
+     {
+      "detail": "There were 3420 citation context sentences, averaging 1.12 per citation.",
+      "verdict": "supported",
+      "words": "3420 citation context sentences; 1.12 context and 1.24 evidence sentences per citation"
+     },
+     {
+      "detail": "There were 3791 evidence sentences, averaging 1.24 per citation.",
+      "verdict": "supported",
+      "words": "3791 evidence sentences; 1.12 context and 1.24 evidence sentences per citation"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "needs JP review"
+  },
+  "E-F16": {
+   "node": {
+    "id": "E-F16",
+    "type": "EVD",
+    "source_id": "F16",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10"
+    ],
+    "statement": "Of 3063 annotated citations to 100 biomedical research articles, 1863 (60.82%) were accurate and 1200 (39.18%) had errors: 552 (18.02%) major and 648 (21.16%) minor",
+    "quote": "Total errors 1200 39.18 Total 3063 100",
+    "page": "5"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 164,
+    "fk_grade": 10.0,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.868,
+     "numbers_in_source": 0.937
+    },
+    "score": 0.868,
+    "spread": 0.084
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F16",
+    "details": [
+     {
+      "detail": "There were 3063 annotated citations to 100 biomedical reference articles.",
+      "verdict": "supported",
+      "words": "Total 3063 100; We collected 100 highly-cited research articles"
+     },
+     {
+      "detail": "1863 citations (60.82%) were accurate.",
+      "verdict": "supported",
+      "words": "ACCURATE 1863 60.82"
+     },
+     {
+      "detail": "1200 citations (39.18%) had errors.",
+      "verdict": "supported",
+      "words": "Total errors 1200 39.18"
+     },
+     {
+      "detail": "552 citations (18.02%) had major errors.",
+      "verdict": "supported",
+      "words": "MAJOR 552 18.02"
+     },
+     {
+      "detail": "648 citations (21.16%) had minor errors.",
+      "verdict": "supported",
+      "words": "MINOR 648 21.16"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F17": {
+   "node": {
+    "id": "E-F17",
+    "type": "EVD",
+    "source_id": "F17",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2"
+    ],
+    "statement": "Five human annotators agreed almost fully on which sentences give a citation's context, across 30 biomedical research articles (average pairwise Cohen's kappa = 0.96)",
+    "quote": "We obtained high agreement on citation context annotation (κ = 0.96), as expected, as the agreement was measured at the sentence level and in most cases, citation context sentences are simply the citances.",
+    "page": "5"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 166,
+    "fk_grade": 13.8,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.756,
+     "numbers_in_source": 0.888
+    },
+    "score": 0.756,
+    "spread": 0.02
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F17",
+    "details": [
+     {
+      "detail": "Five human annotators identified citation context at sentence level.",
+      "verdict": "supported",
+      "words": "Sentence-level citation context annotation by five human annotators"
+     },
+     {
+      "detail": "The agreement assessment covered citations to 30 biomedical reference articles.",
+      "verdict": "supported",
+      "words": "over the first two phases of annotation (30 reference articles)."
+     },
+     {
+      "detail": "Agreement was very high, with average pairwise Cohen's kappa of 0.96.",
+      "verdict": "supported",
+      "words": "average pairwise inter-annotator agreement using Cohen’s κ; high agreement on citation context annotation (κ = 0.96)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F18": {
+   "node": {
+    "id": "E-F18",
+    "type": "EVD",
+    "source_id": "F18",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10"
+    ],
+    "statement": "Five human annotators agreed only fairly on which sentences are evidence for a citation, across 30 biomedical research articles, though agreement rose from phase one to phase two (average pairwise Cohen's kappa = 0.20 to 0.37)",
+    "quote": "Agreement was lower on evidence sentence and accuracy label annotations, although the agreement improved in the second phase to fair agreement levels (evidence sentence: 0.20 in the first phase to 0.37 in the second; accuracy labels: 0.18–0.31).",
+    "page": "5"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 226,
+    "fk_grade": 10.3,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.738,
+     "numbers_in_source": 0.884
+    },
+    "score": 0.738,
+    "spread": 0.053
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F18",
+    "details": [
+     {
+      "detail": "Five annotators identified evidence sentences for citations to 30 biomedical reference articles.",
+      "verdict": "supported",
+      "words": "Sentence-level evidence segment annotation by five human annotators; over the first two phases of annotation (30 reference articles)."
+     },
+     {
+      "detail": "Average pairwise Cohen's kappa rose from 0.20 in phase one to 0.37 in phase two.",
+      "verdict": "supported",
+      "words": "evidence sentence: 0.20 in the first phase to 0.37 in the second"
+     },
+     {
+      "detail": "Agreement was only fair across the two phases.",
+      "verdict": "partly",
+      "words": "the agreement improved in the second phase to fair agreement levels"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Say agreement was low in phase one and rose to a fair level in phase two."
+   },
+   "status": "pass with notes"
+  },
+  "E-F19": {
+   "node": {
+    "id": "E-F19",
+    "type": "EVD",
+    "source_id": "F19",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10"
+    ],
+    "statement": "Five human annotators agreed only fairly on citation accuracy labels, across 30 biomedical research articles, though agreement rose from phase one to phase two (average pairwise Cohen's kappa = 0.18 to 0.31)",
+    "quote": "Agreement was lower on evidence sentence and accuracy label annotations, although the agreement improved in the second phase to fair agreement levels (evidence sentence: 0.20 in the first phase to 0.37 in the second; accuracy labels: 0.18–0.31).",
+    "page": "5"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 207,
+    "fk_grade": 11.2,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.682,
+     "numbers_in_source": 0.799
+    },
+    "score": 0.682,
+    "spread": 0.219
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F19",
+    "details": [
+     {
+      "detail": "Five annotators assigned citation accuracy labels for citations to 30 biomedical reference articles.",
+      "verdict": "supported",
+      "words": "Fine-grained citation accuracy label annotation by five human annotators; over the first two phases of annotation (30 reference articles)."
+     },
+     {
+      "detail": "Average pairwise Cohen's kappa rose from 0.18 in phase one to 0.31 in phase two.",
+      "verdict": "supported",
+      "words": "the agreement improved in the second phase to fair agreement levels; accuracy labels: 0.18–0.31"
+     },
+     {
+      "detail": "Agreement was only fair across the two phases.",
+      "verdict": "partly",
+      "words": "the agreement improved in the second phase to fair agreement levels"
+     },
+     {
+      "detail": "The result concerns citation accuracy labels without specifying the label scheme.",
+      "verdict": "partly",
+      "words": "Fine-grained citation accuracy label annotation"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Specify that agreement on the fine-grained labels was low in phase one and rose to a fair level in phase two. Agreement for the three-way model labels was not separately reported."
+   },
+   "status": "pass with notes"
+  },
+  "E-F20": {
+   "node": {
+    "id": "E-F20",
+    "type": "EVD",
+    "source_id": "F20",
+    "tier": "tertiary",
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "The 100 biomedical reference articles each had a median of 27 annotated citations (range 11 to 74, interquartile range 8.25) and a median of 22 citing articles (range 5 to 29, interquartile range 6)",
+    "quote": "The median number of citations per reference article was 27 (range: 11–74, IQR: 8.25). The median number of citing articles per reference article was 22 (range: 5–29, IQR: 6).",
+    "page": "5"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 198,
+    "fk_grade": 11.9,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.892,
+     "numbers_in_source": 0.958
+    },
+    "score": 0.892,
+    "spread": 0.14
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F20",
+    "details": [
+     {
+      "detail": "The corpus included 100 biomedical reference articles.",
+      "verdict": "supported",
+      "words": "We collected 100 highly-cited research articles available in full text from the PubMed Central Open Access Subset (PMC-OA) to form our reference article set."
+     },
+     {
+      "detail": "The median annotated citation count was 27, with range 11–74 and IQR 8.25.",
+      "verdict": "supported",
+      "words": "The median number of citations per reference article was 27 (range: 11–74, IQR: 8.25)."
+     },
+     {
+      "detail": "The median citing-article count was 22, with range 5–29 and IQR 6.",
+      "verdict": "supported",
+      "words": "The median number of citing articles per reference article was 22 (range: 5–29, IQR: 6)."
+     },
+     {
+      "detail": "The wording 'each had a median' blurs the distinction between a per-article count and the median across articles.",
+      "verdict": "partly",
+      "words": "The median number of citations per reference article was 27"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Use 'Across the 100 reference articles, the median per reference article was…' rather than 'each had a median.'"
+   },
+   "status": "pass with notes"
+  },
+  "E-F21": {
+   "node": {
+    "id": "E-F21",
+    "type": "EVD",
+    "source_id": "F21",
+    "tier": "tertiary",
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Across 100 biomedical reference articles (3063 annotated citations), minor and major citation errors occurred at significantly different rates per paper (Student's t-test p = .0085)",
+    "quote": "Per paper, there was a statistically significant difference between the occurrence of minor and errors (Student’s t-test, P = .0085).",
+    "page": "5"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 181,
+    "fk_grade": 16.6,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.523,
+     "numbers_in_source": 0.544
+    },
+    "score": 0.523,
+    "spread": 0.598
+   },
+   "rework": {
+    "model": "claude-opus-5-5",
+    "original": "Across 100 biomedical reference articles (3063 annotated citations), minor and major citation errors occurred at significantly different rates per paper (Student's t-test p = .0085)",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.523,
+      "numbers_in_source": 0.544
+     },
+     "score": 0.523,
+     "spread": 0.598
+    },
+    "numbers": [
+     {
+      "number": "100",
+      "found_in": "nowhere",
+      "where": "Appears only in the PICOST population field. It is not in the span, the Numbers list or the screenshot."
+     },
+     {
+      "number": "3063",
+      "found_in": "nowhere",
+      "where": "Appears only in the PICOST population field. It is not in the span, the Numbers list or the screenshot."
+     },
+     {
+      "number": ".0085",
+      "found_in": "span",
+      "where": "Span and screenshot: Student's t-test, P = .0085. Also in the Numbers list, printed page 5."
+     }
+    ],
+    "fidelity_problems": [
+     "'major' is not in the source: the span and screenshot read 'minor and errors', so 'major' is an inferred repair of a typo",
+     "corpus size (100 articles, 3063 citations) is not supported by any span or Numbers list entry",
+     "the span does not say 'citation errors' or 'biomedical reference articles'; this comes from PICOST only"
+    ],
+    "verdict": "extraction_problem",
+    "proposal": "",
+    "note": "Check two things in the paper. First, confirm that the source's 'minor and errors' means minor versus major errors. Second, find where 100 reference articles and 3063 annotated citations are stated, and add those spans and Numbers list entries before this statement is redrafted.",
+    "accepted": false
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F21",
+    "details": [
+     {
+      "detail": "The corpus contained 3063 annotated citations to 100 biomedical reference articles.",
+      "verdict": "supported",
+      "words": "A total of 3063 citation instances; We collected 100 highly-cited research articles"
+     },
+     {
+      "detail": "The comparison was between minor and major citation errors per paper.",
+      "verdict": "supported",
+      "words": "Per reference paper, there was a statistically significant difference between the occurrence of minor errors and major errors"
+     },
+     {
+      "detail": "The node describes the outcome as a difference in rates per paper.",
+      "verdict": "partly",
+      "words": "difference between the occurrence of minor and errors"
+     },
+     {
+      "detail": "The per-paper difference was statistically significant by Student's t-test, P = .0085.",
+      "verdict": "supported",
+      "words": "statistically significant difference; Student’s t-test, P = .0085"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Use 'differed significantly in per-paper occurrence' rather than 'rates.' The extraction identifies major errors as the comparator and notes that the PDF sentence drops the word 'major.'"
+   },
+   "status": "needs JP review: extraction problem"
+  },
+  "E-F22": {
+   "node": {
+    "id": "E-F22",
+    "type": "EVD",
+    "source_id": "F22",
+    "tier": "tertiary",
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Among 100 biomedical reference articles, review articles had fewer citation errors on average than original articles (0.37 versus 0.4), but the difference was not significant (Student's t-test p = .095)",
+    "quote": "On average, review articles had fewer citation errors than original articles (0.37 versus 0.4), although the difference was not statistically significant (Student’s t-test, P = .095).",
+    "page": "5"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 202,
+    "fk_grade": 12.3,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.792,
+     "numbers_in_source": 0.827
+    },
+    "score": 0.792,
+    "spread": 0.092
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F22",
+    "details": [
+     {
+      "detail": "The study compared review and original articles within the set of 100 biomedical reference articles.",
+      "verdict": "supported",
+      "words": "Review articles versus original articles among the 100 reference articles"
+     },
+     {
+      "detail": "Review articles had a lower mean citation error proportion, 0.37 versus 0.40.",
+      "verdict": "supported",
+      "words": "On average, review articles had fewer citation errors than original articles (0.37 versus 0.4)"
+     },
+     {
+      "detail": "The phrase 'fewer citation errors' does not specify that the figures are proportions.",
+      "verdict": "partly",
+      "words": "Mean citation error proportion per article"
+     },
+     {
+      "detail": "The difference was not statistically significant by Student's t-test, P = .095.",
+      "verdict": "supported",
+      "words": "the difference was not statistically significant (Student’s t-test, P = .095)."
+     }
+    ],
+    "overall": "minor",
+    "fix": "Replace 'had fewer citation errors on average' with 'had a lower mean proportion of citation errors per article.'"
+   },
+   "status": "pass with notes"
+  },
+  "E-F23": {
+   "node": {
+    "id": "E-F23",
+    "type": "EVD",
+    "source_id": "F23",
+    "tier": "tertiary",
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Among 100 biomedical reference articles, review articles and original papers had nearly the same average number of citation error types per paper (0.52 versus 0.54, both ranging from 0 to 4), with no statistical test reported",
+    "quote": "The average number of error types per paper was 0.52 in review articles and 0.54 in original papers (both ranging from 0 to 4).",
+    "page": "5"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 225,
+    "fk_grade": 12.0,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.842,
+     "numbers_in_source": 0.902
+    },
+    "score": 0.842,
+    "spread": 0.054
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F23",
+    "details": [
+     {
+      "detail": "The study compared review and original articles within the set of 100 biomedical reference articles.",
+      "verdict": "supported",
+      "words": "Review articles versus original articles among the 100 reference articles"
+     },
+     {
+      "detail": "The mean counts of error types per paper were close: 0.52 for review articles and 0.54 for original papers.",
+      "verdict": "supported",
+      "words": "The average number of error types per paper was 0.52 in review articles and 0.54 in original papers"
+     },
+     {
+      "detail": "Both groups ranged from 0 to 4 error types per paper.",
+      "verdict": "supported",
+      "words": "both ranging from 0 to 4"
+     },
+     {
+      "detail": "No statistical test was reported for this comparison.",
+      "verdict": "supported",
+      "words": "No statistical test is reported for this comparison."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "Q-Q1": {
+   "node": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How well can language models identify citation errors in biomedical research reports?",
+    "original_wording": "We construct a corpus and propose natural language processing (NLP) methods to identify such errors in biomedical publications."
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 85,
+    "fk_grade": 13.7,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q2": {
+   "node": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "How well can language models detect inaccurate citations in biomedical research reports?",
+    "original_wording": "In this article, we pose the question of whether natural language processing (NLP) techniques can help address the problem of inaccurate citations in a scalable manner."
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 88,
+    "fk_grade": 13.7,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q3": {
+   "node": {
+    "id": "Q-Q3",
+    "type": "QUE",
+    "source_id": "Q3",
+    "title": "How accurately can language models screen the citation integrity of biomedical research reports?",
+    "original_wording": "In this study, we aim to address this gap by developing an annotated corpus and NLP models toward automating citation integrity screening."
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 96,
+    "fk_grade": 15.8,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "C-C1": {
+   "node": {
+    "id": "C-C1",
+    "type": "CLM",
+    "source_id": "C1",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q3"
+    ],
+    "statement": "The study offers the first public annotated corpus of citation quotation errors in biomedical literature, plus baseline NLP models for finding them.",
+    "quote": "We presented the first publicly available corpus that focuses on citation quotation errors and reported NLP models for this task.",
+    "supports": [
+     "E-F15",
+     "E-F16"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 148,
+    "fk_grade": 16.6,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "C-C1",
+    "details": [
+     {
+      "detail": "The authors presented the corpus as the first publicly available one focusing on citation quotation errors in biomedical literature.",
+      "verdict": "supported",
+      "words": "We presented the first publicly available corpus that focuses on citation quotation errors"
+     },
+     {
+      "detail": "The corpus was annotated.",
+      "verdict": "supported",
+      "words": "A total of 3063 citation instances corresponding 3420 citation context sentences and 3791 evidence sentences were annotated"
+     },
+     {
+      "detail": "The study reported baseline NLP models for the task.",
+      "verdict": "supported",
+      "words": "reported NLP models for this task."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "C-C2": {
+   "node": {
+    "id": "C-C2",
+    "type": "CLM",
+    "source_id": "C2",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "statement": "Fine-tuned MultiVerS with top-20 retrieved evidence was the best overall model, but its results are lower than on claim verification datasets such as SciFACT.",
+    "quote": "Our results with MultiVerS are overall lower than the reported performance on claim verification datasets such as SciFACT, which underscores the challenging nature of citation accuracy classification.",
+    "supports": [
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 158,
+    "fk_grade": 15.9,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "C-C2",
+    "details": [
+     {
+      "detail": "The model was fine-tuned MultiVerS using the top 20 retrieved evidence sentences.",
+      "verdict": "supported",
+      "words": "the best MultiVers\nmodel (top-20)"
+     },
+     {
+      "detail": "Top-20 MultiVerS was the best overall model without qualification.",
+      "verdict": "unsupported",
+      "words": "Top 20 sentences; 0.59/0.52; GPT-4 ACC 0.80 N_ACC 0.09 0.65/0.45 IRR 0.48"
+     },
+     {
+      "detail": "MultiVerS performance on this benchmark was lower overall than reported performance on claim-verification datasets such as SciFACT.",
+      "verdict": "supported",
+      "words": "Our results with MultiVerS are overall lower than the reported performance on claim verification datasets such as SciFACT"
+     }
+    ],
+    "overall": "fail",
+    "fix": "Qualify 'best overall' by model family and metric: top-20 MultiVerS had the highest macro-F1 (0.52) among non-oracle models and tied for the highest NOT_ACCURATE F1 (0.43), whereas GPT-4 had higher micro-F1 (0.65 versus 0.59)."
+   },
+   "status": "needs JP review"
+  },
+  "C-C3": {
+   "node": {
+    "id": "C-C3",
+    "type": "CLM",
+    "source_id": "C3",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "statement": "GPT-4 does poorly on the NOT_ACCURATE class, which makes it unsuitable for practical use.",
+    "quote": "On the other hand, its performance on NOT_ACCURATE class is quite poor, which makes it unsuitable for practical use as this is arguably the most important label.",
+    "supports": [
+     "E-F7",
+     "E-F9",
+     "E-F10"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 89,
+    "fk_grade": 8.4,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "C-C3",
+    "details": [
+     {
+      "detail": "GPT-4 performed poorly on NOT_ACCURATE.",
+      "verdict": "supported",
+      "words": "GPT-4 ACC 0.80 N_ACC 0.09 0.65/0.45 IRR 0.48"
+     },
+     {
+      "detail": "The authors considered that weakness sufficient to make GPT-4 unsuitable for practical citation-error screening.",
+      "verdict": "supported",
+      "words": "its performance on NOT_ACCURATE class is quite poor, which makes it unsuitable for practical use as this is arguably the most important label."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "C-C4": {
+   "node": {
+    "id": "C-C4",
+    "type": "CLM",
+    "source_id": "C4",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "statement": "Adding gold citation contexts to gold evidence improved citation accuracy classification, which suggests span-level citation context classification could help.",
+    "quote": "Using gold citation contexts in addition to gold evidence segments did improve citation accuracy classification (Table 4), suggesting that span-level citation context classification could benefit the accuracy classification task.",
+    "supports": [
+     "E-F1",
+     "E-F3",
+     "E-F12",
+     "E-F13",
+     "E-F14"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 159,
+    "fk_grade": 20.4,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "C-C4",
+    "details": [
+     {
+      "detail": "Adding gold citation contexts to gold evidence improved citation accuracy classification.",
+      "verdict": "supported",
+      "words": "Using gold citation contexts in addition to gold evidence segments did improve citation accuracy classification (Table 4)"
+     },
+     {
+      "detail": "The result suggests, but does not establish, that span-level citation context classification could help.",
+      "verdict": "supported",
+      "words": "suggesting that span-level citation context classification could benefit the accuracy classification task."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "C-C5": {
+   "node": {
+    "id": "C-C5",
+    "type": "CLM",
+    "source_id": "C5",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "statement": "With further improvement, such models could help authors cite better and help journals check submitted manuscripts for citation errors.",
+    "quote": "While the performance of the models are not yet high for practical use, with further improvements, such models could help authors in improving their citation practices and journals in scrutinizing submitted manuscripts more effectively for citation integrity errors.",
+    "supports": [
+     "E-F7",
+     "E-F10"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 135,
+    "fk_grade": 12.9,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "C-C5",
+    "details": [
+     {
+      "detail": "The potential uses depend on further model improvement.",
+      "verdict": "supported",
+      "words": "with further improvements, such models could help"
+     },
+     {
+      "detail": "The models could help authors improve their citation practices.",
+      "verdict": "supported",
+      "words": "help authors in improving their citation practices"
+     },
+     {
+      "detail": "The models could help journals screen submitted manuscripts for citation errors.",
+      "verdict": "supported",
+      "words": "journals in scrutinizing submitted manuscripts more effectively for citation integrity errors."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V1": {
+   "node": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "Annotators agreed only fairly on evidence sentences and citation accuracy labels, and experts in each topic area were not available.",
+    "quote": "Our annotation yielded fair inter-annotator agreement for evidence sentence annotation and citation accuracy classification. Hiring annotators with specific expertise in the topic areas of the reference papers could have improved agreement, but was not feasible.",
+    "applies_to": [
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F18",
+     "E-F19"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 132,
+    "fk_grade": 16.4,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V1",
+    "details": [
+     {
+      "detail": "Agreement on evidence sentence annotations was only fair.",
+      "verdict": "supported",
+      "words": "fair inter-annotator agreement for evidence sentence annotation"
+     },
+     {
+      "detail": "Agreement on citation accuracy annotations was only fair.",
+      "verdict": "supported",
+      "words": "fair inter-annotator agreement for evidence sentence annotation and citation accuracy classification."
+     },
+     {
+      "detail": "The node describes topic-specific experts as unavailable.",
+      "verdict": "partly",
+      "words": "Hiring annotators with specific expertise in the topic areas of the reference papers could have improved agreement, but was not feasible."
+     }
+    ],
+    "overall": "minor",
+    "fix": "Say that hiring annotators with topic-specific expertise was not feasible, rather than saying that the experts were unavailable."
+   },
+   "status": "pass with notes"
+  },
+  "V-V2": {
+   "node": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "Models were trained and tested on a three-way classification, not on the fine-grained labels used in the annotation.",
+    "quote": "We focused on a three-way classification, whereas our annotation consists of fine-grained labels.",
+    "applies_to": [
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F12",
+     "E-F13"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 116,
+    "fk_grade": 13.7,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V2",
+    "details": [
+     {
+      "detail": "The benchmark focused on three-way classification rather than the fine-grained annotation labels.",
+      "verdict": "supported",
+      "words": "We focused on a three-way classification, whereas our annotation consists of fine-grained labels."
+     },
+     {
+      "detail": "The statement groups training and testing together across all models.",
+      "verdict": "partly",
+      "words": "Fine-tuned MultiVerS; 4-shot in-context learning"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Say that all models were evaluated on three-way labels and that MultiVerS was fine-tuned on those labels. The GPT models used in-context examples rather than fine-tuning."
+   },
+   "status": "pass with notes"
+  },
+  "V-V3": {
+   "node": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "Citations whose evidence sat in tables, figures or supplementary material were left out, even though they are fairly common.",
+    "quote": "We excluded cases in which the relevant evidence was in tables/figures or in Supplementary Material, which is fairly common.",
+    "applies_to": [
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F15",
+     "E-F16"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 124,
+    "fk_grade": 13.6,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V3",
+    "details": [
+     {
+      "detail": "Citations were excluded when the relevant evidence appeared in tables, figures, or supplementary material.",
+      "verdict": "supported",
+      "words": "We excluded cases in which the relevant evidence was in tables/figures or in Supplementary Material"
+     },
+     {
+      "detail": "The authors describe such cases as fairly common.",
+      "verdict": "supported",
+      "words": "which is fairly common."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V4": {
+   "node": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "The study did not ask whether a citation was significant or only perfunctory for the citing article.",
+    "quote": "We did not consider whether or not a citation is significant for the citing article; it may be less important to assess the citation accuracy if a given citation is perfunctory.",
+    "applies_to": [
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F15",
+     "E-F16"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 100,
+    "fk_grade": 11.9,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V4",
+    "details": [
+     {
+      "detail": "The study did not distinguish significant citations from perfunctory ones in the citing article.",
+      "verdict": "supported",
+      "words": "We did not consider whether or not a citation is significant for the citing article; it may be less important to assess the citation accuracy if a given citation is perfunctory."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V5": {
+   "node": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "Only slight variations on one manual prompt were tried, so better prompting, especially for NOT_ACCURATE, could give better results.",
+    "quote": "However, we only experimented with slight variations on a manual prompt and better prompting strategies, specifically focusing on NOT_ACCURATE, could yield better results.",
+    "applies_to": [
+     "E-F9",
+     "E-F10"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 132,
+    "fk_grade": 11.7,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V5",
+    "details": [
+     {
+      "detail": "The authors tried only slight variations on a manual prompt.",
+      "verdict": "supported",
+      "words": "we only experimented with slight variations on a manual prompt"
+     },
+     {
+      "detail": "Better prompting could improve NOT_ACCURATE detection.",
+      "verdict": "supported",
+      "words": "better prompting strategies, specifically focusing on NOT_ACCURATE, could yield better results."
+     },
+     {
+      "detail": "The node captures the prompting limitation but omits the evidence-input restriction.",
+      "verdict": "partly",
+      "words": "Generative LLMs were restricted to the top five retrieved evidence sentences due to computational costs"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Add that computational costs limited the generative LLMs to the top five retrieved evidence sentences."
+   },
+   "status": "pass with notes"
+  },
+  "V-V6": {
+   "node": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "Evidence retrieval used a pre-trained model, and training a dense retriever on the annotated evidence sentences might improve results.",
+    "quote": "Based on our preliminary experiments, we decided to use a pre-trained model for sentence retrieval, but further improvements might be possible by training a dense retriever using the annotated evidence sentences.",
+    "applies_to": [
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F14"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 134,
+    "fk_grade": 16.0,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V6",
+    "details": [
+     {
+      "detail": "Evidence sentence retrieval used a pretrained model.",
+      "verdict": "supported",
+      "words": "we decided to use a pre-trained model for sentence retrieval"
+     },
+     {
+      "detail": "Training a dense retriever on the annotated evidence sentences might improve retrieval.",
+      "verdict": "supported",
+      "words": "further improvements might be possible by training a dense retriever using the annotated evidence sentences."
+     },
+     {
+      "detail": "The node omits the observed shortfall of the BM25 plus MonoT5 retrieval pipeline.",
+      "verdict": "partly",
+      "words": "Recall@20                  0.54                     0.53            0.55"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Identify the pipeline as BM25 plus MonoT5 and note that it missed nearly half the annotated evidence sentences at rank 20 (citance-query Recall@20 = 0.53)."
+   },
+   "status": "pass with notes"
+  },
+  "V-V7": {
+   "node": {
+    "id": "V-V7",
+    "type": "CVT",
+    "source_id": "V7",
+    "limitation": "NLP models are unlikely to be perfect, so such tools should serve only as supplementary aids to human judgment.",
+    "quote": "Because underlying NLP models are unlikely to be perfect, such tools should be considered as supplementary aids to human judgment.",
+    "applies_to": [
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 111,
+    "fk_grade": 11.1,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V7",
+    "details": [
+     {
+      "detail": "The underlying NLP models are unlikely to be perfect.",
+      "verdict": "supported",
+      "words": "Because underlying NLP models are unlikely to be perfect"
+     },
+     {
+      "detail": "Such tools should supplement rather than replace human judgment.",
+      "verdict": "supported",
+      "words": "such tools should be considered as supplementary aids to human judgment."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  }
+ }
+}

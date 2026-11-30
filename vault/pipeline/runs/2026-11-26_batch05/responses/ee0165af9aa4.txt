@@ -1,0 +1,114 @@
+{
+  "nodes": [
+    {
+      "id": "E-F1",
+      "type": "EVD",
+      "source_id": "F1",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+      "supports_EVD": [],
+      "statement": "Fine-tuned PubMedBERT identified citation context in PMC-OA biomedical research reports but fell short of the baseline that used only the citing sentence (F1 score = 0.93 vs 0.94; precision = 0.97 vs 1.00; recall = 0.90 for both).",
+      "quote": "Fine-tuned BERT model 0.97 0.90 0.93",
+      "page": "5"
+    },
+    {
+      "id": "E-F2",
+      "type": "EVD",
+      "source_id": "F2",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+      "supports_EVD": [],
+      "statement": "GPT-3.5-turbo, prompted with 5 examples, identified citation context in PMC-OA biomedical research reports less well than the baseline that used only the citing sentence (F1 score = 0.89 vs 0.94).",
+      "quote": "An additional experiment of 5-shot in-context learning with GPT-3.5-turbo also did not improve results over baseline (0.89 F1 score).",
+      "page": "6"
+    },
+    {
+      "id": "E-F3",
+      "type": "EVD",
+      "source_id": "F3",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+      "supports_EVD": [],
+      "statement": "BM25 with MonoT5 used citing sentences to find evidence in PMC-OA biomedical research reports, scored against human annotations (recall at ranks 1, 5, 10, and 20 = 0.09, 0.28, 0.40, and 0.53, respectively; mean reciprocal rank = 0.32).",
+      "quote": "Recall@20 0.54 0.53 0.55",
+      "page": "6"
+    },
+    {
+      "id": "E-F4",
+      "type": "EVD",
+      "source_id": "F4",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+      "supports_EVD": [],
+      "statement": "Fine-tuned MultiVerS used reference titles and abstracts to judge citation accuracy in PMC-OA biomedical research reports against human labels (micro F1 score = 0.56; macro F1 score = 0.43; F1 score for inaccurate citations = 0.38).",
+      "quote": "Title+abstract ACC 0.69 N_ACC 0.38 0.56/0.43 IRR 0.20",
+      "page": "6"
+    },
+    {
+      "id": "E-F5",
+      "type": "EVD",
+      "source_id": "F5",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+      "supports_EVD": [],
+      "statement": "Fine-tuned MultiVerS used the top 5 retrieved sentences to judge citation accuracy in PMC-OA biomedical research reports. It did not differ significantly from the title-and-abstract baseline (micro F1 score = 0.58; macro F1 score = 0.50).",
+      "quote": "Top 5 sentences                ACC             0.69\n                               N_ACC           0.43            0.58/0.50\n                               IRR             0.37",
+      "page": "6"
+    },
+    {
+      "id": "E-F6",
+      "type": "EVD",
+      "source_id": "F6",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+      "supports_EVD": [],
+      "statement": "Fine-tuned MultiVerS used the top 10 retrieved sentences to judge citation accuracy in PMC-OA biomedical research reports. It did not differ significantly from the title-and-abstract baseline (micro F1 score = 0.56; macro F1 score = 0.48).",
+      "quote": "Top 10 sentences               ACC             0.67\n                               N_ACC           0.41            0.56/0.48\n                               IRR             0.36",
+      "page": "6"
+    },
+    {
+      "id": "E-F7",
+      "type": "EVD",
+      "source_id": "F7",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+      "supports_EVD": [],
+      "statement": "MultiVerS used the top 20 retrieved sentences to judge citation accuracy in PMC-OA biomedical research reports. It did not differ significantly from the title-and-abstract baseline (micro F1 score = 0.59; macro F1 score = 0.52).",
+      "quote": "Top 20 sentences               ACC             0.69\n                               N_ACC           0.43            0.59/0.52\n                               IRR             0.42",
+      "page": "6"
+    },
+    {
+      "id": "E-F8",
+      "type": "EVD",
+      "source_id": "F8",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+      "supports_EVD": [],
+      "statement": "MultiVerS used the top 20 retrieved sentences plus human-marked evidence in training to judge citation accuracy in PMC-OA biomedical research reports, with no significant difference from the title-and-abstract baseline (macro F1 score = 0.50).",
+      "quote": "Top 20 sentences þ             ACC             0.69\n  annotated evidence           N_ACC           0.43            0.58/0.50\n                               IRR             0.38",
+      "page": "6"
+    },
+    {
+      "id": "E-F9",
+      "type": "EVD",
+      "source_id": "F9",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+      "supports_EVD": [],
+      "statement": "GPT-3.5-turbo used 4 prompt examples and the top 5 retrieved sentences to judge citation accuracy in PMC-OA biomedical research reports. It did not differ significantly from MultiVerS (micro F1 score = 0.57; F1 score for inaccurate citations = 0.05).",
+      "quote": "GPT-3.5-turbo ACC 0.73 N_ACC 0.05 0.57/0.38 IRR 0.34",
+      "page": "6"
+    },
+    {
+      "id": "E-F10",
+      "type": "EVD",
+      "source_id": "F10",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+      "supports_EVD": [],
+      "statement": "GPT-4 used 4 prompt examples and the top 5 retrieved sentences to judge citation accuracy in PMC-OA biomedical research reports. It beat top-20 MultiVerS on micro F1 score (0.65 vs 0.59) but struggled on inaccurate citations (F1 score = 0.09).",
+      "quote": "GPT-4 ACC 0.80 N_ACC 0.09 0.65/0.45 IRR 0.48",
+      "page": "6"
+    }
+  ]
+}

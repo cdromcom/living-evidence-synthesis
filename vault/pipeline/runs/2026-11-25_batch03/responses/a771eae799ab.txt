@@ -1,0 +1,259 @@
+{
+  "checks": [
+    {
+      "node": "E-F9",
+      "claims": [
+        {"claim": "The framework has four domains for LLM use in systematic reviews: rationale, protocol, execution, and reporting.", "verdict": "supported", "words": "The framework has four domains that relate to establishing a rationale, incorporating LLM in the protocol of the systematic review, execution and reporting."},
+        {"claim": "Teams should plan human checks.", "verdict": "supported", "words": "Specify human supervision/verification/remediation procedures"},
+        {"claim": "Teams should log changes.", "verdict": "supported", "words": "Refine prompts/process, report changes in protocol"},
+        {"claim": "Papers should report the model, interface, and timestamp.", "verdict": "supported", "words": "Importantly, the AI model and interface used need to be explicitly reported along with a timestamp of when AI was used because the output may vary over time for the same input and prompts."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F10",
+      "claims": [
+        {"claim": "The framework identifies five LLM task types in systematic reviews.", "verdict": "supported", "words": "We identify five basic task types: selection (eg, of included studies), extraction (eg, of study characteristics and outcomes), judgement (eg, RoB assessment), analysis (quantitative and qualitative) and narration/editing (eg, writing a manuscript, abstract or a lay person or executive summary)."},
+        {"claim": "Selection uses recall and precision.", "verdict": "partly", "words": "selection (eg, of included studies)"},
+        {"claim": "Extraction uses the proportion of correct items.", "verdict": "partly", "words": "extraction (eg, of study characteristics and outcomes)"},
+        {"claim": "Judgement uses statistical agreement.", "verdict": "supported", "words": "judgement (eg, RoB assessment)"},
+        {"claim": "Analysis is evaluated by comparison with human analysis.", "verdict": "partly", "words": "analysis (quantitative and qualitative)"},
+        {"claim": "Writing is evaluated through human review.", "verdict": "partly", "words": "narration/editing (eg, writing a manuscript, abstract or a lay person or executive summary)"}
+      ],
+      "overall": "fail",
+      "fix": "Add the corresponding Figure 1 labels as verbatim evidence for the task-to-metric mappings. The extraction summaries list all five mappings and Table 1 illustrates statistical agreement for judgement, but the quoted sentence itself only names the tasks."
+    },
+    {
+      "node": "E-F11",
+      "claims": [
+        {"claim": "The sample was identified through Scopus.", "verdict": "unsupported", "words": ""},
+        {"claim": "The search found 98 Cochrane reviews that cited ROBINS-I.", "verdict": "unsupported", "words": ""},
+        {"claim": "The sample covered 36 Cochrane systematic reviews with full ROBINS-I assessments.", "verdict": "supported", "words": ""},
+        {"claim": "The final sample comprised 307 unique non-randomised studies.", "verdict": "supported", "words": ""},
+        {"claim": "The count of 307 was obtained by removing duplicates across reviews.", "verdict": "partly", "words": ""},
+        {"claim": "The supplied quotation is verbatim on page 2.", "verdict": "unsupported", "words": ""}
+      ],
+      "overall": "fail",
+      "fix": "F1–F8 record 36 reviews and 307 unique studies in the population field, but there is no extracted F11 or verbatim sampling span. Add source spans for Scopus, the 98 reviews, the citation criterion and the deduplication procedure, or omit those details."
+    },
+    {
+      "node": "E-F12",
+      "claims": [
+        {"claim": "In pilot testing, GPT-4 could not read PDFs uploaded through Code Interpreter.", "verdict": "unsupported", "words": ""},
+        {"claim": "Pasting full texts into the prompt failed.", "verdict": "unsupported", "words": ""},
+        {"claim": "An estimated 2,500-word prompt limit caused that failure.", "verdict": "unsupported", "words": ""},
+        {"claim": "GPT-4 received Methods and Results text extracted from PDFs converted to Word files.", "verdict": "supported", "words": ""},
+        {"claim": "The team pasted that text specifically in response to the failed pilot methods.", "verdict": "partly", "words": ""},
+        {"claim": "The supplied quotation is verbatim on page 2.", "verdict": "unsupported", "words": ""}
+      ],
+      "overall": "fail",
+      "fix": "Retain the input description recorded in F1–F8. Add Methods spans documenting the pilot attempts, input procedure and estimated limit before retaining the rest."
+    },
+    {
+      "node": "E-F13",
+      "claims": [
+        {"claim": "The team accessed GPT-4 through ChatGPT Plus.", "verdict": "supported", "words": ""},
+        {"claim": "The AI assessments ran between 14 and 21 August 2023.", "verdict": "supported", "words": ""},
+        {"claim": "The case study reported the model, interface and dates of use.", "verdict": "supported", "words": ""},
+        {"claim": "The supplied timestamp quotation is verbatim on page 3.", "verdict": "unsupported", "words": ""}
+      ],
+      "overall": "fail",
+      "fix": "F1–F8 record the model, interface and dates in structured fields. Add the verbatim case-study timestamp span with its page to verify the quotation, or omit the quotation."
+    },
+    {
+      "node": "Q-Q1",
+      "claims": [
+        {"claim": "The study evaluates GPT-4 against Cochrane reviewers for ROBINS-I risk-of-bias judgements.", "verdict": "supported", "words": "Agreement about the overall RoB across domains was fair (61% raw agreement, Kendall coefficient 0.35)."},
+        {"claim": "The benchmark answers how accurately LLMs assess methodological rigor across critical appraisal tools.", "verdict": "partly", "words": "Agreement about the overall RoB across domains was fair (61% raw agreement, Kendall coefficient 0.35)."},
+        {"claim": "The study proposes a framework for integrating LLMs into systematic reviews.", "verdict": "supported", "words": "The framework has four domains that relate to establishing a rationale, incorporating LLM in the protocol of the systematic review, execution and reporting."},
+        {"claim": "The original wording is reproduced verbatim.", "verdict": "unsupported", "words": ""}
+      ],
+      "overall": "fail",
+      "fix": "Ask how closely GPT-4 agreed with Cochrane reviewers on ROBINS-I ratings. The study tests agreement with one comparator using one tool, not accuracy against a gold standard or performance across critical appraisal tools. Add the source span for the original wording."
+    },
+    {
+      "node": "Q-Q2",
+      "claims": [
+        {"claim": "The study proposes a framework for integrating LLMs into systematic review workflows.", "verdict": "supported", "words": "The framework has four domains that relate to establishing a rationale, incorporating LLM in the protocol of the systematic review, execution and reporting."},
+        {"claim": "The accompanying case study compares GPT-4 with human reviewers on ROBINS-I risk-of-bias judgements.", "verdict": "supported", "words": "Agreement about the overall RoB across domains was fair (61% raw agreement, Kendall coefficient 0.35)."},
+        {"claim": "The original wording is reproduced verbatim.", "verdict": "unsupported", "words": ""}
+      ],
+      "overall": "fail",
+      "fix": "Keep the workflow question and substantive paraphrase. Add a matching source span for the original wording or label it as a paraphrase."
+    },
+    {
+      "node": "Q-Q3",
+      "claims": [
+        {"claim": "The authors propose a framework for incorporating LLMs into systematic reviews.", "verdict": "supported", "words": "The framework has four domains that relate to establishing a rationale, incorporating LLM in the protocol of the systematic review, execution and reporting."},
+        {"claim": "The case study uses GPT-4 to assess non-randomised intervention studies with ROBINS-I.", "verdict": "supported", "words": "Agreement about the overall RoB across domains was fair (61% raw agreement, Kendall coefficient 0.35)."},
+        {"claim": "ROBINS-I is attributed to the Cochrane Collaboration in the original wording.", "verdict": "unsupported", "words": ""},
+        {"claim": "The original wording is reproduced verbatim.", "verdict": "unsupported", "words": ""}
+      ],
+      "overall": "fail",
+      "fix": "Keep the integration question and case-study description. Add the original source span to verify both the wording and the attribution of the tool."
+    },
+    {
+      "node": "Q-Q4",
+      "claims": [
+        {"claim": "The authors propose an LLM integration framework.", "verdict": "supported", "words": "The framework has four domains that relate to establishing a rationale, incorporating LLM in the protocol of the systematic review, execution and reporting."},
+        {"claim": "The case study uses GPT-4 for ROBINS-I risk-of-bias assessment.", "verdict": "supported", "words": "Agreement about the overall RoB across domains was fair (61% raw agreement, Kendall coefficient 0.35)."},
+        {"claim": "The benchmark answers how accurately LLMs assess methodological rigor across critical appraisal tools.", "verdict": "partly", "words": "Agreement about the overall RoB across domains was fair (61% raw agreement, Kendall coefficient 0.35)."},
+        {"claim": "ROBINS-I is attributed to the Cochrane Collaboration in the original wording.", "verdict": "unsupported", "words": ""},
+        {"claim": "The original wording is reproduced verbatim.", "verdict": "unsupported", "words": ""}
+      ],
+      "overall": "fail",
+      "fix": "Narrow the question to GPT-4 agreement with Cochrane reviewers on ROBINS-I judgements. Add the source span for the original wording and tool attribution."
+    },
+    {
+      "node": "Q-Q5",
+      "claims": [
+        {"claim": "The benchmark tests whether GPT-4 makes risk-of-bias assessment faster.", "verdict": "unsupported", "words": ""},
+        {"claim": "The benchmark tests whether GPT-4 makes risk-of-bias assessment more consistent.", "verdict": "partly", "words": "Agreement about the overall RoB across domains was fair (61% raw agreement, Kendall coefficient 0.35)."},
+        {"claim": "ROBINS-I was selected because it is modern, detailed, complicated and time-consuming to apply.", "verdict": "unsupported", "words": ""},
+        {"claim": "The original wording is reproduced verbatim.", "verdict": "unsupported", "words": ""}
+      ],
+      "overall": "fail",
+      "fix": "Treat speed and improved consistency as unverified motivations, not measured outcomes. The extraction gives assessment dates but no duration, human timing comparator, repeated-run reliability or comparison showing improved consistency. Add the original source span for the stated rationale."
+    },
+    {
+      "node": "C-C1",
+      "claims": [
+        {"claim": "GPT-4 and Cochrane reviewers were compared when applying ROBINS-I to non-randomised studies.", "verdict": "supported", "words": "Agreement about the overall RoB across domains was fair (61% raw agreement, Kendall coefficient 0.35)."},
+        {"claim": "Overall agreement was fair without qualification by metric.", "verdict": "partly", "words": "Agreement about the overall RoB across domains was fair (61% raw agreement, Kendall coefficient 0.35)."},
+        {"claim": "The supplied conclusion quotation is verbatim.", "verdict": "unsupported", "words": ""}
+      ],
+      "overall": "fail",
+      "fix": "Specify that overall agreement was fair by Kendall’s τ (0.35), slight by weighted Cohen’s κ (0.13), and 61% by raw agreement. Add the conclusion span or use the verified Results quotation."
+    },
+    {
+      "node": "C-C2",
+      "claims": [
+        {"claim": "The benchmark used zero-shot prompting.", "verdict": "supported", "words": ""},
+        {"claim": "The authors interpreted the results as a rationale for training risk-of-bias-specific models for systematic reviews.", "verdict": "unsupported", "words": ""},
+        {"claim": "The supplied quotation about training specialised models is verbatim.", "verdict": "unsupported", "words": ""}
+      ],
+      "overall": "fail",
+      "fix": "Retain the zero-shot design, which is recorded in F1–F8. Add the Discussion span for the training recommendation; the benchmark did not test specialised models."
+    },
+    {
+      "node": "C-C3",
+      "claims": [
+        {"claim": "The authors proposed a framework for using LLMs in systematic reviews.", "verdict": "supported", "words": "The framework has four domains that relate to establishing a rationale, incorporating LLM in the protocol of the systematic review, execution and reporting."},
+        {"claim": "The authors characterised the framework as only a starting point because the field changes quickly.", "verdict": "unsupported", "words": ""},
+        {"claim": "The supplied starting-point quotation is verbatim.", "verdict": "unsupported", "words": ""}
+      ],
+      "overall": "fail",
+      "fix": "Retain the description of the proposed framework. Add the Discussion span before attributing the starting-point rationale to the authors."
+    },
+    {
+      "node": "C-C4",
+      "claims": [
+        {"claim": "The study reports multiple measures for the ordinal risk-of-bias ratings.", "verdict": "supported", "words": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%; Kappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13; Kendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35"},
+        {"claim": "Reporting multiple measures helps assess robustness.", "verdict": "partly", "words": "Agreement about the overall RoB across domains was fair (61% raw agreement, Kendall coefficient 0.35)."},
+        {"claim": "The supplied robustness quotation is verbatim.", "verdict": "unsupported", "words": ""}
+      ],
+      "overall": "fail",
+      "fix": "Say directly that the interpretation differed by measure: slight by weighted κ and fair by Kendall’s τ overall. Add the Discussion span to retain the authors’ robustness recommendation as a quotation."
+    },
+    {
+      "node": "C-C5",
+      "claims": [
+        {"claim": "The case study found limited overall agreement with Cochrane reviewers.", "verdict": "supported", "words": "Agreement about the overall RoB across domains was fair (61% raw agreement, Kendall coefficient 0.35)."},
+        {"claim": "The authors said that pairing AI with an independent human reviewer remains necessary given the observed agreement.", "verdict": "partly", "words": "Specify human supervision/verification/remediation procedures"},
+        {"claim": "The supplied quotation requiring an independent reviewer is verbatim.", "verdict": "unsupported", "words": ""}
+      ],
+      "overall": "fail",
+      "fix": "State that the framework calls for human supervision and verification. Add the Discussion span to support the stronger, case-specific requirement for an independent reviewer. This does not establish a time saving."
+    },
+    {
+      "node": "C-C6",
+      "claims": [
+        {"claim": "GPT-4 was tested on risk-of-bias assessment and achieved limited agreement with Cochrane reviewers.", "verdict": "supported", "words": "Agreement about the overall RoB across domains was fair (61% raw agreement, Kendall coefficient 0.35)."},
+        {"claim": "The authors described GPT-4 as a promising tool for this task under human supervision.", "verdict": "partly", "words": "Specify human supervision/verification/remediation procedures"},
+        {"claim": "The supplied quotation describing GPT-4 as promising is verbatim.", "verdict": "unsupported", "words": ""}
+      ],
+      "overall": "fail",
+      "fix": "Report the observed agreement and the framework’s recommendation for human oversight. Add the Discussion span to verify the authors’ qualitative assessment; do not treat it as evidence that supervised use improves speed or consistency."
+    },
+    {
+      "node": "V-V1",
+      "claims": [
+        {"claim": "File handling posed practical difficulties for general-purpose LLMs.", "verdict": "partly", "words": ""},
+        {"claim": "Input length limits posed practical difficulties.", "verdict": "unsupported", "words": ""},
+        {"claim": "Prompt engineering quality posed practical difficulties.", "verdict": "partly", "words": "Refine prompts/process, report changes in protocol"},
+        {"claim": "The supplied quotation listing these challenges is verbatim.", "verdict": "unsupported", "words": ""}
+      ],
+      "overall": "fail",
+      "fix": "The extraction records file conversion and prompt refinement, but does not substantiate the full list of difficulties. Add the relevant Discussion or pilot-testing spans."
+    },
+    {
+      "node": "V-V2",
+      "claims": [
+        {"claim": "Weighted Cohen’s κ was low across the seven domains.", "verdict": "supported", "words": "Kappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13"},
+        {"claim": "Skewed risk-of-bias ratings probably explain the low κ values.", "verdict": "unsupported", "words": ""},
+        {"claim": "Weighted κ accounts for chance agreement, whereas Kendall’s τ measures rank association.", "verdict": "unsupported", "words": ""},
+        {"claim": "The supplied quotation about skew and statistic definitions is verbatim.", "verdict": "unsupported", "words": ""}
+      ],
+      "overall": "fail",
+      "fix": "Report the observed domain κ range (0.02–0.28). Add the Discussion span for the proposed explanation and the distinction between metrics; neither is present in the supplied spans."
+    },
+    {
+      "node": "V-V3",
+      "claims": [
+        {"claim": "Cochrane reviewers’ ROBINS-I ratings were the comparator.", "verdict": "supported", "words": ""},
+        {"claim": "The authors explicitly said those ratings were not a true reference standard.", "verdict": "unsupported", "words": ""},
+        {"claim": "Cochrane reviewers’ ratings can be unreliable in some domains, including confounding.", "verdict": "unsupported", "words": ""},
+        {"claim": "The supplied quotation about comparator limitations is verbatim.", "verdict": "unsupported", "words": ""}
+      ],
+      "overall": "fail",
+      "fix": "Describe the Cochrane ratings as the human comparator, as recorded in F1–F8. Add the Discussion span to support the authors’ caveat. Model–human disagreement does not itself establish human unreliability."
+    },
+    {
+      "node": "V-V4",
+      "claims": [
+        {"claim": "The search depended on citation of the original ROBINS-I paper.", "verdict": "unsupported", "words": ""},
+        {"claim": "Reviews using ROBINS-I without citing the original paper were actually missed.", "verdict": "unsupported", "words": ""},
+        {"claim": "The supplied quotation about possibly missed reviews is verbatim.", "verdict": "unsupported", "words": ""}
+      ],
+      "overall": "fail",
+      "fix": "Add the search-method and limitation spans. Even if the supplied quotation is verified, change 'were missed' to 'may have been missed' to preserve the stated uncertainty."
+    },
+    {
+      "node": "V-V5",
+      "claims": [
+        {"claim": "The team translated some non-English studies using ChatGPT.", "verdict": "unsupported", "words": ""},
+        {"claim": "The team truncated long texts.", "verdict": "unsupported", "words": ""},
+        {"claim": "The team converted study PDFs to Word files.", "verdict": "supported", "words": ""},
+        {"claim": "These preprocessing steps may have affected GPT-4’s judgements.", "verdict": "unsupported", "words": ""},
+        {"claim": "The Methods and Discussion differ on whether non-English studies were translated.", "verdict": "unsupported", "words": ""},
+        {"claim": "The supplied preprocessing quotation is verbatim.", "verdict": "unsupported", "words": ""}
+      ],
+      "overall": "fail",
+      "fix": "Retain PDF-to-Word conversion, which is recorded in F1–F8. Add both Methods and Discussion spans before asserting translation, truncation, a possible effect on judgements, or a discrepancy between sections."
+    },
+    {
+      "node": "V-V6",
+      "claims": [
+        {"claim": "LLM outputs can vary for the same input.", "verdict": "supported", "words": "the output may vary over time for the same input and prompts."},
+        {"claim": "LLMs tend to give favourable answers.", "verdict": "unsupported", "words": ""},
+        {"claim": "LLMs can hallucinate.", "verdict": "unsupported", "words": ""},
+        {"claim": "Hallucination is a major risk specifically in medicine.", "verdict": "unsupported", "words": ""},
+        {"claim": "The supplied multi-sentence quotation is verbatim.", "verdict": "unsupported", "words": ""}
+      ],
+      "overall": "fail",
+      "fix": "Retain the supported qualification that outputs may vary over time even with identical inputs and prompts. Add the Discussion span for favourable answers and hallucination. If the supplied quotation is verified, preserve its scope of 'research' rather than changing it to 'medicine'."
+    },
+    {
+      "node": "V-V7",
+      "claims": [
+        {"claim": "LLM outputs may vary over time for the same input and prompts.", "verdict": "supported", "words": "the output may vary over time for the same input and prompts."},
+        {"claim": "The model, interface and timestamp should be reported.", "verdict": "supported", "words": "the AI model and interface used need to be explicitly reported along with a timestamp of when AI was used"},
+        {"claim": "Results are hard to reproduce unless all three details are reported.", "verdict": "partly", "words": "Importantly, the AI model and interface used need to be explicitly reported along with a timestamp of when AI was used because the output may vary over time for the same input and prompts."},
+        {"claim": "The supplied quotation matches the extraction span verbatim.", "verdict": "supported", "words": "Importantly, the AI model and interface used need to be explicitly reported along with a timestamp of when AI was used because the output may vary over time for the same input and prompts."}
+      ],
+      "overall": "fail",
+      "fix": "Replace the stronger 'hard to reproduce unless' wording with the authors’ recommendation: report the model, interface and timestamp because identical inputs and prompts may produce different outputs over time."
+    }
+  ]
+}

@@ -1,0 +1,472 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "page": 4,
+      "quote_start": "INDIRECT, a minor error category, was merged",
+      "quote_end": "reflect the content of the reference articles accurately.",
+      "locator": "Methods, Section 2.5.3"
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "some-concerns",
+      "page": 5,
+      "quote_start": "GPT models use the top five sentences only,",
+      "quote_end": "due to computational costs of longer evidence segments.",
+      "locator": "Results, Section 3.3.3"
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "page": 2,
+      "quote_start": "We collected 100 highly-cited research articles available in",
+      "quote_end": "(PMC-OA) to form our reference article set.",
+      "locator": "Methods, Section 2.1"
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "some-concerns",
+      "page": 5,
+      "quote_start": "The model that used as input the top 20",
+      "quote_end": "from the baseline were not statistically significant.",
+      "locator": "Results, Section 3.3.3"
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "some-concerns",
+      "page": 4,
+      "quote_start": "We evaluated two LLMs from OpenAI (GPT-3.5-turbo-0613 and",
+      "quote_end": "(GPT-3.5-turbo-0613 and GPT-4) for citation accuracy classification.",
+      "locator": "Methods, Section 2.5.4"
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "The results for MultiVerS-based end-to-end models using",
+      "quote_end": "results with GPT-based approach are presented in Table 4.",
+      "locator": "Results, Section 3.3.3, Table 4"
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "For our baseline experiments, we used our training set",
+      "quote_end": "MultiVerS model trained on HealthVER (Sarrouti et al. 2021).",
+      "locator": "Methods, Section 2.5.3"
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "addressed",
+      "page": 5,
+      "quote_start": "The results for MultiVerS-based end-to-end models using",
+      "quote_end": "results with GPT-based approach are presented in Table 4.",
+      "locator": "Results, Section 3.3.3, Table 4"
+    },
+    {
+      "signal": "prompt-engineering",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "However, we only experimented with slight variations on a",
+      "quote_end": "specifically focusing on NOT_ACCURATE, could yield better results.",
+      "locator": "Discussion, Section 4.2"
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "The first 30 reference articles (phases one and two)",
+      "quote_end": "agreement was calculated at the sentence level.",
+      "locator": "Methods, Section 2.4"
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "In experiments using the top 20 sentences along with",
+      "quote_end": "annotated sentences are only used in training.",
+      "locator": "Results, Section 3.3.3"
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "effect-size",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "There were slightly more minor errors than major errors",
+      "quote_end": "minor errors than major errors (21.16% versus 18.02%).",
+      "locator": "Results, Section 3.1"
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "On average, review articles had fewer citation errors",
+      "quote_end": "papers (both ranging from 0 to 4).",
+      "locator": "Results, Section 3.1"
+    },
+    {
+      "signal": "spin",
+      "rating": "addressed",
+      "page": 1,
+      "quote_start": "Citation quotation errors are often subtle, and it is",
+      "quote_end": "serve to improve citation quality and accuracy.",
+      "locator": "Abstract"
+    },
+    {
+      "signal": "sample-size-estimation",
+      "rating": "not-done",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "study-type",
+      "rating": "exploratory",
+      "page": 2,
+      "quote_start": "In this article, we pose the question of whether",
+      "quote_end": "the problem of inaccurate citations in a scalable manner.",
+      "locator": "Introduction, Section 1"
+    },
+    {
+      "signal": "registration",
+      "rating": "not-disclosed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "protocol",
+      "rating": "not-disclosed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "ethical-approval",
+      "rating": "not-disclosed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "funding-disclosure",
+      "rating": "disclosed",
+      "page": 8,
+      "quote_start": "This study was supported by the Office of Research",
+      "quote_end": "and Human Services (HHS) (grant number: ORIIR220073).",
+      "locator": "Funding"
+    },
+    {
+      "signal": "coi-disclosure",
+      "rating": "disclosed",
+      "page": 7,
+      "quote_start": "No competing interest is declared.",
+      "quote_end": "No competing interest is declared.",
+      "locator": "Conflict of interest"
+    },
+    {
+      "signal": "code-check",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "We make the corpus and the best-performing NLP model",
+      "quote_end": "NLP model publicly available at https://github.com/ ScienceNLP-Lab/Citation-Integrity/.",
+      "locator": "Abstract, Availability and implementation"
+    },
+    {
+      "signal": "data-repo-check",
+      "rating": "addressed",
+      "page": 1,
+      "quote_start": "We make the corpus and the best-performing NLP model",
+      "quote_end": "NLP model publicly available at https://github.com/ ScienceNLP-Lab/Citation-Integrity/.",
+      "locator": "Abstract, Availability and implementation"
+    },
+    {
+      "signal": "tripod-1",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "Assessing citation integrity in biomedical publications: corpus annotation",
+      "quote_end": "in biomedical publications: corpus annotation and NLP models",
+      "locator": "Title"
+    },
+    {
+      "signal": "tripod-3a",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "Quotation errors are more pernicious in that they are",
+      "quote_end": "They are the focus of this study.",
+      "locator": "Introduction, Section 1"
+    },
+    {
+      "signal": "tripod-3b",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "Citation integrity errors are difficult to detect, because they",
+      "quote_end": "the cited information is consistent with the original text.",
+      "locator": "Introduction, Section 1"
+    },
+    {
+      "signal": "tripod-4",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "In this article, we pose the question of whether",
+      "quote_end": "the problem of inaccurate citations in a scalable manner.",
+      "locator": "Introduction, Section 1"
+    },
+    {
+      "signal": "tripod-5a",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "We collected 100 highly-cited research articles available in",
+      "quote_end": "(PMC-OA) to form our reference article set.",
+      "locator": "Methods, Section 2.1"
+    },
+    {
+      "signal": "tripod-5b",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "Table 1 shows the label distribution in the dataset.",
+      "quote_end": "minor errors than major errors (21.16% versus 18.02%).",
+      "locator": "Results, Section 3.1, Table 1"
+    },
+    {
+      "signal": "tripod-5c",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "tripod-5d",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "After the third phase was completed, each annotator reviewed",
+      "quote_end": "a final review to ensure consistent annotations.",
+      "locator": "Methods, Section 2.3"
+    },
+    {
+      "signal": "tripod-5e",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "We excluded cases in which the relevant evidence was",
+      "quote_end": "or in Supplementary Material, which is fairly common.",
+      "locator": "Discussion, Section 4.3"
+    },
+    {
+      "signal": "tripod-6a",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "We evaluated two LLMs from OpenAI (GPT-3.5-turbo-0613 and",
+      "quote_end": "(GPT-3.5-turbo-0613 and GPT-4) for citation accuracy classification.",
+      "locator": "Methods, Section 2.5.4"
+    },
+    {
+      "signal": "tripod-6b",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "For our baseline experiments, we used our training set",
+      "quote_end": "MultiVerS model trained on HealthVER (Sarrouti et al. 2021).",
+      "locator": "Methods, Section 2.5.3"
+    },
+    {
+      "signal": "tripod-6c",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "The prompt consists of a detailed task instruction along",
+      "quote_end": "ACCURATE and IRRELEVANT, and two for NOT_ACCURATE).",
+      "locator": "Methods, Section 2.5.4"
+    },
+    {
+      "signal": "tripod-6d",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "to return a prediction (ACCURATE, NOT_ACCURATE, or IRRELEVANT)",
+      "quote_end": "IRRELEVANT) along with their reasoning for the prediction.",
+      "locator": "Methods, Section 2.5.4"
+    },
+    {
+      "signal": "tripod-6e",
+      "rating": "not-applicable",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "tripod-7a",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "We report standard evaluation metrics, precision, recall, and",
+      "quote_end": "we report both micro- and macro-averaged results.",
+      "locator": "Methods, Section 2.6"
+    },
+    {
+      "signal": "tripod-7b",
+      "rating": "fully",
+      "page": 6,
+      "quote_start": "Our primary focus is to identify citation errors (IRRELEVANT",
+      "quote_end": "Therefore, we consider this model our best model.",
+      "locator": "Results, Section 3.3.3"
+    },
+    {
+      "signal": "tripod-7c",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "We consolidated our labels into the three categories used",
+      "quote_end": "and IRRELEVANT to Not Enough Information.",
+      "locator": "Methods, Section 2.5.3"
+    },
+    {
+      "signal": "tripod-7d",
+      "rating": "fully",
+      "page": 6,
+      "quote_start": "All annotations were checked for consistency by a single",
+      "quote_end": "investigator, which improved the overall data quality.",
+      "locator": "Discussion, Section 4.1"
+    },
+    {
+      "signal": "tripod-7e",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "The results for MultiVerS-based end-to-end models using",
+      "quote_end": "results with GPT-based approach are presented in Table 4.",
+      "locator": "Results, Section 3.3.3, Table 4"
+    },
+    {
+      "signal": "tripod-8a",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "The guidelines, including screenshots from brat",
+      "quote_end": "interface, are provided in Supplementary Material.",
+      "locator": "Methods, Section 2.3"
+    },
+    {
+      "signal": "tripod-8b",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "Agreement was lower on evidence sentence and accuracy",
+      "quote_end": "to 0.37 in the second; accuracy labels: 0.18–0.31).",
+      "locator": "Results, Section 3.2"
+    },
+    {
+      "signal": "tripod-8c",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "Annotators were graduate and undergraduate students in life sciences",
+      "quote_end": "with experience in reading life sciences papers.",
+      "locator": "Methods, Section 2.3"
+    },
+    {
+      "signal": "tripod-9a",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "The prompt consists of a detailed task instruction along",
+      "quote_end": "ACCURATE and IRRELEVANT, and two for NOT_ACCURATE).",
+      "locator": "Methods, Section 2.5.4"
+    },
+    {
+      "signal": "tripod-9b",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "The prompt consists of a detailed task instruction along",
+      "quote_end": "The test case follows the demonstrations.",
+      "locator": "Methods, Section 2.5.4"
+    },
+    {
+      "signal": "tripod-10",
+      "rating": "not-applicable",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "tripod-11",
+      "rating": "not-applicable",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "tripod-12",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "tripod-13",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "tripod-14a",
+      "rating": "fully",
+      "page": 8,
+      "quote_start": "This study was supported by the Office of Research",
+      "quote_end": "and Human Services (HHS) (grant number: ORIIR220073).",
+      "locator": "Funding"
+    },
+    {
+      "signal": "tripod-14b",
+      "rating": "fully",
+      "page": 7,
+      "quote_start": "No competing interest is declared.",
+      "quote_end": "No competing interest is declared.",
+      "locator": "Conflict of interest"
+    },
+    {
+      "signal": "tripod-14c",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "tripod-14d",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",

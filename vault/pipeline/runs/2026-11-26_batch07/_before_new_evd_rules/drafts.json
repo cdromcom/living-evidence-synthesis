@@ -1,0 +1,3860 @@
+{
+ "authors": {
+  "sonnet": {
+   "r0": {},
+   "r0_writing_rules": {},
+   "critiques": [
+    {
+     "draft": "A",
+     "node": "E-F9",
+     "problem": "Leaves out the headline result: human rater 1 paired with an LLM reached 89% to 96% accuracy, and 8 of 10 human-AI pairs were significantly better than either human alone. It reports only a Claude-2 vs GPT-4 contrast, and the deferral rates (35% vs 25%) confound that contrast.",
+     "evidence": "F9 statement; span 'HumaneAI collaboration with Claude-3-Opus, Claude-2, GPT-3.5, and Mixtral-8x22B led to signiﬁcantly more accurate responses...'; numbers '8 pairs' and '10 pairs'",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F10",
+     "problem": "No accuracy percentages and no mention that 8 of 10 pairs beat either human rater alone. Only three of the five pairs are listed.",
+     "evidence": "F10 numbers: GPT-4 91%, GPT-3.5 96%, 8 of 10 pairs; table row 'Human Rater 1 & GPT-3.5'",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F11",
+     "problem": "Omits the key finding that only 1 of 10 PRECIS-2 pairs was significantly better than a human rater alone, and omits the 80% to 86% accuracy. A reader would assume it matches the PRISMA and AMSTAR results.",
+     "evidence": "F11 statement; numbers 'PRECIS-2 significantly more accurate human-AI pairs = 1'; span 'Only the combination of human rater 2 with GPT-3.5...'",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F2",
+     "problem": "Reports kappa only. Accuracy percentages (human 89%; LLMs 63% to 70%) are in the extraction but missing, so the card is less complete.",
+     "evidence": "F2 numbers: Human Rater 1 89%; Claude-3-Opus 70%; GPT-3.5 63%",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F3",
+     "problem": "Same gap as E-F2: no accuracy percentages (human 89%; LLMs 53% to 74%).",
+     "evidence": "F3 numbers: Human Rater 1 AMSTAR 89%; Claude-3-Opus 74%; GPT-3.5 53%",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F4",
+     "problem": "No accuracy percentages (human 75%; LLMs 38% to 55%). The scale of the gap, near-zero kappas against 0.57, is not stated plainly.",
+     "evidence": "F4 numbers: Human Rater 1 PRECIS-2 75%; GPT-3.5 55%; GPT-4 38%",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F7",
+     "problem": "Drops the accuracy (74% to 89%) and the finding that the 9 of 9 result matched human rater 1. Both are in the extraction.",
+     "evidence": "F7 statement 'matching human rater 1 performance (overlapping CIs)'; numbers AMSTAR 5/9 74%, 9/9 89%",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F6",
+     "problem": "Reads at about grade 10 and says only 'improved agreement', with no agreement percentages (75% to 88%). The quote is the only span that has them, but the statement does not use them.",
+     "evidence": "F6 numbers: agreement 75% (5/9), 88% (9/9); writing-rules check fk_grade 10.4",
+     "severity": "minor"
+    },
+    {
+     "draft": "A",
+     "node": "E-F8",
+     "problem": "The quote supports only the deferral figure (18%). The statement's other numbers (64% to 79% agreement, weighted kappa 0.11 to 0.49) are not shown by it, and the agreement percentages are missing from the statement.",
+     "evidence": "F8 spans '89/504 (18%, 14%–21%)'; numbers agreement 64% and 79%",
+     "severity": "minor"
+    },
+    {
+     "draft": "A",
+     "node": "E-F5",
+     "problem": "Reports kappa only. The average accuracies (63% down to 57%) are in the extraction. The quote gives kappas without model names, so it is hard to check on its own.",
+     "evidence": "F5 numbers: average accuracy 63, 59, 59, 57, 57; span 'reflected by their average kappas: 0.40, 0.30, 0.31, 0.27, and 0.24'",
+     "severity": "minor"
+    },
+    {
+     "draft": "A",
+     "node": "E-F6",
+     "problem": "'Retained items' and 'deferred' are not explained, so a reader cannot tell what the 4% to 74% means.",
+     "evidence": "F6 'I': items below the threshold were deferred",
+     "severity": "minor"
+    }
+   ],
+   "r1": {
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2"
+     ],
+     "supports_EVD": [],
+     "statement": "On PRISMA (112 pediatric surgery reviews), every LLM agreed less with human consensus than human rater 1 did (accuracy: human 89%, Claude-3-Opus 70%, Claude-2 70%, GPT-4 69%, Mixtral-8x22B 64%, GPT-3.5 63%; kappa 0.81 vs 0.40 to 0.51).",
+     "quote": "(2) Claude-3-Opus 0.51 (0.47–0.55)b 2073/2943 (70%, 68%–72%)b 0.68 (0.64-0.71)b 2318/2889 (80%, 78%-82%)b",
+     "page": "5"
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2"
+     ],
+     "supports_EVD": [],
+     "statement": "On AMSTAR (112 pediatric surgery reviews), every LLM agreed less with human consensus than human rater 1 did (accuracy: human 89%, Claude-3-Opus 74%, GPT-4 70%, Claude-2 63%, Mixtral-8x22B 59%, GPT-3.5 53%; kappa 0.80 vs 0.27 to 0.56).",
+     "quote": "(2) Claude-3-Opus 0.56 (0.52–0.60)b 888/1199 (74%, 72%–76%)b 0.68 (0.63–0.72)b 947/1177 (80%, 78%–83%)b",
+     "page": "5"
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "On PRECIS-2 (56 randomized trials), every LLM agreed less with human consensus than human rater 1 did (accuracy: human 75%, GPT-3.5 55%, Mixtral-8x22B 48%, Claude-3-Opus 45%, Claude-2 44%, GPT-4 38%; weighted kappa 0.57 vs 0.01 to 0.12).",
+     "quote": "(2) Claude-3-Opus 0.12 (0.06–0.19) 225/504 (45%, 40%–49%) 0.65 (0.57–0.71) 364/504 (72%, 68%–77%)",
+     "page": "5"
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "type": "EVD",
+     "source_id": "F5",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2"
+     ],
+     "supports_EVD": [],
+     "statement": "Across PRISMA, AMSTAR and PRECIS-2, Claude-3-Opus agreed best with human consensus (average accuracy 63%, kappa 0.40), ahead of Claude-2 (59%, 0.30), GPT-4 (59%, 0.31), Mixtral-8x22B (57%, 0.27) and GPT-3.5 (57%, 0.24).",
+     "quote": "The best average accuracy was achieved by Claude-3-Opus (63%), followed by Claude-2 (59%), GPT-4 (59%), Mixtral-8x22B (57%), and GPT-3.5 (57%).",
+     "page": "6"
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "type": "EVD",
+     "source_id": "F6",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "On PRISMA (3024 ratings), requiring all 9 LLM assessments to agree, instead of 5 of 9, raised agreement with human consensus on kept ratings from 75% to 88% (kappa 0.59 to 0.77), but 74% of ratings were deferred instead of 4%.",
+     "quote": "75% to 88% for PRISMA (while deferring 4%-74% of ratings)",
+     "page": "7"
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "type": "EVD",
+     "source_id": "F7",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "On AMSTAR (1232 ratings), requiring 9 of 9 LLM assessments to agree, instead of 5 of 9, raised agreement with human consensus on kept ratings from 74% to 89% (kappa 0.56 to 0.82), matching human rater 1, but 84% were deferred instead of 6%.",
+     "quote": "(3) Combined LLMs (consistent in 9/9) 0.82 (0.75–0.89) 173/194 (89%, 85%–94%) 1038/1232 (84%, 82%–87%)",
+     "page": "7"
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "type": "EVD",
+     "source_id": "F8",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "On PRECIS-2 (504 ratings), requiring all 9 LLM assessments to agree, instead of 5 of 9, raised agreement with human consensus on kept ratings from 64% to 79% (weighted kappa 0.11 to 0.49), but 88% were deferred instead of 18%.",
+     "quote": "442/504 (88%, 84%–91%)",
+     "page": "7"
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "On PRISMA, human rater 1 paired with an LLM reached 89% (GPT-4, 25% deferred) to 96% (Claude-2, 35% deferred) agreement with consensus on kept ratings; 8 of 10 human-AI pairs were significantly more accurate than either human rater alone.",
+     "quote": "(4) Human Rater 1 & Claude-2 0.92 (0.90–0.94) 1883/1970 (96%, 94%–97%) 1054/3024 (35%, 33%–37%)",
+     "page": "7"
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "type": "EVD",
+     "source_id": "F10",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "On AMSTAR, human rater 1 paired with an LLM reached 91% (GPT-4, 27% deferred) to 96% (GPT-3.5, 52% deferred) agreement with consensus on kept ratings; 8 of 10 human-AI pairs were significantly more accurate than either human rater alone.",
+     "quote": "(4) Human Rater 1 & GPT-3.5 0.93 (0.90–0.96) 563/587 (96%, 94%–97%) 645/1232 (52%, 49%–56%)",
+     "page": "7"
+    },
+    "E-F11": {
+     "id": "E-F11",
+     "type": "EVD",
+     "source_id": "F11",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "On PRECIS-2, human rater 1 paired with an LLM reached 80% (GPT-4, 76% deferred) to 86% (GPT-3.5, 71% deferred) agreement with consensus on kept ratings; only 1 of 10 human-AI pairs was significantly more accurate than a human rater alone.",
+     "quote": "(4) Human Rater 1 & GPT-3.5 0.68 (0.49–0.83)a 119/139 (86%, 79%–91%)a 347/486 (71%, 68%–75%)a",
+     "page": "7"
+    }
+   },
+   "r1_writing_rules": {
+    "E-F2": {
+     "chars": 235,
+     "fk_grade": 7.0,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F3": {
+     "chars": 235,
+     "fk_grade": 7.0,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F4": {
+     "chars": 237,
+     "fk_grade": 6.6,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F5": {
+     "chars": 219,
+     "fk_grade": 5.9,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F6": {
+     "chars": 226,
+     "fk_grade": 7.5,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F7": {
+     "chars": 240,
+     "fk_grade": 8.1,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F8": {
+     "chars": 226,
+     "fk_grade": 7.6,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F9": {
+     "chars": 238,
+     "fk_grade": 18.3,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": false,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F10": {
+     "chars": 237,
+     "fk_grade": 12.0,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F11": {
+     "chars": 238,
+     "fk_grade": 11.9,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    }
+   }
+  },
+  "sol": {
+   "r0": {
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2"
+     ],
+     "supports_EVD": [],
+     "statement": "On PRISMA for 112 pediatric surgery reviews, human rater 1 agreed with consensus better than all models (Cohen's kappa: human 0.81, Claude-3-Opus 0.51, Claude-2 0.51, GPT-4 0.45, Mixtral-8x22B 0.42, GPT-3.5 0.40).",
+     "quote": "(2) Claude-3-Opus 0.51 (0.47–0.55)b 2073/2943 (70%, 68%–72%)b 0.68 (0.64-0.71)b 2318/2889 (80%, 78%-82%)b",
+     "page": "5"
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2"
+     ],
+     "supports_EVD": [],
+     "statement": "On AMSTAR for 112 pediatric surgery reviews, human rater 1 agreed with consensus better than all models (Cohen's kappa: human 0.80, Claude-3-Opus 0.56, GPT-4 0.45, Claude-2 0.39, Mixtral-8x22B 0.34, GPT-3.5 0.27).",
+     "quote": "(2) Claude-3-Opus 0.56 (0.52–0.60)b 888/1199 (74%, 72%–76%)b 0.68 (0.63–0.72)b 947/1177 (80%, 78%–83%)b",
+     "page": "5"
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "On PRECIS-2 for 56 PragMeta trial reports, human rater 1 agreed with consensus better than all models (weighted Cohen's kappa: human 0.57, Claude-3-Opus 0.12, Mixtral-8x22B 0.05, GPT-3.5 0.04, GPT-4 0.02, Claude-2 0.01).",
+     "quote": "(2) Claude-3-Opus 0.12 (0.06–0.19) 225/504 (45%, 40%–49%) 0.65 (0.57–0.71) 364/504 (72%, 68%–77%)",
+     "page": "5"
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "type": "EVD",
+     "source_id": "F5",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2"
+     ],
+     "supports_EVD": [],
+     "statement": "Across PRISMA, AMSTAR and PRECIS-2, Claude-3-Opus agreed best with human consensus (mean Cohen's kappa: Claude-3-Opus 0.40, GPT-4 0.31, Claude-2 0.30, Mixtral-8x22B 0.27, GPT-3.5 0.24).",
+     "quote": "reflected by their average kappas: 0.40, 0.30, 0.31, 0.27, and 0.24, respectively.",
+     "page": "7"
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "type": "EVD",
+     "source_id": "F6",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "On 3024 PRISMA ratings of pediatric surgery reviews, requiring 9 rather than 5 of 9 LLM ratings to agree improved agreement with human consensus on retained items (Cohen's kappa: 0.59 to 0.77; deferred: 4% to 74%).",
+     "quote": "75% to 88% for PRISMA (while deferring 4%-74% of ratings)",
+     "page": "7"
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "type": "EVD",
+     "source_id": "F7",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "On 1232 AMSTAR ratings of pediatric surgery reviews, requiring 9 rather than 5 of 9 LLM ratings to agree improved agreement with human consensus on retained items (Cohen's kappa: 0.56 to 0.82; deferred: 6% to 84%).",
+     "quote": "(3) Combined LLMs (consistent in 9/9) 0.82 (0.75–0.89) 173/194 (89%, 85%–94%) 1038/1232 (84%, 82%–87%)",
+     "page": "7"
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "type": "EVD",
+     "source_id": "F8",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "On 504 PRECIS-2 ratings of PragMeta trials, requiring 9 rather than 5 of 9 LLM ratings to agree improved agreement with human consensus on retained items (weighted Cohen's kappa: 0.11 to 0.49; deferred: 18% to 88%).",
+     "quote": "89/504 (18%, 14%–21%)",
+     "page": "7"
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "On PRISMA for up to 3024 pediatric surgery review items, human rater 1 agreed more with consensus when paired with Claude-2 than with GPT-4 on retained items (Cohen's kappa: 0.92 vs. 0.81; deferred: 35% vs. 25%).",
+     "quote": "(4) Human Rater 1 & Claude-2 0.92 (0.90–0.94) 1883/1970 (96%, 94%–97%) 1054/3024 (35%, 33%–37%)",
+     "page": "7"
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "type": "EVD",
+     "source_id": "F10",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "On up to 1232 pediatric surgery AMSTAR ratings, human rater 1 paired with GPT-3.5, Claude-3-Opus or GPT-4 agreed with consensus on retained items (Cohen's kappa: 0.93, 0.92, 0.83; deferred: 52%, 30%, 27%, respectively).",
+     "quote": "(4) Human Rater 1 & GPT-3.5 0.93 (0.90–0.96) 563/587 (96%, 94%–97%) 645/1232 (52%, 49%–56%)",
+     "page": "7"
+    },
+    "E-F11": {
+     "id": "E-F11",
+     "type": "EVD",
+     "source_id": "F11",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "On up to 504 PragMeta PRECIS-2 ratings, human rater 1 paired with GPT-3.5, GPT-4 or Claude-2 agreed with consensus on retained items (weighted Cohen's kappa: 0.68, 0.63, 0.56; deferred: 71%, 76%, 75%, respectively).",
+     "quote": "(4) Human Rater 1 & GPT-3.5 0.68 (0.49–0.83)a 119/139 (86%, 79%–91%)a 347/486 (71%, 68%–75%)a",
+     "page": "7"
+    }
+   },
+   "r0_writing_rules": {
+    "E-F2": {
+     "chars": 213,
+     "fk_grade": 5.6,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F3": {
+     "chars": 213,
+     "fk_grade": 5.6,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F4": {
+     "chars": 220,
+     "fk_grade": 5.0,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F5": {
+     "chars": 185,
+     "fk_grade": 4.2,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F6": {
+     "chars": 214,
+     "fk_grade": 10.4,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F7": {
+     "chars": 214,
+     "fk_grade": 10.4,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F8": {
+     "chars": 215,
+     "fk_grade": 9.5,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F9": {
+     "chars": 212,
+     "fk_grade": 6.4,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F10": {
+     "chars": 219,
+     "fk_grade": 9.1,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F11": {
+     "chars": 215,
+     "fk_grade": 8.5,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    }
+   },
+   "critiques": [
+    {
+     "draft": "A",
+     "node": "E-F9",
+     "problem": "Saying rater 1 agreed more with Claude-2 than with GPT-4 risks implying a comparison on the same items. The pairs deferred different shares and were scored on their own retained items. The statement also omits the 96% and 89% agreement rates.",
+     "evidence": "F9 O and Table 3 spans: Claude-2 retained 1970 of 3024 ratings; GPT-4 retained 2194 of 2943.",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F8",
+     "problem": "The quote establishes only the lower-threshold deferral rate. The statement omits the agreement rates, which show what the higher deferral bought.",
+     "evidence": "F8 numbers and Table 3 spans: agreement rose from 64% to 79%, with deferral rising from 18% to 88%. The abstract and Results prose instead report 29% at the lower threshold.",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F2",
+     "problem": "The human–model comparison gives kappa but omits percent agreement for every rater.",
+     "evidence": "F2 statement and Table 2 numbers: human rater 1 had 89% agreement; the five models had 63% to 70%.",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F3",
+     "problem": "The human–model comparison gives kappa but omits percent agreement for every rater.",
+     "evidence": "F3 statement and Table 2 numbers: human rater 1 had 89% agreement; the five models had 53% to 74%.",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F4",
+     "problem": "Leaving out percent agreement hides a ranking difference: GPT-3.5 led the models on percent agreement, while Claude-3-Opus led on weighted kappa.",
+     "evidence": "F4 Table 2 numbers: GPT-3.5 had 55% agreement and weighted kappa 0.04; Claude-3-Opus had 45% agreement and weighted kappa 0.12.",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F5",
+     "problem": "The statement omits mean percent agreement and thus misses the two ties at the reported precision.",
+     "evidence": "F5 p. 6 span: Claude-3-Opus scored 63%, Claude-2 and GPT-4 scored 59%, and Mixtral-8x22B and GPT-3.5 scored 57%.",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F6",
+     "problem": "The statement omits the percent agreement values supplied by its own quote, leaving the trade-off harder to interpret.",
+     "evidence": "F6 p. 7 span: “75% to 88% for PRISMA (while deferring 4%-74% of ratings)”.",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F7",
+     "problem": "The statement omits the 74% to 89% agreement gain and does not make clear that the 89% at unanimity applies to only 194 retained ratings.",
+     "evidence": "F7 Table 3 spans: 863/1164 at the 5-of-9 threshold and 173/194 at the 9-of-9 threshold.",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F10",
+     "problem": "The kappa-only comparison hides the practical trade-off: GPT-3.5 gained one percentage point of agreement over Claude-3-Opus but deferred 22 percentage points more.",
+     "evidence": "F10 Table 3 spans: GPT-3.5 had 96% agreement and 52% deferral; Claude-3-Opus had 95% agreement and 30% deferral.",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F11",
+     "problem": "The statement omits the 80% to 86% agreement range and does not distinguish these retained-item results from evidence of improvement over a human alone.",
+     "evidence": "F11 Table 3 spans and p. 8 Results span: only human rater 2 with GPT-3.5 significantly outperformed that rater alone.",
+     "severity": "major"
+    }
+   ],
+   "r1": {
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2"
+     ],
+     "supports_EVD": [],
+     "statement": "On PRISMA (112 pediatric surgery reviews), agreement with consensus (Cohen's kappa): human rater 1, 89% (0.81); Claude-3-Opus and Claude-2, 70% (0.51) each; GPT-4, 69% (0.45); Mixtral-8x22B, 64% (0.42); GPT-3.5, 63% (0.40).",
+     "quote": "(2) Claude-3-Opus 0.51 (0.47–0.55)b 2073/2943 (70%, 68%–72%)b",
+     "page": "5"
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2"
+     ],
+     "supports_EVD": [],
+     "statement": "On AMSTAR (112 pediatric surgery reviews), agreement with consensus (Cohen's kappa): human rater 1, 89% (0.80); Claude-3-Opus, 74% (0.56); GPT-4, 70% (0.45); Claude-2, 63% (0.39); Mixtral-8x22B, 59% (0.34); GPT-3.5, 53% (0.27).",
+     "quote": "(2) Claude-3-Opus 0.56 (0.52–0.60)b 888/1199 (74%, 72%–76%)b",
+     "page": "5"
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "On PRECIS-2 (56 trials), agreement with consensus (weighted Cohen's kappa): human rater 1, 75% (0.57); GPT-3.5, 55% (0.04); Mixtral-8x22B, 48% (0.05); Claude-3-Opus, 45% (0.12); Claude-2, 44% (0.01); GPT-4, 38% (0.02).",
+     "quote": "(2) GPT-3.5 0.04 (−0.05 to 0.12)b 265/486 (55%, 50%–58%)b",
+     "page": "5"
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "type": "EVD",
+     "source_id": "F5",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2"
+     ],
+     "supports_EVD": [],
+     "statement": "Across PRISMA, AMSTAR and PRECIS-2, mean agreement with human consensus (mean kappa): Claude-3-Opus, 63% (0.40); Claude-2, 59% (0.30); GPT-4, 59% (0.31); Mixtral-8x22B, 57% (0.27); GPT-3.5, 57% (0.24).",
+     "quote": "The best average accuracy was achieved by Claude-3-Opus (63%), followed by Claude-2 (59%), GPT-4 (59%), Mixtral-8x22B (57%), and GPT-3.5 (57%).",
+     "page": "6"
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "type": "EVD",
+     "source_id": "F6",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "For 3024 PRISMA items, requiring 9 rather than 5 of 9 LLM ratings to agree raised agreement with human consensus on retained items from 75% to 88% (Cohen's kappa 0.59 to 0.77). Deferral rose from 4% to 74%.",
+     "quote": "75% to 88% for PRISMA (while deferring 4%-74% of ratings)",
+     "page": "7"
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "type": "EVD",
+     "source_id": "F7",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "For 1232 AMSTAR items, requiring 9 rather than 5 of 9 LLM ratings to agree raised agreement with human consensus on retained items from 74% to 89% (Cohen's kappa 0.56 to 0.82). Deferral rose from 6% to 84%.",
+     "quote": "(3) Combined LLMs (consistent in 9/9) 0.82 (0.75–0.89) 173/194 (89%, 85%–94%) 1038/1232 (84%, 82%–87%)",
+     "page": "7"
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "type": "EVD",
+     "source_id": "F8",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "For 504 PRECIS-2 items, requiring 9 rather than 5 of 9 LLM ratings to agree raised agreement with human consensus on retained items from 64% to 79% (weighted Cohen's kappa 0.11 to 0.49). Table 3 shows deferral rose from 18% to 88%.",
+     "quote": "89/504 (18%, 14%–21%)",
+     "page": "7"
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "On PRISMA (112 reviews), human rater 1 plus Claude-2 reached 96% agreement with human consensus (Cohen's kappa 0.92) on retained items, deferring 35%. With GPT-4, the pair reached 89% (0.81) and deferred 25%.",
+     "quote": "(4) Human Rater 1 & Claude-2 0.92 (0.90–0.94) 1883/1970 (96%, 94%–97%) 1054/3024 (35%, 33%–37%)",
+     "page": "7"
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "type": "EVD",
+     "source_id": "F10",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "On AMSTAR (112 reviews), agreement with human consensus on retained items for human rater 1 paired with GPT-3.5 was 96% (Cohen's kappa 0.93), with 52% deferred. With Claude-3-Opus it was 95% (0.92), with 30% deferred.",
+     "quote": "(4) Human Rater 1 & GPT-3.5 0.93 (0.90–0.96) 563/587 (96%, 94%–97%) 645/1232 (52%, 49%–56%)",
+     "page": "7"
+    },
+    "E-F11": {
+     "id": "E-F11",
+     "type": "EVD",
+     "source_id": "F11",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "On PRECIS-2 (56 trials), human rater 1 paired with an LLM reached 80% to 86% agreement with human consensus on retained items. GPT-3.5 gave the highest agreement (86%, weighted Cohen's kappa 0.68) and deferred 71%.",
+     "quote": "(4) Human Rater 1 & GPT-3.5 0.68 (0.49–0.83)a 119/139 (86%, 79%–91%)a 347/486 (71%, 68%–75%)a",
+     "page": "7"
+    }
+   },
+   "r1_writing_rules": {
+    "E-F2": {
+     "chars": 223,
+     "fk_grade": 6.0,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F3": {
+     "chars": 227,
+     "fk_grade": 6.6,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F4": {
+     "chars": 218,
+     "fk_grade": 4.6,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F5": {
+     "chars": 201,
+     "fk_grade": 4.4,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F6": {
+     "chars": 206,
+     "fk_grade": 6.9,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F7": {
+     "chars": 206,
+     "fk_grade": 6.9,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F8": {
+     "chars": 231,
+     "fk_grade": 6.8,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F9": {
+     "chars": 208,
+     "fk_grade": 8.1,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F10": {
+     "chars": 217,
+     "fk_grade": 6.8,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F11": {
+     "chars": 214,
+     "fk_grade": 7.8,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    }
+   }
+  },
+  "neon": {
+   "r0": {},
+   "r0_writing_rules": {},
+   "critiques": [],
+   "r1": {},
+   "r1_writing_rules": {}
+  }
+ },
+ "single": {
+  "author": "sonnet",
+  "nodes": {
+   "E-F1": {
+    "id": "E-F1",
+    "type": "EVD",
+    "source_id": "F1",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11"
+    ],
+    "statement": "Each of two human raters agreed with the human consensus on 112 pediatric surgery systematic reviews and 56 trials: rater 1 agreed 89%, 89%, 75% (Cohen's kappa 0.81, 0.80, 0.57) on PRISMA, AMSTAR, PRECIS-2; rater 2 agreed 90%, 89%, 73%.",
+    "quote": "Accuracies of human raters 1 and 2 were 89% and 90% for PRISMA, 89% and 89% for AMSTAR, and 75% and",
+    "page": "5"
+   },
+   "E-F12": {
+    "id": "E-F12",
+    "type": "EVD",
+    "source_id": "F12",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F13"
+    ],
+    "statement": "Two human raters agreed with each other on systematic reviews and trials 91% of the time on PRISMA (Cohen's kappa 0.84), 88% on AMSTAR (kappa 0.77) and only 57% on PRECIS-2 (kappa 0.29).",
+    "quote": "Human inter-rater reliability measured by agreement was 91%, 88%, and 57% and by kappa 0.84, 0.77, nd 0.29 for PRISMA, AMSTAR, and PRECIS-2, respectively.",
+    "page": "8"
+   },
+   "E-F13": {
+    "id": "E-F13",
+    "type": "EVD",
+    "source_id": "F13",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F2",
+     "E-F3",
+     "E-F4"
+    ],
+    "statement": "Five LLMs (Claude-3-Opus, Claude-2, GPT-4, GPT-3.5, Mixtral-8x22B) repeated their own answers at temperature 0 on 112 systematic reviews and 56 trials 67–94% (PRISMA), 64–94% (AMSTAR), 61–78% (PRECIS-2) (Cohen's kappa 0.40–0.91).",
+    "quote": "(2) GPT-3.5 0.40 (0.37–0.44)b 1868/2943 (63%, 62%–66%)b 0.90 (0.87–0.93)b 2762/2943 (94%, 92%–96%)b",
+    "page": "5"
+   },
+   "E-F14": {
+    "id": "E-F14",
+    "type": "EVD",
+    "source_id": "F14",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11"
+    ],
+    "statement": "Median API cost per paper (112 systematic reviews, 56 trials) ran from $0.012 for Mixtral-8x22B to $1.15 for GPT-4, with GPT-3.5 $0.06, Claude-2 $0.19, Claude-3-Opus $0.40; GPT-3.5 took ~10 seconds, GPT-4 ~2 minutes.",
+    "quote": "Mixtral-8x22B was the most affordable model with a median of $1.20 per 100 papers and GPT-4 the most expensive one with a median of $115.00.",
+    "page": "8"
+   },
+   "E-F15": {
+    "id": "E-F15",
+    "type": "EVD",
+    "source_id": "F15",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F2",
+     "E-F3",
+     "E-F4"
+    ],
+    "statement": "Persistent failures on PRISMA and AMSTAR: Claude-3-Opus 3 of 112 papers (2.7%), GPT-4 3 of 112 (2.7%), GPT-3.5 3 of 112, Mixtral-8x22B 1 of 112 (1%); GPT-3.5 2 of 56 (3.6%) on PRECIS-2; Claude-2 none; up to 13% needed reprompting.",
+    "quote": "GPT-3.5 could persistently not process 3 of 112 publications (2.7%) for PRISMA and 2 of 56 publications (3.6%) for PRECIS-2.",
+    "page": "8"
+   },
+   "E-F16": {
+    "id": "E-F16",
+    "type": "EVD",
+    "source_id": "F16",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F2",
+     "E-F3",
+     "E-F4"
+    ],
+    "statement": "Five LLMs asked for 1–3 quotes per item gave a median of 14 quotes per paper for PRISMA (0.5 per item), 7 for AMSTAR (0.6), and 10 for PRECIS-2 (1 per domain), with median 99% similarity to the original text.",
+    "quote": "The median quote similarity with the original full text was 99%, with some quotes slightly shortened (eg, removing references or brackets) or rephrased (Supplementary Table 3).",
+    "page": "8"
+   },
+   "Q-Q1": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How accurately can LLMs appraise research reports with standard appraisal tools, and where can human–AI teams save effort?",
+    "original_wording": "The objective was to quantify the agreement of LLMs with human consensus in appraisal of scientific reporting (Preferred Reporting Items for Systematic reviews and Meta-Analyses [PRISMA]) and methodological rigor (A MeaSurement Tool to Assess systematic Reviews [AMSTAR]) of systematic reviews and design of clinical trials (PRagmatic Explanatory Continuum Indicator Summary 2 [PRECIS-2]) and to identify areas where collaboration between humans and artificial intelligence (AI) would outperform the traditional consensus process of human raters in efficiency."
+   },
+   "Q-Q2": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "How accurately can individual LLMs evaluate research reports' reporting quality, methodological rigor and trial pragmatism?",
+    "original_wording": "Our objectives were to quantify the agreement of 5 individual LLMs with human consensus in the assessment of evidence appraisal tools of different levels of complexity: reporting (PRISMA) and methodological rigor (AMSTAR) of systematic reviews, and degree of pragmatism of clinical trials (PRECIS-2)."
+   },
+   "Q-Q3": {
+    "id": "Q-Q3",
+    "type": "QUE",
+    "source_id": "Q3",
+    "title": "How much appraisal complexity can LLMs handle, and does combining several LLM answers improve accuracy?",
+    "original_wording": "We aimed to assess how much complexity of assessment can be handled by current LLMs and whether their combination increases accuracy."
+   },
+   "Q-Q4": {
+    "id": "Q-Q4",
+    "type": "QUE",
+    "source_id": "Q4",
+    "title": "Can pairing a human rater with an LLM match the accuracy of two human raters with less work?",
+    "original_wording": "Finally, we aimed to combine individual human raters with LLMs and to evaluate whether such human–AI collaboration might outperform a traditional consensus process of multiple human raters in efficiency."
+   },
+   "C-C1": {
+    "id": "C-C1",
+    "type": "CLM",
+    "source_id": "C1",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "statement": "LLMs alone, singly or combined, are not yet accurate enough to replace human raters in evidence appraisal, and they do worse on more complex tasks.",
+    "quote": "Overall, these levels of accuracy suggest that individual and combined LLMs with our prompts are not yet good enough to be used alone in these evidence appraisals, and their performance is worse in more complex situations.",
+    "supports": [
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F6",
+     "E-F7",
+     "E-F8"
+    ]
+   },
+   "C-C2": {
+    "id": "C-C2",
+    "type": "CLM",
+    "source_id": "C2",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q4"
+    ],
+    "statement": "Pairing a first human rater with an LLM may cut the second rater's workload for PRISMA and AMSTAR while keeping accuracy very high, but not for the more complex PRECIS-2.",
+    "quote": "Pairing a first human rater with an LLM as human–AI collaboration may reduce workload for the second human rater for the assessment of reporting (PRISMA) and methodological rigor (AMSTAR) while maintaining very high accuracy but not for more complex tasks such as assessing pragmatism of clinical trials (PRECIS-2).",
+    "supports": [
+     "E-F9",
+     "E-F10",
+     "E-F11"
+    ]
+   },
+   "C-C3": {
+    "id": "C-C3",
+    "type": "CLM",
+    "source_id": "C3",
+    "answers_QUE": [
+     "Q-Q2"
+    ],
+    "statement": "Newer and larger LLMs do not always do better: smaller models beat larger ones on PRECIS-2, and Mixtral-8x22B beat GPT-3.5 on average.",
+    "quote": "This highlights that newer and larger LLMs do not always perform better.",
+    "supports": [
+     "E-F4",
+     "E-F5"
+    ]
+   },
+   "C-C4": {
+    "id": "C-C4",
+    "type": "CLM",
+    "source_id": "C4",
+    "answers_QUE": [
+     "Q-Q3"
+    ],
+    "statement": "Requiring consistent answers across several LLM assessments raised accuracy to human level at the strictest thresholds, but only for a few responses.",
+    "quote": "At the highest consistency-thresholds, performance reached that of human raters, albeit only for few responses due to very high deferring fractions.",
+    "supports": [
+     "E-F6",
+     "E-F7",
+     "E-F8"
+    ]
+   },
+   "V-V1": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "The human consensus data are openly available online, so the LLMs may have seen them in training, and only a prospective replication with new data would rule that out.",
+    "quote": "Nevertheless, only prospective replication of these results with new human consensus datasets would eliminate the risk of train/test contamination.",
+    "applies_to": [
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11"
+    ]
+   },
+   "V-V2": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "The PRECIS-2 trials are mostly pragmatic with few explanatory ones, which may explain why smaller models did well there.",
+    "quote": "Second, as discussed above, the dataset used in this study to assess PRECIS-2 contains mostly pragmatic trials and few explanatory ones.",
+    "applies_to": [
+     "E-F4",
+     "E-F8",
+     "E-F11"
+    ]
+   },
+   "V-V3": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "The study used older versions of PRISMA and AMSTAR, so results may only partly apply to PRISMA 2020 and AMSTAR-2.",
+    "quote": "Third, 2 of the 3 tools used have seen updates in recent years: PRISMA 2020 [33] and AMSTAR-2 [34], meaning the current results might only partly apply to them.",
+    "applies_to": [
+     "E-F2",
+     "E-F3",
+     "E-F6",
+     "E-F7",
+     "E-F9",
+     "E-F10"
+    ]
+   },
+   "V-V4": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "Except for Claude-3-Opus, the LLMs could only read text and could not see images such as flowcharts.",
+    "quote": "Fourth, except Claude-3-Opus, the LLMs used could only process text and were blind to images.",
+    "applies_to": [
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5"
+    ]
+   },
+   "V-V5": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "The human consensus rests on only two expert raters per dataset, so it is an imperfect benchmark.",
+    "quote": "Fifth, the presented datasets contain ratings from only two human experts, whereas a higher number would make the human consensus more robust and eventually",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11"
+    ]
+   },
+   "V-V6": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "Human time on task was not recorded, so real time savings from human–AI teamwork cannot be measured.",
+    "quote": "Finally, the presented datasets do not contain information on how long it took the human raters to assess each publication and item individually and how long the consensus process took (\"time on task\"). This means the efficiency and potential time savings cannot be quantified.",
+    "applies_to": [
+     "E-F9",
+     "E-F10",
+     "E-F11",
+     "E-F14"
+    ]
+   },
+   "V-V7": {
+    "id": "V-V7",
+    "type": "CVT",
+    "source_id": "V7",
+    "limitation": "The prompts differed between LLMs, which makes head-to-head model comparisons harder.",
+    "quote": "While differences in the prompts used complicate comparisons between individual LLMs, averaging their performance nevertheless gives a broad overview:",
+    "applies_to": [
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5"
+    ]
+   }
+  },
+  "writing_rules": {
+   "E-F1": {
+    "chars": 236,
+    "fk_grade": 8.9,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F12": {
+    "chars": 186,
+    "fk_grade": 5.8,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F13": {
+    "chars": 229,
+    "fk_grade": 6.5,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F14": {
+    "chars": 216,
+    "fk_grade": 2.8,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F15": {
+    "chars": 230,
+    "fk_grade": 3.5,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F16": {
+    "chars": 208,
+    "fk_grade": 7.4,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q1": {
+    "chars": 122,
+    "fk_grade": 11.1,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q2": {
+    "chars": 123,
+    "fk_grade": 20.2,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q3": {
+    "chars": 103,
+    "fk_grade": 13.1,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q4": {
+    "chars": 92,
+    "fk_grade": 8.5,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C1": {
+    "chars": 147,
+    "fk_grade": 13.0,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C2": {
+    "chars": 170,
+    "fk_grade": 13.8,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C3": {
+    "chars": 134,
+    "fk_grade": 6.8,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C4": {
+    "chars": 149,
+    "fk_grade": 16.1,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V1": {
+    "chars": 167,
+    "fk_grade": 14.4,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V2": {
+    "chars": 120,
+    "fk_grade": 11.1,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V3": {
+    "chars": 113,
+    "fk_grade": 11.1,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V4": {
+    "chars": 100,
+    "fk_grade": 7.2,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V5": {
+    "chars": 97,
+    "fk_grade": 10.5,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V6": {
+    "chars": 100,
+    "fk_grade": 9.1,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V7": {
+    "chars": 85,
+    "fk_grade": 12.3,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   }
+  },
+  "failed": false
+ },
+ "votes": {
+  "sol": {
+   "E-F2": {
+    "author": "sol",
+    "reason": "It preserves each model's agreement and exact kappa alongside the human benchmark."
+   },
+   "E-F3": {
+    "author": "sol",
+    "reason": "It reports agreement and exact kappa for all five models and the human comparator."
+   },
+   "E-F4": {
+    "author": "sol",
+    "reason": "It gives the exact weighted kappa for each model and the human comparator, rather than only a range."
+   },
+   "E-F5": {
+    "author": "sol",
+    "reason": "It retains every model's result and explicitly identifies both agreement and kappa as averages."
+   },
+   "E-F6": {
+    "author": "sonnet",
+    "reason": "It correctly describes the 3,024 observations as ratings and distinguishes agreement on retained ratings from overall deferral."
+   },
+   "E-F7": {
+    "author": "sol",
+    "reason": "It preserves the full threshold trade-off without implying equivalence to the human rater from the same rounded agreement percentage."
+   },
+   "E-F8": {
+    "author": "sol",
+    "reason": "It attributes the 18% baseline deferral rate to Table 3, which matters because the paper's narrative reports a different figure."
+   },
+   "E-F9": {
+    "author": "sonnet",
+    "reason": "It gives agreement and deferral at both endpoints and preserves the finding that 8 of 10 pairs significantly outperformed either human rater alone."
+   },
+   "E-F10": {
+    "author": "sonnet",
+    "reason": "It captures the full agreement range reported in Table 3 and retains the significant improvement for 8 of 10 pairs."
+   },
+   "E-F11": {
+    "author": "sonnet",
+    "reason": "It reports deferral at both ends of the agreement range and notes that only 1 of 10 pairs significantly outperformed a human rater alone."
+   }
+  },
+  "sonnet": {
+   "E-F2": {
+    "author": "sol",
+    "reason": "A gives accuracy and kappa for the human and every LLM, all matching the extraction; B drops the individual kappas."
+   },
+   "E-F3": {
+    "author": "sol",
+    "reason": "A gives accuracy and kappa for each rater, all correct; B only gives a kappa range."
+   },
+   "E-F4": {
+    "author": "sol",
+    "reason": "A states each rater's accuracy and weighted kappa correctly; B gives only a kappa range."
+   },
+   "E-F5": {
+    "author": "sol",
+    "reason": "A and B are equally accurate; A is slightly more readable."
+   },
+   "E-F6": {
+    "author": "sol",
+    "reason": "A and B carry the same correct numbers; A is a little easier to read."
+   },
+   "E-F7": {
+    "author": "sonnet",
+    "reason": "B adds the supported point that 9/9 agreement matches human rater 1, and all its numbers are correct."
+   },
+   "E-F8": {
+    "author": "sol",
+    "reason": "A and B are equally accurate; A flags that the deferral figures come from Table 3, where the text disagrees."
+   },
+   "E-F9": {
+    "author": "sonnet",
+    "reason": "B gives the full 89% to 96% range and the 8 of 10 pairs finding with correct numbers; completeness outranks its readability problem."
+   },
+   "E-F10": {
+    "author": "sonnet",
+    "reason": "B gives the full 91% to 96% range and the 8 of 10 pairs finding; A omits both."
+   },
+   "E-F11": {
+    "author": "sonnet",
+    "reason": "B gives the 80% to 86% range with deferral for both ends and the 1 of 10 pairs finding; A omits the latter."
+   }
+  }
+ },
+ "finals": {
+  "E-F11": {
+   "node": {
+    "id": "E-F11",
+    "type": "EVD",
+    "source_id": "F11",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q4"
+    ],
+    "supports_EVD": [],
+    "statement": "On PRECIS-2, human rater 1 paired with an LLM reached 80% (GPT-4, 76% deferred) to 86% (GPT-3.5, 71% deferred) agreement with consensus on kept ratings; only 1 of 10 human-AI pairs was significantly more accurate than a human rater alone.",
+    "quote": "(4) Human Rater 1 & GPT-3.5 0.68 (0.49–0.83)a 119/139 (86%, 79%–91%)a 347/486 (71%, 68%–75%)a",
+    "page": "7"
+   },
+   "author": "sonnet",
+   "how": "Sol and Sonnet agree",
+   "writing_rules": {
+    "chars": 238,
+    "fk_grade": 11.9,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.768,
+     "numbers_in_source": 0.911
+    },
+    "score": 0.768,
+    "spread": 0.023
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F11",
+    "details": [
+     {
+      "detail": "For PRECIS-2, human rater 1 plus GPT-4 reached 80% agreement with consensus on retained ratings and deferred 76%.",
+      "verdict": "supported",
+      "words": "(4) Human Rater 1 & GPT-4 0.63 (0.49–0.76) 98/123 (80%, 72%–87%) 381/504 (76%, 72%–80%)"
+     },
+     {
+      "detail": "Human rater 1 plus GPT-3.5 reached 86% agreement on retained ratings and deferred 71%.",
+      "verdict": "supported",
+      "words": "(4) Human Rater 1 & GPT-3.5 0.68 (0.49–0.83)a 119/139 (86%, 79%–91%)a 347/486 (71%, 68%–75%)a"
+     },
+     {
+      "detail": "Only 1 of 10 pairs significantly outperformed a human rater alone.",
+      "verdict": "supported",
+      "words": "Only the combination of human rater 2 with GPT-3.5 led to significantly more accurate responses than human rater 2 alone (1 of 10 possible human–AI pairs"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F4": {
+   "node": {
+    "id": "E-F4",
+    "type": "EVD",
+    "source_id": "F4",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "supports_EVD": [],
+    "statement": "On PRECIS-2 (56 trials), agreement with consensus (weighted Cohen's kappa): human rater 1, 75% (0.57); GPT-3.5, 55% (0.04); Mixtral-8x22B, 48% (0.05); Claude-3-Opus, 45% (0.12); Claude-2, 44% (0.01); GPT-4, 38% (0.02).",
+    "quote": "(2) GPT-3.5 0.04 (−0.05 to 0.12)b 265/486 (55%, 50%–58%)b",
+    "page": "5"
+   },
+   "author": "sol",
+   "how": "Sol and Sonnet agree",
+   "writing_rules": {
+    "chars": 218,
+    "fk_grade": 4.6,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.8,
+     "numbers_in_source": 0.908
+    },
+    "score": 0.8,
+    "spread": 0.167
+   },
+   "detail_check": {
+    "checker": "sonnet",
+    "node": "E-F4",
+    "details": [
+     {
+      "detail": "PRECIS-2, 56 trials",
+      "verdict": "supported",
+      "words": "56 randomized controlled trials ... PRECIS-2 header"
+     },
+     {
+      "detail": "Weighted Cohen's kappa as the kappa measure",
+      "verdict": "supported",
+      "words": "weighted Cohen's kappa with human consensus"
+     },
+     {
+      "detail": "Human rater 1: 75% (0.57)",
+      "verdict": "supported",
+      "words": "379/504 (75%, 70%–80%) ... 0.57"
+     },
+     {
+      "detail": "GPT-3.5: 55% (0.04)",
+      "verdict": "supported",
+      "words": "0.04 (−0.05 to 0.12)b 265/486 (55%, 50%–58%)b"
+     },
+     {
+      "detail": "Mixtral-8x22B: 48% (0.05)",
+      "verdict": "supported",
+      "words": "0.05 (−0.03 to 0.13) 244/504 (48%, 43%–54%)"
+     },
+     {
+      "detail": "Claude-3-Opus: 45% (0.12)",
+      "verdict": "supported",
+      "words": "0.12 (0.06–0.19) 225/504 (45%, 40%–49%)"
+     },
+     {
+      "detail": "Claude-2: 44% (0.01)",
+      "verdict": "supported",
+      "words": "0.01 (−0.08 to 0.08) 222/504 (44%, 39%–49%)"
+     },
+     {
+      "detail": "GPT-4: 38% (0.02)",
+      "verdict": "supported",
+      "words": "0.02 (−0.04 to 0.08) 193/504 (38%, 33%–43%)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F6": {
+   "node": {
+    "id": "E-F6",
+    "type": "EVD",
+    "source_id": "F6",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q3"
+    ],
+    "supports_EVD": [],
+    "statement": "For 3024 PRISMA ratings of pediatric surgery systematic reviews, requiring 9 of 9 LLM assessments to agree, not 5 of 9, raised agreement with human consensus on kept ratings from 75% to 88% (Cohen's kappa 0.59 to 0.77) but deferred 74%, not 4%.",
+    "quote": "75% to 88% for PRISMA (while deferring 4%-74% of ratings)",
+    "page": "7"
+   },
+   "author": "sonnet",
+   "how": "Neon tie-break",
+   "writing_rules": {
+    "chars": 244,
+    "fk_grade": 9.6,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.925,
+     "numbers_in_source": 0.919
+    },
+    "score": 0.919,
+    "spread": 0.061
+   },
+   "rework": {
+    "model": "claude-opus-5-5",
+    "original": "On PRISMA (3024 ratings), requiring all 9 LLM assessments to agree, instead of 5 of 9, raised agreement with human consensus on kept ratings from 75% to 88% (kappa 0.59 to 0.77), but 74% of ratings were deferred instead of 4%.",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.911,
+      "numbers_in_source": 0.95
+     },
+     "score": 0.911,
+     "spread": 0.056
+    },
+    "numbers": [
+     {
+      "number": "3024",
+      "found_in": "span",
+      "where": "2248/3024 (74%, 72%–77%), the PRISMA total-ratings denominator"
+     },
+     {
+      "number": "9",
+      "found_in": "numbers_list",
+      "where": "Table 3 row label, consistent in 9/9"
+     },
+     {
+      "number": "5",
+      "found_in": "numbers_list",
+      "where": "Table 3 row label, consistent in 5/9"
+     },
+     {
+      "number": "75%",
+      "found_in": "span",
+      "where": "75% to 88% for PRISMA"
+     },
+     {
+      "number": "88%",
+      "found_in": "span",
+      "where": "75% to 88% for PRISMA, and 679/776 (88%)"
+     },
+     {
+      "number": "0.59",
+      "found_in": "numbers_list",
+      "where": "Table 3, PRISMA 5/9, Cohen's kappa"
+     },
+     {
+      "number": "0.77",
+      "found_in": "numbers_list",
+      "where": "Table 3, PRISMA 9/9, Cohen's kappa"
+     },
+     {
+      "number": "74%",
+      "found_in": "span",
+      "where": "deferring 4%-74% of ratings, and 2248/3024 (74%)"
+     },
+     {
+      "number": "4%",
+      "found_in": "span",
+      "where": "deferring 4%-74% of ratings"
+     }
+    ],
+    "fidelity_problems": [
+     "field omitted (pediatric surgery systematic reviews)",
+     "metric not spelled out (kappa instead of Cohen's kappa)",
+     "individual LLMs not named, but the material does not name them"
+    ],
+    "verdict": "rewrite",
+    "proposal": "For 3024 PRISMA ratings of pediatric surgery systematic reviews, requiring 9 of 9 LLM assessments to agree, not 5 of 9, raised agreement with human consensus on kept ratings from 75% to 88% (Cohen's kappa 0.59 to 0.77) but deferred 74%, not 4%.",
+    "note": "All numbers and directions in the original statement are supported, so this rewrite only adds the field and spells out Cohen's kappa; please check the paper for the names of the combined LLMs, which the material does not give.",
+    "accepted": true,
+    "writing_rules_after": {
+     "chars": 244,
+     "fk_grade": 9.6,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "dm_after": {
+     "means": {
+      "fidelity": 0.925,
+      "numbers_in_source": 0.919
+     },
+     "score": 0.919,
+     "spread": 0.061
+    }
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F6",
+    "details": [
+     {
+      "detail": "PRISMA benchmark of 3,024 ratings, with the threshold raised from 5 of 9 to 9 of 9.",
+      "verdict": "supported",
+      "words": "2248/3024 (74%, 72%–77%)"
+     },
+     {
+      "detail": "Agreement with human consensus on retained ratings rose from 75% to 88%.",
+      "verdict": "supported",
+      "words": "75% to 88% for PRISMA (while deferring 4%-74% of ratings)"
+     },
+     {
+      "detail": "Kappa rose from 0.59 to 0.77.",
+      "verdict": "supported",
+      "words": "Table 3: 0.59 at 5/9; 0.77 at 9/9."
+     },
+     {
+      "detail": "Deferral rose from 4% to 74%.",
+      "verdict": "supported",
+      "words": "while deferring 4%-74% of ratings"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass (reworked by claude-opus-5-5)"
+  },
+  "E-F3": {
+   "node": {
+    "id": "E-F3",
+    "type": "EVD",
+    "source_id": "F3",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "supports_EVD": [],
+    "statement": "On AMSTAR (112 pediatric surgery reviews), agreement with consensus (Cohen's kappa): human rater 1, 89% (0.80); Claude-3-Opus, 74% (0.56); GPT-4, 70% (0.45); Claude-2, 63% (0.39); Mixtral-8x22B, 59% (0.34); GPT-3.5, 53% (0.27).",
+    "quote": "(2) Claude-3-Opus 0.56 (0.52–0.60)b 888/1199 (74%, 72%–76%)b",
+    "page": "5"
+   },
+   "author": "sol",
+   "how": "Sol and Sonnet agree",
+   "writing_rules": {
+    "chars": 227,
+    "fk_grade": 6.6,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.853,
+     "numbers_in_source": 0.917
+    },
+    "score": 0.853,
+    "spread": 0.123
+   },
+   "detail_check": {
+    "checker": "sonnet",
+    "node": "E-F3",
+    "details": [
+     {
+      "detail": "AMSTAR, 112 pediatric surgery reviews",
+      "verdict": "supported",
+      "words": "112 systematic reviews and meta-analyses in pediatric surgery (11 AMSTAR items)"
+     },
+     {
+      "detail": "Human rater 1: 89% (0.80)",
+      "verdict": "supported",
+      "words": "1096/1232 (89%, 87%–91%) ... 0.80"
+     },
+     {
+      "detail": "Claude-3-Opus: 74% (0.56)",
+      "verdict": "supported",
+      "words": "0.56 (0.52–0.60)b 888/1199 (74%, 72%–76%)b"
+     },
+     {
+      "detail": "GPT-4: 70% (0.45)",
+      "verdict": "supported",
+      "words": "0.45 (0.40–0.51)b 836/1199 (70%, 67%–73%)b"
+     },
+     {
+      "detail": "Claude-2: 63% (0.39)",
+      "verdict": "supported",
+      "words": "0.39 (0.34–0.43) 777/1232 (63%, 60%–66%)"
+     },
+     {
+      "detail": "Mixtral-8x22B: 59% (0.34)",
+      "verdict": "supported",
+      "words": "0.34 (0.29-0.39)b 726/1221 (59%, 56%-63%)b"
+     },
+     {
+      "detail": "GPT-3.5: 53% (0.27)",
+      "verdict": "supported",
+      "words": "0.27 (0.22–0.32) 652/1232 (53%, 50%–56%)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F8": {
+   "node": {
+    "id": "E-F8",
+    "type": "EVD",
+    "source_id": "F8",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q3"
+    ],
+    "supports_EVD": [],
+    "statement": "For 504 PRECIS-2 ratings of PragMeta randomized trials, requiring 9 of 9 rather than 5 of 9 combined LLM ratings to agree raised agreement with human consensus from 64% to 79% (weighted Cohen's kappa 0.11 to 0.49) but deferral from 18% to 88%.",
+    "quote": "89/504 (18%, 14%–21%)",
+    "page": "7"
+   },
+   "author": "sol",
+   "how": "Sol and Sonnet agree",
+   "writing_rules": {
+    "chars": 243,
+    "fk_grade": 9.2,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.837,
+     "numbers_in_source": 0.911
+    },
+    "score": 0.837,
+    "spread": 0.088
+   },
+   "rework": {
+    "model": "claude-opus-5-5",
+    "original": "For 504 PRECIS-2 items, requiring 9 rather than 5 of 9 LLM ratings to agree raised agreement with human consensus on retained items from 64% to 79% (weighted Cohen's kappa 0.11 to 0.49). Table 3 shows deferral rose from 18% to 88%.",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.885,
+      "numbers_in_source": 0.937
+     },
+     "score": 0.885,
+     "spread": 0.078
+    },
+    "numbers": [
+     {
+      "number": "504",
+      "found_in": "span",
+      "where": "spans '89/504 (18%, 14%–21%)' and '442/504 (88%, 84%–91%)', page 7"
+     },
+     {
+      "number": "9 (of 9)",
+      "found_in": "numbers_list",
+      "where": "Table 3 row 'consistent in 9/9'"
+     },
+     {
+      "number": "5 (of 9)",
+      "found_in": "numbers_list",
+      "where": "Table 3 row 'consistent in 5/9'"
+     },
+     {
+      "number": "64%",
+      "found_in": "span",
+      "where": "span '266/415 (64%, 58%–69%)', also Table 3 5/9 agreement"
+     },
+     {
+      "number": "79%",
+      "found_in": "numbers_list",
+      "where": "Table 3 9/9 agreement"
+     },
+     {
+      "number": "0.11",
+      "found_in": "numbers_list",
+      "where": "Table 3 5/9 Cohen's kappa"
+     },
+     {
+      "number": "0.49",
+      "found_in": "numbers_list",
+      "where": "Table 3 9/9 Cohen's kappa"
+     },
+     {
+      "number": "18%",
+      "found_in": "span",
+      "where": "span '89/504 (18%...)', also Table 3 5/9 deferring fraction"
+     },
+     {
+      "number": "88%",
+      "found_in": "span",
+      "where": "span '442/504 (88%...)', also Table 3 9/9 deferring fraction"
+     }
+    ],
+    "fidelity_problems": [
+     "data source (PragMeta randomized trials) omitted",
+     "meta-reference 'Table 3 shows' instead of a plain finding",
+     "individual LLMs are not named in the material, so the only possible label is 'combined LLM'"
+    ],
+    "verdict": "rewrite",
+    "proposal": "For 504 PRECIS-2 ratings of PragMeta randomized trials, requiring 9 of 9 rather than 5 of 9 combined LLM ratings to agree raised agreement with human consensus from 64% to 79% (weighted Cohen's kappa 0.11 to 0.49) but deferral from 18% to 88%.",
+    "note": "All numbers check out; the rewrite adds the PragMeta data source and removes the table reference. The models stay 'combined LLM' because the material does not name them, so check the paper if the models should be named.",
+    "accepted": true,
+    "writing_rules_after": {
+     "chars": 243,
+     "fk_grade": 9.2,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "dm_after": {
+     "means": {
+      "fidelity": 0.837,
+      "numbers_in_source": 0.911
+     },
+     "score": 0.837,
+     "spread": 0.088
+    }
+   },
+   "detail_check": {
+    "checker": "sonnet",
+    "node": "E-F8",
+    "details": [
+     {
+      "detail": "504 PRECIS-2 items (ratings)",
+      "verdict": "supported",
+      "words": "89/504 ... 442/504; PRECIS-2 max ratings 504"
+     },
+     {
+      "detail": "Threshold 9 of 9 versus 5 of 9 LLM ratings agreeing",
+      "verdict": "supported",
+      "words": "Combined LLMs (consistent in 9/9) ... (consistent in 5/9)"
+     },
+     {
+      "detail": "Agreement on retained items 64% to 79%",
+      "verdict": "supported",
+      "words": "266/415 (64%, 58%–69%) ... Agreement 79 (9/9 row)"
+     },
+     {
+      "detail": "Weighted kappa 0.11 to 0.49",
+      "verdict": "supported",
+      "words": "Weighted Cohen's kappa 0.11 (5/9), 0.49 (9/9)"
+     },
+     {
+      "detail": "Deferral rose from 18% to 88%, as shown in Table 3",
+      "verdict": "supported",
+      "words": "89/504 (18%, 14%–21%) ... 442/504 (88%, 84%–91%)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass (reworked by claude-opus-5-5)"
+  },
+  "E-F10": {
+   "node": {
+    "id": "E-F10",
+    "type": "EVD",
+    "source_id": "F10",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q4"
+    ],
+    "supports_EVD": [],
+    "statement": "GPT-4 and GPT-3.5, each paired with human rater 1, rated AMSTAR in 112 pediatric surgery systematic reviews, agreeing with human consensus on kept ratings (GPT-4: Cohen's kappa = 0.83, 27% deferred; GPT-3.5: Cohen's kappa = 0.93, 52% deferred).",
+    "quote": "(4) Human Rater 1 & GPT-3.5 0.93 (0.90–0.96) 563/587 (96%, 94%–97%) 645/1232 (52%, 49%–56%)",
+    "page": "7"
+   },
+   "author": "sonnet",
+   "how": "Sol and Sonnet agree",
+   "writing_rules": {
+    "chars": 244,
+    "fk_grade": 8.8,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.824,
+     "numbers_in_source": 0.896
+    },
+    "score": 0.824,
+    "spread": 0.065
+   },
+   "rework": {
+    "model": "claude-opus-5-5",
+    "original": "On AMSTAR, human rater 1 paired with an LLM reached 91% (GPT-4, 27% deferred) to 96% (GPT-3.5, 52% deferred) agreement with consensus on kept ratings; 8 of 10 human-AI pairs were significantly more accurate than either human rater alone.",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.864,
+      "numbers_in_source": 0.951
+     },
+     "score": 0.864,
+     "spread": 0.101
+    },
+    "numbers": [
+     {
+      "number": "91%",
+      "found_in": "span",
+      "where": "Table 3 row Human Rater 1 & GPT-4: 793/872 (91%); also in the Numbers list"
+     },
+     {
+      "number": "27%",
+      "found_in": "span",
+      "where": "Table 3 row Human Rater 1 & GPT-4: deferring fraction 327/1199 (27%); also in the Numbers list"
+     },
+     {
+      "number": "96%",
+      "found_in": "span",
+      "where": "Table 3 row Human Rater 1 & GPT-3.5: 563/587 (96%); also in the Numbers list"
+     },
+     {
+      "number": "52%",
+      "found_in": "span",
+      "where": "Table 3 row Human Rater 1 & GPT-3.5: deferring fraction 645/1232 (52%); also in the Numbers list"
+     },
+     {
+      "number": "8 of 10",
+      "found_in": "numbers_list",
+      "where": "Section 3.1.4 text on page 8; its source span is marked not_found in the PDF"
+     }
+    ],
+    "fidelity_problems": [
+     "omits N and field (112 pediatric surgery systematic reviews)",
+     "reports accuracy where Cohen's kappa is available",
+     "8 of 10 counts pairs for both human raters but sits in a sentence about human rater 1 pairs",
+     "LLM partner not fully named outside the range endpoints"
+    ],
+    "verdict": "rewrite",
+    "proposal": "GPT-4 and GPT-3.5, each paired with human rater 1, rated AMSTAR in 112 pediatric surgery systematic reviews, agreeing with human consensus on kept ratings (GPT-4: Cohen's kappa = 0.83, 27% deferred; GPT-3.5: Cohen's kappa = 0.93, 52% deferred).",
+    "note": "All numbers in the original trace to Table 3. The rewrite adds N and field, uses kappa, and drops the 8-of-10 claim because its source span was not found in the PDF; confirm that sentence on page 8 before reusing it.",
+    "accepted": true,
+    "writing_rules_after": {
+     "chars": 244,
+     "fk_grade": 8.8,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "dm_after": {
+     "means": {
+      "fidelity": 0.824,
+      "numbers_in_source": 0.896
+     },
+     "score": 0.824,
+     "spread": 0.065
+    }
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F10",
+    "details": [
+     {
+      "detail": "For AMSTAR, human rater 1 plus GPT-4 reached 91% agreement with consensus on retained ratings and deferred 27%.",
+      "verdict": "supported",
+      "words": "(4) Human Rater 1 & GPT-4 0.83 (0.80–0.87)a 793/872 (91%, 89%–93%)a 327/1199 (27%, 25%–30%)a"
+     },
+     {
+      "detail": "Human rater 1 plus GPT-3.5 reached 96% agreement on retained ratings and deferred 52%, as reported in Table 3.",
+      "verdict": "supported",
+      "words": "(4) Human Rater 1 & GPT-3.5 0.93 (0.90–0.96) 563/587 (96%, 94%–97%) 645/1232 (52%, 49%–56%)"
+     },
+     {
+      "detail": "Eight of 10 pairs significantly outperformed either human rater alone.",
+      "verdict": "partly",
+      "words": "led to significantly more accurate responses than either human rater 1 or 2 alone (8 of 10 possible human–AI pairs, Table 3, Figure 2, Supplementary Table 2, Supplementary Figures 42-46)."
+     }
+    ],
+    "overall": "minor",
+    "fix": "The significance count is in the extraction’s numeric entries, but the corresponding AMSTAR text span is marked not found. Verify that comparison against Section 3.1.4 or Supplementary Table 2. The 96% endpoint is verified in Table 3."
+   },
+   "status": "pass (reworked by claude-opus-5-5)"
+  },
+  "E-F9": {
+   "node": {
+    "id": "E-F9",
+    "type": "EVD",
+    "source_id": "F9",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q4"
+    ],
+    "supports_EVD": [],
+    "statement": "Human rater 1 with Claude-2 or GPT-4 rated PRISMA in 112 pediatric surgery systematic reviews versus human consensus (Cohen's kappa = 0.92 and 0.81, deferred = 35% and 25%); 8 of 10 human-AI pairs significantly outperformed either human alone.",
+    "quote": "(4) Human Rater 1 & Claude-2 0.92 (0.90–0.94) 1883/1970 (96%, 94%–97%) 1054/3024 (35%, 33%–37%)",
+    "page": "7"
+   },
+   "author": "sonnet",
+   "how": "Sol and Sonnet agree",
+   "writing_rules": {
+    "chars": 243,
+    "fk_grade": 13.0,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.717,
+     "numbers_in_source": 0.818
+    },
+    "score": 0.717,
+    "spread": 0.062
+   },
+   "rework": {
+    "model": "claude-opus-5-5",
+    "original": "On PRISMA, human rater 1 paired with an LLM reached 89% (GPT-4, 25% deferred) to 96% (Claude-2, 35% deferred) agreement with consensus on kept ratings; 8 of 10 human-AI pairs were significantly more accurate than either human rater alone.",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.836,
+      "numbers_in_source": 0.956
+     },
+     "score": 0.836,
+     "spread": 0.095
+    },
+    "numbers": [
+     {
+      "number": "89",
+      "found_in": "span",
+      "where": "Table 3, Human Rater 1 & GPT-4 row, agreement 89%"
+     },
+     {
+      "number": "25",
+      "found_in": "span",
+      "where": "Table 3, Human Rater 1 & GPT-4 row, deferring fraction 25%"
+     },
+     {
+      "number": "96",
+      "found_in": "span",
+      "where": "Table 3, Human Rater 1 & Claude-2 row, agreement 96%"
+     },
+     {
+      "number": "35",
+      "found_in": "span",
+      "where": "Table 3, Human Rater 1 & Claude-2 row, deferring fraction 35%"
+     },
+     {
+      "number": "8",
+      "found_in": "span",
+      "where": "Page 8 text: 8 of 10 possible human-AI pairs"
+     },
+     {
+      "number": "10",
+      "found_in": "span",
+      "where": "Page 8 text: 8 of 10 possible human-AI pairs"
+     }
+    ],
+    "fidelity_problems": [
+     "the 89% to 96% range is presented as covering all LLM pairings, but the GPT-3.5 and Mixtral-8x22B rows for human rater 1 are not in the material, so GPT-4 may not be the lowest",
+     "8 of 10 pairs counts pairs with both human raters (1 and 2), while the sentence frames everything around human rater 1",
+     "no sample size or field (112 pediatric surgery systematic reviews)",
+     "LLMs referred to generically, and the paired models are not all named",
+     "uses accuracy instead of the available Cohen's kappa"
+    ],
+    "verdict": "rewrite",
+    "proposal": "Human rater 1 with Claude-2 or GPT-4 rated PRISMA in 112 pediatric surgery systematic reviews versus human consensus (Cohen's kappa = 0.92 and 0.81, deferred = 35% and 25%); 8 of 10 human-AI pairs significantly outperformed either human alone.",
+    "note": "Rewritten to report only the two visible human rater 1 pairings, without implying they bound the range, and to add N, field and kappa. Confirm from full Table 3 whether the GPT-3.5 and Mixtral-8x22B pairings fall below 89% if a range is wanted.",
+    "accepted": true,
+    "writing_rules_after": {
+     "chars": 243,
+     "fk_grade": 13.0,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "dm_after": {
+     "means": {
+      "fidelity": 0.717,
+      "numbers_in_source": 0.818
+     },
+     "score": 0.717,
+     "spread": 0.062
+    }
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F9",
+    "details": [
+     {
+      "detail": "For PRISMA, human rater 1 plus GPT-4 reached 89% agreement with consensus on retained ratings and deferred 25%.",
+      "verdict": "supported",
+      "words": "(4) Human Rater 1 & GPT-4 0.81 (0.78-0.83)a 1955/2194 (89%, 87%-91%)a 749/2943 (25%, 23%-28%)a"
+     },
+     {
+      "detail": "Human rater 1 plus Claude-2 reached 96% agreement on retained ratings and deferred 35%.",
+      "verdict": "supported",
+      "words": "(4) Human Rater 1 & Claude-2 0.92 (0.90–0.94) 1883/1970 (96%, 94%–97%) 1054/3024 (35%, 33%–37%)"
+     },
+     {
+      "detail": "Eight of 10 human–AI pairs were significantly more accurate than either human rater alone.",
+      "verdict": "supported",
+      "words": "led to significantly more accurate responses than either human rater 1 or 2 alone (8 of 10 possible human–AI pairs"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass (reworked by claude-opus-5-5)"
+  },
+  "E-F5": {
+   "node": {
+    "id": "E-F5",
+    "type": "EVD",
+    "source_id": "F5",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "supports_EVD": [],
+    "statement": "Across PRISMA, AMSTAR and PRECIS-2, mean agreement with human consensus (mean kappa): Claude-3-Opus, 63% (0.40); Claude-2, 59% (0.30); GPT-4, 59% (0.31); Mixtral-8x22B, 57% (0.27); GPT-3.5, 57% (0.24).",
+    "quote": "The best average accuracy was achieved by Claude-3-Opus (63%), followed by Claude-2 (59%), GPT-4 (59%), Mixtral-8x22B (57%), and GPT-3.5 (57%).",
+    "page": "6"
+   },
+   "author": "sol",
+   "how": "Sol and Sonnet agree",
+   "writing_rules": {
+    "chars": 201,
+    "fk_grade": 4.4,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.833,
+     "numbers_in_source": 0.91
+    },
+    "score": 0.833,
+    "spread": 0.17
+   },
+   "detail_check": {
+    "checker": "sonnet",
+    "node": "E-F5",
+    "details": [
+     {
+      "detail": "Averaged across PRISMA, AMSTAR and PRECIS-2",
+      "verdict": "supported",
+      "words": "Averaged across PRISMA, AMSTAR, and PRECIS-2"
+     },
+     {
+      "detail": "Mean accuracy: Claude-3-Opus 63%, Claude-2 59%, GPT-4 59%, Mixtral-8x22B 57%, GPT-3.5 57%",
+      "verdict": "supported",
+      "words": "The best average accuracy was achieved by Claude-3-Opus (63%), followed by Claude-2 (59%), GPT-4 (59%), Mixtral-8x22B (57%), and GPT-3.5 (57%)."
+     },
+     {
+      "detail": "Mean kappas: 0.40, 0.30, 0.31, 0.27, 0.24 in the same model order",
+      "verdict": "supported",
+      "words": "average kappas: 0.40, 0.30, 0.31, 0.27, and 0.24, respectively"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F7": {
+   "node": {
+    "id": "E-F7",
+    "type": "EVD",
+    "source_id": "F7",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q3"
+    ],
+    "supports_EVD": [],
+    "statement": "On AMSTAR (1232 ratings), requiring 9 of 9 LLM assessments to agree, instead of 5 of 9, raised agreement with human consensus on kept ratings from 74% to 89% (kappa 0.56 to 0.82), matching human rater 1, but 84% were deferred instead of 6%.",
+    "quote": "(3) Combined LLMs (consistent in 9/9) 0.82 (0.75–0.89) 173/194 (89%, 85%–94%) 1038/1232 (84%, 82%–87%)",
+    "page": "7"
+   },
+   "author": "sonnet",
+   "how": "Neon tie-break",
+   "writing_rules": {
+    "chars": 240,
+    "fk_grade": 8.1,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.604,
+     "numbers_in_source": 0.912
+    },
+    "score": 0.604,
+    "spread": 0.422
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F7",
+    "details": [
+     {
+      "detail": "AMSTAR benchmark of 1,232 ratings",
+      "verdict": "supported",
+      "words": "1038/1232 (84%, 82%–87%)"
+     },
+     {
+      "detail": "The consistency threshold rose from 5 of 9 to 9 of 9 LLM assessments.",
+      "verdict": "supported",
+      "words": "Combined LLMs (consistent in 5/9); Combined LLMs (consistent in 9/9)"
+     },
+     {
+      "detail": "Agreement with human consensus on retained ratings rose from 74% to 89%, and kappa from 0.56 to 0.82.",
+      "verdict": "supported",
+      "words": "0.56 (0.52–0.60) 863/1164 (74%, 72%–76%); 0.82 (0.75–0.89) 173/194 (89%, 85%–94%)"
+     },
+     {
+      "detail": "Deferral rose from 6% to 84%.",
+      "verdict": "supported",
+      "words": "68/1232 (6%, 4%–7%); 1038/1232 (84%, 82%–87%)"
+     },
+     {
+      "detail": "The strictest threshold matched human rater 1.",
+      "verdict": "partly",
+      "words": "173/194 (89%, 85%–94%); 1096/1232 (89%, 87%–91%)"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Say that the retained subset had the same 89% point estimate as human rater 1 on the full set, with overlapping confidence intervals. This is not an equivalence test."
+   },
+   "status": "pass with notes"
+  },
+  "E-F2": {
+   "node": {
+    "id": "E-F2",
+    "type": "EVD",
+    "source_id": "F2",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "supports_EVD": [],
+    "statement": "On PRISMA (112 pediatric surgery reviews), agreement with consensus (Cohen's kappa): human rater 1, 89% (0.81); Claude-3-Opus and Claude-2, 70% (0.51) each; GPT-4, 69% (0.45); Mixtral-8x22B, 64% (0.42); GPT-3.5, 63% (0.40).",
+    "quote": "(2) Claude-3-Opus 0.51 (0.47–0.55)b 2073/2943 (70%, 68%–72%)b",
+    "page": "5"
+   },
+   "author": "sol",
+   "how": "Sol and Sonnet agree",
+   "writing_rules": {
+    "chars": 223,
+    "fk_grade": 6.0,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.811,
+     "numbers_in_source": 0.873
+    },
+    "score": 0.811,
+    "spread": 0.242
+   },
+   "detail_check": {
+    "checker": "sonnet",
+    "node": "E-F2",
+    "details": [
+     {
+      "detail": "PRISMA, 112 pediatric surgery reviews",
+      "verdict": "supported",
+      "words": "112 systematic reviews and meta-analyses in pediatric surgery"
+     },
+     {
+      "detail": "Human rater 1: 89% (0.81)",
+      "verdict": "supported",
+      "words": "2686/3024 (89%, 87%–90%) ... 0.81"
+     },
+     {
+      "detail": "Claude-3-Opus 70% (0.51) and Claude-2 70% (0.51)",
+      "verdict": "supported",
+      "words": "0.51 ... 2073/2943 (70%); 0.51 ... 2116/3024 (70%)"
+     },
+     {
+      "detail": "GPT-4: 69% (0.45)",
+      "verdict": "supported",
+      "words": "0.45 (0.42–0.48)b 2018/2943 (69%, 66%–71%)b"
+     },
+     {
+      "detail": "Mixtral-8x22B: 64% (0.42)",
+      "verdict": "supported",
+      "words": "0.42 (0.37–0.47)b 1922/2997 (64%, 61%–67%)b"
+     },
+     {
+      "detail": "GPT-3.5: 63% (0.40)",
+      "verdict": "supported",
+      "words": "0.40 (0.37–0.44)b 1868/2943 (63%, 62%–66%)b"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F1": {
+   "node": {
+    "id": "E-F1",
+    "type": "EVD",
+    "source_id": "F1",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11"
+    ],
+    "statement": "Each of two human raters agreed with the human consensus on 112 pediatric surgery systematic reviews and 56 trials: rater 1 agreed 89%, 89%, 75% (Cohen's kappa 0.81, 0.80, 0.57) on PRISMA, AMSTAR, PRECIS-2; rater 2 agreed 90%, 89%, 73%.",
+    "quote": "Accuracies of human raters 1 and 2 were 89% and 90% for PRISMA, 89% and 89% for AMSTAR, and 75% and",
+    "page": "5"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 236,
+    "fk_grade": 8.9,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.807,
+     "numbers_in_source": 0.857
+    },
+    "score": 0.807,
+    "spread": 0.123
+   },
+   "rework": {
+    "model": "claude-opus-5-5",
+    "original": "Each of two human raters agreed with the human consensus on 112 pediatric surgery systematic reviews and 56 trials: rater 1 agreed 89%, 89%, 75% (Cohen's kappa 0.81, 0.80, 0.57) on PRISMA, AMSTAR, PRECIS-2; rater 2 agreed 90%, 89%, 73%.",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.807,
+      "numbers_in_source": 0.857
+     },
+     "score": 0.807,
+     "spread": 0.123
+    },
+    "numbers": [
+     {
+      "number": "two (human raters)",
+      "found_in": "span",
+      "where": "quote: 'human raters 1 and 2'"
+     },
+     {
+      "number": "112",
+      "found_in": "screenshot",
+      "where": "Table 2 PRISMA and AMSTAR headers: '112 publications'; also in the finding's P field"
+     },
+     {
+      "number": "56",
+      "found_in": "screenshot",
+      "where": "Table 2 PRECIS-2 header: '56 publications'; also in the finding's P field"
+     },
+     {
+      "number": "89% (rater 1, PRISMA)",
+      "found_in": "span",
+      "where": "Table 2 PRISMA Human Rater 1 row, 2686/3024 (89%); also in the text quote"
+     },
+     {
+      "number": "89% (rater 1, AMSTAR)",
+      "found_in": "span",
+      "where": "Table 2 AMSTAR Human Rater 1 row, 1096/1232 (89%)"
+     },
+     {
+      "number": "75%",
+      "found_in": "span",
+      "where": "Table 2 PRECIS-2 Human Rater 1 row, 379/504 (75%)"
+     },
+     {
+      "number": "0.81",
+      "found_in": "span",
+      "where": "Table 2 PRISMA Human Rater 1 row, Cohen's kappa"
+     },
+     {
+      "number": "0.80",
+      "found_in": "span",
+      "where": "Table 2 AMSTAR Human Rater 1 row, Cohen's kappa"
+     },
+     {
+      "number": "0.57",
+      "found_in": "span",
+      "where": "Table 2 PRECIS-2 Human Rater 1 row, Cohen's kappa"
+     },
+     {
+      "number": "90%",
+      "found_in": "span",
+      "where": "text quote for rater 2 PRISMA; also mmc5 Supplementary Table 2"
+     },
+     {
+      "number": "89% (rater 2, AMSTAR)",
+      "found_in": "span",
+      "where": "text quote for rater 2 AMSTAR; also mmc5 Supplementary Table 2"
+     },
+     {
+      "number": "73%",
+      "found_in": "span",
+      "where": "text continuation on page 6: '73% for PRECIS-2'; also mmc5 Supplementary Table 2"
+     }
+    ],
+    "fidelity_problems": [],
+    "verdict": "ok",
+    "proposal": "",
+    "note": "Every number is in the spans or the screenshot, and the statement matches the material: raters, consensus comparator, PRISMA, AMSTAR and PRECIS-2 values, and both populations (112 pediatric surgery reviews, 56 trials). The decision models' fidelity concern does not hold up; optionally check whether rater 2's supplement kappas (0.83, 0.80, 0.55) should be added.",
+    "accepted": false
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F1",
+    "details": [
+     {
+      "detail": "The benchmark included 112 pediatric surgery systematic reviews and 56 trials.",
+      "verdict": "supported",
+      "words": ""
+     },
+     {
+      "detail": "Both human raters were evaluated on all 112 reviews.",
+      "verdict": "unsupported",
+      "words": "Human rater 2 ratings were missing for 15 publications for PRISMA and AMSTAR."
+     },
+     {
+      "detail": "Rater 1 agreement with consensus was 89%, 89%, and 75% for PRISMA, AMSTAR, and PRECIS-2, with kappas of 0.81, 0.80, and 0.57.",
+      "verdict": "supported",
+      "words": "0.81 (0.78–0.83) 2686/3024 (89%, 87%–90%); 0.80 (0.76–0.83) 1096/1232 (89%, 87%–91%); 0.57 (0.48–0.65) 379/504 (75%, 70%–80%)"
+     },
+     {
+      "detail": "Rater 2 agreement with consensus was 90%, 89%, and 73%, respectively.",
+      "verdict": "supported",
+      "words": "Accuracies of human raters 1 and 2 were 89% and 90% for PRISMA, 89% and 89% for AMSTAR, and 75% and; 73% for PRECIS-2, respectively"
+     }
+    ],
+    "overall": "fail",
+    "fix": "Separate benchmark size from rater coverage: the benchmark included 112 reviews and 56 trials, but rater 2 had PRISMA and AMSTAR ratings for only 97 reviews. Label the PRECIS-2 kappa as weighted."
+   },
+   "status": "needs JP review"
+  },
+  "E-F12": {
+   "node": {
+    "id": "E-F12",
+    "type": "EVD",
+    "source_id": "F12",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F13"
+    ],
+    "statement": "Two human raters agreed with each other on systematic reviews and trials 91% of the time on PRISMA (Cohen's kappa 0.84), 88% on AMSTAR (kappa 0.77) and only 57% on PRECIS-2 (kappa 0.29).",
+    "quote": "Human inter-rater reliability measured by agreement was 91%, 88%, and 57% and by kappa 0.84, 0.77, nd 0.29 for PRISMA, AMSTAR, and PRECIS-2, respectively.",
+    "page": "8"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 186,
+    "fk_grade": 5.8,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.813,
+     "numbers_in_source": 0.787
+    },
+    "score": 0.787,
+    "spread": 0.312
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F12",
+    "details": [
+     {
+      "detail": "The comparison is agreement between the two human raters, not agreement with consensus.",
+      "verdict": "supported",
+      "words": "Human inter-rater reliability measured by agreement"
+     },
+     {
+      "detail": "PRISMA agreement was 91% with kappa 0.84; AMSTAR agreement was 88% with kappa 0.77; PRECIS-2 agreement was 57% with kappa 0.29.",
+      "verdict": "supported",
+      "words": "was 91%, 88%, and 57% and by kappa 0.84, 0.77, nd 0.29 for PRISMA, AMSTAR, and PRECIS-2, respectively."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F13": {
+   "node": {
+    "id": "E-F13",
+    "type": "EVD",
+    "source_id": "F13",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F2",
+     "E-F3",
+     "E-F4"
+    ],
+    "statement": "Five LLMs (Claude-3-Opus, Claude-2, GPT-4, GPT-3.5, Mixtral-8x22B) repeated their own answers at temperature 0 on 112 systematic reviews and 56 trials 67–94% (PRISMA), 64–94% (AMSTAR), 61–78% (PRECIS-2) (Cohen's kappa 0.40–0.91).",
+    "quote": "(2) GPT-3.5 0.40 (0.37–0.44)b 1868/2943 (63%, 62%–66%)b 0.90 (0.87–0.93)b 2762/2943 (94%, 92%–96%)b",
+    "page": "5"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 229,
+    "fk_grade": 6.5,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.517,
+     "numbers_in_source": 0.742
+    },
+    "score": 0.517,
+    "spread": 0.479
+   },
+   "rework": {
+    "model": "claude-opus-5-5",
+    "original": "Five LLMs (Claude-3-Opus, Claude-2, GPT-4, GPT-3.5, Mixtral-8x22B) repeated their own answers at temperature 0 on 112 systematic reviews and 56 trials 67–94% (PRISMA), 64–94% (AMSTAR), 61–78% (PRECIS-2) (Cohen's kappa 0.40–0.91).",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.517,
+      "numbers_in_source": 0.742
+     },
+     "score": 0.517,
+     "spread": 0.479
+    },
+    "numbers": [
+     {
+      "number": "112",
+      "found_in": "screenshot",
+      "where": "AMSTAR header, '112 publications'; also in PICOST P"
+     },
+     {
+      "number": "56",
+      "found_in": "screenshot",
+      "where": "PRECIS-2 header, '56 publications'; also in PICOST P"
+     },
+     {
+      "number": "0",
+      "found_in": "numbers_list",
+      "where": "Temperature setting, Section 2.3.2"
+     },
+     {
+      "number": "67",
+      "found_in": "span",
+      "where": "PRISMA Mixtral-8x22B reliability agreement 67%"
+     },
+     {
+      "number": "94",
+      "found_in": "span",
+      "where": "PRISMA GPT-3.5 94% and AMSTAR Claude-2 94%"
+     },
+     {
+      "number": "64",
+      "found_in": "span",
+      "where": "AMSTAR Mixtral-8x22B reliability agreement 64%"
+     },
+     {
+      "number": "61",
+      "found_in": "span",
+      "where": "PRECIS-2 Mixtral-8x22B reliability agreement 61%"
+     },
+     {
+      "number": "78",
+      "found_in": "span",
+      "where": "PRECIS-2 GPT-3.5 reliability agreement 78%"
+     },
+     {
+      "number": "0.40",
+      "found_in": "span",
+      "where": "PRECIS-2 Mixtral-8x22B reliability kappa 0.40"
+     },
+     {
+      "number": "0.91",
+      "found_in": "span",
+      "where": "AMSTAR Claude-2 reliability kappa 0.91"
+     }
+    ],
+    "fidelity_problems": [
+     "no comparator given although the finding names human inter-rater reliability",
+     "'repeated their own answers' does not name the outcome (intrarater agreement)",
+     "per-instrument kappa ranges merged into one range without saying so"
+    ],
+    "verdict": "rewrite",
+    "proposal": "Five LLMs (Claude-3-Opus, Claude-2, GPT-4, GPT-3.5, Mixtral-8x22B) at temperature 0 rated 112 systematic reviews and 56 trials twice: self-agreement 61% to 94% (Cohen's kappa 0.40 to 0.91) versus human inter-rater 88% (AMSTAR) and 57% (PRECIS-2).",
+    "note": "All original numbers check out. The rewrite adds the human comparator from the Human Rater 1 row of the reliability columns in the screenshot (88% AMSTAR, 57% PRECIS-2). Please confirm that this column is human inter-rater agreement, because the column headers and the PRISMA human row are not visible.",
+    "accepted": false,
+    "writing_rules_after": {
+     "chars": 246,
+     "fk_grade": 8.0,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "dm_after": {
+     "means": {
+      "fidelity": 0.378,
+      "numbers_in_source": 0.495
+     },
+     "score": 0.378,
+     "spread": 0.575
+    }
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F13",
+    "details": [
+     {
+      "detail": "Claude-3-Opus, Claude-2, GPT-4, GPT-3.5, and Mixtral-8x22B were tested for within-model reliability using duplicate runs at temperature 0.",
+      "verdict": "supported",
+      "words": ""
+     },
+     {
+      "detail": "The wording implies all five models repeated their ratings on the full 112-review, 56-trial sample.",
+      "verdict": "unsupported",
+      "words": "GPT-4 intrarater reliability was evaluated on 25% of publications (28 for PRISMA/AMSTAR, 14 for PRECIS-2) due to high cost."
+     },
+     {
+      "detail": "Within-model agreement ranged from 67% to 94% on PRISMA, 64% to 94% on AMSTAR, and 61% to 78% on PRECIS-2.",
+      "verdict": "supported",
+      "words": "1997/2997 (67%, 63%–70%); 2762/2943 (94%, 92%–96%); 784/1221 (64%, 60%–68%); 1163/1232 (94%, 92%–96%); 305/504 (61%, 54%–67%); 370/477 (78%, 71%–84%)"
+     },
+     {
+      "detail": "Kappa ranged from 0.40 to 0.91 across tools and models.",
+      "verdict": "supported",
+      "words": "0.40 (0.29–0.50) 305/504 (61%, 54%–67%); 0.91 (0.87–0.94) 1163/1232 (94%, 92%–96%)"
+     }
+    ],
+    "overall": "fail",
+    "fix": "Give 112 reviews and 56 trials as the benchmark size, not the number of duplicate assessments for each model. Specify that GPT-4 repeatability was evaluated on 28 reviews and 14 trials, and that some other model outputs were missing."
+   },
+   "status": "needs JP review"
+  },
+  "E-F14": {
+   "node": {
+    "id": "E-F14",
+    "type": "EVD",
+    "source_id": "F14",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11"
+    ],
+    "statement": "Mixtral-8x22B, GPT-3.5, Claude-2, Claude-3-Opus and GPT-4 rated 112 systematic review and 56 randomized trial research reports at a median cost per paper of $0.012, $0.06, $0.19, $0.40 and $1.15, taking ~10 seconds (GPT-3.5) to 2 minutes (GPT-4).",
+    "quote": "Mixtral-8x22B was the most affordable model with a median of $1.20 per 100 papers and GPT-4 the most expensive one with a median of $115.00.",
+    "page": "8"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 246,
+    "fk_grade": 4.6,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.657,
+     "numbers_in_source": 0.825
+    },
+    "score": 0.657,
+    "spread": 0.085
+   },
+   "rework": {
+    "model": "claude-opus-5-5",
+    "original": "Median API cost per paper (112 systematic reviews, 56 trials) ran from $0.012 for Mixtral-8x22B to $1.15 for GPT-4, with GPT-3.5 $0.06, Claude-2 $0.19, Claude-3-Opus $0.40; GPT-3.5 took ~10 seconds, GPT-4 ~2 minutes.",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.734,
+      "numbers_in_source": 0.871
+     },
+     "score": 0.734,
+     "spread": 0.019
+    },
+    "numbers": [
+     {
+      "number": "112",
+      "found_in": "nowhere",
+      "where": "Not in the spans, Numbers list or screenshot; appears only in the finding's PICOST population (112 systematic reviews)"
+     },
+     {
+      "number": "56",
+      "found_in": "nowhere",
+      "where": "Not in the spans, Numbers list or screenshot; appears only in the finding's PICOST population (56 randomized controlled trials)"
+     },
+     {
+      "number": "0.012",
+      "found_in": "numbers_list",
+      "where": "Table 1, Mixtral-8x22B row, page 3; also equals the span's $1.20 per 100 papers"
+     },
+     {
+      "number": "1.15",
+      "found_in": "numbers_list",
+      "where": "Table 1, GPT-4 row; also visible in the screenshot as $ 1.15 (0.65-1.98)"
+     },
+     {
+      "number": "0.06",
+      "found_in": "span",
+      "where": "Table 1 span for the GPT-3.5 row, page 3"
+     },
+     {
+      "number": "0.19",
+      "found_in": "span",
+      "where": "Table 1 span for the Claude-2 row, page 3"
+     },
+     {
+      "number": "0.40",
+      "found_in": "span",
+      "where": "Table 1 span for the Claude-3-Opus row, page 3"
+     },
+     {
+      "number": "10",
+      "found_in": "span",
+      "where": "Section 3.3 text, ~10 seconds (GPT-3.5), page 8"
+     },
+     {
+      "number": "2",
+      "found_in": "span",
+      "where": "Section 3.3 text, 2 minutes (GPT-4), page 8"
+     }
+    ],
+    "fidelity_problems": [
+     "sample sizes 112 and 56 come only from PICOST, not from the spans or the Numbers list",
+     "'56 trials' drops 'randomized' from the PICOST population",
+     "the sentence does not follow the required pattern (models, verb, N research reports)",
+     "'~2 minutes' adds an approximation the span does not use for GPT-4"
+    ],
+    "verdict": "rewrite",
+    "proposal": "Mixtral-8x22B, GPT-3.5, Claude-2, Claude-3-Opus and GPT-4 rated 112 systematic review and 56 randomized trial research reports at a median cost per paper of $0.012, $0.06, $0.19, $0.40 and $1.15, taking ~10 seconds (GPT-3.5) to 2 minutes (GPT-4).",
+    "note": "All cost and speed values match Table 1 and the Section 3.3 text, and the rewrite only fixes structure and wording. A reviewer should confirm that the 112 and 56 sample sizes, which appear only in PICOST, are correct in the paper.",
+    "accepted": true,
+    "writing_rules_after": {
+     "chars": 246,
+     "fk_grade": 4.6,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "dm_after": {
+     "means": {
+      "fidelity": 0.657,
+      "numbers_in_source": 0.825
+     },
+     "score": 0.657,
+     "spread": 0.085
+    }
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F14",
+    "details": [
+     {
+      "detail": "The API cost and latency figures came from a benchmark of 112 systematic reviews and 56 trials.",
+      "verdict": "supported",
+      "words": ""
+     },
+     {
+      "detail": "Median API cost per paper was lowest for Mixtral-8x22B ($0.012) and highest for GPT-4 ($1.15).",
+      "verdict": "supported",
+      "words": "Mixtral-8x22B was the most affordable model with a median of $1.20 per 100 papers and GPT-4 the most expensive one with a median of $115.00."
+     },
+     {
+      "detail": "Median API costs per paper were $0.06 for GPT-3.5, $0.19 for Claude-2, and $0.40 for Claude-3-Opus.",
+      "verdict": "supported",
+      "words": "$ 0.06 (0.03-0.10); $ 0.19 (0.09-0.81); $ 0.40 (0.14-0.78)"
+     },
+     {
+      "detail": "Model response time was approximately 10 seconds for GPT-3.5 and 2 minutes for GPT-4 per paper.",
+      "verdict": "supported",
+      "words": "Model response speeds were ranging from ~10 seconds (GPT-3.5) to 2 minutes (GPT-4) per paper (Table 1)."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass (reworked by claude-opus-5-5)"
+  },
+  "E-F15": {
+   "node": {
+    "id": "E-F15",
+    "type": "EVD",
+    "source_id": "F15",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F2",
+     "E-F3",
+     "E-F4"
+    ],
+    "statement": "Claude-3-Opus and GPT-4 failed on 3 of 112 systematic reviews (2.7%) for PRISMA and AMSTAR, Mixtral-8x22B 1 (1%) and Claude-2 none. GPT-3.5 failed on 3 (2.7%) for PRISMA and 2 of 56 trials (3.6%) for PRECIS-2. Up to 13% needed reprompting.",
+    "quote": "GPT-3.5 could persistently not process 3 of 112 publications (2.7%) for PRISMA and 2 of 56 publications (3.6%) for PRECIS-2.",
+    "page": "8"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 239,
+    "fk_grade": 3.4,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.811,
+     "numbers_in_source": 0.934
+    },
+    "score": 0.811,
+    "spread": 0.024
+   },
+   "rework": {
+    "model": "claude-opus-5-5",
+    "original": "Persistent failures on PRISMA and AMSTAR: Claude-3-Opus 3 of 112 papers (2.7%), GPT-4 3 of 112 (2.7%), GPT-3.5 3 of 112, Mixtral-8x22B 1 of 112 (1%); GPT-3.5 2 of 56 (3.6%) on PRECIS-2; Claude-2 none; up to 13% needed reprompting.",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.757,
+      "numbers_in_source": 0.869
+     },
+     "score": 0.757,
+     "spread": 0.066
+    },
+    "numbers": [
+     {
+      "number": "3 of 112 (Claude-3-Opus)",
+      "found_in": "span",
+      "where": "Claude-3-Opus span: 3 of 112 (2.7%) publications for PRISMA and AMSTAR"
+     },
+     {
+      "number": "2.7% (Claude-3-Opus)",
+      "found_in": "span",
+      "where": "Claude-3-Opus span"
+     },
+     {
+      "number": "3 of 112 (GPT-4)",
+      "found_in": "span",
+      "where": "GPT-4 span gives 3 lengthy publications (2.7%); the denominator 112 is in the Numbers list and the supplementary table row 3 / 112"
+     },
+     {
+      "number": "2.7% (GPT-4)",
+      "found_in": "span",
+      "where": "GPT-4 span"
+     },
+     {
+      "number": "3 of 112 (GPT-3.5)",
+      "found_in": "span",
+      "where": "GPT-3.5 span, PRISMA only"
+     },
+     {
+      "number": "1 of 112 (Mixtral-8x22B)",
+      "found_in": "span",
+      "where": "Mixtral span: 1/112 publications"
+     },
+     {
+      "number": "1% (Mixtral-8x22B)",
+      "found_in": "span",
+      "where": "Mixtral span"
+     },
+     {
+      "number": "2 of 56",
+      "found_in": "span",
+      "where": "GPT-3.5 span, PRECIS-2"
+     },
+     {
+      "number": "3.6%",
+      "found_in": "span",
+      "where": "GPT-3.5 span, PRECIS-2"
+     },
+     {
+      "number": "13%",
+      "found_in": "span",
+      "where": "Reprompting span: up to 13% of publications"
+     }
+    ],
+    "fidelity_problems": [
+     "GPT-3.5's 3 of 112 failures were for PRISMA only, but the statement places them under 'PRISMA and AMSTAR'",
+     "the data source (systematic reviews, randomized trials) is not given",
+     "the statement is a list of fragments, not a sentence in the required pattern"
+    ],
+    "verdict": "rewrite",
+    "proposal": "Claude-3-Opus and GPT-4 failed on 3 of 112 systematic reviews (2.7%) for PRISMA and AMSTAR, Mixtral-8x22B 1 (1%) and Claude-2 none. GPT-3.5 failed on 3 (2.7%) for PRISMA and 2 of 56 trials (3.6%) for PRECIS-2. Up to 13% needed reprompting.",
+    "note": "Every number checks out, so the rewrite corrects the GPT-3.5 scope (PRISMA only, not AMSTAR), names the data source, and turns the list into sentences (239 characters).",
+    "accepted": true,
+    "writing_rules_after": {
+     "chars": 239,
+     "fk_grade": 3.4,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "dm_after": {
+     "means": {
+      "fidelity": 0.811,
+      "numbers_in_source": 0.934
+     },
+     "score": 0.811,
+     "spread": 0.024
+    }
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F15",
+    "details": [
+     {
+      "detail": "On PRISMA and AMSTAR, Claude-3-Opus and GPT-4 each failed on 3 of 112 papers (2.7%).",
+      "verdict": "supported",
+      "words": "Claude-3-Opus could persistently not process 3 of 112 (2.7%) publications for PRISMA and AMSTAR; GPT-4 could not process 3 lengthy publications (2.7%) for PRISMA and AMSTAR combined due to its context length."
+     },
+     {
+      "detail": "The opening PRISMA-and-AMSTAR label places GPT-3.5's 3 of 112 failures under both tools.",
+      "verdict": "unsupported",
+      "words": "GPT-3.5 could persistently not process 3 of 112 publications (2.7%) for PRISMA and 2 of 56 publications (3.6%) for PRECIS-2."
+     },
+     {
+      "detail": "GPT-3.5 failed on 2 of 56 PRECIS-2 papers (3.6%).",
+      "verdict": "supported",
+      "words": "2 of 56 publications (3.6%) for PRECIS-2"
+     },
+     {
+      "detail": "Mixtral-8x22B failed on 1 of 112 PRISMA/AMSTAR papers (1%).",
+      "verdict": "supported",
+      "words": "Mixtral-8x22B could persistently not process 1/112 publications (1%) for PRISMA and AMSTAR."
+     },
+     {
+      "detail": "Claude-2 had no persistent failures.",
+      "verdict": "supported",
+      "words": ""
+     },
+     {
+      "detail": "Up to 13% needed reprompting, but the node does not identify which models this applied to.",
+      "verdict": "partly",
+      "words": "Claude-3-Opus, GPT-3.5, and Mixtral-8x22B had to be reprompted several times for up to 13% of publications until success."
+     }
+    ],
+    "overall": "fail",
+    "fix": "Report GPT-3.5’s 3/112 failures under PRISMA only, not AMSTAR. Attribute the up-to-13% reprompting rate to Claude-3-Opus, GPT-3.5, and Mixtral-8x22B."
+   },
+   "status": "needs JP review"
+  },
+  "E-F16": {
+   "node": {
+    "id": "E-F16",
+    "type": "EVD",
+    "source_id": "F16",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F2",
+     "E-F3",
+     "E-F4"
+    ],
+    "statement": "Five LLMs asked for 1–3 quotes per item gave a median of 14 quotes per paper for PRISMA (0.5 per item), 7 for AMSTAR (0.6), and 10 for PRECIS-2 (1 per domain), with median 99% similarity to the original text.",
+    "quote": "The median quote similarity with the original full text was 99%, with some quotes slightly shortened (eg, removing references or brackets) or rephrased (Supplementary Table 3).",
+    "page": "8"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 208,
+    "fk_grade": 7.4,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.732,
+     "numbers_in_source": 0.758
+    },
+    "score": 0.732,
+    "spread": 0.334
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F16",
+    "details": [
+     {
+      "detail": "Five models were asked for 1–3 quotes per item.",
+      "verdict": "supported",
+      "words": ""
+     },
+     {
+      "detail": "PRISMA had a median of 14 quotes per paper, or 0.5 per item.",
+      "verdict": "supported",
+      "words": "For PRISMA (27 items), a median of 14 quotes (range 5-17) were provided per publication, 0.5 quotes/item."
+     },
+     {
+      "detail": "AMSTAR had a median of 7 quotes per paper, or 0.6 per item.",
+      "verdict": "supported",
+      "words": "For AMSTAR (11 items), a median of 7 quotes (range 4-8) were provided per publication, 0.6 quotes/item."
+     },
+     {
+      "detail": "PRECIS-2 had a median of 10 quotes per paper, or 1 per domain.",
+      "verdict": "supported",
+      "words": "For PRECIS-2 (9 domains), a median of 10 quotes (range 9-10) were provided per publication, 1 quote/domain."
+     },
+     {
+      "detail": "Median quote similarity to the original full text was 99%.",
+      "verdict": "supported",
+      "words": "The median quote similarity with the original full text was 99%"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "Q-Q1": {
+   "node": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How accurately can LLMs appraise research reports with standard appraisal tools, and where can human–AI teams save effort?",
+    "original_wording": "The objective was to quantify the agreement of LLMs with human consensus in appraisal of scientific reporting (Preferred Reporting Items for Systematic reviews and Meta-Analyses [PRISMA]) and methodological rigor (A MeaSurement Tool to Assess systematic Reviews [AMSTAR]) of systematic reviews and design of clinical trials (PRagmatic Explanatory Continuum Indicator Summary 2 [PRECIS-2]) and to identify areas where collaboration between humans and artificial intelligence (AI) would outperform the traditional consensus process of human raters in efficiency."
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 122,
+    "fk_grade": 11.1,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q2": {
+   "node": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "How accurately can individual LLMs evaluate research reports' reporting quality, methodological rigor and trial pragmatism?",
+    "original_wording": "Our objectives were to quantify the agreement of 5 individual LLMs with human consensus in the assessment of evidence appraisal tools of different levels of complexity: reporting (PRISMA) and methodological rigor (AMSTAR) of systematic reviews, and degree of pragmatism of clinical trials (PRECIS-2)."
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 123,
+    "fk_grade": 20.2,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q3": {
+   "node": {
+    "id": "Q-Q3",
+    "type": "QUE",
+    "source_id": "Q3",
+    "title": "How much appraisal complexity can LLMs handle, and does combining several LLM answers improve accuracy?",
+    "original_wording": "We aimed to assess how much complexity of assessment can be handled by current LLMs and whether their combination increases accuracy."
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 103,
+    "fk_grade": 13.1,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q4": {
+   "node": {
+    "id": "Q-Q4",
+    "type": "QUE",
+    "source_id": "Q4",
+    "title": "Can pairing a human rater with an LLM match the accuracy of two human raters with less work?",
+    "original_wording": "Finally, we aimed to combine individual human raters with LLMs and to evaluate whether such human–AI collaboration might outperform a traditional consensus process of multiple human raters in efficiency."
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 92,
+    "fk_grade": 8.5,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "C-C1": {
+   "node": {
+    "id": "C-C1",
+    "type": "CLM",
+    "source_id": "C1",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "statement": "LLMs alone, singly or combined, are not yet accurate enough to replace human raters in evidence appraisal, and they do worse on more complex tasks.",
+    "quote": "Overall, these levels of accuracy suggest that individual and combined LLMs with our prompts are not yet good enough to be used alone in these evidence appraisals, and their performance is worse in more complex situations.",
+    "supports": [
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F6",
+     "E-F7",
+     "E-F8"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 147,
+    "fk_grade": 13.0,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "C-C1",
+    "details": [
+     {
+      "detail": "The authors judged both individual and combined LLMs insufficiently accurate for standalone use on the tested appraisals.",
+      "verdict": "supported",
+      "words": "individual and combined LLMs with our prompts are not yet good enough to be used alone in these evidence appraisals"
+     },
+     {
+      "detail": "The node extends the judgment to replacing human raters in evidence appraisal generally.",
+      "verdict": "unsupported",
+      "words": "with our prompts; in these evidence appraisals"
+     },
+     {
+      "detail": "The authors interpreted performance as worse in more complex situations.",
+      "verdict": "supported",
+      "words": "their performance is worse in more complex situations"
+     }
+    ],
+    "overall": "fail",
+    "fix": "Limit the claim to the tested models, prompts, and appraisal tasks. Attribute the complexity interpretation to the authors rather than presenting it as a general rule."
+   },
+   "status": "needs JP review"
+  },
+  "C-C2": {
+   "node": {
+    "id": "C-C2",
+    "type": "CLM",
+    "source_id": "C2",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q4"
+    ],
+    "statement": "Pairing a first human rater with an LLM may cut the second rater's workload for PRISMA and AMSTAR while keeping accuracy very high, but not for the more complex PRECIS-2.",
+    "quote": "Pairing a first human rater with an LLM as human–AI collaboration may reduce workload for the second human rater for the assessment of reporting (PRISMA) and methodological rigor (AMSTAR) while maintaining very high accuracy but not for more complex tasks such as assessing pragmatism of clinical trials (PRECIS-2).",
+    "supports": [
+     "E-F9",
+     "E-F10",
+     "E-F11"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 170,
+    "fk_grade": 13.8,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "C-C2",
+    "details": [
+     {
+      "detail": "Pairing a first human rater with an LLM may reduce the second rater's workload on PRISMA and AMSTAR while maintaining high accuracy.",
+      "verdict": "supported",
+      "words": "may reduce workload for the second human rater for the assessment of reporting (PRISMA) and methodological rigor (AMSTAR) while maintaining very high accuracy"
+     },
+     {
+      "detail": "The same combination of high accuracy and workload reduction was not found for the more complex PRECIS-2 task.",
+      "verdict": "supported",
+      "words": "but not for more complex tasks such as assessing pragmatism of clinical trials (PRECIS-2)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "C-C3": {
+   "node": {
+    "id": "C-C3",
+    "type": "CLM",
+    "source_id": "C3",
+    "answers_QUE": [
+     "Q-Q2"
+    ],
+    "statement": "Newer and larger LLMs do not always do better: smaller models beat larger ones on PRECIS-2, and Mixtral-8x22B beat GPT-3.5 on average.",
+    "quote": "This highlights that newer and larger LLMs do not always perform better.",
+    "supports": [
+     "E-F4",
+     "E-F5"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 134,
+    "fk_grade": 6.8,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "C-C3",
+    "details": [
+     {
+      "detail": "Newer and larger models did not always perform better.",
+      "verdict": "supported",
+      "words": "This highlights that newer and larger LLMs do not always perform better."
+     },
+     {
+      "detail": "GPT-3.5 and Mixtral-8x22B beat the larger models on PRECIS-2 in percent agreement, but the node leaves the metric implicit.",
+      "verdict": "partly",
+      "words": "265/486 (55%, 50%–58%); 244/504 (48%, 43%–54%); 0.12 (0.06–0.19) 225/504 (45%, 40%–49%)"
+     },
+     {
+      "detail": "Mixtral-8x22B beat GPT-3.5 on average, but the node does not distinguish mean kappa from mean accuracy.",
+      "verdict": "partly",
+      "words": "Mixtral-8x22B (57%), and GPT-3.5 (57%); reflected by their average kappas: 0.40, 0.30, 0.31, 0.27, and 0.24, respectively."
+     }
+    ],
+    "overall": "minor",
+    "fix": "Specify that GPT-3.5 and Mixtral-8x22B led on PRECIS-2 percent agreement, not weighted kappa, and that Mixtral had higher mean kappa than GPT-3.5 (0.27 vs. 0.24), while both had 57% mean accuracy as reported."
+   },
+   "status": "pass with notes"
+  },
+  "C-C4": {
+   "node": {
+    "id": "C-C4",
+    "type": "CLM",
+    "source_id": "C4",
+    "answers_QUE": [
+     "Q-Q3"
+    ],
+    "statement": "Requiring consistent answers across several LLM assessments raised accuracy to human level at the strictest thresholds, but only for a few responses.",
+    "quote": "At the highest consistency-thresholds, performance reached that of human raters, albeit only for few responses due to very high deferring fractions.",
+    "supports": [
+     "E-F6",
+     "E-F7",
+     "E-F8"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 149,
+    "fk_grade": 16.1,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "C-C4",
+    "details": [
+     {
+      "detail": "Requiring more consistent answers across LLM assessments increased agreement with consensus among retained ratings.",
+      "verdict": "supported",
+      "words": "75% to 88% for PRISMA (while deferring 4%-74% of ratings)"
+     },
+     {
+      "detail": "Agreement reached human-rater levels at the strictest thresholds.",
+      "verdict": "partly",
+      "words": "At the highest consistency-thresholds, performance reached that of human raters, albeit only for few responses due to very high deferring fractions."
+     },
+     {
+      "detail": "High deferral meant the result applied only to a small subset of ratings.",
+      "verdict": "supported",
+      "words": "albeit only for few responses due to very high deferring fractions"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Say that percent agreement on the retained subset was comparable to human-rater benchmarks at the strictest thresholds; this does not establish equivalent performance over all ratings or on all metrics."
+   },
+   "status": "pass with notes"
+  },
+  "V-V1": {
+   "node": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "The human consensus data are openly available online, so the LLMs may have seen them in training, and only a prospective replication with new data would rule that out.",
+    "quote": "Nevertheless, only prospective replication of these results with new human consensus datasets would eliminate the risk of train/test contamination.",
+    "applies_to": [
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 167,
+    "fk_grade": 14.4,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V1",
+    "details": [
+     {
+      "detail": "The human consensus datasets were publicly available online.",
+      "verdict": "supported",
+      "words": ""
+     },
+     {
+      "detail": "The LLMs might have seen the datasets during training; the authors say prospective replication with new consensus data would rule out this contamination risk.",
+      "verdict": "supported",
+      "words": "Nevertheless, only prospective replication of these results with new human consensus datasets would eliminate the risk of train/test contamination."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V2": {
+   "node": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "The PRECIS-2 trials are mostly pragmatic with few explanatory ones, which may explain why smaller models did well there.",
+    "quote": "Second, as discussed above, the dataset used in this study to assess PRECIS-2 contains mostly pragmatic trials and few explanatory ones.",
+    "applies_to": [
+     "E-F4",
+     "E-F8",
+     "E-F11"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 120,
+    "fk_grade": 11.1,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V2",
+    "details": [
+     {
+      "detail": "The PRECIS-2 dataset contained mostly pragmatic trials and few explanatory trials.",
+      "verdict": "supported",
+      "words": "the dataset used in this study to assess PRECIS-2 contains mostly pragmatic trials and few explanatory ones"
+     },
+     {
+      "detail": "The imbalance may explain why smaller models did well, but 'did well' does not distinguish relative performance from low absolute agreement.",
+      "verdict": "partly",
+      "words": "contains mostly pragmatic trials and few explanatory ones"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Say that the imbalance may help explain why GPT-3.5 and Mixtral-8x22B had higher percent agreement than larger models, despite low absolute agreement."
+   },
+   "status": "pass with notes"
+  },
+  "V-V3": {
+   "node": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "The study used older versions of PRISMA and AMSTAR, so results may only partly apply to PRISMA 2020 and AMSTAR-2.",
+    "quote": "Third, 2 of the 3 tools used have seen updates in recent years: PRISMA 2020 [33] and AMSTAR-2 [34], meaning the current results might only partly apply to them.",
+    "applies_to": [
+     "E-F2",
+     "E-F3",
+     "E-F6",
+     "E-F7",
+     "E-F9",
+     "E-F10"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 113,
+    "fk_grade": 11.1,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V3",
+    "details": [
+     {
+      "detail": "The study used earlier versions of PRISMA and AMSTAR.",
+      "verdict": "supported",
+      "words": "2 of the 3 tools used have seen updates in recent years: PRISMA 2020 [33] and AMSTAR-2 [34]"
+     },
+     {
+      "detail": "The results may only partly apply to PRISMA 2020 and AMSTAR-2.",
+      "verdict": "supported",
+      "words": "meaning the current results might only partly apply to them"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V4": {
+   "node": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "Except for Claude-3-Opus, the LLMs could only read text and could not see images such as flowcharts.",
+    "quote": "Fourth, except Claude-3-Opus, the LLMs used could only process text and were blind to images.",
+    "applies_to": [
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 100,
+    "fk_grade": 7.2,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V4",
+    "details": [
+     {
+      "detail": "Claude-3-Opus was the exception to the tested models' text-only capability.",
+      "verdict": "supported",
+      "words": "except Claude-3-Opus, the LLMs used could only process text"
+     },
+     {
+      "detail": "The text-only models could not see images such as flowcharts.",
+      "verdict": "supported",
+      "words": "were blind to images"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V5": {
+   "node": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "The human consensus rests on only two expert raters per dataset, so it is an imperfect benchmark.",
+    "quote": "Fifth, the presented datasets contain ratings from only two human experts, whereas a higher number would make the human consensus more robust and eventually",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 97,
+    "fk_grade": 10.5,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V5",
+    "details": [
+     {
+      "detail": "Each dataset's human consensus was based on only two expert raters.",
+      "verdict": "supported",
+      "words": "the presented datasets contain ratings from only two human experts"
+     },
+     {
+      "detail": "That makes consensus an imperfect benchmark.",
+      "verdict": "supported",
+      "words": "a higher number would make the human consensus more robust"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V6": {
+   "node": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "Human time on task was not recorded, so real time savings from human–AI teamwork cannot be measured.",
+    "quote": "Finally, the presented datasets do not contain information on how long it took the human raters to assess each publication and item individually and how long the consensus process took (\"time on task\"). This means the efficiency and potential time savings cannot be quantified.",
+    "applies_to": [
+     "E-F9",
+     "E-F10",
+     "E-F11",
+     "E-F14"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 100,
+    "fk_grade": 9.1,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V6",
+    "details": [
+     {
+      "detail": "The datasets did not record human appraisal or consensus time on task.",
+      "verdict": "supported",
+      "words": "the presented datasets do not contain information on how long it took the human raters to assess each publication and item individually and how long the consensus process took"
+     },
+     {
+      "detail": "Actual time savings from human–AI collaboration could not be quantified from these data.",
+      "verdict": "supported",
+      "words": "This means the efficiency and potential time savings cannot be quantified."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V7": {
+   "node": {
+    "id": "V-V7",
+    "type": "CVT",
+    "source_id": "V7",
+    "limitation": "The prompts differed between LLMs, which makes head-to-head model comparisons harder.",
+    "quote": "While differences in the prompts used complicate comparisons between individual LLMs, averaging their performance nevertheless gives a broad overview:",
+    "applies_to": [
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 85,
+    "fk_grade": 12.3,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V7",
+    "details": [
+     {
+      "detail": "Prompts differed across the individual LLMs.",
+      "verdict": "supported",
+      "words": "differences in the prompts used"
+     },
+     {
+      "detail": "Those differences complicate direct model comparisons.",
+      "verdict": "supported",
+      "words": "complicate comparisons between individual LLMs"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  }
+ }
+}

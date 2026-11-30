@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F20",
+      "whole_quote": false,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "cannot_verify",
+      "unseen": "The LMSYS task name, the quoted augmentation passage and its counts of 40,000 paraphrased and 300,000 EDA-modified samples, and the order-swapped samples.",
+      "reason": "The two visible highlighted spans match the supplied quotes and confirm 4-bit quantization and 100 trials per model, but the third quoted span is absent."
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "runs": [
+    "2026-11-25_batch04"
+  ],
+  "project_question": "In benchmarking experiments, how accurately, quickly, and cost-effectively can Large Language Models (LLMs), Pretrained Language Models (PLMs), other NLP models, fine-tuned systems, and AI agents evaluate scholarly abstracts, preprints, and full research reports (including journal articles, conference proceedings, scholarly coursework, research proposals and ethics-review materials), across broad tasks such as peer review and narrower tasks such as error and limitation detection, critical appraisal, risk-of-bias assessment, reporting-guideline compliance, claim checking, novelty assessment, replicability prediction, ethics and style compliance, protocol and registration concordance, plagiarism and duplicate-publication detection, and distinguishing human-written from AI-generated scholarly writing? Evidence: empirical comparisons of AI judgments against human experts or another reference standard with quantitative results, plus time and cost where reported.",
+  "model": "claude-sonnet-5-5",
+  "threshold": 0.92,
+  "spent_usd": 0.0215,
+  "groups": [
+    {
+      "group": "G04b",
+      "unified": "Can human–AI collaboration outperform traditional human consensus in efficiency for evidence appraisal?",
+      "members": [
+        {
+          "key": "Q010",
+          "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+          "id": "Q10",
+          "wording": "Can human–AI collaboration outperform traditional human consensus in efficiency for evidence appraisal?",
+          "original": "Finally, we aimed to combine individual human raters with LLMs and to evaluate whether such human–AI collaboration might outperform a traditional consensus process of multiple human raters in efficiency.",
+          "section": "Introduction"
+        }
+      ],
+      "relation": "single",
+      "reason": "It asks a general yes or no question about efficiency, not which tasks benefit.",
+      "level": "primary",
+      "parent": null,
+      "nest_reason": "It asks the broad question of whether human-AI collaboration beats human consensus on efficiency, which is a separate question from accuracy.",
+      "fit": "It addresses the speed and effort side of the project by comparing AI-assisted appraisal with traditional human work."
+    },
+    {
+      "group": "G04a",
+      "unified": "In which evidence appraisal tasks can human–AI collaboration outperform traditional human consensus in efficiency?",
+      "members": [
+        {
+          "key": "Q004",
+          "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+          "id": "Q4",
+          "wording": "In which evidence appraisal tasks can human–AI collaboration outperform traditional human consensus in efficiency?",
+          "original": "The objective was to quantify the agreement of LLMs with human consensus in appraisal of scientific reporting (Preferred Reporting Items for Systematic reviews and Meta-Analyses [PRISMA]) and methodological rigor (A MeaSurement Tool to Assess systematic Reviews [AMSTAR]) of systematic reviews and design of clinical trials (PRagmatic Explanatory Continuum Indicator Summary 2 [PRECIS-2]) and to identify areas where collaboration between humans and artificial intelligence (AI) would outperform the traditional consensus process of human raters in efficiency.",
+          "section": "Abstract"
+        }
+      ],
+      "relation": "single",
+      "reason": "It asks which tasks show an efficiency gain, not whether a gain exists overall.",
+      "level": "secondary",
+      "parent": "G04b",
+      "nest_reason": "It narrows the broad efficiency question to which specific appraisal tasks show a collaboration advantage.",
+      "fit": "It addresses the project's time and cost question by identifying the tasks where human-AI collaboration is more efficient."
+    },
+    {
+      "group": "G05",
+      "unified": "How does LLM appraisal accuracy vary across evidence appraisal tasks of increasing complexity?",
+      "members": [
+        {
+          "key": "Q008",
+          "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+          "id": "Q8",
+          "wording": "How does LLM appraisal accuracy vary across evidence appraisal tasks of increasing complexity?",
+          "original": "We aimed to assess how much complexity of assessment can be handled by current LLMs and whether their combination increases accuracy.",
+          "section": "Introduction"
+        }
+      ],
+      "relation": "single",
+      "reason": "Only one paper or question like this.",
+      "level": "primary",
+      "parent": null,
+      "nest_reason": "It asks the broad question of how LLM accuracy changes across evidence appraisal tasks that get harder, so it covers the other appraisal tasks.",
+      "fit": "It covers how accurately LLMs handle appraisal tasks of different difficulty, which is the project's focus on accuracy across broad and narrow evaluation tasks."
+    },
+    {
+      "group": "G01",
+      "unified": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?",
+      "members": [
+        {
+          "key": "Q001",
+          "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+          "id": "Q1",
+          "wording": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?",
+          "original": "The objective was to quantify the agreement of LLMs with human consensus in appraisal of scientific reporting (Preferred Reporting Items for Systematic reviews and Meta-Analyses [PRISMA]) and methodological rigor (A MeaSurement Tool to Assess systematic Reviews [AMSTAR]) of systematic reviews and design of clinical trials (PRagmatic Explanatory Continuum Indicator Summary 2 [PRECIS-2]) and to identify areas where collaboration between humans and artificial intelligence (AI) would outperform the traditional consensus process of human raters in efficiency.",
+          "section": "Abstract"
+        },
+        {
+          "key": "Q005",
+          "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+          "id": "Q5",
+          "wording": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?",
+          "original": "Our objectives were to quantify the agreement of 5 individual LLMs with human consensus in the assessment of evidence appraisal tools of different levels of complexity: reporting (PRISMA) and methodological rigor (AMSTAR) of systematic reviews, and degree of pragmatism of clinical trials (PRECIS-2).",
+          "section": "Introduction"
+        }
+      ],
+      "relation": "duplicate",
+      "reason": "Both questions use identical wording, so they ask about the same capability, the same measure and the same kind of subject.",
+      "level": "secondary",
+      "parent": "G05",
+      "nest_reason": "Checking a report against a reporting guideline is one specific appraisal task within the range of tasks.",
+      "fit": "It addresses the project's reporting-guideline compliance task and measures LLM accuracy against a reference standard."
+    },
+    {
+      "group": "G02",
+      "unified": "How accurately can AI language models judge how well a research study was designed and carried out, when they use a standard checklist for judging study quality?",
+      "members": [
+        {
+          "key": "Q002",
+          "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+          "id": "Q2",
+          "wording": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?",
+          "original": "The objective was to quantify the agreement of LLMs with human consensus in appraisal of scientific reporting (Preferred Reporting Items for Systematic reviews and Meta-Analyses [PRISMA]) and methodological rigor (A MeaSurement Tool to Assess systematic Reviews [AMSTAR]) of systematic reviews and design of clinical trials (PRagmatic Explanatory Continuum Indicator Summary 2 [PRECIS-2]) and to identify areas where collaboration between humans and artificial intelligence (AI) would outperform the traditional consensus process of human raters in efficiency.",
+          "section": "Abstract"
+        },
+        {
+          "key": "Q006",
+          "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+          "id": "Q6",
+          "wording": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?",
+          "original": "Our objectives were to quantify the agreement of 5 individual LLMs with human consensus in the assessment of evidence appraisal tools of different levels of complexity: reporting (PRISMA) and methodological rigor (AMSTAR) of systematic reviews, and degree of pragmatism of clinical trials (PRECIS-2).",
+          "section": "Introduction"
+        }
+      ],
+      "relation": "duplicate",
+      "reason": "The two questions have identical wording and come from the same paper, so they ask about the same capability, the same measure and the same kind of subject.",
+      "level": "secondary",
+      "parent": "G05",
+      "nest_reason": "Judging study quality with a standard checklist is one specific appraisal task within the range of tasks.",
+      "fit": "It addresses the project's risk-of-bias and critical appraisal tasks by measuring AI accuracy with a standard checklist."
+    },
+    {
+      "group": "G03",
+      "unified": "How accurately can large language models judge how pragmatic a clinical trial design is?",
+      "members": [
+        {
+          "key": "Q003",
+          "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+          "id": "Q3",
+          "wording": "How accurately can LLMs evaluate the pragmatism of clinical trial designs?",
+          "original": "The objective was to quantify the agreement of LLMs with human consensus in appraisal of scientific reporting (Preferred Reporting Items for Systematic reviews and Meta-Analyses [PRISMA]) and methodological rigor (A MeaSurement Tool to Assess systematic Reviews [AMSTAR]) of systematic reviews and design of clinical trials (PRagmatic Explanatory Continuum Indicator Summary 2 [PRECIS-2]) and to identify areas where collaboration between humans and artificial intelligence (AI) would outperform the traditional consensus process of human raters in efficiency.",
+          "section": "Abstract"
+        },
+        {
+          "key": "Q007",
+          "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+          "id": "Q7",
+          "wording": "How accurately can LLMs evaluate the pragmatism of clinical trial designs?",
+          "original": "Our objectives were to quantify the agreement of 5 individual LLMs with human consensus in the assessment of evidence appraisal tools of different levels of complexity: reporting (PRISMA) and methodological rigor (AMSTAR) of systematic reviews, and degree of pragmatism of clinical trials (PRECIS-2).",
+          "section": "Introduction"
+        }
+      ],
+      "relation": "duplicate",
+      "reason": "The two questions use identical wording and come from the same paper, so they ask about the same capability, measure, and subject.",
+      "level": "secondary",
+      "parent": "G05",
+      "nest_reason": "Rating how pragmatic a trial design is is one specific appraisal task within the range of tasks.",
+      "fit": "It addresses critical appraisal of clinical trial reports, with AI accuracy compared against expert ratings."
+    },
+    {
+      "group": "G06",
+      "unified": "Does combining multiple LLMs increase the accuracy of evidence appraisal?",
+      "members": [
+        {
+          "key": "Q009",
+          "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+          "id": "Q9",
+          "wording": "Does combining multiple LLMs increase the accuracy of evidence appraisal?",
+          "original": "We aimed to assess how much complexity of assessment can be handled by current LLMs and whether their combination increases accuracy.",
+          "section": "Introduction"
+        }
+      ],
+      "relation": "single",
+      "reason": "Only one paper or question like this.",
+      "level": "primary",
+      "parent": null,
+      "nest_reason": "It asks about a method, combining several LLMs, that applies across tasks rather than to one task, so it is not a part of any single task question.",
+      "fit": "It addresses whether using multiple models together improves the accuracy of AI evidence appraisal."
+    }
+  ]
+}

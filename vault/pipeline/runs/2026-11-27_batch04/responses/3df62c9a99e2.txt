@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F17",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The table headers and caption are outside the crop, so the dataset and metric labels and the sample size of 1,000 papers per dataset are not visible; the text does not specify whether the reported F1 significance applies specifically to ICLR 23.",
+      "reason": "The quoted spans, all reported score pairs in their listed order, and the p < 0.05 threshold are visible, and the scores support vanilla GPT-4o ranking first and the threshold variant improving scores for each smaller model."
+    }
+  ]
+}

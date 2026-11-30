@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F18",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "",
+      "reason": "The full highlighted quote matches and confirms that each Llama-3.1 (8b) run used one NVIDIA A100 40G GPU, took approximately 20 minutes, and that the reported results were averaged over 20 independent runs."
+    }
+  ]
+}

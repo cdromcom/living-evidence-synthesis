@@ -1,0 +1,8 @@
+```json
+{"who_is_right": "unclear", "failure_type": "value_outside_shown_passage", "reason": "The title ('Benchmarking HumaneAI collaboration for common evidence appraisal tools') and abstract support 'benchmarking', but 'Retrospective' does not appear anywhere in the shown text, and the 'Study Design and Setting' abstract section cuts off mid-sentence; Sonnet's reason also judged the wrong slot ('pediatric surgery' in Population) rather than the Study design slot being checked."], "fix": "Send the full Methods/Study Design section to the verifier, or drop 'Retrospective' so the slot reads 'Benchmarking study' as stated in the title."}
+```
+
+Correction, with the stray bracket removed so it parses:
+
+```json
+{"who_is_right": "unclear", "failure_type": "value_outside_shown_passage", "reason": "The title ('Benchmarking HumaneAI collaboration for common evidence appraisal tools') and abst

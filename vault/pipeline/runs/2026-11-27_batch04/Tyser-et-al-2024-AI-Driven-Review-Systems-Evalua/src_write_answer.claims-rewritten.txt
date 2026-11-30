@@ -1,0 +1,93 @@
+> [!success] **Summary**
+> This preprint asks whether large language models (LLMs) can write useful peer reviews, judge review quality, predict human preferences, and spot problems in research reports. The authors compared anonymous reviews, tested reports with deliberately added errors, varied the review instructions, and collected user ratings.
+>
+> The authors conclude that model reviews can provide useful feedback and that venue guidelines and past statistics can bring recommendation scores closer to human scores. The top-ranked model still lost to human reviews head-to-head. The model penalized overclaiming more consistently than technical errors and reported higher confidence than human reviewers. The paper does not report how accurately the fine-tuned models predict preferences for peer reviews or how many users submitted ratings.
+
+### ❓ Question
+- [[Q-Q1]] How does the quality of model-written peer reviews compare with that of human-written reviews?
+- [[Q-Q2]] How closely do model judges and human judges agree when they rank peer reviews?
+- [[Q-Q3]] How well can a model predict which of two model-written reviews people will prefer?
+- [[Q-Q4]] Which errors and omissions in research reports can models identify?
+- [[Q-Q5]] How closely do model review scores match human review scores?
+- [[Q-Q6]] How well can models review research reports?
+- [[Q-Q7]] How do users rate model-written peer reviews?
+
+### 🔬 Methods
+- [[E-F1]] **Design.** The authors randomly matched anonymous reviews of the same report and compared the preferences of expert and model judges.
+- **Tools.**
+  - **Reviewer Arena.** Presents pairs of anonymous reviews and ranks reviewers from the votes.
+  - **OpenReviewer.** Generates reviews and revision advice from reports and venue materials.
+  - **Papers with Reviews.** Displays model reviews of public reports and collects user feedback.
+  - **GPT-4 Turbo.** Wrote reviews and judged pairs of reviews (Tables 1 and 2, p. unnumbered).
+  - **Command R+.** Wrote comparison reviews.
+  - **Claude 3 Opus.** Wrote comparison reviews (Table 1, p. unnumbered).
+  - **Gemini Pro (Bard).** Wrote comparison reviews.
+  - **Chatbot Arena.** Supplied conversation preference data for fine-tuning, rather than peer-review preference data.
+- **Sample.** Five experts received 150 reports with two anonymous reviews per report (Section 3, p. unnumbered). The paper does not give the initial pool size or exclusions for this comparison.
+- **Procedure.**
+  1. Collect human reviews from OpenReview.
+  2. Generate model reviews of the same reports.
+  3. Randomly assign a pair of anonymous reviews to each report.
+  4. Ask experts and the model judge separately which review they prefer.
+  5. Fit a Bradley-Terry model, which estimates each reviewer's relative strength from pairwise wins.
+  6. Add venue documents in stages and compare model recommendation scores with human scores.
+  7. Insert errors or remove material from reports and compare reviews of the originals and edits.
+  8. Collect user ratings of model reviews.
+- **Page locators.** The cited report pages have no printed page numbers.
+
+**Table 3, p. unnumbered.** Conference reports collected with open reviews.
+
+| Source | Number of Papers |
+| --- | --- |
+| ICLR 2024 | 7404 |
+| ICLR 2023 | 4955 |
+| NeurIPS 2023 | 12345 |
+| NeurIPS 2022 | 10411 |
+
+### 📊 Findings
+- [[E-F1]] **Experts ranked GPT-4 Turbo first overall.** Primary evidence. Bradley-Terry scores from expert preferences were 0.558 for GPT-4 Turbo, 0.501 for humans, and 0.277 for Command R+ (Table 1, p. unnumbered). Claude 3 Opus was the reference at 0.000, and Gemini Pro scored -0.522 (Table 1, p. unnumbered).
+- [[E-F2]] **Experts preferred human reviews head-to-head.** Primary evidence, not yet confirmed by a human. In direct comparisons, experts chose human reviews 73% of the time and GPT-4 Turbo reviews 27% (Figure 4, p. unnumbered).
+- [[E-F3]] **The model judge matched the top ranks.** Primary evidence. GPT-4 Turbo and humans ranked first and second with both judges, but Command R+ moved from third with experts to last with the model (Tables 1 and 2, p. unnumbered).
+- [[E-F4]] **The model judge also preferred human reviews head-to-head.** Primary evidence, not yet confirmed by a human. In direct comparisons, GPT-4 Turbo chose human reviews 60% of the time and its own reviews 40% (Figure 5, p. unnumbered).
+- [[E-F5]] **Venue documents moved scores toward human ratings.** Primary evidence, not yet confirmed by a human. The paper and review form yielded a model mean recommendation of 7.21, compared with 5.88 for humans (Figure 14, p. unnumbered). Adding area chair guidelines lowered the model mean to 4.61, and adding prior conference statistics brought it to 5.56 (Figure 14, p. unnumbered).
+- [[E-F7]] **Model recommendations were lower, but confidence higher.** Primary evidence. With all venue documents, the model's mean recommendation was 5.58 versus 5.92 for humans (Figure 31, p. unnumbered). Its mean confidence was 3.85 versus 3.67 for humans (Figure 31, p. unnumbered).
+- [[E-F9]] **Judges differed on which reviews explained scores better.** Primary evidence, not yet confirmed by a human. On the 0 to 5 scale, experts rated model reviews 4.76 and human reviews 4.80 for explaining scores (Table 5, p. unnumbered). The model judge rated model reviews 4.65 and human reviews 4.27 on the same task (Table 5, p. unnumbered).
+- [[E-F10]] **Both judges rated model revision guidance higher.** Primary evidence, not yet confirmed by a human. Experts rated model reviews 4.79 and human reviews 4.66 for guiding revisions (Table 5, p. unnumbered). The model judge rated model reviews 4.27 and human reviews 4.14 on the same task (Table 5, p. unnumbered).
+- [[E-F11]] **Judges differed on which reviews were more specific.** Primary evidence, not yet confirmed by a human. Experts rated model reviews 4.68 and human reviews 4.53 for report-specific content (Table 5, p. unnumbered). The model judge rated model reviews 4.95 and human reviews 4.97 on the same task (Table 5, p. unnumbered).
+- [[E-F12]] **Model scores disagreed more often toward rejection.** Primary evidence. Against mean human ratings, the model had 4 false rejections versus 1 false acceptance at thresholds of at most 3 and at least 7 (Appendix E, p. unnumbered). At thresholds of at most 4 and at least 6, it had 22 false rejections versus 8 false acceptances (Appendix E, p. unnumbered).
+- [[E-F13]] **Overclaiming drew larger penalties than technical errors.** Primary evidence, not yet confirmed by a human. Compared with original reports, edits adding overclaiming drew the largest mean score penalty, while technical edits drew the smallest. Some edits left scores unchanged or increased them.
+- [[E-F15]] **The model found more shared points with humans.** Primary evidence. The model matched an average of 3.67 points between model and human reviews, compared with 3.05 between human reviews (Appendix I, p. unnumbered). The same model wrote the automated reviews and judged which points matched.
+- [[E-F17]] **Submitted user ratings were all high.** Primary evidence, not yet confirmed by a human. Users gave model reviews scores of 5 to 7 on a scale of 1 to 7 (Figure 10, p. unnumbered). The survey included no comparison with human-written reviews.
+- [[E-F6]] **Prompt changes did not remove higher model confidence.** Secondary evidence, not yet confirmed by a human. Across the venue prompts, the model rated its confidence higher and report correctness lower than human reviewers did.
+- [[E-F8]] **The fully prompted model rated novelty higher.** Secondary evidence, not yet confirmed by a human. Technical novelty and significance averaged 2.83 for the model versus 2.64 for humans, and empirical novelty averaged 2.86 versus 2.67 (Figure 30, p. unnumbered). Correctness went the other way, at 2.81 versus 3.22 (Figure 30, p. unnumbered).
+- [[E-F14]] **The model spotted a flipped inequality.** Secondary evidence. For one report, the model gave the original 7, the version with changed equations 5, and the version with overclaiming 3 (Appendix G, p. unnumbered). The review flagged the reversed inequality in the changed proof.
+- [[E-F16]] **Review overlap sets had limited similarity.** Secondary evidence, not yet confirmed by a human. Weighted Jaccard similarity, which compares shared points with all points while weighting match strength, averaged 0.214 across pairs of overlap sets (Appendix I, p. unnumbered). These sets came from human-only and human–model comparisons.
+- [[E-F18]] **The NeurIPS collections were larger than ICLR's.** Tertiary evidence. Each listed NeurIPS year contributed more reports than either listed ICLR year. These are corpus counts, not the number of reports in the preference experiment.
+
+### 💡 Claim supported
+- [[C-C1a]] LLM reviews align well with human reviews in blind human evaluation.
+- [[C-C1b]] LLM reviews align well with human reviews in automated LLM comparison.
+- [[C-C2]] Past conference statistics and venue guidance brought the model's average recommendation closer to the human average. Similar averages did not mean the model agreed with humans on individual reports.
+- [[C-C3]] LLM reviewers detect some problems, such as overclaiming, better than others.
+- [[C-C4]] Users who submitted feedback rated the automated reviews from very good to exceptional. The paper does not establish how representative those users were.
+
+### 🚧 Caveats
+- [[V-V1]] **Venue guidance needs upkeep.** The documents used to align reviews with venue standards need yearly updates. "however, they require yearly updates." is part of the authors' longer observation: "These venue-dependent documents result in our review score distributions being similar to human distributions and yielding quality reviews using the full range of scores; however, they require yearly updates." (p. unnumbered)
+- [[V-V2]] **Preferences depend on the judge.** A prediction trained on one set of preferences may not transfer to another readership. "different people may prefer different reviews" appears in the authors' statement: "A problem with applying the prediction of human preferences to reviews is that different people may prefer different reviews." (p. unnumbered)
+- [[V-V3]] **Order and length can sway judges.** A model judge can favor a review for how it is presented rather than what it says. "longer, more detailed responses are preferred irrespective of quality" (p. unnumbered)
+- [[V-V4]] **Error detection varied by report.** High stated confidence did not establish that the model had checked technical or ethical issues. "The ability of the LLM also varies for different papers." (p. unnumbered)
+- [[V-V5]] **Calibration did not fix confidence.** Even with all the venue documents, model confidence ratings remained higher than human confidence ratings. "however, they were skewed to higher values compared with the human distributions for confidence." (p. unnumbered)
+- [[V-V6]] **Some users wanted fuller explanations.** Positive overall ratings did not rule out requests for clearer reasoning about correctness. "A few responses suggest that certain sections, such as correctness, could benefit from more detailed explanations or elaboration." (p. unnumbered)
+- [[V-V7]] **Model-only review introduces further risks.** The authors warn about false information and favoritism when models review without human oversight. "the risk of LLMs favoring results from similar LLMs" (p. unnumbered)
+- [[V-V8]] **Missing research norms were harder to spot.** A review that flags exaggerated claims may still miss departures from expected practice. "detecting cases in which the authors needed to follow expected norms." (p. unnumbered)
+
+### 📭 Not reported
+- Digital object identifier.
+- Agreement among the expert judges in Reviewer Arena.
+- Exact sample sizes for the prompt tests, blind evaluations, score disagreement analysis, error tests, summary comparisons, and score distribution comparisons.
+- Number of user feedback submissions.
+- Statistical significance tests or confidence intervals for rankings, win rates, blind ratings, prompt tests, and summary overlap.
+- Quantitative performance of the fine-tuned preference predictors, such as accuracy, log loss, or competition rank.
+- Empirical evaluation of figure analysis, adaptive review questions, or the simulated editorial dialogue.
+- Exact time and cost per automated review.
+- Dates of experiments, human evaluations, and user feedback collection.

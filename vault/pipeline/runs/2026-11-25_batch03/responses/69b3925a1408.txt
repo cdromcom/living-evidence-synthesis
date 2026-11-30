@@ -1,0 +1,29 @@
+```json
+{"ratings": [
+{"signal": "construct-validity", "rating": "some-concerns", "quote": "We constructed 13 short papers (detailed in Section 3.3). In each of these papers, we deliberately inserted an error, encompassing mathematical mistakes to conceptual fallacies.", "locator": "Section 3.1, p.4"},
+{"signal": "internal-validity", "rating": "some-concerns", "quote": "If the labeler was not as familiar with the details, we deferred to the author-provided answer.", "locator": "Section 4.1, p.27"},
+{"signal": "external-validity", "rating": "high-risk", "quote": "However, the quantity of such papers is quite limited, and we advocate for the development of larger datasets specifically tailored for peer review tasks.", "locator": "Section 6, p.49"},
+{"signal": "statistical-rigor", "rating": "high-risk", "quote": "We found that compared to the hand-labeled ground truth, GPT-4 achieves 86.6% accuracy across 119 examples.", "locator": "Section 4.2, p.28"},
+{"signal": "reproducibility", "rating": "some-concerns", "quote": "For this section's experiments, we access the GPT-4 model through ChatGPT (May 3 and May 12 builds) [Ope23a].", "locator": "Section 3.1, p.5"},
+{"signal": "baseline-adequacy", "rating": "partial", "quote": "None of these models could identify any error in any of the 13 papers.", "locator": "Section 1, p.2, footnote 1"},
+{"signal": "human-baseline", "rating": "partial", "quote": "This rate is comparable to that of human peer reviewers [Bax+98; GGM98; Sch+04; Sch+08].", "locator": "Section 1, p.2"},
+{"signal": "train-dev-test", "rating": "partial", "quote": "for a separate NeurIPS 2022 paper and for one checklist question from each checklist category", "locator": "Section 4.1, p.28"},
+{"signal": "ablation-experiments", "rating": "addressed", "quote": "We subsequently tried giving this pair of abstracts as input to the LLM but with the same algorithm name in both abstracts", "locator": "Section 5.3.8, p.45"},
+{"signal": "prompt-engineering", "rating": "addressed", "quote": "In our pilot project focused on error detection, we initially utilized a strategy that involved prompting the LLM to write a review of a short research paper.", "locator": "Appendix A.2, p.57"},
+{"signal": "confidence-intervals", "rating": "not-addressed", "quote": "none", "locator": "Section 4.2, p.28"},
+{"signal": "chance-corrected-metrics", "rating": "not-addressed", "quote": "none", "locator": "Section 4.2, p.28"},
+{"signal": "multiple-comparisons", "rating": "not-addressed", "quote": "none", "locator": "Section 4.2, p.28"},
+{"signal": "data-leakage", "rating": "addressed", "quote": "The papers we selected were published in NeurIPS after the GPT-4 training data cutoff, so it is unlikely that the model had previously seen their checklists.", "locator": "Section 4.1, p.27"},
+{"signal": "statistical-power", "rating": "not-addressed", "quote": "none", "locator": "Section 4.1, p.27"},
+{"signal": "effect-size", "rating": "partial", "quote": "GPT-4 answers disagree with 12 out of 16 (75%) of mismatched author responses", "locator": "Section 4.2, p.28"},
+{"signal": "exact-p-values", "rating": "not-addressed", "quote": "none", "locator": "Section 4.2, p.28"},
+{"signal": "spin", "rating": "partial", "quote": "the responses generated are significantly more useful compared to requesting it to simply", "locator": "Section 1, p.1"},
+{"signal": "registration", "rating": "not-disclosed", "quote": "none", "locator": "Section 4.1, p.27"},
+{"signal": "protocol", "rating": "not-disclosed", "quote": "none", "locator": "Section 4.1, p.27"},
+{"signal": "ethical-approval", "rating": "not-applicable", "quote": "none", "locator": "Section 4.1, p.27"},
+{"signal": "funding-disclosure", "rating": "disclosed", "quote": "This work was supported by NSF CAREER 1942124.", "locator": "Acknowledgments, p.49"},
+{"signal": "coi-disclosure", "rating": "not-disclosed", "quote": "none", "locator": "Acknowledgments, p.49"},
+{"signal": "code-check", "rating": "partial", "quote": "More details on the code implementation, manual labels, the pilot, and all of GPT-4", "locator": "Section 4.1, p.28"},
+{"signal": "data-repo-check", "rating": "partial", "quote": "Additional responses from the LLM are available at", "locator": "Section 3.3, p.5"}
+]}
+```

@@ -1,0 +1,13 @@
+{
+  "checks": [
+    {
+      "id": "F6",
+      "whole_quote": true,
+      "quote_matches": true,
+      "table_or_figure_supports": true,
+      "supports_statement": true,
+      "overall": "pass",
+      "reason": "All quoted spans are visible and match the supplied text after normalizing line-wrap hyphenation; the prose confirms the model, training settings, runtime, and hardware, and the visible configuration line gives the exact sequence length of 131,072 tokens."
+    }
+  ]
+}

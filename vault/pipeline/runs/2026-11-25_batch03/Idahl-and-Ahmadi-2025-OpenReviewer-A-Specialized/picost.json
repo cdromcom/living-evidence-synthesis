@@ -1,0 +1,2781 @@
+{
+ "paper": {
+  "title": "OpenReviewer: A Specialized Large Language Model for Generating Critical Scientific Paper Reviews",
+  "authors": "Maximilian Idahl, Zahra Ahmadi",
+  "year": "2025",
+  "venue": "arXiv preprint (arXiv:2412.11948v3)",
+  "doi": "Not reported",
+  "version": "preprint v3",
+  "printed_page_source": "text"
+ },
+ "questions": [
+  {
+   "id": "Q1",
+   "original_wording": "We present OpenReviewer, an open-source system for generating high-quality peer reviews of machine learning and AI conference papers.",
+   "kind": "aim",
+   "section": "Abstract",
+   "pdf_page": 1,
+   "printed_page": "1",
+   "reframed": "How well can LLMs review research reports?",
+   "found": true
+  },
+  {
+   "id": "Q2",
+   "original_wording": "Our evaluation on 400 test papers shows that OpenReviewer produces considerably more critical and realistic reviews compared to general-purpose LLMs like GPT-4 and Claude-3.5.",
+   "kind": "statement",
+   "section": "Abstract",
+   "pdf_page": 1,
+   "printed_page": "1",
+   "reframed": "How do LLM-generated peer reviews compare to human-generated peer reviews in quality?",
+   "found": true
+  },
+  {
+   "id": "Q3",
+   "original_wording": "In this paper, we present OpenReviewer, an open-source system designed to generate human-like, high-quality reviews of machine learning and AI papers.",
+   "kind": "aim",
+   "section": "Introduction",
+   "pdf_page": 1,
+   "printed_page": "1",
+   "reframed": "How well can LLMs review research reports?",
+   "found": true
+  },
+  {
+   "id": "Q4",
+   "original_wording": "An evaluation demonstrating that OpenReviewer generates reviews that align considerably better with human expert reviews compared to state-of-the-art LLMs, including GPT-4o and Claude-3.5-Sonnet.",
+   "kind": "statement",
+   "section": "Introduction",
+   "pdf_page": 1,
+   "printed_page": "1",
+   "reframed": "How do LLM-generated peer reviews compare to human-generated peer reviews in quality?",
+   "found": true
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "tier": "primary",
+   "tier_reason": "Directly measures how often OpenReviewer and baseline LLMs exactly match a human reviewer's recommendation score on held-out conference papers.",
+   "answers_QUE": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+   ],
+   "supports": [],
+   "section": "Results (4.1 Matching Recommendations)",
+   "statement": "On 400 held-out NeurIPS 2024 and ICLR 2025 papers, OpenReviewer's normalized recommendation score exactly matches at least one human reviewer in 55.5% of reviews, outperforming GPT-4o (23.8%), Claude-3.5-Sonnet (15.5%), Llama-3.1-8B-Instruct (14.0%), and Llama-3.1-70B-Instruct (11.5%).",
+   "P": "400 held-out papers and their human reviews from NeurIPS 2024 and ICLR 2025, converted from PDF to markdown with appendix content discarded",
+   "I": "OpenReviewer (Llama-OpenReviewer-8B, full fine-tune of Llama-3.1-8B-Instruct on ~79K reviews) generating one review per paper via greedy decoding (temperature 0) with a fixed system prompt and venue-specific review template",
+   "C": "Llama-3.1-8B-Instruct, Llama-3.1-70B-Instruct, Claude-3.5-Sonnet (Oct. 22), and GPT-4o (2024-11-20) using the same prompts and greedy decoding (temperature 0), evaluated against human reviewer recommendations",
+   "O": "Exact Match (EM, %) measuring how often the LLM's recommendation matches at least one human reviewer's recommendation on a normalized 1 (strong reject) to 10 (strong accept) scale",
+   "S": "Held-out benchmark evaluation comparing fine-tuned and general-purpose LLMs against human peer review ratings",
+   "T": "Test papers from NeurIPS 2024 and ICLR 2025; evaluation execution dates Not reported",
+   "numbers": [
+    {
+     "label": "Exact Match - Llama-3.1-8B-Instruct",
+     "value": "14.0",
+     "unit": "%",
+     "printed_page": "4",
+     "pdf_page": 4,
+     "table_or_figure": "Table 1",
+     "row": "Llama-3.1-8B-Instruct",
+     "column": "EM (%)"
+    },
+    {
+     "label": "Exact Match - Llama-3.1-70B-Instruct",
+     "value": "11.5",
+     "unit": "%",
+     "printed_page": "4",
+     "pdf_page": 4,
+     "table_or_figure": "Table 1",
+     "row": "Llama-3.1-70B-Instruct",
+     "column": "EM (%)"
+    },
+    {
+     "label": "Exact Match - Claude-3.5-Sonnet",
+     "value": "15.5",
+     "unit": "%",
+     "printed_page": "4",
+     "pdf_page": 4,
+     "table_or_figure": "Table 1",
+     "row": "Claude-3.5-Sonnet",
+     "column": "EM (%)"
+    },
+    {
+     "label": "Exact Match - GPT-4o (2024-11-20)",
+     "value": "23.8",
+     "unit": "%",
+     "printed_page": "4",
+     "pdf_page": 4,
+     "table_or_figure": "Table 1",
+     "row": "GPT-4o (2024-11-20)",
+     "column": "EM (%)"
+    },
+    {
+     "label": "Exact Match - OpenReviewer",
+     "value": "55.5",
+     "unit": "%",
+     "printed_page": "4",
+     "pdf_page": 4,
+     "table_or_figure": "Table 1",
+     "row": "OpenReviewer",
+     "column": "EM (%)"
+    }
+   ],
+   "spans": [
+    {
+     "text": "OpenReviewer matches at least one human reviewer for 55.5% of its generated reviews and has an average recommendation error of 0.96. In contrast, GPT4o matches at least one reviewer only in 23.8% of reviews with a higher average recommendation error of 2.34.",
+     "pdf_page": 4,
+     "found": true,
+     "pages_found": [
+      4
+     ],
+     "bbox": [
+      [
+       458.4,
+       114.1,
+       524.6,
+       125.1
+      ],
+      [
+       306.1,
+       127.7,
+       342.6,
+       138.7
+      ],
+      [
+       346.6,
+       127.7,
+       354.6,
+       138.7
+      ],
+      [
+       358.5,
+       127.7,
+       378.9,
+       138.7
+      ],
+      [
+       382.9,
+       127.7,
+       398.9,
+       138.7
+      ],
+      [
+       402.9,
+       127.7,
+       433.2,
+       138.7
+      ],
+      [
+       437.1,
+       127.7,
+       475.5,
+       138.7
+      ],
+      [
+       479.5,
+       127.7,
+       492.4,
+       138.7
+      ],
+      [
+       496.4,
+       127.5,
+       524.9,
+       138.4
+      ],
+      [
+       306.1,
+       141.2,
+       315.4,
+       152.2
+      ],
+      [
+       319.2,
+       141.2,
+       329.7,
+       152.2
+      ],
+      [
+       333.4,
+       141.2,
+       376.7,
+       152.2
+      ],
+      [
+       380.4,
+       141.2,
+       414.5,
+       152.2
+      ],
+      [
+       418.3,
+       141.2,
+       434.3,
+       152.2
+      ],
+      [
+       438.1,
+       141.2,
+       452.9,
+       152.2
+      ],
+      [
+       456.7,
+       141.2,
+       467.2,
+       152.2
+      ],
+      [
+       471.0,
+       141.2,
+       505.2,
+       152.2
+      ],
+      [
+       508.9,
+       141.2,
+       526.2,
+       152.2
+      ],
+      [
+       306.1,
+       154.8,
+       367.3,
+       165.8
+      ],
+      [
+       371.0,
+       154.8,
+       392.6,
+       165.8
+      ],
+      [
+       396.3,
+       154.8,
+       405.5,
+       165.8
+      ],
+      [
+       409.2,
+       154.6,
+       431.3,
+       165.8
+      ],
+      [
+       437.5,
+       154.8,
+       446.7,
+       165.8
+      ],
+      [
+       450.4,
+       154.8,
+       488.4,
+       165.8
+      ],
+      [
+       492.3,
+       154.8,
+       524.4,
+       165.8
+      ],
+      [
+       306.1,
+       168.4,
+       342.1,
+       179.3
+      ],
+      [
+       344.8,
+       168.4,
+       352.8,
+       179.3
+      ],
+      [
+       355.5,
+       168.4,
+       375.6,
+       179.3
+      ],
+      [
+       378.3,
+       168.4,
+       394.2,
+       179.3
+      ],
+      [
+       396.9,
+       168.4,
+       434.7,
+       179.3
+      ],
+      [
+       437.5,
+       168.4,
+       457.0,
+       179.3
+      ],
+      [
+       459.7,
+       168.4,
+       468.2,
+       179.3
+      ],
+      [
+       471.0,
+       168.1,
+       499.4,
+       179.1
+      ],
+      [
+       502.2,
+       168.4,
+       511.3,
+       179.3
+      ],
+      [
+       514.0,
+       168.4,
+       526.2,
+       179.3
+      ],
+      [
+       305.9,
+       182.0,
+       330.7,
+       192.8
+      ],
+      [
+       333.4,
+       182.0,
+       352.5,
+       192.8
+      ],
+      [
+       355.2,
+       182.0,
+       360.0,
+       192.8
+      ],
+      [
+       362.7,
+       182.0,
+       390.2,
+       192.8
+      ],
+      [
+       392.9,
+       182.0,
+       426.0,
+       192.8
+      ],
+      [
+       428.7,
+       182.0,
+       501.0,
+       192.8
+      ],
+      [
+       503.7,
+       182.0,
+       524.6,
+       192.8
+      ],
+      [
+       306.1,
+       195.5,
+       315.2,
+       206.4
+      ],
+      [
+       318.0,
+       195.2,
+       340.1,
+       206.4
+      ]
+     ]
+    },
+    {
+     "text": "Llama-3.1-8B-Instruct 14.0 2.95 ± 1.19\nLlama-3.1-70B-Instruct 11.5 3.03 ± 1.34\nClaude-3.5-Sonnet 15.5 2.77 ± 1.27\nGPT-4o (2024-11-20) 23.8 2.34 ± 1.17\nOpenReviewer 55.5 0.96 ± 0.85",
+     "pdf_page": 4,
+     "found": true,
+     "pages_found": [
+      4
+     ],
+     "bbox": [
+      [
+       313.7,
+       230.6,
+       398.8,
+       240.1
+      ],
+      [
+       422.0,
+       230.4,
+       438.8,
+       239.8
+      ],
+      [
+       465.8,
+       230.4,
+       482.6,
+       239.8
+      ],
+      [
+       494.1,
+       230.4,
+       510.8,
+       239.8
+      ],
+      [
+       313.7,
+       242.3,
+       403.5,
+       251.8
+      ],
+      [
+       422.0,
+       242.1,
+       438.8,
+       251.6
+      ],
+      [
+       465.8,
+       242.1,
+       482.6,
+       251.6
+      ],
+      [
+       494.1,
+       242.1,
+       510.8,
+       251.6
+      ],
+      [
+       313.7,
+       254.0,
+       384.6,
+       263.5
+      ],
+      [
+       422.0,
+       253.8,
+       438.8,
+       263.3
+      ],
+      [
+       465.8,
+       253.8,
+       482.6,
+       263.3
+      ],
+      [
+       494.1,
+       253.8,
+       510.8,
+       263.3
+      ],
+      [
+       313.7,
+       265.8,
+       343.2,
+       275.2
+      ],
+      [
+       345.5,
+       265.8,
+       395.8,
+       275.2
+      ],
+      [
+       422.0,
+       265.5,
+       438.8,
+       275.0
+      ],
+      [
+       465.8,
+       265.5,
+       482.6,
+       275.0
+      ],
+      [
+       494.1,
+       265.5,
+       510.8,
+       275.0
+      ],
+      [
+       313.7,
+       277.5,
+       369.7,
+       286.9
+      ],
+      [
+       422.0,
+       277.2,
+       438.8,
+       286.7
+      ],
+      [
+       465.8,
+       277.2,
+       482.6,
+       286.7
+      ],
+      [
+       494.1,
+       277.2,
+       510.8,
+       286.7
+      ]
+     ]
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "No statistical significance test is reported for differences between models.",
+   "flags": [],
+   "numbers_list_gaps": {
+    "missing": [],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F2",
+   "tier": "primary",
+   "tier_reason": "Directly measures how closely OpenReviewer and baseline LLMs' recommendation scores match mean human reviewer recommendations.",
+   "answers_QUE": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+   ],
+   "supports": [],
+   "section": "Results (4.1 Matching Recommendations)",
+   "statement": "On the 400 held-out test papers, OpenReviewer achieves a lower average absolute recommendation error relative to mean human ratings (0.96 ± 0.85 on a 1–10 scale) than GPT-4o (2.34 ± 1.17), Claude-3.5-Sonnet (2.77 ± 1.27), Llama-3.1-8B-Instruct (2.95 ± 1.19), and Llama-3.1-70B-Instruct (3.03 ± 1.34).",
+   "P": "400 held-out papers and their human reviews from NeurIPS 2024 and ICLR 2025, converted from PDF to markdown with appendix content discarded",
+   "I": "OpenReviewer (Llama-OpenReviewer-8B) generating one review per paper via greedy decoding (temperature 0) with a fixed system prompt and venue-specific review template",
+   "C": "Llama-3.1-8B-Instruct, Llama-3.1-70B-Instruct, Claude-3.5-Sonnet (Oct. 22), and GPT-4o (2024-11-20) using the same prompts and greedy decoding (temperature 0), evaluated against mean human reviewer recommendations",
+   "O": "Average absolute difference between the LLM's recommendation and the human reviewers' average recommendation on a normalized 1 (strong reject) to 10 (strong accept) scale",
+   "S": "Held-out benchmark evaluation comparing fine-tuned and general-purpose LLMs against human peer review ratings",
+   "T": "Test papers from NeurIPS 2024 and ICLR 2025; evaluation execution dates Not reported",
+   "numbers": [
+    {
+     "label": "Avg. Error - Llama-3.1-8B-Instruct",
+     "value": "2.95 ± 1.19",
+     "unit": "points (1-10 scale)",
+     "printed_page": "4",
+     "pdf_page": 4,
+     "table_or_figure": "Table 1",
+     "row": "Llama-3.1-8B-Instruct",
+     "column": "Avg. Error (%)"
+    },
+    {
+     "label": "Avg. Error - Llama-3.1-70B-Instruct",
+     "value": "3.03 ± 1.34",
+     "unit": "points (1-10 scale)",
+     "printed_page": "4",
+     "pdf_page": 4,
+     "table_or_figure": "Table 1",
+     "row": "Llama-3.1-70B-Instruct",
+     "column": "Avg. Error (%)"
+    },
+    {
+     "label": "Avg. Error - Claude-3.5-Sonnet",
+     "value": "2.77 ± 1.27",
+     "unit": "points (1-10 scale)",
+     "printed_page": "4",
+     "pdf_page": 4,
+     "table_or_figure": "Table 1",
+     "row": "Claude-3.5-Sonnet",
+     "column": "Avg. Error (%)"
+    },
+    {
+     "label": "Avg. Error - GPT-4o (2024-11-20)",
+     "value": "2.34 ± 1.17",
+     "unit": "points (1-10 scale)",
+     "printed_page": "4",
+     "pdf_page": 4,
+     "table_or_figure": "Table 1",
+     "row": "GPT-4o (2024-11-20)",
+     "column": "Avg. Error (%)"
+    },
+    {
+     "label": "Avg. Error - OpenReviewer",
+     "value": "0.96 ± 0.85",
+     "unit": "points (1-10 scale)",
+     "printed_page": "4",
+     "pdf_page": 4,
+     "table_or_figure": "Table 1",
+     "row": "OpenReviewer",
+     "column": "Avg. Error (%)"
+    }
+   ],
+   "spans": [
+    {
+     "text": "Llama-3.1-8B-Instruct 14.0 2.95 ± 1.19\nLlama-3.1-70B-Instruct 11.5 3.03 ± 1.34\nClaude-3.5-Sonnet 15.5 2.77 ± 1.27\nGPT-4o (2024-11-20) 23.8 2.34 ± 1.17\nOpenReviewer 55.5 0.96 ± 0.85",
+     "pdf_page": 4,
+     "found": true,
+     "pages_found": [
+      4
+     ],
+     "bbox": [
+      [
+       313.7,
+       230.6,
+       398.8,
+       240.1
+      ],
+      [
+       422.0,
+       230.4,
+       438.8,
+       239.8
+      ],
+      [
+       465.8,
+       230.4,
+       482.6,
+       239.8
+      ],
+      [
+       494.1,
+       230.4,
+       510.8,
+       239.8
+      ],
+      [
+       313.7,
+       242.3,
+       403.5,
+       251.8
+      ],
+      [
+       422.0,
+       242.1,
+       438.8,
+       251.6
+      ],
+      [
+       465.8,
+       242.1,
+       482.6,
+       251.6
+      ],
+      [
+       494.1,
+       242.1,
+       510.8,
+       251.6
+      ],
+      [
+       313.7,
+       254.0,
+       384.6,
+       263.5
+      ],
+      [
+       422.0,
+       253.8,
+       438.8,
+       263.3
+      ],
+      [
+       465.8,
+       253.8,
+       482.6,
+       263.3
+      ],
+      [
+       494.1,
+       253.8,
+       510.8,
+       263.3
+      ],
+      [
+       313.7,
+       265.8,
+       343.2,
+       275.2
+      ],
+      [
+       345.5,
+       265.8,
+       395.8,
+       275.2
+      ],
+      [
+       422.0,
+       265.5,
+       438.8,
+       275.0
+      ],
+      [
+       465.8,
+       265.5,
+       482.6,
+       275.0
+      ],
+      [
+       494.1,
+       265.5,
+       510.8,
+       275.0
+      ],
+      [
+       313.7,
+       277.5,
+       369.7,
+       286.9
+      ],
+      [
+       422.0,
+       277.2,
+       438.8,
+       286.7
+      ],
+      [
+       465.8,
+       277.2,
+       482.6,
+       286.7
+      ],
+      [
+       494.1,
+       277.2,
+       510.8,
+       286.7
+      ]
+     ]
+    },
+    {
+     "text": "The average error is the average absolute difference between the LLM’s recommendations and the human reviewers’ average recommendation.",
+     "pdf_page": 4,
+     "found": true,
+     "pages_found": [
+      4
+     ],
+     "bbox": [
+      [
+       361.7,
+       359.0,
+       377.2,
+       369.0
+      ],
+      [
+       379.7,
+       359.0,
+       410.2,
+       369.0
+      ],
+      [
+       412.7,
+       359.0,
+       432.0,
+       369.0
+      ],
+      [
+       434.5,
+       359.0,
+       441.1,
+       369.0
+      ],
+      [
+       443.6,
+       359.0,
+       455.8,
+       369.0
+      ],
+      [
+       458.3,
+       359.0,
+       488.8,
+       369.0
+      ],
+      [
+       491.3,
+       359.0,
+       524.4,
+       369.0
+      ],
+      [
+       306.1,
+       370.9,
+       347.1,
+       381.0
+      ],
+      [
+       350.3,
+       370.9,
+       384.1,
+       381.0
+      ],
+      [
+       387.3,
+       370.9,
+       399.7,
+       381.0
+      ],
+      [
+       402.9,
+       370.9,
+       431.1,
+       381.0
+      ],
+      [
+       434.3,
+       370.9,
+       506.6,
+       381.0
+      ],
+      [
+       509.7,
+       370.9,
+       524.4,
+       381.0
+      ],
+      [
+       306.1,
+       382.9,
+       318.6,
+       392.9
+      ],
+      [
+       321.8,
+       382.9,
+       349.4,
+       392.9
+      ],
+      [
+       352.6,
+       382.9,
+       395.0,
+       392.9
+      ],
+      [
+       398.2,
+       382.9,
+       429.4,
+       392.9
+      ],
+      [
+       432.6,
+       382.9,
+       503.4,
+       392.9
+      ]
+     ]
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Table 1 prints the column header as 'Avg. Error (%)' although the prose and caption define it as an absolute difference on a 1–10 scale; the dispersion statistic after '±' (e.g., SD) is not defined in the paper.",
+   "flags": [
+    "number_not_in_numbers_list"
+   ],
+   "numbers_list_gaps": {
+    "missing": [
+     "1",
+     "10"
+    ],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F3",
+   "tier": "primary",
+   "tier_reason": "Directly compares the average rating severity/positivity of OpenReviewer and baseline LLMs against human reviewers.",
+   "answers_QUE": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+   ],
+   "supports": [],
+   "section": "Results (4.1 Matching Recommendations)",
+   "statement": "Across the 400 test papers on a normalized 1–10 scale, OpenReviewer's average recommendation (5.4 ± 1.1) matches the human reviewer average (5.4 ± 1.2), whereas general-purpose LLMs give overly positive average ratings ranging from 6.9 ± 2.8 (Llama-3.1-70B-Instruct) to 7.6 ± 1.7 (Claude-3.5-Sonnet), 7.7 ± 0.8 (GPT-4o), and 8.1 ± 1.4 (Llama-3.1-8B-Instruct).",
+   "P": "400 held-out papers and their human reviews from NeurIPS 2024 and ICLR 2025, converted from PDF to markdown with appendix content discarded",
+   "I": "OpenReviewer (Llama-OpenReviewer-8B) generating one review per paper via greedy decoding (temperature 0)",
+   "C": "Llama-3.1-8B-Instruct, Llama-3.1-70B-Instruct, Claude-3.5-Sonnet (Oct. 22), GPT-4o (2024-11-20), and human reviewers",
+   "O": "Average recommendation score normalized to a scale from 1 (strong reject) to 10 (strong accept)",
+   "S": "Held-out benchmark evaluation comparing recommendation distributions of LLMs and human peer reviewers",
+   "T": "Test papers from NeurIPS 2024 and ICLR 2025; evaluation execution dates Not reported",
+   "numbers": [
+    {
+     "label": "Avg. Recommendation - Llama-3.1-8B-Instruct",
+     "value": "8.1 ± 1.4",
+     "unit": "points (1-10 scale)",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "Llama-3.1-8B-Instruct",
+     "column": "Avg. Recommendation"
+    },
+    {
+     "label": "Avg. Recommendation - Llama-3.1-70B-Instruct",
+     "value": "6.9 ± 2.8",
+     "unit": "points (1-10 scale)",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "Llama-3.1-70B-Instruct",
+     "column": "Avg. Recommendation"
+    },
+    {
+     "label": "Avg. Recommendation - Claude-3.5-Sonnet",
+     "value": "7.6 ± 1.7",
+     "unit": "points (1-10 scale)",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "Claude-3.5-Sonnet",
+     "column": "Avg. Recommendation"
+    },
+    {
+     "label": "Avg. Recommendation - GPT-4o (2024-11-20)",
+     "value": "7.7 ± 0.8",
+     "unit": "points (1-10 scale)",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "GPT-4o (2024-11-20)",
+     "column": "Avg. Recommendation"
+    },
+    {
+     "label": "Avg. Recommendation - OpenReviewer",
+     "value": "5.4 ± 1.1",
+     "unit": "points (1-10 scale)",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "OpenReviewer",
+     "column": "Avg. Recommendation"
+    },
+    {
+     "label": "Avg. Recommendation - Human Reviewers",
+     "value": "5.4 ± 1.2",
+     "unit": "points (1-10 scale)",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "Human Reviewers",
+     "column": "Avg. Recommendation"
+    }
+   ],
+   "spans": [
+    {
+     "text": "While OpenReviewer matches the human reviewers with an average recommendation of 5.4 out of 10, the baseline LLMs produce average recommendations of 6.9 and higher, topped by Llama-3.1-8B-Instruct with an average recommendation of 8.1, which would lead to an “accept” for most of the papers in the test dataset.",
+     "pdf_page": 4,
+     "found": true,
+     "pages_found": [
+      4
+     ],
+     "bbox": [
+      [
+       427.2,
+       477.0,
+       454.4,
+       488.0
+      ],
+      [
+       458.4,
+       477.0,
+       524.6,
+       488.0
+      ],
+      [
+       306.1,
+       490.6,
+       342.6,
+       501.6
+      ],
+      [
+       347.7,
+       490.6,
+       361.3,
+       501.6
+      ],
+      [
+       366.4,
+       490.6,
+       396.7,
+       501.6
+      ],
+      [
+       401.8,
+       490.6,
+       444.6,
+       501.6
+      ],
+      [
+       449.7,
+       490.6,
+       469.5,
+       501.6
+      ],
+      [
+       474.6,
+       490.6,
+       485.1,
+       501.6
+      ],
+      [
+       490.2,
+       490.6,
+       524.4,
+       501.6
+      ],
+      [
+       306.1,
+       504.1,
+       380.9,
+       515.1
+      ],
+      [
+       385.5,
+       504.1,
+       394.8,
+       515.1
+      ],
+      [
+       399.4,
+       504.1,
+       413.4,
+       515.1
+      ],
+      [
+       418.0,
+       504.1,
+       432.2,
+       515.1
+      ],
+      [
+       436.8,
+       504.1,
+       446.1,
+       515.1
+      ],
+      [
+       450.7,
+       504.1,
+       464.6,
+       515.1
+      ],
+      [
+       469.7,
+       504.1,
+       483.3,
+       515.1
+      ],
+      [
+       488.0,
+       504.1,
+       524.4,
+       515.1
+      ],
+      [
+       306.1,
+       517.7,
+       334.0,
+       528.7
+      ],
+      [
+       337.6,
+       517.7,
+       373.4,
+       528.7
+      ],
+      [
+       377.0,
+       517.7,
+       411.3,
+       528.7
+      ],
+      [
+       414.9,
+       517.7,
+       494.0,
+       528.7
+      ],
+      [
+       497.6,
+       517.7,
+       506.9,
+       528.7
+      ],
+      [
+       510.5,
+       517.7,
+       524.4,
+       528.7
+      ],
+      [
+       306.1,
+       531.3,
+       321.9,
+       542.2
+      ],
+      [
+       324.7,
+       531.3,
+       354.8,
+       542.2
+      ],
+      [
+       357.6,
+       531.3,
+       387.3,
+       542.2
+      ],
+      [
+       390.0,
+       531.3,
+       401.0,
+       542.2
+      ],
+      [
+       403.7,
+       531.3,
+       502.3,
+       542.2
+      ],
+      [
+       505.0,
+       531.3,
+       524.4,
+       542.2
+      ],
+      [
+       306.1,
+       544.8,
+       316.6,
+       555.8
+      ],
+      [
+       319.6,
+       544.8,
+       353.8,
+       555.8
+      ],
+      [
+       356.8,
+       544.8,
+       431.6,
+       555.8
+      ],
+      [
+       434.6,
+       544.8,
+       443.8,
+       555.8
+      ],
+      [
+       446.8,
+       544.8,
+       463.5,
+       555.8
+      ],
+      [
+       466.5,
+       544.8,
+       493.7,
+       555.8
+      ],
+      [
+       496.7,
+       544.8,
+       524.4,
+       555.8
+      ],
+      [
+       306.1,
+       558.3,
+       324.7,
+       569.3
+      ],
+      [
+       328.0,
+       558.3,
+       336.7,
+       569.3
+      ],
+      [
+       340.0,
+       558.3,
+       350.5,
+       569.3
+      ],
+      [
+       353.9,
+       558.3,
+       392.2,
+       569.3
+      ],
+      [
+       395.5,
+       558.3,
+       408.5,
+       569.3
+      ],
+      [
+       411.9,
+       558.3,
+       433.5,
+       569.3
+      ],
+      [
+       436.9,
+       558.3,
+       446.1,
+       569.3
+      ],
+      [
+       449.5,
+       558.3,
+       463.1,
+       569.3
+      ],
+      [
+       466.4,
+       558.3,
+       495.5,
+       569.3
+      ],
+      [
+       498.8,
+       558.3,
+       507.5,
+       569.3
+      ],
+      [
+       510.8,
+       558.3,
+       524.4,
+       569.3
+      ],
+      [
+       306.1,
+       571.9,
+       321.5,
+       582.9
+      ],
+      [
+       324.2,
+       571.9,
+       357.6,
+       582.9
+      ]
+     ]
+    },
+    {
+     "text": "Llama-3.1-8B-Instruct 8.1 ± 1.4\nLlama-3.1-70B-Instruct 6.9 ± 2.8\nClaude-3.5-Sonnet 7.6 ± 1.7\nGPT-4o (2024-11-20) 7.7 ± 0.8\nOpenReviewer 5.4 ± 1.1\nHuman Reviewers 5.4 ± 1.2",
+     "pdf_page": 5,
+     "found": true,
+     "pages_found": [
+      5
+     ],
+     "bbox": [
+      [
+       78.9,
+       85.3,
+       170.0,
+       95.3
+      ],
+      [
+       215.8,
+       85.0,
+       228.7,
+       95.1
+      ],
+      [
+       241.0,
+       85.0,
+       253.9,
+       95.1
+      ],
+      [
+       78.9,
+       97.8,
+       175.0,
+       107.9
+      ],
+      [
+       215.8,
+       97.6,
+       228.7,
+       107.6
+      ],
+      [
+       241.0,
+       97.6,
+       253.9,
+       107.6
+      ],
+      [
+       78.9,
+       110.3,
+       154.9,
+       120.4
+      ],
+      [
+       215.8,
+       110.1,
+       228.7,
+       120.2
+      ],
+      [
+       241.0,
+       110.1,
+       253.9,
+       120.2
+      ],
+      [
+       78.9,
+       122.8,
+       110.5,
+       132.9
+      ],
+      [
+       113.0,
+       122.8,
+       166.8,
+       132.9
+      ],
+      [
+       215.8,
+       122.6,
+       228.7,
+       132.7
+      ],
+      [
+       241.0,
+       122.6,
+       253.9,
+       132.7
+      ],
+      [
+       78.9,
+       135.4,
+       138.9,
+       145.5
+      ],
+      [
+       215.8,
+       135.1,
+       228.7,
+       145.2
+      ],
+      [
+       241.0,
+       135.1,
+       253.9,
+       145.2
+      ],
+      [
+       78.9,
+       147.9,
+       108.6,
+       158.0
+      ],
+      [
+       111.1,
+       147.9,
+       153.2,
+       158.0
+      ],
+      [
+       215.8,
+       147.7,
+       228.7,
+       157.8
+      ],
+      [
+       241.0,
+       147.7,
+       253.9,
+       157.8
+      ]
+     ]
+    }
+   ],
+   "multi_page": true,
+   "confidence": "high",
+   "notes": "The dispersion statistic after '±' is not explicitly defined in the paper; prose is on page 4 and Table 2 is on page 5.",
+   "merged_screenshot": "F3_merged_p4-5.png",
+   "flags": [
+    "multi_page",
+    "number_not_in_numbers_list"
+   ],
+   "numbers_list_gaps": {
+    "missing": [
+     "1",
+     "10"
+    ],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F4",
+   "tier": "primary",
+   "tier_reason": "Directly compares holistic section-by-section alignment of OpenReviewer vs. baseline LLM reviews against human expert reviews.",
+   "answers_QUE": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+   ],
+   "supports": [],
+   "section": "Results (4.2 Review Arena)",
+   "statement": "In pairwise LLM-as-a-judge preference evaluations using GPT-4o (2024-11-20) to judge alignment with human expert reviews on the 400 test papers, OpenReviewer wins 70% vs. Llama-3.1-8B-Instruct (20% tie, 10% loss), 76% vs. Llama-3.1-70B-Instruct (12% tie, 12% loss), 69% vs. Claude-3.5-Sonnet (12% tie, 19% loss), and 60% vs. GPT-4o (10% tie, 30% loss).",
+   "P": "400 held-out papers and their human expert reviews from NeurIPS 2024 and ICLR 2025",
+   "I": "OpenReviewer (Llama-OpenReviewer-8B) generated structured reviews",
+   "C": "Generated reviews from Llama-3.1-8B-Instruct, Llama-3.1-70B-Instruct, Claude-3.5-Sonnet (Oct. 22), and GPT-4o (2024-11-20), compared pairwise against human expert reviews",
+   "O": "Win, tie, and loss rates (%) determined by GPT-4o (2024-11-20) as an LLM-as-a-judge evaluating section-by-section alignment (excluding summary) with human expert reviews",
+   "S": "Arena-style pairwise preference evaluation using an LLM-as-a-judge",
+   "T": "Test papers from NeurIPS 2024 and ICLR 2025; evaluation execution dates Not reported",
+   "numbers": [
+    {
+     "label": "OpenReviewer wins vs Llama-3.1-8B-Instr.",
+     "value": "70",
+     "unit": "%",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Figure 2",
+     "row": "Llama-3.1-8B-Instr.",
+     "column": "OpenReviewer wins"
+    },
+    {
+     "label": "Tie vs Llama-3.1-8B-Instr.",
+     "value": "20",
+     "unit": "%",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Figure 2",
+     "row": "Llama-3.1-8B-Instr.",
+     "column": "Tie"
+    },
+    {
+     "label": "OpenReviewer loses vs Llama-3.1-8B-Instr.",
+     "value": "10",
+     "unit": "%",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Figure 2",
+     "row": "Llama-3.1-8B-Instr.",
+     "column": "OpenReviewer loses"
+    },
+    {
+     "label": "OpenReviewer wins vs Llama-3.1-70B-Inst.",
+     "value": "76",
+     "unit": "%",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Figure 2",
+     "row": "Llama-3.1-70B-Inst.",
+     "column": "OpenReviewer wins"
+    },
+    {
+     "label": "Tie vs Llama-3.1-70B-Inst.",
+     "value": "12",
+     "unit": "%",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Figure 2",
+     "row": "Llama-3.1-70B-Inst.",
+     "column": "Tie"
+    },
+    {
+     "label": "OpenReviewer loses vs Llama-3.1-70B-Inst.",
+     "value": "12",
+     "unit": "%",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Figure 2",
+     "row": "Llama-3.1-70B-Inst.",
+     "column": "OpenReviewer loses"
+    },
+    {
+     "label": "OpenReviewer wins vs Claude-3.5-Sonnet",
+     "value": "69",
+     "unit": "%",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Figure 2",
+     "row": "Claude-3.5-Sonnet",
+     "column": "OpenReviewer wins"
+    },
+    {
+     "label": "Tie vs Claude-3.5-Sonnet",
+     "value": "12",
+     "unit": "%",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Figure 2",
+     "row": "Claude-3.5-Sonnet",
+     "column": "Tie"
+    },
+    {
+     "label": "OpenReviewer loses vs Claude-3.5-Sonnet",
+     "value": "19",
+     "unit": "%",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Figure 2",
+     "row": "Claude-3.5-Sonnet",
+     "column": "OpenReviewer loses"
+    },
+    {
+     "label": "OpenReviewer wins vs GPT-4o (2024-11-20)",
+     "value": "60",
+     "unit": "%",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Figure 2",
+     "row": "GPT-4o (2024-11-20)",
+     "column": "OpenReviewer wins"
+    },
+    {
+     "label": "Tie vs GPT-4o (2024-11-20)",
+     "value": "10",
+     "unit": "%",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Figure 2",
+     "row": "GPT-4o (2024-11-20)",
+     "column": "Tie"
+    },
+    {
+     "label": "OpenReviewer loses vs GPT-4o (2024-11-20)",
+     "value": "30",
+     "unit": "%",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Figure 2",
+     "row": "GPT-4o (2024-11-20)",
+     "column": "OpenReviewer loses"
+    }
+   ],
+   "spans": [
+    {
+     "text": "According to the LLM judge, OpenReviewer wins against other LLMs for most papers, achieving win rates ranging from 60% against GPT4o to 76% against Llama-3.1-70B-Instruct.",
+     "pdf_page": 5,
+     "found": true,
+     "pages_found": [
+      5
+     ],
+     "bbox": [
+      [
+       243.9,
+       526.3,
+       289.1,
+       537.1
+      ],
+      [
+       70.9,
+       539.7,
+       79.5,
+       550.7
+      ],
+      [
+       83.8,
+       539.7,
+       97.4,
+       550.7
+      ],
+      [
+       101.8,
+       539.7,
+       125.3,
+       550.7
+      ],
+      [
+       129.6,
+       539.7,
+       157.1,
+       550.7
+      ],
+      [
+       161.8,
+       539.7,
+       228.0,
+       550.7
+      ],
+      [
+       232.3,
+       539.7,
+       253.3,
+       550.7
+      ],
+      [
+       257.7,
+       539.7,
+       289.1,
+       550.7
+      ],
+      [
+       70.9,
+       553.3,
+       93.7,
+       564.3
+      ],
+      [
+       96.6,
+       553.3,
+       124.5,
+       564.3
+      ],
+      [
+       127.4,
+       553.3,
+       140.4,
+       564.3
+      ],
+      [
+       143.3,
+       553.3,
+       164.9,
+       564.3
+      ],
+      [
+       167.8,
+       553.3,
+       199.7,
+       564.3
+      ],
+      [
+       202.6,
+       553.3,
+       245.6,
+       564.3
+      ],
+      [
+       248.5,
+       553.3,
+       265.2,
+       564.3
+      ],
+      [
+       268.1,
+       553.3,
+       289.1,
+       564.3
+      ],
+      [
+       70.9,
+       566.8,
+       104.8,
+       577.8
+      ],
+      [
+       107.6,
+       566.8,
+       129.2,
+       577.8
+      ],
+      [
+       131.9,
+       566.7,
+       151.9,
+       577.6
+      ],
+      [
+       154.6,
+       566.8,
+       186.0,
+       577.8
+      ],
+      [
+       188.8,
+       566.8,
+       220.9,
+       577.8
+      ],
+      [
+       223.6,
+       566.8,
+       232.3,
+       577.8
+      ],
+      [
+       235.0,
+       566.7,
+       255.0,
+       577.6
+      ],
+      [
+       257.7,
+       566.8,
+       289.1,
+       577.8
+      ],
+      [
+       70.9,
+       580.5,
+       177.5,
+       591.4
+      ]
+     ]
+    },
+    {
+     "text": "Llama-3.1-8B-Instr. 70% 20% 10%\nLlama-3.1-70B-Inst. 76% 12% 12%\nClaude-3.5-Sonnet 69% 12% 19%\nGPT-4o (2024-11-20) 60% 10% 30%",
+     "pdf_page": 5,
+     "found": false,
+     "pages_found": []
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "GPT-4o (2024-11-20) serves both as the LLM judge and as one of the evaluated comparators; position-bias mitigation (A/B swapping) is not reported.",
+   "flags": [
+    "span_not_found"
+   ],
+   "numbers_list_gaps": {
+    "missing": [],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F5",
+   "tier": "secondary",
+   "tier_reason": "Documents training corpus size, domain scope, and filtering pipeline that contextualize generalizability and validity of the primary evaluation results.",
+   "answers_QUE": [],
+   "supports": [
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+   ],
+   "section": "Methods (3.2.1 Training Data)",
+   "statement": "From OpenReview, the authors collected 36K submitted papers and 141K reviews from ICLR and NeurIPS (2022 onwards) and retained approximately 79K high-confidence reviews after discarding appendices, removing the top and bottom 1% length quantiles, and filtering by reviewer confidence.",
+   "P": "Submitted ML/AI conference papers and peer reviews from ICLR and NeurIPS on OpenReview",
+   "I": "PDF-to-markdown conversion via Marker, appendix removal, 1% upper/lower length quantile filtering, and reviewer confidence filtering (roughly 'Confident, but not absolutely certain')",
+   "C": "Unfiltered raw OpenReview corpus (36K papers, 141K reviews)",
+   "O": "Number of retained paper-review training pairs (~79K reviews)",
+   "S": "Dataset curation and filtering",
+   "T": "Conference editions from 2022 onwards",
+   "numbers": [
+    {
+     "label": "Collected submitted papers",
+     "value": "36K",
+     "unit": "papers",
+     "printed_page": "2",
+     "pdf_page": 2,
+     "table_or_figure": "None (text)",
+     "row": "Not applicable",
+     "column": "Not applicable"
+    },
+    {
+     "label": "Collected raw reviews",
+     "value": "141K",
+     "unit": "reviews",
+     "printed_page": "2",
+     "pdf_page": 2,
+     "table_or_figure": "None (text)",
+     "row": "Not applicable",
+     "column": "Not applicable"
+    },
+    {
+     "label": "Length filter removed quantiles",
+     "value": "1",
+     "unit": "% (top and bottom)",
+     "printed_page": "3",
+     "pdf_page": 3,
+     "table_or_figure": "None (text)",
+     "row": "Not applicable",
+     "column": "Not applicable"
+    },
+    {
+     "label": "Filtered training reviews remaining",
+     "value": "79K",
+     "unit": "reviews (approximate)",
+     "printed_page": "3",
+     "pdf_page": 3,
+     "table_or_figure": "None (text)",
+     "row": "Not applicable",
+     "column": "Not applicable"
+    }
+   ],
+   "spans": [
+    {
+     "text": "From OpenReview, we collected a dataset of 36K submitted papers and 141K reviews from the International Conference on Learning Representations (ICLR) and the Conference on Neural Information Processing Systems (NeurIPS), considering editions from 2022 onwards.",
+     "pdf_page": 2,
+     "found": true,
+     "pages_found": [
+      2
+     ],
+     "bbox": []
+    },
+    {
+     "text": "We filter papers and reviews by length, removing the top and bottom 1% quantile. Finally, we keep only high-confidence reviews. For each venue, we select a reviewer confidence threshold roughly equal to “Confident, but not absolutely certain”. After filtering, approximately 79K reviews are remaining.",
+     "pdf_page": 3,
+     "found": true,
+     "pages_found": [
+      3
+     ],
+     "bbox": [
+      [
+       200.5,
+       491.2,
+       215.0,
+       502.3
+      ],
+      [
+       217.7,
+       491.2,
+       238.7,
+       502.3
+      ],
+      [
+       241.4,
+       491.2,
+       270.4,
+       502.3
+      ],
+      [
+       273.1,
+       491.2,
+       289.1,
+       502.3
+      ],
+      [
+       70.9,
+       504.8,
+       104.9,
+       515.8
+      ],
+      [
+       108.4,
+       504.8,
+       119.5,
+       515.8
+      ],
+      [
+       123.0,
+       504.8,
+       153.6,
+       515.8
+      ],
+      [
+       157.3,
+       504.8,
+       199.8,
+       515.8
+      ],
+      [
+       203.3,
+       504.8,
+       216.9,
+       515.8
+      ],
+      [
+       220.3,
+       504.8,
+       234.6,
+       515.8
+      ],
+      [
+       238.1,
+       504.8,
+       254.1,
+       515.8
+      ],
+      [
+       257.6,
+       504.8,
+       289.1,
+       515.8
+      ],
+      [
+       70.0,
+       518.5,
+       84.3,
+       529.3
+      ],
+      [
+       86.6,
+       518.5,
+       123.8,
+       529.3
+      ],
+      [
+       127.0,
+       518.5,
+       159.3,
+       529.3
+      ],
+      [
+       161.7,
+       518.5,
+       174.2,
+       529.3
+      ],
+      [
+       176.5,
+       518.5,
+       196.6,
+       529.3
+      ],
+      [
+       198.9,
+       518.5,
+       217.9,
+       529.3
+      ],
+      [
+       220.3,
+       518.5,
+       289.1,
+       529.3
+      ],
+      [
+       70.9,
+       532.0,
+       106.7,
+       542.9
+      ],
+      [
+       110.1,
+       532.0,
+       125.0,
+       542.9
+      ],
+      [
+       127.7,
+       532.0,
+       147.5,
+       542.9
+      ],
+      [
+       150.3,
+       532.0,
+       178.7,
+       542.9
+      ],
+      [
+       181.4,
+       532.0,
+       194.0,
+       542.9
+      ],
+      [
+       196.7,
+       532.0,
+       221.4,
+       542.9
+      ],
+      [
+       224.1,
+       532.0,
+       228.9,
+       542.9
+      ],
+      [
+       231.7,
+       532.0,
+       269.0,
+       542.9
+      ],
+      [
+       271.7,
+       532.0,
+       290.9,
+       542.9
+      ],
+      [
+       70.9,
+       545.5,
+       102.3,
+       556.4
+      ],
+      [
+       105.0,
+       545.5,
+       145.5,
+       556.4
+      ],
+      [
+       148.2,
+       545.5,
+       182.1,
+       556.4
+      ],
+      [
+       184.8,
+       545.5,
+       208.3,
+       556.4
+      ],
+      [
+       211.1,
+       545.5,
+       219.5,
+       556.4
+      ],
+      [
+       222.3,
+       545.5,
+       272.7,
+       556.4
+      ],
+      [
+       275.5,
+       545.5,
+       289.1,
+       556.4
+      ],
+      [
+       70.9,
+       559.0,
+       85.1,
+       570.0
+      ],
+      [
+       89.0,
+       559.0,
+       134.7,
+       570.0
+      ],
+      [
+       138.7,
+       559.0,
+       176.7,
+       570.0
+      ],
+      [
+       183.6,
+       559.0,
+       207.1,
+       570.0
+      ],
+      [
+       211.0,
+       559.0,
+       249.0,
+       570.0
+      ],
+      [
+       253.2,
+       559.0,
+       290.9,
+       570.0
+      ],
+      [
+       70.9,
+       572.6,
+       100.6,
+       583.5
+      ],
+      [
+       103.3,
+       572.6,
+       122.1,
+       583.5
+      ],
+      [
+       124.8,
+       572.6,
+       158.2,
+       583.5
+      ],
+      [
+       160.9,
+       572.6,
+       174.2,
+       583.5
+      ],
+      [
+       177.0,
+       572.6,
+       223.9,
+       583.5
+      ]
+     ]
+    }
+   ],
+   "multi_page": true,
+   "confidence": "high",
+   "notes": "The number of unique papers remaining after filtering to ~79K reviews is not reported.",
+   "flags": [
+    "multi_page"
+   ],
+   "numbers_list_gaps": {
+    "missing": [],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F6",
+   "tier": "secondary",
+   "tier_reason": "Reports computational resource requirements and wall-clock training time needed to produce Llama-OpenReviewer-8B.",
+   "answers_QUE": [],
+   "supports": [
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+   ],
+   "section": "Methods (3.4 Training) and Appendix A.3",
+   "statement": "Full fine-tuning of Llama-3.1-8B-Instruct for 3 epochs (effective batch size 64, learning rate 2 × 10^-5, bfloat16, max sequence length 128k / 131,072 tokens) took approximately 34 hours using 64 NVIDIA A100 80GB GPUs.",
+   "P": "Filtered training set of approximately 79K paper-review pairs",
+   "I": "Full fine-tuning of Llama-3.1-8B-Instruct using axolotl, DeepSpeed ZeRO-3, Flash Attention V2, and LIGER Kernel",
+   "C": "Not reported",
+   "O": "Training wall-clock duration and GPU hardware requirements",
+   "S": "Model training resource report",
+   "T": "Not reported",
+   "numbers": [
+    {
+     "label": "Training duration",
+     "value": "34",
+     "unit": "hours (approximate)",
+     "printed_page": "3",
+     "pdf_page": 3,
+     "table_or_figure": "None (text)",
+     "row": "Not applicable",
+     "column": "Not applicable"
+    },
+    {
+     "label": "GPU count",
+     "value": "64",
+     "unit": "NVIDIA A100 80GB GPUs",
+     "printed_page": "3",
+     "pdf_page": 3,
+     "table_or_figure": "None (text)",
+     "row": "Not applicable",
+     "column": "Not applicable"
+    },
+    {
+     "label": "Training epochs",
+     "value": "3",
+     "unit": "epochs",
+     "printed_page": "3",
+     "pdf_page": 3,
+     "table_or_figure": "None (text)",
+     "row": "Not applicable",
+     "column": "Not applicable"
+    },
+    {
+     "label": "Maximum sequence length (text)",
+     "value": "128k",
+     "unit": "tokens",
+     "printed_page": "3",
+     "pdf_page": 3,
+     "table_or_figure": "None (text)",
+     "row": "Not applicable",
+     "column": "Not applicable"
+    },
+    {
+     "label": "Sequence length (config)",
+     "value": "131072",
+     "unit": "tokens",
+     "printed_page": "13",
+     "pdf_page": 13,
+     "table_or_figure": "Figure 8",
+     "row": "sequence_len",
+     "column": "Not applicable"
+    }
+   ],
+   "spans": [
+    {
+     "text": "We full finetune Llama-3.1-8B-Instruct for three epochs with an effective batch size of 64 and a learning rate of 2 × 10−5, using bfloat16 precision. The maximum sequence length during fine-tuning is 128k tokens to accommodate long paper texts.",
+     "pdf_page": 3,
+     "found": true,
+     "pages_found": [
+      3
+     ],
+     "bbox": [
+      [
+       305.6,
+       465.8,
+       320.2,
+       476.8
+      ],
+      [
+       323.7,
+       465.8,
+       339.1,
+       476.8
+      ],
+      [
+       342.6,
+       465.8,
+       378.4,
+       476.8
+      ],
+      [
+       381.9,
+       465.8,
+       482.3,
+       476.8
+      ],
+      [
+       485.7,
+       465.8,
+       498.7,
+       476.8
+      ],
+      [
+       502.2,
+       465.8,
+       524.4,
+       476.8
+      ],
+      [
+       306.1,
+       479.4,
+       337.0,
+       490.4
+      ],
+      [
+       341.0,
+       479.4,
+       360.8,
+       490.4
+      ],
+      [
+       364.8,
+       479.4,
+       375.3,
+       490.4
+      ],
+      [
+       379.3,
+       479.4,
+       417.6,
+       490.4
+      ],
+      [
+       421.6,
+       479.4,
+       445.7,
+       490.4
+      ],
+      [
+       449.7,
+       479.4,
+       467.0,
+       490.4
+      ],
+      [
+       471.0,
+       479.4,
+       480.3,
+       490.4
+      ],
+      [
+       484.3,
+       479.4,
+       495.4,
+       490.4
+      ],
+      [
+       499.4,
+       479.4,
+       515.5,
+       490.4
+      ],
+      [
+       519.5,
+       479.4,
+       524.4,
+       490.4
+      ],
+      [
+       306.1,
+       492.9,
+       342.6,
+       503.9
+      ],
+      [
+       346.8,
+       492.9,
+       363.4,
+       503.9
+      ],
+      [
+       367.6,
+       492.9,
+       376.8,
+       503.9
+      ],
+      [
+       381.0,
+       492.7,
+       386.4,
+       503.6
+      ],
+      [
+       401.9,
+       491.0,
+       426.9,
+       503.9
+      ],
+      [
+       431.4,
+       492.9,
+       455.5,
+       503.9
+      ],
+      [
+       459.7,
+       492.9,
+       496.1,
+       503.9
+      ],
+      [
+       500.3,
+       492.9,
+       526.2,
+       503.9
+      ],
+      [
+       306.1,
+       506.5,
+       327.5,
+       517.5
+      ],
+      [
+       331.3,
+       506.5,
+       348.6,
+       517.5
+      ],
+      [
+       351.5,
+       506.5,
+       396.6,
+       517.5
+      ],
+      [
+       399.5,
+       506.5,
+       440.3,
+       517.5
+      ],
+      [
+       443.2,
+       506.5,
+       471.0,
+       517.5
+      ],
+      [
+       473.9,
+       506.5,
+       502.9,
+       517.5
+      ],
+      [
+       505.8,
+       506.5,
+       526.2,
+       517.5
+      ],
+      [
+       306.1,
+       520.1,
+       334.2,
+       531.0
+      ],
+      [
+       336.9,
+       520.1,
+       344.3,
+       531.0
+      ],
+      [
+       347.0,
+       520.1,
+       368.9,
+       531.0
+      ],
+      [
+       371.7,
+       520.1,
+       400.2,
+       531.0
+      ],
+      [
+       403.0,
+       520.1,
+       411.5,
+       531.0
+      ],
+      [
+       414.2,
+       520.1,
+       475.2,
+       531.0
+      ],
+      [
+       477.9,
+       520.1,
+       497.5,
+       531.0
+      ],
+      [
+       500.2,
+       520.1,
+       524.6,
+       531.0
+      ],
+      [
+       306.1,
+       533.7,
+       328.8,
+       544.5
+      ]
+     ]
+    },
+    {
+     "text": "The training process took approximately 34 hours using 64 NVIDIA A100 80GB GPUs.",
+     "pdf_page": 3,
+     "found": true,
+     "pages_found": [
+      3
+     ],
+     "bbox": [
+      [
+       483.1,
+       587.8,
+       500.0,
+       598.7
+      ],
+      [
+       502.7,
+       587.8,
+       526.2,
+       598.7
+      ],
+      [
+       306.1,
+       601.4,
+       320.1,
+       612.3
+      ],
+      [
+       322.8,
+       601.4,
+       355.6,
+       612.3
+      ],
+      [
+       358.3,
+       601.4,
+       377.8,
+       612.3
+      ],
+      [
+       380.5,
+       601.4,
+       443.7,
+       612.3
+      ],
+      [
+       446.4,
+       601.4,
+       457.3,
+       612.3
+      ],
+      [
+       460.0,
+       601.4,
+       484.3,
+       612.3
+      ],
+      [
+       487.1,
+       601.4,
+       510.7,
+       612.3
+      ],
+      [
+       513.5,
+       601.4,
+       524.4,
+       612.3
+      ],
+      [
+       306.1,
+       614.9,
+       344.8,
+       625.8
+      ],
+      [
+       347.5,
+       614.9,
+       371.6,
+       625.8
+      ],
+      [
+       374.3,
+       614.9,
+       400.3,
+       625.8
+      ],
+      [
+       403.0,
+       614.9,
+       431.7,
+       625.8
+      ]
+     ]
+    },
+    {
+     "text": "sequence_len: 131072",
+     "pdf_page": 13,
+     "found": true,
+     "pages_found": [
+      13
+     ],
+     "bbox": [
+      [
+       70.9,
+       358.8,
+       129.1,
+       367.7
+      ],
+      [
+       133.6,
+       358.8,
+       160.5,
+       367.7
+      ]
+     ]
+    }
+   ],
+   "multi_page": true,
+   "confidence": "high",
+   "notes": "Inference latency and monetary cost per review are not reported.",
+   "merged_screenshot": "F6_merged_p3-13.png",
+   "flags": [
+    "multi_page",
+    "number_not_in_numbers_list"
+   ],
+   "numbers_list_gaps": {
+    "missing": [
+     "-5",
+     "10",
+     "2"
+    ],
+    "no_location": []
+   }
+  }
+ ],
+ "caveats": [
+  {
+   "id": "V1",
+   "section": "Evaluation",
+   "text": "Evaluating generated reviews by similarity to human reviews assumes similarity equals quality, which may not hold because quality control for human-written reviews is limited.",
+   "applies_to": [
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+   ],
+   "span": {
+    "text": "Our evaluation approach for OpenReviewer is based on comparing generated reviews to human reviews. This approach assumes that similarity to human reviews equals quality, which may not always be accurate as the quality control for human-written reviews is limited.",
+    "pdf_page": 4
+   },
+   "found": true
+  },
+  {
+   "id": "V2",
+   "section": "Limitations",
+   "text": "Evaluation is limited to 400 test papers due to commercial LLM API costs, relies primarily on automated metrics rather than detailed human expert evaluation, and includes a limited set of baseline models.",
+   "applies_to": [
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+   ],
+   "span": {
+    "text": "Our evaluation scope is constrained by a test set of only 400 papers due to commercial LLM usage costs, focuses primarily on automated metrics rather than detailed human analysis, and compares against a limited set of baseline models due to resource constraints.",
+    "pdf_page": 7
+   },
+   "found": true
+  },
+  {
+   "id": "V3",
+   "section": "Limitations",
+   "text": "Training and test data are restricted to ICLR and NeurIPS papers from 2022 onwards in ML/AI, potentially limiting generalization to other venues, domains, and review templates.",
+   "applies_to": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5"
+   ],
+   "span": {
+    "text": "Regarding data, our dataset is restricted to papers from 2022 onwards from only ICLR and NeurIPS conferences within the machine learning and AI domain.",
+    "pdf_page": 7
+   },
+   "found": true
+  },
+  {
+   "id": "V4",
+   "section": "Limitations",
+   "text": "Partial inclusion of non-anonymized paper versions where original double-blind submissions were unavailable may introduce information leakage concerns.",
+   "applies_to": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5"
+   ],
+   "span": {
+    "text": "The partial use of non-anonymized papers may also introduce information leakage concerns.",
+    "pdf_page": 7
+   },
+   "found": true
+  },
+  {
+   "id": "V5",
+   "section": "Limitations",
+   "text": "OpenReviewer depends on PDF-to-markdown conversion accuracy, uses a relatively modest 8B parameter model, discards appendices, and faces challenges handling figures/images and incorporating background knowledge from references.",
+   "applies_to": [
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+   ],
+   "span": {
+    "text": "Technical limitations include OpenReviewer’s dependence on PDF-to-markdown conversion accuracy and its relatively modest 8B parameter size compared to larger models with potentially better document understanding capabilities.",
+    "pdf_page": 7
+   },
+   "found": true
+  },
+  {
+   "id": "V6",
+   "section": "Discussion",
+   "text": "OpenReviewer is intended as a pre-submission feedback aid and must not replace human peer review, carrying practical risks of giving authors false confidence or misuse.",
+   "applies_to": [
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+   ],
+   "span": {
+    "text": "While OpenReviewer shows promise as a pre-submission feedback tool, it is important to emphasize that it is not intended to replace human peer review.",
+    "pdf_page": 5
+   },
+   "found": true
+  },
+  {
+   "id": "V7",
+   "section": "Ethics and Broader Impact Statement",
+   "text": "Training primarily on reviews from top ML/AI conferences may encode existing field biases about what constitutes good research, disadvantaging underrepresented perspectives or methods.",
+   "applies_to": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5"
+   ],
+   "span": {
+    "text": "Our training data comes primarily from top ML/AI conferences, which may encode existing biases in the field regarding what constitutes “good research”.",
+    "pdf_page": 7
+   },
+   "found": true
+  }
+ ],
+ "claims": [
+  {
+   "id": "C1",
+   "section": "Discussion",
+   "text": "OpenReviewer generates reviews that align considerably better with human expert judgments than general-purpose LLMs.",
+   "answers_QUE": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+   ],
+   "supports": [
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+   ],
+   "span": {
+    "text": "Our results demonstrate that OpenReviewer generates reviews that align considerably better with human expert judgments than general-purpose LLMs.",
+    "pdf_page": 5
+   },
+   "found": true
+  },
+  {
+   "id": "C2",
+   "section": "Discussion",
+   "text": "Specialized fine-tuning on peer review data helps overcome the tendency of general-purpose LLMs to produce overly favorable assessments.",
+   "answers_QUE": [
+    "Q2",
+    "Q4"
+   ],
+   "supports": [
+    "F3"
+   ],
+   "span": {
+    "text": "This suggests that specialized training on peer review data helps overcome the tendency of LLMs to be overly favorable - a critical feature for providing constructive feedback that can help improve papers.",
+    "pdf_page": 5
+   },
+   "found": true
+  },
+  {
+   "id": "C3",
+   "section": "Discussion",
+   "text": "Specialized training on peer review data may be more important than model scale for review alignment, although scaling up the base LLM could yield further improvements.",
+   "answers_QUE": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+   ],
+   "supports": [
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+   ],
+   "span": {
+    "text": "While larger models might achieve better results, our evaluation suggests that specialized training on peer review data could be more important than the model scale.",
+    "pdf_page": 5
+   },
+   "found": true
+  },
+  {
+   "id": "C4",
+   "section": "Conclusion",
+   "text": "Through fine-tuning on expert reviews, OpenReviewer produces more realistic and critical reviews than general-purpose LLMs.",
+   "answers_QUE": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+   ],
+   "supports": [
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+   ],
+   "span": {
+    "text": "Through careful fine-tuning on expert reviews and evaluation against multiple baselines, we demonstrated that OpenReviewer produces more realistic and critical reviews than general-purpose LLMs.",
+    "pdf_page": 6
+   },
+   "found": true
+  }
+ ],
+ "not_reported": [
+  "Inference time or latency per generated paper review for OpenReviewer or baseline LLMs",
+  "Monetary cost of training (64 A100 GPUs for 34 hours) and commercial API evaluation costs (GPT-4o, Claude-3.5-Sonnet, and GPT-4o judge)",
+  "Definition of the '±' dispersion values in Tables 1 and 2 (e.g., standard deviation vs. standard error vs. confidence interval)",
+  "Statistical significance tests, p-values, or confidence intervals for pairwise model comparisons",
+  "Human inter-reviewer agreement or human-to-human baseline EM and Avg. Error on the 400 test papers",
+  "Breakdown of the 400 test papers between NeurIPS 2024 and ICLR 2025, and number of human reviews per test paper",
+  "Venue-by-venue and year-by-year counts of the training dataset and exact number of unique papers remaining after filtering to ~79K reviews",
+  "Proportion of non-anonymized versus double-blind submissions in the training and test sets",
+  "Whether A/B review presentation order was randomized or swapped to mitigate position bias in the GPT-4o LLM-as-a-judge evaluation",
+  "Validation of GPT-4o judge agreement with human meta-reviewers",
+  "Dates when training and evaluation experiments were run"
+ ]
+}

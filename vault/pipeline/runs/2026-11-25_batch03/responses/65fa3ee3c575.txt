@@ -1,0 +1,29 @@
+```json
+{"ratings": [
+{"signal": "construct-validity", "rating": "some-concerns", "quote": "While their RoB assessment is certainly not a reference standard and can be quite poor for some domains such as confounding", "locator": "Discussion, p.4"},
+{"signal": "internal-validity", "rating": "some-concerns", "quote": "We also had to use ChatGPT to translate a few studies published in languages other than English, truncate text when it was too lengthy and convert files format, all may have affected RoB judgements.", "locator": "Discussion, p.4"},
+{"signal": "external-validity", "rating": "some-concerns", "quote": "GPT-4 model accessed via the ChatGPT plus version.", "locator": "Applying the proposed framework to the case study, p.3, Table 2"},
+{"signal": "statistical-rigor", "rating": "high-risk", "quote": "We measured the agreement between Cochrane reviewers and GPT-4 comparing the ordinal judgements about RoB using raw per cent agreement, weighted Cohen’s kappa and Kendall’s τ for correlation.", "locator": "Methods, Statistical analysis, p.2"},
+{"signal": "reproducibility", "rating": "some-concerns", "quote": "Data are available upon reasonable request. Search strategy, selection process flowchart, prompts and boxes containing included SRs and studies are available in the appendix.", "locator": "Data availability statement, p.4"},
+{"signal": "baseline-adequacy", "rating": "partial", "quote": "the rigorous and multidomain evaluation conducted by pairs of independent reviewers in these reviews makes them a reasonable comparison for novel LLM application", "locator": "Discussion, p.4"},
+{"signal": "human-baseline", "rating": "partial", "quote": "Human role: duplication of the assessment (by original Cochrane review authors).", "locator": "Applying the proposed framework to the case study, p.3, Table 2"},
+{"signal": "train-dev-test", "rating": "not-addressed", "quote": "The processes of data entry and prompt development were done iteratively until data were appropriately uploaded and a sensical output was obtained (ie, these processes were not prespecified).", "locator": "Methods, Data entry into ChatGPT, p.2"},
+{"signal": "ablation-experiments", "rating": "not-addressed", "quote": "none", "locator": "Results, p.2"},
+{"signal": "prompt-engineering", "rating": "addressed", "quote": "Prompts used to instruct ChatGPT are presented in the appendix.", "locator": "Methods, Data entry into ChatGPT, p.2"},
+{"signal": "confidence-intervals", "rating": "not-addressed", "quote": "none", "locator": "Results, p.2, Table 1"},
+{"signal": "chance-corrected-metrics", "rating": "addressed", "quote": "Kappa coefficient was low across all domains.", "locator": "Results, p.2, Table 1"},
+{"signal": "multiple-comparisons", "rating": "not-addressed", "quote": "none", "locator": "Methods, Statistical analysis, p.2"},
+{"signal": "data-leakage", "rating": "not-addressed", "quote": "none", "locator": "Discussion, p.4"},
+{"signal": "statistical-power", "rating": "not-addressed", "quote": "none", "locator": "Methods, Statistical analysis, p.2"},
+{"signal": "effect-size", "rating": "addressed", "quote": "Raw agreement about the overall risk of bias across domains was 61% (Kendall coefficient=0.35).", "locator": "Abstract, p.1"},
+{"signal": "exact-p-values", "rating": "not-addressed", "quote": "none", "locator": "Results, p.2, Table 1"},
+{"signal": "spin", "rating": "partial", "quote": "While GPT-4 is not without its limitations, its ability to assist in complex tasks under human supervision makes it a promising tool for assessing RoB in systematic reviews.", "locator": "Conclusion, p.4"},
+{"signal": "registration", "rating": "not-disclosed", "quote": "none", "locator": "Methods, p.2"},
+{"signal": "protocol", "rating": "not-disclosed", "quote": "none", "locator": "Methods, p.2"},
+{"signal": "ethical-approval", "rating": "not-applicable", "quote": "Ethics approval Not applicable.", "locator": "Ethics approval, p.4"},
+{"signal": "funding-disclosure", "rating": "disclosed", "quote": "The authors have not declared a specific grant for this research from any funding agency in the public, commercial or not-for-profit sectors.", "locator": "Funding, p.4"},
+{"signal": "coi-disclosure", "rating": "disclosed", "quote": "Competing interests None declared.", "locator": "Competing interests, p.4"},
+{"signal": "code-check", "rating": "not-addressed", "quote": "Analysis was conducted using R software package", "locator": "Methods, Statistical analysis, p.2"},
+{"signal": "data-repo-check", "rating": "not-addressed", "quote": "Analysed datasheet is available upon request.", "locator": "Data availability statement, p.4"}
+]}
+```

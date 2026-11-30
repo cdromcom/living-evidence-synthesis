@@ -1,0 +1,7 @@
+The two questions differ in one detail. Q012 asks about a fine-tuned LLM, while Q016 asks about an LLM in general, with no mention of fine-tuning. Both come from the same paper and ask about the same capability: predicting which of two LLM responses a human would prefer. The measured outcome (accuracy) and the subject (an LLM judging pairs of outputs) are the same.
+
+Whether the fine-tuning detail matters is the open point. Q016 is broader and could include a fine-tuned model. Q012 is a narrower case of Q016. The rules say to split when there is a subtle difference in method or population. But the instruction also says to name the capability, not the method. Fine-tuning is a method, so the capability is the same in both. I will merge them as duplicates, and the unified question will leave out the method.
+
+```json
+{"subgroups":[{"members":["Q012","Q016"],"unified_question":"How accurately can a language model predict which of two AI responses a person would prefer?","relation":"duplicate","reason":"Both ask how accurately a language model predicts human preferences between pairs of AI responses, and the fine-tuning mention in one is a method detail, not a different capability."}]}
+```

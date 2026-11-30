@@ -1,0 +1,855 @@
+{
+ "raw": [
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "construct-validity",
+   "rater": "neon",
+   "counted": true,
+   "rating": "high-risk",
+   "quote": "The evaluators were asked which of the two reviews for each paper they preferred. Therefore, this methodology evaluates the relative quality of each reviewer as determined by human evaluators through a series of one-on-one comparisons.",
+   "locator": "Section 3, PDF p. 4",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "internal-validity",
+   "rater": "neon",
+   "counted": true,
+   "rating": "high-risk",
+   "quote": "Eight error and shortcoming types are introduced using GPT-4, ethical errors are introduced manually, and citations are removed by pattern matching.",
+   "locator": "Appendix H, PDF p. 18, Table 6",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "external-validity",
+   "rater": "neon",
+   "counted": true,
+   "rating": "high-risk",
+   "quote": "The human review writer is an ICLR 2023 reviewer. Table 5 shows the average evaluation results on a randomized sample of 5% of the papers evaluated by human experts.",
+   "locator": "Appendix E, PDF p. 14, Table 5",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "statistical-rigor",
+   "rater": "neon",
+   "counted": true,
+   "rating": "high-risk",
+   "quote": "The resulting Bradley Terry coefficients and ranking of reviewer for our results are shown in Table 1.",
+   "locator": "Section 3, PDF p. 5, Table 1",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "reproducibility",
+   "rater": "neon",
+   "counted": true,
+   "rating": "high-risk",
+   "quote": "The supplementary materials consist of 20 Appendices including dataset details, user interface and feedback, prompts, example papers, review questions and scores, evaluation results, and code.",
+   "locator": "Section 1, PDF p. 2",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "baseline-adequacy",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "quote": "Each paper was randomly assigned two reviewers from the list of five potential reviewers: Human, GPT-4 (Turbo-2024-04-09), Claude 3 Opus, Gemini Pro (Bard), and Command R+.",
+   "locator": "Section 3, PDF p. 4",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "human-baseline",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "quote": "To evaluate the quality of the LLM-generated reviews, five expert evaluators were provided with 150 papers together with two anonymous reviews for each paper.",
+   "locator": "Section 3, PDF p. 4",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "train-dev-test",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "Appendix N, PDF p. 38",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "ablation-experiments",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "quote": "P1, P2, P3, P4, P5 ablate the increasing documents used in the GPT-4 context prompt. P1 includes the full paper text (P) and conference review form (RF). P2 adds the reviewer guide (RG). P3 adds the code of ethics (CE) and code of conduct (CC). P4 adds guidelines for the area chair (AC). P5 adds the statistics of the previous year’s conference.",
+   "locator": "Appendix D, PDF p. 13, Fig 14",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "prompt-engineering",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "quote": "Figure 28: LLM editorial process: Using the GPT-4 to play different roles as described in Table 8 and simulating of the human editorial process given corresponding prompts described in Table 9 and the Appendix.",
+   "locator": "Appendix J, PDF p. 30, Fig 28",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "confidence-intervals",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "quote": "Figure 14 shows the average and standard deviation scores of the human reviewers and LLM review for paper correctness, technical novelty and significance, empirical novelty and significance, overall recommendation score, and confidence.",
+   "locator": "Appendix D, PDF p. 13, Fig 14",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "chance-corrected-metrics",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "Appendix E, PDF p. 14",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "multiple-comparisons",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "Section 3, PDF p. 4",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "data-leakage",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "Appendix B, PDF p. 10, Table 3",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "statistical-power",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "Section 3, PDF p. 4",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "effect-size",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "quote": "Figure 17 shows the difference in LLM review scores for various error and shortcoming categories compared to the LLM review scores without errors.",
+   "locator": "Appendix G, PDF p. 15, Fig 17",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "exact-p-values",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "Section 3, PDF p. 5",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "spin",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "We artificially introduce errors into papers and analyze the LLM’s responses to identify limitations, use adaptive review questions, meta prompting, role-playing, integrate visual and textual analysis, use venue-specific reviewing materials, and predict human preferences, improving upon the limitations of the traditional review processes.",
+   "locator": "Abstract, PDF p. 1",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "registration",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-disclosed",
+   "quote": "none",
+   "locator": "Section 3, PDF p. 4",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "protocol",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-disclosed",
+   "quote": "none",
+   "locator": "Section 3, PDF p. 4",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "ethical-approval",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-disclosed",
+   "quote": "none",
+   "locator": "Section 3, PDF p. 4",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "funding-disclosure",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-disclosed",
+   "quote": "none",
+   "locator": "Section 6, PDF p. 7",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "coi-disclosure",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-disclosed",
+   "quote": "none",
+   "locator": "Section 6, PDF p. 7",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "code-check",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "quote": "Listing 1: Compute win rate matrix from preferences.",
+   "locator": "Appendix P, PDF p. 40",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "data-repo-check",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "Appendix B, PDF p. 10",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "construct-validity",
+   "rater": "opus",
+   "counted": true,
+   "rating": "some-concerns",
+   "quote": "a set of judges: human experts or LLM, who then vote on which review they find more insightful and valuable.",
+   "locator": "Section 2 Reviewer Arena, PDF p. 4",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "internal-validity",
+   "rater": "opus",
+   "counted": true,
+   "rating": "high-risk",
+   "quote": "Inspired by autoevaluation we repeat our evaluation using GPT-4 for providing preferences.",
+   "locator": "Section 3 Anonymous Human and LLM Evaluation, PDF p. 5",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "external-validity",
+   "rater": "opus",
+   "counted": true,
+   "rating": "high-risk",
+   "quote": "The human reviews were obtained from OpenReview submissions.",
+   "locator": "Section 3 Anonymous Human and LLM Evaluation, PDF p. 4",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "statistical-rigor",
+   "rater": "opus",
+   "counted": true,
+   "rating": "high-risk",
+   "quote": "Once the BT coefficients ξ are estimated, competitors are ranked from strongest to weakest based on these coefficients.",
+   "locator": "Section 3, PDF p. 5, Table 1",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "reproducibility",
+   "rater": "opus",
+   "counted": true,
+   "rating": "high-risk",
+   "quote": "Ethical concerns are introduced manually since GPT-4 does not introduce such errors.",
+   "locator": "Section 3 Automatic Discovery of LLM Review Limitations, PDF p. 6",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "baseline-adequacy",
+   "rater": "opus",
+   "counted": true,
+   "rating": "partial",
+   "quote": "Each paper was randomly assigned two reviewers from the list of five potential reviewers: Human, GPT-4 (Turbo-2024-04-09), Claude 3 Opus, Gemini Pro (Bard), and Command R+.",
+   "locator": "Section 3 Anonymous Human and LLM Evaluation, PDF p. 4",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "human-baseline",
+   "rater": "opus",
+   "counted": true,
+   "rating": "partial",
+   "quote": "five expert evaluators were provided with 150 papers together with two anonymous reviews for each paper.",
+   "locator": "Section 3 Anonymous Human and LLM Evaluation, PDF p. 4",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "train-dev-test",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "We generate three datasets by data augmentation applied to the original competition training dataset",
+   "locator": "Appendix N, PDF p. 38",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "ablation-experiments",
+   "rater": "opus",
+   "counted": true,
+   "rating": "addressed",
+   "quote": "P1, P2, P3, P4, P5 ablate the increasing documents used in the GPT-4 context prompt.",
+   "locator": "Appendix D, PDF p. 13, Fig 14",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "prompt-engineering",
+   "rater": "opus",
+   "counted": true,
+   "rating": "partial",
+   "quote": "Figure 29: Meta prompt for editorial review process.",
+   "locator": "Appendix J, PDF p. 32, Fig 29",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "confidence-intervals",
+   "rater": "opus",
+   "counted": true,
+   "rating": "partial",
+   "quote": "4.80±0.39",
+   "locator": "Appendix E, PDF p. 14, Table 5",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "chance-corrected-metrics",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "multiple-comparisons",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "data-leakage",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "statistical-power",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "effect-size",
+   "rater": "opus",
+   "counted": true,
+   "rating": "partial",
+   "quote": "the LLM has an average recommendation of 7.21, higher than the human reviewers.",
+   "locator": "Appendix D, PDF p. 13",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "exact-p-values",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "spin",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "Our analysis reveals that the system facilitates a more efficient review process and enhances the accessibility and quality of academic literature for both authors and the broader scholarly community.",
+   "locator": "Section 6 Conclusions, PDF p. 7",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "registration",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-disclosed",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "protocol",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-disclosed",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "ethical-approval",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-disclosed",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "funding-disclosure",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-disclosed",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "coi-disclosure",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-disclosed",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "code-check",
+   "rater": "opus",
+   "counted": true,
+   "rating": "partial",
+   "quote": "Listing 1: Compute win rate matrix from preferences.",
+   "locator": "Appendix P, PDF p. 40",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "data-repo-check",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "We make the reviews of publicly available arXiv and open-access Nature journal papers available online",
+   "locator": "Abstract, PDF p. 1",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "construct-validity",
+   "rater": "sol",
+   "counted": true,
+   "rating": "some-concerns",
+   "quote": "The evaluators were asked which of the two reviews for each paper they preferred.",
+   "locator": "Section 3, PDF p. 4; Appendix E, Table 5, PDF p. 14",
+   "quote_found": true,
+   "reason": "Blind expert preferences and rubric ratings capture perceived usefulness and specificity, but they do not directly establish factual accuracy or fairness."
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "ablation-experiments",
+   "rater": "sol",
+   "counted": true,
+   "rating": "addressed",
+   "quote": "P1, P2, P3, P4, P5 ablate the increasing documents used in the GPT-4 context prompt.",
+   "locator": "Appendix D, Figure 14, PDF p. 13",
+   "quote_found": true,
+   "reason": "The paper reports review-score means and standard deviations across five nested prompt configurations, providing a sensitivity analysis even though not every document's independent effect is isolated."
+  }
+ ],
+ "aggregate": [
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "construct-validity",
+   "votes": {
+    "high-risk": 1,
+    "some-concerns": 2
+   },
+   "majority": "some-concerns",
+   "agreement": "Sol sided with one rater",
+   "adjudicated": true,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "internal-validity",
+   "votes": {
+    "high-risk": 2
+   },
+   "majority": "high-risk",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "external-validity",
+   "votes": {
+    "high-risk": 2
+   },
+   "majority": "high-risk",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "statistical-rigor",
+   "votes": {
+    "high-risk": 2
+   },
+   "majority": "high-risk",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "reproducibility",
+   "votes": {
+    "high-risk": 2
+   },
+   "majority": "high-risk",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "baseline-adequacy",
+   "votes": {
+    "partial": 2
+   },
+   "majority": "partial",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "human-baseline",
+   "votes": {
+    "partial": 2
+   },
+   "majority": "partial",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "train-dev-test",
+   "votes": {
+    "not-addressed": 2
+   },
+   "majority": "not-addressed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "ablation-experiments",
+   "votes": {
+    "partial": 1,
+    "addressed": 2
+   },
+   "majority": "addressed",
+   "agreement": "Sol sided with one rater",
+   "adjudicated": true,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "prompt-engineering",
+   "votes": {
+    "partial": 2
+   },
+   "majority": "partial",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "confidence-intervals",
+   "votes": {
+    "partial": 2
+   },
+   "majority": "partial",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "chance-corrected-metrics",
+   "votes": {
+    "not-addressed": 2
+   },
+   "majority": "not-addressed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "multiple-comparisons",
+   "votes": {
+    "not-addressed": 2
+   },
+   "majority": "not-addressed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "data-leakage",
+   "votes": {
+    "not-addressed": 2
+   },
+   "majority": "not-addressed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "statistical-power",
+   "votes": {
+    "not-addressed": 2
+   },
+   "majority": "not-addressed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "effect-size",
+   "votes": {
+    "partial": 2
+   },
+   "majority": "partial",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "exact-p-values",
+   "votes": {
+    "not-addressed": 2
+   },
+   "majority": "not-addressed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "spin",
+   "votes": {
+    "not-addressed": 2
+   },
+   "majority": "not-addressed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "registration",
+   "votes": {
+    "not-disclosed": 2
+   },
+   "majority": "not-disclosed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "protocol",
+   "votes": {
+    "not-disclosed": 2
+   },
+   "majority": "not-disclosed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "ethical-approval",
+   "votes": {
+    "not-disclosed": 2
+   },
+   "majority": "not-disclosed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "funding-disclosure",
+   "votes": {
+    "not-disclosed": 2
+   },
+   "majority": "not-disclosed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "coi-disclosure",
+   "votes": {
+    "not-disclosed": 2
+   },
+   "majority": "not-disclosed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "code-check",
+   "votes": {
+    "partial": 2
+   },
+   "majority": "partial",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "data-repo-check",
+   "votes": {
+    "not-addressed": 2
+   },
+   "majority": "not-addressed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F5",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop names PRISMA, AMSTAR, and PRECIS-2 but does not explicitly state how the averages were calculated across them.",
+      "reason": "Both quoted spans are fully visible, all five accuracy and kappa values match, and Claude-3-Opus has the highest average accuracy."
+    }
+  ]
+}

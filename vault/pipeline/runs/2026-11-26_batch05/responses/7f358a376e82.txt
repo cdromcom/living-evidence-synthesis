@@ -1,0 +1,125 @@
+{
+  "nodes": [
+    {
+      "id": "E-F1",
+      "type": "EVD",
+      "source_id": "F1",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q4", "Q-Q6"],
+      "supports_EVD": [],
+      "statement": "Bespoke GAR (GPT-4o-mini) reviewed 200 OpenReview research reports. GPT-4o ranked its reviews first, ahead of human reviews and all AI baselines (Bradley-Terry score = 0.684 for GAR, 0.523 for humans).",
+      "quote": "GAR leads with a score of 0.684, outperforming the human reviewer at 0.523. AI-Scientist and ReviewerGPT achieve scores of 0.242 and 0.000, respectively, while OpenReviewer records the lowest score of -0.632.",
+      "page": "11"
+    },
+    {
+      "id": "E-F2",
+      "type": "EVD",
+      "source_id": "F2",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q4", "Q-Q6"],
+      "supports_EVD": [],
+      "statement": "Bespoke GAR (GPT-4o-mini) reviewed 200 OpenReview research reports. In GPT-4o comparisons, GAR beat all rivals (win rates = 0.56 vs humans, 0.62 vs AI-Scientist, 0.65 vs ReviewerGPT, 0.77 vs AI-Review, 0.80 vs OpenReviewer).",
+      "quote": "Figure 2: Win rates between six types of reviews (five LLM-generated and a human reviewer) based on GPT-4 preferences.",
+      "page": "10"
+    },
+    {
+      "id": "E-F3",
+      "type": "EVD",
+      "source_id": "F3",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q4", "Q-Q6"],
+      "supports_EVD": [],
+      "statement": "Bespoke GAR (GPT-4o-mini) reviewed 200 OpenReview research reports. Five human experts ranked its reviews above human reviews and all AI baselines (Bradley-Terry score = 0.143 for GAR, 0.112 for humans, 0 or lower for AI baselines).",
+      "quote": "Similarly with LLM preferences, GAR achieves a top score of 0.143, higher than the human reviewers. On the other hand, baseline methods underperformed (≤ 0) compared to human reviewers (0.112).",
+      "page": "11"
+    },
+    {
+      "id": "E-F4",
+      "type": "EVD",
+      "source_id": "F4",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q5", "Q-Q6"],
+      "supports_EVD": [],
+      "statement": "Bespoke fixed-threshold GAR predicted acceptance of NeurIPS 2023 and ICLR 2022 and 2023 research reports (mean F1 score = 0.66 for fixed-threshold GAR, not standard GAR; 0.54 for AI-Scientist; 0.49 for a separate human benchmark).",
+      "quote": "including AI-Scientist (0.54) with an average f1 score of 0.66.",
+      "page": "11"
+    },
+    {
+      "id": "E-F5",
+      "type": "EVD",
+      "source_id": "F5",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q5", "Q-Q6"],
+      "supports_EVD": [],
+      "statement": "Bespoke GAR (GPT-4o-mini) predicted acceptance of 1,000 NeurIPS 2023 research reports (F1 score = 0.62 fixed-threshold, 0.61 standard). Standard GAR trailed the separate human benchmark (balanced accuracy = 0.64 vs 0.66).",
+      "quote": "GAR> 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05",
+      "page": "12"
+    },
+    {
+      "id": "E-F6",
+      "type": "EVD",
+      "source_id": "F6",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q5", "Q-Q6"],
+      "supports_EVD": [],
+      "statement": "Bespoke GAR (GPT-4o-mini) predicted acceptance of 1,000 ICLR 2022 research reports. Fixed-threshold GAR led standard GAR and AI-Scientist (F1 score = 0.67 ± 0.06, 0.66 ± 0.05, and 0.57 ± 0.05, respectively).",
+      "quote": "GAR> 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05",
+      "page": "12"
+    },
+    {
+      "id": "E-F7",
+      "type": "EVD",
+      "source_id": "F7",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q5", "Q-Q6"],
+      "supports_EVD": [],
+      "statement": "Bespoke GAR (GPT-4o-mini) predicted acceptance of 1,000 ICLR 2023 research reports. Fixed-threshold GAR led standard GAR and AI-Scientist (F1 score = 0.69 ± 0.05, 0.60 ± 0.04, and 0.55 ± 0.06, respectively).",
+      "quote": "GAR> 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05",
+      "page": "12"
+    },
+    {
+      "id": "E-F12",
+      "type": "EVD",
+      "source_id": "F12",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q3", "Q-Q7"],
+      "supports_EVD": [],
+      "statement": "Bespoke GAR predicted acceptance of NeurIPS and ICLR research reports. Expert personas beat novice and intermediate personas on balanced accuracy but trailed intermediate personas at fixed threshold on ICLR 22 (F1 score = 0.63 vs 0.64).",
+      "quote": "Performance for predicting the acceptance of manuscripts with varying levels of review expertise.",
+      "page": "14"
+    },
+    {
+      "id": "E-F13",
+      "type": "EVD",
+      "source_id": "F13",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q4", "Q-Q6"],
+      "supports_EVD": [],
+      "statement": "Bespoke GAR (GPT-4o-mini) scored 1,000 ICLR 2023 research reports. Its ratings correlated most strongly with human ratings among the AI systems (Pearson correlation = 0.78 for presentation, 0.72 for soundness, 0.62 for contribution).",
+      "quote": "As illustrated in Figure 4, GAR demonstrates high correlation coefficients across all criteria, suggesting that the LLM-based reviewer aligns closely with human reviewers.",
+      "page": "14"
+    },
+    {
+      "id": "E-F14",
+      "type": "EVD",
+      "source_id": "F14",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q4", "Q-Q6"],
+      "supports_EVD": [],
+      "statement": "GPT-4o rated bespoke GAR (GPT-4o-mini) reviews of NeurIPS and ICLR research reports more human-like than AI baselines (5-point human-likeness score = 3.89, 4.02, 3.99 for GAR vs 3.34, 3.39, 3.38 for AI-Scientist).",
+      "quote": "GAR 3.89 ± 0.11* 4.02 ± 0.10* 3.99 ± 0.09*",
+      "page": "15"
+    },
+    {
+      "id": "E-F15",
+      "type": "EVD",
+      "source_id": "F15",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q4", "Q-Q6"],
+      "supports_EVD": [],
+      "statement": "Bespoke GAR reviews of research reports mentioned implications more and novelty less than human reviews, but were closer to human frequencies than AI-Review (log frequency ratios = 0.30 and -0.33 for GAR vs 0.82 and -0.79 for AI-Review).",
+      "quote": "Notably, GAR emphasizes Implications of the Research with a log frequency ratio of 0.3, indicating a slightly higher likelihood compared to human reviewers, and maintains moderate alignment for Add experiments on more datasets (0.13). However, GAR underrepresents aspects such as Missing Citations (-0.11) and Novelty (-0.33)",
+      "page": "16"
+    }
+  ]
+}

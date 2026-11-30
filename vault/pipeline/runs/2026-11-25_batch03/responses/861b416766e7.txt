@@ -1,0 +1,179 @@
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "quote": "Each entry is manually labeled by one computer science graduate student (first author of the present paper)",
+      "locator": "Section 4.1, p. 27",
+      "reason": "The checklist benchmark relies on one annotator who sometimes deferred to author answers, and the abstract comparisons measure a narrower skill than evaluating full papers."
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "some-concerns",
+      "quote": "we consider it as a ✓ if any of the responses to any of the prompts was a ✓",
+      "locator": "Section 3.2, p. 5",
+      "reason": "The scoring rule measures whether any attempt detects the planted error rather than single-review reliability, and the other models were tested only with the direct prompt."
+    },
+    {
+      "signal": "external-validity",
+      "rating": "high-risk",
+      "quote": "However, the quantity of such papers is quite limited, and we advocate for the development of larger datasets specifically tailored for peer review tasks.",
+      "locator": "Section 6, p. 49",
+      "reason": "Small handcrafted benchmarks and a selected sample of NeurIPS checklist items marked Yes do not establish generalization to routine peer review."
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "some-concerns",
+      "quote": "We found that compared to the hand-labeled ground truth, GPT-4 achieves 86.6% accuracy across 119 examples.",
+      "locator": "Section 4.2, p. 28",
+      "reason": "The reported counts and scoring rules are useful descriptively, but the study does not quantify uncertainty or account for checklist items clustered within papers."
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "some-concerns",
+      "quote": "For this section’s experiments, we access the GPT-4 model through ChatGPT (May 3 and May 12 builds)",
+      "locator": "Section 3.1, p. 5",
+      "reason": "The prompts, benchmark materials, and outputs support inspection, but exact reruns depend on access to historical proprietary model builds."
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "partial",
+      "quote": "None of these models were able to identify the error in any of the papers.",
+      "locator": "Section 3.2, p. 5",
+      "reason": "The paper compares other models and author checklist responses, but competitor models receive only the direct prompt and there is no matched human reviewer comparison."
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "partial",
+      "quote": "coincidentally, 86.6% of author responses matched our ground truth label",
+      "locator": "Section 1, p. 2",
+      "reason": "Author answers provide a human comparison for the checklist task, but authors had different information and no independent reviewer group performed the same tasks."
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "partial",
+      "quote": "for a separate NeurIPS 2022 paper and for one checklist question from each checklist category, we evaluated GPT-4’s responses varying the temperature hyperparameter",
+      "locator": "Section 4.1, p. 28",
+      "reason": "The checklist tuning pilot uses a separate paper, but the study does not document a full training, development, and test split for the pretrained model."
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "addressed",
+      "quote": "We subsequently tried giving this pair of abstracts as input to the LLM but with the same algorithm name in both abstracts",
+      "locator": "Section 5.3.8, p. 45",
+      "reason": "The study reports a targeted ablation of the algorithm-name difference as well as comparisons across prompt formats and a hyperparameter sensitivity pilot."
+    },
+    {
+      "signal": "prompt-engineering",
+      "rating": "addressed",
+      "quote": "We provide the checklist and prompts associated with each checklist item in Appendix B.2.",
+      "locator": "Section 4.1, p. 28",
+      "reason": "The paper provides prompt templates, item-specific wording, and the pilot rationale for using targeted questions instead of requesting a general review."
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "not-addressed",
+      "quote": "none",
+      "locator": "Sections 3.2, 4.2, and 5.2, pp. 5, 28–29, and 33–34",
+      "reason": "The paper reports individual runs and aggregate scores but no confidence intervals or other quantified uncertainty for the key estimates."
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "not-addressed",
+      "quote": "none",
+      "locator": "Section 4.2, pp. 28–29",
+      "reason": "The checklist evaluation reports raw accuracy against manual labels, not a chance-corrected metric."
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "not-addressed",
+      "quote": "none",
+      "locator": "Sections 3.2, 4.2, and 5.2, pp. 5, 28–29, and 33–34",
+      "reason": "The evaluations are descriptive and report no multiple-testing procedure; aggregating responses is a scoring rule, not a multiplicity adjustment."
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "partial",
+      "quote": "The papers we selected were published in NeurIPS after the GPT-4 training data cutoff, so it is unlikely that the model had previously seen their checklists.",
+      "locator": "Section 4.1, p. 27",
+      "reason": "The authors used handcrafted examples and post-cutoff publication dates to reduce contamination risk, but did not independently verify that the evaluation content was absent from training."
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "not-addressed",
+      "quote": "none",
+      "locator": "Sections 3.1, 4.1, and 5.1, pp. 4–5, 27–28, and 33",
+      "reason": "The paper provides no power analysis for its own experiments."
+    },
+    {
+      "signal": "effect-size",
+      "rating": "not-addressed",
+      "quote": "none",
+      "locator": "Sections 3.2, 4.2, and 5.2, pp. 5, 28–29, and 33–34",
+      "reason": "The paper gives descriptive counts, accuracies, and disagreement rates but does not report explicit effect-size estimates for the main comparisons."
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "not-addressed",
+      "quote": "none",
+      "locator": "Sections 3.2, 4.2, and 5.2, pp. 5, 28–29, and 33–34",
+      "reason": "The exact p-values in the constructed abstracts are test inputs, not results of statistical tests on the paper’s own experiments."
+    },
+    {
+      "signal": "spin",
+      "rating": "partial",
+      "quote": "prompting with a specific question (e.g., to identify errors) outperforms prompting to simply write a review",
+      "locator": "Abstract, p. 1",
+      "reason": "The overall conclusion is cautious, but the abstract generalizes the prompt comparison from a single pilot paper, and the introduction compares GPT-4 with human reviewers from separate studies."
+    },
+    {
+      "signal": "registration",
+      "rating": "not-disclosed",
+      "quote": "none",
+      "locator": "Sections 3.1, 4.1, and 5.1, pp. 4–5, 27–28, and 33",
+      "reason": "No preregistration is disclosed for the actual study; the preregistration mentioned in a constructed abstract is not evidence of one."
+    },
+    {
+      "signal": "protocol",
+      "rating": "not-disclosed",
+      "quote": "none",
+      "locator": "Sections 3.1, 4.1, and 5.1, pp. 4–5, 27–28, and 33",
+      "reason": "The paper describes the experimental procedures but does not identify a separately available study protocol."
+    },
+    {
+      "signal": "ethical-approval",
+      "rating": "not-applicable",
+      "quote": "none",
+      "locator": "Sections 3.1, 4.1, and 5.1, pp. 4–5, 27–28, and 33",
+      "reason": "The reported experiments evaluate model outputs using constructed or publicly available materials and do not recruit human participants."
+    },
+    {
+      "signal": "funding-disclosure",
+      "rating": "disclosed",
+      "quote": "This work was supported by NSF CAREER 1942124.",
+      "locator": "Acknowledgments, p. 49",
+      "reason": "The paper identifies the funding agency and award number."
+    },
+    {
+      "signal": "coi-disclosure",
+      "rating": "not-disclosed",
+      "quote": "none",
+      "locator": "Acknowledgments, p. 49",
+      "reason": "The paper discloses funding but does not provide a conflict-of-interest declaration."
+    },
+    {
+      "signal": "code-check",
+      "rating": "partial",
+      "quote": "More details on the code implementation, manual labels, the pilot, and all of GPT-4’s responses in the experiment are available at https://github.com/niharshah/ReviewerGPT2023.",
+      "locator": "Section 4.1, p. 28",
+      "reason": "The paper links implementation materials but does not report an independent code check or successful rerun."
+    },
+    {
+      "signal": "data-repo-check",
+      "rating": "addressed",
+      "quote": "More details on the code implementation, manual labels, the pilot, and all of GPT-4’s responses in the experiment are available at https://github.com/niharshah/ReviewerGPT2023.",
+      "locator": "Section 4.1, p. 28",
+      "reason": "The paper gives a public repository URL and states that the manual labels and model responses are available there."
+    }
+  ]
+}

@@ -1,0 +1,611 @@
+[
+ {
+  "ck": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "id": "F1",
+  "tier": "primary",
+  "statement": "Few-shot GPT-4 in-context learning (using citance and top-5 retrieved evidence sentences) achieved the highest non-oracle micro-F1 (0.65), ACCURATE F1 (0.80; recall 0.90), and IRRELEVANT F1 (0.48), differing significantly from baseline MultiVerS (P <= 0.001) and top-20 MultiVerS (P <= 0.05), but performed very poorly on NOT_ACCURATE (0.09 F1; 0.45 macro-F1).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9928206305516247,
+    "fidelity": 0.8673048919374576,
+    "quote_grounding": 0.9763540519141399,
+    "table_figure_grounding": 0.9428648283055562,
+    "_tokens": 1086
+   },
+   "liquid": {
+    "relevancy": 0.9253664282624825,
+    "fidelity": 0.8220510071469347,
+    "quote_grounding": 0.82205100026024,
+    "table_figure_grounding": 0.9144721703703093,
+    "_tokens": 1011
+   },
+   "jev": {
+    "error": "HTTP 400: {\"detail\":{\"error_type\":\"api_usage_error\",\"message\":\"Unknown model: jev-1.14.0\"}}",
+    "_tokens": 0
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.959,
+    "fidelity": 0.845,
+    "quote_grounding": 0.899,
+    "table_figure_grounding": 0.929
+   },
+   "score": 0.845,
+   "spread": 0.154
+  },
+  "why_vision": [
+   "flagged: number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch01/Sarol-et-al-2024-Assessing-citation-integrity/crops/F1.png",
+  "sol": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": true,
+   "table_or_figure_supports": true,
+   "supports_statement": false,
+   "overall": "fail",
+   "reason": "The crop shows the quoted GPT-4 scores and significance tests, but it omits the comparison rows needed to verify all the claimed non-oracle rankings, and 0.45 is the overall macro-F1, not a NOT_ACCURATE score."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": true,
+   "table_or_figure_supports": false,
+   "supports_statement": false,
+   "overall": "fail",
+   "reason": "The highlighted text and the GPT-4 table row (ACC 0.80, N_ACC 0.09, 0.65/0.45, IRR 0.48, with the bold best values) are fully visible, but the crop cuts off the table's column headers and the other models' rows, so it cannot confirm the micro/macro-F1 labels or the 'highest non-oracle' ranking, and the statement wrongly attaches the overall macro-F1 of 0.45 to NOT_ACCURATE."
+  },
+  "final": "fail"
+ },
+ {
+  "ck": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "id": "F2",
+  "tier": "primary",
+  "statement": "Few-shot GPT-3.5-turbo-0613 in-context learning (using citance and top-5 retrieved evidence sentences) yielded 0.57 micro-F1 and 0.38 macro-F1 (0.73 ACCURATE F1, 0.05 NOT_ACCURATE F1, 0.34 IRRELEVANT F1), with differences from MultiVerS models not statistically significant.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9926281194697159,
+    "fidelity": 0.9613488688782096,
+    "quote_grounding": 0.9928816791767501,
+    "table_figure_grounding": 0.9595147196651301,
+    "_tokens": 866
+   },
+   "liquid": {
+    "relevancy": 0.9182549579996951,
+    "fidelity": 0.8553419880135782,
+    "quote_grounding": 0.9218847234232428,
+    "table_figure_grounding": 0.9182549606500406,
+    "_tokens": 803
+   },
+   "jev": {
+    "error": "HTTP 400: {\"detail\":{\"error_type\":\"api_usage_error\",\"message\":\"Unknown model: jev-1.14.0\"}}",
+    "_tokens": 0
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.955,
+    "fidelity": 0.908,
+    "quote_grounding": 0.957,
+    "table_figure_grounding": 0.939
+   },
+   "score": 0.908,
+   "spread": 0.106
+  },
+  "why_vision": [],
+  "sampled": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "id": "F3",
+  "tier": "primary",
+  "statement": "Fine-tuned MultiVerS models across five evidence retrieval strategies yielded 0.56–0.59 micro-F1 and 0.43–0.52 macro-F1, with top-20 BM25 + MonoT5 retrieval achieving the highest macro-F1 (0.52) and tying for highest non-oracle NOT_ACCURATE F1 (0.43), though differences from the title-and-abstract baseline (0.56 micro-F1, 0.43 macro-F1) were not statistically significant.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9759767187780434,
+    "fidelity": 0.5123611529849115,
+    "quote_grounding": 0.5978530190967899,
+    "table_figure_grounding": 0.6895702526190477,
+    "_tokens": 1315
+   },
+   "liquid": {
+    "relevancy": 0.9592751840841784,
+    "fidelity": 0.7993459095980674,
+    "quote_grounding": 0.8147146268461545,
+    "table_figure_grounding": 0.9287049349197828,
+    "_tokens": 1220
+   },
+   "jev": {
+    "relevancy": 0.97,
+    "fidelity": 0.41,
+    "quote_grounding": 0.49,
+    "table_figure_grounding": 0.66,
+    "_tokens": 1488
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.968,
+    "fidelity": 0.574,
+    "quote_grounding": 0.634,
+    "table_figure_grounding": 0.759
+   },
+   "score": 0.574,
+   "spread": 0.389
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree",
+   "flagged: multi_page,number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch01/Sarol-et-al-2024-Assessing-citation-integrity/crops/F3.png",
+  "sol": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "table_or_figure_supports": true,
+   "supports_statement": false,
+   "overall": "fail",
+   "reason": "The crop confirms the F1 ranges, top-20 scores, tie with top-5 on NOT_ACCURATE, and lack of statistical significance versus baseline, but it shows only four evidence-input conditions and does not establish that the models were fine-tuned or that the top-20 row used BM25 + MonoT5."
+  },
+  "dispute": false,
+  "final": "fail"
+ },
+ {
+  "ck": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "id": "F4",
+  "tier": "primary",
+  "statement": "For citation context identification, the simple baseline of labeling only the citation sentence (citance) achieved 0.94 F1 (1.00 precision, 0.90 recall), outperforming fine-tuned PubMedBERT (0.93 F1; 0.97 precision, 0.90 recall).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9741149297551368,
+    "fidelity": 0.9803419824339177,
+    "quote_grounding": 0.9951494510346555,
+    "table_figure_grounding": 0.9844899316750484,
+    "_tokens": 751
+   },
+   "liquid": {
+    "relevancy": 0.9105313854242617,
+    "fidelity": 0.9144721712908319,
+    "quote_grounding": 0.9253664225726097,
+    "table_figure_grounding": 0.9349716826766145,
+    "_tokens": 687
+   },
+   "jev": {
+    "error": "HTTP 400: {\"detail\":{\"error_type\":\"api_usage_error\",\"message\":\"Unknown model: jev-1.14.0\"}}",
+    "_tokens": 0
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.942,
+    "fidelity": 0.947,
+    "quote_grounding": 0.96,
+    "table_figure_grounding": 0.96
+   },
+   "score": 0.942,
+   "spread": 0.07
+  },
+  "why_vision": [],
+  "sampled": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "id": "F5",
+  "tier": "primary",
+  "statement": "Evidence sentence retrieval with BM25 + MonoT5 reranker missed nearly half of annotated evidence sentences even at top-20 retrieval, achieving Recall@20 of 0.54 (ground truth context), 0.53 (citance), and 0.55 (full context) and MRR of 0.31–0.33.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9665888151770794,
+    "fidelity": 0.9408829128670515,
+    "quote_grounding": 0.9556659265538331,
+    "table_figure_grounding": 0.6840653699623714,
+    "_tokens": 875
+   },
+   "liquid": {
+    "relevancy": 0.9663267790208727,
+    "fidelity": 0.9021558268444471,
+    "quote_grounding": 0.8977110313158215,
+    "table_figure_grounding": 0.9319051033837047,
+    "_tokens": 809
+   },
+   "jev": {
+    "error": "HTTP 400: {\"detail\":{\"error_type\":\"api_usage_error\",\"message\":\"Unknown model: jev-1.14.0\"}}",
+    "_tokens": 0
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.966,
+    "fidelity": 0.922,
+    "quote_grounding": 0.927,
+    "table_figure_grounding": 0.808
+   },
+   "score": 0.808,
+   "spread": 0.248
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch01/Sarol-et-al-2024-Assessing-citation-integrity/crops/F5.png",
+  "sol": {
+   "id": "F5",
+   "whole_quote": true,
+   "quote_matches": true,
+   "table_or_figure_supports": false,
+   "supports_statement": false,
+   "overall": "fail",
+   "reason": "The full quote and the Recall@20 and MRR rows are visible, but the crop omits the column headers and Recall@1, Recall@5, and Recall@10 rows and does not identify BM25 as the retriever."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F5",
+   "whole_quote": true,
+   "quote_matches": true,
+   "table_or_figure_supports": false,
+   "supports_statement": false,
+   "overall": "fail",
+   "reason": "The prose quote and the Recall@20 (0.54/0.53/0.55) and MRR (0.31/0.32/0.33) rows are fully visible and highlighted, but the column headers are cropped out, so the crop cannot confirm the ground-truth/citance/full-context mapping or that BM25 is the retriever (only MonoT5 is named)."
+  },
+  "final": "fail"
+ },
+ {
+  "ck": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "id": "F6",
+  "tier": "primary",
+  "statement": "In an additional citation context identification experiment, 5-shot in-context learning with GPT-3.5-turbo achieved 0.89 F1, failing to improve over the citance-only baseline (0.94 F1).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9552372370020368,
+    "fidelity": 0.34000308109724525,
+    "quote_grounding": 0.07984462998194708,
+    "_tokens": 460
+   },
+   "liquid": {
+    "relevancy": 0.8930882581019677,
+    "fidelity": 0.7913111068715253,
+    "quote_grounding": 0.4264895951521023,
+    "_tokens": 411
+   },
+   "jev": {
+    "error": "HTTP 400: {\"detail\":{\"error_type\":\"api_usage_error\",\"message\":\"Unknown model: jev-1.14.0\"}}",
+    "_tokens": 0
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.924,
+    "fidelity": 0.566,
+    "quote_grounding": 0.253
+   },
+   "score": 0.253,
+   "spread": 0.451
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch01/Sarol-et-al-2024-Assessing-citation-integrity/crops/F6.png",
+  "sol": {
+   "id": "F6",
+   "whole_quote": true,
+   "quote_matches": true,
+   "table_or_figure_supports": "not applicable",
+   "supports_statement": false,
+   "overall": "fail",
+   "reason": "The complete highlighted quote confirms that 5-shot GPT-3.5-turbo scored 0.89 F1 and did not improve over baseline, but the crop does not identify that baseline as citance-only or show its stated 0.94 F1."
+  },
+  "dispute": false,
+  "final": "fail"
+ },
+ {
+  "ck": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "id": "F7",
+  "tier": "secondary",
+  "statement": "Average pairwise human inter-annotator agreement across the first 30 reference articles (phases 1 and 2) was high for citation context (Cohen's kappa = 0.96) but low-to-fair for evidence sentence annotation (kappa = 0.20 in phase 1, 0.37 in phase 2) and citation accuracy labels (kappa = 0.18 in phase 1, 0.31 in phase 2).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.058440802897106264,
+    "fidelity": 0.8927634614569552,
+    "quote_grounding": 0.6915099679268751,
+    "_tokens": 747
+   },
+   "liquid": {
+    "relevancy": 0.0781152655585116,
+    "fidelity": 0.8220510140336292,
+    "quote_grounding": 0.8360373726220915,
+    "_tokens": 693
+   },
+   "jev": {
+    "error": "HTTP 400: {\"detail\":{\"error_type\":\"api_usage_error\",\"message\":\"Unknown model: jev-1.14.0\"}}",
+    "_tokens": 0
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.068,
+    "fidelity": 0.857,
+    "quote_grounding": 0.764
+   },
+   "score": 0.068,
+   "spread": 0.145
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: span_not_found"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch01/Sarol-et-al-2024-Assessing-citation-integrity/crops/F7.png",
+  "sol": {
+   "id": "F7",
+   "whole_quote": false,
+   "quote_matches": false,
+   "table_or_figure_supports": "not applicable",
+   "supports_statement": false,
+   "overall": "fail",
+   "reason": "The highlight matches only the second quoted span and supports the phase-specific evidence-sentence and accuracy-label values, but the crop does not show the citation-context κ of 0.96 or establish that agreement was averaged pairwise across the first 30 reference articles."
+  },
+  "dispute": false,
+  "final": "fail"
+ },
+ {
+  "ck": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "id": "F8",
+  "tier": "secondary",
+  "statement": "Oracle MultiVerS models given gold evidence sentences with the citance reached 0.73 micro-F1 and 0.75 macro-F1 (14 and 23 percentage points higher than top-20 automatic retrieval), and adding gold citation contexts further increased performance to 0.75 micro-F1 and 0.78 macro-F1.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.072749142397849,
+    "fidelity": 0.9711274886988425,
+    "quote_grounding": 0.9880296112527454,
+    "table_figure_grounding": 0.758737630186105,
+    "_tokens": 912
+   },
+   "liquid": {
+    "relevancy": 0.13286532582618607,
+    "fidelity": 0.8613434975792794,
+    "quote_grounding": 0.9064276087016622,
+    "table_figure_grounding": 0.8727197372937556,
+    "_tokens": 837
+   },
+   "jev": {
+    "error": "HTTP 400: {\"detail\":{\"error_type\":\"api_usage_error\",\"message\":\"Unknown model: jev-1.14.0\"}}",
+    "_tokens": 0
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.103,
+    "fidelity": 0.916,
+    "quote_grounding": 0.947,
+    "table_figure_grounding": 0.816
+   },
+   "score": 0.103,
+   "spread": 0.114
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page,number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch01/Sarol-et-al-2024-Assessing-citation-integrity/crops/F8.png",
+  "sol": {
+   "id": "F8",
+   "whole_quote": true,
+   "quote_matches": true,
+   "table_or_figure_supports": true,
+   "supports_statement": false,
+   "overall": "fail",
+   "reason": "The crop confirms both oracle F1 pairs and the 14- and 23-point gains, but it does not identify the models as MultiVerS or establish that the gains are relative to top-20 automatic retrieval."
+  },
+  "dispute": false,
+  "final": "fail"
+ },
+ {
+  "ck": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "id": "F9",
+  "tier": "secondary",
+  "statement": "In prediction error analysis, 63% of citation accuracy predictions were correct when the sentence retriever retrieved at least some gold evidence sentences, compared with 51% correct when no gold evidence sentence was retrieved.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.08373356377963719,
+    "fidelity": 0.9048361208795636,
+    "quote_grounding": 0.9965676977758704,
+    "_tokens": 459
+   },
+   "liquid": {
+    "relevancy": 0.0650283212590694,
+    "fidelity": 0.872719745137865,
+    "quote_grounding": 0.9434163441612751,
+    "_tokens": 406
+   },
+   "jev": {
+    "error": "HTTP 400: {\"detail\":{\"error_type\":\"api_usage_error\",\"message\":\"Unknown model: jev-1.14.0\"}}",
+    "_tokens": 0
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.074,
+    "fidelity": 0.889,
+    "quote_grounding": 0.97
+   },
+   "score": 0.074,
+   "spread": 0.053
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch01/Sarol-et-al-2024-Assessing-citation-integrity/crops/F9.png",
+  "sol": {
+   "id": "F9",
+   "whole_quote": true,
+   "quote_matches": true,
+   "table_or_figure_supports": "not applicable",
+   "supports_statement": true,
+   "overall": "pass",
+   "reason": "The full highlighted quote matches the supplied text and reports 63% correct when some gold evidence was retrieved versus 51% when none was retrieved."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F9",
+   "whole_quote": true,
+   "quote_matches": true,
+   "table_or_figure_supports": "not applicable",
+   "supports_statement": true,
+   "overall": "pass",
+   "reason": "The highlighted span runs in full from 'Examining the model predictions' to 'further improve the results.' and matches the quote; it gives 63% correct when some gold evidence was retrieved and 51% when none was, though the 'citation accuracy' label comes from the paper's context, not this crop."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "id": "F10",
+  "tier": "secondary",
+  "statement": "Across 3,063 annotated citation instances to 100 highly-cited biomedical reference articles, 60.82% (1,863) were ACCURATE and 39.18% (1,200) contained citation errors, comprising 18.02% (552) major errors and 21.16% (648) minor errors.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.06742338933343607,
+    "fidelity": 0.8986518381184313,
+    "quote_grounding": 0.11940432964523359,
+    "table_figure_grounding": 0.882218342103722,
+    "_tokens": 961
+   },
+   "liquid": {
+    "relevancy": 0.08946860211150723,
+    "fidelity": 0.8977110323965634,
+    "quote_grounding": 0.8360373710087471,
+    "table_figure_grounding": 0.9434163391350615,
+    "_tokens": 850
+   },
+   "jev": {
+    "error": "HTTP 400: {\"detail\":{\"error_type\":\"api_usage_error\",\"message\":\"Unknown model: jev-1.14.0\"}}",
+    "_tokens": 0
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.078,
+    "fidelity": 0.898,
+    "quote_grounding": 0.478,
+    "table_figure_grounding": 0.913
+   },
+   "score": 0.078,
+   "spread": 0.717
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch01/Sarol-et-al-2024-Assessing-citation-integrity/crops/F10.png",
+  "sol": {
+   "id": "F10",
+   "whole_quote": true,
+   "quote_matches": true,
+   "table_or_figure_supports": true,
+   "supports_statement": false,
+   "overall": "fail",
+   "reason": "The crop shows the complete highlighted quote and confirms all stated counts and percentages, but it does not establish that the citation instances were to 100 highly cited biomedical reference articles."
+  },
+  "dispute": false,
+  "final": "fail"
+ },
+ {
+  "ck": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "id": "F11",
+  "tier": "tertiary",
+  "statement": "Per reference paper, there was a statistically significant difference between the occurrence of minor citation errors (21.16% overall) and major citation errors (18.02% overall) (Student's t-test, P = 0.0085).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.05321358234592533,
+    "fidelity": 0.13248846488994045,
+    "quote_grounding": 0.04305978306237786,
+    "_tokens": 428
+   },
+   "liquid": {
+    "relevancy": 0.08946860211150723,
+    "fidelity": 0.42648958363704076,
+    "quote_grounding": 0.0712950619630957,
+    "_tokens": 376
+   },
+   "jev": {
+    "error": "HTTP 400: {\"detail\":{\"error_type\":\"api_usage_error\",\"message\":\"Unknown model: jev-1.14.0\"}}",
+    "_tokens": 0
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.071,
+    "fidelity": 0.279,
+    "quote_grounding": 0.057
+   },
+   "score": 0.057,
+   "spread": 0.294
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: number_not_in_pdf_text,span_not_found"
+  ],
+  "sampled": false,
+  "crop": null,
+  "sol": {
+   "overall": "no answer"
+  },
+  "dispute": false,
+  "final": "needs JP"
+ },
+ {
+  "ck": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "id": "F12",
+  "tier": "tertiary",
+  "statement": "On average, review articles had fewer citation errors per citation than original articles (0.37 vs 0.40), though this difference was not statistically significant (Student's t-test, P = 0.095), and average error types per paper were 0.52 in review articles versus 0.54 in original papers (both ranging from 0 to 4).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.05383606534873428,
+    "fidelity": 0.6624619628455908,
+    "quote_grounding": 0.9768839610587032,
+    "_tokens": 642
+   },
+   "liquid": {
+    "relevancy": 0.12189696529585223,
+    "fidelity": 0.708593844868795,
+    "quote_grounding": 0.8727197372937556,
+    "_tokens": 574
+   },
+   "jev": {
+    "error": "HTTP 400: {\"detail\":{\"error_type\":\"api_usage_error\",\"message\":\"Unknown model: jev-1.14.0\"}}",
+    "_tokens": 0
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.088,
+    "fidelity": 0.686,
+    "quote_grounding": 0.925
+   },
+   "score": 0.088,
+   "spread": 0.104
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": null,
+  "sol": {
+   "overall": "no answer"
+  },
+  "dispute": false,
+  "final": "needs JP"
+ }
+]

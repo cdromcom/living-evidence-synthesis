@@ -1,0 +1,229 @@
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "page": 5,
+      "quote_start": "Agreement was lower on evidence sentence and accuracy label",
+      "quote_end": "in the second; accuracy labels: 0.18–0.31).",
+      "locator": "Results, 3.2 Inter-annotator agreement",
+      "reason": "The annotation scheme directly targets citation accuracy, but fair agreement on evidence and accuracy labels limits confidence that the benchmark consistently captures that construct."
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "some-concerns",
+      "page": 5,
+      "quote_start": "GPT models use the top five sentences only,",
+      "quote_end": "due to computational costs of longer evidence segments.",
+      "locator": "Results, 3.3.3 Citation accuracy classification",
+      "reason": "The best MultiVerS configuration and GPT models received different amounts of evidence, so their comparison does not isolate the effect of model choice, although a matched top-five comparison is also reported."
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "page": 7,
+      "quote_start": "We excluded cases in which the relevant evidence",
+      "quote_end": "or in Supplementary Material, which is fairly common.",
+      "locator": "Discussion, 4.3 Limitations",
+      "reason": "The sample centers on highly cited open-access biomedical articles and excludes citations supported by tables, figures, or supplements, limiting generalization to routine editorial screening."
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "some-concerns",
+      "page": 5,
+      "quote_start": "We assess whether the performance differences between the",
+      "quote_end": "are statistically significant using McNemar’s test.",
+      "locator": "Methods, 2.6 Model evaluation",
+      "reason": "The paper reports class-sensitive metrics and paired significance tests, but does not provide interval estimates or explain how dependence among citations to the same article was handled."
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "some-concerns",
+      "page": 1,
+      "quote_start": "We make the corpus and the best-performing NLP model",
+      "quote_end": "NLP model publicly available at https://github.com/ScienceNLP-Lab/Citation-Integrity/.",
+      "locator": "Abstract, Availability and implementation",
+      "reason": "The corpus, best model, and supplementary prompt materials support reproduction, but the paper does not fully document the dataset partitions or identify the exact GPT-4 snapshot."
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "addressed",
+      "page": 5,
+      "quote_start": "Using title and abstract as the evidence is",
+      "quote_end": "as the evidence is considered the baseline.",
+      "locator": "Results, 3.3.3 Citation accuracy classification",
+      "reason": "The study uses task-appropriate simple baselines for context identification and evidence selection, alongside model comparisons and gold-evidence oracle conditions."
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "Annotation was performed in three phases, and five",
+      "quote_end": "science papers.",
+      "locator": "Methods, 2.3 Corpus annotation; Results, 3.2 Inter-annotator agreement",
+      "reason": "The paper describes the five annotators, their backgrounds, and their agreement, but does not report a standalone human score on the same held-out evaluation used for the models."
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "The prompt consists of a detailed task instruction",
+      "quote_end": "ACCURATE and IRRELEVANT, and two for NOT_ACCURATE).",
+      "locator": "Methods, 2.5.4 In-context learning for citation accuracy classification",
+      "reason": "The paper distinguishes training examples from test cases but does not describe a development partition or give the split sizes and assignment procedure."
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "addressed",
+      "page": 4,
+      "quote_start": "Finally, we use the top-k sentences as the",
+      "quote_end": "with different k values (5, 10, and 20).",
+      "locator": "Methods, 2.5.2 Evidence sentence retrieval; Results, Tables 3–4",
+      "reason": "The paper reports sensitivity to evidence-set size and query formulation, and uses oracle conditions to assess the contribution of gold evidence and citation context."
+    },
+    {
+      "signal": "prompt-engineering",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "However, we only experimented with slight variations on",
+      "quote_end": "strategies, specifically focusing on NOT_ACCURATE, could yield better results.",
+      "locator": "Discussion, 4.2 NLP models",
+      "reason": "The paper describes the prompt structure and points to a supplementary template and example, but does not document the variants tested or how the final prompt was selected."
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "none",
+      "locator": "Results, Tables 2–4",
+      "reason": "The key model results are reported as point estimates without confidence intervals, standard errors, or variability across runs."
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "Cohen’s kappa (κ) was used for all tasks,",
+      "quote_end": "pairwise agreement between annotators was calculated.",
+      "locator": "Methods, 2.4 Inter-annotator agreement calculation",
+      "reason": "Cohen’s kappa corrects annotation agreement for chance, but the imbalanced model classification task is evaluated without a chance-corrected metric."
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "not-addressed",
+      "page": 5,
+      "quote_start": "We assess whether the performance differences between the",
+      "quote_end": "are statistically significant using McNemar’s test.",
+      "locator": "Methods, 2.6 Model evaluation",
+      "reason": "The paper reports multiple pairwise tests without describing a multiplicity adjustment or another strategy for controlling false positives across comparisons."
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "In experiments using the top 20 sentences along",
+      "quote_end": "annotated sentences are only used in training.",
+      "locator": "Results, 3.3.3 Citation accuracy classification; Methods, 2.5.4 In-context learning",
+      "reason": "The paper reserves annotated evidence for training in the non-oracle experiment and draws prompt demonstrations from the training set, but does not document checks for article overlap or pretraining contamination."
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "none",
+      "locator": "Methods, 2.1 Data collection and processing and 2.6 Model evaluation",
+      "reason": "The paper does not report a power analysis or a sample-size justification based on detectable effects."
+    },
+    {
+      "signal": "effect-size",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "Using gold evidence sentences (oracle in Table 4)",
+      "quote_end": "points higher micro- and macro-F1, respectively.",
+      "locator": "Discussion, 4.2 NLP models",
+      "reason": "The paper quantifies the oracle improvement in F1 and provides scores from which other differences can be calculated, but does not consistently report effect estimates for the tested comparisons."
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "On average, review articles had fewer citation errors",
+      "quote_end": "was not statistically significant (Student’s t-test, P = .095).",
+      "locator": "Results, 3.1 Corpus statistics; 3.3.3 Citation accuracy classification",
+      "reason": "The corpus comparisons include numerical p-values, whereas the model comparisons are reported with thresholds or significance statements rather than exact p-values."
+    },
+    {
+      "signal": "spin",
+      "rating": "addressed",
+      "page": 7,
+      "quote_start": "While the performance of the models are not",
+      "quote_end": "submitted manuscripts more effectively for citation integrity errors.",
+      "locator": "Conclusions, Section 5",
+      "reason": "The abstract acknowledges difficulty detecting erroneous citations, and the conclusion explicitly distinguishes possible future applications from current performance, which is not sufficient for practical use."
+    },
+    {
+      "signal": "registration",
+      "rating": "not-disclosed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "none",
+      "locator": "Methods, Section 2",
+      "reason": "No preregistration statement, registry identifier, or registration link is reported."
+    },
+    {
+      "signal": "protocol",
+      "rating": "not-disclosed",
+      "page": 3,
+      "quote_start": "The guidelines, including screenshots from brat interface, are",
+      "quote_end": "from brat interface, are provided in Supplementary Material.",
+      "locator": "Methods, 2.3 Corpus annotation",
+      "reason": "The paper points to annotation guidelines but does not identify a separately available protocol for the full study."
+    },
+    {
+      "signal": "ethical-approval",
+      "rating": "not-applicable",
+      "page": 2,
+      "quote_start": "We collected 100 highly-cited research articles available in",
+      "quote_end": "Subset (PMC-OA) to form our reference article set.",
+      "locator": "Methods, 2.1 Data collection and processing",
+      "reason": "The research analyzes public articles and citations, with annotators serving as evaluators rather than as the subjects of the study."
+    },
+    {
+      "signal": "funding-disclosure",
+      "rating": "disclosed",
+      "page": 8,
+      "quote_start": "This study was supported by the Office of",
+      "quote_end": "Human Services (HHS) (grant number: ORIIR220073).",
+      "locator": "Funding",
+      "reason": "The funding statement names the sponsoring agency and provides the grant number."
+    },
+    {
+      "signal": "coi-disclosure",
+      "rating": "disclosed",
+      "page": 7,
+      "quote_start": "No competing interest is declared.",
+      "quote_end": "No competing interest is declared.",
+      "locator": "Conflict of interest",
+      "reason": "The paper explicitly declares that there is no competing interest."
+    },
+    {
+      "signal": "code-check",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "We make the corpus and the best-performing NLP model",
+      "quote_end": "NLP model publicly available at https://github.com/ScienceNLP-Lab/Citation-Integrity/.",
+      "locator": "Abstract, Availability and implementation",
+      "reason": "The paper links to a public model repository but does not establish that the complete analysis code is shared or that it was checked by reproducing the results."
+    },
+    {
+      "signal": "data-repo-check",
+      "rating": "addressed",
+      "page": 1,
+      "quote_start": "We make the corpus and the best-performing NLP model",
+      "quote_end": "NLP model publicly available at https://github.com/ScienceNLP-Lab/Citation-Integrity/.",
+      "locator": "Abstract, Availability and implementation",
+      "reason": "The paper gives a specific public GitHub repository for the annotated corpus."
+    }
+  ]
+}

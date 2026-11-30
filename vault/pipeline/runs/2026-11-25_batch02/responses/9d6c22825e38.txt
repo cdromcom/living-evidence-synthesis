@@ -1,0 +1,140 @@
+{
+  "critiques": [
+    {
+      "draft": "B",
+      "node": "E-F1",
+      "problem": "Adds 'machine learning' to describe the 200 OpenReview papers and attributes the GPT-4o-mini backend to GAR, neither of which appears in F1.",
+      "evidence": "F1.P states 'Papers paired with two anonymous reviews; human reviews came from OpenReview' and F1.I states 'GAR-generated reviews' without mentioning machine learning or GPT-4o-mini.",
+      "severity": "major"
+    },
+    {
+      "draft": "B",
+      "node": "E-F2",
+      "problem": "Adds 'machine learning' not present in the extraction and omits GAR's GPT-4o-mini backend.",
+      "evidence": "F2.P states '200 research papers with two anonymous reviews per paper from OpenReview' and F2.I specifies 'GAR (GPT-4o-mini backend)'.",
+      "severity": "major"
+    },
+    {
+      "draft": "B",
+      "node": "E-F3",
+      "problem": "Adds 'machine learning' not present in the extraction and omits GAR's GPT-4o-mini backend.",
+      "evidence": "F3.P states '200 research papers with two anonymous reviews per paper evaluated by five human expert evaluators' and F3.I specifies 'GAR (GPT-4o-mini backend)'.",
+      "severity": "major"
+    },
+    {
+      "draft": "B",
+      "node": "E-F10",
+      "problem": "Fails automatic lint on both readability (FK grade 14.2) and uncarded numbers ('3000'), and reports only NeurIPS scores while omitting ICLR 2022 and ICLR 2023.",
+      "evidence": "Lint reports readability_ok: false (fk_grade: 14.2) and numbers_not_on_card: ['3000']; F10.numbers also covers ICLR 22 and ICLR 23.",
+      "severity": "major"
+    },
+    {
+      "draft": "A",
+      "node": "E-F10",
+      "problem": "Omits the core expertise-progression finding that acceptance prediction improved from Novice to Intermediate to Expert personas across all three datasets, comparing only Expert personas to OpenReview scores.",
+      "evidence": "F10.statement and F10.numbers report monotonic gains from Novice (0.59 to 0.63) to Intermediate (0.62 to 0.66) to Expert (0.66 to 0.68).",
+      "severity": "major"
+    },
+    {
+      "draft": "A",
+      "node": "E-F2",
+      "problem": "Omits the 200-paper sample size and all four LLM baseline comparators and their Bradley-Terry scores.",
+      "evidence": "F2.P reports 200 research papers; F2.C and F2.numbers include AI-Scientist (0.242), ReviewerGPT (0.000), AI-Review (-0.365), and OpenReviewer (-0.632).",
+      "severity": "major"
+    },
+    {
+      "draft": "A",
+      "node": "E-F3",
+      "problem": "Omits the 200-paper sample size, the count of five human expert evaluators, and all four LLM baselines scoring 0.000 or lower.",
+      "evidence": "F3.P specifies 200 papers and five human expert evaluators; F3.C and F3.numbers list AI-Scientist (0.000), AI-Review (-0.245), ReviewerGPT (-0.764), and OpenReviewer (-1.461).",
+      "severity": "major"
+    },
+    {
+      "draft": "B",
+      "node": "E-F4",
+      "problem": "Omits F1 scores and all four automated baselines, and presents 0.66 as a general human score without noting it is a NeurIPS consistency benchmark reused across datasets.",
+      "evidence": "F4.O includes F1 score, F4.C lists four automated baselines, and F4.notes explains Human* repeats the NeurIPS 2021 consistency study scores across all three datasets.",
+      "severity": "major"
+    },
+    {
+      "draft": "A",
+      "node": "E-F4",
+      "problem": "Omits the conference years (NeurIPS 2023, ICLR 2022, ICLR 2023), the four automated baselines, and the human benchmark F1 score (0.49).",
+      "evidence": "F4.P names NeurIPS 2023, ICLR 2022, and ICLR 2023; F4.C lists four automated baselines; F4.numbers gives Human* F1 = 0.49.",
+      "severity": "major"
+    },
+    {
+      "draft": "A",
+      "node": "E-F13",
+      "problem": "Reports GAR's human-likeness scores without any comparator scores and omits the conference years.",
+      "evidence": "F13.P lists NeurIPS 2023, ICLR 2022, and ICLR 2023; F13.numbers gives second-best baseline scores of 3.34, 3.42, and 3.38.",
+      "severity": "major"
+    },
+    {
+      "draft": "A",
+      "node": "E-F14",
+      "problem": "Omits the scope of 11 human-annotated aspects, the overemphasized aspects (such as Implications at 0.3), and the overall finding that GAR aligned closer to humans than prior LLM baselines.",
+      "evidence": "F14.O specifies 11 review comment aspects and F14.statement highlights overall closer alignment plus Implications of the Research (0.3).",
+      "severity": "minor"
+    },
+    {
+      "draft": "A",
+      "node": "E-F3",
+      "problem": "Single dense sentence results in a high reading grade (FK grade 13.0).",
+      "evidence": "Lint for Draft A E-F3 reports fk_grade: 13.0.",
+      "severity": "minor"
+    }
+  ],
+  "revised": {
+    "nodes": [
+      {
+        "id": "E-F1",
+        "type": "EVD",
+        "source_id": "F1",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q3", "Q-Q5"],
+        "supports_EVD": [],
+        "statement": "On 200 OpenReview papers, GPT-4o preferred bespoke GAR reviews to human reviews (win rate 0.56). GAR also beat four AI reviewers (AI-Scientist, ReviewerGPT, AI-Review, OpenReviewer) with win rates of 0.62 to 0.80.",
+        "quote": "Figure 2: Win rates between six types of reviews (five LLM-generated and a human reviewer) based\non GPT-4 preferences.",
+        "page": "10"
+      },
+      {
+        "id": "E-F2",
+        "type": "EVD",
+        "source_id": "F2",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q3", "Q-Q5"],
+        "supports_EVD": [],
+        "statement": "On 200 OpenReview papers, GPT-4o ranked bespoke GAR (GPT-4o-mini) first (Bradley-Terry score 0.684), ahead of human reviewers (0.523). AI-Scientist scored 0.242, ReviewerGPT 0.000, AI-Review -0.365, and OpenReviewer -0.632.",
+        "quote": "GAR leads with a score of 0.684, outperforming the human reviewer at 0.523. AI-Scientist and ReviewerGPT achieve scores of 0.242 and 0.000, respectively, while OpenReviewer records the lowest score of -0.632.",
+        "page": "11"
+      },
+      {
+        "id": "E-F3",
+        "type": "EVD",
+        "source_id": "F3",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q3", "Q-Q5"],
+        "supports_EVD": [],
+        "statement": "On 200 papers, five human experts ranked bespoke GAR (GPT-4o-mini) first (Bradley-Terry score 0.143), above human reviews (0.112). AI-Scientist scored 0.000, AI-Review -0.245, ReviewerGPT -0.764, and OpenReviewer -1.461.",
+        "quote": "Similarly with LLM preferences, GAR achieves a top score of 0.143, higher than the human reviewers. On the other hand, baseline methods underperformed (<= 0) compared to human reviewers (0.112).",
+        "page": "11"
+      },
+      {
+        "id": "E-F4",
+        "type": "EVD",
+        "source_id": "F4",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q4", "Q-Q5"],
+        "supports_EVD": [],
+        "statement": "Bespoke GAR> (threshold 6) led acceptance prediction on NeurIPS 2023, ICLR 2022, and ICLR 2023 (balanced accuracy 0.68 to 0.71, F1 0.62 to 0.69), beating four AI baselines. On NeurIPS, GAR scored 0.64 below the 0.66 human benchmark (F1 0.49).",
+        "quote": "Table 3 summarizes the performance metrics.",
+        "page": "11"
+      },
+      {
+        "id": "E-F10",
+        "type": "EVD",
+        "source_id": "F10",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q2", "Q-Q6"],
+        "supports_EV

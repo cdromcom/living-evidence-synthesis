@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F9",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop does not identify the paper set as ICLR 2023.",
+      "reason": "The highlighted text matches both quoted spans and supports GAR’s 1–10 score range and stated thresholds, AI-Scientist’s concentration around 4, and the higher-score skew of ReviewerGPT and OpenReviewer."
+    }
+  ]
+}

@@ -1,0 +1,1093 @@
+[
+ {
+  "ck": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "id": "F1",
+  "tier": "primary",
+  "statement": "On PRISMA (27 items across 112 systematic reviews), individual LLM agreement with human consensus ranged from 63% (GPT-3.5; κ=0.40) to 70% (Claude-3-Opus and Claude-2; both κ=0.51), with GPT-4 at 69% (κ=0.45) and Mixtral-8x22B at 64% (κ=0.42), all substantially worse than Human Rater 1 (89%; κ=0.81).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9400014580257252,
+    "fidelity": 0.19767123427086533,
+    "numbers_in_source": 0.22597893485336418,
+    "table_cell_matches": 0.8792212221307538,
+    "_tokens": 1842
+   },
+   "liquid": {
+    "relevancy": 0.9253664185084148,
+    "fidelity": 0.807146758249643,
+    "numbers_in_source": 0.8613434891454578,
+    "table_cell_matches": 0.9434163410198917,
+    "_tokens": 1600
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.933,
+    "fidelity": 0.502,
+    "numbers_in_source": 0.544,
+    "table_cell_matches": 0.911
+   },
+   "score": 0.502,
+   "spread": 0.635
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch04/Woelfle-et-al-2024-Benchmarking-Human-AI-collabo/crops/F1.png",
+  "sol": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "PRISMA checklist size (27 items), number of systematic reviews (112), and Human Rater 1's agreement (89%; κ=0.81).",
+   "reason": "The complete quote is visible, and all five LLM rows match the reported agreement rates and κ values, including the 63%–70% range; the human comparator is outside the crop."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers that would label the first κ/agreement pair as PRISMA (rather than the second pair) are not shown. Also not shown: the 27 items and 112 reviews, and Human Rater 1 (89%; κ=0.81) with the claim that the models were substantially worse.",
+   "reason": "All five rows are fully visible, and the first κ/agreement column pair matches the statement exactly (Claude-3-Opus 0.51/70%, Claude-2 0.51/70%, GPT-4 0.45/69%, GPT-3.5 0.40/63%, Mixtral-8x22B 0.42/64%), so the stated 63%–70% range and its ordering are correct."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "id": "F2",
+  "tier": "primary",
+  "statement": "On AMSTAR (11 items across 112 systematic reviews), individual LLM agreement with human consensus ranged from 53% (GPT-3.5; κ=0.27) to 74% (Claude-3-Opus; κ=0.56), with GPT-4 at 70% (κ=0.45), Claude-2 at 63% (κ=0.39), and Mixtral-8x22B at 59% (κ=0.34), all substantially worse than Human Rater 1 (89%; κ=0.80).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9544785749601361,
+    "fidelity": 0.1403991953794451,
+    "numbers_in_source": 0.16621534906146565,
+    "table_cell_matches": 0.9194379821230984,
+    "_tokens": 1822
+   },
+   "liquid": {
+    "relevancy": 0.9319051056243031,
+    "fidelity": 0.814714644612707,
+    "numbers_in_source": 0.7913111107586915,
+    "table_cell_matches": 0.9319051063711693,
+    "_tokens": 1602
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.943,
+    "fidelity": 0.478,
+    "numbers_in_source": 0.479,
+    "table_cell_matches": 0.926
+   },
+   "score": 0.478,
+   "spread": 0.674
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch04/Woelfle-et-al-2024-Benchmarking-Human-AI-collabo/crops/F2.png",
+  "sol": {
+   "id": "F2",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The AMSTAR scope (11 items across 112 systematic reviews), the column headers identifying agreement with human consensus, and the Human Rater 1 benchmark (89%; κ=0.80).",
+   "reason": "The crop shows all five quoted model rows, and their agreement percentages and κ values match the finding and support the reported ranking."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F2",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Column headers identifying the first κ/agreement pair as AMSTAR (rather than the second pair); 11 items and 112 systematic reviews; Human Rater 1 comparator (89%, κ=0.80) and the 'substantially worse' comparison",
+   "reason": "All five quoted rows are fully visible and match the quote, and their first-pair values (κ 0.27–0.56; 53%–74%) match the statement and its ranking."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "id": "F3",
+  "tier": "primary",
+  "statement": "On PRECIS-2 (9 domains across 56 randomized controlled trials), individual LLM agreement with human consensus was poor, ranging from 38% (GPT-4; κ=0.02) to 55% (GPT-3.5; κ=0.04), with Mixtral-8x22B at 48% (κ=0.05), Claude-3-Opus at 45% (κ=0.12), and Claude-2 at 44% (κ=0.01), all far worse than Human Rater 1 (75%; κ=0.57).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9555858946516989,
+    "fidelity": 0.15597139570455396,
+    "numbers_in_source": 0.20551442990007565,
+    "table_cell_matches": 0.8631869877672784,
+    "_tokens": 1902
+   },
+   "liquid": {
+    "relevancy": 0.9407227476823038,
+    "fidelity": 0.4264895721219793,
+    "numbers_in_source": 0.5735104048478977,
+    "table_cell_matches": 0.8613434863341837,
+    "_tokens": 1661
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.948,
+    "fidelity": 0.291,
+    "numbers_in_source": 0.39,
+    "table_cell_matches": 0.862
+   },
+   "score": 0.291,
+   "spread": 0.368
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch04/Woelfle-et-al-2024-Benchmarking-Human-AI-collabo/crops/F3.png",
+  "sol": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The PRECIS-2 section and human-consensus column headers, the study scope (9 domains across 56 randomized controlled trials), and the Human Rater 1 benchmark (75%; κ=0.57) are not visible.",
+   "reason": "All five quoted model rows are visible and match the reported agreement and kappa values, including GPT-4's lowest agreement (38%) and GPT-3.5's highest (55%)."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Human Rater 1 comparison (75%; κ=0.57); PRECIS-2 context (9 domains, 56 RCTs); column headers confirming the first two columns are κ and agreement with human consensus",
+   "reason": "All five model rows are fully visible and match the quote, and the stated agreement and κ values agree with the crop: GPT-4 38%/0.02, GPT-3.5 55%/0.04, Mixtral 48%/0.05, Claude-3-Opus 45%/0.12, Claude-2 44%/0.01. The ranking from 38% to 55% and the near-zero kappas support 'poor' agreement."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "id": "F4",
+  "tier": "primary",
+  "statement": "Averaged across PRISMA, AMSTAR, and PRECIS-2, Claude-3-Opus achieved the highest mean accuracy (63%) and mean kappa (0.40), followed by Claude-2 (59%, κ=0.30), GPT-4 (59%, κ=0.31), Mixtral-8x22B (57%, κ=0.27), and GPT-3.5 (57%, κ=0.24).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.945727061483832,
+    "fidelity": 0.9248854356062659,
+    "numbers_in_source": 0.9686449536828645,
+    "_tokens": 1003
+   },
+   "liquid": {
+    "relevancy": 0.8832890699220856,
+    "fidelity": 0.9105313978884927,
+    "numbers_in_source": 0.9646829811234476,
+    "_tokens": 925
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.915,
+    "fidelity": 0.918,
+    "numbers_in_source": 0.967
+   },
+   "score": 0.915,
+   "spread": 0.062
+  },
+  "why_vision": [
+   "flagged: multi_page,span_not_found"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch04/Woelfle-et-al-2024-Benchmarking-Human-AI-collabo/crops/F4.png",
+  "sol": {
+   "id": "F4",
+   "whole_quote": false,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "The remainder of the second quoted sentence, including all five mean Cohen’s kappa values and their comparison.",
+   "reason": "The highlighted accuracy quote matches all five reported percentages and supports Claude-3-Opus having the highest mean accuracy, but the second quoted sentence is cut off after “This ranking is also.”"
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "id": "F5",
+  "tier": "primary",
+  "statement": "On PRISMA, combining 9 LLM assessments via consistency thresholds from 5/9 to 9/9 raised agreement with human consensus from 75% (κ=0.59; 4% deferred) to 88% (κ=0.77; 74% deferred), reaching statistical indifference from Human Rater 1 (overlapping CIs) at the 9/9 threshold.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.97801072375864,
+    "fidelity": 0.8167183600064724,
+    "numbers_in_source": 0.9349418649017535,
+    "table_cell_matches": 0.984650882043487,
+    "_tokens": 2156
+   },
+   "liquid": {
+    "relevancy": 0.9253664266368047,
+    "fidelity": 0.5613944930420245,
+    "numbers_in_source": 0.955238430032972,
+    "table_cell_matches": 0.9484617294736193,
+    "_tokens": 1909
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.952,
+    "fidelity": 0.689,
+    "numbers_in_source": 0.945,
+    "table_cell_matches": 0.967
+   },
+   "score": 0.689,
+   "spread": 0.255
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch04/Woelfle-et-al-2024-Benchmarking-Human-AI-collabo/crops/F5.png",
+  "sol": {
+   "id": "F5",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The PRISMA label and Human Rater 1's results and confidence intervals are outside the crop, so the reported interval overlap cannot be checked here.",
+   "reason": "All five quoted rows match and show that agreement, Cohen's κ, and deferral increase as the consistency threshold rises from 5/9 to 9/9."
+  },
+  "dispute": false,
+  "opus": {
+   "id": "F5",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "That the dataset is PRISMA; the Human Rater 1 comparison (overlapping CIs at 9/9), since that row is not in the crop",
+   "reason": "All five rows (5/9 to 9/9) are fully shown and match the quote; κ 0.59→0.77, agreement 75%→88% and deferral 4%→74% appear as stated, and agreement rises with the consistency threshold as the finding claims."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "id": "F6",
+  "tier": "primary",
+  "statement": "On AMSTAR, combining 9 LLM assessments via consistency thresholds from 5/9 to 9/9 raised agreement with human consensus from 74% (κ=0.56; 6% deferred) to 89% (κ=0.82; 84% deferred), reaching statistical indifference from Human Rater 1 at the 9/9 threshold.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9840689205671452,
+    "fidelity": 0.8746129548768579,
+    "numbers_in_source": 0.9700615020301236,
+    "table_cell_matches": 0.9869101082257876,
+    "_tokens": 2060
+   },
+   "liquid": {
+    "relevancy": 0.9319050981556414,
+    "fidelity": 0.6770987087182544,
+    "numbers_in_source": 0.937909359773733,
+    "table_cell_matches": 0.9407227463696923,
+    "_tokens": 1845
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.958,
+    "fidelity": 0.776,
+    "numbers_in_source": 0.954,
+    "table_cell_matches": 0.964
+   },
+   "score": 0.776,
+   "spread": 0.198
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch04/Woelfle-et-al-2024-Benchmarking-Human-AI-collabo/crops/F6.png",
+  "sol": {
+   "id": "F6",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The AMSTAR section label, the column headers identifying human consensus as the comparator, and the statistical comparison with Human Rater 1 are not shown.",
+   "reason": "All five quoted rows match and show that stricter consistency thresholds increased both agreement among nondeferred assessments and the proportion deferred."
+  },
+  "dispute": false,
+  "opus": {
+   "id": "F6",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "That the table is for AMSTAR; the column headers (that column 2 is kappa, column 3 is agreement with human consensus among nondeferred items, column 4 is deferred); and the claim of statistical indifference from Human Rater 1 at 9/9. No Human Rater 1 row or test appears in the crop.",
+   "reason": "All five quoted rows are fully visible and match: 5/9 gives κ 0.56, 863/1164 (74%) and 68/1232 (6%) deferred, and 9/9 gives κ 0.82, 173/194 (89%) and 1038/1232 (84%) deferred, with agreement and deferral rising monotonically as the threshold tightens."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "id": "F7",
+  "tier": "primary",
+  "statement": "On PRECIS-2, combining 9 LLM assessments via consistency thresholds from 5/9 to 9/9 increased agreement with human consensus from 64% (κ=0.11; 18% deferred in Table 3) to 79% (κ=0.49; 88% deferred), reaching statistical indifference from Human Rater 1 at ≥8/9 thresholds.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9847162605965378,
+    "fidelity": 0.7137495120456322,
+    "numbers_in_source": 0.9426135486683479,
+    "table_cell_matches": 0.9895117846992354,
+    "_tokens": 2149
+   },
+   "liquid": {
+    "relevancy": 0.8930882648445702,
+    "fidelity": 0.6325127293332025,
+    "numbers_in_source": 0.9218847293561444,
+    "table_cell_matches": 0.9459945622923632,
+    "_tokens": 1907
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.939,
+    "fidelity": 0.673,
+    "numbers_in_source": 0.932,
+    "table_cell_matches": 0.968
+   },
+   "score": 0.673,
+   "spread": 0.092
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch04/Woelfle-et-al-2024-Benchmarking-Human-AI-collabo/crops/F7.png",
+  "sol": {
+   "id": "F7",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show Human Rater 1’s results or the statistical comparison at the 8/9 and 9/9 thresholds.",
+   "reason": "The five quoted rows match the crop and show that from 5/9 to 9/9, agreement among non-deferred assessments rose from 64% to 79%, kappa rose from 0.11 to 0.49, and deferral rose from 18% to 88%."
+  },
+  "dispute": false,
+  "opus": {
+   "id": "F7",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "That the dataset is PRECIS-2 and the source is Table 3; the column headers (which columns are kappa, agreement and deferral); the claim of statistical indifference from Human Rater 1 at thresholds of 8/9 or higher, since no Human Rater 1 row or comparison test is in the crop",
+   "reason": "All five quoted rows are fully visible and match the crop: 5/9 gives κ 0.11, 266/415 (64%) and 89/504 (18%); 9/9 gives κ 0.49, 49/62 (79%) and 442/504 (88%); agreement, kappa and the deferred share all rise steadily from 5/9 to 9/9, as the statement says."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "id": "F8",
+  "tier": "primary",
+  "statement": "On PRISMA, pairing Human Rater 1 with an LLM yielded accuracies from 89% (GPT-4; κ=0.81; 25% deferred) to 96% (Claude-2; κ=0.92; 35% deferred, sparing 65% of items with ~1 error per 25 spared), with Claude-3-Opus (94%, 32% deferred), GPT-3.5 (95%, 41% deferred), and Mixtral-8x22B (95%, 40% deferred) also achieving high accuracy; 8 of 10 human–AI pairs (all except GPT-4) were significantly more accurate than human raters alone.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9255360300619916,
+    "fidelity": 0.44943652641672105,
+    "numbers_in_source": 0.657298296094338,
+    "table_cell_matches": 0.961690466274322,
+    "_tokens": 2364
+   },
+   "liquid": {
+    "relevancy": 0.8882825553746903,
+    "fidelity": 0.6325127074476207,
+    "numbers_in_source": 0.6877959131709986,
+    "table_cell_matches": 0.9182549571162466,
+    "_tokens": 2107
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.907,
+    "fidelity": 0.541,
+    "numbers_in_source": 0.673,
+    "table_cell_matches": 0.94
+   },
+   "score": 0.541,
+   "spread": 0.183
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page,span_not_found"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch04/Woelfle-et-al-2024-Benchmarking-Human-AI-collabo/crops/F8.png",
+  "sol": {
+   "id": "F8",
+   "whole_quote": false,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "The quoted prose reporting that 8 of 10 human–AI pairs were significantly more accurate than either human rater alone is not shown.",
+   "reason": "All five visible rows match the quoted table values and support the reported accuracy and deferral comparisons, but the final quoted span is outside the crop."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "id": "F9",
+  "tier": "primary",
+  "statement": "On AMSTAR, pairing Human Rater 1 with an LLM yielded Table 3 accuracies from 91% (GPT-4; κ=0.83; 27% deferred) to 96% (GPT-3.5; κ=0.93; 52% deferred), while Claude-3-Opus achieved 95% (κ=0.92; 30% deferred, sparing 70% of items with ~1 error per 20 spared), Mixtral-8x22B 95% (44% deferred), and Claude-2 93% (39% deferred); 8 of 10 human–AI pairs (all except GPT-4) were significantly more accurate than human raters alone.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8939655022496843,
+    "fidelity": 0.2716922962379126,
+    "numbers_in_source": 0.4873388659732881,
+    "table_cell_matches": 0.9249681449981109,
+    "_tokens": 2296
+   },
+   "liquid": {
+    "relevancy": 0.8671346714618448,
+    "fidelity": 0.4507950784795865,
+    "numbers_in_source": 0.7658012573170664,
+    "table_cell_matches": 0.9218847276610298,
+    "_tokens": 2070
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.881,
+    "fidelity": 0.361,
+    "numbers_in_source": 0.627,
+    "table_cell_matches": 0.923
+   },
+   "score": 0.361,
+   "spread": 0.278
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page,span_not_found"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch04/Woelfle-et-al-2024-Benchmarking-Human-AI-collabo/crops/F9.png",
+  "sol": {
+   "id": "F9",
+   "whole_quote": false,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "The quoted prose reporting that 8 of 10 human–AI pairs significantly outperformed the human raters alone, with GPT-4 as the exception.",
+   "reason": "All five visible table rows match the quoted values and support the reported accuracy and deferral comparisons, but the crop omits the quoted prose needed to verify the significance claim."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "id": "F10",
+  "tier": "primary",
+  "statement": "On PRECIS-2, pairing Human Rater 1 with an LLM yielded accuracies from 80% (GPT-4 and Claude-2; 76% and 75% deferred) to 86% (GPT-3.5; κ=0.68; 71% deferred, sparing only 29% of items with ~1 error per 7 spared), with Claude-3-Opus at 83% (75% deferred) and Mixtral-8x22B at 83% (70% deferred); only 1 of 10 human–AI pairs (Human Rater 2 + GPT-3.5) was significantly more accurate than a human rater alone.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9593288939850163,
+    "fidelity": 0.7597922298294838,
+    "numbers_in_source": 0.7904308110950984,
+    "table_cell_matches": 0.9678771516206385,
+    "_tokens": 2355
+   },
+   "liquid": {
+    "relevancy": 0.8832890772019308,
+    "fidelity": 0.6551469107189953,
+    "numbers_in_source": 0.8071467765700858,
+    "table_cell_matches": 0.9287049325819414,
+    "_tokens": 2110
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.921,
+    "fidelity": 0.707,
+    "numbers_in_source": 0.799,
+    "table_cell_matches": 0.948
+   },
+   "score": 0.707,
+   "spread": 0.105
+  },
+  "why_vision": [
+   "flagged: multi_page,span_not_found"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch04/Woelfle-et-al-2024-Benchmarking-Human-AI-collabo/crops/F10.png",
+  "sol": {
+   "id": "F10",
+   "whole_quote": false,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "The quoted statement that Human Rater 2 + GPT-3.5 was the only one of 10 human–AI pairs to significantly outperform the corresponding human rater alone.",
+   "reason": "The five visible table rows match the quoted values and support the reported accuracy and deferral comparisons, but the final quoted sentence about statistical significance is not shown."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "id": "F11",
+  "tier": "secondary",
+  "statement": "Both individual human raters agreed with the PRISMA consensus more often than any individual LLM. Claude-3-Opus and Claude-2 shared the highest rounded LLM agreement and kappa.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9720311627239062,
+    "fidelity": 0.8340327133911271,
+    "numbers_in_source": 0.9357053388416732,
+    "table_cell_matches": 0.8052880398895257,
+    "_tokens": 1436
+   },
+   "liquid": {
+    "relevancy": 0.8220509899301975,
+    "fidelity": 0.8360373742354359,
+    "numbers_in_source": 0.6770987190111669,
+    "table_cell_matches": 0.8882825705581934,
+    "_tokens": 1320
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.897,
+    "fidelity": 0.835,
+    "numbers_in_source": 0.806,
+    "table_cell_matches": 0.847
+   },
+   "score": 0.806,
+   "spread": 0.259
+  },
+  "why_vision": [
+   "flagged: span_not_found"
+  ],
+  "sampled": false,
+  "crop": null,
+  "sol": {
+   "overall": "cannot_verify",
+   "reason": "no crop could be made: the quoted span was not located in the PDF text, so there is nothing to look at"
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "id": "F12",
+  "tier": "secondary",
+  "statement": "On AMSTAR, individual Human Rater 1 achieved 89% agreement with human consensus (1096/1232, 95% CI 87%–91%; κ=0.80, 95% CI 0.76–0.83) and Human Rater 2 also achieved 89% accuracy.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8798960856524153,
+    "fidelity": 0.886253523062554,
+    "numbers_in_source": 0.5831083089885728,
+    "table_cell_matches": 0.9802231066724977,
+    "_tokens": 906
+   },
+   "liquid": {
+    "relevancy": 0.5855387423586069,
+    "fidelity": 0.8071467765700858,
+    "numbers_in_source": 0.9021558294416929,
+    "table_cell_matches": 0.9182549619752132,
+    "_tokens": 814
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.733,
+    "fidelity": 0.847,
+    "numbers_in_source": 0.743,
+    "table_cell_matches": 0.949
+   },
+   "score": 0.733,
+   "spread": 0.319
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch04/Woelfle-et-al-2024-Benchmarking-Human-AI-collabo/crops/F12.png",
+  "sol": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The AMSTAR row confirms Human Rater 1’s agreement and kappa with their confidence intervals, and the highlighted prose reports 89% accuracy for both human raters."
+  },
+  "dispute": false,
+  "opus": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The AMSTAR Human Rater 1 row shows κ 0.80 (0.76–0.83) and 1096/1232 (89%, 87%–91%), and the highlighted prose gives 89% and 89% for raters 1 and 2 on AMSTAR, matching the statement."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "id": "F13",
+  "tier": "secondary",
+  "statement": "Both individual human raters agreed with the PRECIS-2 consensus more often than any individual LLM. GPT-3.5 had the highest LLM percentage agreement, whereas Claude-3-Opus had the highest LLM weighted kappa.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9856029212764704,
+    "fidelity": 0.9521644079142985,
+    "numbers_in_source": 0.9494058379575006,
+    "table_cell_matches": 0.8890332477761195,
+    "_tokens": 1468
+   },
+   "liquid": {
+    "relevancy": 0.9105313863830489,
+    "fidelity": 0.8071467765700858,
+    "numbers_in_source": 0.7476321406021039,
+    "table_cell_matches": 0.8882825647183846,
+    "_tokens": 1362
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.948,
+    "fidelity": 0.88,
+    "numbers_in_source": 0.849,
+    "table_cell_matches": 0.889
+   },
+   "score": 0.849,
+   "spread": 0.202
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": null,
+  "sol": {
+   "overall": "cannot_verify",
+   "reason": "no crop could be made: the quoted span was not located in the PDF text, so there is nothing to look at"
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "id": "F14",
+  "tier": "secondary",
+  "statement": "On PRISMA, human inter-rater reliability was 91% (κ=0.84), while LLM intrarater reliability across duplicate runs was similar for Claude-2 (89%, κ=0.83), GPT-4 (90%, κ=0.80 on 25% of papers), and GPT-3.5 (94%, κ=0.90), but worse for Claude-3-Opus (80%, κ=0.68) and Mixtral-8x22B (67%, κ=0.46).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9047609557055574,
+    "fidelity": 0.8849215133342773,
+    "numbers_in_source": 0.9189493584931467,
+    "table_cell_matches": 0.8543519060746855,
+    "_tokens": 1697
+   },
+   "liquid": {
+    "relevancy": 0.8071467765700858,
+    "fidelity": 0.8291577898598435,
+    "numbers_in_source": 0.9064276156893809,
+    "table_cell_matches": 0.9064276211797307,
+    "_tokens": 1570
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.856,
+    "fidelity": 0.857,
+    "numbers_in_source": 0.913,
+    "table_cell_matches": 0.88
+   },
+   "score": 0.856,
+   "spread": 0.098
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch04/Woelfle-et-al-2024-Benchmarking-Human-AI-collabo/crops/F14.png",
+  "sol": {
+   "id": "F14",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The model-specific agreement percentages and kappa values, the duplicate-run procedure, and the restriction of the GPT-4 estimate to 25% of papers are not shown.",
+   "reason": "The crop shows the full quote, confirms human PRISMA agreement of 91% and κ=0.84, and supports the stated similar-versus-worse comparisons for all five models."
+  },
+  "dispute": false,
+  "opus": {
+   "id": "F14",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Per-model LLM intrarater values (Claude-2 89%/κ=0.83, GPT-4 90%/κ=0.80 on 25% of papers, GPT-3.5 94%/κ=0.90, Claude-3-Opus 80%/κ=0.68, Mixtral-8x22B 67%/κ=0.46) and the 'duplicate runs' design are not in the crop and presumably come from a table elsewhere in the paper.",
+   "reason": "Both highlighted spans are fully visible and match the quotes, including the 'nd' typo. The human PRISMA figures (91%, κ=0.84) match. The crop supports 'similar' for Claude-2, GPT-4 and GPT-3.5 and 'worse' for Claude-3-Opus and Mixtral-8x22B."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "id": "F15",
+  "tier": "secondary",
+  "statement": "On AMSTAR, human inter-rater reliability was 88% (κ=0.77), while LLM intrarater reliability was higher than humans for Claude-2 (94%, κ=0.91), similar for GPT-4 (89%, κ=0.79 on 25% of papers) and GPT-3.5 (87%, κ=0.79), and worse for Claude-3-Opus (80%, κ=0.68) and Mixtral-8x22B (64%, κ=0.44).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9222738849171107,
+    "fidelity": 0.8685861729980336,
+    "numbers_in_source": 0.9279151652673552,
+    "table_cell_matches": 0.7745234329997175,
+    "_tokens": 1597
+   },
+   "liquid": {
+    "relevancy": 0.8291578031974798,
+    "fidelity": 0.8220509933735451,
+    "numbers_in_source": 0.8882825682222698,
+    "table_cell_matches": 0.918254963300386,
+    "_tokens": 1502
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.876,
+    "fidelity": 0.845,
+    "numbers_in_source": 0.908,
+    "table_cell_matches": 0.846
+   },
+   "score": 0.845,
+   "spread": 0.144
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch04/Woelfle-et-al-2024-Benchmarking-Human-AI-collabo/crops/F15.png",
+  "sol": {
+   "id": "F15",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show Table 2, the agreement percentages or kappa values, the human inter-rater versus LLM intrarater distinction, or that the GPT-4 result covers 25% of papers.",
+   "reason": "The complete highlighted quote matches and supports all five qualitative comparisons with humans; no numerical results are meant to be verified from this prose crop."
+  },
+  "dispute": false,
+  "opus": {
+   "id": "F15",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": "not applicable",
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show any of the numbers (human 88%, κ=0.77; Claude-2 94%, κ=0.91; GPT-4 89%, κ=0.79 on 25% of papers; GPT-3.5 87%, κ=0.79; Claude-3-Opus 80%, κ=0.68; Mixtral-8x22B 64%, κ=0.44). It also does not show that 'it' refers to LLM intrarater reliability versus human inter-rater reliability. These come from elsewhere in the paper.",
+   "reason": "The whole highlighted quote is visible and matches. It supports every comparison in the statement: Claude-2 better than humans, GPT-4 and GPT-3.5 similar, and Claude-3-Opus and Mixtral-8x22B worse. None of the numbers in the statement are meant to come from this prose crop."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "id": "F16",
+  "tier": "secondary",
+  "statement": "On PRECIS-2, human inter-rater reliability was low at 57% (weighted κ=0.29), whereas LLM intrarater reliability was higher than humans for Claude-3-Opus (72%, κ=0.65), Claude-2 (76%, κ=0.71), GPT-4 (63%, κ=0.68 on 25% of papers), and GPT-3.5 (78%, κ=0.62), and similar for Mixtral-8x22B (61%, κ=0.40).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9185777310281157,
+    "fidelity": 0.9300243103982954,
+    "numbers_in_source": 0.968711070949543,
+    "table_cell_matches": 0.8769344982830604,
+    "_tokens": 1672
+   },
+   "liquid": {
+    "relevancy": 0.814714644612707,
+    "fidelity": 0.7913111263073563,
+    "numbers_in_source": 0.9253664315138382,
+    "table_cell_matches": 0.9379093614872308,
+    "_tokens": 1562
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.867,
+    "fidelity": 0.861,
+    "numbers_in_source": 0.947,
+    "table_cell_matches": 0.907
+   },
+   "score": 0.861,
+   "spread": 0.139
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch04/Woelfle-et-al-2024-Benchmarking-Human-AI-collabo/crops/F16.png",
+  "sol": {
+   "id": "F16",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The agreement percentages, weighted kappa values, GPT-4's 25% paper subset, and the distinction between human inter-rater and model intrarater reliability are not shown.",
+   "reason": "The full highlighted quote matches and supports higher reliability for the four named models and similar reliability for Mixtral-8x22B; the numerical estimates are attributed to Table 2, which is outside the crop."
+  },
+  "dispute": false,
+  "opus": {
+   "id": "F16",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "All numerical values (human 57%, weighted κ=0.29; Claude-3-Opus 72%, κ=0.65; Claude-2 76%, κ=0.71; GPT-4 63%, κ=0.68 on 25% of papers; GPT-3.5 78%, κ=0.62; Mixtral-8x22B 61%, κ=0.40), and the labels 'inter-rater' for humans and 'intrarater' for the LLMs, which the quote attributes to Table 2 outside the crop",
+   "reason": "The highlighted quote is complete and matches; it supports the stated direction (LLM reliability better than humans for Claude-3-Opus, Claude-2, GPT-4 and GPT-3.5, similar for Mixtral-8x22B on PRECIS-2), and the crop does not claim to show the numbers."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "id": "F17",
+  "tier": "secondary",
+  "statement": "Across all tools and evaluation approaches, median agreements with human consensus and deferring fractions calculated at the individual publication level and individual item level were very similar to the overall pooled metrics.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8289838353115483,
+    "fidelity": 0.8287269336065853,
+    "numbers_in_source": 0.8512694804174025,
+    "_tokens": 547
+   },
+   "liquid": {
+    "relevancy": 0.7568318512236519,
+    "fidelity": 0.8671346782417676,
+    "numbers_in_source": 0.5974659231483984,
+    "_tokens": 499
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.793,
+    "fidelity": 0.848,
+    "numbers_in_source": 0.724
+   },
+   "score": 0.724,
+   "spread": 0.254
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch04/Woelfle-et-al-2024-Benchmarking-Human-AI-collabo/crops/F17.png",
+  "sol": {
+   "id": "F17",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": "not applicable",
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Which tools and evaluation approaches are covered by “in all cases,” and how the overall metrics were pooled.",
+   "reason": "The full highlighted quote matches and states that both metrics were very similar to the overall metrics at the publication and item levels."
+  },
+  "dispute": false,
+  "opus": {
+   "id": "F17",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": "not applicable",
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop says 'In all cases' and 'overall metrics' but does not show that 'all cases' means all tools and evaluation approaches, or that the overall metrics were pooled.",
+   "reason": "The highlighted quote is fully visible and matches the given text, and it supports the statement that median agreement and deferring fractions at the publication and item levels were very similar to the overall metrics."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "id": "F18",
+  "tier": "secondary",
+  "statement": "Median API cost per publication ranged nearly 100-fold from $0.012 ($1.20/100 papers) for Mixtral-8x22B to $1.15 ($115.00/100 papers) for GPT-4, with GPT-3.5 at $0.06, Claude-2 at $0.19, and Claude-3-Opus at $0.40, while response times ranged from ~10 seconds (GPT-3.5) to ~2 minutes (GPT-4) per paper.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9533225940544711,
+    "fidelity": 0.9351364996391691,
+    "numbers_in_source": 0.9488269047569204,
+    "table_cell_matches": 0.7710907439934205,
+    "_tokens": 1638
+   },
+   "liquid": {
+    "relevancy": 0.8882825577106139,
+    "fidelity": 0.7658012530953684,
+    "numbers_in_source": 0.8781030347041477,
+    "table_cell_matches": 0.945994569507821,
+    "_tokens": 1515
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.921,
+    "fidelity": 0.85,
+    "numbers_in_source": 0.913,
+    "table_cell_matches": 0.859
+   },
+   "score": 0.85,
+   "spread": 0.175
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch04/Woelfle-et-al-2024-Benchmarking-Human-AI-collabo/crops/F18.png",
+  "sol": {
+   "id": "F18",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Table 1 median per-publication costs for GPT-3.5 ($0.06), Claude-2 ($0.19), and Claude-3-Opus ($0.40).",
+   "reason": "The full quote is visible and matches, and the reported costs per 100 papers support the converted per-paper costs and nearly 100-fold difference, while the stated response-time endpoints match directly."
+  },
+  "dispute": false,
+  "opus": {
+   "id": "F18",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "GPT-3.5 at $0.06, Claude-2 at $0.19 and Claude-3-Opus at $0.40 per paper (likely from Table 1, not in the crop)",
+   "reason": "Both quoted spans are fully visible and match; $1.20 and $115.00 per 100 papers give $0.012 and $1.15 per paper (about a 96-fold range, so 'nearly 100-fold' holds), and the ~10 s (GPT-3.5) to 2 min (GPT-4) range and the cheapest/most-expensive ordering match the crop."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "id": "F19",
+  "tier": "secondary",
+  "statement": "While Claude-2 processed all publications, persistent processing failures affected Claude-3-Opus (3/112 [2.7%] PRISMA & AMSTAR due to content filtering/length), GPT-4 (3/112 [2.7%] PRISMA & AMSTAR due to context length), GPT-3.5 (3/112 [2.7%] PRISMA; 2/56 [3.6%] PRECIS-2), and Mixtral-8x22B (1/112 [1%] PRISMA & AMSTAR); Claude-3-Opus, GPT-3.5, and Mixtral-8x22B required reprompting in up to 13% of publications, and GPT-3.5 and Mixtral-8x22B often had minor fixable formatting issues.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.824127114919484,
+    "fidelity": 0.9268815043488757,
+    "numbers_in_source": 0.9793018249013307,
+    "_tokens": 1221
+   },
+   "liquid": {
+    "relevancy": 0.6982966523528483,
+    "fidelity": 0.8071467765700858,
+    "numbers_in_source": 0.9319051026368385,
+    "_tokens": 1153
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.761,
+    "fidelity": 0.867,
+    "numbers_in_source": 0.956
+   },
+   "score": 0.761,
+   "spread": 0.126
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch04/Woelfle-et-al-2024-Benchmarking-Human-AI-collabo/crops/F19.png",
+  "sol": {
+   "id": "F19",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The complete highlighted passage matches the quote and confirms the model-specific failure counts and reasons, Claude-2's complete processing, the reprompting rate of up to 13%, and the frequent, fixable formatting issues for GPT-3.5 and Mixtral-8x22B."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "id": "F20",
+  "tier": "secondary",
+  "statement": "Despite instructions to extract 1–3 quotes per item, LLMs provided medians of 14 quotes/publication (0.5/item) for PRISMA, 7 (0.6/item) for AMSTAR, and 10 (1/domain) for PRECIS-2 with 99% median similarity to the original full text, though Claude-3-Opus, Claude-2, and Mixtral-8x22B sometimes erroneously quoted from the provided tool briefings rather than the assessed article.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8462875128826962,
+    "fidelity": 0.9013322043363224,
+    "numbers_in_source": 0.9608983523564261,
+    "_tokens": 1038
+   },
+   "liquid": {
+    "relevancy": 0.7186811674455774,
+    "fidelity": 0.8426924822708843,
+    "numbers_in_source": 0.9105313935739514,
+    "_tokens": 994
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.782,
+    "fidelity": 0.872,
+    "numbers_in_source": 0.936
+   },
+   "score": 0.782,
+   "spread": 0.128
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch04/Woelfle-et-al-2024-Benchmarking-Human-AI-collabo/crops/F20.png",
+  "sol": {
+   "id": "F20",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The full instruction to extract 1–3 quotes per item is not visible.",
+   "reason": "The highlighted text matches both quoted spans and supports the reported quote counts, 99% median similarity, and occasional use of briefing text by the three named models."
+  },
+  "dispute": false,
+  "opus": {
+   "id": "F20",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The instruction to extract 1–3 quotes per item; the crop shows only the tail ('quotes from the full text\" per item') and not the 1–3 figure.",
+   "reason": "Both quoted spans are fully highlighted and match. The medians, ranges, per-item rates (14/0.5, 7/0.6, 10/1) and the 99% median similarity all appear as stated. The crop also confirms that the three named models sometimes quoted the briefings, which was not part of the instructions."
+  },
+  "final": "pass"
+ }
+]

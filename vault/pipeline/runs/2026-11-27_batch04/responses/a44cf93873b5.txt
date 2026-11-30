@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F4",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The three dataset names, the 1,000 papers per dataset, and Table 3's Student's t-test result (p < 0.05) for the baseline comparisons.",
+      "reason": "The quoted spans match across the page break, and the crop shows the score-6 threshold, the F1 advantage over AI-Scientist (0.66 vs. 0.54), and the significant advantage over human reviewers (0.66 vs. 0.49; paired t-test at 95% confidence, p < 0.002)."
+    }
+  ]
+}

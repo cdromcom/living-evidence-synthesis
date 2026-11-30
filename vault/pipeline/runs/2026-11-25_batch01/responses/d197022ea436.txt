@@ -1,0 +1,68 @@
+```json
+{"checks": [
+{"node": "V-V2", "claims": [
+{"claim": "The study excluded citations whose relevant evidence was in tables, figures, or supplementary material.", "verdict": "supported", "words": "We excluded cases in which the relevant evidence was in tables/figures or in Supplementary Material, which is fairly common."}],
+"overall": "pass", "fix": ""},
+
+{"node": "E-F7", "claims": [
+{"claim": "Citations to 30 biomedical papers were used for agreement", "verdict": "supported", "words": "Reference articles in IAA calculation: 30 (F7 statement: first 30 reference articles)"},
+{"claim": "Cohen's kappa was 0.96 for citation context", "verdict": "supported", "words": "Citation context Cohen's kappa 0.96 (F7 numbers and statement)"},
+{"claim": "Evidence kappa rose from 0.20 (phase 1) to 0.37 (phase 2)", "verdict": "supported", "words": "evidence sentence: 0.20 in the first phase to 0.37 in the second"},
+{"claim": "Accuracy-label kappa rose from 0.18 to 0.31", "verdict": "supported", "words": "accuracy labels: 0.18–0.31"}],
+"overall": "pass", "fix": "The 0.96 span was marked found:false, but the value is in the F7 numbers and statement, so the claim stands. The quoted span does not contain 0.96 or the 30-paper count, so those rest on the extraction's numbers."},
+
+{"node": "C-C4", "claims": [
+{"claim": "MultiVerS scored lower than reported on claim verification benchmarks such as SciFACT", "verdict": "supported", "words": "Our results with MultiVerS are overall lower than the reported performance on claim verification datasets such as SciFACT"},
+{"claim": "This suggests citation checking is a difficult task", "verdict": "supported", "words": "which underscores the challenging nature of citation accuracy classification"}],
+"overall": "pass", "fix": ""},
+
+{"node": "E-F2", "claims": [
+{"claim": "Few-shot GPT-3.5-turbo-0613 scored 0.57 micro-F1 and 0.38 macro-F1", "verdict": "supported", "words": "GPT-3.5-turbo ACC 0.73 N_ACC 0.05 0.57/0.38 IRR 0.34"},
+{"claim": "NOT_ACCURATE F1 was 0.05", "verdict": "supported", "words": "N_ACC 0.05"},
+{"claim": "No statistically significant difference from MultiVerS", "verdict": "supported", "words": "The differences between GPT-3.5-turbo and the MultiverS models were not statistically significant."}],
+"overall": "pass", "fix": ""},
+
+{"node": "E-F12", "claims": [
+{"claim": "Citations to reviews had a lower mean error rate than citations to original studies (0.37 vs 0.40)", "verdict": "supported", "words": "review articles had fewer citation errors than original articles (0.37 versus 0.4)"},
+{"claim": "Not significant, p = 0.095", "verdict": "supported", "words": "not statistically significant (Student's t-test, P = .095)"},
+{"claim": "Sample is 100 highly cited biomedical papers", "verdict": "supported", "words": "100 highly-cited biomedical reference articles stratified into review articles and original articles"}],
+"overall": "pass", "fix": ""},
+
+{"node": "E-F8", "claims": [
+{"claim": "Top-20 retrieved sentences gave MultiVerS macro-F1 of 0.52", "verdict": "supported", "words": "Top 20 sentences ... 0.59/0.52"},
+{"claim": "Human-marked (gold) evidence raised macro-F1 to 0.75", "verdict": "supported", "words": "gold evidence sentences along with the citance yielded 0.73 micro-F1 and 0.75 macro-F1"},
+{"claim": "Adding gold citation context raised it to 0.78", "verdict": "supported", "words": "also used gold citation contexts provided further improvement: 0.75 micro-F1 and 0.78 macro-F1"}],
+"overall": "pass", "fix": ""},
+
+{"node": "V-V6", "claims": [
+{"claim": "The study used an off-the-shelf retriever instead of training one on the human-marked evidence sentences", "verdict": "supported", "words": "we decided to use a pre-trained model for sentence retrieval, but further improvements might be possible by training a dense retriever using the annotated evidence sentences"}],
+"overall": "pass", "fix": ""},
+
+{"node": "E-F10", "claims": [
+{"claim": "3,063 citations to 100 highly cited biomedical papers", "verdict": "supported", "words": "Total 3063 100"},
+{"claim": "60.82% accurate", "verdict": "supported", "words": "The majority of citations were deemed accurate (60.82%)."},
+{"claim": "39.18% had errors", "verdict": "supported", "words": "Total errors 1200 39.18"},
+{"claim": "Minor errors 21.16% and major errors 18.02% of all citations", "verdict": "supported", "words": "(21.16% versus 18.02%)"}],
+"overall": "pass", "fix": ""},
+
+{"node": "C-C1", "claims": [
+{"claim": "GPT-4 beat fine-tuned MultiVerS on ACCURATE and IRRELEVANT citations", "verdict": "supported", "words": "GPT-4 performed even better than the fine-tuned MultiVerS models in recognizing ACCURATE and IRRELEVANT citations."},
+{"claim": "The authors judged it unfit for practical use because of its poor NOT_ACCURATE performance", "verdict": "supported", "words": "its performance on NOT_ACCURATE class is quite poor, which makes it unsuitable for practical use"}],
+"overall": "pass", "fix": ""},
+
+{"node": "C-C2", "claims": [
+{"claim": "The tested models are not ready for practical citation checking", "verdict": "supported", "words": "the performance of the models are not yet high for practical use"},
+{"claim": "With better performance they could help authors and journals spot errors", "verdict": "supported", "words": "with further improvements, such models could help authors in improving their citation practices and journals in scrutinizing submitted manuscripts"},
+{"claim": "...without replacing human judgment", "verdict": "unsupported", "words": "Not in the quoted span. It appears only in the extraction's paraphrase of C2 ('supplementary aids to human judgment')."}],
+"overall": "fail", "fix": "Delete 'without replacing human judgment' or the equivalent, or find a verbatim span that says so. The span supports only 'not yet high enough' and 'could help with further improvements'."},
+
+{"node": "V-V3", "claims": [
+{"claim": "The models used three broad labels instead of the detailed annotation categories", "verdict": "supported", "words": "We focused on a three-way classification, whereas our annotation consists of fine-grained labels."},
+{"claim": "Indirect citations were counted as accurate", "verdict": "supported", "words": "INDIRECT (82; 2.68%) was merged into ACCURATE (F10 notes); V3 text 'merging INDIRECT with ACCURATE'"}],
+"overall": "pass", "fix": "The INDIRECT merge is supported by the extraction notes and caveat text, not by the quoted span. Consider adding it to the quote."},
+
+{"node": "E-F5", "claims": [
+{"claim": "BM25 with MonoT5 recall@20 was 0.53 with the citation sentence", "verdict": "supported", "words": "Recall@20 0.54 0.53 0.55 (citance column = 0.53)"},
+{"claim": "Recall@20 was 0.54 with human-marked context and 0.55 with full context", "verdict": "supported", "words": "Recall@20 0.54 (ground truth) ... 0.55 (full context)"},
+{"claim": "MRR ranged from 0.31 to 0.33", "verdict": "supported", "words": "MRR 0.31 0.32 0.33"}],
+"overall": "pass", "fix": ""

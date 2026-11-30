@@ -1,0 +1,22 @@
+{
+  "ratings": [
+    {
+      "signal": "baseline-adequacy",
+      "rating": "addressed",
+      "page": 5,
+      "quote_start": "The baseline method (simply labeling the citance as",
+      "quote_end": "and leads to our best results (0.94 F1).",
+      "locator": "Results, Section 3.3.1, Table 2",
+      "reason": "The paper uses a strong citance-only baseline for context identification and a title-and-abstract baseline for end-to-end classification, alongside retrieval variants and few-shot GPT comparisons."
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "In experiments using the top 20 sentences along",
+      "quote_end": "annotated sentences are only used in training.",
+      "locator": "Results, Section 3.3.3",
+      "reason": "The paper limits annotated evidence to training in this experiment and draws prompt demonstrations from the training set, but does not report whether citing or reference articles overlap across splits."
+    }
+  ]
+}

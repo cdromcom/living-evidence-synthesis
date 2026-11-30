@@ -1,0 +1,13 @@
+{
+  "checks": [
+    {
+      "id": "F1",
+      "whole_quote": true,
+      "quote_matches": true,
+      "table_or_figure_supports": true,
+      "supports_statement": false,
+      "overall": "fail",
+      "reason": "The crop shows the quoted GPT-4 scores and significance tests, but it omits the comparison rows needed to verify all the claimed non-oracle rankings, and 0.45 is the overall macro-F1, not a NOT_ACCURATE score."
+    }
+  ]
+}

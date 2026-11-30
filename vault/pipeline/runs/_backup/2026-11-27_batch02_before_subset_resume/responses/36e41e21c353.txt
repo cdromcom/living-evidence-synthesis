@@ -1,0 +1,249 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "page": 10,
+      "quote_start": "Finally, the presented datasets do not contain information on",
+      "quote_end": "efficiency and potential time savings cannot be quantified.",
+      "locator": "Discussion, 4.1. Limitations",
+      "confidence": "medium"
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "some-concerns",
+      "page": 6,
+      "quote_start": "While differences in the prompts used complicate comparisons between",
+      "quote_end": "GPT-4 (59%), Mixtral-8x22B (57%), and GPT-3.5 (57%).",
+      "locator": "Results, 3.1.2. Individual LLMs",
+      "confidence": "medium"
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "page": 9,
+      "quote_start": "Third, 2 of the 3 tools used have seen",
+      "quote_end": "meaning the current results might only partly apply to them.",
+      "locator": "Discussion, 4.1. Limitations",
+      "confidence": "high"
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "some-concerns",
+      "page": 7,
+      "quote_start": "The performance of combined LLMs at high-consistency thresholds",
+      "quote_end": "overlapping CIs for both accuracy and kappa, Table 3.",
+      "locator": "Results, 3.1.3. Combined LLMs: consistency approach",
+      "confidence": "medium"
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "low-risk",
+      "page": 5,
+      "quote_start": "Codes and data are openly available on GitHub [29].",
+      "quote_end": "All prompt templates are in the Supplement.",
+      "locator": "Methods, 2.3.3. Code and data availability",
+      "confidence": "high"
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "addressed",
+      "page": 1,
+      "quote_start": "We quantified the agreement between human consensus and (1)",
+      "quote_end": "(3) combined LLMs approach; (4) human–AI collaboration.",
+      "locator": "Abstract, Study Design and Setting",
+      "confidence": "medium"
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "addressed",
+      "page": 2,
+      "quote_start": "Human rater 1 was an experienced systematic-reviewer and",
+      "quote_end": "senior clinical epidemiologist and expert in pragmatic trial design.",
+      "locator": "Methods, 2.1. Selecting datasets and evidence appraisal tools",
+      "confidence": "high"
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Methods",
+      "confidence": "medium"
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "By consecutively increasing the consistency threshold from ≥5/9 to",
+      "quote_end": "accuracies and deferring fractions increased gradually (Fig 3).",
+      "locator": "Results, 3.1.3. Combined LLMs: consistency approach",
+      "confidence": "medium"
+    },
+    {
+      "signal": "prompt-engineering",
+      "rating": "addressed",
+      "page": 3,
+      "quote_start": "Details on LLM queries, prompt engineering, and the extraction",
+      "quote_end": "ratings and quotes can be found the Supplementary Methods.",
+      "locator": "Methods, 2.2. LLMs",
+      "confidence": "medium"
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "addressed",
+      "page": 3,
+      "quote_start": "Bootstrapping with 1000 resamples on the publication-level was",
+      "quote_end": "the publication-level was performed to derive 95% CIs.",
+      "locator": "Methods, 2.3.1. Agreement with human consensus",
+      "confidence": "high"
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "addressed",
+      "page": 3,
+      "quote_start": "Our main outcome was agreement with human consensus measured",
+      "quote_end": "ratings between rater and human consensus) and Cohen’s kappa.",
+      "locator": "Methods, 2.3.1. Agreement with human consensus",
+      "confidence": "high"
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Methods, 2.3. Analyses and outcomes",
+      "confidence": "high"
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "unresolved",
+      "page": 9,
+      "quote_start": "Nevertheless, only prospective replication of these results with new",
+      "quote_end": "would eliminate the risk of train/test contamination.",
+      "locator": "Discussion, 4.1. Limitations",
+      "confidence": "high"
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Methods, 2.1. Selecting datasets and evidence appraisal tools",
+      "confidence": "high"
+    },
+    {
+      "signal": "effect-size",
+      "rating": "addressed",
+      "page": 3,
+      "quote_start": "Our main outcome was agreement with human consensus measured",
+      "quote_end": "ratings between rater and human consensus) and Cohen’s kappa.",
+      "locator": "Methods, 2.3.1. Agreement with human consensus",
+      "confidence": "high"
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Results",
+      "confidence": "high"
+    },
+    {
+      "signal": "spin",
+      "rating": "addressed",
+      "page": 10,
+      "quote_start": "Current LLMs alone appraised evidence substantially worse than humans.",
+      "quote_end": "tasks such as assessing pragmatism of clinical trials (PRECIS-2).",
+      "locator": "5. Conclusion",
+      "confidence": "medium"
+    },
+    {
+      "signal": "sample-size-estimation",
+      "rating": "not-done",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Methods, 2.1. Selecting datasets and evidence appraisal tools",
+      "confidence": "high"
+    },
+    {
+      "signal": "study-type",
+      "rating": "exploratory",
+      "page": 10,
+      "quote_start": "To validate the utility of LLMs for assessing PRISMA",
+      "quote_end": "with a preregistered protocol in a confirmatory fashion.",
+      "locator": "Discussion, 4.2. Outlook",
+      "confidence": "high"
+    },
+    {
+      "signal": "registration",
+      "rating": "not-disclosed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Methods",
+      "confidence": "high"
+    },
+    {
+      "signal": "protocol",
+      "rating": "not-disclosed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Methods",
+      "confidence": "high"
+    },
+    {
+      "signal": "ethical-approval",
+      "rating": "not-applicable",
+      "page": 2,
+      "quote_start": "For reporting and methodological rigor, we used human assessments",
+      "quote_end": "pediatric surgery (data kindly shared by Cullis and colleagues) [14].",
+      "locator": "Methods, 2.1. Selecting datasets and evidence appraisal tools",
+      "confidence": "low"
+    },
+    {
+      "signal": "funding-disclosure",
+      "rating": "disclosed",
+      "page": 1,
+      "quote_start": "Funding: The research activities of RC2NB (Research Center for",
+      "quote_end": "Neuroscience Basel, including grants from Novartis and Roche.",
+      "locator": "Title page, Funding footnote",
+      "confidence": "high"
+    },
+    {
+      "signal": "coi-disclosure",
+      "rating": "disclosed",
+      "page": 10,
+      "quote_start": "There are no competing interests for any author.",
+      "quote_end": "There are no competing interests for any author.",
+      "locator": "Declaration of competing interest",
+      "confidence": "high"
+    },
+    {
+      "signal": "code-check",
+      "rating": "addressed",
+      "page": 5,
+      "quote_start": "Codes and data are openly available on GitHub [29].",
+      "quote_end": "Codes and data are openly available on GitHub [29].",
+      "locator": "Methods, 2.3.3. Code and data availability",
+      "confidence": "medium"
+    },
+    {
+      "signal": "data-repo-check",
+      "rating": "addressed",
+      "page": 10,
+      "quote_start": "All data are openly available: https://github.com/timwoelfle/Evidence-Appraisal-AI.",
+      "quote_end": "All data are openly available: https://github.com/timwoelfle/Evidence-Appraisal-AI.",
+      "locator": "Data availability",
+      "confidence": "high"
+    }
+  ]
+}
+```

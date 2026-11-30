@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F21",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The word “major” is absent, so the crop does not explicitly identify the second error category.",
+      "reason": "The full highlighted quote matches the supplied span and reports a statistically significant per-paper difference (Student’s t-test, P = .0085)."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "checks": [
+    {
+      "id": "F12",
+      "whole_quote": true,
+      "quote_matches": true,
+      "table_or_figure_supports": false,
+      "supports_statement": false,
+      "overall": "cannot_verify",
+      "reason": "The crop shows the quoted scores, recall, significance tests, and top-five retrieval condition, but omits the table headers and comparison rows needed to verify the micro/macro-F1 labels and relative rankings, and does not show the four-shot setup."
+    }
+  ]
+}

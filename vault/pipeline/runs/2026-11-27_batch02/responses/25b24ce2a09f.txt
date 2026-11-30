@@ -1,0 +1,237 @@
+{
+  "nodes": [
+    {
+      "id": "E-F8",
+      "type": "EVD",
+      "source_id": "F8",
+      "tier": "secondary",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F4", "E-F5", "E-F6", "E-F7"],
+      "statement": "Bespoke GAR predicted ICLR acceptance better with neural network personas than with historical or random ones under a fixed cutoff, but tied random on ICLR 22 (ICLR 23 F1 score: 0.70 vs. 0.69 vs. 0.65; ICLR 22 F1 score: both 0.69).",
+      "quote": "produce the most consistent results, achieving a 0.74 and 0.70 on ICLR 23, respectively.",
+      "page": "12"
+    },
+    {
+      "id": "E-F9",
+      "type": "EVD",
+      "source_id": "F9",
+      "tier": "secondary",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F4", "E-F5", "E-F6", "E-F7"],
+      "statement": "Bespoke GAR predicted acceptance of 1,000 machine learning research reports per conference less accurately without memory than with it (fixed-cutoff F1 score for NeurIPS, ICLR 22 and ICLR 23: 0.54, 0.58 and 0.54 vs. 0.62, 0.67 and 0.69).",
+      "quote": "GAR> (w/o memory) 0.59±0.04 0.54±0.05 0.65±0.04 0.58±0.06 0.64±0.05 0.54±0.05",
+      "page": "12"
+    },
+    {
+      "id": "E-F10",
+      "type": "EVD",
+      "source_id": "F10",
+      "tier": "secondary",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F4", "E-F5", "E-F6", "E-F7"],
+      "statement": "Bespoke GAR predicted acceptance of NeurIPS, ICLR 22 and ICLR 23 reports best with community descriptors, ahead of graph nodes and edges or raw text (fixed-cutoff F1 score: 0.62, 0.67, 0.69 vs. 0.60, 0.63, 0.57 vs. 0.53, 0.59, 0.64).",
+      "quote": "GAR> (♠) 0.63±0.05 0.60±0.06 0.67±0.04 0.63±0.05 0.63±0.05 0.57±0.05",
+      "page": "13"
+    },
+    {
+      "id": "E-F11",
+      "type": "EVD",
+      "source_id": "F11",
+      "tier": "secondary",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F7"],
+      "statement": "Bespoke GAR used the full rating scale when reviewing ICLR 23 research reports, while AI-Scientist clustered near a low score and ReviewerGPT and OpenReviewer skewed higher (GAR: 1-10; AI-Scientist: around 4).",
+      "quote": "AI-Scientist exhibits a concentrated distribution around 4, indicating moderate alignment, while GAR showed greater variability.",
+      "page": "13"
+    },
+    {
+      "id": "E-F16",
+      "type": "EVD",
+      "source_id": "F16",
+      "tier": "secondary",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F15"],
+      "statement": "OpenReviewer, ReviewerGPT and AI-Review mentioned novelty less than human reviewers in annotated peer reviews, though AI-Review's ablation and soundness results differed in sign between text and plot (novelty log ratios: -0.63, -0.85, -0.79).",
+      "quote": "Implications of the Research (0.82) and moderate focus on Add ablations experiments (0.26), while underrepresenting Theoretical Soundness (-0.38) and Novelty (-0.79).",
+      "page": "16"
+    },
+    {
+      "id": "E-F17",
+      "type": "EVD",
+      "source_id": "F17",
+      "tier": "secondary",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F14"],
+      "statement": "GPT-4o rated its own GAR reviews of NeurIPS and ICLR research reports as more human-like than GPT-4o-mini's or any tested open-weight model's (5-point ratings: 3.91-4.11 vs. 3.89-4.02 vs. 3.33-3.73).",
+      "quote": "GPT-4o 3.91 ± 0.10 4.08 ± 0.10 4.11 ± 0.10",
+      "page": "16"
+    },
+    {
+      "id": "E-F18",
+      "type": "EVD",
+      "source_id": "F18",
+      "tier": "secondary",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F4", "E-F5", "E-F6", "E-F7"],
+      "statement": "GPT-4o led all tested GAR models in predicting acceptance at NeurIPS and ICLR, but a fixed cutoff lowered its scores and raised the others' (GPT-4o F1 score without vs. with cutoff: 0.71-0.73 vs. 0.68-0.71).",
+      "quote": "While GPT-4o exhibits significantly higher F1-score scores (t-test p < 0.05), GPT-4o-mini achieves similar performance but with a lower inference time.",
+      "page": "17"
+    },
+    {
+      "id": "E-F19",
+      "type": "EVD",
+      "source_id": "F19",
+      "tier": "secondary",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F17", "E-F18"],
+      "statement": "Llama-3.1 running GAR through Ollama on an NVIDIA A100 40 GB GPU took about 20 minutes per run, with no runtime reported for other backends (8b model; results averaged over 20 independent runs).",
+      "quote": "Each run on Llama-3.1 (8b) takes approximately 20 minutes, and all results reported are averaged over 20 independent runs to ensure reliability and robustness of the findings.",
+      "page": "9"
+    },
+    {
+      "id": "E-F20",
+      "type": "EVD",
+      "source_id": "F20",
+      "tier": "tertiary",
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "Bespoke GAR held out some OpenReview research reports from ICLR 2023 for testing and used reviews of the rest to initialize memory (3,797 reports total; at least 3 human reviewers per report; 1,000 test vs. 2,797 memory).",
+      "quote": "The remaining reviews (e.g., 2,797 for ICLR 23) in each dataset were utilized to initialize the memory module.",
+      "page": "11"
+    },
+    {
+      "id": "Q-Q1",
+      "type": "QUE",
+      "source_id": "Q1",
+      "title": "How well can LLMs review research reports?",
+      "original_wording": "In light of this, we introduce Generative Agent Reviewers (GAR), leveraging LLM-empowered agents to simulate faithful peer reviewers."
+    },
+    {
+      "id": "Q-Q2",
+      "type": "QUE",
+      "source_id": "Q2",
+      "title": "How does reviewer expertise affect the quality of LLM-generated peer reviews?",
+      "original_wording": "Beyond mere performance comparison, we conduct insightful experiments, such as evaluating the impact of reviewer expertise and examining fairness in reviews."
+    },
+    {
+      "id": "Q-Q3",
+      "type": "QUE",
+      "source_id": "Q3",
+      "title": "How do LLM-generated peer reviews compare to human-generated peer reviews in quality?",
+      "original_wording": "GAR is designed to address two key challenges in the peer review process: (1) providing researchers with early-stage, high-quality feedback across several aspects, such as novelty, significance, technical soundness, and clarity, and (2) predicting acceptance likelihood at major conferences."
+    },
+    {
+      "id": "Q-Q4",
+      "type": "QUE",
+      "source_id": "Q4",
+      "title": "How accurately can LLMs predict whether conferences will accept research reports?",
+      "original_wording": "GAR is designed to address two key challenges in the peer review process: (1) providing researchers with early-stage, high-quality feedback across several aspects, such as novelty, significance, technical soundness, and clarity, and (2) predicting acceptance likelihood at major conferences."
+    },
+    {
+      "id": "Q-Q5",
+      "type": "QUE",
+      "source_id": "Q5",
+      "title": "How consistent is LLM-generated peer-review feedback compared with feedback from human reviewers?",
+      "original_wording": "We validate the framework through experiments comparing its performance to human reviewers, highlighting its potential to improve both feedback quality and consistency."
+    },
+    {
+      "id": "Q-Q6",
+      "type": "QUE",
+      "source_id": "Q6",
+      "title": "How fair are human peer reviews of research reports?",
+      "original_wording": "We further explore insightful experiments, such as evaluating the impact of reviewer expertise levels and examining fairness in human reviews."
+    },
+    {
+      "id": "C-C1",
+      "type": "CLM",
+      "source_id": "C1",
+      "answers_QUE": ["Q-Q1", "Q-Q3", "Q-Q4", "Q-Q5"],
+      "statement": "LLM agents show promise for giving human-like feedback and predicting acceptance at major machine learning conferences.",
+      "quote": "As a demonstration, the proposed method has been applied to major machine learning conferences, showcasing its potential to provide human-like feedback and determine which papers meet the quality standards for publication.",
+      "supports": ["E-F1", "E-F3", "E-F4", "E-F14"]
+    },
+    {
+      "id": "C-C2",
+      "type": "CLM",
+      "source_id": "C2",
+      "answers_QUE": ["Q-Q1", "Q-Q3", "Q-Q4", "Q-Q5"],
+      "statement": "LLM-generated reviews can approach human review quality, with GPT-4o leading the tested models and sometimes scoring above human experts.",
+      "quote": "We developed an automated paper review framework, which demonstrates that LLMs, while still evolving, can provide review quality close to human standards. GPT-4o consistently produced the best results, occasionally reaching scores above human experts.",
+      "supports": ["E-F1", "E-F3", "E-F4", "E-F17", "E-F18"]
+    },
+    {
+      "id": "C-C3",
+      "type": "CLM",
+      "source_id": "C3",
+      "answers_QUE": ["Q-Q1", "Q-Q4"],
+      "statement": "GAR can use proprietary models such as GPT-4o for higher performance or open-weight models such as Llama-3 for greater flexibility and transparency.",
+      "quote": "Our approach, therefore, remains model-agnostic, balancing the high performance of closed models like GPT-4o with the flexibility, lower cost, and transparency of open models such as Llama-3.",
+      "supports": ["E-F17", "E-F18", "E-F19"]
+    },
+    {
+      "id": "C-C4",
+      "type": "CLM",
+      "source_id": "C4",
+      "answers_QUE": ["Q-Q1", "Q-Q3", "Q-Q4", "Q-Q5"],
+      "statement": "Generative reviewers show promise for matching human feedback quality and accurately predicting acceptance decisions.",
+      "quote": "We then demonstrate the potential of generative reviewers to achieve human-level feedback and accurately predict acceptance outcomes.",
+      "supports": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F13", "E-F14"]
+    },
+    {
+      "id": "V-V1",
+      "type": "CVT",
+      "source_id": "V1",
+      "limitation": "GAR struggles to recognize groundbreaking ideas because its novelty module evaluates individual papers rather than the wider research field.",
+      "quote": "One remaining challenge is identifying genuinely groundbreaking or paradigm-shifting ideas.",
+      "applies_to": ["E-F1", "E-F3", "E-F13", "E-F15"]
+    },
+    {
+      "id": "V-V2",
+      "type": "CVT",
+      "source_id": "V2",
+      "limitation": "Training-data bias can skew GAR evaluations against some research fields or authors.",
+      "quote": "Despite efforts to reduce bias, AI models like GAR are not immune to inherent biases present in training data, which can impact the evaluation process and potentially disadvantage certain research fields or authors Gallegos et al. (2024).",
+      "applies_to": ["E-F1", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7"]
+    },
+    {
+      "id": "V-V3",
+      "type": "CVT",
+      "source_id": "V3",
+      "limitation": "The LLMs may have seen the benchmark papers during training, which could skew their evaluations.",
+      "quote": "Furthermore, we must question: Are we certain that these papers are not already part of the LLMs' training corpus?",
+      "applies_to": ["E-F4", "E-F5", "E-F6", "E-F7", "E-F13", "E-F18"]
+    },
+    {
+      "id": "V-V4",
+      "type": "CVT",
+      "source_id": "V4",
+      "limitation": "GAR starts with a limited set of papers in memory, which may restrict the range and depth of references its reviewers can draw on.",
+      "quote": "Currently, it is initialized with a limited set of papers, which may restrict the diversity and depth of contextual references available to reviewer agents.",
+      "applies_to": ["E-F4", "E-F5", "E-F6", "E-F7", "E-F9"]
+    },
+    {
+      "id": "V-V5",
+      "type": "CVT",
+      "source_id": "V5",
+      "limitation": "Historical human reviews can be superficial because reviewing is time-intensive and usually unpaid, limiting what GAR can learn from them.",
+      "quote": "However, given that peer reviewing is typically unpaid and time-intensive, this demanding role can sometimes lead to superficial assessments, potentially impacting the consistency and depth of reviews.",
+      "applies_to": ["E-F1", "E-F3", "E-F8", "E-F12"]
+    },
+    {
+      "id": "V-V6",
+      "type": "CVT",
+      "source_id": "V6",
+      "limitation": "LLM-generated reviews can supplement human feedback but still need human oversight and should not replace reviewers.",
+      "quote": "Although LLM-generated reviews can offer supplementary feedback, we advise against their use as replacements for human reviewers.",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F14"]
+    },
+    {
+      "id": "V-V7",
+      "type": "CVT",
+      "source_id": "V7",
+      "limitation": "The tested open-weight models produced slightly lower-quality reviews than proprietary models such as GPT-4o.",
+      "quote": "Although open models currently show slightly lower quality, they hold the potential for cost-effective and adaptable AI systems.",
+      "applies_to": ["E-F17", "E-F18"]
+    }
+  ]
+}

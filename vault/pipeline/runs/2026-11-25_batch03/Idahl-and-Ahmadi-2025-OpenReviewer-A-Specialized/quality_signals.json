@@ -1,0 +1,927 @@
+{
+ "raw": [
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "construct-validity",
+   "rater": "neon",
+   "counted": true,
+   "rating": "high-risk",
+   "quote": "Our evaluation approach for OpenReviewer is based on comparing generated reviews to human reviews. This approach assumes that similarity to human reviews equals quality, which may not always be accurate as the quality control for human-written reviews is limited.",
+   "locator": "Section 4, p.4",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "internal-validity",
+   "rater": "neon",
+   "counted": true,
+   "rating": "high-risk",
+   "quote": "Given a set of human “expert” reviews and two reviews, A and B, we ask GPT-4o (2024-11-20) to determine whether review A or B aligns better with the given expert reviews.",
+   "locator": "Section 4.2, p.5",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "external-validity",
+   "rater": "neon",
+   "counted": true,
+   "rating": "high-risk",
+   "quote": "Regarding data, our dataset is restricted to papers from 2022 onwards from only ICLR and NeurIPS conferences within the machine learning and AI domain.",
+   "locator": "Limitations, p.7",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "statistical-rigor",
+   "rater": "neon",
+   "counted": true,
+   "rating": "high-risk",
+   "quote": "OpenReviewer matches at least one human reviewer for 55.5% of its generated reviews and has an average recommendation error of 0.96. In contrast, GPT4o matches at least one reviewer only in 23.8% of reviews with a higher average recommendation error of 2.34.",
+   "locator": "Section 4.1, p.4",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "reproducibility",
+   "rater": "neon",
+   "counted": true,
+   "rating": "some-concerns",
+   "quote": "However, users can clone and run the application on their hardware at any time if desired.",
+   "locator": "Section 3.1, p.2",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "baseline-adequacy",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "quote": "Our evaluation scope is constrained by a test set of only 400 papers due to commercial LLM usage costs, focuses primarily on automated metrics rather than detailed human analysis, and compares against a limited set of baseline models due to resource constraints.",
+   "locator": "Limitations, p.7",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "human-baseline",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "quote": "While OpenReviewer matches the human reviewers with an average recommendation of 5.4 out of 10, the baseline LLMs produce average recommendations of 6.9 and higher, topped by Llama-3.1-8B-Instruct with an average recommendation of 8.1, which would lead to an “accept” for most of the papers in the test dataset.",
+   "locator": "Section 4.1, p.4",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "train-dev-test",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "quote": "To measure how well OpenReviewer reviews align with reviews from human reviewers, we conduct experiments using a test set of 400 held-out papers and their reviews from NeurIPS 2024 and ICLR 2025, the most recent venues in our dataset.",
+   "locator": "Section 4, p.4",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "ablation-experiments",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "Section 4, p.4",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "prompt-engineering",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "quote": "The system prompt specifies that the review must be written in markdown format and follow a specific review template, which is part of the input and differs across venues. The user prompt is minimalistic and only contains “Review the following paper:” followed by the full paper text. The verbatim prompts are shown in Section A.1.",
+   "locator": "Section 3.3, p.3",
+   "quote_found": false,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "confidence-intervals",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "quote": "OpenReviewer 55.5 0.96 ± 0.85",
+   "locator": "Section 4.1, p.4, Table 1",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "chance-corrected-metrics",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "Section 4.1, p.4",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "multiple-comparisons",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "Section 4, p.4",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "data-leakage",
+   "rater": "neon",
+   "counted": true,
+   "rating": "unresolved",
+   "quote": "The partial use of non-anonymized papers may also introduce information leakage concerns.",
+   "locator": "Limitations, p.7",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "statistical-power",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "Section 4, p.4",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "effect-size",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "Section 4, p.4",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "exact-p-values",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "Section 4, p.4",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "spin",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "quote": "The system provides authors with rapid, constructive feedback to improve their manuscripts before submission, though it is not intended to replace human peer review.",
+   "locator": "Abstract, p.1",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "registration",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-applicable",
+   "quote": "none",
+   "locator": "Section 4, p.4",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "protocol",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-applicable",
+   "quote": "none",
+   "locator": "Section 4, p.4",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "ethical-approval",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-applicable",
+   "quote": "Our evaluation is designed explicitly to assess generated reviews automatically, and we do not use humans-in-a-loop.",
+   "locator": "Section 6.4, p.6",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "funding-disclosure",
+   "rater": "neon",
+   "counted": true,
+   "rating": "disclosed",
+   "quote": "This research was primarily supported by the Leibniz Young Investigator Grant program (project ARENA, LYIG-2023-01) of Leibniz University Hannover, funded by the Ministry of Science and Culture of Lower Saxony (MWK) (grant no. 11-76251-114/2022). Additional computational resources were provided through the AI service center KISSKI (grant no. 01IS22093C), funded by the German Federal Ministry of Education and Research (BMBF).",
+   "locator": "Acknowledgments, p.7",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "coi-disclosure",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-disclosed",
+   "quote": "none",
+   "locator": "Acknowledgments, p.7",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "code-check",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "quote": "However, users can clone and run the application on their hardware at any time if desired.",
+   "locator": "Section 3.1, p.2",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "data-repo-check",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "Section 3.2.1, p.2",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "construct-validity",
+   "rater": "opus",
+   "counted": true,
+   "rating": "some-concerns",
+   "quote": "This approach assumes that similarity to human reviews equals quality",
+   "locator": "4 Evaluation, p.4",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "internal-validity",
+   "rater": "opus",
+   "counted": true,
+   "rating": "some-concerns",
+   "quote": "we ask GPT-4o (2024-11-20) to determine whether review A or B aligns better with the given expert reviews",
+   "locator": "4.2 Review Arena, p.5",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "external-validity",
+   "rater": "opus",
+   "counted": true,
+   "rating": "some-concerns",
+   "quote": "our dataset is restricted to papers from 2022 onwards from only ICLR and NeurIPS conferences within the machine learning and AI domain",
+   "locator": "Limitations, p.7",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "statistical-rigor",
+   "rater": "opus",
+   "counted": true,
+   "rating": "some-concerns",
+   "quote": "We generate one review for each paper in the test set using greedy decoding (temperature of 0).",
+   "locator": "4 Evaluation, p.4",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "reproducibility",
+   "rater": "opus",
+   "counted": true,
+   "rating": "some-concerns",
+   "quote": "Refer to Section A.3 for all training hyperparameters.",
+   "locator": "3.4 Training, p.3",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "baseline-adequacy",
+   "rater": "opus",
+   "counted": true,
+   "rating": "partial",
+   "quote": "compares against a limited set of baseline models due to resource constraints",
+   "locator": "Limitations, p.7",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "human-baseline",
+   "rater": "opus",
+   "counted": true,
+   "rating": "partial",
+   "quote": "Human Reviewers 5.4 ± 1.2",
+   "locator": "4.1 Matching Recommendations, p.5, Table 2",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "train-dev-test",
+   "rater": "opus",
+   "counted": true,
+   "rating": "partial",
+   "quote": "we conduct experiments using a test set of 400 held-out papers and their reviews from NeurIPS 2024 and ICLR 2025, the most recent venues in our dataset",
+   "locator": "4 Evaluation, p.4",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "ablation-experiments",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "prompt-engineering",
+   "rater": "opus",
+   "counted": true,
+   "rating": "partial",
+   "quote": "The verbatim prompts are shown in Section A.1.",
+   "locator": "3.3 Prompt Design, p.3",
+   "quote_found": false,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "confidence-intervals",
+   "rater": "opus",
+   "counted": true,
+   "rating": "partial",
+   "quote": "OpenReviewer 55.5 0.96 ± 0.85",
+   "locator": "4.1 Matching Recommendations, p.4, Table 1",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "chance-corrected-metrics",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "EM measures how often the LLM’s recommendation matches at least one of the human reviews.",
+   "locator": "4.1 Matching Recommendations, p.4, Table 1",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "multiple-comparisons",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "data-leakage",
+   "rater": "opus",
+   "counted": true,
+   "rating": "partial",
+   "quote": "The partial use of non-anonymized papers may also introduce information leakage concerns.",
+   "locator": "Limitations, p.7",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "statistical-power",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "Our evaluation scope is constrained by a test set of only 400 papers due to commercial LLM usage costs",
+   "locator": "Limitations, p.7",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "effect-size",
+   "rater": "opus",
+   "counted": true,
+   "rating": "partial",
+   "quote": "In contrast, GPT4o matches at least one reviewer only in 23.8% of reviews with a higher average recommendation error of 2.34.",
+   "locator": "4.1 Matching Recommendations, p.4",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "exact-p-values",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "spin",
+   "rater": "opus",
+   "counted": true,
+   "rating": "partial",
+   "quote": "In contrast, OpenReviewer’s average rating of 5.4 matches the human reviewer distribution exactly.",
+   "locator": "5 Discussion, p.5",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "registration",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-disclosed",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "protocol",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-disclosed",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "ethical-approval",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-applicable",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "funding-disclosure",
+   "rater": "opus",
+   "counted": true,
+   "rating": "disclosed",
+   "quote": "This research was primarily supported by the Leibniz Young Investigator Grant program (project ARENA, LYIG-2023-01) of Leibniz University Hannover",
+   "locator": "Acknowledgments, p.7",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "coi-disclosure",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-disclosed",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "code-check",
+   "rater": "opus",
+   "counted": true,
+   "rating": "partial",
+   "quote": "Make OpenReviewer and the LLM powering it openly available.",
+   "locator": "Ethics and Broader Impact Statement, p.7",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "data-repo-check",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "construct-validity",
+   "rater": "sol",
+   "counted": true,
+   "rating": "high-risk",
+   "quote": "This approach assumes that similarity to human reviews equals quality, which may not always be accurate as the quality control for human-written reviews is limited.",
+   "locator": "Section 4, p. 4",
+   "quote_found": true,
+   "reason": "Agreement with human reviews measures alignment, but the study does not independently assess whether the generated critiques are technically correct or useful to authors."
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "internal-validity",
+   "rater": "sol",
+   "counted": true,
+   "rating": "some-concerns",
+   "quote": "Given a set of human “expert” reviews and two reviews, A and B, we ask GPT-4o (2024-11-20) to determine whether review A or B aligns better with the given expert reviews.",
+   "locator": "Section 4.2, p. 5",
+   "quote_found": true,
+   "reason": "The arena uses one judge that is also a competing model, without reporting order controls or independent validation, but this concern does not explain the separately computed recommendation errors."
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "external-validity",
+   "rater": "sol",
+   "counted": true,
+   "rating": "some-concerns",
+   "quote": "Regarding data, our dataset is restricted to papers from 2022 onwards from only ICLR and NeurIPS conferences within the machine learning and AI domain.",
+   "locator": "Limitations, p. 7",
+   "quote_found": true,
+   "reason": "The held-out papers are relevant to the intended ML conference use case, but transfer to other venues, review formats, or disciplines was not tested."
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "statistical-rigor",
+   "rater": "sol",
+   "counted": true,
+   "rating": "some-concerns",
+   "quote": "OpenReviewer matches at least one human reviewer for 55.5% of its generated reviews and has an average recommendation error of 0.96.",
+   "locator": "Section 4.1, p. 4",
+   "quote_found": true,
+   "reason": "The descriptive metrics support comparison on the 400 test papers, but the paper does not report paired uncertainty intervals for model differences or uncertainty intervals for arena win rates."
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "data-leakage",
+   "rater": "sol",
+   "counted": true,
+   "rating": "partial",
+   "quote": "The partial use of non-anonymized papers may also introduce information leakage concerns.",
+   "locator": "Limitations, p. 7",
+   "quote_found": true,
+   "reason": "The paper reports a held-out test set, but it does not document cross-version deduplication or checks for prior exposure to the public papers and reviews."
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "effect-size",
+   "rater": "sol",
+   "counted": true,
+   "rating": "partial",
+   "quote": "In contrast, GPT4o matches at least one reviewer only in 23.8% of reviews with a higher average recommendation error of 2.34.",
+   "locator": "Section 4.1, p. 4",
+   "quote_found": true,
+   "reason": "The per-model metrics and pairwise win rates convey the magnitude of the observed differences, but paired effect estimates with uncertainty are not reported."
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "registration",
+   "rater": "sol",
+   "counted": true,
+   "rating": "not-disclosed",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null,
+   "reason": "The paper does not report a preregistration, registration identifier, or registry link."
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "protocol",
+   "rater": "sol",
+   "counted": true,
+   "rating": "not-disclosed",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null,
+   "reason": "The paper describes the methods and provides prompts and hyperparameters, but does not identify an available study protocol."
+  }
+ ],
+ "aggregate": [
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "construct-validity",
+   "votes": {
+    "high-risk": 2,
+    "some-concerns": 1
+   },
+   "majority": "high-risk",
+   "agreement": "Sol sided with one rater",
+   "adjudicated": true,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "internal-validity",
+   "votes": {
+    "high-risk": 1,
+    "some-concerns": 2
+   },
+   "majority": "some-concerns",
+   "agreement": "Sol sided with one rater",
+   "adjudicated": true,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "external-validity",
+   "votes": {
+    "high-risk": 1,
+    "some-concerns": 2
+   },
+   "majority": "some-concerns",
+   "agreement": "Sol sided with one rater",
+   "adjudicated": true,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "statistical-rigor",
+   "votes": {
+    "high-risk": 1,
+    "some-concerns": 2
+   },
+   "majority": "some-concerns",
+   "agreement": "Sol sided with one rater",
+   "adjudicated": true,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "reproducibility",
+   "votes": {
+    "some-concerns": 2
+   },
+   "majority": "some-concerns",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "baseline-adequacy",
+   "votes": {
+    "partial": 2
+   },
+   "majority": "partial",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "human-baseline",
+   "votes": {
+    "partial": 2
+   },
+   "majority": "partial",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "train-dev-test",
+   "votes": {
+    "partial": 2
+   },
+   "majority": "partial",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "ablation-experiments",
+   "votes": {
+    "not-addressed": 2
+   },
+   "majority": "not-addressed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "prompt-engineering",
+   "votes": {
+    "partial": 2
+   },
+   "majority": "partial",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 2
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "confidence-intervals",
+   "votes": {
+    "partial": 2
+   },
+   "majority": "partial",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "chance-corrected-metrics",
+   "votes": {
+    "not-addressed": 2
+   },
+   "majority": "not-addressed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "multiple-comparisons",
+   "votes": {
+    "not-addressed": 2
+   },
+   "majority": "not-addressed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "data-leakage",
+   "votes": {
+    "unresolved": 1,
+    "partial": 2
+   },
+   "majority": "partial",
+   "agreement": "Sol sided with one rater",
+   "adjudicated": true,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "statistical-power",
+   "votes": {
+    "not-addressed": 2
+   },
+   "majority": "not-addressed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "effect-size",
+   "votes": {
+    "not-addressed": 1,
+    "partial": 2
+   },
+   "majority": "partial",
+   "agreement": "Sol sided with one rater",
+   "adjudicated": true,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "exact-p-values",
+   "votes": {
+    "not-addressed": 2
+   },
+   "majority": "not-addressed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "spin",
+   "votes": {
+    "partial": 2
+   },
+   "majority": "partial",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "registration",
+   "votes": {
+    "not-applicable": 1,
+    "not-disclosed": 2
+   },
+   "majority": "not-disclosed",
+   "agreement": "Sol sided with one rater",
+   "adjudicated": true,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "protocol",
+   "votes": {
+    "not-applicable": 1,
+    "not-disclosed": 2
+   },
+   "majority": "not-disclosed",
+   "agreement": "Sol sided with one rater",
+   "adjudicated": true,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "ethical-approval",
+   "votes": {
+    "not-applicable": 2
+   },
+   "majority": "not-applicable",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "funding-disclosure",
+   "votes": {
+    "disclosed": 2
+   },
+   "majority": "disclosed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "coi-disclosure",
+   "votes": {
+    "not-disclosed": 2
+   },
+   "majority": "not-disclosed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "code-check",
+   "votes": {
+    "partial": 2
+   },
+   "majority": "partial",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+   "signal": "data-repo-check",
+   "votes": {
+    "not-addressed": 2
+   },
+   "majority": "not-addressed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  }
+ ]
+}

@@ -1,0 +1,532 @@
+{"paper": {"title": "Generative Adversarial Reviews: When LLMs Become the Critic", "authors": "Nicolas Bougie, Narimasa Watanabe", "year": "2024", "venue": "arXiv", "doi": "", "version": "preprint v1"},
+ "questions": [
+   {"id": "Q1", "original_wording": "In light of this, we introduce Generative Agent Reviewers (GAR), leveraging LLM-empowered agents to simulate faithful peer reviewers.", "kind": "aim", "section": "Abstract", "pdf_page": 1, "reframed": "How well can LLMs review research reports?"},
+   {"id": "Q2", "original_wording": "Beyond mere performance comparison, we conduct insightful experiments, such as evaluating the impact of reviewer expertise and examining fairness in reviews.", "kind": "aim", "section": "Abstract", "pdf_page": 1, "reframed": "How do reviewer expertise and fairness affect simulated and human peer reviews?"},
+   {"id": "Q3", "original_wording": "GAR is designed to address two key challenges in the peer review process: (1) providing researchers with early-stage, high-quality feedback across several aspects, such as novelty, significance, technical soundness, and clarity,", "kind": "aim", "section": "Introduction", "pdf_page": 2, "reframed": "How do LLM-generated peer reviews compare to human-generated peer reviews in quality?"},
+   {"id": "Q4", "original_wording": "and (2) predicting acceptance likelihood at major conferences.", "kind": "aim", "section": "Introduction", "pdf_page": 2, "reframed": "How accurately can LLMs predict manuscript acceptance outcomes at major conferences?"},
+   {"id": "Q5", "original_wording": "We validate the framework through experiments comparing its performance to human reviewers, highlighting its potential to improve both feedback quality and consistency.", "kind": "aim", "section": "Introduction", "pdf_page": 2, "reframed": "How do LLM-generated peer reviews compare to human-generated peer reviews in quality and consistency?"},
+   {"id": "Q6", "original_wording": "We further explore insightful experiments, such as evaluating the impact of reviewer expertise levels and examining fairness in human reviews.", "kind": "aim", "section": "Introduction", "pdf_page": 2, "reframed": "How does simulated reviewer expertise impact peer review performance, and how fair are human reviews?"}
+ ],
+ "findings": [
+   {"id": "F1", "tier": "primary", "tier_reason": "Directly compares pairwise preference win rates of GAR reviews against human reviewers and four LLM baselines.", "answers_QUE": ["Q1", "Q3", "Q5"], "supports": [], "section": "Results",
+    "statement": "In pairwise review quality comparisons on 200 papers judged by GPT-4o, GAR outperformed human reviewers with a 0.56 win rate and defeated all four LLM baselines with win rates of 0.62 against AI-Scientist, 0.65 against ReviewerGPT, 0.77 against AI-Review, and 0.80 against OpenReviewer, whereas human reviewers beat all four LLM baselines (0.55 to 0.74) but lost to GAR (0.44).",
+    "P": "200 papers from OpenReview submissions", "I": "GAR (powered by GPT-4o-mini)", "C": "Human reviewers (OpenReview), AI-Scientist, ReviewerGPT, AI-Review, OpenReviewer", "O": "Pairwise preference win rate evaluated by GPT-4o / GPT-4", "S": "Randomized pairwise comparison benchmarking experiment", "T": "Not reported",
+    "numbers": [
+      {"label": "Number of evaluated papers", "value": "200", "unit": "papers", "pdf_page": 10, "table_or_figure": "Section 5.1 text", "row": "", "column": ""},
+      {"label": "GAR win rate vs Human", "value": "0.56", "unit": "win rate", "pdf_page": 10, "table_or_figure": "Figure 2", "row": "GAR", "column": "Human"},
+      {"label": "GAR win rate vs AI-Scientist", "value": "0.62", "unit": "win rate", "pdf_page": 10, "table_or_figure": "Figure 2", "row": "GAR", "column": "AI-Scientist"},
+      {"label": "GAR win rate vs ReviewerGPT", "value": "0.65", "unit": "win rate", "pdf_page": 10, "table_or_figure": "Figure 2", "row": "GAR", "column": "ReviewerGPT"},
+      {"label": "GAR win rate vs AI-Review", "value": "0.77", "unit": "win rate", "pdf_page": 10, "table_or_figure": "Figure 2", "row": "GAR", "column": "AI-Review"},
+      {"label": "GAR win rate vs OpenReviewer", "value": "0.80", "unit": "win rate", "pdf_page": 10, "table_or_figure": "Figure 2", "row": "GAR", "column": "OpenReviewer"},
+      {"label": "Human win rate vs AI-Scientist", "value": "0.55", "unit": "win rate", "pdf_page": 10, "table_or_figure": "Figure 2", "row": "Human", "column": "AI-Scientist"},
+      {"label": "Human win rate vs OpenReviewer", "value": "0.74", "unit": "win rate", "pdf_page": 10, "table_or_figure": "Figure 2", "row": "Human", "column": "OpenReviewer"},
+      {"label": "Human win rate vs GAR", "value": "0.44", "unit": "win rate", "pdf_page": 10, "table_or_figure": "Figure 2", "row": "Human", "column": "GAR"}
+    ],
+    "spans": [
+      {"text": "Figure 2: Win rates between six types of reviews (five LLM-generated and a human reviewer) based on GPT-4 preferences.", "pdf_page": 10},
+      {"text": "As LLM Evaluators Chiang & Lee (2023) achieve comparable performance with human evaluators, we use GPT-4o to evaluate the generated reviews.", "pdf_page": 10}
+    ],
+    "multi_page": false, "confidence": "high", "notes": "Figure 2 caption says GPT-4 preferences while Section 5.1 prose specifies GPT-4o; Human also beat AI-Review (0.64) and ReviewerGPT (0.67)."},
+
+   {"id": "F2", "tier": "primary", "tier_reason": "Directly ranks GAR against human reviewers and LLM baselines on overall review quality using Bradley-Terry scores.", "answers_QUE": ["Q1", "Q3", "Q5"], "supports": [], "section": "Results",
+    "statement": "Under Bradley-Terry preference modeling of GPT-4o pairwise evaluations on 200 papers, GAR ranked first with a score of 0.684, followed by Human at 0.523, AI-Scientist at 0.242, ReviewerGPT at 0.000, AI-Review at -0.365, and OpenReviewer at -0.632.",
+    "P": "200 papers from OpenReview submissions", "I": "GAR (powered by GPT-4o-mini)", "C": "Human reviewers (OpenReview), AI-Scientist, ReviewerGPT, AI-Review, OpenReviewer", "O": "Bradley-Terry preference score based on GPT-4o / GPT-4 evaluations", "S": "Randomized pairwise comparison benchmarking experiment", "T": "Not reported",
+    "numbers": [
+      {"label": "Number of evaluated papers", "value": "200", "unit": "papers", "pdf_page": 10, "table_or_figure": "Section 5.1 text", "row": "", "column": ""},
+      {"label": "GAR Bradley-Terry score (GPT-4 evaluator)", "value": "0.684", "unit": "BT coefficient", "pdf_page": 10, "table_or_figure": "Table 1", "row": "1 GAR", "column": "Score"},
+      {"label": "Human Bradley-Terry score (GPT-4 evaluator)", "value": "0.523", "unit": "BT coefficient", "pdf_page": 10, "table_or_figure": "Table 1", "row": "2 Human", "column": "Score"},
+      {"label": "AI-Scientist Bradley-Terry score (GPT-4 evaluator)", "value": "0.242", "unit": "BT coefficient", "pdf_page": 10, "table_or_figure": "Table 1", "row": "3 AI-Scientist", "column": "Score"},
+      {"label": "ReviewerGPT Bradley-Terry score (GPT-4 evaluator)", "value": "0.000", "unit": "BT coefficient", "pdf_page": 10, "table_or_figure": "Table 1", "row": "4 ReviewerGPT", "column": "Score"},
+      {"label": "AI-Review Bradley-Terry score (GPT-4 evaluator)", "value": "-0.365", "unit": "BT coefficient", "pdf_page": 10, "table_or_figure": "Table 1", "row": "5 AI-Review", "column": "Score"},
+      {"label": "OpenReviewer Bradley-Terry score (GPT-4 evaluator)", "value": "-0.632", "unit": "BT coefficient", "pdf_page": 10, "table_or_figure": "Table 1", "row": "6 OpenReviewer", "column": "Score"}
+    ],
+    "spans": [
+      {"text": "GAR leads with a score of 0.684, outperforming the human reviewer at 0.523. AI-Scientist and ReviewerGPT achieve scores of 0.242 and 0.000, respectively, while OpenReviewer records the lowest score of -0.632.", "pdf_page": 11},
+      {"text": "5 AI-Review -0.365", "pdf_page": 10}
+    ],
+    "multi_page": true, "confidence": "high", "notes": "Table 1 caption says GPT-4 evaluators while Section 5.1 prose states GPT-4o was used."},
+
+   {"id": "F3", "tier": "primary", "tier_reason": "Directly compares human expert preference for GAR reviews versus human-written reviews and four LLM baselines.", "answers_QUE": ["Q1", "Q3", "Q5"], "supports": [], "section": "Results",
+    "statement": "In pairwise human preference evaluations by 5 expert evaluators across 200 papers, GAR achieved the highest Bradley-Terry score of 0.143, exceeding human reviewers at 0.112, while all four LLM baselines scored at or below 0: AI-Scientist (0.000), AI-Review (-0.245), ReviewerGPT (-0.764), and OpenReviewer (-1.461).",
+    "P": "200 papers from OpenReview submissions", "I": "GAR (powered by GPT-4o-mini)", "C": "Human reviewers (OpenReview), AI-Scientist, AI-Review, ReviewerGPT, OpenReviewer", "O": "Bradley-Terry preference score based on human expert pairwise evaluations", "S": "Randomized pairwise human preference evaluation", "T": "Not reported",
+    "numbers": [
+      {"label": "Number of human evaluators", "value": "5", "unit": "evaluators", "pdf_page": 10, "table_or_figure": "Section 5.1 text", "row": "", "column": ""},
+      {"label": "Number of evaluated papers", "value": "200", "unit": "papers", "pdf_page": 10, "table_or_figure": "Section 5.1 text", "row": "", "column": ""},
+      {"label": "GAR human preference BT score", "value": "0.143", "unit": "BT coefficient", "pdf_page": 11, "table_or_figure": "Table 2", "row": "1 GAR", "column": "Score"},
+      {"label": "Human human preference BT score", "value": "0.112", "unit": "BT coefficient", "pdf_page": 11, "table_or_figure": "Table 2", "row": "2 Human", "column": "Score"},
+      {"label": "Baseline threshold", "value": "0", "unit": "BT coefficient", "pdf_page": 11, "table_or_figure": "Section 5.2 text", "row": "", "column": ""},
+      {"label": "AI-Scientist human preference BT score", "value": "0.000", "unit": "BT coefficient", "pdf_page": 11, "table_or_figure": "Table 2", "row": "3 AI-Scientist", "column": "Score"},
+      {"label": "AI-Review human preference BT score", "value": "-0.245", "unit": "BT coefficient", "pdf_page": 11, "table_or_figure": "Table 2", "row": "4 AI-Review", "column": "Score"},
+      {"label": "ReviewerGPT human preference BT score", "value": "-0.764", "unit": "BT coefficient", "pdf_page": 11, "table_or_figure": "Table 2", "row": "5 ReviewerGPT", "column": "Score"},
+      {"label": "OpenReviewer human preference BT score", "value": "-1.461", "unit": "BT coefficient", "pdf_page": 11, "table_or_figure": "Table 2", "row": "6 OpenReviewer", "column": "Score"}
+    ],
+    "spans": [
+      {"text": "Similarly with LLM preferences, GAR achieves a top score of 0.143, higher than the human reviewers. On the other hand, baseline methods underperformed (≤ 0) compared to human reviewers (0.112).", "pdf_page": 11},
+      {"text": "3 AI-Scientist 0.000", "pdf_page": 11},
+      {"text": "4 AI-Review -0.245", "pdf_page": 11},
+      {"text": "5 ReviewerGPT -0.764", "pdf_page": 11},
+      {"text": "6 OpenReviewer -1.461", "pdf_page": 11}
+    ],
+    "multi_page": true, "confidence": "high", "notes": "No statistical significance test or inter-rater agreement among the 5 human evaluators is reported."},
+
+   {"id": "F4", "tier": "primary", "tier_reason": "Directly answers how accurately GAR predicts conference acceptance decisions compared to LLM baselines and human reviewers overall.", "answers_QUE": ["Q1", "Q4", "Q5"], "supports": [], "section": "Results",
+    "statement": "Across NeurIPS 23, ICLR 22, and ICLR 23 (1,000 papers per dataset), threshold-based GAR> (decision threshold at score 6) achieved an average F1 score of 0.66, significantly outperforming AI-Scientist (average F1 0.54; Student's t-test p < 0.05 over baselines) and human reviewers from the NeurIPS consistency study (F1 0.49; paired t-test at 95% confidence level, p < 0.002).",
+    "P": "1,000 papers each from NeurIPS 23, ICLR 22, and ICLR 23 submissions", "I": "GAR> (threshold-based meta-reviewer with decision threshold at score 6, powered by GPT-4o-mini)", "C": "Human reviewers (Beygelzimer et al., 2021), AI-Scientist, OpenReviewer, ReviewerGPT, AI-Review, vanilla GAR", "O": "Average F1 score for binary paper acceptance prediction", "S": "Retrospective benchmarking study averaged over 20 independent runs", "T": "Not reported",
+    "numbers": [
+      {"label": "Papers per dataset", "value": "1,000", "unit": "papers", "pdf_page": 11, "table_or_figure": "Section 5.3 text", "row": "", "column": ""},
+      {"label": "GAR> decision threshold", "value": "6", "unit": "review score", "pdf_page": 12, "table_or_figure": "Section 5.3 text", "row": "", "column": ""},
+      {"label": "GAR> average F1 score", "value": "0.66", "unit": "F1 score", "pdf_page": 11, "table_or_figure": "Section 5.3 text", "row": "", "column": ""},
+      {"label": "AI-Scientist average F1 score", "value": "0.54", "unit": "F1 score", "pdf_page": 11, "table_or_figure": "Section 5.3 text", "row": "", "column": ""},
+      {"label": "Significance threshold vs baselines", "value": "0.05", "unit": "p-value", "pdf_page": 12, "table_or_figure": "Table 3 caption", "row": "", "column": ""},
+      {"label": "Human reviewer F1 score", "value": "0.49", "unit": "F1 score", "pdf_page": 11, "table_or_figure": "Section 5.3 text", "row": "", "column": ""},
+      {"label": "Confidence level", "value": "95", "unit": "%", "pdf_page": 11, "table_or_figure": "Section 5.3 text", "row": "", "column": ""},
+      {"label": "Paired t-test p-value vs human reviewers", "value": "0.002", "unit": "p-value", "pdf_page": 12, "table_or_figure": "Section 5.3 text", "row": "", "column": ""}
+    ],
+    "spans": [
+      {"text": "Our method outperforms previous state-of-the-art methods, including AI-Scientist (0.54) with an average f1 score of 0.66. This f1 score is significantly higher than the 0.49 achieved by human reviewers in the NeurIPS 2023 consistency study Beygelzimer et al. (2021), as indicated by paired t-tests at 95% confidence level (p < 0.002).", "pdf_page": 11},
+      {"text": "In GAR>, we set the decision threshold at a score of 6, aligned with the \"Weak Accept\" category from ICLR's review standards, and compare this threshold-based reviewers with vanilla GAR.", "pdf_page": 12}
+    ],
+    "multi_page": true, "confidence": "high", "notes": "The 0.66 average F1 corresponds to GAR> ((0.62+0.67+0.69)/3 = 0.66), whereas vanilla GAR averages 0.623; the text cites Beygelzimer et al. (2021) as the NeurIPS 2023 consistency study, although that reference is the NeurIPS 2021 consistency experiment."},
+
+   {"id": "F5", "tier": "primary", "tier_reason": "Directly measures acceptance prediction accuracy and F1 of GAR against human reviewers and baselines on NeurIPS papers.", "answers_QUE": ["Q1", "Q4", "Q5"], "supports": [], "section": "Results",
+    "statement": "On 1,000 NeurIPS papers, GAR> achieved the highest Balanced Accuracy (0.68±0.05) and F1 score (0.62±0.05), outperforming vanilla GAR (0.64±0.05 Balanced Accuracy, 0.61±0.04 F1), Human* (0.66 Balanced Accuracy, 0.49 F1), AI-Review (0.59±0.04, 0.49±0.05), AI-Scientist (0.58±0.04, 0.51±0.06), ReviewerGPT (0.41±0.06, 0.40±0.05), OpenReviewer (0.39±0.05, 0.39±0.04), Random Decision (0.50, 0.33), and Always Reject (0.50, 0.00).",
+    "P": "1,000 papers from NeurIPS 23 submissions", "I": "GAR and GAR> (powered by GPT-4o-mini)", "C": "Human* (Beygelzimer et al., 2021), Random Decision, Always Reject, AI-Scientist, OpenReviewer, ReviewerGPT, AI-Review", "O": "Balanced Accuracy and F1 Score for binary paper acceptance prediction", "S": "Retrospective benchmarking study averaged over 20 independent runs", "T": "Not reported",
+    "numbers": [
+      {"label": "Sample size", "value": "1,000", "unit": "papers", "pdf_page": 12, "table_or_figure": "Table 3 caption", "row": "", "column": ""},
+      {"label": "GAR> NeurIPS Balanced Accuracy", "value": "0.68±0.05", "unit": "balanced accuracy", "pdf_page": 12, "table_or_figure": "Table 3", "row": "GAR>", "column": "NeurIPS Balanced Acc."},
+      {"label": "GAR> NeurIPS F1 Score", "value": "0.62±0.05", "unit": "F1 score", "pdf_page": 12, "table_or_figure": "Table 3", "row": "GAR>", "column": "NeurIPS F1 Score"},
+      {"label": "GAR NeurIPS Balanced Accuracy", "value": "0.64±0.05", "unit": "balanced accuracy", "pdf_page": 12, "table_or_figure": "Table 3", "row": "GAR", "column": "NeurIPS Balanced Acc."},
+      {"label": "GAR NeurIPS F1 Score", "value": "0.61±0.04", "unit": "F1 score", "pdf_page": 12, "table_or_figure": "Table 3", "row": "GAR", "column": "NeurIPS F1 Score"},
+      {"label": "Human* NeurIPS Balanced Accuracy", "value": "0.66", "unit": "balanced accuracy", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Human*", "column": "NeurIPS Balanced Acc."},
+      {"label": "Human* NeurIPS F1 Score", "value": "0.49", "unit": "F1 score", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Human*", "column": "NeurIPS F1 Score"},
+      {"label": "AI-Review NeurIPS Balanced Accuracy", "value": "0.59±0.04", "unit": "balanced accuracy", "pdf_page": 12, "table_or_figure": "Table 3", "row": "AI-Review", "column": "NeurIPS Balanced Acc."},
+      {"label": "AI-Review NeurIPS F1 Score", "value": "0.49±0.05", "unit": "F1 score", "pdf_page": 12, "table_or_figure": "Table 3", "row": "AI-Review", "column": "NeurIPS F1 Score"},
+      {"label": "AI-Scientist NeurIPS Balanced Accuracy", "value": "0.58±0.04", "unit": "balanced accuracy", "pdf_page": 12, "table_or_figure": "Table 3", "row": "AI-Scientist", "column": "NeurIPS Balanced Acc."},
+      {"label": "AI-Scientist NeurIPS F1 Score", "value": "0.51±0.06", "unit": "F1 score", "pdf_page": 12, "table_or_figure": "Table 3", "row": "AI-Scientist", "column": "NeurIPS F1 Score"},
+      {"label": "ReviewerGPT NeurIPS Balanced Accuracy", "value": "0.41±0.06", "unit": "balanced accuracy", "pdf_page": 12, "table_or_figure": "Table 3", "row": "ReviewerGPT", "column": "NeurIPS Balanced Acc."},
+      {"label": "ReviewerGPT NeurIPS F1 Score", "value": "0.40±0.05", "unit": "F1 score", "pdf_page": 12, "table_or_figure": "Table 3", "row": "ReviewerGPT", "column": "NeurIPS F1 Score"},
+      {"label": "OpenReviewer NeurIPS Balanced Accuracy", "value": "0.39±0.05", "unit": "balanced accuracy", "pdf_page": 12, "table_or_figure": "Table 3", "row": "OpenReviewer", "column": "NeurIPS Balanced Acc."},
+      {"label": "OpenReviewer NeurIPS F1 Score", "value": "0.39±0.04", "unit": "F1 score", "pdf_page": 12, "table_or_figure": "Table 3", "row": "OpenReviewer", "column": "NeurIPS F1 Score"},
+      {"label": "Random Decision NeurIPS Balanced Accuracy", "value": "0.50", "unit": "balanced accuracy", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Random Decision", "column": "NeurIPS Balanced Acc."},
+      {"label": "Random Decision NeurIPS F1 Score", "value": "0.33", "unit": "F1 score", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Random Decision", "column": "NeurIPS F1 Score"},
+      {"label": "Always Reject NeurIPS Balanced Accuracy", "value": "0.50", "unit": "balanced accuracy", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Always Reject", "column": "NeurIPS Balanced Acc."},
+      {"label": "Always Reject NeurIPS F1 Score", "value": "0.00", "unit": "F1 score", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Always Reject", "column": "NeurIPS F1 Score"}
+    ],
+    "spans": [
+      {"text": "GAR> 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05", "pdf_page": 12},
+      {"text": "GAR 0.64±0.05 0.61±0.04 0.68±0.03 0.66±0.05 0.66±0.04 0.60±0.04", "pdf_page": 12},
+      {"text": "Human* 0.66 0.49 0.66 0.49 0.66 0.49", "pdf_page": 12}
+    ],
+    "multi_page": false, "confidence": "high", "notes": "On NeurIPS Balanced Accuracy, Human* (0.66) exceeds vanilla GAR (0.64±0.05) and ranks second behind GAR> (0.68±0.05)."},
+
+   {"id": "F6", "tier": "primary", "tier_reason": "Directly measures acceptance prediction accuracy and F1 of GAR against human reviewers and baselines on ICLR 22 papers.", "answers_QUE": ["Q1", "Q4", "Q5"], "supports": [], "section": "Results",
+    "statement": "On 1,000 ICLR 22 papers, GAR> achieved the highest Balanced Accuracy (0.71±0.04) and F1 score (0.67±0.06), followed by vanilla GAR (0.68±0.03 Balanced Accuracy, 0.66±0.05 F1), outperforming Human* (0.66, 0.49), AI-Scientist (0.65±0.04, 0.57±0.05), AI-Review (0.64±0.06, 0.55±0.04), ReviewerGPT (0.54±0.04, 0.52±0.06), OpenReviewer (0.49±0.05, 0.47±0.05), Random Decision (0.50, 0.38), and Always Reject (0.50, 0.00).",
+    "P": "1,000 papers from ICLR 22 submissions", "I": "GAR and GAR> (powered by GPT-4o-mini)", "C": "Human* (Beygelzimer et al., 2021), Random Decision, Always Reject, AI-Scientist, OpenReviewer, ReviewerGPT, AI-Review", "O": "Balanced Accuracy and F1 Score for binary paper acceptance prediction", "S": "Retrospective benchmarking study averaged over 20 independent runs", "T": "Not reported",
+    "numbers": [
+      {"label": "Sample size", "value": "1,000", "unit": "papers", "pdf_page": 12, "table_or_figure": "Table 3 caption", "row": "", "column": ""},
+      {"label": "GAR> ICLR 22 Balanced Accuracy", "value": "0.71±0.04", "unit": "balanced accuracy", "pdf_page": 12, "table_or_figure": "Table 3", "row": "GAR>", "column": "ICLR 22 Balanced Acc."},
+      {"label": "GAR> ICLR 22 F1 Score", "value": "0.67±0.06", "unit": "F1 score", "pdf_page": 12, "table_or_figure": "Table 3", "row": "GAR>", "column": "ICLR 22 F1 Score"},
+      {"label": "GAR ICLR 22 Balanced Accuracy", "value": "0.68±0.03", "unit": "balanced accuracy", "pdf_page": 12, "table_or_figure": "Table 3", "row": "GAR", "column": "ICLR 22 Balanced Acc."},
+      {"label": "GAR ICLR 22 F1 Score", "value": "0.66±0.05", "unit": "F1 score", "pdf_page": 12, "table_or_figure": "Table 3", "row": "GAR", "column": "ICLR 22 F1 Score"},
+      {"label": "Human* ICLR 22 Balanced Accuracy", "value": "0.66", "unit": "balanced accuracy", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Human*", "column": "ICLR 22 Balanced Acc."},
+      {"label": "Human* ICLR 22 F1 Score", "value": "0.49", "unit": "F1 score", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Human*", "column": "ICLR 22 F1 Score"},
+      {"label": "AI-Scientist ICLR 22 Balanced Accuracy", "value": "0.65±0.04", "unit": "balanced accuracy", "pdf_page": 12, "table_or_figure": "Table 3", "row": "AI-Scientist", "column": "ICLR 22 Balanced Acc."},
+      {"label": "AI-Scientist ICLR 22 F1 Score", "value": "0.57±0.05", "unit": "F1 score", "pdf_page": 12, "table_or_figure": "Table 3", "row": "AI-Scientist", "column": "ICLR 22 F1 Score"},
+      {"label": "AI-Review ICLR 22 Balanced Accuracy", "value": "0.64±0.06", "unit": "balanced accuracy", "pdf_page": 12, "table_or_figure": "Table 3", "row": "AI-Review", "column": "ICLR 22 Balanced Acc."},
+      {"label": "AI-Review ICLR 22 F1 Score", "value": "0.55±0.04", "unit": "F1 score", "pdf_page": 12, "table_or_figure": "Table 3", "row": "AI-Review", "column": "ICLR 22 F1 Score"},
+      {"label": "ReviewerGPT ICLR 22 Balanced Accuracy", "value": "0.54±0.04", "unit": "balanced accuracy", "pdf_page": 12, "table_or_figure": "Table 3", "row": "ReviewerGPT", "column": "ICLR 22 Balanced Acc."},
+      {"label": "ReviewerGPT ICLR 22 F1 Score", "value": "0.52±0.06", "unit": "F1 score", "pdf_page": 12, "table_or_figure": "Table 3", "row": "ReviewerGPT", "column": "ICLR 22 F1 Score"},
+      {"label": "OpenReviewer ICLR 22 Balanced Accuracy", "value": "0.49±0.05", "unit": "balanced accuracy", "pdf_page": 12, "table_or_figure": "Table 3", "row": "OpenReviewer", "column": "ICLR 22 Balanced Acc."},
+      {"label": "OpenReviewer ICLR 22 F1 Score", "value": "0.47±0.05", "unit": "F1 score", "pdf_page": 12, "table_or_figure": "Table 3", "row": "OpenReviewer", "column": "ICLR 22 F1 Score"},
+      {"label": "Random Decision ICLR 22 Balanced Accuracy", "value": "0.50", "unit": "balanced accuracy", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Random Decision", "column": "ICLR 22 Balanced Acc."},
+      {"label": "Random Decision ICLR 22 F1 Score", "value": "0.38", "unit": "F1 score", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Random Decision", "column": "ICLR 22 F1 Score"},
+      {"label": "Always Reject ICLR 22 Balanced Accuracy", "value": "0.50", "unit": "balanced accuracy", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Always Reject", "column": "ICLR 22 Balanced Acc."},
+      {"label": "Always Reject ICLR 22 F1 Score", "value": "0.00", "unit": "F1 score", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Always Reject", "column": "ICLR 22 F1 Score"}
+    ],
+    "spans": [
+      {"text": "AI-Scientist 0.58± 0.04 0.51± 0.06 0.65± 0.04 0.57± 0.05 0.63± 0.05 0.55± 0.06", "pdf_page": 12},
+      {"text": "GAR> 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05", "pdf_page": 12}
+    ],
+    "multi_page": false, "confidence": "high", "notes": "Human* scores on ICLR 22 are copied from the NeurIPS consistency study rather than measured on ICLR 22."},
+
+   {"id": "F7", "tier": "primary", "tier_reason": "Directly measures acceptance prediction accuracy and F1 of GAR against human reviewers and baselines on ICLR 23 papers.", "answers_QUE": ["Q1", "Q4", "Q5"], "supports": [], "section": "Results",
+    "statement": "On 1,000 ICLR 23 papers, GAR> achieved the highest Balanced Accuracy (0.70±0.05) and F1 score (0.69±0.05), followed by vanilla GAR (0.66±0.04 Balanced Accuracy, 0.60±0.04 F1), outperforming Human* (0.66, 0.49), AI-Scientist (0.63±0.05, 0.55±0.06), AI-Review (0.61±0.06, 0.53±0.07), ReviewerGPT (0.55±0.07, 0.51±0.05), OpenReviewer (0.50±0.06, 0.45±0.05), Random Decision (0.50, 0.40), and Always Reject (0.50, 0.00).",
+    "P": "1,000 papers from ICLR 23 submissions", "I": "GAR and GAR> (powered by GPT-4o-mini)", "C": "Human* (Beygelzimer et al., 2021), Random Decision, Always Reject, AI-Scientist, OpenReviewer, ReviewerGPT, AI-Review", "O": "Balanced Accuracy and F1 Score for binary paper acceptance prediction", "S": "Retrospective benchmarking study averaged over 20 independent runs", "T": "Not reported",
+    "numbers": [
+      {"label": "Sample size", "value": "1,000", "unit": "papers", "pdf_page": 12, "table_or_figure": "Table 3 caption", "row": "", "column": ""},
+      {"label": "GAR> ICLR 23 Balanced Accuracy", "value": "0.70±0.05", "unit": "balanced accuracy", "pdf_page": 12, "table_or_figure": "Table 3", "row": "GAR>", "column": "ICLR 23 Balanced Acc."},
+      {"label": "GAR> ICLR 23 F1 Score", "value": "0.69±0.05", "unit": "F1 score", "pdf_page": 12, "table_or_figure": "Table 3", "row": "GAR>", "column": "ICLR 23 F1 Score"},
+      {"label": "GAR ICLR 23 Balanced Accuracy", "value": "0.66±0.04", "unit": "balanced accuracy", "pdf_page": 12, "table_or_figure": "Table 3", "row": "GAR", "column": "ICLR 23 Balanced Acc."},
+      {"label": "GAR ICLR 23 F1 Score", "value": "0.60±0.04", "unit": "F1 score", "pdf_page": 12, "table_or_figure": "Table 3", "row": "GAR", "column": "ICLR 23 F1 Score"},
+      {"label": "Human* ICLR 23 Balanced Accuracy", "value": "0.66", "unit": "balanced accuracy", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Human*", "column": "ICLR 23 Balanced Acc."},
+      {"label": "Human* ICLR 23 F1 Score", "value": "0.49", "unit": "F1 score", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Human*", "column": "ICLR 23 F1 Score"},
+      {"label": "AI-Scientist ICLR 23 Balanced Accuracy", "value": "0.63±0.05", "unit": "balanced accuracy", "pdf_page": 12, "table_or_figure": "Table 3", "row": "AI-Scientist", "column": "ICLR 23 Balanced Acc."},
+      {"label": "AI-Scientist ICLR 23 F1 Score", "value": "0.55±0.06", "unit": "F1 score", "pdf_page": 12, "table_or_figure": "Table 3", "row": "AI-Scientist", "column": "ICLR 23 F1 Score"},
+      {"label": "AI-Review ICLR 23 Balanced Accuracy", "value": "0.61±0.06", "unit": "balanced accuracy", "pdf_page": 12, "table_or_figure": "Table 3", "row": "AI-Review", "column": "ICLR 23 Balanced Acc."},
+      {"label": "AI-Review ICLR 23 F1 Score", "value": "0.53±0.07", "unit": "F1 score", "pdf_page": 12, "table_or_figure": "Table 3", "row": "AI-Review", "column": "ICLR 23 F1 Score"},
+      {"label": "ReviewerGPT ICLR 23 Balanced Accuracy", "value": "0.55±0.07", "unit": "balanced accuracy", "pdf_page": 12, "table_or_figure": "Table 3", "row": "ReviewerGPT", "column": "ICLR 23 Balanced Acc."},
+      {"label": "ReviewerGPT ICLR 23 F1 Score", "value": "0.51±0.05", "unit": "F1 score", "pdf_page": 12, "table_or_figure": "Table 3", "row": "ReviewerGPT", "column": "ICLR 23 F1 Score"},
+      {"label": "OpenReviewer ICLR 23 Balanced Accuracy", "value": "0.50±0.06", "unit": "balanced accuracy", "pdf_page": 12, "table_or_figure": "Table 3", "row": "OpenReviewer", "column": "ICLR 23 Balanced Acc."},
+      {"label": "OpenReviewer ICLR 23 F1 Score", "value": "0.45±0.05", "unit": "F1 score", "pdf_page": 12, "table_or_figure": "Table 3", "row": "OpenReviewer", "column": "ICLR 23 F1 Score"},
+      {"label": "Random Decision ICLR 23 Balanced Accuracy", "value": "0.50", "unit": "balanced accuracy", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Random Decision", "column": "ICLR 23 Balanced Acc."},
+      {"label": "Random Decision ICLR 23 F1 Score", "value": "0.40", "unit": "F1 score", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Random Decision", "column": "ICLR 23 F1 Score"},
+      {"label": "Always Reject ICLR 23 Balanced Accuracy", "value": "0.50", "unit": "balanced accuracy", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Always Reject", "column": "ICLR 23 Balanced Acc."},
+      {"label": "Always Reject ICLR 23 F1 Score", "value": "0.00", "unit": "F1 score", "pdf_page": 12, "table_or_figure": "Table 3", "row": "Always Reject", "column": "ICLR 23 F1 Score"}
+    ],
+    "spans": [
+      {"text": "GAR 0.64±0.05 0.61±0.04 0.68±0.03 0.66±0.05 0.66±0.04 0.60±0.04", "pdf_page": 12},
+      {"text": "GAR> 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05", "pdf_page": 12}
+    ],
+    "multi_page": false, "confidence": "high", "notes": "Vanilla GAR ties Human* on ICLR 23 Balanced Accuracy (0.66); Human* scores are taken from the NeurIPS consistency study."},
+
+   {"id": "F8", "tier": "secondary", "tier_reason": "Ablation analysis quantifying how reviewer persona selection strategies affect GAR acceptance prediction performance.", "answers_QUE": [], "supports": ["F4", "F5", "F6", "F7"], "section": "Results",
+    "statement": "In persona selection ablations on 1,000 papers per dataset, GAR> with Neural Network-Optimized personas achieved the highest Balanced Accuracy and F1 across NeurIPS (0.70±0.06, 0.63±0.05), ICLR 22 (0.74±0.05, 0.69±0.04), and ICLR 23 (0.74±0.05, 0.70±0.06), outperforming historical personas (NeurIPS 0.68±0.05 / 0.62±0.05; ICLR 22 0.71±0.04 / 0.67±0.06; ICLR 23 0.70±0.05 / 0.69±0.05) and random personas (NeurIPS 0.62±0.05 / 0.59±0.04; ICLR 22 0.63±0.04 / 0.69±0.05; ICLR 23 0.64±0.06 / 0.65±0.06).",
+    "P": "1,000 papers each from NeurIPS 23, ICLR 22, and ICLR 23 submissions", "I": "GAR> with Neural Network-Optimized Persona, Historical Data Initialization, or Random Persona Selection", "C": "Random Persona Selection baseline and default GAR>", "O": "Balanced Accuracy and F1 Score for binary paper acceptance prediction", "S": "Ablation study averaged over 20 independent runs", "T": "Not reported",
+    "numbers": [
+      {"label": "Sample size per dataset", "value": "1,000", "unit": "papers", "pdf_page": 12, "table_or_figure": "Table 4 caption", "row": "", "column": ""},
+      {"label": "GAR> (NN selected) NeurIPS Balanced Acc.", "value": "0.70±0.06", "unit": "balanced accuracy", "pdf_page": 12, "table_or_figure": "Table 4", "row": "GAR> (NN selected)", "column": "NeurIPS Balanced Acc."},
+      {"label": "GAR> (NN selected) NeurIPS F1", "value": "0.63±0.05", "unit": "F1 score", "pdf_page": 12, "table_or_figure": "Table 4", "row": "GAR> (NN selected)", "column": "NeurIPS F1 Score"},
+      {"label": "GAR> (NN selected) ICLR 22 Balanced Acc.", "value": "0.74±0.05", "unit": "balanced accuracy", "pdf_page": 12, "table_or_figure": "Table 4", "row": "GAR> (NN selected)", "column": "ICLR 22 Balanced Acc."},
+      {"label": "GAR> (NN selected) ICLR 22 F1", "value": "0.69±0.04", "unit": "F1 score", "pdf_page": 12, "table_or_figure": "Table 4", "row": "GAR> (NN selected)", "column": "ICLR 22 F1 Score"},
+      {"label": "GAR> (NN selected) ICLR 23 Balanced Acc.", "value": "0.74±0.05", "unit": "balanced accuracy", "pdf_page": 12, "table_or_figure": "Table 4", "row": "GAR> (NN selected)", "column": "ICLR 23 Balanced Acc."},
+      {"label": "GAR> (NN selected) ICLR 23 F1", "value": "0.70±0.06", "unit": "F1 score", "pdf_page": 12, "table_or_figure": "Table 4", "row": "GAR> (NN selected)", "column": "ICLR 23 F1 Score"},
+      {"label": "GAR> (historical persona) NeurIPS Balanced Acc.", "value": "0.68±0.05", "unit": "balanced accuracy", "pdf_page": 12, "table_or_figure": "Table 4", "row": "GAR> (historical persona)", "column": "NeurIPS Balanced Acc."},
+      {"label": "GAR> (historical persona) NeurIPS F1", "value": "0.62±0.05", "unit": "F1 score", "pdf_page": 12, "table_or_figure": "Table 4", "row": "GAR> (historical persona)", "column": "NeurIPS F1 Score"},
+      {"label": "GAR> (historical persona) ICLR 22 Balanced Acc.", "value": "0.71±0.04", "unit": "balanced accuracy", "pdf_page": 12, "table_or_figure": "Table 4", "row": "GAR> (historical persona)", "column": "ICLR 22 Balanced Acc."},
+      {"label": "GAR> (historical persona) ICLR 22 F1", "value": "0.67±0.06", "unit": "F1 score", "pdf_page": 12, "table_or_figure": "Table 4", "row": "GAR> (historical persona)", "column": "ICLR 22 F1 Score"},
+      {"label": "GAR> (historical persona) ICLR 23 Balanced Acc.", "value": "0.70±0.05", "unit": "balanced accuracy", "pdf_page": 12, "table_or_figure": "Table 4", "row": "GAR> (historical persona)", "column": "ICLR 23 Balanced Acc."},
+      {"label": "GAR> (historical persona) ICLR 23 F1", "value": "0.69±0.05", "unit": "F1 score", "pdf_page": 12, "table_or_figure": "Table 4", "row": "GAR> (historical persona)", "column": "ICLR 23 F1 Score"},
+      {"label": "GAR> (random persona) NeurIPS Balanced Acc.", "value": "0.62±0.05", "unit": "balanced accuracy", "pdf_page": 12, "table_or_figure": "Table 4", "row": "GAR> (random persona)", "column": "NeurIPS Balanced Acc."},
+      {"label": "GAR> (random persona) NeurIPS F1", "value": "0.59±0.04", "unit": "F1 score", "pdf_page": 12, "table_or_figure": "Table 4", "row": "GAR> (random persona)", "column": "NeurIPS F1 Score"},
+      {"label": "GAR> (random persona) ICLR 22 Balanced Acc.", "value": "0.63±0.04", "unit": "balanced accuracy", "pdf_page": 12, "table_or_figure": "Table 4", "row": "GAR> (random persona)", "column": "ICLR 22 Balanced Acc."},
+      {"label": "GAR> (random persona) ICLR 22 F1", "value": "0.69±0.05", "unit": "F1 score", "pdf_page": 12, "table_or_figure": "Table 4", "row": "GAR> (random persona)", "column": "ICLR 22 F1 Score"},
+      {"label": "GAR> (random persona) ICLR 23 Balanced Acc.", "value": "0.64±0.06", "unit": "balanced accuracy", "pdf_page": 12, "table_or_figure": "Table 4", "row": "GAR> (random persona)", "column": "ICLR 23 Balanced Acc."},
+      {"label": "GAR> (random persona) ICLR 23 F1", "value": "0.65±0.06", "unit": "F1 score", "pdf_page": 12, "table_or_figure": "Table 4", "row": "GAR> (random persona)", "column": "ICLR 23 F1 Score"}
+    ],
+    "spans": [
+      {"text": "GAR> (NN selected) 0.70±0.06 0.63±0.05 0.74±0.05 0.69±0.04 0.74±0.05 0.70±0.06", "pdf_page": 12},
+      {"text": "GAR> (historical persona) 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05", "pdf_page": 12},
+      {"text": "GAR> (random persona) 0.62±0.05 0.59±0.04 0.63±0.04 0.69±0.05 0.64±0.06 0.65±0.06", "pdf_page": 12}
+    ],
+    "multi_page": true, "confidence": "high", "notes": "On ICLR 22 F1, GAR> (random persona) (0.69±0.05) tied GAR> (NN selected) (0.69±0.04); vanilla GAR followed the same pattern except ICLR 22 F1 where random persona (0.68±0.06) exceeded NN selected (0.66±0.05) and historical persona (0.64±0.04)."},
+
+   {"id": "F9", "tier": "secondary", "tier_reason": "Ablation analysis quantifying the contribution of the memory module to GAR acceptance prediction performance.", "answers_QUE": [], "supports": ["F4", "F5", "F6", "F7"], "section": "Results",
+    "statement": "Removing the memory module substantially reduced acceptance prediction performance across all datasets: GAR> (w/o memory) dropped to 0.59±0.04 Balanced Accuracy and 0.54±0.05 F1 on NeurIPS, 0.65±0.04 and 0.58±0.06 on ICLR 22, and 0.64±0.05 and 0.54±0.05 on ICLR 23, while vanilla GAR (w/o memory) dropped to 0.54±0.04 / 0.54±0.06 (NeurIPS), 0.61±0.05 / 0.53±0.04 (ICLR 22), and 0.61±0.05 / 0.52±0.06 (ICLR 23).",
+    "P": "1,000 papers each from NeurIPS 23, ICLR 22, and ICLR 23 submissions", "I": "GAR and GAR> without the memory module", "C": "Full GAR and GAR> with the memory module", "O": "Balanced Accuracy and F1 Score for binary paper acceptance prediction", "S": "Ablation study averaged over 20 independent runs", "T": "Not reported",
+    "numbers": [
+      {"label": "GAR> (w/o memory) NeurIPS Balanced Acc.", "value": "0.59±0.04", "unit": "balanced accuracy", "pdf_page": 12, "table_or_figure": "Table 4", "row": "GAR> (w/o memory)", "column": "NeurIPS Balanced Acc."},
+      {"label": "GAR> (w/o memory) NeurIPS F1", "value": "0.54±0.05", "unit": "F1 score", "pdf_page": 12, "table_or_figure": "Table 4", "row": "GAR> (w/o memory)", "column": "NeurIPS F1 Score"},
+      {"label": "GAR> (w/o memory) ICLR 22 Balanced Acc.", "value": "0.65±0.04", "unit": "balanced accuracy", "pdf_page": 12, "table_or_figure": "Table 4", "row": "GAR> (w/o memory)", "column": "ICLR 22 Balanced Acc."},
+      {"label": "GAR> (w/o memory) ICLR 22 F1", "value": "0.58±0.06", "unit": "F1 score", "pdf_page": 12, "table_or_figure": "Table 4", "row": "GAR> (w/o memory)", "column": "ICLR 22 F1 Score"},
+      {"label": "GAR> (w/o memory) ICLR 23 Balanced Acc.", "value": "0.64±0.05", "unit": "balanced accuracy", "pdf_page": 12, "table_or_figure": "Table 4", "row": "GAR> (w/o memory)", "column": "ICLR 23 Balanced Acc."},
+      {"label": "GAR> (w/o memory) ICLR 23 F1", "value": "0.54±0.05", "unit": "F1 score", "pdf_page": 12, "table_or_figure": "Table 4", "row": "GAR> (w/o memory)", "column": "ICLR 23 F1 Score"},
+      {"label": "GAR (w/o memory) NeurIPS Balanced Acc.", "value": "0.54±0.04", "unit": "balanced accuracy", "pdf_page": 12, "table_or_figure": "Table 4", "row": "GAR (w/o memory)", "column": "NeurIPS Balanced Acc."},
+      {"label": "GAR (w/o memory) NeurIPS F1", "value": "0.54±0.06", "unit": "F1 score", "pdf_page": 12, "table_or_figure": "Table 4", "row": "GAR (w/o memory)", "column": "NeurIPS F1 Score"},
+      {"label": "GAR (w/o memory) ICLR 22 Balanced Acc.", "value": "0.61±0.05", "unit": "balanced accuracy", "pdf_page": 12, "table_or_figure": "Table 4", "row": "GAR (w/o memory)", "column": "ICLR 22 Balanced Acc."},
+      {"label": "GAR (w/o memory) ICLR 22 F1", "value": "0.53±0.04", "unit": "F1 score", "pdf_page": 12, "table_or_figure": "Table 4", "row": "GAR (w/o memory)", "column": "ICLR 22 F1 Score"},
+      {"label": "GAR (w/o memory) ICLR 23 Balanced Acc.", "value": "0.61±0.05", "unit": "balanced accuracy", "pdf_page": 12, "table_or_figure": "Table 4", "row": "GAR (w/o memory)", "column": "ICLR 23 Balanced Acc."},
+      {"label": "GAR (w/o memory) ICLR 23 F1", "value": "0.52±0.06", "unit": "F1 score", "pdf_page": 12, "table_or_figure": "Table 4", "row": "GAR (w/o memory)", "column": "ICLR 23 F1 Score"}
+    ],
+    "spans": [
+      {"text": "GAR (w/o memory) 0.54±0.04 0.54±0.06 0.61±0.05 0.53±0.04 0.61±0.05 0.52±0.06", "pdf_page": 12},
+      {"text": "GAR> (w/o memory) 0.59±0.04 0.54±0.05 0.65±0.04 0.58±0.06 0.64±0.05 0.54±0.05", "pdf_page": 12}
+    ],
+    "multi_page": false, "confidence": "high", "notes": "Compared to full GAR> in Table 4 (F1 of 0.62, 0.67, and 0.69), removing memory reduces F1 by 0.08 to 0.15 across datasets."},
+
+   {"id": "F10", "tier": "secondary", "tier_reason": "Ablation analysis showing how manuscript input representation (community descriptors, node-edge graphs, raw text) affects acceptance prediction.", "answers_QUE": [], "supports": ["F4", "F5", "F6", "F7"], "section": "Results",
+    "statement": "Community-descriptor input yielded the highest GAR> performance across NeurIPS (0.68±0.05 Balanced Accuracy, 0.62±0.05 F1), ICLR 22 (0.71±0.04, 0.67±0.06), and ICLR 23 (0.70±0.05, 0.69±0.05), outperforming node-edge representations (NeurIPS 0.63±0.05 / 0.60±0.06; ICLR 22 0.67±0.04 / 0.63±0.05; ICLR 23 0.63±0.05 / 0.57±0.05) and raw text (NeurIPS 0.58±0.05 / 0.53±0.04; ICLR 22 0.65±0.06 / 0.59±0.04; ICLR 23 0.61±0.06 / 0.64±0.06).",
+    "P": "NeurIPS 23, ICLR 22, and ICLR 23 manuscripts (1,000 papers per dataset)", "I": "GAR and GAR> using community descriptors, node-edge graph representations, or raw text", "C": "Raw text input representation", "O": "Balanced Accuracy and F1 Score for binary paper acceptance prediction", "S": "Ablation study averaged over 20 independent runs", "T": "Not reported",
+    "numbers": [
+      {"label": "GAR> community descriptors NeurIPS Balanced Acc.", "value": "0.68±0.05", "unit": "balanced accuracy", "pdf_page": 13, "table_or_figure": "Table 5", "row": "GAR> (♦)", "column": "NeurIPS Balanced Acc."},
+      {"label": "GAR> community descriptors NeurIPS F1", "value": "0.62±0.05", "unit": "F1 score", "pdf_page": 13, "table_or_figure": "Table 5", "row": "GAR> (♦)", "column": "NeurIPS F1 Score"},
+      {"label": "GAR> community descriptors ICLR 22 Balanced Acc.", "value": "0.71±0.04", "unit": "balanced accuracy", "pdf_page": 13, "table_or_figure": "Table 5", "row": "GAR> (♦)", "column": "ICLR 22 Balanced Acc."},
+      {"label": "GAR> community descriptors ICLR 22 F1", "value": "0.67±0.06", "unit": "F1 score", "pdf_page": 13, "table_or_figure": "Table 5", "row": "GAR> (♦)", "column": "ICLR 22 F1 Score"},
+      {"label": "GAR> community descriptors ICLR 23 Balanced Acc.", "value": "0.70±0.05", "unit": "balanced accuracy", "pdf_page": 13, "table_or_figure": "Table 5", "row": "GAR> (♦)", "column": "ICLR 23 Balanced Acc."},
+      {"label": "GAR> community descriptors ICLR 23 F1", "value": "0.69±0.05", "unit": "F1 score", "pdf_page": 13, "table_or_figure": "Table 5", "row": "GAR> (♦)", "column": "ICLR 23 F1 Score"},
+      {"label": "GAR> node-edge NeurIPS Balanced Acc.", "value": "0.63±0.05", "unit": "balanced accuracy", "pdf_page": 13, "table_or_figure": "Table 5", "row": "GAR> (♠)", "column": "NeurIPS Balanced Acc."},
+      {"label": "GAR> node-edge NeurIPS F1", "value": "0.60±0.06", "unit": "F1 score", "pdf_page": 13, "table_or_figure": "Table 5", "row": "GAR> (♠)", "column": "NeurIPS F1 Score"},
+      {"label": "GAR> node-edge ICLR 22 Balanced Acc.", "value": "0.67±0.04", "unit": "balanced accuracy", "pdf_page": 13, "table_or_figure": "Table 5", "row": "GAR> (♠)", "column": "ICLR 22 Balanced Acc."},
+      {"label": "GAR> node-edge ICLR 22 F1", "value": "0.63±0.05", "unit": "F1 score", "pdf_page": 13, "table_or_figure": "Table 5", "row": "GAR> (♠)", "column": "ICLR 22 F1 Score"},
+      {"label": "GAR> node-edge ICLR 23 Balanced Acc.", "value": "0.63±0.05", "unit": "balanced accuracy", "pdf_page": 13, "table_or_figure": "Table 5", "row": "GAR> (♠)", "column": "ICLR 23 Balanced Acc."},
+      {"label": "GAR> node-edge ICLR 23 F1", "value": "0.57±0.05", "unit": "F1 score", "pdf_page": 13, "table_or_figure": "Table 5", "row": "GAR> (♠)", "column": "ICLR 23 F1 Score"},
+      {"label": "GAR> raw text NeurIPS Balanced Acc.", "value": "0.58±0.05", "unit": "balanced accuracy", "pdf_page": 13, "table_or_figure": "Table 5", "row": "GAR> (♥)", "column": "NeurIPS Balanced Acc."},
+      {"label": "GAR> raw text NeurIPS F1", "value": "0.53±0.04", "unit": "F1 score", "pdf_page": 13, "table_or_figure": "Table 5", "row": "GAR> (♥)", "column": "NeurIPS F1 Score"},
+      {"label": "GAR> raw text ICLR 22 Balanced Acc.", "value": "0.65±0.06", "unit": "balanced accuracy", "pdf_page": 13, "table_or_figure": "Table 5", "row": "GAR> (♥)", "column": "ICLR 22 Balanced Acc."},
+      {"label": "GAR> raw text ICLR 22 F1", "value": "0.59±0.04", "unit": "F1 score", "pdf_page": 13, "table_or_figure": "Table 5", "row": "GAR> (♥)", "column": "ICLR 22 F1 Score"},
+      {"label": "GAR> raw text ICLR 23 Balanced Acc.", "value": "0.61±0.06", "unit": "balanced accuracy", "pdf_page": 13, "table_or_figure": "Table 5", "row": "GAR> (♥)", "column": "ICLR 23 Balanced Acc."},
+      {"label": "GAR> raw text ICLR 23 F1", "value": "0.64±0.06", "unit": "F1 score", "pdf_page": 13, "table_or_figure": "Table 5", "row": "GAR> (♥)", "column": "ICLR 23 F1 Score"}
+    ],
+    "spans": [
+      {"text": "GAR> (♦) 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05", "pdf_page": 13},
+      {"text": "GAR> (♠) 0.63±0.05 0.60±0.06 0.67±0.04 0.63±0.05 0.63±0.05 0.57±0.05", "pdf_page": 13},
+      {"text": "GAR> (♥) 0.58±0.05 0.53±0.04 0.65±0.06 0.59±0.04 0.61±0.06 0.64±0.06", "pdf_page": 13}
+    ],
+    "multi_page": false, "confidence": "high", "notes": "Vanilla GAR showed the same advantage for community descriptors over node-edge and raw text; on ICLR 23 F1, GAR> raw text (0.64±0.06) exceeded GAR> node-edge (0.57±0.05), and Table 5 caption mentions asterisks for p < 0.05 though none appear in the table."},
+
+   {"id": "F11", "tier": "secondary", "tier_reason": "Characterizes rating calibration and score dispersion across LLM reviewers, helping interpret acceptance prediction differences.", "answers_QUE": [], "supports": ["F1", "F2", "F3", "F7"], "section": "Results",
+    "statement": "On ICLR 23 papers rated on a 1 to 10 scale, GAR generated scores spanning the full range—assigning scores >7 to high-quality papers and ≤3 to low-quality papers—whereas AI-Scientist concentrated around 4 and ReviewerGPT and OpenReviewer skewed toward higher scores.",
+    "P": "ICLR 23 papers", "I": "GAR, AI-Scientist, AI-Review, ReviewerGPT, OpenReviewer", "C": "Cross-model comparison among the five LLM-powered reviewers", "O": "Distribution of overall paper ratings on a 1 to 10 scale", "S": "Descriptive score distribution analysis", "T": "Not reported",
+    "numbers": [
+      {"label": "Minimum rating scale", "value": "1", "unit": "rating score", "pdf_page": 14, "table_or_figure": "Section 5.6 text", "row": "", "column": ""},
+      {"label": "Maximum rating scale", "value": "10", "unit": "rating score", "pdf_page": 14, "table_or_figure": "Section 5.6 text", "row": "", "column": ""},
+      {"label": "GAR high-quality paper score threshold", "value": "7", "unit": "rating score", "pdf_page": 14, "table_or_figure": "Section 5.6 text", "row": "", "column": ""},
+      {"label": "GAR low-quality paper rejection score threshold", "value": "3", "unit": "rating score", "pdf_page": 14, "table_or_figure": "Section 5.6 text", "row": "", "column": ""},
+      {"label": "AI-Scientist concentrated score", "value": "4", "unit": "rating score", "pdf_page": 13, "table_or_figure": "Section 5.6 text", "row": "", "column": ""}
+    ],
+    "spans": [
+      {"text": "AI-Scientist exhibits a concentrated distribution around 4, indicating moderate alignment, while GAR showed greater variability. ReviewerGPT and OpenReviewer skewed higher, suggesting a higher inclination to accept manuscripts.", "pdf_page": 13},
+      {"text": "GAR demonstrates consistent scores between 1 and 10, with the ability to accept high-quality papers (score >7) while strongly rejecting papers (≤3) that do not meet the quality standards for publication.", "pdf_page": 14}
+    ],
+    "multi_page": true, "confidence": "high", "notes": "Figure 3 caption erroneously labels 10 as 'Weak Accept' instead of Strong Accept; exact summary statistics (means/SDs) of the distributions are not reported."},
+
+   {"id": "F12", "tier": "primary", "tier_reason": "Directly answers how varying levels of simulated reviewer expertise impact acceptance prediction performance.", "answers_QUE": ["Q2", "Q6"], "supports": [], "section": "Results",
+    "statement": "Higher simulated reviewer expertise consistently improved GAR> acceptance prediction from Novice (NeurIPS 0.59±0.05 Balanced Accuracy / 0.56±0.05 F1; ICLR 22 0.63±0.04 / 0.60±0.05; ICLR 23 0.61±0.04 / 0.58±0.05) to Intermediate (NeurIPS 0.62±0.05 / 0.59±0.05; ICLR 22 0.66±0.04 / 0.64±0.05; ICLR 23 0.64±0.04 / 0.62±0.05) to Expert (NeurIPS 0.66±0.05 / 0.61±0.03; ICLR 22 0.68±0.05 / 0.63±0.05; ICLR 23 0.67±0.05 / 0.62±0.04), though GAR> using genuine OpenReview expertise scores remained highest overall (NeurIPS 0.68±0.05 / 0.62±0.05; ICLR 22 0.71±0.04 / 0.67±0.06; ICLR 23 0.70±0.05 / 0.69±0.05).",
+    "P": "NeurIPS 23, ICLR 22, and ICLR 23 manuscripts (1,000 papers per dataset)", "I": "GAR and GAR> personas configured as Novice, Intermediate, or Expert reviewers", "C": "GAR and GAR> with genuine OpenReview reviewer expertise scores", "O": "Balanced Accuracy and F1 Score for binary paper acceptance prediction", "S": "Controlled persona-manipulation experiment averaged over 20 independent runs", "T": "Not reported",
+    "numbers": [
+      {"label": "Novice Reviewers> NeurIPS Balanced Acc.", "value": "0.59±0.05", "unit": "balanced accuracy", "pdf_page": 14, "table_or_figure": "Table 6", "row": "Novice Reviewers>", "column": "NeurIPS Balanced Acc."},
+      {"label": "Novice Reviewers> NeurIPS F1", "value": "0.56±0.05", "unit": "F1 score", "pdf_page": 14, "table_or_figure": "Table 6", "row": "Novice Reviewers>", "column": "NeurIPS F1 Score"},
+      {"label": "Novice Reviewers> ICLR 22 Balanced Acc.", "value": "0.63±0.04", "unit": "balanced accuracy", "pdf_page": 14, "table_or_figure": "Table 6", "row": "Novice Reviewers>", "column": "ICLR 22 Balanced Acc."},
+      {"label": "Novice Reviewers> ICLR 22 F1", "value": "0.60±0.05", "unit": "F1 score", "pdf_page": 14, "table_or_figure": "Table 6", "row": "Novice Reviewers>", "column": "ICLR 22 F1 Score"},
+      {"label": "Novice Reviewers> ICLR 23 Balanced Acc.", "value": "0.61±0.04", "unit": "balanced accuracy", "pdf_page": 14, "table_or_figure": "Table 6", "row": "Novice Reviewers>", "column": "ICLR 23 Balanced Acc."},
+      {"label": "Novice Reviewers> ICLR 23 F1", "value": "0.58±0.05", "unit": "F1 score", "pdf_page": 14, "table_or_figure": "Table 6", "row": "Novice Reviewers>", "column": "ICLR 23 F1 Score"},
+      {"label": "Intermediate Reviewers> NeurIPS Balanced Acc.", "value": "0.62±0.05", "unit": "balanced accuracy", "pdf_page": 14, "table_or_figure": "Table 6", "row": "Intermediate Reviewers>", "column": "NeurIPS Balanced Acc."},
+      {"label": "Intermediate Reviewers> NeurIPS F1", "value": "0.59±0.05", "unit": "F1 score", "pdf_page": 14, "table_or_figure": "Table 6", "row": "Intermediate Reviewers>", "column": "NeurIPS F1 Score"},
+      {"label": "Intermediate Reviewers> ICLR 22 Balanced Acc.", "value": "0.66±0.04", "unit": "balanced accuracy", "pdf_page": 14, "table_or_figure": "Table 6", "row": "Intermediate Reviewers>", "column": "ICLR 22 Balanced Acc."},
+      {"label": "Intermediate Reviewers> ICLR 22 F1", "value": "0.64±0.05", "unit": "F1 score", "pdf_page": 14, "table_or_figure": "Table 6", "row": "Intermediate Reviewers>", "column": "ICLR 22 F1 Score"},
+      {"label": "Intermediate Reviewers> ICLR 23 Balanced Acc.", "value": "0.64±0.04", "unit": "balanced accuracy", "pdf_page": 14, "table_or_figure": "Table 6", "row": "Intermediate Reviewers>", "column": "ICLR 23 Balanced Acc."},
+      {"label": "Intermediate Reviewers> ICLR 23 F1", "value": "0.62±0.05", "unit": "F1 score", "pdf_page": 14, "table_or_figure": "Table 6", "row": "Intermediate Reviewers>", "column": "ICLR 23 F1 Score"},
+      {"label": "Expert Reviewers> NeurIPS Balanced Acc.", "value": "0.66±0.05", "unit": "balanced accuracy", "pdf_page": 14, "table_or_figure": "Table 6", "row": "Expert Reviewers>", "column": "NeurIPS Balanced Acc."},
+      {"label": "Expert Reviewers> NeurIPS F1", "value": "0.61±0.03", "unit": "F1 score", "pdf_page": 14, "table_or_figure": "Table 6", "row": "Expert Reviewers>", "column": "NeurIPS F1 Score"},
+      {"label": "Expert Reviewers> ICLR 22 Balanced Acc.", "value": "0.68±0.05", "unit": "balanced accuracy", "pdf_page": 14, "table_or_figure": "Table 6", "row": "Expert Reviewers>", "column": "ICLR 22 Balanced Acc."},
+      {"label": "Expert Reviewers> ICLR 22 F1", "value": "0.63±0.05", "unit": "F1 score", "pdf_page": 14, "table_or_figure": "Table 6", "row": "Expert Reviewers>", "column": "ICLR 22 F1 Score"},
+      {"label": "Expert Reviewers> ICLR 23 Balanced Acc.", "value": "0.67±0.05", "unit": "balanced accuracy", "pdf_page": 14, "table_or_figure": "Table 6", "row": "Expert Reviewers>", "column": "ICLR 23 Balanced Acc."},
+      {"label": "Expert Reviewers> ICLR 23 F1", "value": "0.62±0.04", "unit": "F1 score", "pdf_page": 14, "table_or_figure": "Table 6", "row": "Expert Reviewers>", "column": "ICLR 23 F1 Score"},
+      {"label": "GAR> NeurIPS Balanced Acc.", "value": "0.68±0.05", "unit": "balanced accuracy", "pdf_page": 14, "table_or_figure": "Table 6", "row": "GAR>", "column": "NeurIPS Balanced Acc."},
+      {"label": "GAR> NeurIPS F1", "value": "0.62±0.05", "unit": "F1 score", "pdf_page": 14, "table_or_figure": "Table 6", "row": "GAR>", "column": "NeurIPS F1 Score"},
+      {"label": "GAR> ICLR 22 Balanced Acc.", "value": "0.71±0.04", "unit": "balanced accuracy", "pdf_page": 14, "table_or_figure": "Table 6", "row": "GAR>", "column": "ICLR 22 Balanced Acc."},
+      {"label": "GAR> ICLR 22 F1", "value": "0.67±0.06", "unit": "F1 score", "pdf_page": 14, "table_or_figure": "Table 6", "row": "GAR>", "column": "ICLR 22 F1 Score"},
+      {"label": "GAR> ICLR 23 Balanced Acc.", "value": "0.70±0.05", "unit": "balanced accuracy", "pdf_page": 14, "table_or_figure": "Table 6", "row": "GAR>", "column": "ICLR 23 Balanced Acc."},
+      {"label": "GAR> ICLR 23 F1", "value": "0.69±0.05", "unit": "F1 score", "pdf_page": 14, "table_or_figure": "Table 6", "row": "GAR>", "column": "ICLR 23 F1 Score"}
+    ],
+    "spans": [
+      {"text": "Novice Reviewers> 0.59±0.05 0.56±0.05 0.63±0.04 0.60±0.05 0.61±0.04 0.58±0.05", "pdf_page": 14},
+      {"text": "Intermediate Reviewers> 0.62±0.05 0.59±0.05 0.66±0.04 0.64±0.05 0.64±0.04 0.62±0.05", "pdf_page": 14},
+      {"text": "Expert Reviewers> 0.66±0.05 0.61±0.03 0.68±0.05 0.63±0.05 0.67±0.05 0.62±0.04", "pdf_page": 14},
+      {"text": "GAR> 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05", "pdf_page": 14}
+    ],
+    "multi_page": false, "confidence": "high", "notes": "Vanilla GAR variants showed the same progression from Novice to Expert; on ICLR 22 F1, Intermediate Reviewers> (0.64±0.05) slightly exceeded Expert Reviewers> (0.63±0.05)."},
+
+   {"id": "F13", "tier": "primary", "tier_reason": "Directly evaluates how closely GAR aspect scores (soundness, presentation, contribution) align with human reviewer scores.", "answers_QUE": ["Q1", "Q3", "Q5"], "supports": [], "section": "Results",
+    "statement": "On a subset of 1,000 ICLR 2023 papers scored from 1 to 4, GAR achieved the highest Pearson correlations with human reviewer scores across all criteria, reaching 0.78 for Presentation, 0.72 for Soundness, and 0.62 for Contribution.",
+    "P": "1,000 papers from ICLR 2023", "I": "GAR", "C": "Human reviewers (reference standard), AI-Scientist, OpenReviewer, ReviewerGPT, AI-Review", "O": "Pearson correlation coefficient between LLM and human aspect scores (1 to 4 scale)", "S": "Retrospective correlation benchmarking study", "T": "Not reported",
+    "numbers": [
+      {"label": "Sample size", "value": "1,000", "unit": "papers", "pdf_page": 14, "table_or_figure": "Section 5.8 text", "row": "", "column": ""},
+      {"label": "Minimum criterion score", "value": "1", "unit": "rating score", "pdf_page": 14, "table_or_figure": "Section 5.8 text", "row": "", "column": ""},
+      {"label": "Maximum criterion score", "value": "4", "unit": "rating score", "pdf_page": 14, "table_or_figure": "Section 5.8 text", "row": "", "column": ""},
+      {"label": "GAR Pearson correlation (Presentation)", "value": "0.78", "unit": "Pearson r", "pdf_page": 15, "table_or_figure": "Figure 4", "row": "GAR", "column": "Presentation"},
+      {"label": "GAR Pearson correlation (Soundness)", "value": "0.72", "unit": "Pearson r", "pdf_page": 15, "table_or_figure": "Figure 4", "row": "GAR", "column": "Soundness"},
+      {"label": "GAR Pearson correlation (Contribution)", "value": "0.62", "unit": "Pearson r", "pdf_page": 15, "table_or_figure": "Figure 4", "row": "GAR", "column": "Contribution"}
+    ],
+    "spans": [
+      {"text": "A subset of 1,000 papers from ICLR 2023 was selected, with both human and LLM-based reviewers providing scores for each criterion on a scale from 1 (Poor) to 4 (Excellent).", "pdf_page": 14},
+      {"text": "Figure 4: Alignment Between Human and LLM Reviewer Scores.", "pdf_page": 15}
+    ],
+    "multi_page": true, "confidence": "medium", "notes": "GAR's outermost radar-plot values (0.78, 0.72, 0.62) are legible on Figure 4, but baseline numerical labels overlap on all three axes and cannot be unambiguously attributed to individual baselines."},
+
+   {"id": "F14", "tier": "primary", "tier_reason": "Directly evaluates how human-like GAR reviews are compared to four LLM baselines across three conference datasets.", "answers_QUE": ["Q1", "Q3", "Q5"], "supports": [], "section": "Results",
+    "statement": "On a 5-point Likert human-likeness scale judged by GPT-4o, GAR scored highest across NeurIPS (3.89 ± 0.11), ICLR 22 (4.02 ± 0.10), and ICLR 23 (3.99 ± 0.09), outperforming AI-Review (3.30 ± 0.09, 3.42 ± 0.11, 3.38 ± 0.08), AI-Scientist (3.34 ± 0.09, 3.39 ± 0.11, 3.38 ± 0.08), ReviewerGPT (3.26 ± 0.13, 3.25 ± 0.14, 3.29 ± 0.15), and OpenReviewer (2.45 ± 0.10, 2.43 ± 0.09, 2.43 ± 0.09).",
+    "P": "Agent-generated reviews for NeurIPS 23, ICLR 22, and ICLR 23 papers", "I": "GAR (powered by GPT-4o-mini)", "C": "AI-Scientist, OpenReviewer, ReviewerGPT, AI-Review", "O": "Human-likeness score on a 5-point Likert scale evaluated by GPT-4o", "S": "LLM-as-a-judge comparative evaluation", "T": "Not reported",
+    "numbers": [
+      {"label": "Likert scale points", "value": "5", "unit": "points", "pdf_page": 15, "table_or_figure": "Section 5.9 text", "row": "", "column": ""},
+      {"label": "GAR NeurIPS human-likeness", "value": "3.89 ± 0.11", "unit": "Likert score", "pdf_page": 15, "table_or_figure": "Table 7", "row": "GAR", "column": "NeurIPS"},
+      {"label": "GAR ICLR 22 human-likeness", "value": "4.02 ± 0.10", "unit": "Likert score", "pdf_page": 15, "table_or_figure": "Table 7", "row": "GAR", "column": "ICLR 22"},
+      {"label": "GAR ICLR 23 human-likeness", "value": "3.99 ± 0.09", "unit": "Likert score", "pdf_page": 15, "table_or_figure": "Table 7", "row": "GAR", "column": "ICLR 23"},
+      {"label": "AI-Review NeurIPS human-likeness", "value": "3.30 ± 0.09", "unit": "Likert score", "pdf_page": 15, "table_or_figure": "Table 7", "row": "AI-Review", "column": "NeurIPS"},
+      {"label": "AI-Review ICLR 22 human-likeness", "value": "3.42 ± 0.11", "unit": "Likert score", "pdf_page": 15, "table_or_figure": "Table 7", "row": "AI-Review", "column": "ICLR 22"},
+      {"label": "AI-Review ICLR 23 human-likeness", "value": "3.38 ± 0.08", "unit": "Likert score", "pdf_page": 15, "table_or_figure": "Table 7", "row": "AI-Review", "column": "ICLR 23"},
+      {"label": "AI-Scientist NeurIPS human-likeness", "value": "3.34 ± 0.09", "unit": "Likert score", "pdf_page": 15, "table_or_figure": "Table 7", "row": "AI-Scientist", "column": "NeurIPS"},
+      {"label": "AI-Scientist ICLR 22 human-likeness", "value": "3.39 ± 0.11", "unit": "Likert score", "pdf_page": 15, "table_or_figure": "Table 7", "row": "AI-Scientist", "column": "ICLR 22"},
+      {"label": "AI-Scientist ICLR 23 human-likeness", "value": "3.38 ± 0.08", "unit": "Likert score", "pdf_page": 15, "table_or_figure": "Table 7", "row": "AI-Scientist", "column": "ICLR 23"},
+      {"label": "ReviewerGPT NeurIPS human-likeness", "value": "3.26 ± 0.13", "unit": "Likert score", "pdf_page": 15, "table_or_figure": "Table 7", "row": "ReviewerGPT", "column": "NeurIPS"},
+      {"label": "ReviewerGPT ICLR 22 human-likeness", "value": "3.25 ± 0.14", "unit": "Likert score", "pdf_page": 15, "table_or_figure": "Table 7", "row": "ReviewerGPT", "column": "ICLR 22"},
+      {"label": "ReviewerGPT ICLR 23 human-likeness", "value": "3.29 ± 0.15", "unit": "Likert score", "pdf_page": 15, "table_or_figure": "Table 7", "row": "ReviewerGPT", "column": "ICLR 23"},
+      {"label": "OpenReviewer NeurIPS human-likeness", "value": "2.45 ± 0.10", "unit": "Likert score", "pdf_page": 15, "table_or_figure": "Table 7", "row": "OpenReviewer", "column": "NeurIPS"},
+      {"label": "OpenReviewer ICLR 22 human-likeness", "value": "2.43 ± 0.09", "unit": "Likert score", "pdf_page": 15, "table_or_figure": "Table 7", "row": "OpenReviewer", "column": "ICLR 22"},
+      {"label": "OpenReviewer ICLR 23 human-likeness", "value": "2.43 ± 0.09", "unit": "Likert score", "pdf_page": 15, "table_or_figure": "Table 7", "row": "OpenReviewer", "column": "ICLR 23"}
+    ],
+    "spans": [
+      {"text": "A 5-point Likert scale was used, where higher scores indicate a stronger resemblance to human reviewers' style and consistency.", "pdf_page": 15},
+      {"text": "GAR 3.89 ± 0.11* 4.02 ± 0.10* 3.99 ± 0.09*", "pdf_page": 15},
+      {"text": "AI-Scientist 3.34 ± 0.09 3.39 ± 0.11 3.38 ± 0.08", "pdf_page": 15},
+      {"text": "AI-Review 3.30 ± 0.09 3.42 ± 0.11 3.38 ± 0.08", "pdf_page": 15}
+    ],
+    "multi_page": false, "confidence": "high", "notes": "Table 7 marks GAR values with asterisks (*) without defining the statistical test or p-value threshold in the caption."},
+
+   {"id": "F15", "tier": "primary", "tier_reason": "Directly compares the content coverage of synthetic reviews versus human reviews across 11 feedback aspects.", "answers_QUE": ["Q1", "Q3", "Q5"], "supports": [], "section": "Results",
+    "statement": "Across 11 human-annotated feedback aspects, GAR aligned more closely with human reviewers than prior baselines—showing log frequency ratios of 0.3 for Implications of the Research, 0.13 for Add experiments on more datasets, -0.11 for Missing Citations, and -0.33 for Novelty—whereas baselines showed stronger over- or under-representation, such as AI-Scientist on Implications (0.51), Clarity (-0.22), and Theoretical Soundness (-0.39); OpenReviewer on Add experiments (0.61), Implications (0.60), Add ablations (-0.54), and Novelty (-0.63); ReviewerGPT on Add experiments (0.91), Clarity (0.30), and Novelty (-0.85); and AI-Review on Implications (0.82), Add ablations (0.26), Theoretical Soundness (-0.38), and Novelty (-0.79).",
+    "P": "Randomly sampled subset of feedback from synthetic and human reviewers (sample size not reported)", "I": "GAR, AI-Scientist, OpenReviewer, ReviewerGPT, AI-Review", "C": "Human reviewers (ground truth denominator in log frequency ratio)", "O": "Log frequency ratio (Predicted / Ground Truth) across 11 feedback aspects", "S": "Human-annotated content comparison study", "T": "Not reported",
+    "numbers": [
+      {"label": "Number of feedback aspects", "value": "11", "unit": "aspects", "pdf_page": 15, "table_or_figure": "Section 5.10 text", "row": "", "column": ""},
+      {"label": "GAR Implications of the Research", "value": "0.3", "unit": "log frequency ratio", "pdf_page": 16, "table_or_figure": "Section 5.10 text", "row": "GAR", "column": "Implications of the Research"},
+      {"label": "GAR Add experiments on more datasets", "value": "0.13", "unit": "log frequency ratio", "pdf_page": 16, "table_or_figure": "Section 5.10 text", "row": "GAR", "column": "Add experiments on more datasets"},
+      {"label": "GAR Missing Citations", "value": "-0.11", "unit": "log frequency ratio", "pdf_page": 16, "table_or_figure": "Section 5.10 text", "row": "GAR", "column": "Missing Citations"},
+      {"label": "GAR Novelty", "value": "-0.33", "unit": "log frequency ratio", "pdf_page": 16, "table_or_figure": "Section 5.10 text", "row": "GAR", "column": "Novelty"},
+      {"label": "AI-Scientist Implications of the Research", "value": "0.51", "unit": "log frequency ratio", "pdf_page": 16, "table_or_figure": "Section 5.10 text", "row": "AI-Scientist", "column": "Implications of the Research"},
+      {"label": "AI-Scientist Clarity and Presentation", "value": "-0.22", "unit": "log frequency ratio", "pdf_page": 16, "table_or_figure": "Section 5.10 text", "row": "AI-Scientist", "column": "Clarity and Presentation"},
+      {"label": "AI-Scientist Theoretical Soundness", "value": "-0.39", "unit": "log frequency ratio", "pdf_page": 16, "table_or_figure": "Section 5.10 text", "row": "AI-Scientist", "column": "Theoretical Soundness"},
+      {"label": "OpenReviewer Add experiments on more datasets", "value": "0.61", "unit": "log frequency ratio", "pdf_page": 16, "table_or_figure": "Section 5.10 text", "row": "OpenReviewer", "column": "Add experiments on more datasets"},
+      {"label": "OpenReviewer Implications of the Research", "value": "0.60", "unit": "log frequency ratio", "pdf_page": 16, "table_or_figure": "Section 5.10 text", "row": "OpenReviewer", "column": "Implications of the Research"},
+      {"label": "OpenReviewer Add ablations experiments", "value": "-0.54", "unit": "log frequency ratio", "pdf_page": 16, "table_or_figure": "Section 5.10 text", "row": "OpenReviewer", "column": "Add ablations experiments"},
+      {"label": "OpenReviewer Novelty", "value": "-0.63", "unit": "log frequency ratio", "pdf_page": 16, "table_or_figure": "Section 5.10 text", "row": "OpenReviewer", "column": "Novelty"},
+      {"label": "ReviewerGPT Add experiments on more datasets", "value": "0.91", "unit": "log frequency ratio", "pdf_page": 16, "table_or_figure": "Section 5.10 text", "row": "ReviewerGPT", "column": "Add experiments on more datasets"},
+      {"label": "ReviewerGPT Clarity and Presentation", "value": "0.30", "unit": "log frequency ratio", "pdf_page": 16, "table_or_figure": "Section 5.10 text", "row": "ReviewerGPT", "column": "Clarity and Presentation"},
+      {"label": "ReviewerGPT Novelty", "value": "-0.85", "unit": "log frequency ratio", "pdf_page": 16, "table_or_figure": "Section 5.10 text", "row": "ReviewerGPT", "column": "Novelty"},
+      {"label": "AI-Review Implications of the Research", "value": "0.82", "unit": "log frequency ratio", "pdf_page": 16, "table_or_figure": "Section 5.10 text", "row": "AI-Review", "column": "Implications of the Research"},
+      {"label": "AI-Review Add ablations experiments", "value": "0.26", "unit": "log frequency ratio", "pdf_page": 16, "table_or_figure": "Section 5.10 text", "row": "AI-Review", "column": "Add ablations experiments"},
+      {"label": "AI-Review Theoretical Soundness", "value": "-0.38", "unit": "log frequency ratio", "pdf_page": 16, "table_or_figure": "Section 5.10 text", "row": "AI-Review", "column": "Theoretical Soundness"},
+      {"label": "AI-Review Novelty", "value": "-0.79", "unit": "log frequency ratio", "pdf_page": 16, "table_or_figure": "Section 5.10 text", "row": "AI-Review", "column": "Novelty"}
+    ],
+    "spans": [
+      {"text": "To understand whether some aspects of reviews are more/less likely to be discussed by agent and human reviewers, we analyze 11 aspects of comments.", "pdf_page": 15},
+      {"text": "Notably, GAR emphasizes Implications of the Research with a log frequency ratio of 0.3, indicating a slightly higher likelihood compared to human reviewers, and maintains moderate alignment for Add experiments on more datasets (0.13). However, GAR underrepresents aspects such as Missing Citations (-0.11) and Novelty (-0.33)", "pdf_page": 16},
+      {"text": "AI-Scientist demonstrates a strong focus on Implications of the Research (0.51) but shows limited attention to Clarity and Presentation (-0.22) and Theoretical Soundness (-0.39). OpenReviewer, in contrast, highlights Add experiments on more datasets (0.61) and Implications of the Research (0.60), while underemphasizing Add ablations experiments (-0.54) and Novelty (-0.63).", "pdf_page": 16},
+      {"text": "ReviewerGPT prioritizes Add experiments on more datasets with the highest log frequency ratio (0.91) and provides moderate emphasis on Clarity and Presentation (0.30), but significantly underrepresents Novelty (-0.85). AI-Review shares similarities with OpenReviewer, placing strong emphasis on Implications of the Research (0.82) and moderate focus on Add ablations experiments (0.26), while underrepresenting Theoretical Soundness (-0.38) and Novelty (-0.79).", "pdf_page": 16}
+    ],
+    "multi_page": true, "confidence": "high", "notes": "Figure 5 caption contains placeholder text ('Method A, and Method B'), and exact sample size and inter-annotator agreement for the human annotation are not reported."},
+
+   {"id": "F16", "tier": "secondary", "tier_reason": "Sensitivity analysis quantifying how GAR human-likeness scores vary across five proprietary and open-weight foundation LLMs.", "answers_QUE": [], "supports": ["F14"], "section": "Results",
+    "statement": "Across foundation models powering GAR, GPT-4o achieved the highest human-likeness scores on NeurIPS (3.91 ± 0.10), ICLR 22 (4.08 ± 0.10), and ICLR 23 (4.11 ± 0.10), followed closely by GPT-4o-mini (3.89 ± 0.11, 4.02 ± 0.10, 3.99 ± 0.09), while open-weight models scored lower: Llama-3.1 (70b) (3.66 ± 0.09, 3.63 ± 0.10, 3.73 ± 0.07), Mistral-7b Instruct (3.59 ± 0.08, 3.67 ± 0.10, 3.68 ± 0.11), and Llama-3.1 (8b) (3.33 ± 0.08, 3.64 ± 0.11, 3.64 ± 0.12).",
+    "P": "GAR-generated reviews for NeurIPS 23, ICLR 22, and ICLR 23 papers", "I": "GAR powered by GPT-4o, GPT-4o-mini, Mistral-7b Instruct, Llama-3.1 (8b), or Llama-3.1 (70b)", "C": "Cross-backbone comparison among the five foundation LLMs", "O": "Human-likeness score on a 5-point Likert scale", "S": "Backbone model sensitivity study", "T": "Not reported",
+    "numbers": [
+      {"label": "GPT-4o NeurIPS human-likeness", "value": "3.91 ± 0.10", "unit": "Likert score", "pdf_page": 16, "table_or_figure": "Table 8", "row": "GPT-4o", "column": "NeurIPS"},
+      {"label": "GPT-4o ICLR 22 human-likeness", "value": "4.08 ± 0.10", "unit": "Likert score", "pdf_page": 16, "table_or_figure": "Table 8", "row": "GPT-4o", "column": "ICLR 22"},
+      {"label": "GPT-4o ICLR 23 human-likeness", "value": "4.11 ± 0.10", "unit": "Likert score", "pdf_page": 16, "table_or_figure": "Table 8", "row": "GPT-4o", "column": "ICLR 23"},
+      {"label": "GPT-4o-mini NeurIPS human-likeness", "value": "3.89 ± 0.11", "unit": "Likert score", "pdf_page": 16, "table_or_figure": "Table 8", "row": "GPT-4o-mini", "column": "NeurIPS"},
+      {"label": "GPT-4o-mini ICLR 22 human-likeness", "value": "4.02 ± 0.10", "unit": "Likert score", "pdf_page": 16, "table_or_figure": "Table 8", "row": "GPT-4o-mini", "column": "ICLR 22"},
+      {"label": "GPT-4o-mini ICLR 23 human-likeness", "value": "3.99 ± 0.09", "unit": "Likert score", "pdf_page": 16, "table_or_figure": "Table 8", "row": "GPT-4o-mini", "column": "ICLR 23"},
+      {"label": "Llama-3.1 (70b) NeurIPS human-likeness", "value": "3.66 ± 0.09", "unit": "Likert score", "pdf_page": 16, "table_or_figure": "Table 8", "row": "Llama-3.1 (70b)", "column": "NeurIPS"},
+      {"label": "Llama-3.1 (70b) ICLR 22 human-likeness", "value": "3.63 ± 0.10", "unit": "Likert score", "pdf_page": 16, "table_or_figure": "Table 8", "row": "Llama-3.1 (70b)", "column": "ICLR 22"},
+      {"label": "Llama-3.1 (70b) ICLR 23 human-likeness", "value": "3.73 ± 0.07", "unit": "Likert score", "pdf_page": 16, "table_or_figure": "Table 8", "row": "Llama-3.1 (70b)", "column": "ICLR 23"},
+      {"label": "Mistral-7b Instruct NeurIPS human-likeness", "value": "3.59 ± 0.08", "unit": "Likert score", "pdf_page": 16, "table_or_figure": "Table 8", "row": "Mistral-7b Instruct", "column": "NeurIPS"},
+      {"label": "Mistral-7b Instruct ICLR 22 human-likeness", "value": "3.67 ± 0.10", "unit": "Likert score", "pdf_page": 16, "table_or_figure": "Table 8", "row": "Mistral-7b Instruct", "column": "ICLR 22"},
+      {"label": "Mistral-7b Instruct ICLR 23 human-likeness", "value": "3.68 ± 0.11", "unit": "Likert score", "pdf_page": 16, "table_or_figure": "Table 8", "row": "Mistral-7b Instruct", "column": "ICLR 23"},
+      {"label": "Llama-3.1 (8b) NeurIPS human-likeness", "value": "3.33 ± 0.08", "unit": "Likert score", "pdf_page": 16, "table_or_figure": "Table 8", "row": "Llama-3.1 (8b)", "column": "NeurIPS"},
+      {"label": "Llama-3.1 (8b) ICLR 22 human-likeness", "value": "3.64 ± 0.11", "unit": "Likert score", "pdf_page": 16, "table_or_figure": "Table 8", "row": "Llama-3.1 (8b)", "column": "ICLR 22"},
+      {"label": "Llama-3.1 (8b) ICLR 23 human-likeness", "value": "3.64 ± 0.12", "unit": "Likert score", "pdf_page": 16, "table_or_figure": "Table 8", "row": "Llama-3.1 (8b)", "column": "ICLR 23"}
+    ],
+    "spans": [
+      {"text": "GPT-4o 3.91 ± 0.10 4.08 ± 0.10 4.11 ± 0.10", "pdf_page": 16},
+      {"text": "Mistral-7b Instruct 3.59 ± 0.08 3.67 ± 0.10 3.68 ± 0.11", "pdf_page": 16},
+      {"text": "Llama-3.1 (8b) 3.33 ± 0.08 3.64 ± 0.11 3.64 ± 0.12", "pdf_page": 16},
+      {"text": "Llama-3.1 (70b) 3.66 ± 0.09 3.63 ± 0.10 3.73 ± 0.07", "pdf_page": 16},
+      {"text": "GPT-4o-mini 3.89 ± 0.11 4.02 ± 0.10 3.99 ± 0.09", "pdf_page": 16}
+    ],
+    "multi_page": true, "confidence": "high", "notes": "Note that GPT-4o also serves as the human-likeness evaluator in Section 5.9, which may introduce self-preference when evaluating GPT-4o outputs."},
+
+   {"id": "F17", "tier": "secondary", "tier_reason": "Sensitivity analysis quantifying how GAR acceptance prediction varies across five foundation LLMs.", "answers_QUE": [], "supports": ["F4", "F5", "F6", "F7"], "section": "Results",
+    "statement": "Across foundation models on 1,000 papers per dataset, vanilla GAR with GPT-4o achieved the highest acceptance prediction across NeurIPS (0.73 ± 0.03 Balanced Accuracy, 0.71 ± 0.03 F1), ICLR 22 (0.75 ± 0.03, 0.72 ± 0.03), and ICLR 23 (0.74 ± 0.03, 0.73 ± 0.03; significantly higher F1, t-test p < 0.05), followed by GPT-4o> (0.70 ± 0.03 / 0.68 ± 0.03; 0.73 ± 0.03 / 0.70 ± 0.03; 0.72 ± 0.03 / 0.71 ± 0.03), whereas for smaller models the threshold variant outperformed vanilla GAR: GPT-4o-mini> (0.68±0.05 / 0.62±0.05; 0.71±0.04 / 0.67±0.06; 0.70±0.05 / 0.69±0.05), Llama-3.1 (70b)> (0.67 ± 0.04 / 0.65 ± 0.04; 0.69 ± 0.04 / 0.67 ± 0.03; 0.70 ± 0.05 / 0.68 ± 0.06), Mistral-7b Instruct> (0.66 ± 0.05 / 0.64 ± 0.04; 0.68 ± 0.04 / 0.66 ± 0.04; 0.69 ± 0.05 / 0.67 ± 0.05), and Llama-3.1 (8b)> (0.61 ± 0.04 / 0.59 ± 0.05; 0.63 ± 0.05 / 0.61 ± 0.05; 0.64 ± 0.04 / 0.62 ± 0.05).",
+    "P": "1,000 papers each from NeurIPS 23, ICLR 22, and ICLR 23 submissions", "I": "GAR and GAR> powered by GPT-4o, GPT-4o-mini, Llama-3.1 (70b), Mistral-7b Instruct, and Llama-3.1 (8b)", "C": "Cross-backbone comparison among the five foundation LLMs", "O": "Balanced Accuracy and F1 Score for binary paper acceptance prediction", "S": "Backbone model sensitivity study averaged over 20 independent runs", "T": "Not reported",
+    "numbers": [
+      {"label": "Papers per dataset", "value": "1,000", "unit": "papers", "pdf_page": 17, "table_or_figure": "Table 9 caption", "row": "", "column": ""},
+      {"label": "GPT-4o F1 significance threshold", "value": "0.05", "unit": "p-value", "pdf_page": 17, "table_or_figure": "Section 5.12 text", "row": "", "column": ""},
+      {"label": "GPT-4o NeurIPS Balanced Acc.", "value": "0.73 ± 0.03", "unit": "balanced accuracy", "pdf_page": 17, "table_or_figure": "Table 9", "row": "GPT-4o", "column": "NeurIPS Balanced Acc."},
+      {"label": "GPT-4o NeurIPS F1", "value": "0.71 ± 0.03", "unit": "F1 score", "pdf_page": 17, "table_or_figure": "Table 9", "row": "GPT-4o", "column": "NeurIPS F1 Score"},
+      {"label": "GPT-4o ICLR 22 Balanced Acc.", "value": "0.75 ± 0.03", "unit": "balanced accuracy", "pdf_page": 17, "table_or_figure": "Table 9", "row": "GPT-4o", "column": "ICLR 22 Balanced Acc."},
+      {"label": "GPT-4o ICLR 22 F1", "value": "0.72 ± 0.03", "unit": "F1 score", "pdf_page": 17, "table_or_figure": "Table 9", "row": "GPT-4o", "column": "ICLR 22 F1 Score"},
+      {"label": "GPT-4o ICLR 23 Balanced Acc.", "value": "0.74 ± 0.03", "unit": "balanced accuracy", "pdf_page": 17, "table_or_figure": "Table 9", "row": "GPT-4o", "column": "ICLR 23 Balanced Acc."},
+      {"label": "GPT-4o ICLR 23 F1", "value": "0.73 ± 0.03", "unit": "F1 score", "pdf_page": 17, "table_or_figure": "Table 9", "row": "GPT-4o", "column": "ICLR 23 F1 Score"},
+      {"label": "GPT-4o> NeurIPS Balanced Acc.", "value": "0.70 ± 0.03", "unit": "balanced accuracy", "pdf_page": 17, "table_or_figure": "Table 9", "row": "GPT-4o>", "column": "NeurIPS Balanced Acc."},
+      {"label": "GPT-4o> NeurIPS F1", "value": "0.68 ± 0.03", "unit": "F1 score", "pdf_page": 17, "table_or_figure": "Table 9", "row": "GPT-4o>", "column": "NeurIPS F1 Score"},
+      {"label": "GPT-4o> ICLR 22 Balanced Acc.", "value": "0.73 ± 0.03", "unit": "balanced accuracy", "pdf_page": 17, "table_or_figure": "Table 9", "row": "GPT-4o>", "column": "ICLR 22 Balanced Acc."},
+      {"label": "GPT-4o> ICLR 22 F1", "value": "0.70 ± 0.03", "unit": "F1 score", "pdf_page": 17, "table_or_figure": "Table 9", "row": "GPT-4o>", "column": "ICLR 22 F1 Score"},
+      {"label": "GPT-4o> ICLR 23 Balanced Acc.", "value": "0.72 ± 0.03", "unit": "balanced accuracy", "pdf_page": 17, "table_or_figure": "Table 9", "row": "GPT-4o>", "column": "ICLR 23 Balanced Acc."},
+      {"label": "GPT-4o> ICLR 23 F1", "value": "0.71 ± 0.03", "unit": "F1 score", "pdf_page": 17, "table_or_figure": "Table 9", "row": "GPT-4o>", "column": "ICLR 23 F1 Score"},
+      {"label": "GPT-4o-mini> NeurIPS Balanced Acc.", "value": "0.68±0.05", "unit": "balanced accuracy", "pdf_page": 17, "table_or_figure": "Table 9", "row": "GPT-4o-mini>", "column": "NeurIPS Balanced Acc."},
+      {"label": "GPT-4o-mini> NeurIPS F1", "value": "0.62±0.05", "unit": "F1 score", "pdf_page": 17, "table_or_figure": "Table 9", "row": "GPT-4o-mini>", "column": "NeurIPS F1 Score"},
+      {"label": "GPT-4o-mini> ICLR 22 Balanced Acc.", "value": "0.71±0.04", "unit": "balanced accuracy", "pdf_page": 17, "table_or_figure": "Table 9", "row": "GPT-4o-mini>", "column": "ICLR 22 Balanced Acc."},
+      {"label": "GPT-4o-mini> ICLR 22 F1", "value": "0.67±0.06", "unit": "F1 score", "pdf_page": 17, "table_or_figure": "Table 9", "row": "GPT-4o-mini>", "column": "ICLR 22 F1 Score"},
+      {"label": "GPT-4o-mini> ICLR 23 Balanced Acc.", "value": "0.70±0.05", "unit": "balanced accuracy", "pdf_page": 17, "table_or_figure": "Table 9", "row": "GPT-4o-mini>", "column": "ICLR 23 Balanced Acc."},
+      {"label": "GPT-4o-mini> ICLR 23 F1", "value": "0.69±0.05", "unit": "F1 score", "pdf_page": 17, "table_or_figure": "Table 9", "row": "GPT-4o-mini>", "column": "ICLR 23 F1 Score"},
+      {"label": "Llama-3.1 (70b)> NeurIPS Balanced Acc.", "value": "0.67 ± 0.04", "unit": "balanced accuracy", "pdf_page": 17, "table_or_figure": "Table 9", "row": "Llama-3.1 (70b)>", "column": "NeurIPS Balanced Acc."},
+      {"label": "Llama-3.1 (70b)> NeurIPS F1", "value": "0.65 ± 0.04", "unit": "F1 score", "pdf_page": 17, "table_or_figure": "Table 9", "row": "Llama-3.1 (70b)>", "column": "NeurIPS F1 Score"},
+      {"label": "Llama-3.1 (70b)> ICLR 22 Balanced Acc.", "value": "0.69 ± 0.04", "unit": "balanced accuracy", "pdf_page": 17, "table_or_figure": "Table 9", "row": "Llama-3.1 (70b)>", "column": "ICLR 22 Balanced Acc."},
+      {"label": "Llama-3.1 (70b)> ICLR 22 F1", "value": "0.67 ± 0.03", "unit": "F1 score", "pdf_page": 17, "table_or_figure": "Table 9", "row": "Llama-3.1 (70b)>", "column": "ICLR 22 F1 Score"},
+      {"label": "Llama-3.1 (70b)> ICLR 23 Balanced Acc.", "value": "0.70 ± 0.05", "unit": "balanced accuracy", "pdf_page": 17, "table_or_figure": "Table 9", "row": "Llama-3.1 (70b)>", "column": "ICLR 23 Balanced Acc."},
+      {"label": "Llama-3.1 (70b)> ICLR 23 F1", "value": "0.68 ± 0.06", "unit": "F1 score", "pdf_page": 17, "table_or_figure": "Table 9", "row": "Llama-3.1 (70b)>", "column": "ICLR 23 F1 Score"},
+      {"label": "Mistral-7b Instruct> NeurIPS Balanced Acc.", "value": "0.66 ± 0.05", "unit": "balanced accuracy", "pdf_page": 17, "table_or_figure": "Table 9", "row": "Mistral-7b Instruct>", "column": "NeurIPS Balanced Acc."},
+      {"label": "Mistral-7b Instruct> NeurIPS F1", "value": "0.64 ± 0.04", "unit": "F1 score", "pdf_page": 17, "table_or_figure": "Table 9", "row": "Mistral-7b Instruct>", "column": "NeurIPS F1 Score"},
+      {"label": "Mistral-7b Instruct> ICLR 22 Balanced Acc.", "value": "0.68 ± 0.04", "unit": "balanced accuracy", "pdf_page": 17, "table_or_figure": "Table 9", "row": "Mistral-7b Instruct>", "column": "ICLR 22 Balanced Acc."},
+      {"label": "Mistral-7b Instruct> ICLR 22 F1", "value": "0.66 ± 0.04", "unit": "F1 score", "pdf_page": 17, "table_or_figure": "Table 9", "row": "Mistral-7b Instruct>", "column": "ICLR 22 F1 Score"},
+      {"label": "Mistral-7b Instruct> ICLR 23 Balanced Acc.", "value": "0.69 ± 0.05", "unit": "balanced accuracy", "pdf_page": 17, "table_or_figure": "Table 9", "row": "Mistral-7b Instruct>", "column": "ICLR 23 Balanced Acc."},
+      {"label": "Mistral-7b Instruct> ICLR 23 F1", "value": "0.67 ± 0.05", "unit": "F1 score", "pdf_page": 17, "table_or_figure": "Table 9", "row": "Mistral-7b Instruct>", "column": "ICLR 23 F1 Score"},
+      {"label": "Llama-3.1 (8b)> NeurIPS Balanced Acc.", "value": "0.61 ± 0.04", "unit": "balanced accuracy", "pdf_page": 17, "table_or_figure": "Table 9", "row": "Llama-3.1 (8b)>", "column": "NeurIPS Balanced Acc."},
+      {"label": "Llama-3.1 (8b)> NeurIPS F1", "value": "0.59 ± 0.05", "unit": "F1 score", "pdf_page": 17, "table_or_figure": "Table 9", "row": "Llama-3.1 (8b)>", "column": "NeurIPS F1 Score"},
+      {"label": "Llama-3.1 (8b)> ICLR 22 Balanced Acc.", "value": "0.63 ± 0.05", "unit": "balanced accuracy", "pdf_page": 17, "table_or_figure": "Table 9", "row": "Llama-3.1 (8b)>", "column": "ICLR 22 Balanced Acc."},
+      {"label": "Llama-3.1 (8b)> ICLR 22 F1", "value": "0.61 ± 0.05", "unit": "F1 score", "pdf_page": 17, "table_or_figure": "Table 9", "row": "Llama-3.1 (8b)>", "column": "ICLR 22 F1 Score"},
+      {"label": "Llama-3.1 (8b)> ICLR 23 Balanced Acc.", "value": "0.64 ± 0.04", "unit": "balanced accuracy", "pdf_page": 17, "table_or_figure": "Table 9", "row": "Llama-3.1 (8b)>", "column": "ICLR 23 Balanced Acc."},
+      {"label": "Llama-3.1 (8b)> ICLR 23 F1", "value": "0.62 ± 0.05", "unit": "F1 score", "pdf_page": 17, "table_or_figure": "Table 9", "row": "Llama-3.1 (8b)>", "column": "ICLR 23 F1 Score"}
+    ],
+    "spans": [
+      {"text": "GPT-4o 0.73 ± 0.03 0.71 ± 0.03 0.75 ± 0.03 0.72 ± 0.03 0.74 ± 0.03 0.73 ± 0.03", "pdf_page": 17},
+      {"text": "GPT-4o> 0.70 ± 0.03 0.68 ± 0.03 0.73 ± 0.03 0.70 ± 0.03 0.72 ± 0.03 0.71 ± 0.03", "pdf_page": 17},
+      {"text": "While GPT-4o exhibits significantly higher F1-score scores (t-test p < 0.05), GPT-4o-mini achieves similar performance but with a lower inference time.", "pdf_page": 17}
+    ],
+    "multi_page": false, "confidence": "high", "notes": "Notably, GPT-4o is the only model where the meta-reviewer (vanilla GAR) outperformed the fixed-threshold variant (GAR>)."},
+
+   {"id": "F18", "tier": "secondary", "tier_reason": "Reports hardware requirements, runtime per run, and replication count supporting interpretation of efficiency and robustness.", "answers_QUE": [], "supports": ["F16", "F17"], "section": "Experiments",
+    "statement": "Each experimental run using Llama-3.1 (8b) on a single NVIDIA A100 40G GPU required approximately 20 minutes, and all reported results were averaged over 20 independent runs.",
+    "P": "Experimental runs of GAR with Llama-3.1 (8b)", "I": "GAR deployed via Ollama on 1 NVIDIA A100 40G GPU", "C": "Not reported", "O": "Wall-clock runtime per experimental run", "S": "Computational benchmark implementation detail", "T": "Not reported",
+    "numbers": [
+      {"label": "GPU count", "value": "1", "unit": "GPU", "pdf_page": 9, "table_or_figure": "Section 5 Implementation", "row": "", "column": ""},
+      {"label": "GPU memory", "value": "40", "unit": "GB", "pdf_page": 9, "table_or_figure": "Section 5 Implementation", "row": "", "column": ""},
+      {"label": "Runtime per run", "value": "20", "unit": "minutes", "pdf_page": 9, "table_or_figure": "Section 5 Implementation", "row": "", "column": ""},
+      {"label": "Independent runs averaged", "value": "20", "unit": "runs", "pdf_page": 9, "table_or_figure": "Section 5 Implementation", "row": "", "column": ""}
+    ],
+    "spans": [
+      {"text": "For each experimental run with Llama-3.1 (8b), we utilize a single NVIDIA A100 40G GPU. Each run on Llama-3.1 (8b) takes approximately 20 minutes, and all results reported are averaged over 20 independent runs to ensure reliability and robustness of the findings.", "pdf_page": 9}
+    ],
+    "multi_page": false, "confidence": "high", "notes": "Runtimes and monetary API costs for GPT-4o, GPT-4o-mini, Mistral-7b Instruct, and Llama-3.1 (70b) are not reported."},
+
+   {"id": "F19", "tier": "tertiary", "tier_reason": "Descriptive corpus and data-split statistics for the primary ICLR 2023 OpenReview dataset.", "answers_QUE": [], "supports": [], "section": "Experiments",
+    "statement": "The primary ICLR 2023 dataset comprises 3,797 papers from OpenReview, each with at least 3 reviewers, split into 1,000 ground-truth test papers and 2,797 remaining papers used to initialize the memory module.",
+    "P": "ICLR 2023 OpenReview submissions", "I": "Not reported", "C": "Not reported", "O": "Dataset size, minimum reviewers per paper, and test/memory split", "S": "Descriptive corpus report", "T": "Not reported",
+    "numbers": [
+      {"label": "Total ICLR 2023 papers", "value": "3,797", "unit": "papers", "pdf_page": 9, "table_or_figure": "Section 5 Datasets", "row": "", "column": ""},
+      {"label": "Minimum reviewers per paper", "value": "3", "unit": "reviewers", "pdf_page": 9, "table_or_figure": "Section 5 Datasets", "row": "", "column": ""},
+      {"label": "Test set size", "value": "1,000", "unit": "papers", "pdf_page": 11, "table_or_figure": "Section 5.3 text", "row": "", "column": ""},
+      {"label": "Memory initialization set size (ICLR 23)", "value": "2,797", "unit": "papers/reviews", "pdf_page": 11, "table_or_figure": "Section 5.3 text", "row": "", "column": ""}
+    ],
+    "spans": [
+      {"text": "We primary conduct the experiments on the ICLR 2023 dataset, which consists of 3,797 papers obtained from Openreview. Each paper was retrieved by at least three reviewers.", "pdf_page": 9},
+      {"text": "The remaining reviews (e.g., 2,797 for ICLR 23) in each dataset were utilized to initialize the memory module.", "pdf_page": 11}
+    ],
+    "multi_page": true, "confidence": "high", "notes": "Total dataset sizes for ICLR 2022 and NeurIPS 2023 are not reported."}
+ ],
+ "caveats": [
+   {"id": "V1", "section": "Discussion", "text": "GAR still struggles to identify genuinely groundbreaking or paradigm-shifting ideas because its novelty module operates only at the paper level rather than at a more nuanced community or citation-trend level.", "applies_to": ["F1", "F2", "F3", "F13", "F15"], "span": {"text": "One remaining challenge is identifying genuinely groundbreaking or paradigm-shifting ideas. GAR presents a novelty module that leverages external knowledge to detect innovative contributions at the paper-level.", "pdf_page": 17}},
+   {"id": "V2", "section": "Discussion", "text": "AI models like GAR remain susceptible to inherent biases in LLM training data, which may disadvantage certain research fields or authors.", "applies_to": ["F1", "F2", "F3", "F4", "F5", "F6", "F7"], "span": {"text": "Despite efforts to reduce bias, AI models like GAR are not immune to inherent biases present in training data, which can impact the evaluation process and potentially disadvantage certain research fields or authors Gallegos et al. (2024).", "pdf_page": 18}},
+   {"id": "V3", "section": "Discussion", "text": "Evaluated conference papers (especially widely circulated preprints or seminal works) may already exist in the LLMs' training corpora, potentially introducing familiarity bias and skewing evaluations.", "applies_to": ["F4", "F5", "F6", "F7", "F13", "F17"], "span": {"text": "Furthermore, we must question: Are we certain that these papers are not already part of the LLMs' training corpus? If such overlap exists, it could inadvertently introduce bias, as the model may demonstrate familiarity with the content, concepts, or style of certain papers, providing an unfair advantage or skewing evaluations.", "pdf_page": 18}},
+   {"id": "V4", "section": "Discussion", "text": "The memory module is initialized with a limited set of papers, restricting the diversity and depth of contextual references available to reviewer agents.", "applies_to": ["F4", "F5", "F6", "F7", "F9"], "span": {"text": "Another area of improvement lies in the memory module. Currently, it is initialized with a limited set of papers, which may restrict the diversity and depth of contextual references available to reviewer agents.", "pdf_page": 18}},
+   {"id": "V5", "section": "Discussion", "text": "Due to ethical concerns and limitations of current LLMs, the authors advise against using LLM-generated reviews as replacements for human reviewers and emphasize that human oversight remains crucial.", "applies_to": ["F1", "F2", "F3", "F4", "F14"], "span": {"text": "Although LLM-generated reviews can offer supplementary feedback, we advise against their use as replacements for human reviewers. Given the limitations of current LLMs, human oversight remains crucial to maintaining fairness, rigor, and integrity in peer review, ensuring quality evaluations aligned with academic standards.", "pdf_page": 18}},
+   {"id": "V6", "section": "Results", "text": "GAR's correlation with human reviewers is comparatively lower for the contribution criterion than for soundness and presentation, attributed to the difficulty of judging novelty from limited contextual information compared to human domain experience.", "applies_to": ["F13", "F15"], "span": {"text": "While the correlation for the contribution attribute is comparatively lower, our approach still surpasses prior work. This may be attributed to the inherent challenge of assessing a paper's novelty based solely on limited contextual information, whereas human reviewers benefit from extensive field-specific expertise and years of experience.", "pdf_page": 14}},
+   {"id": "V7", "section": "Results", "text": "Human baseline acceptance-prediction scores in Table 3 are taken from the NeurIPS consistency experiment (Beygelzimer et al., 2021) and applied identically across NeurIPS, ICLR 22, and ICLR 23 rather than measured on each dataset.", "applies_to": ["F4", "F5", "F6", "F7"], "span": {"text": "(*) Human scores are based on the NeurIPS experiment Beygelzimer et al. (2021).", "pdf_page": 12}}
+ ],
+ "claims": [
+   {"id": "C1", "section": "Discussion", "text": "GAR demonstrates the potential of end-to-end LLM-empowered agent frameworks to provide human-like feedback and predict publication quality standards in a cost-efficient and scalable manner.", "answers_QUE": ["Q1", "Q3", "Q4"], "supports": ["F1", "F2", "F3", "F4", "F14"], "span": {"text": "As a demonstration, the proposed method has been applied to major machine learning conferences, showcasing its potential to provide human-like feedback and determine which papers meet the quality standards for publication.", "pdf_page": 17}},
+   {"id": "C2", "section": "Discussion", "text": "LLMs can provide review quality close to human standards, with GPT-4o consistently producing the best results and occasionally exceeding human experts.", "answers_QUE": ["Q1", "Q3", "Q4", "Q5"], "supports": ["F16", "F17"], "span": {"text": "We developed an automated paper review framework, which demonstrates that LLMs, while still evolving, can provide review quality close to human standards. GPT-4o consistently produced the best results, occasionally reaching scores above human experts.", "pdf_page": 18}},
+   {"id": "C3", "section": "Discussion", "text": "Although open-weight models currently yield slightly lower review quality than closed models like GPT-4o, they offer potential for cost-effective and adaptable AI review systems.", "answers_QUE": ["Q1", "Q4"], "supports": ["F16", "F17", "F18"], "span": {"text": "Although open models currently show slightly lower quality, they hold the potential for cost-effective and adaptable AI systems.", "pdf_page": 18}},
+   {"id": "C4", "section": "Conclusion", "text": "Generative reviewers can achieve human-level feedback and accurately predict acceptance outcomes, serving to assist rather than replace human reviewers by handling rising submission volumes and offering early constructive feedback.", "answers_QUE": ["Q1", "Q3", "Q4", "Q5"], "supports": ["F2", "F3", "F4", "F5", "F6", "F7", "F14"], "span": {"text": "We then demonstrate the potential of generative reviewers to achieve human-level feedback and accurately predict acceptance outcomes. Our vision is not to replace human reviewers but to enhance the review process by supporting them with synthetic reviewers capable of managing the increasing volume of submissions and providing early, constructive feedback.", "pdf_page": 19}}
+ ],
+ "not_reported": [
+   "Appendix containing prompts and full implementation details (referenced in Section 5 on p. 9 but omitted from the PDF)",
+   "Fairness experiments promised in the Abstract and Introduction (no fairness analysis or results appear in Section 5)",
+   "API monetary cost, token consumption, and wall-clock inference times for GPT-4o, GPT-4o-mini, Mistral-7b Instruct, and Llama-3.1 (70b)",
+   "Total corpus sizes of the ICLR 2022 and NeurIPS 2023 datasets",
+   "Sample size and inter-annotator agreement for human annotation of the 11 feedback aspects in Section 5.10",
+   "Inter-rater reliability among the 5 human expert evaluators in Section 5.2 and exact match counts per pair in Sections 5.1 and 5.2",
+   "Exact numerical Pearson correlation values for the four baseline methods in Section 5.8 (overlapping labels in Figure 4)",
+   "Statistical significance test details and p-values for Table 1, Table 2, Table 5, and Table 7",
+   "Architecture and training details of the neural network used for NN-Optimized Persona selection in Section 5.4",
+   "Hyperparameter values including number of contrastive comparisons N, review rounds K, retrieval count M, similarity threshold tau, and meta-reviewer turns T and top-K2",
+   "Study timeframe (dates of data extraction and experimental execution)"
+ ]}

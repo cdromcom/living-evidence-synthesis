@@ -1,0 +1,13 @@
+{
+  "checks": [
+    {
+      "id": "F6",
+      "whole_quote": true,
+      "quote_matches": true,
+      "table_or_figure_supports": true,
+      "supports_statement": true,
+      "overall": "pass",
+      "reason": "Both quoted spans are fully visible and match the highlights; Table 2 confirms all six scores, and the prose identifies the fine-tuned model as PubMedBERT and attributes its lower F1 to lower precision."
+    }
+  ]
+}

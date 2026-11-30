@@ -1,0 +1,286 @@
+{
+  "nodes": [
+    {
+      "id": "E-F1",
+      "type": "EVD",
+      "source_id": "F1",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q7"],
+      "supports_EVD": [],
+      "statement": "Two experts showed moderate agreement when they rated 51 research ideas from Scideator and OpenReview using three novelty categories (Cohen's kappa = 0.64).",
+      "quote": "The experts achieved a moderate agreement (Cohen's Kappa = 0.64).",
+      "page": "98"
+    },
+    {
+      "id": "E-F2",
+      "type": "EVD",
+      "source_id": "F2",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q7"],
+      "supports_EVD": [],
+      "statement": "Experts agreed more than in the earlier study when they gave binary novelty ratings to 51 research ideas, including 34 new Scideator ideas, based only on the supplied papers (Cohen's kappa = 0.68).",
+      "quote": "By narrowing the focus to the relevant papers alone, we observed fewer disagreements and achieved a higher agreement rate (Cohen's Kappa = 0.68).",
+      "page": "98"
+    },
+    {
+      "id": "E-F6",
+      "type": "EVD",
+      "source_id": "F6",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q3", "Q-Q4", "Q-Q5"],
+      "supports_EVD": [],
+      "statement": "The bespoke GPT-4o Idea Novelty Checker used expert examples with papers and reasons and best matched expert consensus on research idea novelty (Cohen's kappa = 0.59, F1 score = 0.79, accuracy = 0.81).",
+      "quote": "- with idea, most relevant papers, class, reasoning 0.81 0.84 0.78 0.79 0.59",
+      "page": "102"
+    },
+    {
+      "id": "E-F7",
+      "type": "EVD",
+      "source_id": "F7",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q3", "Q-Q4"],
+      "supports_EVD": [],
+      "statement": "GPT-4o rated research idea novelty using expert examples with papers and labels but no reasons. It matched expert consensus less well than the full bespoke checker (F1 score = 0.77, accuracy = 0.78).",
+      "quote": "- with idea, most relevant papers, class 0.78 0.77 0.76 0.77 -",
+      "page": "102"
+    },
+    {
+      "id": "E-F8",
+      "type": "EVD",
+      "source_id": "F8",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q3", "Q-Q4"],
+      "supports_EVD": [],
+      "statement": "GPT-4o matched expert novelty labels for research ideas better with expert examples containing reasons but no papers than with OpenReview examples (F1 score = 0.75, accuracy = 0.75).",
+      "quote": "- with idea, reasoning 0.75 0.76 0.77 0.75 -",
+      "page": "102"
+    },
+    {
+      "id": "E-F9",
+      "type": "EVD",
+      "source_id": "F9",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q4"],
+      "supports_EVD": [],
+      "statement": "GPT-4o rated research idea novelty without prompt examples and matched expert consensus less well than the bespoke Idea Novelty Checker (F1 score = 0.65, accuracy = 0.68).",
+      "quote": "Zero Shot 0.68 0.76 0.64 0.65 -",
+      "page": "102"
+    },
+    {
+      "id": "E-F10",
+      "type": "EVD",
+      "source_id": "F10",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q4"],
+      "supports_EVD": [],
+      "statement": "GPT-4o used an Anthropic-generated revision of the prompt to rate research idea novelty without examples. It did not improve on the manual prompt against expert labels (F1 score = 0.64, accuracy = 0.68).",
+      "quote": "+ improved prompt using Anthropic prompt generator 0.68 0.70 0.64 0.64 -",
+      "page": "102"
+    },
+    {
+      "id": "E-F11",
+      "type": "EVD",
+      "source_id": "F11",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q4"],
+      "supports_EVD": [],
+      "statement": "GPT-4o used a DSPy-optimized prompt without expert reasons to rate research idea novelty. It matched expert labels less well than the bespoke Idea Novelty Checker (F1 score = 0.58, accuracy = 0.68).",
+      "quote": "- with idea, most relevant papers, class 0.68 0.83 0.62 0.58 -",
+      "page": "102"
+    },
+    {
+      "id": "E-F12",
+      "type": "EVD",
+      "source_id": "F12",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q4"],
+      "supports_EVD": [],
+      "statement": "GPT-4o rated research idea novelty with a DSPy-optimized prompt that included expert reasons. It matched expert labels less well than the DSPy version without reasons (F1 score = 0.52, accuracy = 0.66).",
+      "quote": "- with idea, most relevant papers, class, reasoning 0.66 0.82 0.58 0.52",
+      "page": "102"
+    },
+    {
+      "id": "E-F13",
+      "type": "EVD",
+      "source_id": "F13",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q4"],
+      "supports_EVD": [],
+      "statement": "GPT-4o's TextGRAD prompt optimization did not improve on its starting prompt when rating research idea novelty against expert labels (F1 score = 0.76, test accuracy = 0.78).",
+      "quote": "The TextGRAD prompt optimiser did not improve upon its initial system prompt.",
+      "page": "101"
+    },
+    {
+      "id": "E-F14",
+      "type": "EVD",
+      "source_id": "F14",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q4"],
+      "supports_EVD": [],
+      "statement": "GPT-4o used OpenReview idea and review examples to rate research idea novelty. It matched expert consensus less well than GPT-4o prompted with expert-labeled examples (F1 score = 0.43, accuracy = 0.59).",
+      "quote": "- with idea & review (i.e., reasoning) 0.59 0.55 0.51 0.43 -",
+      "page": "102"
+    },
+    {
+      "id": "E-F15",
+      "type": "EVD",
+      "source_id": "F15",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q3", "Q-Q5"],
+      "supports_EVD": [],
+      "statement": "GPT-4o with the bespoke AI Scientist novelty prompt matched expert ratings of research ideas less well than the bespoke Idea Novelty Checker (Cohen's kappa = 0.05, F1 score = 0.44).",
+      "quote": "AI Scientist (Lu et al., 2024) 0.47 0.55 0.53 0.44 0.05",
+      "page": "102"
+    },
+    {
+      "id": "E-F17",
+      "type": "EVD",
+      "source_id": "F17",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q3", "Q-Q5"],
+      "supports_EVD": [],
+      "statement": "GPT-4o with the bespoke AI Researcher novelty prompt matched expert ratings of research ideas less well than the bespoke Idea Novelty Checker (Cohen's kappa = 0.52, F1 score = 0.75).",
+      "quote": "- GPT-4O 0.78 0.81 0.74 0.75 0.52",
+      "page": "102"
+    },
+    {
+      "id": "E-F18",
+      "type": "EVD",
+      "source_id": "F18",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q3", "Q-Q5"],
+      "supports_EVD": [],
+      "statement": "Claude-3.5-Sonnet with the bespoke AI Researcher novelty prompt matched expert ratings of research ideas less well than GPT-4o with the same prompt (Cohen's kappa = 0.19, F1 score = 0.56).",
+      "quote": "- CLAUDE-3-5-SONNET 0.56 0.63 0.61 0.56 0.19",
+      "page": "102"
+    },
+    {
+      "id": "E-F19",
+      "type": "EVD",
+      "source_id": "F19",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3", "Q-Q6"],
+      "supports_EVD": [],
+      "statement": "The bespoke checker used SPECTER-2 and GPT-4o to filter and rerank papers and o3-mini to assess novelty. It beat all reduced versions on 58 known non-novel ideas from the test set and published NLP papers (accuracy = 89.66%).",
+      "quote": "Complete System 89.66%",
+      "page": "102"
+    },
+    {
+      "id": "E-F20",
+      "type": "EVD",
+      "source_id": "F20",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q2", "Q-Q6"],
+      "supports_EVD": [],
+      "statement": "GPT-4o ranked papers by overall relevance rather than by specific parts of the idea. With o3-mini judging novelty, the bespoke checker detected fewer known non-novel ideas than the full system (accuracy = 13.79%).",
+      "quote": "- Relevance RankGPT 13.79%",
+      "page": "102"
+    },
+    {
+      "id": "E-F21",
+      "type": "EVD",
+      "source_id": "F21",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q2", "Q-Q6"],
+      "supports_EVD": [],
+      "statement": "With SPECTER-2 filtering but no model to rerank papers, the bespoke o3-mini checker detected fewer known non-novel research ideas than the full system (accuracy = 10.34%).",
+      "quote": "- Embedding Filtering 10.34%",
+      "page": "102"
+    },
+    {
+      "id": "E-F22",
+      "type": "EVD",
+      "source_id": "F22",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q2", "Q-Q6"],
+      "supports_EVD": [],
+      "statement": "With only Semantic Scholar text snippets to find papers, the bespoke o3-mini checker detected fewer known non-novel research ideas than the full system (accuracy = 8.62%).",
+      "quote": "- Snippet Retrieval 8.62%",
+      "page": "102"
+    },
+    {
+      "id": "E-F23",
+      "type": "EVD",
+      "source_id": "F23",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q2", "Q-Q6"],
+      "supports_EVD": [],
+      "statement": "With only Semantic Scholar keyword search to find papers, the bespoke o3-mini checker detected fewer known non-novel research ideas than the full system (accuracy = 5.17%).",
+      "quote": "- Keyword Retrieval 5.17%",
+      "page": "102"
+    },
+    {
+      "id": "E-F24",
+      "type": "EVD",
+      "source_id": "F24",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q2", "Q-Q6"],
+      "supports_EVD": [],
+      "statement": "RankGPT ranking by overall relevance yielded similar paper lists to the bespoke checker's ranking by specific parts of each idea (mean overlap = 7.97 papers, mean absolute rank shift = 0.67 positions).",
+      "quote": "Relevance RankGPT 7.97 0.67",
+      "page": "103"
+    },
+    {
+      "id": "E-F25",
+      "type": "EVD",
+      "source_id": "F25",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q2", "Q-Q6"],
+      "supports_EVD": [],
+      "statement": "SPECTER-2 filtering without reranking yielded similar paper lists to the full bespoke novelty checker (mean overlap = 7.93 papers, mean absolute rank shift = 0.84 positions).",
+      "quote": "Embedding Filtering 7.93 0.84",
+      "page": "103"
+    },
+    {
+      "id": "E-F26",
+      "type": "EVD",
+      "source_id": "F26",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q2", "Q-Q6"],
+      "supports_EVD": [],
+      "statement": "Searching by text snippets alone yielded paper lists with little overlap with the full bespoke novelty checker (mean overlap = 2.88 papers, mean absolute rank shift = 1.85 positions).",
+      "quote": "Snippet Retrieval 2.88 1.85",
+      "page": "103"
+    },
+    {
+      "id": "E-F27",
+      "type": "EVD",
+      "source_id": "F27",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q2", "Q-Q6"],
+      "supports_EVD": [],
+      "statement": "Searching by keywords alone yielded paper lists with little overlap with the full bespoke novelty checker (mean overlap = 1.17 papers, mean absolute rank shift = 1.39 positions).",
+      "quote": "Keyword Retrieval 1.17 1.39",
+      "page": "103"
+    },
+    {
+      "id": "E-F28",
+      "type": "EVD",
+      "source_id": "F28",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q8"],
+      "supports_EVD": [],
+      "statement": "None of the displayed TextGRAD prompts matched the starting prompt's accuracy on expert-labeled research ideas (starting validation accuracy = 0.80, final held-out test accuracy = 0.78).",
+      "quote": "The final test accuracy was\n         0.78125, showing that none of the optimized prompts (1 to 12) improved over the original.",
+      "page": "111"
+    },
+    {
+      "id": "E-F29",
+      "type": "EVD",
+      "source_id": "F29",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q8"],
+      "supports_EVD": [],
+      "statement": "GPT-4o rated research idea novelty with two TextGRAD prompts that gave similar instructions. Prompt 3 performed worse than Prompt 9 (validation accuracy = 0 versus 0.60).",
+      "quote": "For example, both prompt 3 (accuracy = 0) and prompt 9 (accuracy = 0.6) include instructions to evaluate if the idea introduces unique methodologies, and how it compares to existing work.",
+      "page": "103"
+    },
+    {
+      "id": "Q-review_level_question",
+      "type": "QUE",
+      "source_id": "review_level_question",
+      "title": "How accurately, quickly, and cost-effectively can AI evaluate scholarly writing?",
+      "original_wording": "In benchmarking experiments, how accurately, quickly, and cost-effectively can Large Language Models (LLMs), Pretrained Language Models (PLMs), other NLP models, fine-tuned systems, and AI agents evaluate scholarly abstracts, preprints, and full research reports (including journal articles, conference proceedings, scholarly coursework, research proposals and ethics-review materials), across broad tasks such as peer review and narrower tasks such as error and limitation detection, critical appraisal, risk-of-bias assessment, reporting-guideline compliance, claim checking, novelty assessment, replicability prediction, ethics and style compliance, protocol and registration concordance, plagiarism and duplicate-publication detection, and distinguishing human-written from AI-generated scholarly writing? Evidence: empirical comparisons of AI judgments against human experts or another reference standard with quantitative results, plus time and cost where reported."
+    }
+  ]
+}

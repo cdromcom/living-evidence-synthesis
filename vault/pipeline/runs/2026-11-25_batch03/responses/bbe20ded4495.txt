@@ -1,0 +1,221 @@
+{
+  "checks": [
+    {
+      "node": "E-F10",
+      "claims": [
+        {"claim": "The framework identifies five LLM task types in systematic reviews: selection, extraction, judgement, analysis, and writing/editing.", "verdict": "supported", "words": "We identify five basic task types: selection (eg, of included studies), extraction (eg, of study characteristics and outcomes), judgement (eg, RoB assessment), analysis (quantitative and qualitative) and narration/editing"},
+        {"claim": "Selection uses recall and precision.", "verdict": "partly", "words": "selection (eg, of included studies); the extraction describes the metric mapping, but the verbatim span does not give it."},
+        {"claim": "Extraction uses the proportion of correct items.", "verdict": "partly", "words": "extraction (eg, of study characteristics and outcomes); the metric is not in the verbatim span."},
+        {"claim": "Judgement uses statistical agreement.", "verdict": "partly", "words": "judgement (eg, RoB assessment); the metric is not in the verbatim span."},
+        {"claim": "Analysis is compared with human analysis.", "verdict": "partly", "words": "analysis (quantitative and qualitative); the comparator is not in the verbatim span."},
+        {"claim": "Writing uses human review.", "verdict": "partly", "words": "narration/editing; the evaluation method is not in the verbatim span."}
+      ],
+      "overall": "fail",
+      "fix": "Add verbatim support from Figure 1 for the five mappings, or keep only the five task types in the statement."
+    },
+    {
+      "node": "E-F9",
+      "claims": [
+        {"claim": "The authors propose four domains: rationale, protocol, execution, and reporting.", "verdict": "supported", "words": "The framework has four domains that relate to establishing a rationale, incorporating LLM in the protocol of the systematic review, execution and reporting."},
+        {"claim": "Teams should plan human checks.", "verdict": "supported", "words": "Specify human supervision/verification/remediation procedures"},
+        {"claim": "Teams should document changes.", "verdict": "supported", "words": "Refine prompts/process, report changes in protocol"},
+        {"claim": "Papers should report the model, interface, and timestamp.", "verdict": "supported", "words": "the AI model and interface used need to be explicitly reported along with a timestamp of when AI was used"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F11",
+      "claims": [
+        {"claim": "The search used Scopus and targeted Cochrane systematic reviews citing ROBINS-I.", "verdict": "partly", "words": "The initial search yielded 98 SRs; the database, Cochrane restriction, and citation criterion are in the extraction summary but not this verbatim span."},
+        {"claim": "The search initially identified 98 systematic reviews.", "verdict": "supported", "words": "The initial search yielded 98 SRs"},
+        {"claim": "Thirty-six reviews provided full ROBINS-I assessments.", "verdict": "supported", "words": "from which 36 provided full ROBINS-I assessment"},
+        {"claim": "Deduplication yielded 307 unique non-randomised studies.", "verdict": "supported", "words": "After deduplicating studies that appeared in multiple SRs, we finalised our sample with 307 unique individual studies; the study type is corroborated by the Discussion span: non-randomised studies of intervention."}
+      ],
+      "overall": "fail",
+      "fix": "Add a Methods quote identifying Scopus and the Cochrane citation criterion, or omit those search details from the node."
+    },
+    {
+      "node": "E-F12",
+      "claims": [
+        {"claim": "In pilot testing, direct PDF upload through Code Interpreter was unsuccessful.", "verdict": "supported", "words": "The initial approach involved directly uploading the study PDFs to GPT-4 via the Code Interpreter tool available to Plus users. However, the tool was unable to interpret the fragmented pieces of text from the PDFs."},
+        {"claim": "GPT-4 could not read full texts pasted into the prompt.", "verdict": "partly", "words": "We then attempted to paste the full text of individual studies in the prompt, however, this was unsuccessful; the span describes a prompt-length constraint, not a failure to read text that had been successfully supplied."},
+        {"claim": "The estimated prompt limit was 2500 words.", "verdict": "supported", "words": "the current estimated 2500-word limit for GPT-4 prompts"},
+        {"claim": "The team then pasted Methods and Results sections from Word files.", "verdict": "partly", "words": "We had a challenge with direct PDF or data set uploads due to the LLM token limits and the poor quality of older PDF documents. The workaround is described in the extraction summary, but not in the supplied verbatim spans."}
+      ],
+      "overall": "fail",
+      "fix": "Say that pasting full text was unsuccessful because of the estimated prompt limit. Add the Methods span documenting PDF-to-Word conversion and pasting Methods and Results."
+    },
+    {
+      "node": "E-F13",
+      "claims": [
+        {"claim": "The team accessed GPT-4 through ChatGPT Plus.", "verdict": "supported", "words": "GPT-4 model accessed via the ChatGPT plus version."},
+        {"claim": "The entire ROBINS-I case study ran from 14 to 21 August 2023.", "verdict": "partly", "words": "Time stamp of AI use: between 14 August 2023 and 21 August 2023. The dates refer to AI use, not the entire case study."},
+        {"claim": "The team reported the model, interface, and timestamp of use.", "verdict": "supported", "words": "GPT-4 model accessed via the ChatGPT plus version. Time stamp of AI use: between 14 August 2023 and 21 August 2023."}
+      ],
+      "overall": "fail",
+      "fix": "Say that GPT-4 was used for the ROBINS-I assessments between 14 and 21 August 2023."
+    },
+    {
+      "node": "Q-Q1",
+      "claims": [
+        {"claim": "The original wording states that the study evaluates GPT-4 agreement with human reviewers using ROBINS-I and proposes an integration framework.", "verdict": "supported", "words": "This study evaluates GPT-4 agreement with human reviewers in assessing the risk of bias using the Risk Of Bias In Non-randomised Studies of Interventions (ROBINS-I) tool and proposes a framework for integrating LLMs into systematic reviews."},
+        {"claim": "The title frames the benchmark as accuracy in assessing methodological rigor with critical appraisal tools generally.", "verdict": "partly", "words": "GPT-4 agreement with human reviewers in assessing the risk of bias using the Risk Of Bias In Non-randomised Studies of Interventions (ROBINS-I) tool; the title is broader than the benchmark and substitutes accuracy for agreement."}
+      ],
+      "overall": "fail",
+      "fix": "Use: How closely do GPT-4 and human reviewers agree when assessing risk of bias with ROBINS-I?"
+    },
+    {
+      "node": "Q-Q2",
+      "claims": [
+        {"claim": "The title asks how LLMs can be integrated into systematic review workflows.", "verdict": "supported", "words": "proposes a framework for integrating LLMs into systematic reviews."},
+        {"claim": "The original wording identifies both the GPT-4–human ROBINS-I agreement study and the proposed framework.", "verdict": "supported", "words": "This study evaluates GPT-4 agreement with human reviewers in assessing the risk of bias using the Risk Of Bias In Non-randomised Studies of Interventions (ROBINS-I) tool and proposes a framework for integrating LLMs into systematic reviews."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "Q-Q3",
+      "claims": [
+        {"claim": "The title asks how LLMs can be integrated into systematic review workflows.", "verdict": "supported", "words": "we propose a framework for incorporating LLMs into systematic reviews"},
+        {"claim": "The original wording identifies both the proposed framework and the GPT-4 ROBINS-I case study.", "verdict": "supported", "words": "In this exposition, we propose a framework for incorporating LLMs into systematic reviews and employ GPT-4 for RoB assessment in a case study using the Cochrane Collaboration’s Risk Of Bias In Non-randomised Studies of Interventions (ROBINS-I) tool."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "Q-Q4",
+      "claims": [
+        {"claim": "The original wording states that the paper proposes an integration framework and uses GPT-4 for a ROBINS-I risk-of-bias case study.", "verdict": "supported", "words": "In this exposition, we propose a framework for incorporating LLMs into systematic reviews and employ GPT-4 for RoB assessment in a case study using the Cochrane Collaboration’s Risk Of Bias In Non-randomised Studies of Interventions (ROBINS-I) tool."},
+        {"claim": "The title frames the case study as accuracy in assessing methodological rigor with critical appraisal tools generally.", "verdict": "partly", "words": "employ GPT-4 for RoB assessment in a case study using the Cochrane Collaboration’s Risk Of Bias In Non-randomised Studies of Interventions (ROBINS-I) tool; the benchmark is narrower and measures agreement, not accuracy against a gold standard."}
+      ],
+      "overall": "fail",
+      "fix": "Use: How closely do GPT-4 and Cochrane reviewers agree on ROBINS-I risk-of-bias judgements?"
+    },
+    {
+      "node": "Q-Q5",
+      "claims": [
+        {"claim": "The title asks whether LLMs could improve the speed and consistency of risk-of-bias assessment.", "verdict": "partly", "words": "explore whether models such as GPT-4 can improve its consistency and time requirements; the title omits that 'its' refers to ROBINS-I."},
+        {"claim": "The original wording describes ROBINS-I as detailed, complicated, and time-consuming, motivating exploration of GPT-4.", "verdict": "supported", "words": "We chose the ROBINS-I tool for this case study because it is a modern tool that is quite detailed, relatively complicated, and requires a long time to apply, which makes it an ideal candidate to explore whether models such as GPT-4 can improve its consistency and time requirements."}
+      ],
+      "overall": "fail",
+      "fix": "Use: Can models such as GPT-4 make ROBINS-I assessments faster and more consistent? Keep this as a motivation, not a measured result."
+    },
+    {
+      "node": "C-C1",
+      "claims": [
+        {"claim": "The case study compared ChatGPT-4 with Cochrane reviewers using ROBINS-I on non-randomised studies of interventions.", "verdict": "supported", "words": "between Cochrane reviewers and ChatGPT-4 in using ROBINS-I for assessing RoB in non-randomised studies of intervention"},
+        {"claim": "The comparison showed fair overall agreement without qualification.", "verdict": "partly", "words": "The current case study suggests an overall fair agreement; the Results give Kendall coefficient 0.35, while Table 1 reports an overall weighted kappa of 0.13, classified as slight."}
+      ],
+      "overall": "fail",
+      "fix": "Say that the authors interpreted overall agreement as fair by Kendall’s τ (0.35), while weighted Cohen’s κ (0.13) indicated slight agreement."
+    },
+    {
+      "node": "C-C2",
+      "claims": [
+        {"claim": "The study benchmarked zero-shot performance.", "verdict": "supported", "words": "our study provides an assessment of zero-shot performance"},
+        {"claim": "The results motivate training models specific to risk-of-bias assessment in systematic reviews.", "verdict": "supported", "words": "a rationale for training RoB-specific systematic review models"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C3",
+      "claims": [
+        {"claim": "The proposed framework for LLM integration is a starting point because the field changes rapidly.", "verdict": "supported", "words": "The proposed framework is just a starting point since this field is very dynamic."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C4",
+      "claims": [
+        {"claim": "Using and reporting more than one agreement measure helps assess robustness for ordinal risk-of-bias ratings.", "verdict": "supported", "words": "Thus, using more than one measure is helpful to assess the robustness of results. Kappa accounts for agreement occurring by chance, while Kendall’s τ measures the strength and direction of the association between two ranked variables."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C5",
+      "claims": [
+        {"claim": "Given the observed human–AI agreement, the authors conclude that an independent human reviewer is still needed alongside AI.", "verdict": "supported", "words": "Considering the agreement level with a human reviewer in the case study, pairing AI with an independent human reviewer remains required at present."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C6",
+      "claims": [
+        {"claim": "Despite its limitations, the authors consider GPT-4 a promising adjunct for risk-of-bias assessment under human supervision.", "verdict": "supported", "words": "While GPT-4 is not without its limitations, its ability to assist in complex tasks under human supervision makes it a promising tool for assessing RoB in systematic reviews."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V1",
+      "claims": [
+        {"claim": "General-purpose LLMs are hard to use in practice.", "verdict": "partly", "words": "This work identifies several challenges for using general utility LLM models; the source identifies specific challenges rather than concluding that these models are generally hard to use."},
+        {"claim": "The challenges include handling file types, token limits, and prompt-engineering quality.", "verdict": "supported", "words": "handling file types, word token limits and the quality of prompt engineering"}
+      ],
+      "overall": "fail",
+      "fix": "Say that the authors identified practical challenges involving file formats, token limits, and prompt-engineering quality."
+    },
+    {
+      "node": "V-V2",
+      "claims": [
+        {"claim": "Weighted Cohen’s kappa was low in all seven domains.", "verdict": "supported", "words": "Kappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13"},
+        {"claim": "The authors suggest that skewed ratings likely explain the low kappas.", "verdict": "partly", "words": "the skewed distribution of the ratings; the extraction summary gives the proposed explanation, but the verbatim fragment omits the causal wording and qualifier."},
+        {"claim": "Kappa accounts for chance agreement, whereas Kendall’s tau measures rank association.", "verdict": "supported", "words": "Kappa accounts for agreement occurring by chance, while Kendall’s τ measures the strength and direction of the association between two ranked variables."}
+      ],
+      "overall": "fail",
+      "fix": "Quote the full sentence linking skewed ratings to low kappa. Keep that explanation separate from the distinction between the two statistics."
+    },
+    {
+      "node": "V-V3",
+      "claims": [
+        {"claim": "Cochrane reviewers’ ROBINS-I judgements are not a true reference standard.", "verdict": "supported", "words": "their RoB assessment is certainly not a reference standard"},
+        {"claim": "The judgements can be unreliable in domains such as confounding.", "verdict": "supported", "words": "can be quite poor for some domains such as confounding"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V4",
+      "claims": [
+        {"claim": "Cochrane reviews using ROBINS-I without citing the original paper were missed and excluded.", "verdict": "partly", "words": "It is possible also that some systematic reviews used ROBINS-I but did not cite its original paper and were not included in our sample. The source presents this as a possibility, not a confirmed omission."}
+      ],
+      "overall": "fail",
+      "fix": "Say that the search may have missed Cochrane reviews that used ROBINS-I without citing the original paper."
+    },
+    {
+      "node": "V-V5",
+      "claims": [
+        {"claim": "The Discussion reports translating some non-English studies with ChatGPT, truncating long text, and converting file formats.", "verdict": "supported", "words": "use ChatGPT to translate a few studies published in languages other than English, truncate text when it was too lengthy and convert files format"},
+        {"claim": "These steps may have affected GPT-4’s risk-of-bias judgements.", "verdict": "supported", "words": "all may have affected RoB judgements"},
+        {"claim": "The Methods and Discussion differ on whether non-English studies were translated.", "verdict": "partly", "words": "We also had to use ChatGPT to translate a few studies published in languages other than English; the extraction describes a conflicting Methods statement but does not quote it."}
+      ],
+      "overall": "fail",
+      "fix": "Add the Methods quote about supplying studies in their original language, or omit the discrepancy and attribute the translation report to the Discussion."
+    },
+    {
+      "node": "V-V6",
+      "claims": [
+        {"claim": "LLMs can give different outputs for the same input.", "verdict": "supported", "words": "different output for the same input"},
+        {"claim": "LLMs may favour certain answers and can hallucinate.", "verdict": "supported", "words": "LLMs have the propensity to generate favourable answers and to hallucinate."},
+        {"claim": "Hallucination is a major risk specifically in medicine.", "verdict": "partly", "words": "Hallucination is a major threat to the use of LLMs in research. The supplied quote says research, not medicine specifically."}
+      ],
+      "overall": "fail",
+      "fix": "Keep 'favourable answers' and describe hallucination as a major threat to LLM use in research unless a medicine-specific span is added."
+    },
+    {
+      "node": "V-V7",
+      "claims": [
+        {"claim": "Outputs may change over time for the same inputs and prompts.", "verdict": "supported", "words": "the output may vary over time for the same input and prompts"},
+        {"claim": "The authors recommend reporting the model, interface, and timestamp.", "verdict": "supported", "words": "the AI model and interface used need to be explicitly reported along with a timestamp of when AI was used"},
+        {"claim": "Reproduction is difficult unless those details are reported.", "verdict": "partly", "words": "need to be explicitly reported along with a timestamp of when AI was used because the output may vary over time; this is a reporting recommendation, not a finding that reporting resolves reproducibility difficulties."}
+      ],
+      "overall": "fail",
+      "fix": "Say that because outputs may vary over time for identical inputs and prompts, the authors recommend reporting the model, interface, and timestamp."
+    }
+  ]
+}

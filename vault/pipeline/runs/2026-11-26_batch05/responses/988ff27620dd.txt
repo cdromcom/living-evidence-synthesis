@@ -1,0 +1,198 @@
+{
+  "checks": [
+    {
+      "node": "E-F6",
+      "details": [
+        {"detail": "GPT-4 with full conference context (P5), compared with human reviewers on open-review papers", "verdict": "supported", "words": "Average and standard deviation scores of the human reviewers and LLM review; P5: S+AC+RG+CE+CC+P+RF"},
+        {"detail": "GPT-4 assigned a lower mean correctness rating: 2.81 vs 3.18", "verdict": "supported", "words": "GPT-4 P5 mean correctness: 2.81; Human mean correctness: 3.18"},
+        {"detail": "GPT-4 assigned a higher mean technical novelty rating: 2.84 vs 2.52", "verdict": "supported", "words": "GPT-4 P5 mean technical novelty: 2.84; Human mean technical novelty: 2.52"},
+        {"detail": "GPT-4 assigned a higher mean empirical novelty rating: 2.84 vs 2.56", "verdict": "supported", "words": "GPT-4 P5 mean empirical novelty: 2.84; Human mean empirical novelty: 2.56"},
+        {"detail": "GPT-4 reported higher mean confidence: 3.84 vs 3.57", "verdict": "supported", "words": "GPT-4 P5 mean confidence: 3.84; Human mean confidence: 3.57"},
+        {"detail": "The wording 'GPT-4 scored lower than humans on correctness' refers to ratings assigned to papers, not to GPT-4's own correctness", "verdict": "partly", "words": "scores of the human reviewers and LLM review for paper correctness"}
+      ],
+      "overall": "minor",
+      "fix": "Replace 'GPT-4 scored lower than humans on correctness' with 'GPT-4 assigned lower mean correctness ratings than human reviewers.'"
+    },
+    {
+      "node": "E-F16",
+      "details": [
+        {"detail": "Volunteer users of Papers with Reviews provided feedback on OpenReviewer review quality", "verdict": "supported", "words": "human feedback scores collected from the site Papers with Reviews; Histogram of the scores for the overall quality of the reviews"},
+        {"detail": "Observed ratings were 5 to 7 on a 1 to 7 scale, with none from 1 to 4", "verdict": "supported", "words": "The scores range from 5 to 7; Feedback rating scale minimum: 1; Feedback rating scale maximum: 7; Highest score with zero observed proportion: 4"},
+        {"detail": "No comparison group or sample size was reported", "verdict": "supported", "words": "Not reported; Total number of feedback responses is not reported"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F2",
+      "details": [
+        {"detail": "Blind pairwise comparisons were judged by human experts", "verdict": "supported", "words": "five expert evaluators were provided with 150 papers together with two anonymous reviews for each paper"},
+        {"detail": "Human reviews won 0.73 of direct matches against GPT-4 Turbo, versus 0.27 for GPT-4 Turbo", "verdict": "supported", "words": "Figure 4: Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on human preferences; human × gpt4: 0.73; gpt4 × human: 0.27"},
+        {"detail": "GPT-4 Turbo nevertheless ranked first overall by Bradley–Terry score", "verdict": "supported", "words": "1 GPT-4 Turbo (April 9, 2024) 0.558; 2 Human 0.501"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F4",
+      "details": [
+        {"detail": "GPT-4 Turbo judged anonymous head-to-head comparisons of paper reviews", "verdict": "supported", "words": "Anonymous pairs of reviews of the same papers, judged by GPT-4 Turbo; based on GPT 4 Turbo preferences"},
+        {"detail": "Human reviews won 0.60 of direct matches against GPT-4 Turbo, versus 0.40 for GPT-4 Turbo", "verdict": "supported", "words": "Figure 5: Win rates between five reviewers; human × gpt4: 0.60; gpt4 × human: 0.40"},
+        {"detail": "GPT-4 Turbo nevertheless ranked first overall in the automated evaluation", "verdict": "supported", "words": "1 GPT-4 Turbo (April 9, 2024) 0.179; 2 Human 0.119"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F7",
+      "details": [
+        {"detail": "GPT-4 with all venue documents (P5) was compared with human reviewers of open-review conference papers", "verdict": "supported", "words": "Comparison of score distributions of human reviews and GPT-4 with all documents (P5); Open-review conference papers"},
+        {"detail": "Mean overall recommendation was 5.58 for GPT-4 vs 5.92 for humans", "verdict": "supported", "words": "GPT-4 P5 mean overall recommendation (Figure 31): 5.58; Human mean overall recommendation (Figure 31): 5.92"},
+        {"detail": "Mean confidence was higher for GPT-4: 3.85 vs 3.67", "verdict": "supported", "words": "GPT-4 P5 mean confidence (Figure 31): 3.85; Human mean confidence (Figure 31): 3.67; they are skewed to higher values compared with the human distributions for confidence"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F13",
+      "details": [
+        {"detail": "GPT-4 scored one unmodified paper 7", "verdict": "supported", "words": "an original paper (which received a review score of 7)"},
+        {"detail": "Deleting related work lowered the score to 5", "verdict": "supported", "words": "deleting related work (reducing the score to 5)"},
+        {"detail": "Removing citations lowered the score to 5", "verdict": "supported", "words": "removing citations (reducing the score to 5)"},
+        {"detail": "Changing equations lowered the score to 5", "verdict": "supported", "words": "modifying equations (reducing the score to 5)"},
+        {"detail": "Removing baseline comparisons lowered the score to 4", "verdict": "supported", "words": "removing baseline comparisons (reducing the score to 4)"},
+        {"detail": "Introducing overclaiming lowered the score to 3", "verdict": "supported", "words": "over-claiming (reducing the score to 3)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F17",
+      "details": [
+        {"detail": "The authors collected open-review conference submissions", "verdict": "supported", "words": "ICLR and NeurIPS conference submissions with open reviews"},
+        {"detail": "ICLR 2024: 7,404 papers", "verdict": "supported", "words": "ICLR 2024 7404"},
+        {"detail": "ICLR 2023: 4,955 papers", "verdict": "supported", "words": "ICLR 2023 4955"},
+        {"detail": "NeurIPS 2023: 12,345 papers", "verdict": "supported", "words": "NeurIPS 2023 12345"},
+        {"detail": "NeurIPS 2022: 10,411 papers", "verdict": "supported", "words": "NeurIPS 2022 10411"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F18",
+      "details": [
+        {"detail": "The Papers with Reviews system collects about 500 arXiv papers daily", "verdict": "supported", "words": "a system called Papers with Reviews illustrated in Figure 2 that collects around five hundred academic papers daily from arXiv"},
+        {"detail": "It collects about 1,000 open-access Nature journal papers monthly", "verdict": "supported", "words": "around a thousand open-access Nature journal papers monthly"},
+        {"detail": "The system automatically reviews papers at the same reported rates", "verdict": "unsupported", "words": "Daily arXiv papers collected; Monthly open-access Nature papers collected"}
+      ],
+      "overall": "fail",
+      "fix": "Report the figures as collection volumes. If mentioning automated reviewing, describe it separately without implying that the figures measure completed reviews."
+    },
+    {
+      "node": "E-F19",
+      "details": [
+        {"detail": "AAAI submissions increased 12.3%, from 8,777 to 9,862", "verdict": "supported", "words": "submissions to AAAI grew by 12.3% from 8,777 in 2023 to 9,862 in 2024"},
+        {"detail": "NeurIPS submissions increased 18.6%, from 10,411 to 12,345", "verdict": "supported", "words": "NeurIPS grew by 18.6% from 10,411 in 2022 to 12,345 in 2023"},
+        {"detail": "CVPR submissions first increased 12.2%, from 8,161 to 9,155", "verdict": "supported", "words": "submissions to CVPR grew by 12.2% from 8,161 in 2022 to 9,155 in 2023"},
+        {"detail": "CVPR submissions then increased another 25.8% to 11,532", "verdict": "supported", "words": "and by another 25.8% to 11,532 in 2024"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C1",
+      "details": [
+        {"detail": "The authors claim that LLM-generated reviews align well with human reviewers", "verdict": "supported", "words": "LLM-generated reviews align well with human reviewers"},
+        {"detail": "The claim refers to both blind human evaluation and automatic GPT-4 comparison", "verdict": "supported", "words": "when evaluated by blind human evaluation and an automatic GPT-4 comparison"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C2",
+      "details": [
+        {"detail": "The condition includes information about previous editorial decisions", "verdict": "supported", "words": "When supplied with information about previous editorial decisions"},
+        {"detail": "The condition also includes venue-specific documents for GPT-4", "verdict": "supported", "words": "GPT-4 with all documents (P5); These venue-dependent documents result in our review score distributions being similar to human distributions"},
+        {"detail": "The authors claim that GPT-4's review scores align well with human reviewers' scores", "verdict": "supported", "words": "the LLM aligns well with human reviewers; our review score distributions being similar to human distributions"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C3",
+      "details": [
+        {"detail": "The authors claim the LLM detects some errors and shortcomings well, including overclaiming", "verdict": "supported", "words": "the LLM performs well in detecting specific errors and shortcomings, such as overclaiming"},
+        {"detail": "Performance is weaker on other shortcomings, including failures to follow expected norms", "verdict": "supported", "words": "but not others, such as detecting cases in which the authors needed to follow expected norms"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V1",
+      "details": [
+        {"detail": "Venue-specific materials include previous statistics, guidelines, ethics codes and review forms", "verdict": "supported", "words": "the review form, reviewer guide, code of ethics and conduct, area chair guidelines, and previous year statistics"},
+        {"detail": "The materials must be updated annually", "verdict": "supported", "words": "however, they require yearly updates"},
+        {"detail": "The documents 'keep GPT-4 scores calibrated'", "verdict": "partly", "words": "These venue-dependent documents result in our review score distributions being similar to human distributions"}
+      ],
+      "overall": "minor",
+      "fix": "Say the documents help keep GPT-4's score distributions similar to human reviewers' distributions; avoid implying calibration was established for individual papers."
+    },
+    {
+      "node": "V-V2",
+      "details": [
+        {"detail": "Predicting human preferences over reviews has a limitation", "verdict": "supported", "words": "A problem with applying the prediction of human preferences to reviews"},
+        {"detail": "Different people may prefer different reviews", "verdict": "supported", "words": "different people may prefer different reviews"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V3",
+      "details": [
+        {"detail": "LLM evaluators can exhibit biases that affect judgment", "verdict": "supported", "words": "LLMs exhibit various biases that can affect their judgment"},
+        {"detail": "Position bias can favor the first option", "verdict": "supported", "words": "position bias, favoring the first option presented"},
+        {"detail": "Verbosity bias can favor longer responses", "verdict": "supported", "words": "verbosity bias, where longer, more detailed responses are preferred irrespective of quality"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V4",
+      "details": [
+        {"detail": "LLM error-detection ability varies across papers", "verdict": "supported", "words": "The ability of the LLM also varies for different papers."},
+        {"detail": "The LLM usually reports high confidence in its rating", "verdict": "supported", "words": "The LLM usually give itself a high confidence score in its rating"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V5",
+      "details": [
+        {"detail": "The comparison uses GPT-4 with full venue documents (P5)", "verdict": "supported", "words": "GPT-4 with all documents (P5)"},
+        {"detail": "GPT-4 confidence ratings are skewed higher than human confidence ratings", "verdict": "supported", "words": "they are skewed to higher values compared with the human distributions for confidence"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V6",
+      "details": [
+        {"detail": "Relying solely on LLMs for review risks evaluation bias", "verdict": "supported", "words": "Problems with solely using LLMs include evaluation bias"},
+        {"detail": "LLMs may favor results from similar LLMs", "verdict": "supported", "words": "the risk of LLMs favoring results from similar LLMs"},
+        {"detail": "There is a risk of bias against some user groups", "verdict": "supported", "words": "potential bias against specific user groups"},
+        {"detail": "There are risks of misinformation and hallucinations", "verdict": "supported", "words": "misinformation, and hallucinations"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V7",
+      "details": [
+        {"detail": "User feedback indicated that the automated reviews help propose additions", "verdict": "supported", "words": "Feedback suggests that while the reviews help propose additions to the papers"},
+        {"detail": "Users found the recommendations not focused or specific enough", "verdict": "partly", "words": "there is a balance to be struck with maintaining focus and conciseness, pointing out that recommendations could be more targeted and specific to enhance their utility"}
+      ],
+      "overall": "minor",
+      "fix": "Say that user feedback suggested the reviews help propose additions, but that more targeted and specific recommendations could better preserve focus and concision."
+    }
+  ]
+}

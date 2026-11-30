@@ -1,0 +1,32 @@
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "quote": "For instance, due to context size constraints (with fifteen in-context examples for both novel and not novel categories), our analysis is restricted to the top 10 retrieved papers, which may disproportionately influence the overall novelty assessment.",
+      "locator": "Section 8, Limitations & Future Work, p. 104",
+      "reason": "The facet-based rubric measures novelty relative to the papers reviewed, but the top-10 cutoff limits what the study can establish about novelty across the broader literature."
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "some-concerns",
+      "quote": "All prompts are provided in the anonymised codebase.",
+      "locator": "Section 5, Implementation & Baselines, p. 100, footnote 6",
+      "reason": "The paper points to shared prompts and reports key settings, but it gives a model name and usage dates rather than an exact GPT-4o snapshot and does not specify a frozen retrieval index."
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "partial",
+      "quote": "We compare only the prompts to assess novelty of these two approaches with ours, rather than the entire system, because the test set containing the novelty judgments by experts were based on a fixed set of the 10 most relevant papers for each idea.",
+      "locator": "Section 5, Implementation & Baselines, p. 101",
+      "reason": "The baselines support a controlled comparison of novelty judgments on the same evidence, but they do not establish how the complete pipeline compares with competing systems end to end."
+    },
+    {
+      "signal": "ethical-approval",
+      "rating": "not-applicable",
+      "quote": "where the first and second authors reviewed the novelty of ideas based on the most relevant papers",
+      "locator": "Section 3, Formative Study on Challenges in Evaluating Novelty, p. 98",
+      "reason": "The formative study describes author annotation of research ideas and papers, not a study involving recruited participants."
+    }
+  ]
+}

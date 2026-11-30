@@ -1,0 +1,158 @@
+{
+  "critiques": [
+    {
+      "draft": "A",
+      "node": "E-F9",
+      "problem": "Placing the McNemar P-values immediately after the micro-F1 comparisons implies that the test assessed the differences in micro-F1. The statement also leaves the metric for GPT-3.5-turbo's 0.57 unstated.",
+      "evidence": "F9's outcome and significance span report paired model comparisons. Table 4 labels 0.57 as GPT-3.5-turbo's micro-F1.",
+      "severity": "major"
+    },
+    {
+      "draft": "B",
+      "node": "E-F9",
+      "problem": "Calling GPT-4 'better overall' hides the trade-off: it had higher micro-F1 but lower macro-F1 than top-20 MultiVerS. The 249-character statement also exceeds the 247-character limit.",
+      "evidence": "F9, Table 4: GPT-4 scored 0.65 micro-F1 and 0.45 macro-F1; top-20 MultiVerS scored 0.59 and 0.52, respectively.",
+      "severity": "major"
+    },
+    {
+      "draft": "C",
+      "node": "E-F9",
+      "problem": "The placement of the P-value makes it look like a test of the micro-F1 gap. The quote is also a sentence fragment that omits the test and its result.",
+      "evidence": "F9's significance span gives McNemar P-value bounds for the paired comparisons with baseline and top-20 MultiVerS, not a separate test of the micro-F1 gap.",
+      "severity": "major"
+    },
+    {
+      "draft": "B",
+      "node": "E-F12",
+      "problem": "The statement repeats the model comparison but omits GPT-4's most important class-level result: it scored well on accurate citations and poorly on inaccurate ones.",
+      "evidence": "F12, Table 4 and accompanying results prose: GPT-4 had 0.80 F1 and 0.90 recall for ACCURATE, but 0.09 F1 for NOT_ACCURATE.",
+      "severity": "major"
+    },
+    {
+      "draft": "C",
+      "node": "E-F9",
+      "problem": "The statement does not say what the models classified or identify the biomedical citation sample.",
+      "evidence": "F9's population and outcomes specify annotated biomedical citation instances and three-way citation accuracy classification.",
+      "severity": "minor"
+    },
+    {
+      "draft": "C",
+      "node": "E-F11",
+      "problem": "The statement omits the biomedical sample and the low F1 for inaccurate citations, a weakness the aggregate scores do not show.",
+      "evidence": "F11's population identifies the annotated biomedical citation corpus; Table 4 reports 0.05 F1 for NOT_ACCURATE.",
+      "severity": "minor"
+    },
+    {
+      "draft": "A",
+      "node": "E-F7",
+      "problem": "The statement gives the model's F1 but omits the baseline score, so readers cannot tell how large the gap was.",
+      "evidence": "F7's comparator gives the citance-only baseline F1 as 0.94.",
+      "severity": "minor"
+    },
+    {
+      "draft": "A",
+      "node": "E-F12",
+      "problem": "The statement omits the five retrieved sentences supplied to GPT-4 and gives P-values without showing the comparator scores or the direction of the score differences.",
+      "evidence": "F12's intervention specifies the top five retrieved sentences; its comparator field gives baseline and top-20 MultiVerS micro- and macro-F1.",
+      "severity": "minor"
+    },
+    {
+      "draft": "C",
+      "node": "E-F12",
+      "problem": "The statement omits the biomedical sample, and the quote supports only the accurate-citation scores, not the contrast with inaccurate citations.",
+      "evidence": "F12's population specifies biomedical citation instances. The next sentence of the results span describes poor NOT_ACCURATE performance, and Table 4 gives its F1 as 0.09.",
+      "severity": "minor"
+    },
+    {
+      "draft": "B",
+      "node": "E-F6",
+      "problem": "The statement omits the precision and recall results, so it does not show that precision was lower while recall was unchanged.",
+      "evidence": "F6, Table 2: PubMedBERT and the baseline had precision of 0.97 and 1.00, respectively, and both had recall of 0.90.",
+      "severity": "minor"
+    },
+    {
+      "draft": "A",
+      "node": "E-F8",
+      "problem": "The score ranges hide which query produced which result.",
+      "evidence": "F8, Table 3: Recall@20 was 0.54 for annotated context, 0.53 for the citing sentence, and 0.55 for full context.",
+      "severity": "minor"
+    },
+    {
+      "draft": "B",
+      "node": "E-F8",
+      "problem": "The statement leaves 'marked context' undefined and does not make clear that retrieval was scored for evidence sentences, not documents.",
+      "evidence": "F8's intervention distinguishes ground-truth citation context from the citing sentence and full context; its comparator is human-annotated evidence sentences in cited articles.",
+      "severity": "minor"
+    }
+  ],
+  "revised": {
+    "nodes": [
+      {
+        "id": "E-F6",
+        "type": "EVD",
+        "source_id": "F6",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+        "supports_EVD": [],
+        "statement": "In biomedical paragraphs, fine-tuned PubMedBERT scored 0.93 F1 for finding citation context, versus 0.94 when selecting only the citing sentence. Precision was 0.97 versus 1.00, and recall was 0.90 for both.",
+        "quote": "The baseline method (simply labeling the citance as the citation context) yields perfect precision, because citation context always includes the citance, and leads to our best results (0.94 F1). Fine-tuned PubMedBERT model was unable to improve on this simple baseline due to lower precision.",
+        "page": "5"
+      },
+      {
+        "id": "E-F7",
+        "type": "EVD",
+        "source_id": "F7",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+        "supports_EVD": [],
+        "statement": "In biomedical paragraphs, GPT-3.5-turbo scored 0.89 F1 for finding citation context when prompted with five examples. Selecting only the citing sentence scored 0.94 F1.",
+        "quote": "An additional experiment of 5-shot in-context learning with GPT-3.5-turbo also did not improve results over baseline (0.89 F1 score).",
+        "page": "6"
+      },
+      {
+        "id": "E-F8",
+        "type": "EVD",
+        "source_id": "F8",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+        "supports_EVD": [],
+        "statement": "BM25 with MonoT5 reranking missed nearly half the annotated evidence sentences in cited biomedical articles. Recall in the top 20 was 0.53 with the citing sentence, 0.54 with annotated citation context, and 0.55 with full context.",
+        "quote": "The results show that even with top-20 sentence retrieval, almost half of the sentences annotated as relevant were missed. Using different queries did not have a significant impact on the retrieval results, although using the full context performs slightly better.",
+        "page": "5"
+      },
+      {
+        "id": "E-F9",
+        "type": "EVD",
+        "source_id": "F9",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+        "supports_EVD": [],
+        "statement": "On three-way biomedical citation classification, GPT-4 with 5 retrieved sentences had higher micro-F1 than MultiVerS with 20 (0.65 vs. 0.59), but lower macro-F1 (0.45 vs. 0.52) and lower F1 for inaccurate citations (0.09 vs. 0.43).",
+        "quote": "GPT-4                          ACC             0.80\n                               N_ACC           0.09            0.65/0.45\n                               IRR             0.48",
+        "page": "6"
+      },
+      {
+        "id": "E-F11",
+        "type": "EVD",
+        "source_id": "F11",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+        "supports_EVD": [],
+        "statement": "With 4 examples and 5 retrieved sentences, GPT-3.5-turbo-0613 scored 0.57 micro-F1 and 0.38 macro-F1 on biomedical citation classification, with 0.05 F1 for inaccurate citations. McNemar's test found no significant difference from MultiVerS.",
+        "quote": "The differences between GPT-3.5-turbo and the MultiverS models were not statistically significant.",
+        "page": "6"
+      },
+      {
+        "id": "E-F12",
+        "type": "EVD",
+        "source_id": "F12",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+        "supports_EVD": [],
+        "statement": "With 4 examples and 5 retrieved sentences, GPT-4 scored 0.80 F1 and 0.90 recall for accurate biomedical citations, but just 0.09 F1 for inaccurate citations. It scored 0.48 F1 for irrelevant citations.",
+        "quote": "GPT-4 has a strong performance with 0.80 F1 score and 0.90 recall. However, these models perform poorly on the NOT_ACCURATE category, identifying only a few cases of this category leading to very low recall and F1.",
+        "page": "6"
+      }
+    ]
+  }
+}

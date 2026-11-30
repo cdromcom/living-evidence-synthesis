@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F8",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop identifies the human review writer as an ICLR 2023 reviewer but does not explicitly identify the sampled papers as ICLR 2023 submissions.",
+      "reason": "Both quoted spans are visible, the sample percentage, rating scale, and all four ratings match, and the ratings support both comparisons."
+    }
+  ]
+}

@@ -1,0 +1,364 @@
+{
+  "ratings": [
+    {
+      "signal": "tripod-1",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "Assessing citation integrity in biomedical publications:",
+      "quote_end": "biomedical publications: corpus annotation and NLP models",
+      "locator": "Title",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-3a",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "Citation integrity errors are difficult to detect, because they",
+      "quote_end": "problem of inaccurate citations in a scalable manner.",
+      "locator": "1 Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-3b",
+      "rating": "fully",
+      "page": 7,
+      "quote_start": "While the performance of the models are not yet",
+      "quote_end": "submitted manuscripts more effectively for citation integrity errors.",
+      "locator": "5 Conclusions",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-4",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "In this study, we aim to address this gap",
+      "quote_end": "and NLP models toward automating citation integrity screening.",
+      "locator": "1 Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5a",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "We collected 100 highly-cited research articles available in full",
+      "quote_end": "searched PubMed for specific diseases (e.g. diabetes, COVID-19).",
+      "locator": "2.1 Data collection and processing",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5b",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "A total of 3063 citation instances corresponding 3420 citation",
+      "quote_end": "(1.12 context and 1.24 evidence sentences per citation).",
+      "locator": "3.1 Corpus statistics, Table 1",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5c",
+      "rating": "not-reported",
+      "page": 2,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "2.1 Data collection and processing",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5d",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "After full texts of the citing articles were retrieved",
+      "quote_end": "highlighted the citation marker of interest in the paragraph.",
+      "locator": "2.1 Data collection and processing",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5e",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "We excluded cases in which the relevant evidence was",
+      "quote_end": "or in Supplementary Material, which is fairly common.",
+      "locator": "4.3 Limitations",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-6a",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "We evaluated two LLMs from OpenAI (GPT-3.5-turbo-0613 and",
+      "quote_end": "(GPT-3.5-turbo-0613 and GPT-4) for citation accuracy classification.",
+      "locator": "2.5.4 In-context learning for citation accuracy classification",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-6b",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "Generative large language models (LLMs) have been shown to",
+      "quote_end": "(GPT-3.5-turbo-0613 and GPT-4) for citation accuracy classification.",
+      "locator": "2.5.4 In-context learning for citation accuracy classification",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-6c",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "The prompt consists of a detailed task instruction along",
+      "quote_end": "differentiate between the different parts of the prompt.",
+      "locator": "2.5.4 In-context learning for citation accuracy classification",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6d",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "to return a prediction (ACCURATE, NOT_ACCURATE, or",
+      "quote_end": "along with their reasoning for the prediction.",
+      "locator": "2.5.4 In-context learning for citation accuracy classification",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6e",
+      "rating": "not-applicable",
+      "page": 4,
+      "quote_start": "The representation of the entire citation context and evidence",
+      "quote_end": "three-way classification head for citation accuracy classification.",
+      "locator": "2.5.3 Citation accuracy classification using MultiVerS",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-7a",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "We report standard evaluation metrics, precision, recall, and their",
+      "quote_end": "we report both micro- and macro-averaged results.",
+      "locator": "2.6 Model evaluation",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7b",
+      "rating": "fully",
+      "page": 7,
+      "quote_start": "On the other hand, its performance on NOT_ACCURATE class",
+      "quote_end": "as this is arguably the most important label.",
+      "locator": "4.2 NLP models",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7c",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "We consolidated our labels into the three categories used",
+      "quote_end": "and IRRELEVANT to Not Enough Information.",
+      "locator": "2.5.3 Citation accuracy classification using MultiVerS",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7d",
+      "rating": "fully",
+      "page": 6,
+      "quote_start": "Citation error categories presented further challenges. For example, OVERSIMPLIFY",
+      "quote_end": "a simplified three-way categorization in NLP development.",
+      "locator": "4.1 Annotation",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-7e",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "The results for MultiVerS-based end-to-end models using various evidence",
+      "quote_end": "abstract as the evidence is considered the baseline.",
+      "locator": "3.3.3 Citation accuracy classification, Table 4",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8a",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "Initial annotation guidelines were developed by the investigators, and",
+      "quote_end": "from brat interface, are provided in Supplementary Material.",
+      "locator": "2.3 Corpus annotation",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8b",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "We calculated average pairwise inter-annotator agreement using",
+      "quote_end": "0.37 in the second; accuracy labels: 0.18–0.31).",
+      "locator": "3.2 Inter-annotator agreement",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8c",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "Annotators were graduate and undergraduate students in life sciences",
+      "quote_end": "with experience in reading life sciences papers.",
+      "locator": "2.3 Corpus annotation",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-9a",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "XML-like tags and markdown elements are used to differentiate",
+      "quote_end": "and an example are provided in the Supplementary Material.",
+      "locator": "2.5.4 In-context learning for citation accuracy classification",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-9b",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "The prompt consists of a detailed task instruction along",
+      "quote_end": "NOT_ACCURATE). The test case follows the demonstrations.",
+      "locator": "2.5.4 In-context learning for citation accuracy classification",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-10",
+      "rating": "not-applicable",
+      "page": 4,
+      "quote_start": "We evaluated two LLMs from OpenAI (GPT-3.5-turbo-0613 and",
+      "quote_end": "(GPT-3.5-turbo-0613 and GPT-4) for citation accuracy classification.",
+      "locator": "2.5.4 In-context learning for citation accuracy classification",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-11",
+      "rating": "not-reported",
+      "page": 7,
+      "quote_start": "We performed additional experiments (fine-tuning, binary task formulation) with",
+      "quote_end": "showed mixed results (the results in Supplementary Material).",
+      "locator": "4.2 NLP models",
+      "confidence": "low"
+    },
+    {
+      "signal": "tripod-12",
+      "rating": "not-reported",
+      "page": 5,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "3.3.3 Citation accuracy classification",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-13",
+      "rating": "not-reported",
+      "page": 7,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Declarations",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14a",
+      "rating": "fully",
+      "page": 8,
+      "quote_start": "This study was supported by the Office of Research",
+      "quote_end": "and Human Services (HHS) (grant number: ORIIR220073).",
+      "locator": "Funding",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14b",
+      "rating": "fully",
+      "page": 7,
+      "quote_start": "No competing interest is declared.",
+      "quote_end": "No competing interest is declared.",
+      "locator": "Conflict of interest",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14c",
+      "rating": "not-reported",
+      "page": 7,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Declarations",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14d",
+      "rating": "not-reported",
+      "page": 7,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Declarations",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14e",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "We make the corpus and the best-performing NLP model",
+      "quote_end": "best-performing NLP model publicly available at https://github.com/ScienceNLP-Lab/Citation-Integrity/.",
+      "locator": "Abstract, Availability and implementation",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14f",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "We make the corpus and the best-performing NLP model",
+      "quote_end": "best-performing NLP model publicly available at https://github.com/ScienceNLP-Lab/Citation-Integrity/.",
+      "locator": "Abstract, Availability and implementation",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-15",
+      "rating": "not-applicable",
+      "page": 3,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "2.3 Corpus annotation",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-16a",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "A total of 3063 citation instances corresponding 3420 citation",
+      "quote_end": "reference article was 22 (range: 5–29, IQR: 6).",
+      "locator": "3.1 Corpus statistics",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16b",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "A total of 3063 citation instances corresponding 3420 citation",
+      "quote_end": "reference article was 22 (range: 5–29, IQR: 6).",
+      "locator": "3.1 Corpus statistics, Table 1",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16c",
+      "rating": "not-reported",
+      "page": 5,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "3.1 Corpus statistics",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16d",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "We calculated average pairwise inter-annotator agreement using",
+      "quote_end": "first two phases of annotation (30 reference articles).",
+      "locator": "3.2 Inter-annotator agreement",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-18",
+      "rating": "not-reported",
+      "page": 5,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "2.5.4 In-context learning for citation accuracy classification",
+      "confidence": "high"
+    }
+  ]
+}

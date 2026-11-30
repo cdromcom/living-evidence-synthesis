@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F4",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop does not show the model name, its fine-tuning, the use of the citance as input, the table number, or the page number.",
+      "reason": "The highlighted text identifies title and abstract as the baseline evidence, and the corresponding row shows 0.56 micro-F1, 0.43 macro-F1, and class F1 scores of 0.69 for ACC, 0.38 for N_ACC, and 0.20 for IRR."
+    }
+  ]
+}

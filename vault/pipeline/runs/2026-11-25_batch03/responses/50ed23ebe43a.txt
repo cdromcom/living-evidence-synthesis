@@ -1,0 +1,48 @@
+{
+  "nodes": [
+    {
+      "id": "E-F1",
+      "type": "EVD",
+      "source_id": "F1",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3", "Q-Q4"],
+      "supports_EVD": [],
+      "statement": "Bespoke OpenReviewer used fixed prompts to review 400 NeurIPS 2024 and ICLR 2025 AI research reports, beating GPT-4o, Claude-3.5-Sonnet, Llama-3.1-8B-Instruct and Llama-3.1-70B-Instruct (exact human score match = 55.5% vs 23.8%, 15.5%, 14%, 11.5%).",
+      "quote": "OpenReviewer matches at least one human reviewer for 55.5% of its generated reviews and has an average recommendation error of 0.96. In contrast, GPT4o matches at least one reviewer only in 23.8% of reviews with a higher average recommendation error of 2.34.",
+      "page": "4"
+    },
+    {
+      "id": "E-F2",
+      "type": "EVD",
+      "source_id": "F2",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3", "Q-Q4"],
+      "supports_EVD": [],
+      "statement": "Bespoke OpenReviewer scored 400 NeurIPS 2024 and ICLR 2025 AI research reports closer to mean human scores than GPT-4o, Claude-3.5-Sonnet, Llama-3.1-8B-Instruct and Llama-3.1-70B-Instruct (mean absolute error = 0.96 vs 2.34, 2.77, 2.95, 3.03).",
+      "quote": "Llama-3.1-8B-Instruct 14.0 2.95 ± 1.19\nLlama-3.1-70B-Instruct 11.5 3.03 ± 1.34\nClaude-3.5-Sonnet 15.5 2.77 ± 1.27\nGPT-4o (2024-11-20) 23.8 2.34 ± 1.17\nOpenReviewer 55.5 0.96 ± 0.85",
+      "page": "4"
+    },
+    {
+      "id": "E-F3",
+      "type": "EVD",
+      "source_id": "F3",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3", "Q-Q4"],
+      "supports_EVD": [],
+      "statement": "Bespoke OpenReviewer scored 400 NeurIPS 2024 and ICLR 2025 AI research reports like humans on average (mean recommendation = 5.4 for both; GPT-4o = 7.7, Claude-3.5-Sonnet = 7.6, Llama-3.1-8B-Instruct = 8.1, Llama-3.1-70B-Instruct = 6.9).",
+      "quote": "Llama-3.1-8B-Instruct 8.1 ± 1.4\nLlama-3.1-70B-Instruct 6.9 ± 2.8\nClaude-3.5-Sonnet 7.6 ± 1.7\nGPT-4o (2024-11-20) 7.7 ± 0.8\nOpenReviewer 5.4 ± 1.1\nHuman Reviewers 5.4 ± 1.2",
+      "page": "5"
+    },
+    {
+      "id": "E-F4",
+      "type": "EVD",
+      "source_id": "F4",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3", "Q-Q4"],
+      "supports_EVD": [],
+      "statement": "Bespoke OpenReviewer reviewed 400 NeurIPS 2024 and ICLR 2025 AI research reports; GPT-4o judged it closer to human reviews (win rate vs GPT-4o = 60%, Claude-3.5-Sonnet = 69%, Llama-3.1-8B-Instruct = 70%, Llama-3.1-70B-Instruct = 76%).",
+      "quote": "According to the LLM judge, OpenReviewer wins against other LLMs for most papers, achieving win rates ranging from 60% against GPT4o to 76% against Llama-3.1-70B-Instruct.",
+      "page": "5"
+    }
+  ]
+}

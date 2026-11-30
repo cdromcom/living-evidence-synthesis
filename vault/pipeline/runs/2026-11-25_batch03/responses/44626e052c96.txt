@@ -1,0 +1,114 @@
+{
+  "nodes": [
+    {
+      "id": "E-F1",
+      "type": "EVD",
+      "source_id": "F1",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q4"],
+      "supports_EVD": [],
+      "statement": "Zero-shot GPT-4 rated overall ROBINS-I risk of bias in 307 medical research reports from Cochrane reviews (vs Cochrane reviewers: raw agreement = 61%, weighted Cohen's kappa = 0.13, Kendall's tau = 0.35).",
+      "quote": "Agreement about the overall RoB across domains was fair (61% raw agreement, Kendall coefficient 0.35).",
+      "page": "2"
+    },
+    {
+      "id": "E-F2",
+      "type": "EVD",
+      "source_id": "F2",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q4"],
+      "supports_EVD": [],
+      "statement": "Zero-shot GPT-4 rated ROBINS-I bias from confounding in 307 medical research reports from Cochrane reviews (vs Cochrane reviewers: raw agreement = 47%, weighted Cohen's kappa = 0.07, Kendall's tau = 0.38).",
+      "quote": "Kappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13",
+      "page": "2"
+    },
+    {
+      "id": "E-F3",
+      "type": "EVD",
+      "source_id": "F3",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q4"],
+      "supports_EVD": [],
+      "statement": "Zero-shot GPT-4 rated ROBINS-I bias in participant selection in 307 medical research reports from Cochrane reviews (vs Cochrane reviewers: raw agreement = 46%, weighted Cohen's kappa = 0.28, Kendall's tau = 0.54).",
+      "quote": "Kappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13",
+      "page": "2"
+    },
+    {
+      "id": "E-F4",
+      "type": "EVD",
+      "source_id": "F4",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q4"],
+      "supports_EVD": [],
+      "statement": "Zero-shot GPT-4 rated ROBINS-I bias in classifying interventions in 307 medical research reports from Cochrane reviews (vs Cochrane reviewers: highest raw agreement = 71%, weighted Cohen's kappa = 0.10, lowest Kendall's tau = 0.23).",
+      "quote": "Raw per cent agreement was the highest for the domain of ‘Classification of Intervention’.",
+      "page": "2"
+    },
+    {
+      "id": "E-F5",
+      "type": "EVD",
+      "source_id": "F5",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q4"],
+      "supports_EVD": [],
+      "statement": "Zero-shot GPT-4 rated ROBINS-I bias from deviations from intended interventions in 307 medical research reports from Cochrane reviews (vs Cochrane reviewers: raw agreement = 31%, weighted Cohen's kappa = 0.02, Kendall's tau = 0.43).",
+      "quote": "Kappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13",
+      "page": "2"
+    },
+    {
+      "id": "E-F6",
+      "type": "EVD",
+      "source_id": "F6",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q4"],
+      "supports_EVD": [],
+      "statement": "Zero-shot GPT-4 rated ROBINS-I bias from missing data in 307 medical research reports from Cochrane reviews (vs Cochrane reviewers: raw agreement = 37%, weighted Cohen's kappa = 0.14, Kendall's tau = 0.49).",
+      "quote": "Kendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35",
+      "page": "2"
+    },
+    {
+      "id": "E-F7",
+      "type": "EVD",
+      "source_id": "F7",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q4"],
+      "supports_EVD": [],
+      "statement": "Zero-shot GPT-4 rated ROBINS-I bias in outcome measurement in 307 medical research reports from Cochrane reviews (vs Cochrane reviewers: raw agreement = 42%, weighted Cohen's kappa = 0.15, Kendall's tau = 0.46).",
+      "quote": "Kendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35",
+      "page": "2"
+    },
+    {
+      "id": "E-F8",
+      "type": "EVD",
+      "source_id": "F8",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q4"],
+      "supports_EVD": [],
+      "statement": "Zero-shot GPT-4 rated ROBINS-I bias from selective reporting in 307 medical research reports from Cochrane reviews (vs Cochrane reviewers: raw agreement = 36%, weighted Cohen's kappa = 0.03, Kendall's tau = 0.38).",
+      "quote": "Kappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13",
+      "page": "2"
+    },
+    {
+      "id": "E-F9",
+      "type": "EVD",
+      "source_id": "F9",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q2", "Q-Q3"],
+      "supports_EVD": [],
+      "statement": "The authors propose four steps for using LLMs in systematic reviews: explain why, plan the task and human checks, document changes during the review, and report the model, interface, and when they were used.",
+      "quote": "The framework has four domains that relate to establishing a rationale, incorporating LLM in the protocol of the systematic review, execution and reporting.",
+      "page": "2"
+    },
+    {
+      "id": "E-F10",
+      "type": "EVD",
+      "source_id": "F10",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q2", "Q-Q3"],
+      "supports_EVD": [],
+      "statement": "The authors propose recall and precision for study selection, the share of correct items for data extraction, statistical agreement for judgments, comparison with human analysis for analysis, and human review and editing for writing.",
+      "quote": "We identify five basic task types: selection (eg, of included studies), extraction (eg, of study characteristics and outcomes), judgement (eg, RoB assessment), analysis (quantitative and qualitative) and narration/editing (eg, writing a manuscript, abstract or a lay person or executive summary).",
+      "page": "3"
+    }
+  ]
+}

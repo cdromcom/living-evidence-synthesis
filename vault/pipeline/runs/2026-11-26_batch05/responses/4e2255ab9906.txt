@@ -1,0 +1,3 @@
+```json
+{"who_is_right": "extraction_wrong", "failure_type": "scope_added", "reason": "The reframed question adds 'LLM-generated peer reviews', which the passage never names (it says only 'the framework'), and it also drops 'consistency' from 'feedback quality and consistency'.", "fix": "Rewrite the question as 'How does the framework's feedback quality and consistency compare to human reviewers?', or send the verifier the passage that says the framework uses LLMs."}
+```

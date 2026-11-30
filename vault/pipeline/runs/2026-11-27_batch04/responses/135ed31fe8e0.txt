@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F14",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop does not identify GPT-4o as the judge.",
+      "reason": "The highlighted quotes match, all reported values match the scale description and Table 7, and GAR has the highest score in each dataset column."
+    }
+  ]
+}

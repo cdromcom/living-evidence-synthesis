@@ -1,0 +1,447 @@
+{
+  "runs": [
+    "2026-11-25_batch03"
+  ],
+  "project_question": "In benchmarking experiments, how accurately, quickly, and cost-effectively can Large Language Models (LLMs), Pretrained Language Models (PLMs), other NLP models, fine-tuned systems, and AI agents evaluate scholarly abstracts, preprints, and full research reports (including journal articles, conference proceedings, scholarly coursework, research proposals and ethics-review materials), across broad tasks such as peer review and narrower tasks such as error and limitation detection, critical appraisal, risk-of-bias assessment, reporting-guideline compliance, claim checking, novelty assessment, replicability prediction, ethics and style compliance, protocol and registration concordance, plagiarism and duplicate-publication detection, and distinguishing human-written from AI-generated scholarly writing? Evidence: empirical comparisons of AI judgments against human experts or another reference standard with quantitative results, plus time and cost where reported.",
+  "model": "claude-sonnet-5-5",
+  "threshold": 0.92,
+  "spent_usd": 0.0338,
+  "groups": [
+    {
+      "group": "G01a",
+      "unified": "How well can LLMs review research reports?",
+      "members": [
+        {
+          "key": "Q006",
+          "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+          "id": "Q1",
+          "wording": "How well can LLMs review research reports?",
+          "original": "We present OpenReviewer, an open-source system for generating high-quality peer reviews of machine learning and AI conference papers.",
+          "section": "Abstract"
+        },
+        {
+          "key": "Q008",
+          "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+          "id": "Q3",
+          "wording": "How well can LLMs review research reports?",
+          "original": "In this paper, we present OpenReviewer, an open-source system designed to generate human-like, high-quality reviews of machine learning and AI papers.",
+          "section": "Introduction"
+        },
+        {
+          "key": "Q010",
+          "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+          "id": "Q1",
+          "wording": "How well can LLMs review research reports?",
+          "original": "Given the rapid ascent of large language models (LLMs), we study the question: (How) can large language models help in the reviewing of scientific papers or proposals?",
+          "section": "Abstract"
+        },
+        {
+          "key": "Q014",
+          "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+          "id": "Q5",
+          "wording": "How well can LLMs review research reports?",
+          "original": "Their success in general purpose tasks also raises the natural question: can they be used for reviewing scientific papers (or proposals)?",
+          "section": "Introduction"
+        },
+        {
+          "key": "Q015",
+          "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+          "id": "Q6",
+          "wording": "How well can LLMs review research reports?",
+          "original": "With this motivation, we conduct an exploratory study on whether and how LLMs can be used for reviewing.",
+          "section": "Introduction"
+        }
+      ],
+      "relation": "duplicate",
+      "reason": "All five have identical wording and ask about the same capability, reviewing research reports, though they come from two different papers and the source papers may measure it differently.",
+      "level": "primary",
+      "parent": null,
+      "nest_reason": "It is the broadest question, asking how well LLMs can review research reports overall.",
+      "fit": "It covers the broad task of peer review, which is the main focus of the project question."
+    },
+    {
+      "group": "G01b",
+      "unified": "How well can LLMs identify errors in research reports?",
+      "members": [
+        {
+          "key": "Q011",
+          "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+          "id": "Q2",
+          "wording": "How well can LLMs identify errors in research reports?",
+          "original": "1. Identifying errors: We construct 13 short computer science papers each with a deliberately inserted error, and ask the LLM to check for the correctness of these papers.",
+          "section": "Abstract"
+        },
+        {
+          "key": "Q016",
+          "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+          "id": "Q7",
+          "wording": "How well can LLMs identify errors in research reports?",
+          "original": "Can LLMs identify errors in papers?",
+          "section": "Introduction"
+        }
+      ],
+      "relation": "duplicate",
+      "reason": "Both have identical wording and ask about finding errors in research reports.",
+      "level": "secondary",
+      "parent": "G01a",
+      "nest_reason": "Finding errors is one narrower part of reviewing a research report.",
+      "fit": "It covers the narrower task of error and limitation detection in research reports."
+    },
+    {
+      "group": "G01c",
+      "unified": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?",
+      "members": [
+        {
+          "key": "Q012",
+          "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+          "id": "Q3",
+          "wording": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?",
+          "original": "2. Verifying checklists: We task the LLM to verify 16 closed-ended checklist questions in the respective sections of 15 NeurIPS 2022 papers.",
+          "section": "Abstract"
+        },
+        {
+          "key": "Q017",
+          "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+          "id": "Q8",
+          "wording": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?",
+          "original": "Can LLMs verify author-provided checklists?",
+          "section": "Introduction"
+        },
+        {
+          "key": "Q018",
+          "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+          "id": "Q9",
+          "wording": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?",
+          "original": "We investigate if LLMs can do this job of verifying whether the checklist items are accurately reported by the authors.",
+          "section": "Introduction"
+        }
+      ],
+      "relation": "duplicate",
+      "reason": "All three have identical wording and ask about checking research reports against reporting guidelines.",
+      "level": "secondary",
+      "parent": "G01a",
+      "nest_reason": "Checking alignment with reporting guidelines is one specific part of reviewing a report.",
+      "fit": "It covers the narrower task of reporting-guideline compliance."
+    },
+    {
+      "group": "G05",
+      "unified": "How do peer reviews written by large language models compare to peer reviews written by humans in quality?",
+      "members": [
+        {
+          "key": "Q007",
+          "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+          "id": "Q2",
+          "wording": "How do LLM-generated peer reviews compare to human-generated peer reviews in quality?",
+          "original": "Our evaluation on 400 test papers shows that OpenReviewer produces considerably more critical and realistic reviews compared to general-purpose LLMs like GPT-4 and Claude-3.5.",
+          "section": "Abstract"
+        },
+        {
+          "key": "Q009",
+          "paper": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+          "id": "Q4",
+          "wording": "How do LLM-generated peer reviews compare to human-generated peer reviews in quality?",
+          "original": "An evaluation demonstrating that OpenReviewer generates reviews that align considerably better with human expert reviews compared to state-of-the-art LLMs, including GPT-4o and Claude-3.5-Sonnet.",
+          "section": "Introduction"
+        }
+      ],
+      "relation": "duplicate",
+      "reason": "Both questions have identical wording, asking the same comparison of review quality between LLM-written and human-written peer reviews.",
+      "level": "secondary",
+      "parent": "G01a",
+      "nest_reason": "It compares the quality of LLM-written reviews with human-written reviews, which is a specific angle on LLM reviewing.",
+      "fit": "It compares AI peer review against human experts, as the project question asks."
+    },
+    {
+      "group": "G02a",
+      "unified": "How accurately can LLMs select the better of two research reports?",
+      "members": [
+        {
+          "key": "Q013",
+          "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+          "id": "Q4",
+          "wording": "How accurately can LLMs select the better of two research reports?",
+          "original": "3. Choosing the “better” paper: We generate 10 pairs of abstracts, deliberately designing each pair in such a way that one abstract was clearly superior than the other.",
+          "section": "Abstract"
+        },
+        {
+          "key": "Q019",
+          "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+          "id": "Q10",
+          "wording": "How accurately can LLMs select the better of two research reports?",
+          "original": "Can LLMs select the better of two papers?",
+          "section": "Introduction"
+        }
+      ],
+      "relation": "duplicate",
+      "reason": "The two questions have identical wording, subject and task.",
+      "level": "primary",
+      "parent": null,
+      "nest_reason": "Choosing the better of two reports is a different judgment from reviewing a single report, so it stands as its own question.",
+      "fit": "It tests whether AI can judge the quality of scholarly reports against a reference standard."
+    },
+    {
+      "group": "G02b",
+      "unified": "How accurately can LLMs select the better of two research reports or grant proposals?",
+      "members": [
+        {
+          "key": "Q020",
+          "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+          "id": "Q11",
+          "wording": "How accurately can LLMs select the better of two research reports or grant proposals?",
+          "original": "With the successful performance of LLMs on the aforementioned two specific tasks, we moved on to a more ambitious question of whether LLMs can select the better of two papers in a selective venue or the better of two proposals in a grant evaluation setting.",
+          "section": "Introduction"
+        }
+      ],
+      "relation": "single",
+      "reason": "It also covers grant proposals, so the kind of document is broader than in the other questions.",
+      "level": "secondary",
+      "parent": "G02a",
+      "nest_reason": "It asks the same pairwise choice but also includes grant proposals, so it is a variant of the report comparison.",
+      "fit": "It extends quality comparison to research proposals as well as reports."
+    },
+    {
+      "group": "G02c",
+      "unified": "How accurately can LLMs select the better of two research abstracts?",
+      "members": [
+        {
+          "key": "Q021",
+          "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+          "id": "Q12",
+          "wording": "How accurately can LLMs select the better of two research abstracts?",
+          "original": "For a given pair of abstracts where one abstract is constructed to be superior to another (e.g., both abstracts are identical but one has an additional result), can the LLM identify the better abstract?",
+          "section": "Introduction"
+        }
+      ],
+      "relation": "single",
+      "reason": "It asks about abstracts, which are short summaries and not full reports, so the subject differs.",
+      "level": "secondary",
+      "parent": "G02a",
+      "nest_reason": "It limits the pairwise choice to abstracts, which is a narrower kind of research text.",
+      "fit": "It covers AI judgment of scholarly abstracts."
+    },
+    {
+      "group": "G03",
+      "unified": "How accurately can large language models judge how well a research study was designed and carried out, when they are given a standard checklist for assessing study quality?",
+      "members": [
+        {
+          "key": "Q001",
+          "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+          "id": "Q1",
+          "wording": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?",
+          "original": "This study evaluates GPT-4 agreement with human reviewers in assessing the risk of bias using the Risk Of Bias In Non-randomised Studies of Interventions (ROBINS-I) tool and proposes a framework for integrating LLMs into systematic reviews.",
+          "section": "Abstract"
+        },
+        {
+          "key": "Q004",
+          "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+          "id": "Q4",
+          "wording": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?",
+          "original": "In this exposition, we propose a framework for incorporating LLMs into systematic reviews and employ GPT-4 for RoB assessment in a case study using the Cochrane Collaboration’s Risk Of Bias In Non-randomised Studies of Interventions (ROBINS-I) tool.",
+          "section": "Introduction"
+        }
+      ],
+      "relation": "duplicate",
+      "reason": "The two questions have identical wording, so they ask about the same capability, the same measure, and the same kind of subject.",
+      "level": "primary",
+      "parent": null,
+      "nest_reason": "It focuses on judging study design and conduct with a standard checklist, which is distinct from general review.",
+      "fit": "It covers critical appraisal and risk-of-bias assessment."
+    },
+    {
+      "group": "G07",
+      "unified": "Can LLMs improve the consistency and reduce the time required for risk of bias assessment using ROBINS-I?",
+      "members": [
+        {
+          "key": "Q005",
+          "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+          "id": "Q5",
+          "wording": "Can LLMs improve the consistency and reduce the time required for risk of bias assessment using ROBINS-I?",
+          "original": "We chose the ROBINS-I tool for this case study because it is a modern tool that is quite detailed, relatively complicated, and requires a long time to apply, which makes it an ideal candidate to explore whether models such as GPT-4 can improve its consistency and time requirements.",
+          "section": "Introduction"
+        }
+      ],
+      "relation": "single",
+      "reason": "Only one paper or question like this.",
+      "level": "secondary",
+      "parent": "G03",
+      "nest_reason": "It looks at one specific checklist tool, ROBINS-I, and asks about consistency and time saved.",
+      "fit": "It covers risk-of-bias assessment, including time savings."
+    },
+    {
+      "group": "G04",
+      "unified": "How can LLMs be structured and integrated into systematic review workflows?",
+      "members": [
+        {
+          "key": "Q002",
+          "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+          "id": "Q2",
+          "wording": "How can LLMs be structured and integrated into systematic review workflows?",
+          "original": "This study evaluates GPT-4 agreement with human reviewers in assessing the risk of bias using the Risk Of Bias In Non-randomised Studies of Interventions (ROBINS-I) tool and proposes a framework for integrating LLMs into systematic reviews.",
+          "section": "Abstract"
+        },
+        {
+          "key": "Q003",
+          "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+          "id": "Q3",
+          "wording": "How can LLMs be structured and integrated into systematic review workflows?",
+          "original": "In this exposition, we propose a framework for incorporating LLMs into systematic reviews and employ GPT-4 for RoB assessment in a case study using the Cochrane Collaboration’s Risk Of Bias In Non-randomised Studies of Interventions (ROBINS-I) tool.",
+          "section": "Introduction"
+        }
+      ],
+      "relation": "duplicate",
+      "reason": "Both questions have identical wording, the same capability and the same subject, and they come from the same paper.",
+      "level": "primary",
+      "parent": null,
+      "nest_reason": "It asks how to build LLMs into systematic review workflows, which is about system design rather than a single judgment.",
+      "fit": "It covers AI agents and structured systems used to evaluate research literature."
+    },
+    {
+      "group": "G06",
+      "unified": "How well can a large language model judge whether a scientific idea is new by comparing it with related papers found through search?",
+      "members": [
+        {
+          "key": "Q022",
+          "paper": "Shahid-et-al-2025-Literature-Grounded-Novelty-As",
+          "id": "Q1",
+          "wording": "How well can an LLM-based retrieval-augmented framework evaluate the novelty of scientific ideas?",
+          "original": "To address these issues, we propose the Idea Novelty Checker, an LLM-based retrieval-augmented generation (RAG) framework that leverages a two-stage retrieve-then-rerank approach.",
+          "section": "Abstract"
+        },
+        {
+          "key": "Q024",
+          "paper": "Shahid-et-al-2025-Literature-Grounded-Novelty-As",
+          "id": "Q3",
+          "wording": "How well can LLMs evaluate the novelty of scientific ideas by comparing them against retrieved relevant papers?",
+          "original": "We address these gaps with Idea Novelty Checker, a retrieval-augmented LLM pipeline that assesses an idea’s novelty by comparing it to a set of the most relevant papers.",
+          "section": "Introduction"
+        }
+      ],
+      "relation": "duplicate",
+      "reason": "Both ask how well an LLM using retrieved related papers can judge the novelty of scientific ideas, and the different wording does not change the task or what is measured.",
+      "level": "primary",
+      "parent": null,
+      "nest_reason": "It asks about judging whether an idea is new using related papers found by search, which is a separate task from the others.",
+      "fit": "It covers novelty assessment by AI."
+    },
+    {
+      "group": "G08",
+      "unified": "How important is facet-based LLM re-ranking for identifying the most relevant literature in novelty evaluation?",
+      "members": [
+        {
+          "key": "Q023",
+          "paper": "Shahid-et-al-2025-Literature-Grounded-Novelty-As",
+          "id": "Q2",
+          "wording": "How important is facet-based LLM re-ranking for identifying the most relevant literature in novelty evaluation?",
+          "original": "Ablation studies further showcases the importance of the facet-based re-ranker in identifying the most relevant literature for novelty evaluation.",
+          "section": "Abstract"
+        }
+      ],
+      "relation": "single",
+      "reason": "Only one paper or question like this.",
+      "level": "secondary",
+      "parent": "G06",
+      "nest_reason": "It examines one component, re-ranking of papers by facet, within novelty checking.",
+      "fit": "It tests what helps AI assess novelty accurately."
+    },
+    {
+      "group": "G09",
+      "unified": "How accurately do expert-labeled in-context examples enable LLMs to evaluate scientific idea novelty compared to zero-shot prompting, prompt optimization, and OpenReview examples?",
+      "members": [
+        {
+          "key": "Q025",
+          "paper": "Shahid-et-al-2025-Literature-Grounded-Novelty-As",
+          "id": "Q4",
+          "wording": "How accurately do expert-labeled in-context examples enable LLMs to evaluate scientific idea novelty compared to zero-shot prompting, prompt optimization, and OpenReview examples?",
+          "original": "In our experiments, we compared Idea Novelty Checkerwith baselines such as zero-shot prompting, prompt optimization approaches (DSPY and TextGRAD), and expert-based OpenReview examples.",
+          "section": "Introduction"
+        }
+      ],
+      "relation": "single",
+      "reason": "Only one paper or question like this.",
+      "level": "secondary",
+      "parent": "G06",
+      "nest_reason": "It examines how expert-labeled examples in prompts affect novelty judgments.",
+      "fit": "It tests how prompting affects AI novelty assessment accuracy."
+    },
+    {
+      "group": "G10",
+      "unified": "How well does Idea Novelty Checker agree with expert novelty judgments compared to existing LLM novelty-checking systems?",
+      "members": [
+        {
+          "key": "Q026",
+          "paper": "Shahid-et-al-2025-Literature-Grounded-Novelty-As",
+          "id": "Q5",
+          "wording": "How well does Idea Novelty Checker agree with expert novelty judgments compared to existing LLM novelty-checking systems?",
+          "original": "Comparisons with systems like AI Scientist and AI Researcher further demonstrate that our Idea Novelty Checkerachieves higher agreement with expert judgments",
+          "section": "Introduction"
+        }
+      ],
+      "relation": "single",
+      "reason": "Only one paper or question like this.",
+      "level": "secondary",
+      "parent": "G06",
+      "nest_reason": "It tests one novelty-checking system against expert judgments and other systems.",
+      "fit": "It compares AI novelty assessment with human experts."
+    },
+    {
+      "group": "G11",
+      "unified": "How important are combined retrieval and two-stage re-ranking for identifying the most relevant papers in scientific idea novelty evaluation?",
+      "members": [
+        {
+          "key": "Q027",
+          "paper": "Shahid-et-al-2025-Literature-Grounded-Novelty-As",
+          "id": "Q6",
+          "wording": "How important are combined retrieval and two-stage re-ranking for identifying the most relevant papers in scientific idea novelty evaluation?",
+          "original": "our ablation studies shows that the combined retrieval and two-stage re-ranking are critical for identifying the most relevant papers.",
+          "section": "Introduction"
+        }
+      ],
+      "relation": "single",
+      "reason": "Only one paper or question like this.",
+      "level": "secondary",
+      "parent": "G06",
+      "nest_reason": "It examines another component, combined retrieval and two-stage re-ranking, within novelty checking.",
+      "fit": "It tests what helps AI assess novelty accurately."
+    },
+    {
+      "group": "G12",
+      "unified": "How much do human experts agree and what challenges arise when evaluating the novelty of scientific ideas?",
+      "members": [
+        {
+          "key": "Q028",
+          "paper": "Shahid-et-al-2025-Literature-Grounded-Novelty-As",
+          "id": "Q7",
+          "wording": "How much do human experts agree and what challenges arise when evaluating the novelty of scientific ideas?",
+          "original": "We conducted a formative study in which experts evaluated ideas for novelty.",
+          "section": "Introduction"
+        }
+      ],
+      "relation": "single",
+      "reason": "Only one paper or question like this.",
+      "level": "secondary",
+      "parent": "G06",
+      "nest_reason": "It asks about agreement among human experts on novelty, which sets the reference standard for novelty checking.",
+      "fit": "It shows how reliable the human reference is for novelty assessment."
+    },
+    {
+      "group": "G13",
+      "unified": "How sensitive are LLMs to prompt variations when evaluating the novelty of scientific ideas?",
+      "members": [
+        {
+          "key": "Q029",
+          "paper": "Shahid-et-al-2025-Literature-Grounded-Novelty-As",
+          "id": "Q8",
+          "wording": "How sensitive are LLMs to prompt variations when evaluating the novelty of scientific ideas?",
+          "original": "Additionally, we discuss prompt sensitivity in LLMs for novelty evaluation further highlighting the importance of clear novelty definitions.",
+          "section": "Introduction"
+        }
+      ],
+      "relation": "single",
+      "reason": "Only one paper or question like this.",
+      "level": "secondary",
+      "parent": "G06",
+      "nest_reason": "It asks how sensitive LLM novelty judgments are to changes in prompts.",
+      "fit": "It addresses the consistency of AI novelty assessment."
+    }
+  ]
+}

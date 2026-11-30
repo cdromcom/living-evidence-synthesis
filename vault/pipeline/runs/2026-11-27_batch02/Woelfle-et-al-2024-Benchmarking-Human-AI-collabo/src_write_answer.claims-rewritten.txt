@@ -1,0 +1,97 @@
+> [!success] **Summary**
+> How closely do language models match expert judgments about systematic review reporting, review methods, and how well clinical trials reflect routine care? Could they spare a second reviewer some work? The authors compared individual models, groups of models, and human–model pairs against existing expert consensus ratings. Models alone agreed with consensus less often than individual humans did. Requiring models to agree improved accuracy on the items they kept, but sent more items back to humans. Pairing a model with a human looked promising for reporting and methods checks, but less useful for judging trial design. The study measured agreement with a limited expert reference, not how much time reviewers actually saved.
+
+### ❓ Question
+- [[Q-Q1]] How closely do appraisals by large language models (LLMs) match human consensus?
+- [[Q-Q2]] Which appraisal tasks might require less work for a second reviewer when the first reviewer works with an LLM?
+- [[Q-Q3]] How accurately can LLMs judge whether systematic reviews meet reporting guidelines?
+- [[Q-Q4]] How accurately can LLMs judge the rigor of systematic review methods?
+- [[Q-Q5]] How accurately can LLMs judge how closely clinical trial designs reflect routine care?
+- [[Q-Q6]] How does LLM accuracy change across appraisal tasks of increasing difficulty?
+- [[Q-Q7]] Does requiring multiple model ratings to agree improve appraisal accuracy?
+- [[Q-Q8]] Could pairing a human with an LLM make appraisal more efficient than using two human raters?
+
+### 🔬 Methods
+- **Design.** The study benchmarked model ratings against existing consensus ratings from independent human raters who resolved disagreements by discussion.
+- **Tools.**
+  - **PRISMA:** Preferred Reporting Items for Systematic Reviews and Meta-Analyses, a checklist for review reporting.
+  - **AMSTAR:** A Measurement Tool to Assess Systematic Reviews, a checklist for review methods.
+  - **PRECIS-2:** Pragmatic Explanatory Continuum Indicator Summary 2, a tool for judging how closely trial design reflects routine care (Section 2.1, p. 2).
+  - **Claude-3-Opus:** Anthropic model that assessed page images, including figures and tables (Section 2.2, pp. 2–3).
+  - **Claude-2:** Older Anthropic model that assessed extracted text (Table 1, p. 3; Section 2.2, pp. 2–3).
+  - **GPT-4:** OpenAI model that assessed extracted text in the version tested (Table 1, p. 3; Section 2.2, p. 3).
+  - **GPT-3.5:** Older OpenAI model that assessed extracted text (Table 1, p. 3; Section 2.2, pp. 2–3).
+  - **Mixtral-8x22B:** Open-source Mistral AI model that assessed extracted text (Table 1, p. 3; Section 2.2, pp. 2–3).
+- **Sample.** The benchmark used 112 pediatric surgery systematic reviews and meta-analyses for PRISMA and AMSTAR, and 56 randomized trials from PragMeta for PRECIS-2 (Section 2.1, p. 2). Usable ratings varied by model; the second rater’s individual PRISMA and AMSTAR ratings were missing for 15 reviews (Table 2, p. 5).
+- **Procedure.**
+  1. Use independent human ratings and their consensus as the reference.
+  2. Prompt each model to quote evidence from each research report and give an item rating.
+  3. Repeat model runs at minimal randomness to measure how often each model gives the same rating again.
+  4. Compare individual human and model ratings with consensus using accuracy, the share of ratings that match exactly.
+  5. Use Cohen’s kappa to account for chance agreement, with weighted kappa for the pooled trial pragmatism ratings.
+  6. Combine model ratings and defer items that do not meet the chosen agreement threshold.
+  7. Pair each human rater with each model and defer disagreements to a second human rater.
+  8. Report accuracy on retained ratings alongside the deferring fraction, the share sent for human review.
+
+**Table 1, p. 3.** Model versions and query dates, selected columns. API means application programming interface.
+
+| Company: LLM name (exact version identiﬁer) | Time of queries and API used |
+| --- | --- |
+| Anthropic: Claude-3-Opus (claude-3-opus-20240229) | April 2024 via Anthropic |
+| Anthropic: Claude-2 (claude-2.0) | September 2023 via OpenRouter |
+| OpenAI: GPT-4 (gpt-4-32k-0613) | September 2023 via OpenRouter |
+| OpenAI: GPT-3.5 (gpt-3.5-turbo-16k-0613) | August 7, 2023 via OpenAI |
+| Mistral AI: Mixtral-8x22B (Mixtral-8x22b-instruct-v0.1) | April 2024 via OpenRouter |
+
+### 📊 Findings
+- [[E-F1]] **Models trailed humans on reporting checks.** Primary evidence. On PRISMA reporting, standalone models matched consensus on 63%–70% of ratings, versus 89% for the first human rater (Table 2, p. 5). PRISMA kappa against consensus was 0.40–0.51 for models versus 0.81 for that rater (Table 2, p. 5).
+- [[E-F2]] **Models trailed humans on review methods.** Primary evidence. On AMSTAR review methods, standalone models matched consensus on 53%–74% of ratings, versus 89% for the first human rater (Table 2, p. 5). AMSTAR kappa against consensus was 0.27–0.56 for models versus 0.80 for that rater (Table 2, p. 5).
+- [[E-F3]] **Models struggled most with trial pragmatism.** Primary evidence. On PRECIS-2 trial pragmatism, standalone models matched consensus on 38%–55% of ratings, versus 75% for the first human rater (Table 2, p. 5). PRECIS-2 weighted kappa against consensus was 0.01–0.12 for models versus 0.57 for that rater (Table 2, p. 5).
+- [[E-F4]] **Claude led on average, not everywhere.** Primary evidence. Across PRISMA reporting, AMSTAR methods, and PRECIS-2 pragmatism, Claude-3-Opus averaged 63% agreement with consensus versus 57%–59% for the other models (Section 3.1.2, p. 6). On PRECIS-2 trial pragmatism, GPT-3.5 matched consensus more often than Claude-3-Opus, 55% versus 45% (Table 2, p. 5).
+- [[E-F5]] **Stricter model agreement improved reporting ratings.** Primary evidence. Requiring nine matching ratings instead of five raised retained PRISMA reporting agreement with consensus from 75% to 88% (Table 3, p. 7). The share of PRISMA items deferred rose from 4% to 74% (Table 3, p. 7).
+- [[E-F6]] **Stricter agreement sent most methods items back.** Primary evidence. Requiring nine matching ratings instead of five raised retained AMSTAR methods agreement with consensus from 74% to 89% (Table 3, p. 7). The share of AMSTAR items deferred rose from 6% to 84% (Table 3, p. 7).
+- [[E-F7]] **Unanimity left few pragmatism ratings to use.** Primary evidence. Requiring nine matching ratings instead of five raised retained PRECIS-2 trial pragmatism agreement with consensus from 64% to 79% (Table 3, p. 7). The table shows PRECIS-2 deferral rising from 18% to 88% (Table 3, p. 7). The results prose instead gives 29% as the lower figure (Section 3.1.3, p. 7).
+- [[E-F8]] **Human and model agreement filtered reporting items.** Primary evidence, not yet confirmed by a human. On PRISMA reporting, the first rater with Claude-2 matched consensus on 96% of retained items, versus 89% for the rater overall (Tables 2 and 3, pp. 5 and 7). The Claude-2 pair deferred 35% of PRISMA items, versus 25% with GPT-4, whose retained ratings matched consensus 89% of the time (Table 3, p. 7).
+- [[E-F9]] **Two methods pairings illustrate the trade-off.** Primary evidence. With the first rater, Claude-3-Opus matched AMSTAR methods consensus on 95% of retained ratings and GPT-3.5 on 96% (Table 3, p. 7). Claude-3-Opus deferred 30% of AMSTAR items, compared with 52% for GPT-3.5 (Table 3, p. 7). The results prose gives 95% as the upper figure for retained AMSTAR agreement (Section 3.1.4, p. 8).
+- [[E-F10]] **Most trial pragmatism ratings still needed review.** Primary evidence. The first rater with GPT-3.5 matched PRECIS-2 consensus on 86% of retained ratings, versus 75% for the rater overall (Tables 2 and 3, pp. 5 and 7). This pair deferred 71% of trial pragmatism ratings, versus 76% with GPT-4 (Table 3, p. 7). The authors found that only the second rater with GPT-3.5 significantly exceeded its human rater’s overall PRECIS-2 accuracy (Section 3.1.4, p. 8).
+- [[E-F11]] **Both humans matched consensus least on pragmatism.** Secondary evidence. The first and second raters matched PRISMA reporting consensus on 89% and 90% of ratings, respectively, and both reached 89% on AMSTAR methods (Section 3.1.1, p. 5). On PRECIS-2 trial pragmatism, they matched consensus on 75% and 73%, respectively (Section 3.1.1, pp. 5–6).
+- [[E-F12]] **Humans agreed least with each other on pragmatism.** Secondary evidence. Human raters agreed with each other on 91% of PRISMA reporting ratings, 88% of AMSTAR methods ratings, and 57% of PRECIS-2 trial pragmatism ratings (Table 2, p. 5). The corresponding kappas were 0.84, 0.77, and 0.29, with weighting for trial pragmatism (Table 2, p. 5).
+- [[E-F13]] **Repeatability varied across models on reporting.** Secondary evidence. For PRISMA reporting, repeat-run kappa was 0.90 for GPT-3.5 and 0.46 for Mixtral-8x22B, versus 0.84 between humans (Table 2, p. 5). Claude-2 and GPT-4 were closer to human agreement than Claude-3-Opus was on PRISMA reporting (Section 3.2, p. 8).
+- [[E-F14]] **Claude repeated methods ratings most consistently.** Secondary evidence. For AMSTAR methods, repeat-run kappa was 0.91 for Claude-2 and 0.44 for Mixtral-8x22B, versus 0.77 between humans (Table 2, p. 5). GPT-4 and GPT-3.5 were closer to human agreement than Claude-3-Opus was on AMSTAR methods (Section 3.2, p. 8).
+- [[E-F15]] **Repeatable pragmatism ratings could still miss consensus.** Secondary evidence. On PRECIS-2 trial pragmatism, GPT-3.5 had a repeat-run weighted kappa of 0.62, versus 0.29 between humans (Table 2, p. 5). Yet its weighted kappa against PRECIS-2 consensus was 0.04, versus 0.57 for the first human rater (Table 2, p. 5).
+- [[E-F16]] **Model costs and response times differed.** Secondary evidence. Median API cost per report was $1.15 for GPT-4 versus $0.012 for Mixtral-8x22B (Table 1, p. 3). GPT-4 took about 2 minutes per report, versus about 10 seconds for GPT-3.5 (Table 1, p. 3).
+- [[E-F17]] **Some models could not rate every report.** Secondary evidence. Claude-2 processed all reports, whereas GPT-4 could not process 3 lengthy reports for the combined PRISMA and AMSTAR tasks (Section 3.3, p. 8). Claude-3-Opus, GPT-3.5, and Mixtral-8x22B needed repeat prompts for up to 13% of publications (Section 3.3, p. 8).
+- [[E-F18]] **Quotes closely matched source wording overall.** Secondary evidence. Median quote similarity to the original full text was 99% (Section 3.3, p. 8). Models supplied a median of 14 quotes per PRISMA report, 7 per AMSTAR report, and 10 per PRECIS-2 report (Section 3.3, p. 8). Some models quoted the instructions instead of the research report.
+- [[E-F19]] **Results looked similar by report or item.** Secondary evidence. Median agreement with consensus by report or item was similar to pooled agreement. The same held for the share of ratings deferred.
+
+### 💡 Claim supported
+- [[C-C1a]] LLMs alone appraise reporting quality less accurately than human raters.
+- [[C-C1b]] LLMs alone appraise review methodology less accurately than human raters.
+- [[C-C1c]] LLMs alone are too inaccurate to appraise trial pragmatism.
+- [[C-C2]] Newer and larger LLMs do not always appraise evidence more accurately than older or smaller models.
+- [[C-C3]] Combined LLM ratings match human accuracy only when most items are deferred to humans.
+- [[C-C4a]] A human-LLM pair can reduce second-rater workload for reporting appraisal.
+- [[C-C4b]] A human-LLM pair can reduce second-rater workload for methodological appraisal.
+- [[C-C4c]] A human-LLM pair does not reduce workload for trial pragmatism appraisal.
+- [[C-C5]] Page-image input gives LLMs only a modest advantage in evidence appraisal.
+
+### 🚧 Caveats
+- [[V-V1]] **Prompts differed by model.** The rankings do not isolate model capability from prompt design. The authors write that “averaging” provides only a broad view: "averaging their performance nevertheless gives a broad overview" (p. 6).
+- [[V-V2]] **Fewer ratings may not mean less reading.** A second rater may still need the full report to judge the deferred items. "if the context of the nondeferred items needs to be read and understood anyway" (p. 9).
+- [[V-V3]] **Public ratings could have entered training data.** The study cannot rule out prior exposure to the benchmark answers. "only prospective replication of these results with new human consensus datasets would eliminate the risk" (p. 9).
+- [[V-V4]] **The trial sample favored pragmatic designs.** The ranking of smaller models may change in a more balanced sample. "contains mostly pragmatic trials and few explanatory ones" (p. 9).
+- [[V-V5]] **The reporting and methods tools have changed.** Results from the older checklists may not carry over to the updated versions. "meaning the current results might only partly apply to them" (p. 9).
+- [[V-V6]] **Most models could not see images.** Text-only inputs could omit evidence from diagrams or tables. "include ﬂowcharts and sometimes tables are also presented as images" (p. 9).
+- [[V-V7]] **Consensus was not ground truth.** An individual human rating helped form the reference against which it was judged. "the presented datasets contain ratings from only two human experts" (p. 9).
+- [[V-V8]] **The study did not time human work.** The share of ratings deferred cannot tell readers how much time the workflow would save. "This means the efﬁciency and potential time savings cannot be quantiﬁed." (p. 10).
+- [[V-V9]] **The results apply to the tested setup.** Other prompts or models tuned for a specific tool could yield different results. "their performance is worse in more complex situations." (p. 9).
+
+### 📭 Not reported
+- Human time spent rating each report and item and reaching consensus.
+- Exact kappa values and confidence intervals for the second human rater alone.
+- Exact accuracy, kappa, and deferral rates for each pairing with the second human rater.
+- Exact median agreement and deferral rates by report and by item.
+- Exact PRISMA and AMSTAR prompt templates and model-specific prompt differences.
+- Formal p-values for pairwise comparisons.
+- Dates of the original human ratings and publication years of the appraised reports.
+- Total API spending across runs and retries.

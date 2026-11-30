@@ -1,0 +1,625 @@
+{
+ "Sarol-et-al-__F8_s1": {
+  "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "finding": "F8",
+  "span": 1,
+  "pdf_page": 6,
+  "text_a": "Top 20 sentences + annotated evidence ACC 0.69 N_ACC 0.43 0.58/0.50 IRR 0.38",
+  "text_b": "Top 20 sentences þ annotated evidence ACC 0.69 N_ACC 0.43 0.58/0.50 IRR 0.38",
+  "printed": "Top 20 sentences + annotated evidence ACC 0.69 N_ACC 0.43 0.58/0.50 IRR 0.38",
+  "a_equals_print": true,
+  "a_differences": [],
+  "b_equals_print": false,
+  "b_differences": [
+   "print has a plus sign '+', text B has the character 'þ' instead"
+  ]
+ },
+ "Bougie-et-al__F10_s1": {
+  "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "finding": "F10",
+  "span": 1,
+  "pdf_page": 12,
+  "text_a": "GAR> (♦) 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05",
+  "text_b": "GAR 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05",
+  "printed": "GAR> 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05",
+  "a_equals_print": false,
+  "a_differences": [
+   "text A has an extra '(♦)' that is not in the print"
+  ],
+  "b_equals_print": false,
+  "b_differences": [
+   "print has the superscript '>' after GAR, text B has none"
+  ]
+ },
+ "Sarol-et-al-__F11_s1": {
+  "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "finding": "F11",
+  "span": 1,
+  "pdf_page": 5,
+  "text_a": "Using different queries did not have a significant impact on the retrieval results, although using the full context performs slightly better.",
+  "text_b": "Using different queries did not have a significant impact on the re­ trieval results, although using the full context performs slightly better.",
+  "printed": "Using different queries did not have a significant impact on the retrieval results, although using the full context performs slightly better.",
+  "a_equals_print": true,
+  "a_differences": [],
+  "b_equals_print": true,
+  "b_differences": [
+   "text B has a soft hyphen and space inside 're­ trieval' from the line-end hyphenation only; the words are otherwise identical"
+  ]
+ },
+ "Bougie-et-al__F12_s3": {
+  "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "finding": "F12",
+  "span": 3,
+  "pdf_page": 14,
+  "text_a": "Intermediate Reviewers> 0.62±0.05 0.59±0.05 0.66±0.04 0.64±0.05 0.64±0.04 0.62±0.05",
+  "text_b": "Intermediate Reviewers 0.62±0.05 0.59±0.05 0.66±0.04 0.64±0.05 0.64±0.04 0.62±0.05",
+  "printed": "Intermediate Reviewers^> 0.62±0.05 0.59±0.05 0.66±0.04 0.64±0.05 0.64±0.04 0.62±0.05",
+  "a_equals_print": true,
+  "a_differences": [],
+  "b_equals_print": false,
+  "b_differences": [
+   "print has the superscript > after 'Reviewers', text B omits it"
+  ]
+ },
+ "Sarol-et-al-__F18_s1": {
+  "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "finding": "F18",
+  "span": 1,
+  "pdf_page": 5,
+  "text_a": "Agreement was lower on evidence sentence and accuracy label annotations, although the agreement improved in the second phase to fair agreement levels (evidence sentence: 0.20 in the first phase to 0.37 in the second; accuracy labels: 0.18–0.31).",
+  "text_b": "Agreement was lower on evidence sentence and accuracy la­ bel annotations, although the agreement improved in the sec­ ond phase to fair agreement levels (evidence sentence: 0.20 in the first phase to 0.37 in the second; accuracy labels: 0.18–0.31).",
+  "printed": "Agreement was lower on evidence sentence and accuracy label annotations, although the agreement improved in the second phase to fair agreement levels (evidence sentence: 0.20 in the first phase to 0.37 in the second; accuracy labels: 0.18–0.31).",
+  "a_equals_print": true,
+  "a_differences": [],
+  "b_equals_print": true,
+  "b_differences": [
+   "text B contains soft hyphens with spaces at line-end breaks ('la­ bel', 'sec­ ond'), which are only line-break artifacts"
+  ]
+ },
+ "Bougie-et-al__F8_s2": {
+  "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "finding": "F8",
+  "span": 2,
+  "pdf_page": 12,
+  "text_a": "GAR> (NN selected) 0.70±0.06 0.63±0.05 0.74±0.05 0.69±0.04 0.74±0.05 0.70±0.06",
+  "text_b": "GAR(NN selected) 0.70±0.06 0.63±0.05 0.74±0.05 0.69±0.04 0.74±0.05 0.70±0.06",
+  "printed": "GAR^> (NN selected) 0.70±0.06 0.63±0.05 0.74±0.05 0.69±0.04 0.74±0.05 0.70±0.06",
+  "a_equals_print": true,
+  "a_differences": [],
+  "b_equals_print": false,
+  "b_differences": [
+   "print has the superscript '>' after GAR, text B omits it"
+  ]
+ },
+ "Sarol-et-al-__F21_s1": {
+  "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "finding": "F21",
+  "span": 1,
+  "pdf_page": 5,
+  "text_a": "Per paper, there was a statistically significant difference between the occurrence of minor and errors (Student’s t-test, P = .0085).",
+  "text_b": "Per paper, there was a statistically signifi­ cant difference between the occurrence of minor and errors (Student’s t-test, P ¼ .0085).",
+  "printed": "Per paper, there was a statistically significant difference between the occurrence of minor and errors (Student’s t-test, P = .0085).",
+  "a_equals_print": true,
+  "a_differences": [],
+  "b_equals_print": false,
+  "b_differences": [
+   "text B has the character '¼' where the print has an equals sign '='",
+   "text B has a soft hyphen followed by a space in 'signifi­ cant' (a line-break artifact), where the print has the word 'significant' split across lines"
+  ]
+ },
+ "Sarol-et-al-__F14_s1": {
+  "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "finding": "F14",
+  "span": 1,
+  "pdf_page": 7,
+  "text_a": "Examining the model predictions, we find that in cases where some gold evidence sentences are retrieved by the sentence retriever, 63% of the predictions are correct. On the other hand, when no gold evidence sentence is retrieved, 51% are correctly predicted, which suggests that a trained sentence retriever could further improve the results.",
+  "text_b": "Examining the model predictions, we find that in cases where some gold evidence sentences are retrieved by the sentence retriever, 63% of the predictions are correct. On the other hand, when no gold evidence sentence is retrieved, 51% are correctly pre­ dicted, which suggests that a trained sentence retriever could further improve the results.",
+  "printed": "Examining the model predictions, we find that in cases where some gold evidence sentences are retrieved by the sentence retriever, 63% of the predictions are correct. On the other hand, when no gold evidence sentence is retrieved, 51% are correctly predicted, which suggests that a trained sentence retriever could further improve the results.",
+  "a_equals_print": true,
+  "a_differences": [],
+  "b_equals_print": true,
+  "b_differences": [
+   "text B has 'pre­ dicted' with a soft hyphen and space where the print has 'predicted' split by a line-end hyphen (ignorable)"
+  ]
+ },
+ "Sarol-et-al-__F15_s1": {
+  "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "finding": "F15",
+  "span": 1,
+  "pdf_page": 5,
+  "text_a": "A total of 3063 citation instances corresponding 3420 citation context sentences and 3791 evidence sentences were annotated (1.12 context and 1.24 evidence sentences per citation).",
+  "text_b": "A total of 3063 citation instances corresponding 3420 cita­ tion context sentences and 3791 evidence sentences were an­ notated (1.12 context and 1.24 evidence sentences per citation).",
+  "printed": "A total of 3063 citation instances corresponding 3420 citation context sentences and 3791 evidence sentences were annotated (1.12 context and 1.24 evidence sentences per citation).",
+  "a_equals_print": true,
+  "a_differences": [],
+  "b_equals_print": true,
+  "b_differences": [
+   "text B contains soft hyphens at line-end breaks (cita­ tion, an­ notated), which are only line-break hyphenation artifacts"
+  ]
+ },
+ "Sarol-et-al-__F13_s2": {
+  "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "finding": "F13",
+  "span": 2,
+  "pdf_page": 6,
+  "text_a": "while the model that also used gold citation contexts provided further improvement: 0.75 micro-F1 and 0.78 macro-F1.",
+  "text_b": "while the model that also used gold citation contexts provided further im­ provement: 0.75 micro-F1 and 0.78 macro-F1.",
+  "printed": "while the model that also used gold citation contexts provided further improvement: 0.75 micro-F₁ and 0.78 macro-F₁.",
+  "a_equals_print": false,
+  "a_differences": [
+   "print has subscript 1 in F₁ (twice), text A has plain digit 1 in F1"
+  ],
+  "b_equals_print": false,
+  "b_differences": [
+   "print has subscript 1 in F₁ (twice), text B has plain digit 1 in F1"
+  ]
+ },
+ "Bougie-et-al__F3_s1": {
+  "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "finding": "F3",
+  "span": 1,
+  "pdf_page": 11,
+  "text_a": "Similarly with LLM preferences, GAR achieves a top score of 0.143, higher than the human reviewers. On the other hand, baseline methods underperformed (≤ 0) compared to human reviewers (0.112).",
+  "text_b": "Similarly with LLM preferences, GAR achieves a top score of 0.143, higher than the human re- viewers. On the other hand, baseline methods underperformed (≤0) compared to human reviewers (0.112).",
+  "printed": "Similarly with LLM preferences, GAR achieves a top score of 0.143, higher than the human reviewers. On the other hand, baseline methods underperformed (≤ 0) compared to human reviewers (0.112).",
+  "a_equals_print": true,
+  "a_differences": [],
+  "b_equals_print": true,
+  "b_differences": []
+ },
+ "Bougie-et-al__F17_s3": {
+  "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "finding": "F17",
+  "span": 3,
+  "pdf_page": 17,
+  "text_a": "Mistral-7b Instruct> 0.66 ± 0.05 0.64 ± 0.04 0.68 ± 0.04 0.66 ± 0.04 0.69 ± 0.05 0.67 ± 0.05",
+  "text_b": "Mistral-7b Instruct 0.66 ± 0.05 0.64 ± 0.04 0.68 ± 0.04 0.66 ± 0.04 0.69 ± 0.05 0.67 ± 0.05",
+  "printed": "Mistral-7b Instruct^> 0.66 ± 0.05 0.64 ± 0.04 0.68 ± 0.04 0.66 ± 0.04 0.69 ± 0.05 0.67 ± 0.05",
+  "a_equals_print": true,
+  "a_differences": [],
+  "b_equals_print": false,
+  "b_differences": [
+   "print has a superscript '>' mark after 'Instruct', text B has no such mark"
+  ]
+ },
+ "Bougie-et-al__F12_s5": {
+  "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "finding": "F12",
+  "span": 5,
+  "pdf_page": 12,
+  "text_a": "GAR> 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05",
+  "text_b": "GAR 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05",
+  "printed": "GAR^> 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05",
+  "a_equals_print": true,
+  "a_differences": [
+   "the superscript '>' is written inline as 'GAR>' (formatting only)"
+  ],
+  "b_equals_print": false,
+  "b_differences": [
+   "text B omits the superscript '>' after GAR"
+  ]
+ },
+ "Sarol-et-al-__F17_s2": {
+  "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "finding": "F17",
+  "span": 2,
+  "pdf_page": 5,
+  "text_a": "We obtained high agreement on citation context annotation (κ = 0.96), as expected, as the agreement was measured at the sentence level and in most cases, citation context sentences are simply the citances.",
+  "text_b": "We obtained high agreement on citation context annotation (κ ¼ 0.96), as expected, as the agreement was measured at the sentence level and in most cases, citation context sentences are simply the citances.",
+  "printed": "We obtained high agreement on citation context annotation (κ = 0.96), as expected, as the agreement was measured at the sentence level and in most cases, citation context sentences are simply the citances.",
+  "a_equals_print": true,
+  "a_differences": [],
+  "b_equals_print": false,
+  "b_differences": [
+   "print has an equals sign '=' between κ and 0.96, text B has the character '¼' instead"
+  ]
+ },
+ "Sarol-et-al-__F9_s2": {
+  "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "finding": "F9",
+  "span": 2,
+  "pdf_page": 6,
+  "text_a": "The differences between GPT-3.5-turbo and the MultiverS models were not statistically significant.",
+  "text_b": "The differences between GPT-3.5-turbo and the MultiverS models were not statisti­ cally significant.",
+  "printed": "The differences between GPT-3.5-turbo and the MultiverS models were not statistically significant.",
+  "a_equals_print": true,
+  "a_differences": [],
+  "b_equals_print": true,
+  "b_differences": []
+ },
+ "Sarol-et-al-__F4_s2": {
+  "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "finding": "F4",
+  "span": 2,
+  "pdf_page": 5,
+  "text_a": "Using title and abstract as the evidence is considered the baseline.",
+  "text_b": "Using title and abstract as the evidence is considered the base­ line.",
+  "printed": "Using title and abstract as the evidence is considered the baseline.",
+  "a_equals_print": true,
+  "a_differences": [],
+  "b_equals_print": true,
+  "b_differences": []
+ },
+ "Bougie-et-al__F17_s4": {
+  "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "finding": "F17",
+  "span": 4,
+  "pdf_page": 17,
+  "text_a": "Llama-3.1 (70b)> 0.67 ± 0.04 0.65 ± 0.04 0.69 ± 0.04 0.67 ± 0.03 0.70 ± 0.05 0.68 ± 0.06",
+  "text_b": "Llama-3.1 (70b) 0.67 ± 0.04 0.65 ± 0.04 0.69 ± 0.04 0.67 ± 0.03 0.70 ± 0.05 0.68 ± 0.06",
+  "printed": "Llama-3.1 (70b)> 0.67 ± 0.04 0.65 ± 0.04 0.69 ± 0.04 0.67 ± 0.03 0.70 ± 0.05 0.68 ± 0.06",
+  "a_equals_print": true,
+  "a_differences": [],
+  "b_equals_print": false,
+  "b_differences": [
+   "print has the superscript '>' after (70b), text B omits it"
+  ]
+ },
+ "Bougie-et-al__F9_s2": {
+  "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "finding": "F9",
+  "span": 2,
+  "pdf_page": 12,
+  "text_a": "GAR> (w/o memory) 0.59±0.04 0.54±0.05 0.65±0.04 0.58±0.06 0.64±0.05 0.54±0.05",
+  "text_b": "GAR(w/o memory) 0.59±0.04 0.54±0.05 0.65±0.04 0.58±0.06 0.64±0.05 0.54±0.05",
+  "printed": "GAR^> (w/o memory) 0.59±0.04 0.54±0.05 0.65±0.04 0.58±0.06 0.64±0.05 0.54±0.05",
+  "a_equals_print": true,
+  "a_differences": [
+   "print has the > as a superscript, text A writes it inline (same character)"
+  ],
+  "b_equals_print": false,
+  "b_differences": [
+   "text B is missing the superscript > after GAR"
+  ]
+ },
+ "Bougie-et-al__F17_s5": {
+  "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "finding": "F17",
+  "span": 5,
+  "pdf_page": 17,
+  "text_a": "GPT-4o-mini> 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05",
+  "text_b": "GPT-4o-mini 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05",
+  "printed": "GPT-4o-mini^> 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05",
+  "a_equals_print": true,
+  "a_differences": [],
+  "b_equals_print": false,
+  "b_differences": [
+   "print has the superscript '>' after GPT-4o-mini, text B has no such sign"
+  ]
+ },
+ "Sarol-et-al-__F19_s1": {
+  "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "finding": "F19",
+  "span": 1,
+  "pdf_page": 5,
+  "text_a": "Agreement was lower on evidence sentence and accuracy label annotations, although the agreement improved in the second phase to fair agreement levels (evidence sentence: 0.20 in the first phase to 0.37 in the second; accuracy labels: 0.18–0.31).",
+  "text_b": "Agreement was lower on evidence sentence and accuracy la­ bel annotations, although the agreement improved in the sec­ ond phase to fair agreement levels (evidence sentence: 0.20 in the first phase to 0.37 in the second; accuracy labels: 0.18–0.31).",
+  "printed": "Agreement was lower on evidence sentence and accuracy label annotations, although the agreement improved in the second phase to fair agreement levels (evidence sentence: 0.20 in the first phase to 0.37 in the second; accuracy labels: 0.18–0.31).",
+  "a_equals_print": true,
+  "a_differences": [],
+  "b_equals_print": true,
+  "b_differences": [
+   "text B has soft hyphens with a space at the line-end breaks (la­ bel, sec­ ond); these are line-break artifacts and the words are otherwise identical to the print"
+  ]
+ },
+ "Bougie-et-al__F8_s4": {
+  "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "finding": "F8",
+  "span": 4,
+  "pdf_page": 12,
+  "text_a": "GAR> (random persona) 0.62±0.05 0.59±0.04 0.63±0.04 0.69±0.05 0.64±0.06 0.65±0.06",
+  "text_b": "GAR(random persona) 0.62±0.05 0.59±0.04 0.63±0.04 0.69±0.05 0.64±0.06 0.65±0.06",
+  "printed": "GAR^> (random persona) 0.62±0.05 0.59±0.04 0.63±0.04 0.69±0.05 0.64±0.06 0.65±0.06",
+  "a_equals_print": true,
+  "a_differences": [],
+  "b_equals_print": false,
+  "b_differences": [
+   "print has a superscript '>' after GAR, text B omits it",
+   "text B has no space between GAR and (random persona)"
+  ]
+ },
+ "Bougie-et-al__F8_s3": {
+  "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "finding": "F8",
+  "span": 3,
+  "pdf_page": 12,
+  "text_a": "GAR> (historical persona) 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05",
+  "text_b": "GAR(historical persona) 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05",
+  "printed": "GAR^> (historical persona) 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05",
+  "a_equals_print": true,
+  "a_differences": [],
+  "b_equals_print": false,
+  "b_differences": [
+   "print has the superscript '>' after GAR, text B omits it"
+  ]
+ },
+ "Sarol-et-al-__F13_s1": {
+  "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "finding": "F13",
+  "span": 1,
+  "pdf_page": 6,
+  "text_a": "Oracle (gold citation + gold evidence) ACC 0.80 N_ACC 0.57 0.75/0.78 IRR 0.96",
+  "text_b": "Oracle (gold citation þ gold evidence) ACC 0.80 N_ACC 0.57 0.75/0.78 IRR 0.96",
+  "printed": "Oracle (gold citation + gold evidence) ACC 0.80 N_ACC 0.57 0.75/0.78 IRR 0.96",
+  "a_equals_print": true,
+  "a_differences": [],
+  "b_equals_print": false,
+  "b_differences": [
+   "print has a plus sign '+' after 'citation', text B has the character 'þ' instead"
+  ]
+ },
+ "Bougie-et-al__F12_s4": {
+  "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "finding": "F12",
+  "span": 4,
+  "pdf_page": 14,
+  "text_a": "Expert Reviewers> 0.66±0.05 0.61±0.03 0.68±0.05 0.63±0.05 0.67±0.05 0.62±0.04",
+  "text_b": "Expert Reviewers 0.66±0.05 0.61±0.03 0.68±0.05 0.63±0.05 0.67±0.05 0.62±0.04",
+  "printed": "Expert Reviewers^> 0.66±0.05 0.61±0.03 0.68±0.05 0.63±0.05 0.67±0.05 0.62±0.04",
+  "a_equals_print": true,
+  "a_differences": [],
+  "b_equals_print": false,
+  "b_differences": [
+   "print has superscript '>' after 'Expert Reviewers', text B omits it"
+  ]
+ },
+ "Sarol-et-al-__F17_s1": {
+  "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "finding": "F17",
+  "span": 1,
+  "pdf_page": 5,
+  "text_a": "We calculated average pairwise inter-annotator agreement using Cohen’s κ for citation context, evidence sentence, and citation accuracy annotations over the first two phases of annotation (30 reference articles).",
+  "text_b": "We calculated average pairwise inter-annotator agreement using Cohen’s κ for citation context, evidence sentence, and citation accuracy annotations over the first two phases of an­ notation (30 reference articles).",
+  "printed": "We calculated average pairwise inter-annotator agreement using Cohen’s κ for citation context, evidence sentence, and citation accuracy annotations over the first two phases of annotation (30 reference articles).",
+  "a_equals_print": true,
+  "a_differences": [],
+  "b_equals_print": true,
+  "b_differences": [
+   "text B has a soft hyphen followed by a space in 'an­ notation', which is only the line-end hyphenation of 'annotation' in print"
+  ]
+ },
+ "Bougie-et-al__F4_s3": {
+  "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "finding": "F4",
+  "span": 3,
+  "pdf_page": 12,
+  "text_a": "< 0.002). In GAR>, we set the decision threshold at a score of 6, aligned with the ”Weak Accept” category from ICLR’s review standards, and compare this threshold-based reviewers with vanilla GAR.",
+  "text_b": "0.002). In GAR, we set the decision threshold at a score of 6, aligned with the ”Weak Accept” category from ICLR’s review standards, and compare this threshold-based reviewers with vanilla GAR.",
+  "printed": "0.002). In GAR^>, we set the decision threshold at a score of 6, aligned with the ”Weak Accept” category from ICLR’s review standards, and compare this threshold-based reviewers with vanilla GAR.",
+  "a_equals_print": false,
+  "a_differences": [
+   "text A begins with an extra '<' before 0.002, which is outside the highlighted passage"
+  ],
+  "b_equals_print": false,
+  "b_differences": [
+   "print has the superscript '>' after GAR in 'In GAR', text B has no superscript sign"
+  ]
+ },
+ "Sarol-et-al-__F8_s2": {
+  "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "finding": "F8",
+  "span": 2,
+  "pdf_page": 5,
+  "text_a": "In experiments using the top 20 sentences along with annotated evidence, annotated sentences are only used in training.",
+  "text_b": "In experiments using the top 20 sentences along with an­ notated evidence, annotated sentences are only used in training.",
+  "printed": "In experiments using the top 20 sentences along with annotated evidence, annotated sentences are only used in training.",
+  "a_equals_print": true,
+  "a_differences": [],
+  "b_equals_print": true,
+  "b_differences": []
+ },
+ "Sarol-et-al-__F10_s3": {
+  "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "finding": "F10",
+  "span": 3,
+  "pdf_page": 6,
+  "text_a": "The performance differences between GPT-4 and the baseline MultiVerS and the best MultiVers model (top-20) were statistically significant (McNemar’s test: P ≤ .001 and P ≤ .05, respectively).",
+  "text_b": "The performance differences between GPT-4 and the baseline MultiVerS and the best MultiVers model (top-20) were statistically significant (McNemar’s test: P≤:001 and P≤:05, respectively).",
+  "printed": "The performance differences between GPT-4 and the baseline MultiVerS and the best MultiVers model (top-20) were statistically significant (McNemar’s test: P ≤ .001 and P ≤ .05, respectively).",
+  "a_equals_print": true,
+  "a_differences": [],
+  "b_equals_print": false,
+  "b_differences": [
+   "print has a period before the decimals (.001, .05), text B has a colon (:001, :05)"
+  ]
+ },
+ "Bougie-et-al__F5_s3": {
+  "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "finding": "F5",
+  "span": 3,
+  "pdf_page": 12,
+  "text_a": "GAR> 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05",
+  "text_b": "GAR 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05",
+  "printed": "GAR> 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05",
+  "a_equals_print": true,
+  "a_differences": [],
+  "b_equals_print": false,
+  "b_differences": [
+   "print has the superscript '>' after GAR, text B has no such sign"
+  ]
+ },
+ "Sarol-et-al-__F4_s1": {
+  "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "finding": "F4",
+  "span": 1,
+  "pdf_page": 6,
+  "text_a": "Title+abstract ACC 0.69 N_ACC 0.38 0.56/0.43 IRR 0.20",
+  "text_b": "Titleþabstract ACC 0.69 N_ACC 0.38 0.56/0.43 IRR 0.20",
+  "printed": "Title+abstract ACC 0.69 N_ACC 0.38 0.56/0.43 IRR 0.20",
+  "a_equals_print": true,
+  "a_differences": [],
+  "b_equals_print": false,
+  "b_differences": [
+   "print has the plus sign '+' between Title and abstract, text B has the letter 'þ' (thorn) instead"
+  ]
+ },
+ "Bougie-et-al__F7_s3": {
+  "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "finding": "F7",
+  "span": 3,
+  "pdf_page": 12,
+  "text_a": "GAR> 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05",
+  "text_b": "GAR 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05",
+  "printed": "GAR^> 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05",
+  "a_equals_print": true,
+  "a_differences": [
+   "print has the '>' as a superscript; text A writes it inline after GAR (same symbol)"
+  ],
+  "b_equals_print": false,
+  "b_differences": [
+   "print has a superscript '>' after GAR, text B has no such symbol"
+  ]
+ },
+ "Sarol-et-al-__F1_s3": {
+  "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "finding": "F1",
+  "span": 3,
+  "pdf_page": 5,
+  "text_a": "Fine-tuned PubMedBERT model was unable to improve on this simple baseline due to lower precision.",
+  "text_b": "Fine-tuned PubMedBERT model was un­ able to improve on this simple baseline due to lower precision.",
+  "printed": "Fine-tuned PubMedBERT model was unable to improve on this simple baseline due to lower precision.",
+  "a_equals_print": true,
+  "a_differences": [],
+  "b_equals_print": true,
+  "b_differences": [
+   "text B has a soft hyphen plus space where the line-end split 'un-able' occurs; this is a hyphenation artifact and is ignored"
+  ]
+ },
+ "Sarol-et-al-__F22_s1": {
+  "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "finding": "F22",
+  "span": 1,
+  "pdf_page": 5,
+  "text_a": "On average, review articles had fewer citation errors than original articles (0.37 versus 0.4), although the difference was not statistically significant (Student’s t-test, P = .095).",
+  "text_b": "On average, review articles had fewer citation errors than original articles (0.37 versus 0.4), although the difference was not statistically significant (Student’s t-test, P ¼ .095).",
+  "printed": "On average, review articles had fewer citation errors than original articles (0.37 versus 0.4), although the difference was not statistically significant (Student’s t-test, P = .095).",
+  "a_equals_print": true,
+  "a_differences": [],
+  "b_equals_print": false,
+  "b_differences": [
+   "print has an equals sign '=' before .095, text B has the character '¼' instead"
+  ]
+ },
+ "Bougie-et-al__F10_s3": {
+  "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "finding": "F10",
+  "span": 3,
+  "pdf_page": 13,
+  "text_a": "GAR> (♥) 0.58±0.05 0.53±0.04 0.65±0.06 0.59±0.04 0.61±0.06 0.64±0.06",
+  "text_b": "GAR(♥) 0.58±0.05 0.53±0.04 0.65±0.06 0.59±0.04 0.61±0.06 0.64±0.06",
+  "printed": "GAR (♥) 0.55±0.05 0.52±0.04 0.63±0.05 0.56±0.06 0.60±0.05 0.53±0.05",
+  "a_equals_print": false,
+  "a_differences": [
+   "text A has a superscript > after GAR, print has none",
+   "text A has the values from the next row (0.58, 0.53, 0.65, 0.59, 0.61, 0.64) instead of the printed 0.55, 0.52, 0.63, 0.56, 0.60, 0.53",
+   "the ± error values also differ: text A has 0.06 where the print has 0.05, in the third and sixth values"
+  ],
+  "b_equals_print": false,
+  "b_differences": [
+   "text B has the values from the next row (0.58±0.05 0.53±0.04 0.65±0.06 0.59±0.04 0.61±0.06 0.64±0.06) instead of the printed 0.55±0.05 0.52±0.04 0.63±0.05 0.56±0.06 0.60±0.05 0.53±0.05"
+  ]
+ },
+ "Bougie-et-al__F6_s3": {
+  "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "finding": "F6",
+  "span": 3,
+  "pdf_page": 12,
+  "text_a": "GAR> 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05",
+  "text_b": "GAR 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05",
+  "printed": "GAR> 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05",
+  "a_equals_print": true,
+  "a_differences": [],
+  "b_equals_print": false,
+  "b_differences": [
+   "print has a superscript '>' after GAR, text B has no such symbol"
+  ]
+ },
+ "Sarol-et-al-__F2_s1": {
+  "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "finding": "F2",
+  "span": 1,
+  "pdf_page": 6,
+  "text_a": "An additional experiment of 5-shot in-context learning with GPT-3.5-turbo also did not improve results over baseline (0.89 F1 score).",
+  "text_b": "An additional experi­ ment of 5-shot in-context learning with GPT-3.5-turbo also did not improve results over baseline (0.89 F1 score).",
+  "printed": "An additional experiment of 5-shot in-context learning with GPT-3.5-turbo also did not improve results over baseline (0.89 F₁ score).",
+  "a_equals_print": true,
+  "a_differences": [],
+  "b_equals_print": true,
+  "b_differences": []
+ },
+ "Bougie-et-al__F10_s2": {
+  "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "finding": "F10",
+  "span": 2,
+  "pdf_page": 13,
+  "text_a": "GAR> (♠) 0.63±0.05 0.60±0.06 0.67±0.04 0.63±0.05 0.63±0.05 0.57±0.05",
+  "text_b": "GAR(♠) 0.63±0.05 0.60±0.06 0.67±0.04 0.63±0.05 0.63±0.05 0.57±0.05",
+  "printed": "GAR^> (♠) 0.63±0.05 0.60±0.06 0.67±0.04 0.63±0.05 0.63±0.05 0.57±0.05",
+  "a_equals_print": true,
+  "a_differences": [],
+  "b_equals_print": false,
+  "b_differences": [
+   "text B omits the superscript '>' after GAR"
+  ]
+ },
+ "Sarol-et-al-__F20_s1": {
+  "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "finding": "F20",
+  "span": 1,
+  "pdf_page": 5,
+  "text_a": "The median number of citations per reference article was 27 (range: 11–74, IQR: 8.25). The median number of citing articles per reference article was 22 (range: 5–29, IQR: 6).",
+  "text_b": "The median number of citations per reference arti­ cle was 27 (range: 11–74, IQR: 8.25). The median number of citing articles per reference article was 22 (range: 5–29, IQR: 6).",
+  "printed": "The median number of citations per reference article was 27 (range: 11–74, IQR: 8.25). The median number of citing articles per reference article was 22 (range: 5–29, IQR: 6).",
+  "a_equals_print": true,
+  "a_differences": [],
+  "b_equals_print": false,
+  "b_differences": [
+   "text B has a soft hyphen followed by a space inside 'arti­ cle' where the print has the word 'article' split across a line break with a hyphen"
+  ]
+ },
+ "Sarol-et-al-__F23_s1": {
+  "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "finding": "F23",
+  "span": 1,
+  "pdf_page": 5,
+  "text_a": "The average number of error types per paper was 0.52 in review articles and 0.54 in original papers (both ranging from 0 to 4).",
+  "text_b": "The average number of error types per paper was 0.52 in review articles and 0.54 in origi­ nal papers (both ranging from 0 to 4).",
+  "printed": "The average number of error types per paper was 0.52 in review articles and 0.54 in original papers (both ranging from 0 to 4).",
+  "a_equals_print": true,
+  "a_differences": [],
+  "b_equals_print": true,
+  "b_differences": []
+ },
+ "Bougie-et-al__F12_s2": {
+  "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "finding": "F12",
+  "span": 2,
+  "pdf_page": 14,
+  "text_a": "Novice Reviewers> 0.59±0.05 0.56±0.05 0.63±0.04 0.60±0.05 0.61±0.04 0.58±0.05",
+  "text_b": "Novice Reviewers 0.59±0.05 0.56±0.05 0.63±0.04 0.60±0.05 0.61±0.04 0.58±0.05",
+  "printed": "Novice Reviewers^> 0.59±0.05 0.56±0.05 0.63±0.04 0.60±0.05 0.61±0.04 0.58±0.05",
+  "a_equals_print": true,
+  "a_differences": [],
+  "b_equals_print": false,
+  "b_differences": [
+   "print has a superscript '>' mark after 'Novice Reviewers', text B has none"
+  ]
+ },
+ "Sarol-et-al-__F10_s2": {
+  "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "finding": "F10",
+  "span": 2,
+  "pdf_page": 6,
+  "text_a": "GPT-4 has a strong performance with 0.80 F1 score and 0.90 recall.",
+  "text_b": "GPT-4 has a strong perfor­ mance with 0.80 F1 score and 0.90 recall.",
+  "printed": "GPT-4 has a strong performance with 0.80 F₁ score and 0.90 recall.",
+  "a_equals_print": false,
+  "a_differences": [
+   "print has F with subscript 1, text A has plain 'F1' without subscript"
+  ],
+  "b_equals_print": false,
+  "b_differences": [
+   "print has F with subscript 1, text B has plain 'F1' without subscript"
+  ]
+ }
+}

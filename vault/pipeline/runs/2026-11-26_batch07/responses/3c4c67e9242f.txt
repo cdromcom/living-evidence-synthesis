@@ -1,0 +1,193 @@
+{
+  "checks": [
+    {
+      "node": "E-F10",
+      "details": [
+        {"detail": "Human rater 1 paired with GPT-4 or GPT-3.5 on AMSTAR for the 112-review cohort.", "verdict": "supported", "words": "(4) Human Rater 1 & GPT-4; (4) Human Rater 1 & GPT-3.5; 645/1232"},
+        {"detail": "91–96% accuracy.", "verdict": "partly", "words": "793/872 (91%, 89%–93%); 563/587 (96%, 94%–97%)"},
+        {"detail": "Cohen's kappa 0.83–0.93 and 27–52% deferred for the two named pairs.", "verdict": "supported", "words": "0.83 (0.80–0.87); 327/1199 (27%, 25%–30%); 0.93 (0.90–0.96); 645/1232 (52%, 49%–56%)"},
+        {"detail": "Eight of ten human–AI pairs beat either human rater alone.", "verdict": "partly", "words": "led to significantly more accurate responses than either human rater 1 or 2 alone (8 of 10 possible human−AI pairs"}
+      ],
+      "overall": "minor",
+      "fix": "State that the accuracy and kappa figures apply to nondeferred ratings, and that the authors reported significantly higher agreement for 8 of 10 pairs. Cite the GPT-4 row and the p. 8 result as well as the GPT-3.5 row."
+    },
+    {
+      "node": "E-F9",
+      "details": [
+        {"detail": "Human rater 1 paired with GPT-4 or Claude-2 on PRISMA for the 112 pediatric surgery systematic reviews.", "verdict": "supported", "words": "(4) Human Rater 1 & Claude-2; (4) Human Rater 1 & GPT-4; 1054/3024"},
+        {"detail": "89–96% accuracy.", "verdict": "partly", "words": "1955/2194 (89%, 87%-91%); 1883/1970 (96%, 94%–97%)"},
+        {"detail": "Cohen's kappa 0.81–0.92 and 25–35% deferred for the two named pairs.", "verdict": "supported", "words": "0.81 (0.78-0.83); 749/2943 (25%, 23%-28%); 0.92 (0.90–0.94); 1054/3024 (35%, 33%–37%)"},
+        {"detail": "Eight of ten human–AI pairs beat either human rater alone.", "verdict": "partly", "words": "led to significantly more accurate responses than either human rater 1 or 2 alone (8 of 10 possible human–AI pairs"}
+      ],
+      "overall": "minor",
+      "fix": "Specify that agreement and kappa are for nondeferred ratings and that the authors reported significantly higher agreement for 8 of 10 pairs. Add the p. 7 Table 3 rows as support for the numerical comparisons."
+    },
+    {
+      "node": "E-F1",
+      "details": [
+        {"detail": "Human rater 1 appraised 112 pediatric surgery systematic reviews and 56 randomized trials, with ratings compared against human consensus.", "verdict": "supported", "words": "(1) Human Rater 1; 2686/3024; 1096/1232; 379/504"},
+        {"detail": "Cohen's kappa was 0.81 for PRISMA, 0.80 for AMSTAR, and 0.57 for PRECIS-2.", "verdict": "partly", "words": "(1) Human Rater 1 0.81 (0.78–0.83); (1) Human Rater 1 0.80 (0.76–0.83); (1) Human Rater 1 0.57 (0.48–0.65)"},
+        {"detail": "Agreement declined as the tools got harder.", "verdict": "partly", "words": "Accuracies of human raters 1 and 2 were 89% and 90% for PRISMA, 89% and 89% for AMSTAR, and 75% and; 73% for PRECIS-2, respectively"}
+      ],
+      "overall": "minor",
+      "fix": "Say that rater 1's agreement with consensus was lower for PRECIS-2 than for PRISMA or AMSTAR, rather than attributing the difference to difficulty. Label PRECIS-2 kappa as weighted and quote the Table 2 kappa rows instead of the incomplete accuracy sentence."
+    },
+    {
+      "node": "E-F12",
+      "details": [
+        {"detail": "Inter-rater reliability used 97 systematic reviews and 56 randomized trials.", "verdict": "supported", "words": "2384/2619 (91%, 89%–93%); 936/1067 (88%, 85%–90%); 288/504 (57%, 51%–63%)"},
+        {"detail": "The human raters were the reference standard for the LLMs.", "verdict": "partly", "words": "the presented datasets contain ratings from only two human experts, whereas a higher number would make the human consensus more robust"},
+        {"detail": "Human inter-rater kappa was 0.84 for PRISMA, 0.77 for AMSTAR, and 0.29 for PRECIS-2.", "verdict": "partly", "words": "by kappa 0.84, 0.77, nd 0.29 for PRISMA, AMSTAR, and PRECIS-2, respectively"},
+        {"detail": "Human raters agreed less with each other as tools got harder.", "verdict": "partly", "words": "Human inter-rater reliability measured by agreement was 91%, 88%, and 57%"}
+      ],
+      "overall": "minor",
+      "fix": "Distinguish the two raters' inter-rater reliability from their consensus, which was the reference standard. Say that inter-rater agreement was lowest for PRECIS-2, and label its kappa as weighted."
+    },
+    {
+      "node": "E-F13",
+      "details": [
+        {"detail": "Claude 3 Opus, Claude 2, GPT-4, GPT 3.5, and Mixtral-8x22B were evaluated on repeat runs at temperature 0.", "verdict": "supported", "words": "(2) Claude-3-Opus; (2) Claude-2; (2) GPT-4; (2) GPT-3.5; (2) Mixtral-8x22B"},
+        {"detail": "PRISMA intrarater kappa was 0.46–0.90.", "verdict": "supported", "words": "0.46 (0.40–0.52); 0.90 (0.87–0.93)"},
+        {"detail": "AMSTAR intrarater kappa was 0.44–0.91.", "verdict": "supported", "words": "0.44 (0.38-0.50); 0.91 (0.87–0.94)"},
+        {"detail": "PRECIS-2 intrarater kappa was 0.40–0.71.", "verdict": "partly", "words": "0.40 (0.29–0.50); 0.71 (0.63–0.77)"},
+        {"detail": "Repeatability was lower on PRECIS-2 than on PRISMA or AMSTAR.", "verdict": "supported", "words": "1997/2997 (67%, 63%–70%); 784/1221 (64%, 60%–68%); 305/504 (61%, 54%–67%)"}
+      ],
+      "overall": "minor",
+      "fix": "Label the PRECIS-2 kappa as weighted and note that GPT-4 repeatability was evaluated on a 25% subset. The current quote covers only one PRISMA row; cite the relevant Table 2 reliability rows for all three ranges."
+    },
+    {
+      "node": "E-F14",
+      "details": [
+        {"detail": "The benchmark covered 112 systematic reviews and 56 randomized trials.", "verdict": "supported", "words": "3 of 112 (2.7%) publications for PRISMA and AMSTAR; 2 of 56 publications (3.6%) for PRECIS-2"},
+        {"detail": "Median API spending was $115.00 per 100 papers for GPT-4 versus $1.20 for Mixtral-8x22B.", "verdict": "supported", "words": "Mixtral-8x22B was the most affordable model with a median of $1.20 per 100 papers and GPT-4 the most expensive one with a median of $115.00."},
+        {"detail": "GPT-4 was 100X more expensive than Mixtral-8x22B.", "verdict": "unsupported", "words": "a median of $1.20 per 100 papers; a median of $115.00"},
+        {"detail": "Per-paper response times were about 2 minutes for GPT-4 and about 10 seconds for GPT-3.5.", "verdict": "supported", "words": "Model response speeds were ranging from ~10 seconds (GPT-3.5) to 2 minutes (GPT-4) per paper (Table 1)."}
+      ],
+      "overall": "fail",
+      "fix": "Replace “100X more expensive” with “about 96 times as costly in median API charges” ($115.00 ÷ $1.20), or omit the ratio."
+    },
+    {
+      "node": "E-F15",
+      "details": [
+        {"detail": "Claude 2 processed all 112 systematic reviews.", "verdict": "supported", "words": "Claude-2 | 0 / 112 (0%)"},
+        {"detail": "Claude 3 Opus and GPT-4 each persistently failed on 3 of 112 reviews (2.7%).", "verdict": "supported", "words": "Claude-3-Opus could persistently not process 3 of 112 (2.7%) publications for PRISMA and AMSTAR; GPT-4 could not process 3 lengthy publications (2.7%) for PRISMA and AMSTAR combined"},
+        {"detail": "GPT 3.5 persistently failed on 3 of 112 reviews (2.7%).", "verdict": "partly", "words": "GPT-3.5 could persistently not process 3 of 112 publications (2.7%) for PRISMA"},
+        {"detail": "Mixtral-8x22B persistently failed on 1 of 112 reviews (1%).", "verdict": "supported", "words": "Mixtral-8x22B could persistently not process 1/112 publications (1%) for PRISMA and AMSTAR."},
+        {"detail": "Some models needed reprompting for up to 13% of papers.", "verdict": "supported", "words": "Claude-3-Opus, GPT-3.5, and Mixtral-8x22B had to be reprompted several times for up to 13% of publications until success."}
+      ],
+      "overall": "minor",
+      "fix": "Specify that the three GPT-3.5 review failures were for PRISMA only. Use “each” for the per-model counts so the wording does not suggest that all three models failed on the same publications."
+    },
+    {
+      "node": "E-F16",
+      "details": [
+        {"detail": "Five LLMs appraised the benchmark of 112 systematic reviews and 56 randomized trials.", "verdict": "supported", "words": "3 of 112 (2.7%) publications for PRISMA and AMSTAR; 2 of 56 publications (3.6%) for PRECIS-2"},
+        {"detail": "The median number of quoted passages per publication was 14 for PRISMA.", "verdict": "supported", "words": "For PRISMA (27 items), a median of 14 quotes (range 5-17) were provided per publication"},
+        {"detail": "The median was 7 for AMSTAR.", "verdict": "supported", "words": "For AMSTAR (11 items), a median of 7 quotes (range 4-8) were provided per publication"},
+        {"detail": "The median was 10 for PRECIS-2.", "verdict": "supported", "words": "For PRECIS-2 (9 domains), a median of 10 quotes (range 9-10) were provided per publication"},
+        {"detail": "Median text similarity to the original full text was 99%.", "verdict": "supported", "words": "The median quote similarity with the original full text was 99%, with some quotes slightly shortened (eg, removing references or brackets) or rephrased"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C1",
+      "details": [
+        {"detail": "Individual and combined LLMs were not accurate enough to replace human raters in evidence appraisal.", "verdict": "partly", "words": "individual and combined LLMs with our prompts are not yet good enough to be used alone in these evidence appraisals"},
+        {"detail": "Performance was worse in more complex appraisals.", "verdict": "supported", "words": "their performance is worse in more complex situations"}
+      ],
+      "overall": "minor",
+      "fix": "Limit the conclusion to the tested models, prompts, and appraisal tasks."
+    },
+    {
+      "node": "C-C2",
+      "details": [
+        {"detail": "Pairing the first human rater with an LLM may reduce the second rater's workload for PRISMA and AMSTAR while keeping accuracy high.", "verdict": "supported", "words": "may reduce workload for the second human rater for the assessment of reporting (PRISMA) and methodological rigor (AMSTAR) while maintaining very high accuracy"},
+        {"detail": "The same combination of workload reduction and high accuracy did not extend to PRECIS-2.", "verdict": "supported", "words": "but not for more complex tasks such as assessing pragmatism of clinical trials (PRECIS-2)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C3",
+      "details": [
+        {"detail": "Newer and larger LLMs did not always outperform smaller models.", "verdict": "supported", "words": "This highlights that newer and larger LLMs do not always perform better."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C4",
+      "details": [
+        {"detail": "Multiple LLM assessments were combined using consistency thresholds.", "verdict": "supported", "words": "Combined LLMs (consistent in 9/9); Combined LLMs (consistent in 5/9)"},
+        {"detail": "At the highest thresholds, performance reached human-rater levels on the retained responses.", "verdict": "supported", "words": "At the highest consistency-thresholds, performance reached that of human raters"},
+        {"detail": "This applied to only a small fraction of responses because most were deferred.", "verdict": "supported", "words": "albeit only for few responses due to very high deferring fractions"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V1",
+      "details": [
+        {"detail": "The human-consensus data were publicly available online, so train/test contamination cannot be ruled out.", "verdict": "supported", "words": "only prospective replication of these results with new human consensus datasets would eliminate the risk of train/test contamination"},
+        {"detail": "Only a new prospective study could rule out contamination.", "verdict": "partly", "words": "only prospective replication of these results with new human consensus datasets would eliminate the risk of train/test contamination"}
+      ],
+      "overall": "minor",
+      "fix": "Specify prospective replication with new human-consensus datasets. This would address contamination in the replication, not establish whether the original datasets were seen during training."
+    },
+    {
+      "node": "V-V2",
+      "details": [
+        {"detail": "The PRECIS-2 dataset contained mostly pragmatic trials and few explanatory trials.", "verdict": "supported", "words": "the dataset used in this study to assess PRECIS-2 contains mostly pragmatic trials and few explanatory ones"},
+        {"detail": "This imbalance may explain why GPT-3.5 and Mixtral-8x22B outperformed larger models.", "verdict": "partly", "words": "265/486 (55%, 50%–58%); 244/504 (48%, 43%–54%); 225/504 (45%, 40%–49%); 222/504 (44%, 39%–49%); 193/504 (38%, 33%–43%)"}
+      ],
+      "overall": "minor",
+      "fix": "Specify that the smaller models had higher raw agreement with human consensus on PRECIS-2, not uniformly higher weighted kappa. Keep the explanation tentative."
+    },
+    {
+      "node": "V-V3",
+      "details": [
+        {"detail": "The study assessed older versions of PRISMA and AMSTAR.", "verdict": "supported", "words": "2 of the 3 tools used have seen updates in recent years: PRISMA 2020 [33] and AMSTAR-2 [34]"},
+        {"detail": "Results may only partly apply to PRISMA 2020 and AMSTAR-2.", "verdict": "supported", "words": "meaning the current results might only partly apply to them"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V4",
+      "details": [
+        {"detail": "Claude-3-Opus was the exception to the text-only limitation.", "verdict": "supported", "words": "except Claude-3-Opus, the LLMs used could only process text"},
+        {"detail": "The other models could not see images, such as flowcharts.", "verdict": "supported", "words": "could only process text and were blind to images"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V5",
+      "details": [
+        {"detail": "Each human-consensus reference was based on two human experts.", "verdict": "supported", "words": "the presented datasets contain ratings from only two human experts"},
+        {"detail": "The consensus was an imperfect benchmark, not an absolute ground truth.", "verdict": "supported", "words": "a higher number would make the human consensus more robust"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V6",
+      "details": [
+        {"detail": "The datasets did not record how long human raters took.", "verdict": "supported", "words": "the presented datasets do not contain information on how long it took the human raters to assess each publication and item individually and how long the consensus process took"},
+        {"detail": "Actual time savings from human–AI collaboration could not be measured from these data.", "verdict": "supported", "words": "This means the efficiency and potential time savings cannot be quantified."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V7",
+      "details": [
+        {"detail": "Prompts differed across the individual LLMs.", "verdict": "supported", "words": "differences in the prompts used"},
+        {"detail": "Prompt differences complicate direct model comparisons.", "verdict": "supported", "words": "complicate comparisons between individual LLMs"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    }
+  ]
+}

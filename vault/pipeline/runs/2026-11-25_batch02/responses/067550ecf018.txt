@@ -1,0 +1,16 @@
+{"picks": [
+{"node": "E-F1", "pick": "A", "reason": "A gives the Bradley-Terry scores for GPT-4 Turbo and the human reviewer under both human and GPT-4 judges; B covers only the human judges."},
+{"node": "E-F2", "pick": "B", "reason": "B is accurate (0.73 vs 0.27, and GPT-4 Turbo beating Claude 3 Opus in 0.73 of matches) and adds the intransitivity context."},
+{"node": "E-F3", "pick": "B", "reason": "B gives the correct coefficients and rank shift, and avoids A's '150' figure, which the lint flags as not on the card."},
+{"node": "E-F4", "pick": "B", "reason": "B is accurate and adds that the human-judge result points the same way (0.73 vs 0.27)."},
+{"node": "E-F5", "pick": "B", "reason": "B states that area-chair guidelines pushed the mean below the human mean, as the extraction does; A leaves that to be inferred from the numbers."},
+{"node": "E-F6", "pick": "B", "reason": "B conveys that novelty moved nearer humans while correctness dropped, matching the extraction; A lists numbers without that direction."},
+{"node": "E-F7", "pick": "A", "reason": "A states the directions accurately (lower means on correctness and recommendation, higher confidence); B's 'close' on correctness (2.81 vs 3.22) is looser."},
+{"node": "E-F8", "pick": "B", "reason": "B covers two dimensions (score explanation and author guidance) and states the GPT-4-as-rater contrast clearly."},
+{"node": "E-F9", "pick": "A", "reason": "A is accurate, notes that no denominator was reported, and reads far more easily; B fails the readability lint."},
+{"node": "E-F10", "pick": "B", "reason": "B adds the modified mean (~4.2) and the original baseline (~7.6), consistent with the -3.4 penalty."},
+{"node": "E-F11", "pick": "A", "reason": "Both are accurate; A covers the overclaiming drops and the unchanged-or-raised result concisely, while B's extra detail comes with a very poor readability grade (19.8)."},
+{"node": "E-F12", "pick": "B", "reason": "B includes the comparison direction (LLM overlap higher than human-human) and the maximum of 6 overlapping points, which A omits."},
+{"node": "E-F13", "pick": "B", "reason": "B includes the human-LLM vs human-human similarity values, which show no advantage for human-LLM, in addition to the 0.214 mean."},
+{"node": "E-F14", "pick": "B", "reason": "B gives the full 5/6/7 rating breakdown, all accurate; A omits the 7 and 5 proportions."}
+]}

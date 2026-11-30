@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F4",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The table labels the evaluation dataset only as NeurIPS, without a year, and the text does not specify the full 1–10 score scale.",
+      "reason": "The highlighted text and tables support the threshold of 6, the average F1 advantage over AI-Scientist and the human benchmark, and both reported significance thresholds."
+    }
+  ]
+}

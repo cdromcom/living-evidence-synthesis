@@ -1,0 +1,326 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "tripod-1",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "Assessing citation integrity in biomedical publications:",
+      "quote_end": "publications: corpus annotation and NLP models",
+      "locator": "Title"
+    },
+    {
+      "signal": "tripod-3a",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "Citation integrity errors are difficult to detect, because they",
+      "quote_end": "problem of inaccurate citations in a scalable manner.",
+      "locator": "Section 1 Introduction"
+    },
+    {
+      "signal": "tripod-3b",
+      "rating": "fully",
+      "page": 7,
+      "quote_start": "While the performance of the models are not yet",
+      "quote_end": "practices, contributing to increased rigor in scholarly communication.",
+      "locator": "Section 5 Conclusions"
+    },
+    {
+      "signal": "tripod-4",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "In this study, we aim to address this gap",
+      "quote_end": "models publicly available to enable further model development.",
+      "locator": "Section 1 Introduction"
+    },
+    {
+      "signal": "tripod-5a",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "We collected 100 highly-cited research articles available in full",
+      "quote_end": "searched PubMed for specific diseases (e.g. diabetes, COVID-19).",
+      "locator": "Section 2.1 Data collection and processing"
+    },
+    {
+      "signal": "tripod-5b",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "A total of 3063 citation instances corresponding 3420",
+      "quote_end": "(1.12 context and 1.24 evidence sentences per citation).",
+      "locator": "Section 3.1 Corpus statistics, Table 1"
+    },
+    {
+      "signal": "tripod-5c",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none"
+    },
+    {
+      "signal": "tripod-5d",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "After full texts of the citing articles were retrieved from",
+      "quote_end": "highlighted the citation marker of interest in the paragraph.",
+      "locator": "Section 2.1 Data collection and processing"
+    },
+    {
+      "signal": "tripod-5e",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "We excluded cases in which the relevant evidence was",
+      "quote_end": "or in Supplementary Material, which is fairly common.",
+      "locator": "Section 4.3 Limitations"
+    },
+    {
+      "signal": "tripod-6a",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "We evaluated two LLMs from OpenAI (GPT-3.5-turbo-0613 and",
+      "quote_end": "(GPT-3.5-turbo-0613 and GPT-4) for citation accuracy classification.",
+      "locator": "Section 2.5.4 In-context learning for citation accuracy classification"
+    },
+    {
+      "signal": "tripod-6b",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "Generative large language models (LLMs) have been shown to",
+      "quote_end": "(GPT-3.5-turbo-0613 and GPT-4) for citation accuracy classification.",
+      "locator": "Section 2.5.4 In-context learning for citation accuracy classification"
+    },
+    {
+      "signal": "tripod-6c",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "The prompt consists of a detailed task instruction along",
+      "quote_end": "for ACCURATE and IRRELEVANT, and two for NOT_ACCURATE).",
+      "locator": "Section 2.5.4 In-context learning for citation accuracy classification"
+    },
+    {
+      "signal": "tripod-6d",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "to return a prediction (ACCURATE, NOT_ACCURATE, or IRRELEVANT)",
+      "quote_end": "IRRELEVANT) along with their reasoning for the prediction.",
+      "locator": "Section 2.5.4 In-context learning for citation accuracy classification"
+    },
+    {
+      "signal": "tripod-6e",
+      "rating": "not-applicable",
+      "page": 5,
+      "quote_start": "to return a prediction (ACCURATE, NOT_ACCURATE, or IRRELEVANT)",
+      "quote_end": "IRRELEVANT) along with their reasoning for the prediction.",
+      "locator": "Section 2.5.4 In-context learning for citation accuracy classification"
+    },
+    {
+      "signal": "tripod-7a",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "We report standard evaluation metrics, precision, recall, and their",
+      "quote_end": "we report both micro- and macro-averaged results.",
+      "locator": "Section 2.6 Model evaluation"
+    },
+    {
+      "signal": "tripod-7b",
+      "rating": "fully",
+      "page": 6,
+      "quote_start": "Our primary focus is to identify citation errors (IRRELEVANT",
+      "quote_end": "Therefore, we consider this model our best model.",
+      "locator": "Section 3.3.3 Citation accuracy classification"
+    },
+    {
+      "signal": "tripod-7c",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "We consolidated our labels into the three categories used",
+      "quote_end": "ETIQUETTE to Refute; and IRRELEVANT to Not Enough Information.",
+      "locator": "Section 2.5.3 Citation accuracy classification using MultiVerS"
+    },
+    {
+      "signal": "tripod-7d",
+      "rating": "fully",
+      "page": 6,
+      "quote_start": "For example, OVERSIMPLIFY and NOT_SUBSTANTIATE can be viewed as",
+      "quote_end": "as they can pinpoint the error more precisely.",
+      "locator": "Section 4.1 Annotation"
+    },
+    {
+      "signal": "tripod-7e",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "The results for MultiVerS-based end-to-end models using various evidence",
+      "quote_end": "results with GPT-based approach are presented in Table 4.",
+      "locator": "Section 3.3.3 Citation accuracy classification, Table 4"
+    },
+    {
+      "signal": "tripod-8a",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "In the reference article, they were instructed to identify",
+      "quote_end": "indicated that there were no relevant or clear evidence segments.",
+      "locator": "Section 2.3 Corpus annotation"
+    },
+    {
+      "signal": "tripod-8b",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "We calculated average pairwise inter-annotator agreement using",
+      "quote_end": "to 0.37 in the second; accuracy labels: 0.18–0.31).",
+      "locator": "Section 3.2 Inter-annotator agreement"
+    },
+    {
+      "signal": "tripod-8c",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "Annotators were graduate and undergraduate students in life sciences",
+      "quote_end": "life sciences with experience in reading life sciences papers.",
+      "locator": "Section 2.3 Corpus annotation"
+    },
+    {
+      "signal": "tripod-9a",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "XML-like tags and markdown elements are used to",
+      "quote_end": "and an example are provided in the Supplementary Material.",
+      "locator": "Section 2.5.4 In-context learning for citation accuracy classification"
+    },
+    {
+      "signal": "tripod-9b",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "The prompt consists of a detailed task instruction along",
+      "quote_end": "for ACCURATE and IRRELEVANT, and two for NOT_ACCURATE).",
+      "locator": "Section 2.5.4 In-context learning for citation accuracy classification"
+    },
+    {
+      "signal": "tripod-10",
+      "rating": "not-applicable",
+      "page": 4,
+      "quote_start": "We evaluated two LLMs from OpenAI (GPT-3.5-turbo-0613 and",
+      "quote_end": "(GPT-3.5-turbo-0613 and GPT-4) for citation accuracy classification.",
+      "locator": "Section 2.5.4 In-context learning for citation accuracy classification"
+    },
+    {
+      "signal": "tripod-11",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "We performed additional experiments (fine-tuning, binary task formulation) with",
+      "quote_end": "mixed results (the results in Supplementary Material).",
+      "locator": "Section 4.2 NLP models"
+    },
+    {
+      "signal": "tripod-12",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none"
+    },
+    {
+      "signal": "tripod-13",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none"
+    },
+    {
+      "signal": "tripod-14a",
+      "rating": "fully",
+      "page": 8,
+      "quote_start": "This study was supported by the Office of Research",
+      "quote_end": "and Human Services (HHS) (grant number: ORIIR220073).",
+      "locator": "Funding"
+    },
+    {
+      "signal": "tripod-14b",
+      "rating": "fully",
+      "page": 7,
+      "quote_start": "No competing interest is declared.",
+      "quote_end": "No competing interest is declared.",
+      "locator": "Conflict of interest"
+    },
+    {
+      "signal": "tripod-14c",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none"
+    },
+    {
+      "signal": "tripod-14d",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none"
+    },
+    {
+      "signal": "tripod-14e",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "We make the corpus and the best-performing NLP model",
+      "quote_end": "model publicly available at https://github.com/ ScienceNLP-Lab/Citation-Integrity/.",
+      "locator": "Abstract, Availability and implementation"
+    },
+    {
+      "signal": "tripod-14f",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "The prompt template and an example are provided",
+      "quote_end": "example are provided in the Supplementary Material.",
+      "locator": "Section 2.5.4 In-context learning for citation accuracy classification"
+    },
+    {
+      "signal": "tripod-15",
+      "rating": "not-applicable",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none"
+    },
+    {
+      "signal": "tripod-16a",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "A total of 3063 citation instances corresponding 3420",
+      "quote_end": "per reference article was 22 (range: 5–29, IQR: 6).",
+      "locator": "Section 3.1 Corpus statistics"
+    },
+    {
+      "signal": "tripod-16b",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "The median number of citing articles per reference article",
+      "quote_end": "Table 1 shows the label distribution in the dataset.",
+      "locator": "Section 3.1 Corpus statistics, Table 1"
+    },
+    {
+      "signal": "tripod-16c",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none"
+    },
+    {
+      "signal": "tripod-16d",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "The first 30 reference articles (phases one and two)",
+      "quote_end": "(phases one and two) were included in calculation.",
+      "locator": "Section 2.4 Inter-annotator agreement calculation"
+    },
+    {
+      "signal": "tripod-18",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none"
+    }
+  ]
+}
+```

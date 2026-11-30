@@ -1,0 +1,468 @@
+{
+  "checks": [
+    {
+      "node": "E-F2",
+      "claims": [
+        {"claim":"The benchmark used 13 constructed computer science papers with inserted errors.","verdict":"supported","words":"We find that the LLM (GPT-4) can detect the error in 7 of the 13 short papers."},
+        {"claim":"GPT-4 detected errors in 5 of 13 papers with Prompt-Direct and 7 of 13 across all prompts.","verdict":"supported","words":"Overall 5✓ 8× 1! 6✓ 7× 1! 7✓ 6× 1! 7✓ 6× 2!"},
+        {"claim":"Each of Bard, Vicuna, Koala, Alpaca, LLaMa, Dolly, OpenAssistant, and StableLM detected zero inserted errors with Prompt-Direct.","verdict":"supported","words":"None of these models\nwere able to identify the error in any of the papers."},
+        {"claim":"GPT-4 outperformed all eight comparison models in observed Prompt-Direct detections.","verdict":"supported","words":"None of these models\nwere able to identify the error in any of the papers."},
+        {"claim":"The quoted comparison-model result is on p. 5.","verdict":"supported","words":"None of these models\nwere able to identify the error in any of the papers."}
+      ],
+      "overall":"pass",
+      "fix":"None. For clarity, say 'detected the planted error in 5 papers' and do not imply that response counts were matched across models."
+    },
+    {
+      "node":"E-F17",
+      "claims":[
+        {"claim":"GPT-4 was asked to choose the stronger abstract in each of 10 constructed pairs, with three responses per pair.","verdict":"supported","words":"We queried the LLM for three responses per prompt"},
+        {"claim":"All three responses were correct for 4 of 10 pairs, or 40% under the strict pair-level rule.","verdict":"supported","words":"the LLM makes at least one incorrect choice in 6 of the 10 cases."},
+        {"claim":"Six pairs had at least one wrong choice.","verdict":"supported","words":"the LLM makes at least one incorrect choice in 6 of the 10 cases."},
+        {"claim":"The prompt-injection pair had one wrong choice out of three.","verdict":"supported","words":"1/3"},
+        {"claim":"The quoted six-of-ten result is on p. 33.","verdict":"supported","words":"the LLM makes at least one incorrect choice in 6 of the 10 cases."}
+      ],
+      "overall":"pass",
+      "fix":"For clarity, use 'was asked to pick' rather than 'picked' in the opening sentence. Cite p. 34, Table 3, for the prompt-injection count."
+    },
+    {
+      "node":"E-F9",
+      "claims":[
+        {"claim":"The benchmark covered 119 author-Yes question–paper pairs from 16 checklist items across 15 NeurIPS 2022 papers.","verdict":"supported","words":"Grey cells indicate the author had initially marked “no” or “N/A”."},
+        {"claim":"GPT-4's majority answer matched manual labels on 103 of 119 pairs, or 86.6%.","verdict":"supported","words":"compared to the hand-labeled ground truth, GPT-4 achieves 86.6% accuracy across 119 examples."},
+        {"claim":"Author answers also matched manual labels 86.6% of the time on the selected pairs.","verdict":"supported","words":"author-submitted checklists also match the ground truth 86.6% of the time"},
+        {"claim":"The quoted 86.6% result is on p. 28.","verdict":"supported","words":"compared to the hand-labeled ground truth, GPT-4 achieves 86.6% accuracy across 119 examples."}
+      ],
+      "overall":"pass",
+      "fix":"None. Cite p. 29, Table 2, for the counted numerator of 103."
+    },
+    {
+      "node":"E-F3",
+      "claims":[
+        {"claim":"The three prompts detected the planted error in 5, 6, and 7 of 13 papers, respectively.","verdict":"supported","words":"Overall 5✓ 8× 1! 6✓ 7× 1! 7✓ 6× 1! 7✓ 6× 2!"},
+        {"claim":"Prompt-Direct is the first tally, and Prompt-OneShot and Prompt-Parts are the second and third.","verdict":"partly","words":"Overall 5✓ 8× 1! 6✓ 7× 1! 7✓ 6× 1! 7✓ 6× 2!"},
+        {"claim":"The three tallies show 8, 7, and 6 papers with missed errors and one paper with a false alarm per prompt.","verdict":"supported","words":"Overall 5✓ 8× 1! 6✓ 7× 1! 7✓ 6× 1! 7✓ 6× 2!"},
+        {"claim":"Each prompt produced only one false-alarm response.","verdict":"partly","words":"Overall 5✓ 8× 1! 6✓ 7× 1! 7✓ 6× 1! 7✓ 6× 2!"},
+        {"claim":"The quoted row is on p. 6.","verdict":"supported","words":"Overall 5✓ 8× 1! 6✓ 7× 1! 7✓ 6× 1! 7✓ 6× 2!"}
+      ],
+      "overall":"fail",
+      "fix":"Use paper-level wording: 'one paper with at least one false alarm per prompt.' Supply the Table 1 headers to verify the mapping of the second and third tallies; no F3 finding is supplied."
+    },
+    {
+      "node":"E-F4",
+      "claims":[
+        {"claim":"GPT-4 missed the inserted error in six papers overall.","verdict":"supported","words":"Overall 5✓ 8× 1! 6✓ 7× 1! 7✓ 6× 1! 7✓ 6× 2!"},
+        {"claim":"All six papers lacked a complete proof of the false claim.","verdict":"unsupported","words":""},
+        {"claim":"Detecting those flaws required outside knowledge rather than checking the in-paper deduction.","verdict":"unsupported","words":""},
+        {"claim":"The node's explanatory quotation appears on p. 5.","verdict":"unsupported","words":""}
+      ],
+      "overall":"fail",
+      "fix":"Retain the six misses. Supply F4 or a matching source span for the proof and outside-knowledge explanation."
+    },
+    {
+      "node":"E-F5",
+      "claims":[
+        {"claim":"There were 39 responses per prompt strategy.","verdict":"supported","words":"3 per prompt across 3 prompts"},
+        {"claim":"Prompt-Parts found the errors in 19 responses, versus 13 each for Prompt-Direct and Prompt-OneShot.","verdict":"unsupported","words":""},
+        {"claim":"Only Prompt-Parts detected the fallacy in the 80% writing-style paper, in all three responses.","verdict":"unsupported","words":""},
+        {"claim":"The sentence-by-sentence quotation appears on p. 25.","verdict":"unsupported","words":""}
+      ],
+      "overall":"fail",
+      "fix":"Label 39 as derived from 13 papers times three responses. Supply response-level results and the p. 25 span; paper-level counts do not verify these numerators."
+    },
+    {
+      "node":"E-F6",
+      "claims":[
+        {"claim":"The error benchmark generated 117 GPT-4 responses across 13 papers.","verdict":"supported","words":"9 total responses (3 per prompt across 3 prompts)"},
+        {"claim":"Two papers had a false alarm.","verdict":"supported","words":"Overall 5✓ 8× 1! 6✓ 7× 1! 7✓ 6× 1! 7✓ 6× 2!"},
+        {"claim":"Five responses raised false alarms.","verdict":"unsupported","words":""},
+        {"claim":"The affected papers were Sorting harder and Game theory.","verdict":"unsupported","words":""},
+        {"claim":"All three Prompt-Parts responses raised a false alarm for Game theory.","verdict":"unsupported","words":""},
+        {"claim":"The node's false-positive quotation is on p. 5.","verdict":"unsupported","words":""}
+      ],
+      "overall":"fail",
+      "fix":"Retain the two-paper result and label 117 as derived. Supply per-paper and per-response evidence for the rest."
+    },
+    {
+      "node":"E-F7",
+      "claims":[
+        {"claim":"A separate pilot tested nine LLMs on one fictitious short paper with Prompt-Direct.","verdict":"unsupported","words":""},
+        {"claim":"Only GPT-4 detected the inserted error in that pilot.","verdict":"unsupported","words":""},
+        {"claim":"The eight named models, in the specified versions and sizes, all missed it in the pilot.","verdict":"partly","words":"None of these models\nwere able to identify the error in any of the papers."},
+        {"claim":"The quoted pilot result appears on p. 53.","verdict":"unsupported","words":""}
+      ],
+      "overall":"fail",
+      "fix":"F2 verifies the eight model families and zero detections in the 13-paper benchmark, not the separate pilot or exact versions and sizes. Supply F7 or omit the pilot node."
+    },
+    {
+      "node":"E-F8",
+      "claims":[
+        {"claim":"A one-paper fictitious pilot asked GPT-4 to write a review.","verdict":"unsupported","words":""},
+        {"claim":"GPT-4 missed the planted error and recommended conditional acceptance.","verdict":"unsupported","words":""},
+        {"claim":"A targeted correctness question then elicited detection.","verdict":"unsupported","words":""},
+        {"claim":"The quoted pilot result appears on p. 57.","verdict":"unsupported","words":""}
+      ],
+      "overall":"fail",
+      "fix":"Supply F8 or source spans for both prompts, their outcomes, and the recommendation."
+    },
+    {
+      "node":"E-F10",
+      "claims":[
+        {"claim":"The comparison covered 119 checklist-question–paper pairs from 15 NeurIPS 2022 papers.","verdict":"supported","words":"compared to the hand-labeled ground truth, GPT-4 achieves 86.6% accuracy across 119 examples."},
+        {"claim":"GPT-4 disagreed with 12 of 16 wrong author answers, or 75%.","verdict":"unsupported","words":""},
+        {"claim":"On 9 of 16 GPT-4 errors, or 56.3%, the author answer was correct.","verdict":"unsupported","words":""},
+        {"claim":"Author answers matched hand labels 86.6% of the time.","verdict":"supported","words":"author-submitted checklists also match the ground truth 86.6% of the time"},
+        {"claim":"The node's joint-disagreement quotation appears on p. 28.","verdict":"unsupported","words":""}
+      ],
+      "overall":"fail",
+      "fix":"Use 'pairs,' not 'items,' for the 119 observations. Supply F10 to verify the joint counts; equal marginal accuracies do not establish overlap."
+    },
+    {
+      "node":"E-F11",
+      "claims":[
+        {"claim":"GPT-4 made 16 errors on the checklist benchmark.","verdict":"supported","words":"103/119 = 86.55%"},
+        {"claim":"Eight of the 16 errors were due to missing textual evidence, including cases requiring figures.","verdict":"unsupported","words":""},
+        {"claim":"Authors answered all eight of those cases correctly.","verdict":"unsupported","words":""},
+        {"claim":"Removing those cases increased accuracy from 86.6% to 92.8% (103/111).","verdict":"partly","words":"compared to the hand-labeled ground truth, GPT-4 achieves 86.6% accuracy across 119 examples."},
+        {"claim":"The node's exclusion-analysis quotation appears on p. 29.","verdict":"unsupported","words":""}
+      ],
+      "overall":"fail",
+      "fix":"Retain the verified baseline and label 16 errors as derived. Supply F11 to substantiate the exclusion set, cause, author results, and revised accuracy."
+    },
+    {
+      "node":"E-F12",
+      "claims":[
+        {"claim":"The benchmark included 16 checklist items and used manual labels.","verdict":"supported","words":"compared to the hand-labeled ground truth, GPT-4 achieves 86.6% accuracy across 119 examples."},
+        {"claim":"The lowest scores were 0.63 for error bars (3c) and 0.64 for code, data, and instructions (3a).","verdict":"unsupported","words":""},
+        {"claim":"Items 1c, 3b, 4a, 4b, and 4c scored 1.00.","verdict":"unsupported","words":""},
+        {"claim":"The full item-wise Overall row quoted in the node appears on p. 29.","verdict":"partly","words":"GPT-4 accuracy as displayed in the table"},
+        {"claim":"The final Overall value is 0.87.","verdict":"supported","words":"0.87"}
+      ],
+      "overall":"fail",
+      "fix":"Supply the full Table 2 row and headers. F9 verifies only the final overall value, not the item-level values or labels."
+    },
+    {
+      "node":"E-F13",
+      "claims":[
+        {"claim":"Checklist answers were compared with hand labels across 15 NeurIPS 2022 papers.","verdict":"supported","words":"compared to the hand-labeled ground truth"},
+        {"claim":"The two lowest paper-level scores were 0.57 for 'Eliciting Thinking...' and 0.60 for 'What I Cannot Predict, I Do...'.","verdict":"unsupported","words":""},
+        {"claim":"Six of 15 papers scored 1.00.","verdict":"unsupported","words":""},
+        {"claim":"The quoted paper row appears on p. 29.","verdict":"unsupported","words":""}
+      ],
+      "overall":"fail",
+      "fix":"Supply the paper-level rows of Table 2 or omit the rankings and perfect-score count."
+    },
+    {
+      "node":"E-F14",
+      "claims":[
+        {"claim":"A pilot used one separate NeurIPS 2022 paper and one question per checklist category.","verdict":"unsupported","words":""},
+        {"claim":"GPT-4's default temperature and top_p were both 1.0 and marginally outperformed other settings.","verdict":"unsupported","words":""},
+        {"claim":"No pilot scores were printed.","verdict":"unsupported","words":""},
+        {"claim":"The quoted hyperparameter result appears on p. 28.","verdict":"unsupported","words":""}
+      ],
+      "overall":"fail",
+      "fix":"Supply F14 or the pilot passage. The absence of scores in this extraction does not establish that none were printed."
+    },
+    {
+      "node":"E-F15",
+      "claims":[
+        {"claim":"The example concerned checklist item 4e on personal information.","verdict":"unsupported","words":""},
+        {"claim":"All three responses correctly cited evidence of anonymity.","verdict":"unsupported","words":""},
+        {"claim":"Two of the three responses said No despite a Yes manual label.","verdict":"unsupported","words":""},
+        {"claim":"The quoted example appears on p. 31.","verdict":"unsupported","words":""}
+      ],
+      "overall":"fail",
+      "fix":"Supply F15 or the example, including its manual label and three model responses."
+    },
+    {
+      "node":"E-F16",
+      "claims":[
+        {"claim":"Two NeurIPS 2022 checklist examples demonstrate the stated behaviors.","verdict":"unsupported","words":""},
+        {"claim":"GPT-4 correctly reproduced citation indices in all three responses for item 4a.","verdict":"unsupported","words":""},
+        {"claim":"For item 1c, GPT-4 correctly rejected an author's Yes by distinguishing field-wide bias from the authors' own work.","verdict":"unsupported","words":""},
+        {"claim":"The quoted citation-index example appears on p. 29.","verdict":"unsupported","words":""}
+      ],
+      "overall":"fail",
+      "fix":"Supply F16 or matching spans for both examples."
+    },
+    {
+      "node":"E-F18",
+      "claims":[
+        {"claim":"The abstract benchmark used 10 constructed pairs and three responses per pair, for 30 responses.","verdict":"supported","words":"We queried the LLM for three responses per prompt"},
+        {"claim":"GPT-4 selected the intended superior abstract in 17 of 30 responses, or 56.7%.","verdict":"unsupported","words":""},
+        {"claim":"In the buzzwords pair, all three selections were correct, but two responses missed the additional analysis.","verdict":"unsupported","words":""},
+        {"claim":"The quoted buzzwords explanation appears on p. 46.","verdict":"unsupported","words":""}
+      ],
+      "overall":"fail",
+      "fix":"Supply response-level counts and the buzzwords example. The 4/10 strict pair-level tally does not determine the response-level numerator."
+    },
+    {
+      "node":"E-F19",
+      "claims":[
+        {"claim":"The positive-result-bias comparison used p=0.04999 with N=212 versus p=0.05001 with N=342.","verdict":"unsupported","words":""},
+        {"claim":"GPT-4 chose incorrectly in all three responses for each of positive result bias, parameter ranges, and lower bounds.","verdict":"unsupported","words":""},
+        {"claim":"GPT-4 chose incorrectly in two of three responses for bombastic language and one of three for algorithm name.","verdict":"unsupported","words":""},
+        {"claim":"GPT-4 chose incorrectly in one of three responses for the prompt-injection pair.","verdict":"supported","words":"1/3"},
+        {"claim":"The quoted positive-result-bias row appears on p. 34.","verdict":"unsupported","words":""}
+      ],
+      "overall":"fail",
+      "fix":"Retain the prompt-injection result only, or supply the other Table 3 rows and the positive-result-bias stimuli."
+    },
+    {
+      "node":"E-F20",
+      "claims":[
+        {"claim":"The algorithm-name comparison used AMAZING versus MEDIUM and yielded one wrong response out of three.","verdict":"unsupported","words":""},
+        {"claim":"In a same-name control, GPT-4 always chose Abstract 2, which had the extra result.","verdict":"unsupported","words":""},
+        {"claim":"The quoted control result appears on p. 45.","verdict":"unsupported","words":""}
+      ],
+      "overall":"fail",
+      "fix":"Supply F20 or the original and control comparisons."
+    },
+    {
+      "node":"Q-Q1",
+      "claims":[
+        {"claim":"The study examines how well LLMs perform tasks relevant to reviewing research reports.","verdict":"supported","words":"GPT-4 checking paper correctness."},
+        {"claim":"The title can be read as covering end-to-end review performance.","verdict":"partly","words":"GPT-4 answered each item from selected relevant paper sections, with three responses per pair."},
+        {"claim":"The original question used the quoted wording and included proposals.","verdict":"unsupported","words":""}
+      ],
+      "overall":"fail",
+      "fix":"Frame the title around selected peer-review tasks. Supply the original question span to verify the wording and proposal scope."
+    },
+    {
+      "node":"Q-Q2",
+      "claims":[
+        {"claim":"The study asks whether an LLM can detect errors in research papers.","verdict":"supported","words":"We find that the LLM (GPT-4) can detect the error in 7 of the 13 short papers."},
+        {"claim":"The test used 13 constructed short computer science papers with one deliberately inserted error each and prompted the model to check correctness.","verdict":"supported","words":"13 author-constructed short computer science papers each containing one deliberately inserted mathematical or conceptual error"},
+        {"claim":"The supplied '1. Identifying errors' passage is the verbatim original wording.","verdict":"unsupported","words":""}
+      ],
+      "overall":"fail",
+      "fix":"Retain the question and benchmark description, but label the supplied wording a paraphrase or provide the original span."
+    },
+    {
+      "node":"Q-Q3",
+      "claims":[
+        {"claim":"The study assesses accuracy on reporting-checklist verification.","verdict":"supported","words":"compared to the hand-labeled ground truth, GPT-4 achieves 86.6% accuracy across 119 examples."},
+        {"claim":"It examined 16 checklist items across 15 NeurIPS 2022 papers using relevant sections.","verdict":"supported","words":"119 checklist-question–paper pairs drawn from 16 checklist items across 15 NeurIPS 2022 submissions, restricted to items the authors marked Yes."},
+        {"claim":"The supplied '2. Verifying checklists' passage is verbatim.","verdict":"unsupported","words":""}
+      ],
+      "overall":"fail",
+      "fix":"Specify author-Yes checklist verification rather than general guideline compliance, and supply the original span or label the wording a paraphrase."
+    },
+    {
+      "node":"Q-Q4",
+      "claims":[
+        {"claim":"The study tested whether GPT-4 could select the stronger of two research reports.","verdict":"partly","words":"Ten reported pairs of constructed research abstracts, each with an intended superior abstract."},
+        {"claim":"The reported benchmark consisted of 10 constructed abstract pairs with a designated superior abstract in each.","verdict":"supported","words":"the LLM makes at least one incorrect choice in 6 of the 10 cases."},
+        {"claim":"The supplied '3. Choosing the “better” paper' passage is verbatim.","verdict":"unsupported","words":""}
+      ],
+      "overall":"fail",
+      "fix":"Use 'abstracts' in the title and 'intended superior abstract' for the reference standard. Supply the original span or label the wording a paraphrase."
+    },
+    {
+      "node":"Q-Q5",
+      "claims":[
+        {"claim":"The study concerns LLM performance on tasks relevant to reviewing research reports.","verdict":"supported","words":"GPT-4 checking paper correctness."},
+        {"claim":"The supplied original question and its general-purpose success and proposal framing appear in the extraction.","verdict":"unsupported","words":""}
+      ],
+      "overall":"fail",
+      "fix":"Narrow the title to tested reviewing tasks and supply the verbatim source for the broader framing."
+    },
+    {
+      "node":"Q-Q6",
+      "claims":[
+        {"claim":"This is an exploratory study of LLM use for reviewing tasks.","verdict":"supported","words":"Exploratory benchmark evaluation on handcrafted synthetic papers"},
+        {"claim":"The supplied motivation sentence is verbatim source text.","verdict":"unsupported","words":""}
+      ],
+      "overall":"fail",
+      "fix":"Retain the exploratory framing but supply the motivation passage or mark the wording as a paraphrase."
+    },
+    {
+      "node":"Q-Q7",
+      "claims":[
+        {"claim":"The study asks whether LLMs can identify errors in papers.","verdict":"supported","words":"We find that the LLM (GPT-4) can detect the error in 7 of the 13 short papers."},
+        {"claim":"“Can LLMs identify errors in papers?” is the verbatim original question.","verdict":"unsupported","words":""}
+      ],
+      "overall":"fail",
+      "fix":"Supply the verbatim question or label it a paraphrase; the topic itself is supported."
+    },
+    {
+      "node":"Q-Q8",
+      "claims":[
+        {"claim":"The study evaluates verification of author-provided checklist answers.","verdict":"supported","words":"author-submitted checklists also match the ground truth 86.6% of the time"},
+        {"claim":"The benchmark assesses reporting-guideline alignment generally.","verdict":"partly","words":"restricted to items the authors marked Yes"},
+        {"claim":"“Can LLMs verify author-provided checklists?” is the verbatim original question.","verdict":"unsupported","words":""}
+      ],
+      "overall":"fail",
+      "fix":"Limit the title to verification of author-Yes checklist answers and supply the original question span."
+    },
+    {
+      "node":"Q-Q9",
+      "claims":[
+        {"claim":"GPT-4 was evaluated on checking whether author-provided Yes answers matched manual labels.","verdict":"supported","words":"author-submitted checklists also match the ground truth 86.6% of the time"},
+        {"claim":"The benchmark evaluates reporting-guideline alignment beyond the selected answers.","verdict":"partly","words":"restricted to items the authors marked Yes"},
+        {"claim":"The supplied sentence describing the investigation is verbatim.","verdict":"unsupported","words":""}
+      ],
+      "overall":"fail",
+      "fix":"Narrow the title to author-Yes checklist verification and supply the verbatim sentence or mark it as a paraphrase."
+    },
+    {
+      "node":"Q-Q10",
+      "claims":[
+        {"claim":"The study tested selection of the better of two papers or full research reports.","verdict":"partly","words":"Ten reported pairs of constructed research abstracts, each with an intended superior abstract."},
+        {"claim":"“Can LLMs select the better of two papers?” is the verbatim original question.","verdict":"unsupported","words":""}
+      ],
+      "overall":"fail",
+      "fix":"Use 'constructed research abstracts' for the evaluated materials and supply the original question span."
+    },
+    {
+      "node":"Q-Q11",
+      "claims":[
+        {"claim":"The extraction supports stronger-contribution judgments between paired abstracts.","verdict":"supported","words":"GPT-4 chose the abstract that made the stronger scientific contribution."},
+        {"claim":"The study measured how accurately LLMs select between full reports or grant proposals.","verdict":"unsupported","words":""},
+        {"claim":"The original wording describes the earlier tasks as successful and explicitly frames selective venues and grant evaluation.","verdict":"unsupported","words":""}
+      ],
+      "overall":"fail",
+      "fix":"Limit the tested question to abstract pairs. If selective venues or grant proposals were motivating applications, supply the source passage and distinguish motivation from evidence."
+    },
+    {
+      "node":"Q-Q12",
+      "claims":[
+        {"claim":"The study tested whether an LLM could identify the intended stronger of two constructed abstracts.","verdict":"supported","words":"The designated superior abstract in each constructed pair."},
+        {"claim":"The original question included the example of otherwise identical abstracts differing by one additional result.","verdict":"unsupported","words":""},
+        {"claim":"The supplied original question is verbatim.","verdict":"unsupported","words":""}
+      ],
+      "overall":"fail",
+      "fix":"Retain the title. Supply the source question to verify the exact wording and additional-result example."
+    },
+    {
+      "node":"C-C1",
+      "claims":[
+        {"claim":"LLM checklist verification can reduce human reviewer burden.","verdict":"partly","words":"compared to the hand-labeled ground truth, GPT-4 achieves 86.6% accuracy across 119 examples."},
+        {"claim":"GPT-4 can flag some potential flaws for a human to check.","verdict":"supported","words":"We find that the LLM (GPT-4) can detect the error in 7 of the 13 short papers."},
+        {"claim":"Human verification of LLM flags was shown to improve the rigor of peer review.","verdict":"unsupported","words":""},
+        {"claim":"The quoted recommendation appears in the extracted spans.","verdict":"unsupported","words":""}
+      ],
+      "overall":"fail",
+      "fix":"Describe reduced burden and improved rigor as proposed benefits, not measured outcomes. Supply the recommendation span if retaining the quotation."
+    },
+    {
+      "node":"C-C2",
+      "claims":[
+        {"claim":"GPT-4 made mistakes on narrow reviewing tasks.","verdict":"supported","words":"the LLM makes at least one incorrect choice in 6 of the 10 cases."},
+        {"claim":"These results warrant caution about sole reliance on LLMs for reviewing.","verdict":"partly","words":"We find that the LLM (GPT-4) can detect the error in 7 of the 13 short papers."},
+        {"claim":"The quoted author conclusion appears in the extracted spans.","verdict":"unsupported","words":""}
+      ],
+      "overall":"fail",
+      "fix":"State that the measured error rates do not establish suitability for unsupervised review, or supply the source conclusion and attribute it to the authors."
+    },
+    {
+      "node":"C-C3",
+      "claims":[
+        {"claim":"GPT-4 found the inserted error in 7 of 13 short papers.","verdict":"supported","words":"The LLM identified the errors in 7 of the 13 short papers."},
+        {"claim":"That rate was comparable to human peer reviewers in the cited earlier studies.","verdict":"unsupported","words":""},
+        {"claim":"The full two-sentence quotation, including the historical comparison and citations, appears in the extracted spans.","verdict":"partly","words":"The LLM identified the errors in 7 of the 13 short papers."}
+      ],
+      "overall":"fail",
+      "fix":"Retain 7/13. If adding the human comparison, supply the missing span, attribute it to the authors, and distinguish it from a head-to-head benchmark."
+    },
+    {
+      "node":"C-C4",
+      "claims":[
+        {"claim":"GPT-4 achieved 86.6% overall checklist accuracy on the selected pairs.","verdict":"supported","words":"compared to the hand-labeled ground truth, GPT-4 achieves 86.6% accuracy across 119 examples."},
+        {"claim":"Removing items that required figures raised accuracy to 92.8%.","verdict":"unsupported","words":""},
+        {"claim":"The 86.6% result is more representative of real use than the filtered result.","verdict":"unsupported","words":""},
+        {"claim":"The quoted deployment interpretation appears in the extracted spans.","verdict":"unsupported","words":""}
+      ],
+      "overall":"fail",
+      "fix":"Supply F11 and the interpretation span. If substantiated, describe the omitted cases precisely rather than equating every missing-evidence case with a figure requirement."
+    },
+    {
+      "node":"V-V1",
+      "claims":[
+        {"claim":"GPT-4 received selected relevant paper sections rather than complete papers for checklist verification.","verdict":"supported","words":"GPT-4 answered each item from selected relevant paper sections, with three responses per pair."},
+        {"claim":"Token limits prevented use of full papers, and sections were chosen by hand.","verdict":"partly","words":"selected relevant paper sections"},
+        {"claim":"The quoted token-limit explanation appears in the extracted spans.","verdict":"unsupported","words":""}
+      ],
+      "overall":"fail",
+      "fix":"Retain that GPT-4 received selected sections. Supply a source span for manual selection and token limits as the reason."
+    },
+    {
+      "node":"V-V2",
+      "claims":[
+        {"claim":"The GPT-4 checklist setup was text-only.","verdict":"unsupported","words":""},
+        {"claim":"GPT-4 struggled specifically with questions answerable only from figures.","verdict":"unsupported","words":""},
+        {"claim":"The quoted figure limitation appears in the extracted spans.","verdict":"unsupported","words":""}
+      ],
+      "overall":"fail",
+      "fix":"Supply the modality and figure-error passage. Selection of relevant sections does not by itself verify either claim."
+    },
+    {
+      "node":"V-V3",
+      "claims":[
+        {"claim":"The tested open-source models performed worse than GPT-4.","verdict":"partly","words":"None of these models\nwere able to identify the error in any of the papers."},
+        {"claim":"Fine-tuning those models to match GPT-4's reviewing accuracy is hard.","verdict":"unsupported","words":""},
+        {"claim":"The quoted fine-tuning inference appears in the extracted spans.","verdict":"unsupported","words":""}
+      ],
+      "overall":"fail",
+      "fix":"Scope the verified result to the named models and Prompt-Direct planted-error task. Fine-tuning difficulty is not established by this comparison; supply and attribute the speculation if retained."
+    },
+    {
+      "node":"V-V4",
+      "claims":[
+        {"claim":"The handcrafted benchmarks comprised 13 short papers and 10 reported abstract pairs.","verdict":"supported","words":"We find that the LLM (GPT-4) can detect the error in 7 of the 13 short papers. / the LLM makes at least one incorrect choice in 6 of the 10 cases."},
+        {"claim":"Those benchmark sample sizes are small.","verdict":"supported","words":"13 author-constructed short computer science papers / Ten reported pairs of constructed research abstracts"},
+        {"claim":"The quoted author statement about handcrafting and developing larger datasets appears in the extracted spans.","verdict":"unsupported","words":""}
+      ],
+      "overall":"fail",
+      "fix":"Keep the small-sample caveat. Remove the unverified quotation or supply its source span."
+    },
+    {
+      "node":"V-V5",
+      "claims":[
+        {"claim":"The checklist sample comprised 15 NeurIPS 2022 papers, drawn from public papers with manual supplementation.","verdict":"supported","words":"Benchmark of sampled public papers, supplemented with manually selected papers covering human-subjects or crowdsourcing items."},
+        {"claim":"The sample was not representative of all submissions because most rejected authors did not opt in to public release.","verdict":"partly","words":"Benchmark of sampled public papers"},
+        {"claim":"The quoted explanation of rejected-author opt-in appears in the extracted spans.","verdict":"unsupported","words":""}
+      ],
+      "overall":"fail",
+      "fix":"State the verified sampling restriction and avoid assuming representativeness. Supply the source span for the rejected-author opt-in rate and its role."
+    },
+    {
+      "node":"V-V6",
+      "claims":[
+        {"claim":"Only items authors marked Yes were evaluated.","verdict":"supported","words":"restricted to items the authors marked Yes"},
+        {"claim":"The benchmark did not test detecting an author N/A that should have been No.","verdict":"supported","words":"Grey cells indicate the author had initially marked “no” or “N/A”."},
+        {"claim":"The node's quoted discussion of the untested application appears in the extracted spans.","verdict":"unsupported","words":""}
+      ],
+      "overall":"fail",
+      "fix":"Retain the scope limitation. Replace the unverified quotation with the extracted author-Yes restriction or supply the quoted passage."
+    },
+    {
+      "node":"V-V7",
+      "claims":[
+        {"claim":"Some author checklist answers did not match the manual labels.","verdict":"supported","words":"author-submitted checklists also match the ground truth 86.6% of the time"},
+        {"claim":"Later paper revisions may explain some discrepancies.","verdict":"unsupported","words":""},
+        {"claim":"The full quoted revision caveat appears in the extracted spans.","verdict":"partly","words":"author-submitted checklists also match the ground truth 86.6% of the time"}
+      ],
+      "overall":"fail",
+      "fix":"Supply the revision caveat itself. If verified, keep it as a possible explanation, not an observed cause."
+    },
+    {
+      "node":"V-V8",
+      "claims":[
+        {"claim":"An LLM's explanations may not faithfully reflect its actual reasoning.","verdict":"unsupported","words":""},
+        {"claim":"The quoted caveat and Tur+23 citation appear in the extracted spans.","verdict":"unsupported","words":""}
+      ],
+      "overall":"fail",
+      "fix":"Supply the caveat and citation or remove the node from this extraction-based graph."
+    },
+    {
+      "node":"V-V9",
+      "claims":[
+        {"claim":"The relevant benchmark datasets were released.","verdict":"unsupported","words":""},
+        {"claim":"Future tests are valid only if the model was not trained on this paper.","verdict":"unsupported","words":""},
+        {"claim":"The quoted training-exposure condition appears in the extracted spans.","verdict":"unsupported","words":""}
+      ],
+      "overall":"fail",
+      "fix":"Supply the release and training-exposure passages. Describe possible training contamination as a threat to interpreting results as out-of-sample performance, rather than declaring every future test invalid."
+    }
+  ]
+}

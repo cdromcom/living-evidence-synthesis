@@ -1,0 +1,13 @@
+{
+  "checks": [
+    {
+      "id": "F23",
+      "whole_quote": true,
+      "quote_matches": true,
+      "table_or_figure_supports": true,
+      "supports_statement": false,
+      "overall": "cannot_verify",
+      "reason": "The visible row pairs Keyword Retrieval with 5.17%, but the crop does not show the accuracy header, all comparison rows, or enough context to verify the Semantic Scholar setup, the absence of embedding filtering and LLM re-ranking, or the 'not novel' prediction task on the 58-idea ablation set."
+    }
+  ]
+}

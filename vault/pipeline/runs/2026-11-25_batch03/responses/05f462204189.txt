@@ -1,0 +1,29 @@
+```json
+{"ratings": [
+{"signal": "construct-validity", "rating": "some-concerns", "quote": "While their RoB assessment is certainly not a reference standard and can be quite poor for some domains such as confounding", "locator": "Discussion, p.4"},
+{"signal": "internal-validity", "rating": "high-risk", "quote": "We also had to use ChatGPT to translate a few studies published in languages other than English, truncate text when it was too lengthy and convert files format, all may have affected RoB judgements.", "locator": "Discussion, p.4"},
+{"signal": "external-validity", "rating": "some-concerns", "quote": "We limited our search to SRs conducted by Cochrane in the field of medicine that were fully published.", "locator": "Methods, p.2"},
+{"signal": "statistical-rigor", "rating": "high-risk", "quote": "Kendall agreement coefficient was highest for the domains of ‘Participant Selection’, ‘Missing Data’ and ‘Measurement of Outcomes’, suggesting moderate agreement in these domains.", "locator": "Results, p.2, Table 1"},
+{"signal": "reproducibility", "rating": "some-concerns", "quote": "In some cases, we had to truncate the text as necessary without compromising the ROBINS-I assessment.", "locator": "Framework for incorporating LLM’s in a systematic review, p.3, Table 2"},
+{"signal": "baseline-adequacy", "rating": "partial", "quote": "We measured the agreement between Cochrane reviewers and GPT-4 comparing the ordinal judgements about RoB using raw per cent agreement, weighted Cohen’s kappa and Kendall’s τ for correlation.", "locator": "Methods, p.2"},
+{"signal": "human-baseline", "rating": "partial", "quote": "the rigorous and multidomain evaluation conducted by pairs of independent reviewers in these reviews makes them a reasonable comparison for novel LLM application.", "locator": "Discussion, p.4"},
+{"signal": "train-dev-test", "rating": "not-addressed", "quote": "The processes of data entry and prompt development were done iteratively until data were appropriately uploaded and a sensical output was obtained (ie, these processes were not prespecified).", "locator": "Methods, p.2"},
+{"signal": "ablation-experiments", "rating": "not-addressed", "quote": "none", "locator": "Results, p.2"},
+{"signal": "prompt-engineering", "rating": "addressed", "quote": "Prompts used to instruct ChatGPT are presented in the appendix.", "locator": "Methods, p.2"},
+{"signal": "confidence-intervals", "rating": "not-addressed", "quote": "none", "locator": "Results, p.2, Table 1"},
+{"signal": "chance-corrected-metrics", "rating": "addressed", "quote": "We found that the weighted kappa coefficient was low across all domains which likely reflects the skewed distribution of the ratings.", "locator": "Discussion, p.3"},
+{"signal": "multiple-comparisons", "rating": "not-addressed", "quote": "none", "locator": "Methods, p.2"},
+{"signal": "data-leakage", "rating": "not-addressed", "quote": "none", "locator": "Methods, p.2"},
+{"signal": "statistical-power", "rating": "not-addressed", "quote": "none", "locator": "Methods, p.2"},
+{"signal": "effect-size", "rating": "addressed", "quote": "Raw agreement about the overall risk of bias across domains was 61% (Kendall coefficient=0.35).", "locator": "Abstract, p.1"},
+{"signal": "exact-p-values", "rating": "not-addressed", "quote": "none", "locator": "Results, p.2, Table 1"},
+{"signal": "spin", "rating": "partial", "quote": "its ability to assist in complex tasks under human supervision makes it a promising tool for assessing RoB in systematic reviews.", "locator": "Conclusion, p.4"},
+{"signal": "registration", "rating": "not-disclosed", "quote": "none", "locator": "Methods, p.2"},
+{"signal": "protocol", "rating": "not-disclosed", "quote": "none", "locator": "Methods, p.2"},
+{"signal": "ethical-approval", "rating": "not-applicable", "quote": "Ethics approval Not applicable.", "locator": "Ethics approval, p.4"},
+{"signal": "funding-disclosure", "rating": "disclosed", "quote": "The authors have not declared a specific grant for this research from any funding agency in the public, commercial or not-for-profit sectors.", "locator": "Funding, p.4"},
+{"signal": "coi-disclosure", "rating": "disclosed", "quote": "Competing interests None declared.", "locator": "Competing interests, p.4"},
+{"signal": "code-check", "rating": "not-addressed", "quote": "none", "locator": "Methods, p.2"},
+{"signal": "data-repo-check", "rating": "not-addressed", "quote": "Analysed datasheet is available upon request.", "locator": "Data availability statement, p.4"}
+]}
+```

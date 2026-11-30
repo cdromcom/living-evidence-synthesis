@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F3",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The number of human expert evaluators (5) and the sample size (200 papers).",
+      "reason": "The full quoted text and all four quoted table rows are visible, and they confirm that GAR ranks first at 0.143, ahead of human reviewers at 0.112 and all four baselines at or below 0."
+    }
+  ]
+}

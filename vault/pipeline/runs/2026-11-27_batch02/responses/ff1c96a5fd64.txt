@@ -1,0 +1,85 @@
+{
+  "ratings": [
+    {
+      "signal": "reproducibility",
+      "rating": "some-concerns",
+      "page": 2,
+      "quote_start": "The supplementary materials consist of 20 Appendices",
+      "quote_end": "review questions and scores, evaluation results, and code.",
+      "locator": "Section 1, Introduction",
+      "reason": "The appendices provide model identifiers, prompt examples, and ranking code, but not the exact evaluation sample and complete generation and judging inputs needed for an end-to-end replication."
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "addressed",
+      "page": 4,
+      "quote_start": "Each paper was randomly assigned two reviewers",
+      "quote_end": "The human reviews were obtained from OpenReview submissions.",
+      "locator": "Section 3, Anonymous Human and LLM Evaluation",
+      "reason": "Authentic human reviews and four distinct LLMs provide relevant comparators for the main blinded, same-paper evaluation."
+    },
+    {
+      "signal": "effect-size",
+      "rating": "addressed",
+      "page": 5,
+      "quote_start": "The resulting Bradley Terry coefficients and ranking of reviewer",
+      "quote_end": "for our results are shown in Table 1.",
+      "locator": "Section 3, paragraph introducing the Table 1 ranking",
+      "reason": "The Bradley–Terry coefficients and head-to-head win rates quantify the magnitude of preference differences, although uncertainty intervals are not reported for those estimates."
+    },
+    {
+      "signal": "tripod-5a",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "To evaluate the quality of the LLM-generated reviews,",
+      "quote_end": "The human reviews were obtained from OpenReview submissions.",
+      "locator": "Section 3, Anonymous Human and LLM Evaluation",
+      "reason": "The paper names OpenReview for the human review data, arXiv and open-access Nature journals for the deployed corpus, and the LMSYS Chatbot Arena competition dataset for preference-model development."
+    },
+    {
+      "signal": "tripod-5d",
+      "rating": "partial",
+      "page": 38,
+      "quote_start": "We generate three datasets by data augmentation applied",
+      "quote_end": "original prompts while keeping the associated responses unchanged.",
+      "locator": "Appendix N, Data Augmentation for Fine-Tuning",
+      "reason": "The paper describes data transformations for fine-tuning but does not systematically report quality checks for the resulting data or the evaluation corpus."
+    },
+    {
+      "signal": "tripod-6b",
+      "rating": "fully",
+      "page": 38,
+      "quote_start": "We experimented with three open weight LLMs:",
+      "quote_end": "We perform data augmentation, hyperparameter tuning, and bias correction.",
+      "locator": "Appendix N, Fine Tuning",
+      "reason": "The paper identifies the base models and describes quantization, augmentation, tuning, and bias correction for the preference predictor, while describing the review generators as existing models adapted through prompting."
+    },
+    {
+      "signal": "tripod-7b",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "For the scientific community, the system provides access",
+      "quote_end": "represented in arXiv and open-access Nature journals.",
+      "locator": "Section 2, Papers with Reviews",
+      "reason": "The paper links review scores to paper discovery and trend analysis, and explains that pairwise preferences measure which reviews judges find more insightful and valuable."
+    },
+    {
+      "signal": "tripod-7c",
+      "rating": "fully",
+      "page": 14,
+      "quote_start": "Considering the average human review rating as ground truth,",
+      "quote_end": "truth, we analyze false positives and negatives.",
+      "locator": "Appendix E, Confusion matrix",
+      "reason": "The paper defines the reference standard for score-disagreement analyses and separately defines the Arena outcome as the evaluator’s preference between two anonymous reviews of the same paper."
+    },
+    {
+      "signal": "tripod-9a",
+      "rating": "partial",
+      "page": 13,
+      "quote_start": "P1 includes the full paper text (P)",
+      "quote_end": "code of ethics (CE) and code of conduct (CC).",
+      "locator": "Appendix D, Review Scores",
+      "reason": "The paper reports the review prompt’s context design and gives concrete prompts for editorial role-play and error injection, but does not comparably document the prompts or their design for all judging and preference-prediction stages."
+    }
+  ]
+}

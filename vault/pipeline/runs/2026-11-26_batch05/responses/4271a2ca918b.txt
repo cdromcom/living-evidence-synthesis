@@ -1,0 +1,25 @@
+{
+  "ratings": [
+    {
+      "signal": "reproducibility",
+      "rating": "some-concerns",
+      "quote": "Table 5 shows the average evaluation results on a randomized sample of 5% of the papers evaluated by human experts.",
+      "locator": "Appendix E, PDF p. 14",
+      "reason": "The paper identifies model versions, describes prompt configurations, and provides key ranking code, but does not identify the exact evaluation sample or share the raw judgments needed to reproduce the reported results."
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "addressed",
+      "quote": "P1, P2, P3, P4, P5 ablate the increasing documents used in the GPT-4 context prompt.",
+      "locator": "Appendix D, PDF p. 13, Figure 14",
+      "reason": "The paper reports a five-condition prompt ablation with means and standard deviations for multiple review dimensions."
+    },
+    {
+      "signal": "data-repo-check",
+      "rating": "partial",
+      "quote": "We review arXiv papers and make the reviews and scores publicly available online.",
+      "locator": "Section 1, PDF p. 2",
+      "reason": "The public site provides generated reviews and scores, but the paper does not identify a repository containing the complete study dataset, including the raw pairwise judgments."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{"checks": [
+{"node": "E-F8", "claims": [
+{"claim": "Zero-shot GPT-4 rated ROBINS-I bias from selective reporting (Domain 7) in 307 non-randomised medical studies, compared with Cochrane reviewers", "verdict": "supported", "words": "I: GPT-4 ... iteratively developed zero-shot prompts; P: 307 unique non-randomised studies of interventions in medicine; C: pairs of independent human Cochrane review authors; column D7: selective reporting"},
+{"claim": "36% raw agreement", "verdict": "supported", "words": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61% (7th value, D7)"},
+{"claim": "weighted Cohen's kappa 0.03", "verdict": "supported", "words": "Kappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13 (7th value, D7)"},
+{"claim": "Kendall's tau 0.38", "verdict": "supported", "words": "Kendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35 (7th value, D7)"}
+], "overall": "pass", "fix": ""},
+{"node": "E-F6", "claims": [
+{"claim": "Zero-shot GPT-4 rated ROBINS-I bias from missing data (Domain 5) in 307 non-randomised medical studies, compared with Cochrane reviewers", "verdict": "supported", "words": "P: 307 unique non-randomised studies of interventions in medicine; I: zero-shot prompts; column D5: missing data"},
+{"claim": "37% raw agreement", "verdict": "supported", "words": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61% (5th value, D5)"},
+{"claim": "weighted Cohen's kappa 0.14", "verdict": "supported", "words": "Kappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13 (5th value, D5)"},
+{"claim": "Kendall's tau 0.49", "verdict": "supported", "words": "Kendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35 (5th value, D5)"}
+], "overall": "pass", "fix": ""},
+{"node": "E-F4", "claims": [
+{"claim": "Zero-shot GPT-4 rated ROBINS-I bias in classification of interventions (Domain 3) in 307 non-randomised medical studies, compared with Cochrane reviewers", "verdict": "supported", "words": "P: 307 unique non-randomised studies of interventions in medicine; column D3: classification of interventions"},
+{"claim": "71% raw agreement, the highest of any domain", "verdict": "supported", "words": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61% (71% is the largest value across D1-D7); \"Raw per cent agreement was the highest for the domain of 'Classification of Intervention'.\""},
+{"claim": "weighted Cohen's kappa 0.10", "verdict": "supported", "words": "Kappas 0.07 0.28 0.10 0.02 ... (3rd value, D3)"},
+{"claim": "Kendall's tau 0.23, the lowest across domains", "verdict": "supported", "words": "Kendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35 (0.23 is the smallest domain value)"}
+], "overall": "pass", "fix": ""},
+{"node": "E-F3", "claims": [
+{"claim": "Zero-shot GPT-4 rated ROBINS-I bias in participant selection (Domain 2) in 307 non-randomised medical studies, compared with Cochrane reviewers", "verdict": "supported", "words": "P: 307 unique non-randomised studies of interventions in medicine; column D2: participant selection"},
+{"claim": "46% raw agreement", "verdict": "supported", "words": "Per cent agreements 47% 46% 71% ... (2nd value, D2)"},
+{"claim": "weighted Cohen's kappa 0.28", "verdict": "supported", "words": "Kappas 0.07 0.28 0.10 ... (2nd value, D2)"},
+{"claim": "Kendall's tau 0.54", "verdict": "supported", "words": "Kendall coefficient 0.38 0.54 0.23 ... (2nd value, D2)"},
+{"claim": "Both coefficients (kappa and tau) were highest across domains", "verdict": "supported", "words": "0.28 is the largest of the kappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03; 0.54 is the largest of the Kendall values 0.38 0.54 0.23 0.43 0.49 0.46 0.38. The notes call 0.28 \"the highest kappa in Table 1\"."}
+], "overall": "pass", "fix": ""},
+{"node": "E-F2", "claims": [
+{"claim": "Zero-shot GPT-4 rated ROBINS-I bias from confounding (Domain 1) in 307 non-randomised medical studies, compared with Cochrane reviewers", "verdict": "supported", "words": "P: 307 unique non-randomised studies of interventions in medicine; column D1: confounding"},
+{"claim": "47% raw agreement", "verdict": "supported", "words": "Per cent agreements 47% 46% ... (1st value, D1)"},
+{"claim": "weighted Cohen's kappa 0.07", "verdict": "supported", "words": "Kappas 0.07 0.28 ... (1st value, D1)"},
+{"claim": "Kendall's tau 0.38", "verdict": "supported", "words": "Kendall coefficient 0.38 0.54 ... (1st value, D1)"}
+], "overall": "pass", "fix": ""},
+{"node": "E-F5", "claims": [
+{"claim": "Zero-shot GPT-4 rated ROBINS-I bias from deviations from intended interventions (Domain 4) in 307 non-randomised medical studies, compared with Cochrane reviewers", "verdict": "supported", "words": "P: 307 unique non-randomised studies of interventions in medicine; column D4: deviations from intended interventions"},
+{"claim": "31% raw agreement, the lowest", "verdict": "supported", "words": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61% (31% is the smallest value)"},
+{"claim": "weighted Cohen's kappa 0.02, the lowest", "verdict": "supported", "words": "Kappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13 (0.02 is the smallest value)"},
+{"claim": "Kendall's tau 0.43", "verdict": "supported", "words": "Kendall coefficient 0.38 0.54 0.23 0.43 0.49 ... (4th value, D4)"}
+], "overall": "pass", "fix": ""},
+{"node": "E-F1", "claims": [
+{"claim": "Zero-shot GPT-4 rated overall ROBINS-I risk of bias in 307 non-randomised medical studies, compared with Cochrane reviewers", "verdict": "supported", "words": "P: 307 unique non-randomised studies of interventions in medicine; O: overall ROBINS-I risk of bias judgement; column Overall"},
+{"claim": "GPT-4 used Methods and Results text", "verdict": "supported", "words": "I: ... zero-shot prompts on Methods and Results text extracted from PDFs converted to Word files"},
+{"claim": "61% raw agreement", "verdict": "supported", "words": "Agreement about the overall RoB across domains was fair (61% raw agreement, Kendall coefficient 0.35)."},
+{"claim": "weighted Cohen's kappa 0.13", "verdict": "supported", "words": "Kappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13 (last value, Overall)"},
+{"claim": "Kendall's tau 0.35", "verdict": "supported", "words": "Kendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35 (last value, Overall)"}
+], "overall": "pass", "fix": "Optional: add the paper's own wording, \"fair (Kendall)\" and \"slight (kappa)\", since the quote alone does not tell the reader which values are the overall column."},
+{"node": "E-F7", "claims": [
+{"claim": "Zero-shot GPT-4 rated ROBINS-I bias in measurement of outcomes (Domain 6) in 307 non-randomised medical studies, compared with Cochrane reviewers", "verdict": "supported", "words": "P: 307 unique non-randomised studies of interventions in medicine; column D6: measurement of outcomes"},
+{"claim": "42% raw agreement", "verdict": "supported", "words": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61% (6th value, D6)"},
+{"claim": "weighted Cohen's kappa 0.15", "verdict": "supported", "words": "Kappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13 (6th value, D6)"},
+{"claim": "Kendall's tau 0.46", "verdict": "supported", "words": "Kendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35 (6th value, D6)"}
+], "overall": "pass", "fix": ""}
+]}

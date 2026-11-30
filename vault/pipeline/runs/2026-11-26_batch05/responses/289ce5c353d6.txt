@@ -1,0 +1,501 @@
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "page": 4,
+      "quote_start": "INDIRECT, a minor error category, was merged with ACCURATE",
+      "quote_end": "the content of the reference articles accurately.",
+      "locator": "Methods, §2.5.3",
+      "reason": "The annotation scheme captures several distinct citation errors, but the model outcome counts indirect citations as accurate, and agreement on the accuracy labels was only fair after refinement."
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "some-concerns",
+      "page": 5,
+      "quote_start": "The prompt consists of a detailed task instruction",
+      "quote_end": "and IRRELEVANT, and two for NOT_ACCURATE).",
+      "locator": "Methods, §2.5.4",
+      "reason": "The paper draws prompt demonstrations from training data, but it does not describe how the split prevented citations to or from the same papers from crossing partitions."
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "page": 2,
+      "quote_start": "We collected 100 highly-cited research articles available",
+      "quote_end": "Subset (PMC-OA) to form our reference article set.",
+      "locator": "Methods, §2.1",
+      "reason": "The corpus spans several biomedical topics and study designs, but selection of highly cited open-access papers and repeated citations limits generalization to other citation settings."
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "some-concerns",
+      "page": 5,
+      "quote_start": "We assess whether the performance differences between",
+      "quote_end": "are statistically significant using McNemar’s test.",
+      "locator": "Methods, §2.6",
+      "reason": "The study uses standard classification metrics and a paired test, but it reports neither intervals for key performance estimates nor adjustments for multiple comparisons or citation clustering."
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "some-concerns",
+      "page": 5,
+      "quote_start": "The prompt template and an example are provided",
+      "quote_end": "an example are provided in Supplementary Material.",
+      "locator": "Methods, §2.5.4",
+      "reason": "The paper points to a public corpus, a model, and a prompt template, but the main text does not fully specify data partitions, inference settings, or the GPT-4 snapshot."
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "addressed",
+      "page": 4,
+      "quote_start": "The baseline approach is to take the title",
+      "quote_end": "the reference article as evidence sentences.",
+      "locator": "Methods, §2.5.2",
+      "reason": "The study includes meaningful simple baselines for citation context and evidence, compares alternative models, and reports oracle comparisons."
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "not-addressed",
+      "page": 5,
+      "quote_start": "We calculated average pairwise inter-annotator agreement using Cohen’s κ",
+      "quote_end": "first two phases of annotation (30 reference articles).",
+      "locator": "Results, §3.2",
+      "reason": "Human annotations establish the reference standard and quantify agreement, but no independent human performance baseline is reported on the model evaluation task."
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "The prompt consists of a detailed task instruction",
+      "quote_end": "The test case follows the demonstrations.",
+      "locator": "Methods, §2.5.4",
+      "reason": "The paper distinguishes training demonstrations from test cases but does not specify a development partition or report how the dataset was divided."
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "addressed",
+      "page": 4,
+      "quote_start": "Finally, we use the top-k sentences as",
+      "quote_end": "experimented with different k values (5, 10, and 20).",
+      "locator": "Methods, §2.5.2",
+      "reason": "The experiments vary retrieval depth and query context and compare retrieved evidence with gold evidence."
+    },
+    {
+      "signal": "prompt-engineering",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "However, we only experimented with slight variations on a",
+      "quote_end": "specifically focusing on NOT_ACCURATE, could yield better results.",
+      "locator": "Discussion, §4.2",
+      "reason": "Prompt structure and an example are reported, but the variants tried and the process for selecting the final prompt are not described in detail."
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "not-addressed",
+      "page": 6,
+      "quote_start": "Top 20 sentences ACC 0.69 N_ACC 0.43",
+      "quote_end": "N_ACC 0.43 0.59/0.52 IRR 0.42",
+      "locator": "Results, Table 4, MultiVerS top-20 results",
+      "reason": "The key F1 results are point estimates without confidence intervals or comparable uncertainty estimates."
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "Cohen’s kappa (κ) was used for all tasks, and",
+      "quote_end": "pairwise agreement between annotators was calculated.",
+      "locator": "Methods, §2.4",
+      "reason": "Kappa adjusts annotator agreement for chance, but the imbalanced citation-classification results are reported using F1 rather than a chance-corrected metric."
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "not-addressed",
+      "page": 5,
+      "quote_start": "We assess whether the performance differences between",
+      "quote_end": "are statistically significant using McNemar’s test.",
+      "locator": "Methods, §2.6",
+      "reason": "The paper reports multiple model comparisons without describing a multiplicity adjustment or another strategy to handle multiple testing."
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "In experiments using the top 20 sentences",
+      "quote_end": "annotated sentences are only used in training.",
+      "locator": "Results, §3.3.3",
+      "reason": "The paper limits annotated evidence in this experiment and prompt demonstrations to training data, but does not establish document-level partition separation or rule out pretraining contamination."
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "none",
+      "locator": "",
+      "reason": "No statistical power analysis is reported."
+    },
+    {
+      "signal": "effect-size",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "Using gold evidence sentences (oracle in Table 4) yields",
+      "quote_end": "points higher micro- and macro-F1, respectively.",
+      "locator": "Discussion, §4.2",
+      "reason": "The authors quantify some performance differences in F1 points, but do not systematically report effect sizes for the comparisons they test."
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "Per paper, there was a statistically significant difference",
+      "quote_end": "major errors (Student’s t-test, P = .0085).",
+      "locator": "Results, §3.1",
+      "reason": "The corpus analyses report numerical p-values, while the significant model comparisons are reported only as thresholds."
+    },
+    {
+      "signal": "spin",
+      "rating": "addressed",
+      "page": 7,
+      "quote_start": "Because underlying NLP models are unlikely to be perfect,",
+      "quote_end": "as supplementary aids to human judgment.",
+      "locator": "Conclusions, §5",
+      "reason": "The abstract distinguishes GPT-4’s strength on accurate citations from its weakness on erroneous ones, and the conclusion explicitly limits the tools to a supporting role."
+    },
+    {
+      "signal": "sample-size-estimation",
+      "rating": "not-done",
+      "page": 2,
+      "quote_start": "We collected 100 highly-cited research articles available",
+      "quote_end": "Subset (PMC-OA) to form our reference article set.",
+      "locator": "Methods, §2.1",
+      "reason": "The paper states the target corpus size without giving an advance calculation or a rule that justifies that size."
+    },
+    {
+      "signal": "study-type",
+      "rating": "exploratory",
+      "page": 2,
+      "quote_start": "In this article, we pose the question of whether",
+      "quote_end": "inaccurate citations in a scalable manner.",
+      "locator": "Introduction, §1",
+      "reason": "The study builds a corpus and explores model configurations without stating confirmatory hypotheses or a prespecified analysis plan."
+    },
+    {
+      "signal": "registration",
+      "rating": "not-disclosed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "none",
+      "locator": "",
+      "reason": "No preregistration statement or registration identifier is reported."
+    },
+    {
+      "signal": "protocol",
+      "rating": "not-disclosed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "none",
+      "locator": "",
+      "reason": "The paper refers to annotation guidelines, but does not identify an available study protocol."
+    },
+    {
+      "signal": "ethical-approval",
+      "rating": "not-applicable",
+      "page": 2,
+      "quote_start": "We collected 100 highly-cited research articles available",
+      "quote_end": "Subset (PMC-OA) to form our reference article set.",
+      "locator": "Methods, §2.1",
+      "reason": "This is a study of public documents with annotators acting as raters, not a study of human participants or identifiable patient data."
+    },
+    {
+      "signal": "funding-disclosure",
+      "rating": "disclosed",
+      "page": 8,
+      "quote_start": "This study was supported by the Office of",
+      "quote_end": "Human Services (HHS) (grant number: ORIIR220073).",
+      "locator": "Funding",
+      "reason": "The funding agency and grant number are stated."
+    },
+    {
+      "signal": "coi-disclosure",
+      "rating": "disclosed",
+      "page": 7,
+      "quote_start": "No competing interest is declared.",
+      "quote_end": "No competing interest is declared.",
+      "locator": "Conflict of interest",
+      "reason": "The paper explicitly declares no competing interest."
+    },
+    {
+      "signal": "code-check",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "We make the corpus and the best-performing NLP model",
+      "quote_end": "NLP model publicly available at https://github.com/ScienceNLP-Lab/Citation-Integrity/.",
+      "locator": "Abstract, Availability and implementation",
+      "reason": "The paper links to a repository for the corpus and best model, but does not establish that complete analysis code is available or independently checked."
+    },
+    {
+      "signal": "data-repo-check",
+      "rating": "addressed",
+      "page": 1,
+      "quote_start": "We make the corpus and the best-performing NLP model",
+      "quote_end": "NLP model publicly available at https://github.com/ScienceNLP-Lab/Citation-Integrity/.",
+      "locator": "Abstract, Availability and implementation",
+      "reason": "The paper provides a public repository URL for the annotated corpus."
+    },
+    {
+      "signal": "tripod-1",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "Assessing citation integrity in biomedical publications:",
+      "quote_end": "publications: corpus annotation and NLP models",
+      "locator": "Title",
+      "reason": "The title names the task and domain and mentions NLP models, but does not explicitly identify large language model development or evaluation."
+    },
+    {
+      "signal": "tripod-3a",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "Citation integrity errors are difficult to detect, because they",
+      "quote_end": "the cited information is consistent with the original text.",
+      "locator": "Introduction, §1",
+      "reason": "The introduction explains why citation errors matter, why they are hard to detect, and why automated screening is worth investigating."
+    },
+    {
+      "signal": "tripod-3b",
+      "rating": "fully",
+      "page": 7,
+      "quote_start": "While the performance of the models are not",
+      "quote_end": "submitted manuscripts more effectively for citation integrity errors.",
+      "locator": "Conclusions, §5",
+      "reason": "The paper identifies authors and journals as intended users and describes manuscript preparation and screening as the intended settings."
+    },
+    {
+      "signal": "tripod-4",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "Specifically, we make the following contributions: (i) we construct",
+      "quote_end": "models publicly available to enable further model development.",
+      "locator": "Introduction, §1",
+      "reason": "The paper explicitly states its corpus, model-development, and sharing objectives."
+    },
+    {
+      "signal": "tripod-5a",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "We collected 100 highly-cited research articles available",
+      "quote_end": "Subset (PMC-OA) to form our reference article set.",
+      "locator": "Methods, §2.1",
+      "reason": "The paper names PubMed, PMC-OA, and OpCitance and describes how they were used to collect the data."
+    },
+    {
+      "signal": "tripod-5b",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "A total of 3063 citation instances corresponding",
+      "quote_end": "Table 1 shows the label distribution in the dataset.",
+      "locator": "Results, §3.1 and Table 1",
+      "reason": "The paper reports corpus totals and gives counts and percentages for the annotation categories."
+    },
+    {
+      "signal": "tripod-5c",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "none",
+      "locator": "",
+      "reason": "The date of the LLM evaluation is given, but the collection dates or publication date range of the corpus are not reported in the supplied paper."
+    },
+    {
+      "signal": "tripod-5d",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "After the third phase was completed, each annotator",
+      "quote_end": "a final review to ensure consistent annotations.",
+      "locator": "Methods, §2.3",
+      "reason": "The paper describes preprocessing through citation-marker localization and paragraph extraction, as well as annotation quality checks through reconciliation, cross-checking, and final review."
+    },
+    {
+      "signal": "tripod-5e",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "We excluded cases in which the relevant evidence",
+      "quote_end": "in Supplementary Material, which is fairly common.",
+      "locator": "Discussion, §4.3",
+      "reason": "The paper states the exclusion rule and reports class frequencies, but does not quantify the exclusions or describe systematic handling of class imbalance."
+    },
+    {
+      "signal": "tripod-6a",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "We evaluated two LLMs from OpenAI",
+      "quote_end": "and GPT-4) for citation accuracy classification.",
+      "locator": "Methods, §2.5.4",
+      "reason": "Both models are named and GPT-3.5 has an explicit snapshot suffix, but the February 2024 evaluation date does not identify the GPT-4 snapshot."
+    },
+    {
+      "signal": "tripod-6b",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "For our baseline experiments, we used our training set",
+      "quote_end": "model trained on HealthVER (Sarrouti et al. 2021).",
+      "locator": "Methods, §2.5.3",
+      "reason": "The main experiments distinguish fine-tuning a pretrained MultiVerS model from adapting the OpenAI models through few-shot prompting."
+    },
+    {
+      "signal": "tripod-6c",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "The prompt consists of a detailed task instruction",
+      "quote_end": "and IRRELEVANT, and two for NOT_ACCURATE).",
+      "locator": "Methods, §2.5.4",
+      "reason": "The prompt structure and demonstrations are described, but inference settings such as temperature and number of runs are not reported."
+    },
+    {
+      "signal": "tripod-6d",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "to return a prediction (ACCURATE, NOT_ACCURATE, or IRRELEVANT)",
+      "quote_end": "along with their reasoning for the prediction.",
+      "locator": "Methods, §2.5.4, sentence continuing from p. 4",
+      "reason": "The expected output is a class label plus reasoning, but the paper does not explain how generated labels were extracted or how malformed responses were handled."
+    },
+    {
+      "signal": "tripod-6e",
+      "rating": "not-applicable",
+      "page": 5,
+      "quote_start": "to return a prediction (ACCURATE, NOT_ACCURATE, or IRRELEVANT)",
+      "quote_end": "along with their reasoning for the prediction.",
+      "locator": "Methods, §2.5.4, sentence continuing from p. 4",
+      "reason": "The generative models are prompted to return a discrete label directly, with no score threshold applied to their output."
+    },
+    {
+      "signal": "tripod-7a",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "We report standard evaluation metrics, precision, recall,",
+      "quote_end": "we report both micro- and macro-averaged results.",
+      "locator": "Methods, §2.6",
+      "reason": "The paper names the main classification and retrieval metrics, defines F1, recall@k, and MRR, and specifies how the classification results are averaged."
+    },
+    {
+      "signal": "tripod-7b",
+      "rating": "partial",
+      "page": 6,
+      "quote_start": "Our primary focus is to identify citation errors",
+      "quote_end": "identify citation errors (IRRELEVANT and NOT_ACCURATE).",
+      "locator": "Results, §3.3.3",
+      "reason": "The paper ties error-class performance to the screening objective, but does not explain how the reported metrics capture the practical trade-off between missed errors and false flags."
+    },
+    {
+      "signal": "tripod-7c",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "ACCURATE: The citation context is consistent with",
+      "quote_end": "an evidence segment in the reference article.",
+      "locator": "Methods, §2.2",
+      "reason": "The paper defines the annotation categories and explains how they map to the three model evaluation labels."
+    },
+    {
+      "signal": "tripod-7d",
+      "rating": "fully",
+      "page": 6,
+      "quote_start": "For example, OVERSIMPLIFY and NOT_SUBSTANTIATE can be viewed",
+      "quote_end": "subjectivity is involved in distinguishing them.",
+      "locator": "Discussion, §4.1",
+      "reason": "The authors identify subjective distinctions, quantify annotator agreement, and describe reconciliation and final review to handle disagreements."
+    },
+    {
+      "signal": "tripod-7e",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "The results for MultiVerS-based end-to-end models using",
+      "quote_end": "the evidence is considered the baseline.",
+      "locator": "Results, §3.3.3",
+      "reason": "The paper identifies the reference baseline and describes the alternative evidence inputs, model families, and gold-input comparisons."
+    },
+    {
+      "signal": "tripod-8a",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "Initial annotation guidelines were developed by the investigators,",
+      "quote_end": "from brat interface, are provided in Supplementary Material.",
+      "locator": "Methods, §2.3",
+      "reason": "The methods describe the annotation instructions and direct readers to the full guidelines and interface examples."
+    },
+    {
+      "signal": "tripod-8b",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "Annotation was performed in three phases, and",
+      "quote_end": "annotators were involved in the annotation process.",
+      "locator": "Methods, §2.3",
+      "reason": "The paper states that five annotators participated and reports pairwise kappa for the annotation tasks in §3.2."
+    },
+    {
+      "signal": "tripod-8c",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "Annotators were graduate and undergraduate students in life sciences",
+      "quote_end": "with experience in reading life sciences papers.",
+      "locator": "Methods, §2.3",
+      "reason": "The paper specifies the annotators’ educational background and relevant reading experience."
+    },
+    {
+      "signal": "tripod-9a",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "The prompt template and an example are provided",
+      "quote_end": "an example are provided in Supplementary Material.",
+      "locator": "Methods, §2.5.4",
+      "reason": "The paper describes the instructions, class descriptions, demonstrations, and formatting and identifies where to find the prompt template and example."
+    },
+    {
+      "signal": "tripod-9b",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "The prompt consists of a detailed task instruction",
+      "quote_end": "The test case follows the demonstrations.",
+      "locator": "Methods, §2.5.4",
+      "reason": "The demonstrations come from the training set, but the paper does not say which data were used to try prompt variants or whether those data were separate from evaluation."
+    },
+    {
+      "signal": "tripod-10",
+      "rating": "not-applicable",
+      "page": 5,
+      "quote_start": "to return a prediction (ACCURATE, NOT_ACCURATE, or IRRELEVANT)",
+      "quote_end": "along with their reasoning for the prediction.",
+      "locator": "Methods, §2.5.4, sentence continuing from p. 4",
+      "reason": "The evaluated LLM task is citation classification, not summarization."
+    },
+    {
+      "signal": "tripod-11",
+      "rating": "not-applicable",
+      "page": 4,
+      "quote_start": "We evaluated two LLMs from OpenAI",
+      "quote_end": "and GPT-4) for citation accuracy classification.",
+      "locator": "Methods, §2.5.4",
+      "reason": "The main LLM comparison uses off-the-shelf models with in-context demonstrations, not an instruction-tuning or alignment intervention."
+    },
+    {
+      "signal": "tripod-12",
+      "rating": "not-reported",
+      "page": 5,
+      "quote_start": "GPT models use the top five sentences only,",
+      "quote_end": "computational costs of longer evidence segments.",
+      "locator": "Results, §3.3.3",
+      "reason": "The paper cites computational cost as a constraint but gives no actual hardware, runtime, or cost figures for the LLM evaluation."
+    },
+    {
+      "signal": "tripod-13",
+      "rating": "not-applicable",
+      "page": 2,
+      "quote_start": "We collected 100 highly-cited research articles available",
+      "quote_end": "Subset (PMC-OA) to form our reference article set.",
+      "locator": "Methods, §2.1",
+      "reason": "The evaluation concerns public research articles rather than human participants or identifiable patient records."
+    },
+    {
+      "signal": "tripod-14a",
+      "rating": "fully",
+      "page": 8

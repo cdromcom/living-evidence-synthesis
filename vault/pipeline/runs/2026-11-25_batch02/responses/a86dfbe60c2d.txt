@@ -1,0 +1,179 @@
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "quote": "Agreement was lower on evidence sentence and accuracy label annotations, although the agreement improved in the second phase to fair agreement levels",
+      "locator": "§3.2 Inter-annotator agreement, p. 5",
+      "reason": "The annotations directly assess citation accuracy, but agreement was only fair for evidence and accuracy labels, and the model evaluation merges indirect citations with accurate ones."
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "some-concerns",
+      "quote": "GPT models use the top five sentences only, due to computational costs of longer evidence segments.",
+      "locator": "§3.3.3 Citation accuracy classification, p. 5",
+      "reason": "The comparison between GPT and the best MultiVerS configuration changes both the model and the amount of evidence supplied, so it does not isolate the effect of model choice."
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "quote": "We excluded cases in which the relevant evidence was in tables/figures or in Supplementary Material, which is fairly common.",
+      "locator": "§4.3 Limitations, p. 7",
+      "reason": "The sample focuses on highly cited open-access biomedical articles and omits common evidence formats, limiting generalization to other citation settings."
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "some-concerns",
+      "quote": "We assess whether the performance differences between the baseline MultiVerS model and the other models are statistically significant using McNemar’s test.",
+      "locator": "§2.6 Model evaluation, p. 5",
+      "reason": "McNemar’s test is appropriate for paired predictions, but the paper does not report uncertainty intervals or explain how it handles multiple comparisons or dependence among citations to the same reference article."
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "some-concerns",
+      "quote": "We evaluated two LLMs from OpenAI (GPT-3.5-turbo-0613 and GPT-4) for citation accuracy classification.",
+      "locator": "§2.5.4 In-context learning for citation accuracy classification, p. 4",
+      "reason": "The corpus, best model, and prompt materials are reported as available, but the paper does not identify an exact GPT-4 snapshot or establish that the full evaluation workflow can be rerun."
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "addressed",
+      "quote": "Using title and abstract as the evidence is considered the baseline.",
+      "locator": "§3.3.3 Citation accuracy classification, p. 5; Table 4, p. 6",
+      "reason": "The study uses simple task-specific baselines, alternative model configurations, and gold-input oracle comparisons."
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "partial",
+      "quote": "We calculated average pairwise inter-annotator agreement using Cohen’s κ for citation context, evidence sentence, and citation accuracy annotations over the first two phases of annotation (30 reference articles).",
+      "locator": "§3.2 Inter-annotator agreement, p. 5; §2.3 Corpus annotation, p. 3",
+      "reason": "The paper describes the five annotators, their expertise, and their agreement, but does not report human performance on the model test set using comparable metrics."
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "partial",
+      "quote": "The test case follows the demonstrations.",
+      "locator": "§2.5.4 In-context learning, p. 5",
+      "reason": "Training and test uses are distinguished, but the supplied paper does not describe a development split, partition sizes, or how related citations were assigned to partitions."
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "addressed",
+      "quote": "We experimented with different k values (5, 10, and 20).",
+      "locator": "§2.5.2 Evidence sentence retrieval, p. 4; Tables 3–4, p. 6",
+      "reason": "The experiments vary retrieval depth and query context and use gold inputs to assess the contribution of context and evidence selection."
+    },
+    {
+      "signal": "prompt-engineering",
+      "rating": "partial",
+      "quote": "The prompt template and an example are provided in Supplementary Material.",
+      "locator": "§2.5.4 In-context learning, p. 5; §4.2 NLP models, p. 7",
+      "reason": "The paper describes the prompt and its demonstrations and points to a template, but gives little detail on how prompt variants were developed or selected."
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "not-addressed",
+      "quote": "none",
+      "locator": "§3.3 NLP results, pp. 5–6; Tables 2–4",
+      "reason": "The key performance metrics are reported as point estimates without confidence intervals, standard errors, or comparable uncertainty estimates."
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "partial",
+      "quote": "Cohen’s kappa (κ) was used for all tasks, and the average pairwise agreement between annotators was calculated.",
+      "locator": "§2.4 Inter-annotator agreement calculation, p. 4",
+      "reason": "Chance correction is used for annotator agreement but not for model evaluation on the imbalanced citation labels."
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "not-addressed",
+      "quote": "none",
+      "locator": "§2.6 Model evaluation, p. 5; §3.3.3 Citation accuracy classification, pp. 5–6",
+      "reason": "Multiple model comparisons are reported without an adjustment or another stated approach to controlling multiplicity."
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "partial",
+      "quote": "In experiments using the top 20 sentences along with annotated evidence, annotated sentences are only used in training.",
+      "locator": "§3.3.3 Citation accuracy classification, p. 5; §2.5.4 In-context learning, p. 5",
+      "reason": "The paper restricts annotated evidence to training in that experiment and draws prompt demonstrations from training, but does not establish that related articles or citations cannot overlap across splits."
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "not-addressed",
+      "quote": "none",
+      "locator": "§2.1 Data collection and processing, p. 2; §2.6 Model evaluation, p. 5",
+      "reason": "No power analysis or power-based sample-size justification is reported."
+    },
+    {
+      "signal": "effect-size",
+      "rating": "partial",
+      "quote": "Using gold evidence sentences (oracle in Table 4) yields 14% and 23% points higher micro- and macro-F1, respectively.",
+      "locator": "§4.2 NLP models, p. 7; Table 4, p. 6",
+      "reason": "The paper quantifies selected effects as absolute F1 differences but does not consistently report effect estimates for the tested comparisons."
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "partial",
+      "quote": "Student’s t-test, P = .095",
+      "locator": "§3.1 Corpus statistics, p. 5; §3.3.3 Citation accuracy classification, pp. 5–6",
+      "reason": "The corpus comparisons include exact p-values, but the model comparisons are reported using thresholds or significance statements."
+    },
+    {
+      "signal": "spin",
+      "rating": "addressed",
+      "quote": "While the performance of the models are not yet high for practical use",
+      "locator": "§5 Conclusions, p. 7; Abstract, p. 1",
+      "reason": "The abstract acknowledges weak error detection, and the conclusion makes practical use conditional on improvement and frames the models as aids to human judgment."
+    },
+    {
+      "signal": "registration",
+      "rating": "not-disclosed",
+      "quote": "none",
+      "locator": "§2 Materials and Methods, pp. 2–5",
+      "reason": "The paper does not state that the study was preregistered or provide a registration identifier."
+    },
+    {
+      "signal": "protocol",
+      "rating": "disclosed",
+      "quote": "The guidelines, including screenshots from brat interface, are provided in Supplementary Material.",
+      "locator": "§2.3 Corpus annotation, p. 3",
+      "reason": "The paper identifies where the annotation protocol is available, although it does not identify a separate study-wide protocol."
+    },
+    {
+      "signal": "ethical-approval",
+      "rating": "not-applicable",
+      "quote": "We collected 100 highly-cited research articles available in full text from the PubMed Central Open Access Subset (PMC-OA) to form our reference article set.",
+      "locator": "§2.1 Data collection and processing, p. 2",
+      "reason": "The study analyzes published articles, with human annotators described as carrying out the research rather than as study participants."
+    },
+    {
+      "signal": "funding-disclosure",
+      "rating": "disclosed",
+      "quote": "This study was supported by the Office of Research Integrity (ORI) of the US Department of Health and Human Services (HHS) (grant number: ORIIR220073).",
+      "locator": "Funding, p. 8",
+      "reason": "The paper names the funder and provides the grant number."
+    },
+    {
+      "signal": "coi-disclosure",
+      "rating": "disclosed",
+      "quote": "No competing interest is declared.",
+      "locator": "Conflict of interest, p. 7",
+      "reason": "The paper explicitly declares that there are no competing interests."
+    },
+    {
+      "signal": "code-check",
+      "rating": "partial",
+      "quote": "We make the corpus and the best-performing NLP model publicly available at https://github.com/ScienceNLP-Lab/Citation-Integrity/.",
+      "locator": "Abstract, Availability and implementation, p. 1",
+      "reason": "The paper links a repository for the best-performing model, but does not establish that all analysis code is shared or that it has been checked by rerunning the analyses."
+    },
+    {
+      "signal": "data-repo-check",
+      "rating": "addressed",
+      "quote": "We make the corpus and the best-performing NLP model publicly available at https://github.com/ScienceNLP-Lab/Citation-Integrity/.",
+      "locator": "Abstract, Availability and implementation, p. 1",
+      "reason": "The paper gives a direct public repository link for the annotated corpus."
+    }
+  ]
+}

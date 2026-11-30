@@ -1,0 +1,1166 @@
+{
+ "paper": {
+  "title": "Benchmarking HumaneAI collaboration for common evidence appraisal tools",
+  "authors": "Woelfle T, Hirt J, Janiaud P, Kappos L, Ioannidis JPA, Hemkens LG",
+  "year": "2024",
+  "venue": "Journal of Clinical Epidemiology 175 (2024) 111533",
+  "doi": "10.1016/j.jclinepi.2024.111533",
+  "version": "published",
+  "printed_page_source": "label"
+ },
+ "questions": [
+  {
+   "id": "Q1",
+   "original_wording": "Our objectives were to quantify the agreement of 5 individual LLMs with human consensus in the assessment of evidence appraisal tools of different levels of complexity: reporting (PRISMA) and methodological rigor (AMSTAR) of systematic reviews, and degree of pragmatism of clinical trials (PRECIS-2).",
+   "kind": "aim",
+   "section": "Introduction",
+   "pdf_page": 2,
+   "printed_page": "2",
+   "reframed": "How accurately do individual LLMs agree with human consensus on evidence appraisal tasks of differing complexity?",
+   "split_from": null
+  },
+  {
+   "id": "Q2",
+   "original_wording": "reporting (PRISMA) ... of systematic reviews",
+   "kind": "question",
+   "section": "Introduction",
+   "pdf_page": 2,
+   "printed_page": "2",
+   "reframed": "How accurately do LLMs evaluate the reporting of systematic reviews (PRISMA items) compared with human consensus?",
+   "split_from": "Q1"
+  },
+  {
+   "id": "Q3",
+   "original_wording": "methodological rigor (AMSTAR) of systematic reviews",
+   "kind": "question",
+   "section": "Introduction",
+   "pdf_page": 2,
+   "printed_page": "2",
+   "reframed": "How accurately do LLMs evaluate the methodological rigor of systematic reviews using critical appraisal tools (AMSTAR) compared with human consensus?",
+   "split_from": "Q1"
+  },
+  {
+   "id": "Q4",
+   "original_wording": "degree of pragmatism of clinical trials (PRECIS-2)",
+   "kind": "question",
+   "section": "Introduction",
+   "pdf_page": 2,
+   "printed_page": "2",
+   "reframed": "How accurately do LLMs evaluate the pragmatism of randomized clinical trial design (PRECIS-2 domains) compared with human consensus?",
+   "split_from": "Q1"
+  },
+  {
+   "id": "Q5",
+   "original_wording": "We aimed to assess how much complexity of assessment can be handled by current LLMs and whether their combination increases accuracy.",
+   "kind": "aim",
+   "section": "Introduction",
+   "pdf_page": 2,
+   "printed_page": "2",
+   "reframed": "Does combining multiple LLM assessments (consistency approach) increase agreement with human consensus compared with individual LLMs?",
+   "split_from": null
+  },
+  {
+   "id": "Q6",
+   "original_wording": "Finally, we aimed to combine individual human raters with LLMs and to evaluate whether such humaneAI collaboration might outperform a traditional consensus process of multiple human raters in efficiency.",
+   "kind": "aim",
+   "section": "Introduction",
+   "pdf_page": 2,
+   "printed_page": "2",
+   "reframed": "Does humaneAI collaboration (one human rater + one LLM) maintain or exceed human-rater accuracy while deferring a fraction of items to the second human rater (i.e., reduce their workload)?",
+   "split_from": null
+  },
+  {
+   "id": "Q7",
+   "original_wording": "We performed LLM prompts twice (ie, in duplicate ...) and compared the ratings of each of the 2 runs. ... We compared LLM intrarater reliability with human inter-rater reliability.",
+   "kind": "inferred",
+   "section": "Methods",
+   "pdf_page": 5,
+   "printed_page": "5",
+   "reframed": "How does LLM intrarater reliability compare with human inter-rater reliability on these tasks?",
+   "split_from": null
+  },
+  {
+   "id": "Q8",
+   "original_wording": "while also quantifying resources used for LLMs (costs and time effort)",
+   "kind": "statement",
+   "section": "Methods",
+   "pdf_page": 3,
+   "printed_page": "3",
+   "reframed": "What are the cost and response-time burden of using current LLMs for evidence appraisal?",
+   "split_from": null
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "tier": "primary",
+   "tier_reason": "Directly answers the core questions on individual-LLM agreement with human consensus across the three tools (Q2, Q3, Q4) and the headline comparison with human raters.",
+   "answers_QUE": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "Individual LLMs agreed with human consensus substantially less well than human raters on all three tools: mean/range accuracy PRISMA 63% (GPT-3.5) to 70% (Claude-3-Opus and Claude-2); AMSTAR 53% (GPT-3.5) to 74% (Claude-3-Opus); PRECIS-2 38% (GPT-4) to 55% (GPT-3.5). Per-model values (Table 2): PRISMA - GPT-3.5 63% (1868/2943), Mixtral-8x22B 64% (1922/2997), GPT-4 69% (2018/2943), Claude-3-Opus 70% (2073/2943), Claude-2 70% (2116/3024); AMSTAR - GPT-3.5 53% (652/1232), Mixtral 59% (726/1221), Claude-2 63% (777/1232), GPT-4 70% (836/1199), Claude-3-Opus 74% (888/1199); PRECIS-2 - GPT-4 38% (193/504), Claude-2 44% (222/504), Claude-3-Opus 45% (225/504), Mixtral 48% (244/504), GPT-3.5 55% (265/486).",
+   "P": "112 systematic reviews (pediatric surgery) rated on PRISMA/AMSTAR and 56 RCTs (PragMeta) rated on PRECIS-2, compared against human-consensus ratings",
+   "I": "Individual LLMs (Claude-3-Opus, Claude-2, GPT-4, GPT-3.5, Mixtral-8x22B) assessing full texts",
+   "C": "Human-consensus ratings (and individual human rater accuracy 73-90%, see F6-support secondary S1)",
+   "O": "Accuracy (agreement fraction) and Cohen's kappa vs human consensus",
+   "S": "Retrospective benchmark/diagnostic-accuracy-style agreement study; prompts run in duplicate; minimal randomness (temperature 0)",
+   "T": "LLM queries Aug-Sept 2023 (GPT-3.5, GPT-4, Claude-2) and Apr 2024 (Claude-3-Opus, Mixtral); human consensus datasets from Cullis 2017 (PRISMA/AMSTAR) and PragMeta (PRECIS-2)",
+   "numbers": [
+    {
+     "label": "PRISMA LLM accuracy range",
+     "value": "63-70",
+     "unit": "%",
+     "printed_page": "1",
+     "pdf_page": 1,
+     "table_or_figure": "Abstract; Table 2",
+     "row": "multiple models",
+     "column": "Accuracy (%, 95% CI)"
+    },
+    {
+     "label": "AMSTAR LLM accuracy range",
+     "value": "53-74",
+     "unit": "%",
+     "printed_page": "1",
+     "pdf_page": 1,
+     "table_or_figure": "Abstract; Table 2",
+     "row": "multiple models",
+     "column": "Accuracy (%, 95% CI)"
+    },
+    {
+     "label": "PRECIS-2 LLM accuracy range",
+     "value": "38-55",
+     "unit": "%",
+     "printed_page": "1",
+     "pdf_page": 1,
+     "table_or_figure": "Abstract; Table 2",
+     "row": "multiple models",
+     "column": "Accuracy (%, 95% CI)"
+    },
+    {
+     "label": "GPT-3.5 PRISMA agreement",
+     "value": "1868/2943 (63, 62-66)",
+     "unit": "%",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "(2) GPT-3.5 / PRISMA",
+     "column": "Agreement (%, 95% CI)"
+    },
+    {
+     "label": "Claude-3-Opus AMSTAR agreement",
+     "value": "888/1199 (74, 72-76)",
+     "unit": "%",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "(2) Claude-3-Opus / AMSTAR",
+     "column": "Agreement (%, 95% CI)"
+    },
+    {
+     "label": "GPT-4 PRECIS-2 agreement",
+     "value": "193/504 (38, 33-43)",
+     "unit": "%",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "(2) GPT-4 / PRECIS-2",
+     "column": "Agreement (%, 95% CI)"
+    }
+   ],
+   "spans": [
+    {
+     "text": "Individual LLM accuracy was ranging from 63% (GPT-3.5) to 70% (Claude-3-Opus) for PRISMA, 53% (GPT-3.5) to 74% (Claude-3-Opus) for AMSTAR, and 38% (GPT-4) to 55% (GPT-3.5) for PRECIS-2.",
+     "pdf_page": 1
+    },
+    {
+     "text": "For PRISMA, individual LLM accuracies ranged from 63% (GPT-3.5) to 70% (Claude-3-Opus), for AMSTAR from 53% (GPT-3.5) to 74% (Claude-3-Opus), and for PRECIS-2 from 38% (GPT-4) to 55% (GPT-3.5) (Table 2, Fig 2, Supplementary Figs 7-21).",
+     "pdf_page": 6
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Table 2 shows Claude-2 also at 70% for PRISMA (paper text/abstract highlight Claude-3-Opus as the best). Kappas were near chance for PRECIS-2 (e.g., GPT-4 kappa 0.02, Claude-2 0.01). Responses for 1-3 publications unsuccessful/missing; GPT-4 intrarater reliability later based on only 25% of publications (footnote c, Table 2)."
+  },
+  {
+   "id": "F2",
+   "tier": "primary",
+   "tier_reason": "Directly answers whether combining LLMs increases accuracy (Q5); the consistency-approach experiment and its high-threshold parity with humans is one analytical result.",
+   "answers_QUE": [
+    "Q5"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "Combining nine LLM assessments per tool and keeping only responses consistent at a majority threshold raised accuracy monotonically with the threshold, at the cost of higher deferring fractions: PRISMA from 75% accuracy at 5/9 (2180/2899; 4% deferred) to 79% at 6/9, 83% at 7/9, 86% at 8/9 and 88% at 9/9 (679/776, 85-90% CI; 74% deferred); AMSTAR from 74% at 5/9 (863/1164; 6% deferred) to 77% at 6/9, 81% at 7/9, 83% at 8/9 and 89% at 9/9 (173/194, 85-94% CI; 84% deferred); PRECIS-2 from 64% at 5/9 (266/415, 58-69% CI; 18% deferred) to 69% at 6/9, 71% at 7/9, 75% at 8/9 and 79% at 9/9 (49/62, 67-89% CI; 88% deferred). At high thresholds (9/9 PRISMA/AMSTAR; >=8/9 PRECIS-2) combined-LLM performance was statistically indistinguishable from human performance (overlapping CIs for accuracy and kappa).",
+   "P": "Ratings from 112 SRs (PRISMA/AMSTAR) and 56 RCTs (PRECIS-2); nine LLM assessments combined per item (2x Claude-3-Opus, 2x Claude-2, 1x GPT-4, 2x GPT-3.5, 2x Mixtral-8x22B)",
+   "I": "Consistency approach: keep ratings consistent in >=5/9 up to 9/9 of LLM assessments; inconsistent ratings deferred to human raters",
+   "C": "Human consensus; individual LLMs (see F1); individual humans (see S1)",
+   "O": "Accuracy, Cohen's kappa, deferring fraction (% of responses deferred); bootstrap 95% CIs, 1000 resamples at publication level",
+   "S": "Retrospective agreement study; consensus (majority) rule over repeated LLM runs treated as reliability/uncertainty measure",
+   "T": "Same LLM query windows as F1 (Aug 2023-Apr 2024)",
+   "numbers": [
+    {
+     "label": "PRISMA combined 9/9 accuracy",
+     "value": "679/776 (88, 85-90)",
+     "unit": "%",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "(3) Combined LLMs (consistent in 9/9) / PRISMA",
+     "column": "Agreement (%, 95% CI); Deferring fraction"
+    },
+    {
+     "label": "PRISMA combined 9/9 deferring",
+     "value": "2248/3024 (74, 72-77)",
+     "unit": "%",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "(3) Combined LLMs (consistent in 9/9) / PRISMA",
+     "column": "Deferring fraction (%, 95% CI)"
+    },
+    {
+     "label": "AMSTAR combined 9/9 accuracy",
+     "value": "173/194 (89, 85-94)",
+     "unit": "%",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "(3) Combined LLMs (consistent in 9/9) / AMSTAR",
+     "column": "Agreement (%, 95% CI)"
+    },
+    {
+     "label": "AMSTAR combined 9/9 deferring",
+     "value": "1038/1232 (84, 82-87)",
+     "unit": "%",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "(3) Combined LLMs (consistent in 9/9) / AMSTAR",
+     "column": "Deferring fraction (%, 95% CI)"
+    },
+    {
+     "label": "PRECIS-2 combined 9/9 accuracy",
+     "value": "49/62 (79, 67-89)",
+     "unit": "%",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "(3) Combined LLMs (consistent in 9/9) / PRECIS-2",
+     "column": "Agreement (%, 95% CI)"
+    },
+    {
+     "label": "PRECIS-2 combined 9/9 deferring",
+     "value": "442/504 (88, 84-91)",
+     "unit": "%",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "(3) Combined LLMs (consistent in 9/9) / PRECIS-2",
+     "column": "Deferring fraction (%, 95% CI)"
+    },
+    {
+     "label": "PRECIS-2 combined 5/9 deferring",
+     "value": "89/504 (18, 14-21)",
+     "unit": "%",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "(3) Combined LLMs (consistent in 5/9) / PRECIS-2",
+     "column": "Deferring fraction (%, 95% CI)"
+    }
+   ],
+   "spans": [
+    {
+     "text": "This approach led to substantial improvements with accuracies ranging from 75% to 88% for PRISMA (while deferring 4%-74% of ratings), from 74% to 89% for AMSTAR (while deferring 6%-84% of ratings), and from 64% to 79% for PRECIS-2 (with deferring fractions from 29% to 88%) (Fig 2, Supplementary Figs 22-36).",
+     "pdf_page": 7
+    },
+    {
+     "text": "The performance of combined LLMs at high-consistency thresholds (9/9 for PRISMA and AMSTAR and ≥8/9 for PRECIS-2) was statistically indifferent from human performance, evidenced by overlapping CIs for both accuracy and kappa, Table 3.",
+     "pdf_page": 7
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Internal inconsistency: the Abstract (p1) reports PRECIS-2 deferring fractions of 29-88%, but Table 3 shows 18% deferred at the 5/9 threshold (89/504); 29% does not appear in Table 3. The paper's deferring fractions for PRISMA/AMSTAR match between abstract and Table 3 (4-74% / 6-84%). Fig 3 (p4) may use a different x-axis origin; text takes precedence per rule 7 only where tables disagree with prose - here prose (Results text) and abstract agree on 4-74/6-84/29-88 while the table shows 18% for PRECIS-2 5/9, so the abstract likely reports a rounded/different lower bound."
+  },
+  {
+   "id": "F3",
+   "tier": "primary",
+   "tier_reason": "Directly answers the humaneAI collaboration question for the reporting tool (Q6) - the paper's flagship proposed use case.",
+   "answers_QUE": [
+    "Q6",
+    "Q2"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "HumaneAI collaboration on PRISMA (human rater 1 + one LLM, comparing only items consistent between them) achieved 89-96% accuracy while deferring 25-41% of responses to the second human rater: GPT-4 89% (1955/2194, 87-91%) / 25% deferred (749/2943); Claude-3-Opus 94% (1878/1989, 93-96%) / 32% deferred; Claude-2 96% (1883/1970, 94-97%) / 35% deferred; GPT-3.5 95% (1653/1740, 93-97%) / 41% deferred; Mixtral 95% (1715/1801, 94-97%) / 40% deferred. HumaneAI pairs with Claude-3-Opus, Claude-2, GPT-3.5 and Mixtral (8 of 10 possible human+LLM pairs across the two human raters) were significantly more accurate than either human rater alone. Accepting 96% accuracy would spare the second rater ~65% of responses (about 1 wrong rating per ~25 spared).",
+   "P": "112 systematic reviews (PRISMA, 27 items, up to 3024 ratings)",
+   "I": "HumaneAI collaboration: human rater 1 ratings combined with one individual LLM; consistent items scored vs human consensus, inconsistent items deferred to second human rater",
+   "C": "Human consensus; human rater 1 alone (89%); human rater 2 alone (90%); individual LLMs",
+   "O": "Accuracy, Cohen's kappa, deferring fraction; bootstrapped 95% CIs; pairwise significance vs each human rater alone (Supplementary Table 2)",
+   "S": "Retrospective agreement study; consistency rule between human and LLM used as uncertainty filter",
+   "T": "LLM queries as F1; human consensus data from Cullis et al. 2017",
+   "numbers": [
+    {
+     "label": "PRISMA humaneAI accuracy range",
+     "value": "89-96",
+     "unit": "%",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Text; Table 3",
+     "row": "(4) Human Rater 1 & each LLM / PRISMA",
+     "column": "Agreement (%, 95% CI)"
+    },
+    {
+     "label": "PRISMA humaneAI deferring range",
+     "value": "25-41",
+     "unit": "%",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "(4) Human Rater 1 & each LLM / PRISMA",
+     "column": "Deferring fraction (%, 95% CI)"
+    },
+    {
+     "label": "PRISMA - Human Rater 1 & Claude-2",
+     "value": "1883/1970 (96, 94-97); defer 1054/3024 (35)",
+     "unit": "%",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "(4) Human Rater 1 & Claude-2 / PRISMA",
+     "column": "Agreement; Deferring"
+    },
+    {
+     "label": "PRISMA - Human Rater 1 & GPT-4",
+     "value": "1955/2194 (89, 87-91); defer 749/2943 (25)",
+     "unit": "%",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "(4) Human Rater 1 & GPT-4 / PRISMA",
+     "column": "Agreement; Deferring"
+    },
+    {
+     "label": "PRISMA - significantly better than both humans",
+     "value": "8/10",
+     "unit": "pairs",
+     "printed_page": "8",
+     "pdf_page": 8,
+     "table_or_figure": "Text; Supplementary Table 2",
+     "row": "humaneAI pairs",
+     "column": "NA"
+    }
+   ],
+   "spans": [
+    {
+     "text": "For PRISMA, combining human rater 1 with individual LLMs by only considering ratings consistent between human and LLM led to accuracies ranging from 89% (GPT-4) to 96% (Claude-2) while deferring 25% and 35% of responses to the second human rater, respectively.",
+     "pdf_page": 7
+    },
+    {
+     "text": "For PRISMA, combining human rater 1 with individual LLMs by only considering ratings consistent between human and LLM led to accuracies ranging from 89% (GPT-4) to 96% (Claude-2) while deferring 25% and 35% of responses to the second human rater, respectively. Conversely, this would spare the second human rater 65% of responses when accepting 96% accuracy, that is, 1 wrong response for every |25 responses spared.",
+     "pdf_page": 7
+    }
+   ],
+   "multi_page": true,
+   "confidence": "high",
+   "notes": "Span 2 continues from page 7 onto page 8 ('Conversely, this would spare...' appears at top of page 8 in the text layer; treated as multi-page). Abstract (p1) reports '25/35% deferred', i.e., only the GPT-4 and Claude-2 endpoints; Table 3 shows GPT-3.5 defers 41% and Mixtral 40%, so the abstract's deferring range understates the maximum. 8/10 significant pairs excludes... (paper does not state which 2 pairs were not significant; Supplementary Table 2 holds details)."
+  },
+  {
+   "id": "F4",
+   "tier": "primary",
+   "tier_reason": "Directly answers the humaneAI question for the rigor tool (Q6) - the second proposed flagship use case.",
+   "answers_QUE": [
+    "Q6",
+    "Q3"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "HumaneAI collaboration on AMSTAR achieved 91-96% accuracy while deferring 27-52% of responses to the second human rater: GPT-4 91% (793/872, 89-93%) / 27% deferred (327/1199); Claude-3-Opus 95% (798/837, 94-97%) / 30% deferred (362/1199); Claude-2 93% (703/753, 92-95%) / 39% deferred; GPT-3.5 96% (563/587, 94-97%) / 52% deferred (645/1232); Mixtral 95% (643/679, 93-96%) / 44% deferred. Pairs with Claude-3-Opus, Claude-2, GPT-3.5 and Mixtral (8 of 10 possible pairs) were significantly more accurate than either human rater alone (89% each). Accepting 95% accuracy would spare the second rater ~70% of responses (about 1 wrong rating per ~20 spared).",
+   "P": "112 systematic reviews (AMSTAR, 11 items, up to 1232 ratings)",
+   "I": "HumaneAI collaboration (human rater 1 + one LLM, consistency filter)",
+   "C": "Human consensus; human rater 1 alone (89%); human rater 2 alone (89%); individual LLMs",
+   "O": "Accuracy, Cohen's kappa, deferring fraction; bootstrapped 95% CIs",
+   "S": "Retrospective agreement study; same consistency rule as F3",
+   "T": "LLM queries as F1; human consensus from Cullis et al. 2017",
+   "numbers": [
+    {
+     "label": "AMSTAR humaneAI accuracy range",
+     "value": "91-96",
+     "unit": "%",
+     "printed_page": "8",
+     "pdf_page": 8,
+     "table_or_figure": "Text; Table 3",
+     "row": "(4) Human Rater 1 & each LLM / AMSTAR",
+     "column": "Agreement (%, 95% CI)"
+    },
+    {
+     "label": "AMSTAR humaneAI deferring range",
+     "value": "27-52",
+     "unit": "%",
+     "printed_page": "8",
+     "pdf_page": 8,
+     "table_or_figure": "Table 3",
+     "row": "(4) Human Rater 1 & each LLM / AMSTAR",
+     "column": "Deferring fraction (%, 95% CI)"
+    },
+    {
+     "label": "AMSTAR - Human Rater 1 & GPT-4",
+     "value": "793/872 (91, 89-93); defer 327/1199 (27)",
+     "unit": "%",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "(4) Human Rater 1 & GPT-4 / AMSTAR",
+     "column": "Agreement; Deferring"
+    },
+    {
+     "label": "AMSTAR - Human Rater 1 & Claude-3-Opus",
+     "value": "798/837 (95, 94-97); defer 362/1199 (30)",
+     "unit": "%",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "(4) Human Rater 1 & Claude-3-Opus / AMSTAR",
+     "column": "Agreement; Deferring"
+    },
+    {
+     "label": "AMSTAR - Human Rater 1 & GPT-3.5",
+     "value": "563/587 (96, 94-97); defer 645/1232 (52)",
+     "unit": "%",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "(4) Human Rater 1 & GPT-3.5 / AMSTAR",
+     "column": "Agreement; Deferring"
+    }
+   ],
+   "spans": [
+    {
+     "text": "For AMSTAR, humaneAI collaboration led to accuracies ranging from 91% (GPT-4) to 95% (Claude-3-Opus) while deferring 27% and 30% of responses, respectively. Conversely, this would spare the second human rater 70% responses when accepting 95% accuracy, that is, 1 wrong response for every |20 responses spared.",
+     "pdf_page": 8
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Internal inconsistency: text and abstract (p1, p8) report the AMSTAR humaneAI range as 91-95%, but Table 3 shows GPT-3.5 at 96% (563/587, 94-97%) and deferring 52% (abstract cites only 27/30% deferred endpoints). Reported range therefore understates both the maximum accuracy and the maximum deferring fraction. 8/10 pairs significantly better; which 2 pairs were not significant is not stated in the text (Supplementary Table 2)."
+  },
+  {
+   "id": "F5",
+   "tier": "primary",
+   "tier_reason": "Directly answers the humaneAI question for the most complex tool (Q6) - the negative/limiting case bounding the approach.",
+   "answers_QUE": [
+    "Q6",
+    "Q4"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "HumaneAI collaboration on PRECIS-2 improved accuracy only modestly and remained impractical: accuracies 80-86% (GPT-4 80% (98/123, 72-87%); Claude-2 80% (101/126, 72-88%); Claude-3-Opus 83% (106/127, 77-90%); Mixtral 83% (123/149, 76-89%); GPT-3.5 86% (119/139, 79-91%)) while deferring 70-76% of responses to the second human rater. Only human rater 2 + GPT-3.5 (1 of 10 possible pairs) was significantly more accurate than human rater 2 alone. Accepting 86% accuracy would spare the second rater only 29% of responses (about 1 wrong rating per ~7 spared), versus 65% (PRISMA) and 70% (AMSTAR).",
+   "P": "56 RCTs in PragMeta (PRECIS-2, 9 domains, up to 504 ratings; mostly pragmatic trials, see S3)",
+   "I": "HumaneAI collaboration (human rater 1 + one LLM, consistency filter)",
+   "C": "Human consensus; human rater 1 alone (75%); human rater 2 alone (73%); individual LLMs",
+   "O": "Accuracy, Cohen's kappa, deferring fraction; bootstrapped 95% CIs",
+   "S": "Retrospective agreement study; same consistency rule as F3/F4",
+   "T": "LLM queries as F1; PragMeta human consensus (Hirt 2023; Hirt 2024)",
+   "numbers": [
+    {
+     "label": "PRECIS-2 humaneAI accuracy range",
+     "value": "80-86",
+     "unit": "%",
+     "printed_page": "8",
+     "pdf_page": 8,
+     "table_or_figure": "Text; Table 3",
+     "row": "(4) Human Rater 1 & each LLM / PRECIS-2",
+     "column": "Agreement (%, 95% CI)"
+    },
+    {
+     "label": "PRECIS-2 humaneAI deferring range",
+     "value": "70-76",
+     "unit": "%",
+     "printed_page": "8",
+     "pdf_page": 8,
+     "table_or_figure": "Table 3",
+     "row": "(4) Human Rater 1 & each LLM / PRECIS-2",
+     "column": "Deferring fraction (%, 95% CI)"
+    },
+    {
+     "label": "PRECIS-2 - significantly better than human rater alone",
+     "value": "1/10",
+     "unit": "pairs",
+     "printed_page": "8",
+     "pdf_page": 8,
+     "table_or_figure": "Text; Supplementary Table 2",
+     "row": "humaneAI pairs",
+     "column": "NA"
+    }
+   ],
+   "spans": [
+    {
+     "text": "For PRECIS-2, accuracies were ranging from 80% (GPT-4) to 86% (GPT-3.5) while deferring 76% and 71% of responses, respectively. Conversely, this would spare the second human rater 29% of responses when accepting 86% accuracy, that is, 1 wrong response for every |7 responses spared. Only the combination of human rater 2 with GPT-3.5 led to signiﬁcantly more accurate responses than human rater 2 alone (1 of 10 possible humaneAI pairs,",
+     "pdf_page": 8
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Abstract reports '76/71% deferred' for the GPT-4 and GPT-3.5 endpoints; Table 3 shows full range 70-76%. Weighted kappa used for ordinal PRECIS-2 (1/2 and 4/5 pooled). Human inter-rater reliability on PRECIS-2 was only 57% (kappa 0.29), i.e., the benchmark itself is noisy (see S4/FP6)."
+  },
+  {
+   "id": "F6",
+   "tier": "primary",
+   "tier_reason": "Directly answers the reliability question the authors measured (Q7); LLM reproducibility is a precondition for the consistency approach and for trust in F1-F5.",
+   "answers_QUE": [
+    "Q7"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "Human inter-rater reliability (agreement; kappa) was 91% (0.84) for PRISMA, 88% (0.77) for AMSTAR and 57% (0.29) for PRECIS-2. LLM intrarater reliability (duplicate runs, temperature 0): PRISMA - similar to humans for Claude-2 (89%, k=0.83), GPT-4 (90%, k=0.80) and GPT-3.5 (94%, k=0.90), worse for Claude-3-Opus (80%, k=0.68) and Mixtral (67%, k=0.46); AMSTAR - better than humans for Claude-2 (94%, k=0.91), similar for GPT-4 (89%, k=0.79) and GPT-3.5 (87%, k=0.79), worse for Claude-3-Opus (80%, k=0.68) and Mixtral (64%, k=0.44); PRECIS-2 - better than humans for Claude-3-Opus (72%, k=0.65), Claude-2 (76%, k=0.71), GPT-4 (63%, k=0.68), GPT-3.5 (78%, k=0.62), similar for Mixtral (61%, k=0.40). The PRECIS-2 human-human benchmark (57%) was the least reliable of the three tasks.",
+   "P": "Duplicate LLM runs (Claude-3-Opus, Claude-2, GPT-3.5, Mixtral on all publications; GPT-4 on only 25%: 28 PRISMA/AMSTAR, 14 PRECIS-2); two human raters",
+   "I": "Duplicate LLM prompting at temperature 0; human double rating",
+   "C": "LLM intrarater vs human inter-rater agreement",
+   "O": "Agreement (%) and Cohen's kappa (weighted for PRECIS-2)",
+   "S": "Reliability substudy within the benchmark; runs assumed non-independent for LLMs ('intrarater')",
+   "T": "Duplicate runs within F1 query windows (2023-2024)",
+   "numbers": [
+    {
+     "label": "Human inter-rater reliability PRISMA/AMSTAR/PRECIS-2 (agreement)",
+     "value": "91, 88, 57",
+     "unit": "%",
+     "printed_page": "8",
+     "pdf_page": 8,
+     "table_or_figure": "Text; Table 2",
+     "row": "human raters",
+     "column": "Reliability Agreement (%, 95% CI)"
+    },
+    {
+     "label": "Human inter-rater reliability PRISMA/AMSTAR/PRECIS-2 (kappa)",
+     "value": "0.84, 0.77, 0.29",
+     "unit": "kappa",
+     "printed_page": "8",
+     "pdf_page": 8,
+     "table_or_figure": "Text; Table 2",
+     "row": "human raters",
+     "column": "Reliability Cohen's kappa (95% CI)"
+    },
+    {
+     "label": "GPT-3.5 intrarater PRISMA",
+     "value": "2762/2943 (94, 92-96); k=0.90",
+     "unit": "%",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "(2) GPT-3.5 / PRISMA",
+     "column": "Reliability Agreement; kappa"
+    },
+    {
+     "label": "Mixtral intrarater AMSTAR",
+     "value": "784/1221 (64, 60-68); k=0.44",
+     "unit": "%",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "(2) Mixtral-8x22B / AMSTAR",
+     "column": "Reliability Agreement; kappa"
+    }
+   ],
+   "spans": [
+    {
+     "text": "Human inter-rater reliability measured by agreement was 91%, 88%, and 57% and by kappa 0.84, 0.77, nd 0.29 for PRISMA, AMSTAR, and PRECIS-2, respectively.",
+     "pdf_page": 8
+    },
+    {
+     "text": "For PRISMA, intrarater reliability of LLMs was similar to human inter-rater-reliability for Claude-2, GPT-4, and GPT-3.5 but worse for Claude-3-Opus and Mixtral-8x22B. For AMSTAR, it was better than humans for Claude-2, similar for GPT-4 and GPT-3.5, but worse for Claude-3-Opus and Mixtral-8x22B. For PRECIS-2, it was better than humans for Claude-3-Opus, Claude-2, GPT-4, and GPT-3.5, and similar for Mixtral-8x22B (Table 2).",
+     "pdf_page": 8
+    }
+   ],
+   "multi_page": false,
+   "confidence": "medium",
+   "notes": "GPT-4 reliability estimates rest on only 25% of publications (footnote c, Table 2; Claude-2 footnote b: 1-3 publications unsuccessful). 'nd' in the text layer is a typo for 'and'. LLM duplicate runs are non-independent; authors call this 'intrarater' reliability. PRECIS-2 human benchmark 57% (kappa 0.29) means LLM 'better than human' reliability there reflects very low human reproducibility, not high LLM reproducibility."
+  },
+  {
+   "id": "S1",
+   "tier": "secondary",
+   "tier_reason": "Comparator-baseline context required to interpret every LLM agreement result; supports F1-F6 rather than answering a question on its own.",
+   "answers_QUE": [],
+   "supports": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5"
+   ],
+   "section": "Results",
+   "statement": "Individual human raters agreed with human consensus at: PRISMA 89% (rater 1, 2686/3024, 87-90%) and 90% (rater 2); AMSTAR 89% and 89% (rater 1, 1096/1232, 87-91%); PRECIS-2 75% (rater 1, 379/504, 70-80%) and 73% (rater 2). Kappas 0.81/0.80/0.57 (rater 1; PRECIS-2 95% CI 0.48-0.65). For 15 publications, rater 2 ratings were missing for PRISMA/AMSTAR (footnote a, Table 2). Human accuracy declined with task complexity, mirroring the LLM gradient.",
+   "P": "Two human raters per publication (PRISMA/AMSTAR: British pediatric surgeons; PRECIS-2: experienced metaresearcher + trained MSc student or senior clinical epidemiologist)",
+   "I": "Independent human rating then consensus discussion",
+   "C": "Human consensus",
+   "O": "Accuracy and Cohen's kappa vs human consensus",
+   "S": "Component of the benchmark (analysis 1 of 4)",
+   "T": "Ratings collected 2017 (pediatric surgery SRs) and 2021-2024 (PragMeta RCTs)",
+   "numbers": [
+    {
+     "label": "Human rater 1 accuracy PRISMA",
+     "value": "2686/3024 (89, 87-90)",
+     "unit": "%",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "(1) Human Rater 1 / PRISMA",
+     "column": "Agreement (%, 95% CI)"
+    },
+    {
+     "label": "Human rater 1 accuracy AMSTAR",
+     "value": "1096/1232 (89, 87-91)",
+     "unit": "%",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "(1) Human Rater 1 / AMSTAR",
+     "column": "Agreement (%, 95% CI)"
+    },
+    {
+     "label": "Human rater 1 accuracy PRECIS-2",
+     "value": "379/504 (75, 70-80)",
+     "unit": "%",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "(1) Human Rater 1 / PRECIS-2",
+     "column": "Agreement (%, 95% CI)"
+    }
+   ],
+   "spans": [
+    {
+     "text": "Accuracies of human raters 1 and 2 were 89% and 90% for PRISMA, 89% and 89% for AMSTAR, and 75% and",
+     "pdf_page": 5
+    },
+    {
+     "text": "73% for PRECIS-2, respectively (Table 2, Fig 2, Supplementary Figs 1-6).",
+     "pdf_page": 6
+    }
+   ],
+   "multi_page": true,
+   "confidence": "high",
+   "notes": "Sentence spans pages 5-6. Human consensus, not ground truth, is the reference standard throughout; 15 publications lack rater 2 PRISMA/AMSTAR ratings."
+  },
+  {
+   "id": "S2",
+   "tier": "secondary",
+   "tier_reason": "Cost/speed context needed to interpret the practical viability of the LLM and humaneAI pipelines evaluated in F1-F5 (answers Q8).",
+   "answers_QUE": [],
+   "supports": [
+    "F1",
+    "F3",
+    "F4",
+    "F5"
+   ],
+   "section": "Results",
+   "statement": "LLM appraisal cost per publication (median, IQR): Mixtral-8x22B $0.012 (0.010-0.017; ~$1.20 per 100 papers) < GPT-3.5 $0.06 (0.03-0.10) < Claude-2 $0.19 (0.09-0.81) < Claude-3-Opus $0.40 (0.14-0.78) < GPT-4 $1.15 (0.65-1.98; ~$115 per 100 papers). Median response time per paper ranged from ~10 s (GPT-3.5) to ~1-2 min (Claude-2, Mixtral), ~1-2 min (Claude-3-Opus) and ~2 min (GPT-4). API rate limits occasionally forced day-long pauses for Claude-3-Opus, Claude-2 and GPT-4. Note Claude-2/GPT-4/GPT-3.5 queries ran Sep/Aug 2023 vs Apr 2024 for Claude-3-Opus/Mixtral - prices are not contemporaneous.",
+   "P": "Full texts of the same 112 SRs and 56 RCTs",
+   "I": "LLM API usage for appraisal",
+   "C": "Across five LLMs",
+   "O": "Median cost per publication (IQR); median response time per publication",
+   "S": "Resource quantification alongside the benchmark",
+   "T": "Queries Aug 2023 (GPT-3.5), Sep 2023 (GPT-4, Claude-2), Apr 2024 (Claude-3-Opus, Mixtral)",
+   "numbers": [
+    {
+     "label": "Mixtral cost per publication (per 100)",
+     "value": "0.012 (1.20)",
+     "unit": "USD",
+     "printed_page": "3",
+     "pdf_page": 3,
+     "table_or_figure": "Table 1; p8 text",
+     "row": "Mistral AI: Mixtral-8x22B",
+     "column": "Median cost (IQR) per publication"
+    },
+    {
+     "label": "GPT-4 cost per publication (per 100)",
+     "value": "1.15 (115.00)",
+     "unit": "USD",
+     "printed_page": "3",
+     "pdf_page": 3,
+     "table_or_figure": "Table 1; p8 text",
+     "row": "OpenAI: GPT-4",
+     "column": "Median cost (IQR) per publication"
+    },
+    {
+     "label": "GPT-3.5 cost per publication; response time",
+     "value": "0.06; ~10 s",
+     "unit": "USD; s",
+     "printed_page": "3",
+     "pdf_page": 3,
+     "table_or_figure": "Table 1",
+     "row": "OpenAI: GPT-3.5",
+     "column": "Median cost; response time"
+    }
+   ],
+   "spans": [
+    {
+     "text": "Mixtral-8x22B was the most affordable model with a median of $1.20 per 100 papers and GPT-4 the most expensive one with a median of $115.00. Model response speeds were ranging from |10 seconds (GPT-3.5) to 2 minutes (GPT-4) per paper (Table 1).",
+     "pdf_page": 8
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Table 1 per-publication medians vs the p8 figure per 100 papers are consistent ($0.012 x 100 = $1.20; $1.15 x 100 = $115). Costs exclude the extra prompting needed for up to 13% of publications (Wilcox; see T1) and human consensus effort."
+  },
+  {
+   "id": "S3",
+   "tier": "secondary",
+   "tier_reason": "Key meta/contextual information (class imbalance) that directly qualifies the PRECIS-2 results in F1 and F5 and the inverted model ranking.",
+   "answers_QUE": [],
+   "supports": [
+    "F1",
+    "F5",
+    "T2"
+   ],
+   "section": "Discussion",
+   "statement": "The PRECIS-2 dataset (PragMeta) contains mostly pragmatic trials and few explanatory ones; the authors suspect smaller/simpler models (GPT-3.5, Mixtral) are biased toward pragmatic scores while larger models (Claude-3-Opus, Claude-2, GPT-4) are more balanced, plausibly explaining the inverted size-performance ranking on PRECIS-2 (GPT-3.5/Mixtral beat the larger models) and undermining confident interpretation of PRECIS-2 LLM scores.",
+   "P": "56 RCTs in PragMeta used for PRECIS-2",
+   "I": "n/a (dataset characteristic)",
+   "C": "n/a",
+   "O": "Dataset class distribution (pragmatic vs explanatory); authors' causal interpretation",
+   "S": "Observational dataset characteristic; author hypothesis",
+   "T": "PragMeta database (2023-2024)",
+   "numbers": [],
+   "spans": [
+    {
+     "text": "The dataset used to assess PRECIS-2 contained mostly pragmatic trials and few explanatory ones. The smaller, simpler models might somehow be biased toward more pragmatic scores, compared to the otherwise better performing larger models Claude-3-Opus, Claude-2, and GPT-4, which might be trained to be more balanced.",
+     "pdf_page": 9
+    }
+   ],
+   "multi_page": false,
+   "confidence": "medium",
+   "notes": "Author interpretation, not an experimental finding; the paper repeatedly flags this as a threat to validity for PRECIS-2 specifically (see caveats V2). No counts of pragmatic vs explanatory trials are given in the main text."
+  },
+  {
+   "id": "S4",
+   "tier": "secondary",
+   "tier_reason": "Quote fidelity and volume quantify how checkable LLM outputs are - essential context for trusting and verifying humaneAI proposals in F3-F5.",
+   "answers_QUE": [],
+   "supports": [
+    "F3",
+    "F4",
+    "F5"
+   ],
+   "section": "Results",
+   "statement": "LLMs were instructed to extract 1-3 quotes per item; they provided per publication a median of 14 quotes (PRISMA, range 5-17; 0.5 quotes/item), 7 (AMSTAR, range 4-8; 0.6 quotes/item) and 10 (PRECIS-2, range 9-10; 1 quote/domain). Median similarity of quoted text to the original full text was 99% (mostly minor shortening/rephrasing). Claude-3-Opus, Claude-2 and Mixtral sometimes quoted from the provided briefings instead of the assessed full text (not part of instructions); GPT-4 and GPT-3.5 rarely did so. Formatting failures were frequent for GPT-3.5 and Mixtral (e.g., missing brackets, '[Unclear]' responses) but described as mostly automatically fixable.",
+   "P": "All full texts assessed by the five LLMs",
+   "I": "Prompt requirement: extract 1-3 relevant quotes per item before scoring",
+   "C": "Across models",
+   "O": "Quote count/item; median quote-text similarity (rapidfuzz/parasail); qualitative quote source adherence; formatting issue frequency",
+   "S": "Embedded verification substudy of the benchmark",
+   "T": "Same as F1",
+   "numbers": [
+    {
+     "label": "Median quotes per publication PRISMA",
+     "value": "14 (range 5-17)",
+     "unit": "quotes",
+     "printed_page": "8",
+     "pdf_page": 8,
+     "table_or_figure": "Text",
+     "row": "PRISMA",
+     "column": "NA"
+    },
+    {
+     "label": "Median quotes per publication AMSTAR",
+     "value": "7 (range 4-8)",
+     "unit": "quotes",
+     "printed_page": "8",
+     "pdf_page": 8,
+     "table_or_figure": "Text",
+     "row": "AMSTAR",
+     "column": "NA"
+    },
+    {
+     "label": "Median quotes per publication PRECIS-2",
+     "value": "10 (range 9-10)",
+     "unit": "quotes",
+     "printed_page": "8",
+     "pdf_page": 8,
+     "table_or_figure": "Text",
+     "row": "PRECIS-2",
+     "column": "NA"
+    },
+    {
+     "label": "Median quote similarity to source",
+     "value": "99",
+     "unit": "%",
+     "printed_page": "8",
+     "pdf_page": 8,
+     "table_or_figure": "Text; Supplementary Table 3",
+     "row": "all models",
+     "column": "NA"
+    }
+   ],
+   "spans": [
+    {
+     "text": "For PRISMA (27 items), a median of 14 quotes (range 5-17) were provided per publication, 0.5 quotes/item. For AMSTAR (11 items), a median of 7 quotes (range 4-8) were provided per publication, 0.6 quotes/item. For PRECIS-2 (9 domains), a median of 10 quotes (range 9-10) were provided per publication, 1 quote/domain.",
+     "pdf_page": 8
+    },
+    {
+     "text": "The median quote similarity with the original full text was 99%, with some quotes slightly shortened (eg, removing references or brackets) or rephrased (Supplementary Table 3).",
+     "pdf_page": 8
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Quote similarity is verbatim-string similarity, not semantic entailment: a 99%-similar quote does not prove the score follows from the quote. No item-level error analysis of wrong-but-well-quoted ratings is reported in the main text."
+  },
+  {
+   "id": "T1",
+   "tier": "tertiary",
+   "tier_reason": "Feasibility/operations context (failed publications, reprompting) not central to validity questions but potentially material for anyone deploying these pipelines.",
+   "answers_QUE": [],
+   "supports": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5"
+   ],
+   "section": "Results",
+   "statement": "Not all publications could be processed: Claude-3-Opus persistently failed on 3/112 (2.7%) PRISMA+AMSTAR publications (content-filter block or too long); GPT-4 failed on 3 lengthy publications (2.7%) due to its 32k context; GPT-3.5 failed on 3/112 (2.7%) PRISMA and 2/56 (3.6%) PRECIS-2; Mixtral failed on 1/112 (1%) PRISMA+AMSTAR; Claude-2 processed all. Claude-3-Opus, GPT-3.5 and Mixtral needed reprompting for up to 13% of publications until success; Claude-3-Opus and Claude-2 rarely, GPT-3.5 and Mixtral often, produced auto-fixable formatting defects.",
+   "P": "Full texts of both corpora",
+   "I": "LLM API querying with reprompting loop",
+   "C": "Across models",
+   "O": "Number/proportion of unprocessable publications; reprompting rate; formatting defect frequency",
+   "S": "Operational log of the benchmark",
+   "T": "Same as F1",
+   "numbers": [
+    {
+     "label": "Claude-3-Opus unprocessable",
+     "value": "3/112 (2.7)",
+     "unit": "%",
+     "printed_page": "8",
+     "pdf_page": 8,
+     "table_or_figure": "Text",
+     "row": "Claude-3-Opus",
+     "column": "NA"
+    },
+    {
+     "label": "GPT-3.5 unprocessable PRISMA / PRECIS-2",
+     "value": "3/112 (2.7) / 2/56 (3.6)",
+     "unit": "%",
+     "printed_page": "8",
+     "pdf_page": 8,
+     "table_or_figure": "Text",
+     "row": "GPT-3.5",
+     "column": "NA"
+    },
+    {
+     "label": "Reprompting until success",
+     "value": "up to 13",
+     "unit": "% of publications",
+     "printed_page": "8",
+     "pdf_page": 8,
+     "table_or_figure": "Text",
+     "row": "Claude-3-Opus, GPT-3.5, Mixtral",
+     "column": "NA"
+    }
+   ],
+   "spans": [
+    {
+     "text": "Claude-3-Opus could persistently not process 3 of 112 (2.7%) publications for PRISMA and AMSTAR because of the output being blocked by Anthropic’s content filtering policy or being too long.",
+     "pdf_page": 8
+    },
+    {
+     "text": "Claude-3-Opus, GPT-3.5, and Mixtral-8x22B had to be reprompted several times for up to 13% of publications until success.",
+     "pdf_page": 8
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Excluded publications are omitted from all accuracy denominators; successful-completion bias toward shorter/simpler papers is possible but unquantified."
+  },
+  {
+   "id": "T2",
+   "tier": "tertiary",
+   "tier_reason": "Cross-tool average ranking - contextual synthesis of F1; useful for model selection but not an independent test.",
+   "answers_QUE": [],
+   "supports": [
+    "F1"
+   ],
+   "section": "Results",
+   "statement": "Averaging across the three tools (equal weight), mean accuracy ranked: Claude-3-Opus 63% > Claude-2 59% = GPT-4 59% > Mixtral-8x22B 57% = GPT-3.5 57%; corresponding average kappas 0.40, 0.30, 0.31, 0.27, 0.24. The open-source Mixtral on average beat proprietary GPT-3.5. This aggregate hides the PRECIS-2 inversion (F1/S3) and is presented by the authors only as a broad overview because prompts differed across models/tasks.",
+   "P": "Same corpora as F1",
+   "I": "Average across PRISMA, AMSTAR, PRECIS-2",
+   "C": "Across five LLMs",
+   "O": "Mean accuracy; mean kappa",
+   "S": "Descriptive aggregation by authors",
+   "T": "Same as F1",
+   "numbers": [
+    {
+     "label": "Mean accuracy Claude-3-Opus / Claude-2 / GPT-4 / Mixtral / GPT-3.5",
+     "value": "63 / 59 / 59 / 57 / 57",
+     "unit": "%",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Text",
+     "row": "all models",
+     "column": "NA"
+    },
+    {
+     "label": "Mean kappa Claude-3-Opus / Claude-2 / GPT-4 / Mixtral / GPT-3.5",
+     "value": "0.40 / 0.30 / 0.31 / 0.27 / 0.24",
+     "unit": "kappa",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Text",
+     "row": "all models",
+     "column": "NA"
+    }
+   ],
+   "spans": [
+    {
+     "text": "The best average accuracy was achieved by Claude-3-Opus (63%), followed by Claude-2 (59%), GPT-4 (59%), Mixtral-8x22B (57%), and GPT-3.5 (57%). This ranking is also reflected by their average kappas: 0.40, 0.30, 0.31, 0.27, and 0.24, respectively.",
+     "pdf_page": 6
+    }
+   ],
+   "multi_page": true,
+   "confidence": "medium",
+   "notes": "Kappa sentence appears on page 7 top in the text layer (continuation from page 6), hence multi_page. Authors caution averages mask the inverted PRECIS-2 ranking. Prompts differed across models, complicating strict model-vs-model comparison (paper's own caveat)."
+  }
+ ],
+ "caveats": [
+  {
+   "id": "V1",
+   "section": "Discussion",
+   "text": "Train/test contamination ('data leakage') is possible because human consensus datasets are openly available online; the authors argue tabular (Excel/CSV) leakage into LLM training corpora is unlikely and duplication is needed for memorization, but only prospective replication with new human-consensus datasets can eliminate this risk.",
+   "applies_to": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "T2"
+   ],
+   "span": {
+    "text": "there is a general concern about “train/test contamination” or “data leakage” with all LLM benchmarks because of the extensive web scraping used for their training.",
+    "pdf_page": 9
+   }
+  },
+  {
+   "id": "V2",
+   "section": "Discussion",
+   "text": "The PRECIS-2 dataset contains mostly pragmatic trials and few explanatory ones; results (including the inverted model ranking and the lack of humaneAI benefit) may not generalize to balanced trial populations; a more balanced dataset could challenge the GPT-3.5/Mixtral superiority.",
+   "applies_to": [
+    "F1",
+    "F5",
+    "T2",
+    "S3"
+   ],
+   "span": {
+    "text": "the dataset used in this study to assess PRECIS-2 contains mostly pragmatic trials and few explanatory ones. A more balanced dataset could complement the current ﬁndings and challenge the surprising superiority of GPT-3.5 and Mixtral-8x22B compared to larger models.",
+    "pdf_page": 9
+   }
+  },
+  {
+   "id": "V3",
+   "section": "Discussion",
+   "text": "PRISMA and AMSTAR have been updated (PRISMA 2020; AMSTAR-2) since the assessed versions; current results might only partly apply to the updated tools, though the authors judge version differences not major.",
+   "applies_to": [
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+   ],
+   "span": {
+    "text": "2 of the 3 tools used have seen updates in recent years: PRISMA 2020 and AMSTAR-2, meaning the current results might only partly apply to them.",
+    "pdf_page": 9
+   }
+  },
+  {
+   "id": "V4",
+   "section": "Discussion",
+   "text": "Only Claude-3-Opus was multimodal (PDF-as-images); all other LLMs were text-only and blind to figures (e.g., flowcharts) and image-only tables, which may matter for PRISMA/AMSTAR/PRECIS-2. The accuracy advantage of Claude-3-Opus over text-only Claude-2 (63% vs 59% average) was not major and partly attributable to model properties rather than multimodality.",
+   "applies_to": [
+    "F1",
+    "T2"
+   ],
+   "span": {
+    "text": "except Claude-3-Opus, the LLMs used could only process text and were blind to images.",
+    "pdf_page": 9
+   }
+  },
+  {
+   "id": "V5",
+   "section": "Discussion",
+   "text": "The benchmark uses human consensus from only two raters; it is an imperfect surrogate for ground truth and could make results appear better or worse in an inconsistent direction (the authors believe not consistently biased). Two raters reflect common practice but limit robustness of the reference standard.",
+   "applies_to": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "span": {
+    "text": "the presented datasets contain ratings from only two human experts, whereas a higher number would make the human consensus more robust and eventually",
+    "pdf_page": 9
+   }
+  },
+  {
+   "id": "V6",
+   "section": "Discussion",
+   "text": "Time-on-task was not measured, so efficiency and time savings of humaneAI collaboration cannot be quantified; a human may need to read the whole article to appraise the deferred items anyway, in which case savings could be little or none; the proposed workload reduction is hypothetical.",
+   "applies_to": [
+    "F3",
+    "F4",
+    "F5"
+   ],
+   "span": {
+    "text": "the presented datasets do not contain information on how long it took the human raters to assess each publication and item individually and how long the consensus process took (“time on task”). This means the efﬁciency and potential time savings cannot be quantiﬁed.",
+    "pdf_page": 10
+   }
+  }
+ ],
+ "claims": [
+  {
+   "id": "C1",
+   "section": "Discussion",
+   "text": "Individual LLMs performed significantly worse than humans for all three evidence appraisal tools (and this is the headline conclusion of the paper).",
+   "answers_QUE": [
+    "Q2",
+    "Q3",
+    "Q4"
+   ],
+   "supports": [
+    "F1"
+   ],
+   "span": {
+    "text": "Individual LLMs performed signiﬁcantly worse than humans for all three evidence appraisal tools.",
+    "pdf_page": 8
+   }
+  },
+  {
+   "id": "C2",
+   "section": "Discussion",
+   "text": "LLM performance graded with task complexity (PRISMA > AMSTAR >> PRECIS-2), likely reflecting increasing assessment complexity, paralleled by falling human inter-rater reliability (91% -> 88% -> 57%); PRECIS-2 accuracy was 'poor and not useful in research practice'.",
+   "answers_QUE": [
+    "Q2",
+    "Q3",
+    "Q4"
+   ],
+   "supports": [
+    "F1",
+    "F6"
+   ],
+   "span": {
+    "text": "They generally performed best for reporting assessment with PRISMA, followed by the assessment of systematic review methodological rigor with AMSTAR. For the assessment of clinical trial pragmatism through PRECIS-2, the accuracy was poor and not useful in research practice. This graded performance likely reﬂects the increasing complexity between these tasks.",
+    "pdf_page": 8
+   }
+  },
+  {
+   "id": "C3",
+   "section": "Discussion",
+   "text": "Combining LLMs increases accuracy with threshold at the cost of deferrals; at the highest thresholds performance reached human raters but only for few responses; selecting consistent-majority ratings can be regarded as a measure of uncertainty.",
+   "answers_QUE": [
+    "Q5"
+   ],
+   "supports": [
+    "F2"
+   ],
+   "span": {
+    "text": "At the highest consistency-thresholds, performance reached that of human raters, albeit only for few responses due to very high deferring fractions.",
+    "pdf_page": 9
+   }
+  },
+  {
+   "id": "C4",
+   "section": "Discussion",
+   "text": "HumaneAI collaboration was the best and currently most promising approach: consistent human-LLM ratings beat human raters alone in 8 of 10 pairs for PRISMA and AMSTAR (up to 96% and 95% accuracy vs 89% human rater 1), potentially sparing the second human rater about two-thirds of items.",
+   "answers_QUE": [
+    "Q6"
+   ],
+   "supports": [
+    "F3",
+    "F4"
+   ],
+   "span": {
+    "text": "The best performance and currently most promising approach was humaneAI collaboration: ratings consistent between a human rater and LLMs showed signiﬁcantly better accuracies than human raters alone for 8 of 10 possible collaboration-pairs for PRISMA and AMSTAR (up to 96% accuracy for PRISMA and 95% for AMSTAR compared to 89% accuracy of human rater 1 alone).",
+    "pdf_page": 9
+   }
+  },
+  {
+   "id": "C5",
+   "section": "Discussion",
+   "text": "Today's LLMs may already be a viable research partner for humans on PRISMA and AMSTAR workloads, but the exact reduction is difficult to estimate and may be small if the human must read the full paper anyway.",
+   "answers_QUE": [
+    "Q6"
+   ],
+   "supports": [
+    "F3",
+    "F4"
+   ],
+   "span": {
+    "text": "Today’s LLMs may thus already provide a viable research partner for human raters for PRISMA and AMSTAR, but the exact reduction in workload is difﬁcult to estimate.",
+    "pdf_page": 9
+   }
+  },
+  {
+   "id": "C6",
+   "section": "Conclusion",
+   "text": "Pairing a first human rater with an LLM may reduce the second rater's workload for PRISMA and AMSTAR while maintaining very high accuracy, but not for complex tasks such as assessing trial pragmatism (PRECIS-2).",
+   "answers_QUE": [
+    "Q6"
+   ],
+   "supports": [
+    "F3",
+    "F4",
+    "F5"
+   ],
+   "span": {
+    "text": "Current LLMs alone appraised evidence substantially worse than humans. Pairing a ﬁrst human rater with an LLM as humaneAI collaboration may reduce workload for the second human rater for the assessment of reporting (PRISMA) and methodological rigor (AMSTAR) while maintaining very high accuracy but not for more complex tasks such as assessing pragmatism of clinical trials (PRECIS-2).",
+    "pdf_page": 10
+   }
+  },
+  {
+   "id": "C7",
+   "section": "Discussion",
+   "text": "Newer and larger LLMs do not always perform better - on PRECIS-2 the ranking inverted (GPT-3.5 and Mixtral outperformed Claude-3-Opus/Claude-2/GPT-4), plausibly from class imbalance and model 'personality' effects.",
+   "answers_QUE": [
+    "Q4"
+   ],
+   "supports": [
+    "F1",
+    "F5",
+    "S3"
+   ],
+   "span": {
+    "text": "Interestingly however, this ranking was somewhat inverted for PRECIS-2: Claude-3-Opus, Claude-2, and GPT-4 performed worse than GPT-3.5 and Mixtral-8x22B. This highlights that newer and larger LLMs do not always perform better.",
+    "pdf_page": 9
+   }
+  }
+ ],
+ "omitted": {
+  "primary": {
+   "count": 0,
+   "note": "All major headline results included; per-model kappa cells for each tool are carried inside F1/F6 numbers rather than as separate findings."
+  },
+  "secondary": {
+   "count": 1,
+   "note": "Individual per-model accuracy/kappa confidence intervals for all 15 model-by-tool cells (Table 2) are summarized as ranges; the human-consensus kappa for the PRECIS-2 weighted analysis is not reported separately."
+  },
+  "tertiary": {
+   "count": 2,
+   "note": "PRISMA/AMSTAR version differences and item-level agreement patterns (Supplementary Figures 1-51) omitted; formatting-issue frequencies per model (Supplementary Table 3) omitted; reprompting-induced cost inflation not quantified."
+  }
+ },
+ "not_reported": [
+  "Time on task for human raters and actual time savings from humaneAI collaboration (explicitly acknowledged as a limitation)",
+  "Item-level agreement data in main text (only aggregate accuracies; item detail relegated to Supplementary Figures)",
+  "Which 2 of 10 humaneAI pairs were NOT significantly better than each human rater for PRISMA/AMSTAR, and which 9 of 10 for PRECIS-2",
+  "Exact number/proportion of pragmatic vs explanatory trials in the PRECIS-2 sample (class imbalance asserted qualitatively)",
+  "Whether human raters were blinded to LLM outputs (they rated before LLM comparison, but this is implied, not stated as a blinding procedure)",
+  "Identity breakdown of the rotating PRECIS-2 rater 2 (MSc students vs senior epidemiologist) and how many publications each rated",
+  "Inter-rater kappa for the human consensus on PRECIS-2 with original 1-5 scale (pooled 1/2 and 4/5 reported only)",
+  "Total aggregate API spend across the whole study and human-rater cost",
+  "Evidence that human consensus approximates any external ground truth (explicitly disclaimed)",
+  "Reasons Claude-3-Opus content-filter blocks occurred (topic of the 3 blocked papers not described)"
+ ]
+}

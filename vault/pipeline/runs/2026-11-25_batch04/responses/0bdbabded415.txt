@@ -1,0 +1,14 @@
+{
+  "picks": [
+    {"node": "E-F1", "pick": "A", "reason": "It correctly names GPT-3.5 at the low end and both Claude models tied at the rounded high end, while retaining the human benchmark."},
+    {"node": "E-F2", "pick": "A", "reason": "It identifies the models at both ends of the agreement range and preserves the human comparator and kappa values."},
+    {"node": "E-F3", "pick": "A", "reason": "It names the models at both ends of the raw agreement range and separately reports the weighted kappa range."},
+    {"node": "E-F4", "pick": "A", "reason": "It names all three appraisal tools and all five models while correctly reporting the leading model and the ranges for the others."},
+    {"node": "E-F5", "pick": "B", "reason": "It makes clear that agreement was measured only on retained ratings and reports both the kappa gain and the increase in deferral."},
+    {"node": "E-F6", "pick": "B", "reason": "It reports the retained-item agreement, kappa, and deferral trade-off without implying equivalence to the human rater across all items."},
+    {"node": "E-F7", "pick": "B", "reason": "It specifies both voting thresholds and attributes the disputed 18% deferral figure to Table 3."},
+    {"node": "E-F8", "pick": "B", "reason": "It explicitly limits the 96% agreement to ratings where the human and model agreed and reports the corresponding kappa and deferral."},
+    {"node": "E-F9", "pick": "B", "reason": "It attributes the 96% result to Table 3 and makes clear that it applies only to ratings where the human and model agreed."},
+    {"node": "E-F10", "pick": "B", "reason": "It gives the full agreement and deferral ranges across all five pairings and distinguishes retained ratings from the human-only baseline."}
+  ]
+}

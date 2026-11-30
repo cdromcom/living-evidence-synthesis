@@ -1,0 +1,5 @@
+{"subgroups":[{"members":["Q008","Q009"],"unified_question":"How well can computer language tools find citations in biomedical papers that misrepresent the source they cite?","relation":"related","reason":"Both ask about detecting citation problems in biomedical papers, but 'citation quotation errors' is a narrower kind of error than 'inaccurate citations', so they may not measure the same thing."}]}
+
+Wait, the rules say that if they differ subtly, they should be split into separate subgroups. Here is the corrected answer:
+
+{"subgroups":[{"members":["Q008"],"unified_question":"How well can NLP models identify citation quotation errors in biomedical publications?","relation":"related","reason":"It focuses on quotation errors, a specific type of citation error, so it is narrower than Q009."},{"members":["Q009"],"unified_question":"How well can NLP techniques identify inaccurate citations in biomedical publications?","relation":"related","reason":"It covers inaccurate citations in general, which is broader than quotation errors in Q008."}]}

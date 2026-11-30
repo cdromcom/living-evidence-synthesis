@@ -1,0 +1,154 @@
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "quote": "Therefore, this methodology evaluates the relative quality of each reviewer as determined by human evaluators through a series of one-on-one comparisons.",
+      "locator": "Section 3: Anonymous Human and LLM Evaluation, PDF p. 4"
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "some-concerns",
+      "quote": "We use GPT-4 to extract points of summaries of human and LLM reviews.",
+      "locator": "Section 3: Automatic Summary Comparisons, PDF p. 6, Fig 7"
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "quote": "The human review writer is an ICLR 2023 reviewer.",
+      "locator": "Appendix E: Evaluating Reviews, PDF p. 14, Table 5"
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "some-concerns",
+      "quote": "The resulting Bradley Terry coefficients and ranking of reviewer for our results are shown in Table 1.",
+      "locator": "Section 3: Anonymous Human and LLM Evaluation, PDF p. 5, Table 1"
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "some-concerns",
+      "quote": "Code of Key Functions in Reviewer Arena",
+      "locator": "Appendix P, PDF p. 40"
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "addressed",
+      "quote": "Each paper was randomly assigned two reviewers from the list of five potential reviewers: Human, GPT-4 (Turbo-2024-04-09), Claude 3 Opus, Gemini Pro (Bard), and Command R+.",
+      "locator": "Section 3: Anonymous Human and LLM Evaluation, PDF p. 4"
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "partial",
+      "quote": "To evaluate the quality of the LLM-generated reviews, five expert evaluators were provided with 150 papers together with two anonymous reviews for each paper.",
+      "locator": "Section 3: Anonymous Human and LLM Evaluation, PDF p. 4"
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "partial",
+      "quote": "We generate three datasets by data augmentation applied to the original competition training dataset:",
+      "locator": "Appendix N: Data Augmentation for Fine-Tuning, PDF p. 38"
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "addressed",
+      "quote": "P1 includes the full paper text (P) and conference review form (RF). P2 adds the reviewer guide (RG). P3 adds the code of ethics (CE) and code of conduct (CC). P4 adds guidelines for the area chair (AC). P5 adds the statistics of the previous year’s conference.",
+      "locator": "Appendix D: Review Scores, PDF p. 13, Fig 14"
+    },
+    {
+      "signal": "prompt-engineering",
+      "rating": "partial",
+      "quote": "If you or another reviewer identifies an error in a paper’s review, engage an additional expert for a second opinion, comparing insights and suggestions.",
+      "locator": "Appendix J: Editorial Review Process, PDF p. 32, Fig 29"
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "partial",
+      "quote": "Figure 15 shows average review scores for various types of errors and shortcomings introduced into the papers, with error bars showing the standard deviation.",
+      "locator": "Appendix G: Synthesis and Analysis for Mapping Review Capabilities and Limitations, PDF p. 15, Fig 15"
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "not-addressed",
+      "quote": "none",
+      "locator": "Section 3: Review Evaluation Methods, PDF p. 4"
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "not-addressed",
+      "quote": "none",
+      "locator": "Section 3: Review Evaluation Methods, PDF p. 5"
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "not-addressed",
+      "quote": "none",
+      "locator": "Appendix N: Predicting Human Preferences: Implementation Details, PDF p. 38"
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "not-addressed",
+      "quote": "none",
+      "locator": "Section 3: Anonymous Human and LLM Evaluation, PDF p. 4"
+    },
+    {
+      "signal": "effect-size",
+      "rating": "addressed",
+      "quote": "The human reviewers have an average recommendation score of 5.88, with a standard deviation 1.61. With the context of the entire paper text and the conference review form (P1), the LLM has an average recommendation of 7.21, higher than the human reviewers.",
+      "locator": "Appendix D: Review Scores, PDF p. 13, Fig 14"
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "not-addressed",
+      "quote": "none",
+      "locator": "Section 3: Review Evaluation Methods, PDF p. 5"
+    },
+    {
+      "signal": "spin",
+      "rating": "partial",
+      "quote": "Our analysis reveals that the system facilitates a more efficient review process and enhances the accessibility and quality of academic literature for both authors and the broader scholarly community.",
+      "locator": "Section 6: Conclusions, PDF p. 7"
+    },
+    {
+      "signal": "registration",
+      "rating": "not-disclosed",
+      "quote": "none",
+      "locator": "Section 3: Review Evaluation Methods, PDF p. 4"
+    },
+    {
+      "signal": "protocol",
+      "rating": "not-disclosed",
+      "quote": "none",
+      "locator": "Section 3: Review Evaluation Methods, PDF p. 4"
+    },
+    {
+      "signal": "ethical-approval",
+      "rating": "not-disclosed",
+      "quote": "none",
+      "locator": "Section 3: Anonymous Human and LLM Evaluation, PDF p. 4"
+    },
+    {
+      "signal": "funding-disclosure",
+      "rating": "not-disclosed",
+      "quote": "none",
+      "locator": "Full paper, PDF p. 1–42"
+    },
+    {
+      "signal": "coi-disclosure",
+      "rating": "not-disclosed",
+      "quote": "none",
+      "locator": "Full paper, PDF p. 1–42"
+    },
+    {
+      "signal": "code-check",
+      "rating": "partial",
+      "quote": "Listing 1: Compute win rate matrix from preferences.",
+      "locator": "Appendix P: Code of Key Functions in Reviewer Arena, PDF p. 40"
+    },
+    {
+      "signal": "data-repo-check",
+      "rating": "partial",
+      "quote": "The human reviews were obtained from OpenReview submissions.",
+      "locator": "Section 3: Anonymous Human and LLM Evaluation, PDF p. 4"
+    }
+  ]
+}

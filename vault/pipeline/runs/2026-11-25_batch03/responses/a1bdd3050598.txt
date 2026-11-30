@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F29",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop does not identify the prompts as TextGRAD-optimized, specify that the accuracies are from validation, or show the referenced figures.",
+      "reason": "The complete highlighted quote states that both prompts assess methodological uniqueness and compare against existing work, while Prompt 9 has higher accuracy than Prompt 3 (0.6 vs. 0)."
+    }
+  ]
+}

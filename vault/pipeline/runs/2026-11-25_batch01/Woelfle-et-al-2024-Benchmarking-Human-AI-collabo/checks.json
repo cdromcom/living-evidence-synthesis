@@ -1,0 +1,572 @@
+[
+ {
+  "ck": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "id": "F1",
+  "tier": "primary",
+  "statement": "On PRISMA reporting assessment (112 systematic reviews, 27 items), individual LLM accuracy against human consensus ranged from 63% (GPT-3.5, kappa 0.40) to 70% (Claude-3-Opus and Claude-2, both kappa 0.51), with Mixtral-8x22B at 64% (kappa 0.42) and GPT-4 at 69% (kappa 0.45), all substantially lower than individual human raters (Human Rater 1: 89%, kappa 0.81; Human Rater 2: 90%).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9729643081926826,
+    "fidelity": 0.8094591690021741,
+    "quote_grounding": 0.15007370496184613,
+    "table_figure_grounding": 0.6234964304670909,
+    "_tokens": 1904
+   },
+   "liquid": {
+    "relevancy": 0.9434163419623067,
+    "fidelity": 0.8553419821885395,
+    "quote_grounding": 0.7993459246998871,
+    "table_figure_grounding": 0.9064276082025393,
+    "_tokens": 1710
+   },
+   "jev": {
+    "error": "HTTP 400: {\"detail\":{\"error_type\":\"api_usage_error\",\"message\":\"Unknown model: jev-1.14.0\"}}",
+    "_tokens": 0
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.958,
+    "fidelity": 0.832,
+    "quote_grounding": 0.475,
+    "table_figure_grounding": 0.765
+   },
+   "score": 0.475,
+   "spread": 0.649
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree",
+   "flagged: multi_page,number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch01/Woelfle-et-al-2024-Benchmarking-Human-AI-collabo/crops/F1.png",
+  "sol": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": false,
+   "table_or_figure_supports": false,
+   "supports_statement": false,
+   "overall": "fail",
+   "reason": "The full quote is visible, but only the prose is highlighted, and the crop lacks the table headers and the evidence needed to verify the study dimensions, Human Rater 2’s accuracy, and the full set of model-specific accuracies and kappas."
+  },
+  "dispute": false,
+  "final": "fail"
+ },
+ {
+  "ck": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "id": "F2",
+  "tier": "primary",
+  "statement": "On AMSTAR methodological rigor assessment (112 systematic reviews, 11 items), individual LLM accuracy against human consensus ranged from 53% (GPT-3.5, kappa 0.27) to 74% (Claude-3-Opus, kappa 0.56), with Mixtral-8x22B at 59% (kappa 0.34), Claude-2 at 63% (kappa 0.39), and GPT-4 at 70% (kappa 0.45), all substantially below individual human raters (Human Rater 1: 89%, kappa 0.80; Human Rater 2: 89%).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9640313465739082,
+    "fidelity": 0.6074905869642078,
+    "quote_grounding": 0.08585452210904068,
+    "table_figure_grounding": 0.7408494634152384,
+    "_tokens": 1755
+   },
+   "liquid": {
+    "relevancy": 0.9646829725023275,
+    "fidelity": 0.8977110453654623,
+    "quote_grounding": 0.7745383921651378,
+    "table_figure_grounding": 0.9573023626603023,
+    "_tokens": 1593
+   },
+   "jev": {
+    "error": "HTTP 400: {\"detail\":{\"error_type\":\"api_usage_error\",\"message\":\"Unknown model: jev-1.14.0\"}}",
+    "_tokens": 0
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.964,
+    "fidelity": 0.753,
+    "quote_grounding": 0.43,
+    "table_figure_grounding": 0.849
+   },
+   "score": 0.43,
+   "spread": 0.689
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree",
+   "flagged: number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch01/Woelfle-et-al-2024-Benchmarking-Human-AI-collabo/crops/F2.png",
+  "sol": {
+   "id": "F2",
+   "whole_quote": true,
+   "quote_matches": false,
+   "table_or_figure_supports": false,
+   "supports_statement": false,
+   "overall": "fail",
+   "reason": "All three quoted spans are visible, but none is visibly highlighted, and the crop lacks the column headers, AMSTAR study context, Mixtral-8x22B row, and Human Rater 2 result needed to verify the full finding."
+  },
+  "dispute": false,
+  "final": "fail"
+ },
+ {
+  "ck": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "id": "F3",
+  "tier": "primary",
+  "statement": "On PRECIS-2 pragmatism assessment (56 randomized controlled trials, 9 domains), individual LLM accuracy against human consensus was poor, ranging from 38% (GPT-4, weighted kappa 0.02) to 55% (GPT-3.5, kappa 0.04), with Claude-2 at 44% (kappa 0.01), Claude-3-Opus at 45% (kappa 0.12), and Mixtral-8x22B at 48% (kappa 0.05), compared with 75% (kappa 0.57) for Human Rater 1 and 73% for Human Rater 2.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9758209155186169,
+    "fidelity": 0.6783525464759945,
+    "quote_grounding": 0.08315163850136136,
+    "table_figure_grounding": 0.6686639361786859,
+    "_tokens": 1868
+   },
+   "liquid": {
+    "relevancy": 0.9678966119788345,
+    "fidelity": 0.8491262231273289,
+    "quote_grounding": 0.791311118533024,
+    "table_figure_grounding": 0.9407227496512213,
+    "_tokens": 1688
+   },
+   "jev": {
+    "error": "HTTP 400: {\"detail\":{\"error_type\":\"api_usage_error\",\"message\":\"Unknown model: jev-1.14.0\"}}",
+    "_tokens": 0
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.972,
+    "fidelity": 0.764,
+    "quote_grounding": 0.437,
+    "table_figure_grounding": 0.805
+   },
+   "score": 0.437,
+   "spread": 0.708
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree",
+   "flagged: multi_page,number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch01/Woelfle-et-al-2024-Benchmarking-Human-AI-collabo/crops/F3.png",
+  "sol": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": false,
+   "table_or_figure_supports": false,
+   "supports_statement": false,
+   "overall": "fail",
+   "reason": "All three quoted spans are visible, but the shading includes unquoted rows and columns, and the crop lacks the headers and the Mixtral-8x22B and Human Rater 2 results needed to verify the full finding."
+  },
+  "dispute": false,
+  "final": "fail"
+ },
+ {
+  "ck": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "id": "F4",
+  "tier": "primary",
+  "statement": "Combining nine LLM assessments via consistency thresholds (5/9 to 9/9) increased accuracy over individual LLMs to 75%–88% for PRISMA (4%–74% deferred), 74%–89% for AMSTAR (6%–84% deferred), and 64%–79% for PRECIS-2 (18%–88% deferred in Table 3), matching Human Rater 1 statistically only at high consistency thresholds (9/9 for PRISMA/AMSTAR, >=8/9 for PRECIS-2) where 74%–88% of items were deferred.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9572005499975055,
+    "fidelity": 0.21078296377927874,
+    "quote_grounding": 0.05935512592928018,
+    "table_figure_grounding": 0.3881282575074952,
+    "_tokens": 2281
+   },
+   "liquid": {
+    "relevancy": 0.9253664307009993,
+    "fidelity": 0.5492049331758921,
+    "quote_grounding": 0.5369560013004135,
+    "table_figure_grounding": 0.9349716805298779,
+    "_tokens": 2051
+   },
+   "jev": {
+    "error": "HTTP 400: {\"detail\":{\"error_type\":\"api_usage_error\",\"message\":\"Unknown model: jev-1.14.0\"}}",
+    "_tokens": 0
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.941,
+    "fidelity": 0.38,
+    "quote_grounding": 0.298,
+    "table_figure_grounding": 0.662
+   },
+   "score": 0.298,
+   "spread": 0.547
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree",
+   "flagged: number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch01/Woelfle-et-al-2024-Benchmarking-Human-AI-collabo/crops/F4.png",
+  "sol": {
+   "id": "F4",
+   "whole_quote": true,
+   "quote_matches": false,
+   "table_or_figure_supports": true,
+   "supports_statement": false,
+   "overall": "fail",
+   "reason": "All quoted spans are visible and Table 3 supports the stated agreement and deferral rates, including 18% for PRECIS-2 at 5/9, but that quoted row is not highlighted, the crop does not show individual-LLM baselines, and overlapping confidence intervals do not establish statistical equivalence to Human Rater 1."
+  },
+  "dispute": false,
+  "final": "fail"
+ },
+ {
+  "ck": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "id": "F5",
+  "tier": "primary",
+  "statement": "In human–AI collaboration (Human Rater 1 paired with one LLM, deferring disagreements to a second human rater), accuracies ranged from 89% (GPT-4, 25% deferred) to 96% (Claude-2, 35% deferred) for PRISMA and from 91% (GPT-4, 27% deferred) to 96% (GPT-3.5, 52% deferred; Claude-3-Opus 95% with 30% deferred) for AMSTAR, with 4 of 5 LLMs (all except GPT-4; 8 of 10 total human–AI pairs per tool) significantly outperforming either human rater alone.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9465659041256331,
+    "fidelity": 0.21506999678668323,
+    "quote_grounding": 0.04613892665033885,
+    "table_figure_grounding": 0.29782102987527304,
+    "_tokens": 2092
+   },
+   "liquid": {
+    "relevancy": 0.9379093632007285,
+    "fidelity": 0.747632131719536,
+    "quote_grounding": 0.6325127074476207,
+    "table_figure_grounding": 0.8291577965286618,
+    "_tokens": 1796
+   },
+   "jev": {
+    "error": "HTTP 400: {\"detail\":{\"error_type\":\"api_usage_error\",\"message\":\"Unknown model: jev-1.14.0\"}}",
+    "_tokens": 0
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.942,
+    "fidelity": 0.481,
+    "quote_grounding": 0.339,
+    "table_figure_grounding": 0.563
+   },
+   "score": 0.339,
+   "spread": 0.586
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree",
+   "flagged: multi_page,number_not_in_pdf_text,span_not_found"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch01/Woelfle-et-al-2024-Benchmarking-Human-AI-collabo/crops/F5.png",
+  "sol": {
+   "id": "F5",
+   "whole_quote": false,
+   "quote_matches": false,
+   "table_or_figure_supports": true,
+   "supports_statement": false,
+   "overall": "fail",
+   "reason": "The visible rows match the reported accuracy and deferral percentages, but the crop cuts off the PRISMA section and omits the quoted prose needed to verify the significant outperformance of either human rater alone."
+  },
+  "dispute": false,
+  "final": "fail"
+ },
+ {
+  "ck": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "id": "F6",
+  "tier": "primary",
+  "statement": "On PRECIS-2, human–AI collaboration pairing Human Rater 1 with an LLM yielded accuracies from 80% (GPT-4 at 76% deferred; Claude-2 at 75% deferred) to 86% (GPT-3.5 at 71% deferred), with none of the five Human Rater 1 pairs significantly outperforming Human Rater 1 alone (only 1 of 10 total human–AI pairs, Human Rater 2 with GPT-3.5, significantly outperformed Human Rater 2 alone) while still deferring 70%–76% of items.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.951575369383819,
+    "fidelity": 0.5653381142607193,
+    "quote_grounding": 0.1340287891572951,
+    "table_figure_grounding": 0.5011205654456957,
+    "_tokens": 1386
+   },
+   "liquid": {
+    "relevancy": 0.893088261473269,
+    "fidelity": 0.7745383880545674,
+    "quote_grounding": 0.7186811674455774,
+    "table_figure_grounding": 0.8360373871421909,
+    "_tokens": 1204
+   },
+   "jev": {
+    "error": "HTTP 400: {\"detail\":{\"error_type\":\"api_usage_error\",\"message\":\"Unknown model: jev-1.14.0\"}}",
+    "_tokens": 0
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.922,
+    "fidelity": 0.67,
+    "quote_grounding": 0.426,
+    "table_figure_grounding": 0.669
+   },
+   "score": 0.426,
+   "spread": 0.585
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree",
+   "flagged: multi_page,number_not_in_pdf_text,span_not_found"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch01/Woelfle-et-al-2024-Benchmarking-Human-AI-collabo/crops/F6.png",
+  "sol": {
+   "id": "F6",
+   "whole_quote": false,
+   "quote_matches": false,
+   "table_or_figure_supports": true,
+   "supports_statement": false,
+   "overall": "fail",
+   "reason": "The two visible rows support the GPT-4 and GPT-3.5 accuracy and deferral values, but the crop omits the quoted significance sentence and the other pairings needed to verify the full range and significance claims."
+  },
+  "dispute": false,
+  "final": "fail"
+ },
+ {
+  "ck": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "id": "F7",
+  "tier": "secondary",
+  "statement": "Human inter-rater agreement was 91% for PRISMA, 88% for AMSTAR, and 57% for PRECIS-2, with kappas of 0.84, 0.77, and 0.29. Duplicate-run LLM agreement ranged from 67% to 94%, 64% to 94%, and 61% to 78%, respectively. Repeatability does not imply agreement with human consensus.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.11456795520720887,
+    "fidelity": 0.41011566548063516,
+    "quote_grounding": 0.058843542842117215,
+    "table_figure_grounding": 0.49456879997684877,
+    "_tokens": 3128
+   },
+   "liquid": {
+    "relevancy": 0.08946860594665507,
+    "fidelity": 0.6877959182255743,
+    "quote_grounding": 0.17794899629641256,
+    "table_figure_grounding": 0.872719733371701,
+    "_tokens": 2872
+   },
+   "jev": {
+    "error": "HTTP 400: {\"detail\":{\"error_type\":\"api_usage_error\",\"message\":\"Unknown model: jev-1.14.0\"}}",
+    "_tokens": 0
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.102,
+    "fidelity": 0.549,
+    "quote_grounding": 0.118,
+    "table_figure_grounding": 0.684
+   },
+   "score": 0.102,
+   "spread": 0.378
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree",
+   "flagged: multi_page,number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": null,
+  "sol": {
+   "overall": "no answer"
+  },
+  "dispute": false,
+  "final": "needs JP"
+ },
+ {
+  "ck": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "id": "F8",
+  "tier": "secondary",
+  "statement": "Median API cost per publication spanned nearly two orders of magnitude from $0.012 ($1.20 per 100 papers) for Mixtral-8x22B to $1.15 ($115.00 per 100 papers) for GPT-4, with response times ranging from ~10 seconds (GPT-3.5) to ~2 minutes (GPT-4) per publication.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.04367757456486178,
+    "fidelity": 0.681456679975488,
+    "quote_grounding": 0.046153576856354024,
+    "table_figure_grounding": 0.6033200894059657,
+    "_tokens": 1157
+   },
+   "liquid": {
+    "relevancy": 0.15087377838046698,
+    "fidelity": 0.8071467619137317,
+    "quote_grounding": 0.6325127293332025,
+    "table_figure_grounding": 0.7993459133735225,
+    "_tokens": 1033
+   },
+   "jev": {
+    "error": "HTTP 400: {\"detail\":{\"error_type\":\"api_usage_error\",\"message\":\"Unknown model: jev-1.14.0\"}}",
+    "_tokens": 0
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.097,
+    "fidelity": 0.744,
+    "quote_grounding": 0.339,
+    "table_figure_grounding": 0.701
+   },
+   "score": 0.097,
+   "spread": 0.586
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree",
+   "flagged: multi_page,number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch01/Woelfle-et-al-2024-Benchmarking-Human-AI-collabo/crops/F8.png",
+  "sol": {
+   "id": "F8",
+   "whole_quote": true,
+   "quote_matches": false,
+   "table_or_figure_supports": false,
+   "supports_statement": true,
+   "overall": "fail",
+   "reason": "Both quoted spans are visible, but only the prose is highlighted; that prose supports the cost and response-time ranges, while the sole visible table row is for Claude-3-Opus and does not verify the endpoints."
+  },
+  "dispute": false,
+  "final": "fail"
+ },
+ {
+  "ck": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "id": "F9",
+  "tier": "secondary",
+  "statement": "Persistent failures were model- and tool-dependent; Claude-2 processed every publication. Claude-3-Opus, GPT-3.5, and Mixtral-8x22B required repeated prompts for up to 13% of publications. Minor automatically fixable formatting problems were rare with the Claude models and frequent with GPT-3.5 and Mixtral-8x22B.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.0422519207727638,
+    "fidelity": 0.5752079951211063,
+    "quote_grounding": 0.46698540903200825,
+    "_tokens": 776
+   },
+   "liquid": {
+    "relevancy": 0.09784417003885791,
+    "fidelity": 0.7382047646338029,
+    "quote_grounding": 0.7085938448687948,
+    "_tokens": 735
+   },
+   "jev": {
+    "error": "HTTP 400: {\"detail\":{\"error_type\":\"api_usage_error\",\"message\":\"Unknown model: jev-1.14.0\"}}",
+    "_tokens": 0
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.07,
+    "fidelity": 0.657,
+    "quote_grounding": 0.588
+   },
+   "score": 0.07,
+   "spread": 0.242
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": null,
+  "sol": {
+   "overall": "no answer"
+  },
+  "dispute": false,
+  "final": "needs JP"
+ },
+ {
+  "ck": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "id": "F10",
+  "tier": "secondary",
+  "statement": "Despite instructions to extract 1–3 quotes per item, LLMs provided a median of 0.5 quotes/item for PRISMA (14/publication), 0.6 quotes/item for AMSTAR (7/publication), and 1 quote/domain for PRECIS-2 (10/publication), achieving 99% median textual similarity with the source article, although Claude-3-Opus, Claude-2, and Mixtral-8x22B sometimes erroneously quoted the briefing materials.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.05204045925120932,
+    "fidelity": 0.27474284703128,
+    "quote_grounding": 0.7888525518819544,
+    "_tokens": 760
+   },
+   "liquid": {
+    "relevancy": 0.0746335684861618,
+    "fidelity": 0.5974659457928762,
+    "quote_grounding": 0.8491262125727576,
+    "_tokens": 705
+   },
+   "jev": {
+    "error": "HTTP 400: {\"detail\":{\"error_type\":\"api_usage_error\",\"message\":\"Unknown model: jev-1.14.0\"}}",
+    "_tokens": 0
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.063,
+    "fidelity": 0.436,
+    "quote_grounding": 0.819
+   },
+   "score": 0.063,
+   "spread": 0.323
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch01/Woelfle-et-al-2024-Benchmarking-Human-AI-collabo/crops/F10.png",
+  "sol": {
+   "id": "F10",
+   "whole_quote": true,
+   "quote_matches": true,
+   "table_or_figure_supports": "not applicable",
+   "supports_statement": false,
+   "overall": "fail",
+   "reason": "Both quoted spans are fully visible and match the highlights, and the crop confirms the reported quote counts, 99% median similarity, and named models’ use of briefing materials, but the start of the instruction specifying 1–3 quotes per item is cut off."
+  },
+  "dispute": false,
+  "final": "fail"
+ },
+ {
+  "ck": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "id": "F11",
+  "tier": "tertiary",
+  "statement": "Averaging performance across PRISMA, AMSTAR, and PRECIS-2, Claude-3-Opus ranked highest (63% average accuracy, 0.40 average kappa), followed by Claude-2 (59%, 0.30), GPT-4 (59%, 0.31), open-source Mixtral-8x22B (57%, 0.27), and GPT-3.5 (57%, 0.24).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.0503011028842565,
+    "fidelity": 0.8438741206291362,
+    "quote_grounding": 0.9635951262034919,
+    "_tokens": 778
+   },
+   "liquid": {
+    "relevancy": 0.08946860978180304,
+    "fidelity": 0.883289084481776,
+    "quote_grounding": 0.9253664282624825,
+    "_tokens": 710
+   },
+   "jev": {
+    "error": "HTTP 400: {\"detail\":{\"error_type\":\"api_usage_error\",\"message\":\"Unknown model: jev-1.14.0\"}}",
+    "_tokens": 0
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.07,
+    "fidelity": 0.864,
+    "quote_grounding": 0.944
+   },
+   "score": 0.07,
+   "spread": 0.039
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page,number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch01/Woelfle-et-al-2024-Benchmarking-Human-AI-collabo/crops/F11.png",
+  "sol": {
+   "id": "F11",
+   "whole_quote": true,
+   "quote_matches": true,
+   "table_or_figure_supports": "not applicable",
+   "supports_statement": false,
+   "overall": "fail",
+   "reason": "The crop confirms all five models’ average accuracies and kappas, but it does not identify Mixtral-8x22B as open-source."
+  },
+  "dispute": false,
+  "final": "fail"
+ }
+]

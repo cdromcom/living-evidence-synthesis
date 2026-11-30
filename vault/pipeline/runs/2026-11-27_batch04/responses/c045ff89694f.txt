@@ -1,0 +1,366 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "tripod-1",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "GENERATIVE ADVERSARIAL REVIEWS: WHEN LLMS BECOME",
+      "quote_end": "REVIEWS: WHEN LLMS BECOME THE CRITIC",
+      "locator": "Title",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-3a",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "Assessing the quality of research is central to",
+      "quote_end": "need for scalable solutions Liu & Shah (2023).",
+      "locator": "Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-3b",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "GAR is designed to address two key challenges",
+      "quote_end": "and (2) predicting acceptance likelihood at major conferences.",
+      "locator": "Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-4",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "We present Generative Agent Reviewers (GAR), a novel",
+      "quote_end": "and (2) predicting acceptance likelihood at major conferences.",
+      "locator": "Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5a",
+      "rating": "partial",
+      "page": 9,
+      "quote_start": "We primary conduct the experiments on the ICLR",
+      "quote_end": "and NeurIPS 2023 Beygelzimer et al. (2021) datasets.",
+      "locator": "Experiments",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-5b",
+      "rating": "partial",
+      "page": 11,
+      "quote_start": "To evaluate the effectiveness of our LLM-powered review",
+      "quote_end": "were utilized to initialize the memory module.",
+      "locator": "Experiments, Section 5.3",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5c",
+      "rating": "partial",
+      "page": 9,
+      "quote_start": "We primary conduct the experiments on the ICLR",
+      "quote_end": "and NeurIPS 2023 Beygelzimer et al. (2021) datasets.",
+      "locator": "Experiments",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-5d",
+      "rating": "partial",
+      "page": 9,
+      "quote_start": "Unlike prior work such as AI-Scientist Lu et",
+      "quote_end": "each manuscript, maintaining structural and formatting fidelity.",
+      "locator": "Environment Overview",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5e",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6a",
+      "rating": "partial",
+      "page": 9,
+      "quote_start": "All agents are powered by the GPT-4o-mini version",
+      "quote_end": "and Llama-3.1 (8b and 70b) Grattafiori et al. (2024).",
+      "locator": "Experiments",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6b",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "In this work, we use pre-trained LLMs without",
+      "quote_end": "pre-trained LLMs without further finetuning them.",
+      "locator": "Methodology",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-6c",
+      "rating": "partial",
+      "page": 9,
+      "quote_start": "Each run on Llama-3.1 (8b) takes approximately 20",
+      "quote_end": "other implementation details can be found in the Appendix.",
+      "locator": "Experiments",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6d",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "Synthetic reviewers generate comprehensive reviews structured into four",
+      "quote_end": "rating on a scale from 1 to 10.",
+      "locator": "Methodology",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6e",
+      "rating": "partial",
+      "page": 12,
+      "quote_start": "we set the decision threshold at a score",
+      "quote_end": "and compare this threshold-based reviewers with vanilla GAR.",
+      "locator": "Experiments, Section 5.3",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-7a",
+      "rating": "partial",
+      "page": 10,
+      "quote_start": "Therefore, this experiment measures and ranks reviewers based",
+      "quote_end": "the Bradley-Terry (BT) model, and logistic regression.",
+      "locator": "Experiments, Section 5.1",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-7b",
+      "rating": "partial",
+      "page": 14,
+      "quote_start": "This experiment examines the alignment between the LLM-based",
+      "quote_end": "alignment of scores between human and LLM reviewers.",
+      "locator": "Experiments, Section 5.8",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-7c",
+      "rating": "partial",
+      "page": 11,
+      "quote_start": "To evaluate the effectiveness of our LLM-powered review",
+      "quote_end": "NeurIPS 23, ICLR 22, and ICLR 23 submissions.",
+      "locator": "Experiments, Section 5.3",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-7d",
+      "rating": "partial",
+      "page": 10,
+      "quote_start": "In order to assess the quality of reviews",
+      "quote_end": "we use GPT-4o to evaluate the generated reviews.",
+      "locator": "Experiments, Section 5.1",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-7e",
+      "rating": "partial",
+      "page": 9,
+      "quote_start": "Baselines We compare our method with AI-Scientist Lu",
+      "quote_end": "Shah (2023), and AI-Review Chiang & Lee (2023).",
+      "locator": "Experiments",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-8a",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-8b",
+      "rating": "partial",
+      "page": 10,
+      "quote_start": "In order to assess the quality of reviews",
+      "quote_end": "200 papers, each with two anonymous reviews.",
+      "locator": "Experiments, Section 5.1",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8c",
+      "rating": "partial",
+      "page": 10,
+      "quote_start": "In order to assess the quality of reviews",
+      "quote_end": "200 papers, each with two anonymous reviews.",
+      "locator": "Experiments, Section 5.1",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-9a",
+      "rating": "partial",
+      "page": 9,
+      "quote_start": "The prompts and other implementation details can",
+      "quote_end": "details can be found in the Appendix.",
+      "locator": "Experiments",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-9b",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-10",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "low"
+    },
+    {
+      "signal": "tripod-11",
+      "rating": "not-applicable",
+      "page": 4,
+      "quote_start": "In this work, we use pre-trained LLMs without",
+      "quote_end": "pre-trained LLMs without further finetuning them.",
+      "locator": "Methodology",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-12",
+      "rating": "partial",
+      "page": 9,
+      "quote_start": "For each experimental run with Llama-3.1 (8b), we",
+      "quote_end": "ensure reliability and robustness of the findings.",
+      "locator": "Experiments",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-13",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14a",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14b",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14c",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14d",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14e",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-14f",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-15",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "low"
+    },
+    {
+      "signal": "tripod-16a",
+      "rating": "partial",
+      "page": 11,
+      "quote_start": "To evaluate the effectiveness of our LLM-powered review",
+      "quote_end": "were utilized to initialize the memory module.",
+      "locator": "Experiments, Section 5.3",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16b",
+      "rating": "partial",
+      "page": 9,
+      "quote_start": "We primary conduct the experiments on the ICLR",
+      "quote_end": "paper was retrieved by at least three reviewers.",
+      "locator": "Experiments",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-16c",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16d",
+      "rating": "partial",
+      "page": 12,
+      "quote_start": "Table 3: Performance comparison of GAR and baselines",
+      "quote_end": "on three datasets, each consisting of 1,000 papers.",
+      "locator": "Experiments, Table 3",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-18",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    }
+  ]
+}
+```

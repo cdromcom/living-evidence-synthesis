@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F8",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": true,
+      "overall": "cannot_verify",
+      "unseen": "The PRISMA rows for GPT-3.5, Mixtral-8x22B, and Claude-3-Opus; the explicit 65% workload reduction; and the beginning of the sentence reporting about one error per 25 spared responses.",
+      "reason": "The quoted rows and significance statement match, but the crop omits three model rows and cuts off the start of the error-rate sentence, so not all numerical claims can be verified."
+    }
+  ]
+}

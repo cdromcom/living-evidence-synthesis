@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F11",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop does not identify the papers as the ICLR 2023 set or show the section and page numbers.",
+      "reason": "Both quoted spans are visible and support GAR’s 1–10 score range and thresholds of >7 and ≤3, AI-Scientist’s concentration around 4, and the higher skew for ReviewerGPT and OpenReviewer."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "picks": [
+    {"node":"E-F1","pick":"C","reason":"It preserves the sample size, judging design, and full ranking while identifying Claude 3 Opus as the reference."},
+    {"node":"E-F2","pick":"B","reason":"It preserves the reported win-rate proportions and names the Bradley-Terry metric behind the contrasting overall rank."},
+    {"node":"E-F3","pick":"C","reason":"It names the metric, gives all five coefficients, and identifies the reference while noting agreement on the top two."},
+    {"node":"E-F4","pick":"A","reason":"It specifies anonymous judging and preserves both reported win-rate proportions and the contrasting overall rank."},
+    {"node":"E-F5","pick":"C","reason":"It ties all five GPT-4 recommendation means to their specific prompt additions and retains the human baseline."},
+    {"node":"E-F6","pick":"A","reason":"It identifies the paper population and full prompt context while stating the direction and mean scores for all four dimensions."},
+    {"node":"E-F8","pick":"C","reason":"It preserves the random sampling, rating scale, and means and standard deviations for both review sources under both judges."},
+    {"node":"E-F9","pick":"C","reason":"It reports all four means and standard deviations in a consistent human-versus-GPT-4 order and retains the random sampling and rating scale."},
+    {"node":"E-F10","pick":"C","reason":"It retains the random sampling and all four means and standard deviations, including the near-ceiling scores from GPT-4 as judge."},
+    {"node":"E-F11","pick":"C","reason":"It states both threshold pairs and the direction of the disagreements without treating recommendation scores as actual acceptance decisions."},
+    {"node":"E-F12","pick":"C","reason":"It reports the consistent score penalty for overclaiming and identifies all three flaw categories in which scores sometimes stayed flat or rose."},
+    {"node":"E-F14","pick":"C","reason":"It makes clear that GPT-4 both extracted and matched points from reviews of the same paper and preserves both overlap summaries."},
+    {"node":"E-F15","pick":"C","reason":"It explicitly distinguishes similarity between overlap sets from similarity between whole reviews and accurately reports the overall mean and within-type ranges."},
+    {"node":"E-F16","pick":"B","reason":"It preserves the full observed rating pattern and notes that neither a comparison group nor a sample size was reported."}
+  ]
+}

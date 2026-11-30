@@ -1,0 +1,326 @@
+[
+ {
+  "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "ntype": "PICOST",
+  "nid": "F2: Population",
+  "row": 37,
+  "item": "112 systematic reviews and meta-analyses in pediatric surgery (27 PRISMA items, up to 3024 ratings)",
+  "passage": "",
+  "scores": {
+   "sonnet": 0.0,
+   "perplexity": 0.01701326985924475,
+   "liquid": 0.08716088940985063
+  },
+  "sonnet_reason": "The passage never says the reviews are in pediatric surgery, or that they are meta-analyses, or that the two human raters were pediatric surgeons; it only says 112 systematic reviews and two human raters with a consensus.",
+  "who_is_right": "unclear",
+  "failure_type": "value_outside_shown_passage",
+  "reason": "The shown text supports '112 systematic reviews' (page 1 abstract) and '27 items × 112 publications = up to 3024 ratings' (Table 2, page 5), but nothing shown supports 'in pediatric surgery' or 'and meta-analyses'. The page 1 excerpt is cut off and the Methods data-source section is missing, so these qualifiers may sit in the unshown Methods or may be invented.",
+  "fix": "Send the Methods dataset/data-source section (2.1) to the verifier. If it does not name pediatric surgery, drop 'in pediatric surgery' and 'and meta-analyses' from the Population slot."
+ },
+ {
+  "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "ntype": "PICOST",
+  "nid": "F6: Study design",
+  "row": 81,
+  "item": "Retrospective benchmarking study",
+  "passage": "",
+  "scores": {
+   "sonnet": 1.0,
+   "perplexity": 0.8598810600550646,
+   "liquid": 0.407138202984875
+  },
+  "sonnet_reason": "The passage confirms 112 systematic reviews, 27 PRISMA items and up to 3024 ratings, but it never says the reviews are in pediatric surgery, so Population is unsure.",
+  "who_is_right": "",
+  "failure_type": "",
+  "reason": "",
+  "fix": ""
+ },
+ {
+  "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "ntype": "PICOST",
+  "nid": "F11: Population",
+  "row": 123,
+  "item": "56 randomized controlled trials from the PragMeta database (9 PRECIS-2 domains, up to 504 ratings)",
+  "passage": "",
+  "scores": {
+   "sonnet": 0.5,
+   "perplexity": 0.47716895048798463,
+   "liquid": 0.41852471028474353
+  },
+  "sonnet_reason": "The passage supports 56 RCTs rated on PRECIS-2 and 504 ratings (56 x 9 domains), but it never names the PragMeta database, so the population slot cannot be fully confirmed.",
+  "who_is_right": "unclear",
+  "failure_type": "value_outside_shown_passage",
+  "reason": "The shown pages 7-8 give only PRISMA and AMSTAR sample sizes (\"112 publications\", \"up to 3024\" and \"up to 1232 ratings\"); the table cuts off before the PRECIS-2 section, so \"56 randomized controlled trials\", \"504 ratings\" and \"PragMeta\" appear nowhere in the passage, and Sonnet's claim that the passage supports 56 RCTs and 504 ratings is itself a misreading, though 56 x 9 = 504 is internally consistent and plausibly correct.",
+  "fix": "Send the Methods page that describes the PRECIS-2 sample (PragMeta source, 56 RCTs) and the PRECIS-2 rows of Table 3 to the verifier for population-slot checks."
+ },
+ {
+  "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "ntype": "PICOST",
+  "nid": "F16: Comparator",
+  "row": 177,
+  "item": "Original full text of publications",
+  "passage": "",
+  "scores": {
+   "sonnet": 0.0,
+   "perplexity": 0.7219949934175247,
+   "liquid": 0.12719184611037881
+  },
+  "sonnet_reason": "The LLMs rated items with PRISMA, AMSTAR and PRECIS-2 (alone, combined, or with a human rater), and quote extraction was only part of the prompt, so I is wrong; C is human consensus ratings, not the full text; O is mainly agreement with human consensus (accuracy, kappa), and the quote counts are secondary and the text-similarity outcome is not in the passage.",
+  "who_is_right": "extraction_wrong",
+  "failure_type": "wrong_or_invented_value",
+  "reason": "The Comparator 'Original full text of publications' is not supported: page 1 says the study quantified 'agreement between human consensus and (1) individual human raters; (2) individual LLMs; (3) combined LLMs approach; (4) human-AI collaboration', so the comparator is human consensus. The shown page 8 text cuts off before any quote-to-full-text similarity comparison ('minor automatically fixable formatting …'), so 'original full text' as a reference does not appear anywhere in the passage, and the item builds the whole PICOST around the secondary quoting-accuracy analysis.",
+  "fix": "Rewrite the Comparator as 'human consensus ratings (vs individual human raters)' and reframe Intervention/Outcome around LLM and human-AI appraisal agreement. If the quoting-accuracy sub-analysis is the intended frame, send the page with the quoting-accuracy results to the verifier."
+ },
+ {
+  "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "ntype": "PICOST",
+  "nid": "F12: Timeframe",
+  "row": 139,
+  "item": "Not reported",
+  "passage": "",
+  "scores": {
+   "sonnet": 1.0,
+   "perplexity": 0.34281642806805684,
+   "liquid": 0.7190030034483685
+  },
+  "sonnet_reason": "The abstract says 112 systematic reviews and 56 RCTs, but the passage never mentions 97 reviews or 15 missing ratings for human rater 2, so the population slot cannot be confirmed.",
+  "who_is_right": "",
+  "failure_type": "",
+  "reason": "",
+  "fix": ""
+ },
+ {
+  "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "ntype": "PICOST",
+  "nid": "F16: Study design",
+  "row": 179,
+  "item": "Retrospective benchmarking study",
+  "passage": "",
+  "scores": {
+   "sonnet": 1.0,
+   "perplexity": 0.7156639177545993,
+   "liquid": 0.41852471028474353
+  },
+  "sonnet_reason": "The LLMs rated items with PRISMA, AMSTAR and PRECIS-2 (alone, combined, or with a human rater), and quote extraction was only part of the prompt, so I is wrong; C is human consensus ratings, not the full text; O is mainly agreement with human consensus (accuracy, kappa), and the quote counts are secondary and the text-similarity outcome is not in the passage.",
+  "who_is_right": "",
+  "failure_type": "",
+  "reason": "",
+  "fix": ""
+ },
+ {
+  "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "ntype": "QUE",
+  "nid": "Q4",
+  "row": 22,
+  "item": "Original: Finally, we aimed to combine individual human raters with LLMs and to evaluate whether such humaneAI collaboration might outperform a traditional consensus process of multi- ple human raters in efﬁciency. Reframed: Does human–AI collaboration outperform a traditional consensus process of multiple human raters in accuracy and efficiency?",
+  "passage": "Finally, we aimed to combine individual human raters with LLMs and to evaluate whether such humaneAI collaboration might outperform a traditional consensus process of multi- ple human raters in efﬁciency.",
+  "scores": {
+   "sonnet": 0.0,
+   "perplexity": 0.17614342076999975,
+   "liquid": 0.3958505884358068
+  },
+  "sonnet_reason": "The reframed question adds 'accuracy' as an outcome, but the original wording only asks whether human–AI collaboration outperforms a multi-rater consensus process in efficiency.",
+  "who_is_right": "extraction_wrong",
+  "failure_type": "scope_added",
+  "reason": "The reframed question asks about outperformance 'in accuracy and efficiency', but the original wording and passage only say 'outperform a traditional consensus process of multiple human raters in efficiency', so 'accuracy' is an added outcome.",
+  "fix": "Rewrite the reframed question to drop 'accuracy and' so it asks only about efficiency."
+ },
+ {
+  "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "ntype": "CLM",
+  "nid": "C3",
+  "row": 2,
+  "item": "Newer and larger LLMs do not always perform better, as smaller models (GPT-3.5 and open-source Mixtral-8x22B) outperformed larger models on PRECIS-2 and Mixtral-8x22B outperformed GPT-3.5 on average.",
+  "passage": "This highlights that newer and larger LLMs do not always perform better.",
+  "scores": {
+   "sonnet": 0.0,
+   "perplexity": 0.12524769993432228,
+   "liquid": 0.5
+  },
+  "sonnet_reason": "The passage only says newer and larger LLMs do not always perform better; it does not say GPT-3.5 or Mixtral-8x22B outperformed larger models on PRECIS-2, or that Mixtral-8x22B outperformed GPT-3.5 on average.",
+  "who_is_right": "unclear",
+  "failure_type": "value_outside_shown_passage",
+  "reason": "The passage supports only the general point that \"newer and larger LLMs do not always perform better\", but the claim adds specific results (\"GPT-3.5 and open-source Mixtral-8x22B outperformed larger models on PRECIS-2\" and \"Mixtral-8x22B outperformed GPT-3.5 on average\"). These likely come from the results that \"This highlights\" refers to, which the verifier was not shown, so their accuracy cannot be confirmed from this passage.",
+  "fix": "Send the preceding results sentences (the antecedent of \"This highlights\") to the verifier with the quote, or cut the claim back to the general statement the quote supports."
+ },
+ {
+  "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "ntype": "CLM",
+  "nid": "C1",
+  "row": 3,
+  "item": "Individual and combined LLMs alone are not yet accurate enough to replace human raters in evidence appraisal, and their performance degrades as task complexity increases from PRISMA to AMSTAR to PRECIS-2.",
+  "passage": "Overall, these levels of accuracy suggest that individual and combined LLMs with our prompts are not yet good enough to be used alone in these evidence appraisals, and their performance is worse in more complex situations.",
+  "scores": {
+   "sonnet": 0.0,
+   "perplexity": 0.18297905056514605,
+   "liquid": 0.5351738625499749
+  },
+  "sonnet_reason": "The passage says only that performance is worse in more complex situations. It never names PRISMA, AMSTAR or PRECIS-2, so the claim's specific complexity ordering and the degradation across those three tools are unsupported.",
+  "who_is_right": "extraction_wrong",
+  "failure_type": "scope_added",
+  "reason": "The passage says only that performance is \"worse in more complex situations\" and never names PRISMA, AMSTAR or PRECIS-2, so the claim's ordering \"from PRISMA to AMSTAR to PRECIS-2\" is not supported here; the claim also drops the qualifier \"with our prompts\".",
+  "fix": "Rewrite the claim to match the quote: keep \"with our prompts\" and \"worse in more complex situations\" without naming the three tools, or cite the Results passage that gives the per-tool accuracies."
+ },
+ {
+  "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "ntype": "CVT",
+  "nid": "V6",
+  "row": 7,
+  "item": "Human time on task was not recorded in the datasets, so actual time savings from human–AI collaboration cannot be quantified and may be limited if the second human rater must still read the whole paper for context.",
+  "passage": "Finally, the presented datasets do not contain information on how long it took the human raters to assess each publication and item individually and how long the consensus process took (“time on task”). This means the efficiency and potential time savings cannot be quantified.",
+  "scores": {
+   "sonnet": 0.0,
+   "perplexity": 0.14780474497716256,
+   "liquid": 0.21953914122030657
+  },
+  "sonnet_reason": "The passage supports that time on task was not recorded and savings cannot be quantified, but it says nothing about savings being limited because the second rater must still read the whole paper, which is an added cause.",
+  "who_is_right": "extraction_wrong",
+  "failure_type": "scope_added",
+  "reason": "The passage supports that \"time on task\" was not recorded and that \"potential time savings cannot be quantified\", but the item adds a condition and cause the passage does not name: savings \"may be limited if the second human rater must still read the whole paper for context\".",
+  "fix": "Cut the clause \"and may be limited if the second human rater must still read the whole paper for context\" from the caveat, or, if the paper says this elsewhere, send that paragraph to the verifier with the quote."
+ },
+ {
+  "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "ntype": "CVT",
+  "nid": "V2",
+  "row": 6,
+  "item": "The PRECIS-2 dataset is class-imbalanced (mostly pragmatic trials and few explanatory ones), which may explain why GPT-3.5 and Mixtral-8x22B outperformed larger models.",
+  "passage": "Second, as discussed above, the dataset used in this study to assess PRECIS-2 contains mostly pragmatic trials and few explanatory ones.",
+  "scores": {
+   "sonnet": 0.0,
+   "perplexity": 0.1475130833239132,
+   "liquid": 0.09097169957566371
+  },
+  "sonnet_reason": "The passage only says the PRECIS-2 dataset has mostly pragmatic and few explanatory trials; it does not link this to GPT-3.5 or Mixtral-8x22B outperforming larger models, so the item adds an unsupported cause.",
+  "who_is_right": "extraction_wrong",
+  "failure_type": "scope_added",
+  "reason": "The passage only says the dataset 'contains mostly pragmatic trials and few explanatory ones'. The item adds the cause 'which may explain why GPT-3.5 and Mixtral-8x22B outperformed larger models', and neither those models nor any performance link appears in the passage. 'As discussed above' hints this may be argued earlier, but that text was not shown.",
+  "fix": "Rewrite the caveat to drop the 'which may explain why GPT-3.5 and Mixtral-8x22B outperformed larger models' clause, or send the earlier discussion section that the passage refers to with 'as discussed above'."
+ },
+ {
+  "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "ntype": "CVT",
+  "nid": "V1",
+  "row": 8,
+  "item": "Because the human consensus datasets are openly available online as tabular data, train/test contamination cannot be completely ruled out without prospective replication.",
+  "passage": "Nevertheless, only prospective replication of these results with new human consensus datasets would eliminate the risk of train/test contamination.",
+  "scores": {
+   "sonnet": 0.0,
+   "perplexity": 0.47178194420688563,
+   "liquid": 0.27160441573234284
+  },
+  "sonnet_reason": "The passage only says that prospective replication with new human consensus datasets would eliminate the risk of train/test contamination. It does not say the datasets are openly available online as tabular data, so the item adds a cause the passage does not support.",
+  "who_is_right": "",
+  "failure_type": "",
+  "reason": "",
+  "fix": ""
+ },
+ {
+  "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "ntype": "QUALITY",
+  "nid": "construct-validity (neon)",
+  "row": 200,
+  "item": "construct-validity = some-concerns (rater neon): Finally, the presented datasets do not contain information on how long it took the human raters to assess each publication and item individually and how long the consensus process took (“time on task”). This means the efficiency and potential time savings cannot be quantified.",
+  "passage": "Finally, the presented datasets do not contain information on how long it took the human raters to assess each publication and item individually and how long the consensus process took (“time on task”). This means the efficiency and potential time savings cannot be quantified.",
+  "scores": {
+   "sonnet": 0.5,
+   "perplexity": 0.06841686116625953,
+   "liquid": 0.4648261374500251
+  },
+  "sonnet_reason": "The passage says the datasets lack time-on-task data, so efficiency and time savings cannot be quantified. That is a limitation on what the study can claim, but it does not say the measures fail to capture the claimed construct, so it does not clearly support a 'some-concerns' rating for construct-validity.",
+  "who_is_right": "extraction_wrong",
+  "failure_type": "rating_not_supported_by_quote",
+  "reason": "The quote says the datasets lack 'time on task' data, so 'efficiency and potential time savings cannot be quantified'. That describes an outcome the study did not measure, not a measure that fails to capture its intended construct, so it does not support a construct-validity 'some-concerns' rating.",
+  "fix": "Re-file this quote under a missing-outcome or scope-of-claims signal, and either supply a quote that speaks to whether the study's measures capture the claimed construct or drop the construct-validity rating."
+ },
+ {
+  "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "ntype": "QUALITY",
+  "nid": "spin (opus)",
+  "row": 223,
+  "item": "spin = partial (rater opus): may reduce workload for the second human rater for the assessment of reporting (PRISMA) and methodological rigor (AMSTAR)",
+  "passage": "may reduce workload for the second human rater for the assessment of reporting (PRISMA) and methodological rigor (AMSTAR)",
+  "scores": {
+   "sonnet": 0.0,
+   "perplexity": 0.28153753472948856,
+   "liquid": 0.4648261374500251
+  },
+  "sonnet_reason": "The conclusion is hedged ('may reduce workload'), says LLMs alone did worse than humans, and says the approach does not work for complex tasks like PRECIS-2, so nothing in the passage shows the conclusions claiming more than the results support.",
+  "who_is_right": "extraction_wrong",
+  "failure_type": "rating_not_supported_by_quote",
+  "reason": "The only quote is the hedged 'may reduce workload for the second human rater' for PRISMA and AMSTAR, which shows no claim beyond the results and so gives no basis for a 'partial' spin rating (Sonnet's mention of PRECIS-2 and LLMs underperforming humans is not in the shown passage, though its conclusion holds without it).",
+  "fix": "Change the spin rating to 'no' unless the extractor can supply a quote that actually overstates the results, such as an abstract or conclusion sentence claiming more than the reported agreement figures."
+ },
+ {
+  "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "ntype": "QUALITY",
+  "nid": "statistical-rigor (neon)",
+  "row": 203,
+  "item": "statistical-rigor = some-concerns (rater neon): The performance of combined LLMs at high-consistency thresholds (9/9 for PRISMA and AMSTAR and ≥8/9 for PRECIS-2) was statistically indifferent from human performance, evidenced by overlapping CIs for both accuracy and kappa, Table 3.",
+  "passage": "The performance of combined LLMs at high-consistency thresholds (9/9 for PRISMA and AMSTAR and ≥8/9 for PRECIS-2) was statistically indifferent from human performance, evidenced by overlapping CIs for both accuracy and kappa, Table 3.",
+  "scores": {
+   "sonnet": 1.0,
+   "perplexity": 0.21833407227945906,
+   "liquid": 0.5
+  },
+  "sonnet_reason": "The passage infers 'statistically indifferent' performance from overlapping CIs alone, with no formal comparison or equivalence test. That is a modest rigor weakness, though CIs and kappa are reported, so 'some-concerns' fits.",
+  "who_is_right": "extraction_correct",
+  "failure_type": "verifier_too_strict",
+  "reason": "The quote says performance was \"statistically indifferent from human performance, evidenced by overlapping CIs for both accuracy and kappa\", but overlapping CIs alone do not show equivalence; with CIs and kappa still reported, 'some-concerns' for statistical-rigor follows directly from the quote, as Sonnet noted, so the 0.22 and 0.5 scores are unjustified.",
+  "fix": "Add short definitions of each rating level, with an example such as 'inferring no difference from overlapping CIs = some-concerns', to the decision-model verifier prompt so they judge whether the rating follows from the quote rather than asking for more evidence."
+ },
+ {
+  "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "ntype": "QUALITY",
+  "nid": "code-check (opus)",
+  "row": 225,
+  "item": "code-check = partial (rater opus): Codes and data are openly available on GitHub [29].",
+  "passage": "Codes and data are openly available on GitHub [29].",
+  "scores": {
+   "sonnet": 1.0,
+   "perplexity": 0.2434400376284688,
+   "liquid": 0.3958505884358068
+  },
+  "sonnet_reason": "The passage states that code and data are openly available on GitHub, so sharing is supported, but it says nothing about the code being checked or reproduced, which fits a 'partial' rating.",
+  "who_is_right": "unclear",
+  "failure_type": "ambiguous_instruction",
+  "reason": "The quote \"Codes and data are openly available on GitHub [29]\" supports 'partial' only if 'code-check' means code that is shared but not independently checked, as Sonnet assumed; if it means code availability, the quote supports a higher rating, and nothing shown defines the levels.",
+  "fix": "Add the rubric definition of 'code-check' and its levels (for example what separates partial from full) to the verifier prompt."
+ },
+ {
+  "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "ntype": "QUALITY",
+  "nid": "statistical-rigor (opus)",
+  "row": 14,
+  "item": "statistical-rigor = some-concerns (rater opus): was statistically indifferent from human performance, evidenced by overlapping CIs for both accuracy and kappa",
+  "passage": "was statistically indifferent from human performance, evidenced by overlapping CIs for both accuracy and kappa",
+  "scores": {
+   "sonnet": 1.0,
+   "perplexity": 0.08758113736820962,
+   "liquid": 0.21159628721083645
+  },
+  "sonnet_reason": "The passage reports CIs for accuracy and kappa, but it infers 'statistically indifferent' from overlapping CIs alone, with no formal test or equivalence margin. That is a weak inference, which fits a 'some-concerns' rating rather than a clean or high-risk one.",
+  "who_is_right": "extraction_correct",
+  "failure_type": "verifier_misread",
+  "reason": "The quote infers 'statistically indifferent from human performance' only from 'overlapping CIs for both accuracy and kappa', with no formal test or equivalence margin, which is a real rigor flaw that supports 'some-concerns' as Sonnet noted; the perplexity (0.09) and liquid (0.21) models give no reason, so their failure most likely treated the reported CIs as evidence of good rigor, though this cannot be confirmed.",
+  "fix": "Add to the verifier instruction for statistical-rigor ratings that overlapping confidence intervals do not show equivalence or absence of a difference, so a quote that draws that conclusion supports 'some-concerns'."
+ },
+ {
+  "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "ntype": "QUALITY",
+  "nid": "prompt-engineering (opus)",
+  "row": 220,
+  "item": "prompt-engineering = addressed (rater opus): Details on LLM queries, prompt engineering, and the extraction of ratings and quotes can be found the Supplementary Methods.",
+  "passage": "Details on LLM queries, prompt engineering, and the extraction of ratings and quotes can be found the Supplementary Methods.",
+  "scores": {
+   "sonnet": 0.0,
+   "perplexity": 0.7725162494952653,
+   "liquid": 0.8728081489162037
+  },
+  "sonnet_reason": "The passage only says details on LLM queries and prompt engineering are in the Supplementary Methods; it does not itself report the prompts or the prompt-development process, so 'addressed' is not supported by this passage alone.",
+  "who_is_right": "unclear",
+  "failure_type": "rating_defensible_quote_weak",
+  "reason": "The quote says only that 'Details on LLM queries, prompt engineering... can be found the Supplementary Methods', which points to documentation elsewhere but does not itself show any prompt-engineering content, so 'addressed' may be correct but cannot be confirmed from this sentence.",
+  "fix": "Replace the quote with the Supplementary Methods text that describes the prompts or prompt development, or pass the Supplementary Methods to the verifier, and downgrade the rating if that text is not available."
+ }
+]

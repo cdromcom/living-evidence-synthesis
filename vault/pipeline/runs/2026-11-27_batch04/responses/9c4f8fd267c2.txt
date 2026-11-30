@@ -1,0 +1,249 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "high-risk",
+      "page": 10,
+      "quote_start": "As LLM Evaluators Chiang & Lee (2023) achieve",
+      "quote_end": "use GPT-4o to evaluate the generated reviews.",
+      "locator": "Experiments, Section 5.1",
+      "confidence": "medium"
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "high-risk",
+      "page": 18,
+      "quote_start": "Furthermore, we must question: Are we certain that",
+      "quote_end": "providing an unfair advantage or skewing evaluations.",
+      "locator": "Discussion",
+      "confidence": "high"
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "page": 9,
+      "quote_start": "We primary conduct the experiments on the ICLR",
+      "quote_end": "and NeurIPS 2023 Beygelzimer et al. (2021) datasets.",
+      "locator": "Experiments, Datasets",
+      "confidence": "medium"
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "high-risk",
+      "page": 12,
+      "quote_start": "The improvement of GAR over baselines is statistically",
+      "quote_end": "the NeurIPS experiment Beygelzimer et al. (2021).",
+      "locator": "Experiments, Table 3",
+      "confidence": "high"
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "high-risk",
+      "page": 9,
+      "quote_start": "The prompts and other implementation details",
+      "quote_end": "details can be found in the Appendix.",
+      "locator": "Experiments, Implementation",
+      "confidence": "high"
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "partial",
+      "page": 12,
+      "quote_start": "The improvement of GAR over baselines is statistically",
+      "quote_end": "the NeurIPS experiment Beygelzimer et al. (2021).",
+      "locator": "Experiments, Table 3",
+      "confidence": "high"
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "partial",
+      "page": 10,
+      "quote_start": "In order to assess the quality of reviews",
+      "quote_end": "were given 200 papers, each with two anonymous reviews.",
+      "locator": "Experiments, Section 5.1",
+      "confidence": "high"
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "partial",
+      "page": 11,
+      "quote_start": "To evaluate the effectiveness of our LLM-powered review",
+      "quote_end": "were utilized to initialize the memory module.",
+      "locator": "Experiments, Section 5.3",
+      "confidence": "high"
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "addressed",
+      "page": 12,
+      "quote_start": "Table 4: Ablation study of GAR on three",
+      "quote_end": "Line 6 highlights the performance without memory module.",
+      "locator": "Experiments, Table 4",
+      "confidence": "high"
+    },
+    {
+      "signal": "prompt-engineering",
+      "rating": "partial",
+      "page": 9,
+      "quote_start": "The prompts and other implementation details",
+      "quote_end": "details can be found in the Appendix.",
+      "locator": "Experiments, Implementation",
+      "confidence": "medium"
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "partial",
+      "page": 17,
+      "quote_start": "The results, shown in Table 8, demonstrate that",
+      "quote_end": "score of 4.11 ± 0.10 on ICLR 2023.",
+      "locator": "Experiments, Section 5.11",
+      "confidence": "high"
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "not-addressed",
+      "page": 12,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Experiments, Table 3",
+      "confidence": "high"
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "not-addressed",
+      "page": 12,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Experiments, Table 3",
+      "confidence": "high"
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "unresolved",
+      "page": 18,
+      "quote_start": "Furthermore, we must question: Are we certain that",
+      "quote_end": "providing an unfair advantage or skewing evaluations.",
+      "locator": "Discussion",
+      "confidence": "high"
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "not-addressed",
+      "page": 11,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Experiments",
+      "confidence": "high"
+    },
+    {
+      "signal": "effect-size",
+      "rating": "partial",
+      "page": 14,
+      "quote_start": "Pearson correlation coefficients were calculated to measure",
+      "quote_end": "of scores between human and LLM reviewers.",
+      "locator": "Experiments, Section 5.8",
+      "confidence": "medium"
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "not-addressed",
+      "page": 12,
+      "quote_start": "The improvement of GAR over baselines is statistically",
+      "quote_end": "by student’s t-test at p < 0.05).",
+      "locator": "Experiments, Table 3",
+      "confidence": "high"
+    },
+    {
+      "signal": "spin",
+      "rating": "not-addressed",
+      "page": 1,
+      "quote_start": "Our experiments demonstrate that GAR performs comparably to",
+      "quote_end": "reviewer expertise and examining fairness in reviews.",
+      "locator": "Abstract",
+      "confidence": "low"
+    },
+    {
+      "signal": "sample-size-estimation",
+      "rating": "not-done",
+      "page": 11,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Experiments",
+      "confidence": "high"
+    },
+    {
+      "signal": "study-type",
+      "rating": "exploratory",
+      "page": 2,
+      "quote_start": "We validate the framework through experiments comparing its",
+      "quote_end": "levels and examining fairness in human reviews.",
+      "locator": "Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "registration",
+      "rating": "not-disclosed",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Entire paper",
+      "confidence": "medium"
+    },
+    {
+      "signal": "protocol",
+      "rating": "not-disclosed",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Entire paper",
+      "confidence": "high"
+    },
+    {
+      "signal": "ethical-approval",
+      "rating": "not-disclosed",
+      "page": 11,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Experiments, Section 5.2",
+      "confidence": "high"
+    },
+    {
+      "signal": "funding-disclosure",
+      "rating": "not-disclosed",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Title page",
+      "confidence": "high"
+    },
+    {
+      "signal": "coi-disclosure",
+      "rating": "not-disclosed",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Title page",
+      "confidence": "high"
+    },
+    {
+      "signal": "code-check",
+      "rating": "not-addressed",
+      "page": 9,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Experiments, Implementation",
+      "confidence": "high"
+    },
+    {
+      "signal": "data-repo-check",
+      "rating": "partial",
+      "page": 9,
+      "quote_start": "We primary conduct the experiments on the ICLR",
+      "quote_end": "which consists of 3,797 papers obtained from Openreview.",
+      "locator": "Experiments, Datasets",
+      "confidence": "medium"
+    }
+  ]
+}
+```

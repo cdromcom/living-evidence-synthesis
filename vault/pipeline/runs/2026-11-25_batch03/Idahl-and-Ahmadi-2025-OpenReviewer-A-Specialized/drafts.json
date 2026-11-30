@@ -1,0 +1,2252 @@
+{
+ "authors": {
+  "sonnet": {
+   "r0": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "Bespoke OpenReviewer (fine-tuned Llama-3.1-8B) reviewed 400 machine learning research reports; its recommendation matched a human reviewer in 55.5% of papers, vs 11.5% to 23.8% for GPT-4o, Claude-3.5-Sonnet and two Llama models (exact match)",
+     "quote": "OpenReviewer matches at least one human reviewer for 55.5% of its generated reviews and has an average recommendation error of 0.96. In contrast, GPT4o matches at least one reviewer only in 23.8% of reviews with a higher average recommendation error of 2.34.",
+     "page": "4"
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "400 machine learning research reports: bespoke OpenReviewer's scores were 0.96 points from mean human ratings, vs GPT-4o 2.34, Claude-3.5-Sonnet 2.77, Llama-3.1-8B-Instruct 2.95, Llama-3.1-70B-Instruct 3.03 (average absolute error)",
+     "quote": "Llama-3.1-8B-Instruct 14.0 2.95 ± 1.19\nLlama-3.1-70B-Instruct 11.5 3.03 ± 1.34\nClaude-3.5-Sonnet 15.5 2.77 ± 1.27\nGPT-4o (2024-11-20) 23.8 2.34 ± 1.17\nOpenReviewer 55.5 0.96 ± 0.85",
+     "page": "4"
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "On 400 machine learning research reports, bespoke OpenReviewer's average score (5.4) matched human reviewers (5.4), while GPT-4o 7.7, Claude-3.5-Sonnet 7.6, Llama-3.1-8B-Instruct 8.1 and Llama-3.1-70B-Instruct 6.9 rated higher",
+     "quote": "While OpenReviewer matches the human reviewers with an average recommendation of 5.4 out of 10, the baseline LLMs produce average recommendations of 6.9 and higher, topped by Llama-3.1-8B-Instruct with an average recommendation of 8.1, which would lead to an “accept” for most of the papers in the test dataset.",
+     "page": "4"
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4o judged which reviews matched human expert reviews of 400 machine learning research reports: bespoke OpenReviewer won 60% vs GPT-4o (30% loss), 69% vs Claude-3.5-Sonnet, 70% vs Llama-3.1-8B-Instruct, 76% vs Llama-3.1-70B-Instruct",
+     "quote": "According to the LLM judge, OpenReviewer wins against other LLMs for most papers, achieving win rates ranging from 60% against GPT4o to 76% against Llama-3.1-70B-Instruct.",
+     "page": "5"
+    }
+   },
+   "r0_writing_rules": {
+    "E-F1": {
+     "chars": 241,
+     "fk_grade": 8.6,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F2": {
+     "chars": 231,
+     "fk_grade": 7.7,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F3": {
+     "chars": 226,
+     "fk_grade": 8.0,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F4": {
+     "chars": 235,
+     "fk_grade": 7.0,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    }
+   },
+   "critiques": [
+    {
+     "draft": "B",
+     "node": "E-F1",
+     "problem": "Statement is 248 characters, over the 247 limit. It prints '14%', which is not on the card, which says 14.0. Lint fails.",
+     "evidence": "Numbers F1: Llama-3.1-8B-Instruct EM '14.0'",
+     "severity": "major"
+    },
+    {
+     "draft": "B",
+     "node": "E-F1",
+     "problem": "'exact human score match' hides the metric. The extraction defines Exact Match as matching at least one human reviewer's recommendation. 'fixed prompts' is filler.",
+     "evidence": "F1 O: 'how often the LLM's recommendation matches at least one human reviewer's recommendation'",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F1",
+     "problem": "Gives the comparators as a range ('11.5% to 23.8%'), so no model is tied to its value. The metric is named only at the end, as '(exact match)'. 'a human reviewer' drops the 'at least one' condition.",
+     "evidence": "Numbers F1: GPT-4o 23.8, Claude 15.5, Llama-8B 14.0, Llama-70B 11.5",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F4",
+     "problem": "Says GPT-4o judged 'which reviews matched human expert reviews'. That is vaguer than the judged alignment of each section except the summary. Gives only one loss rate (30%) and no ties. Does not say GPT-4o is also a compared model.",
+     "evidence": "F4 O and notes: 'GPT-4o (2024-11-20) serves both as the LLM judge and as one of the evaluated comparators'",
+     "severity": "major"
+    },
+    {
+     "draft": "B",
+     "node": "E-F4",
+     "problem": "The statement does not flag that GPT-4o is both judge and comparator. The 60% win rate against GPT-4o is therefore open to self-preference bias. The statement does not hedge it.",
+     "evidence": "F4 notes: judge is also an evaluated comparator; A/B swapping not reported",
+     "severity": "moderate"
+    },
+    {
+     "draft": "A",
+     "node": "E-F2",
+     "problem": "'scores were 0.96 points from mean human ratings' is clumsy. The scale (1 to 10) is not given. The quote is table rows only and does not show the metric definition or the column header.",
+     "evidence": "F2 O: 'normalized 1 (strong reject) to 10 (strong accept) scale'; Table 1 header prints 'Avg. Error (%)' although it is points",
+     "severity": "moderate"
+    },
+    {
+     "draft": "B",
+     "node": "E-F2",
+     "problem": "At 243 characters it is close to the limit. 'mean absolute error' is fine but the unit (points on a 1 to 10 scale) is missing.",
+     "evidence": "F2 numbers unit: 'points (1-10 scale)'",
+     "severity": "minor"
+    },
+    {
+     "draft": "A",
+     "node": "E-F3",
+     "problem": "Models are listed in a different order from the numbers, with 6.9 last. 'rated higher' does not say it is the mean recommendation. No scale is given. The quote is prose from page 4 and shows only some of the values.",
+     "evidence": "F3 spans: Table 2 on page 5 holds all six values; prose gives only '6.9 and higher' and '8.1'",
+     "severity": "moderate"
+    },
+    {
+     "draft": "B",
+     "node": "E-F3",
+     "problem": "'like humans on average' is vague. '5.4 for both' is stated before the comparators are named. The scale is not given.",
+     "evidence": "F3 O: average recommendation on a 1 to 10 scale; OpenReviewer 5.4 ± 1.1, Human Reviewers 5.4 ± 1.2",
+     "severity": "minor"
+    },
+    {
+     "draft": "A",
+     "node": "E-F1",
+     "problem": "Names no venues, so the test set is only 'machine learning research reports'. 'Bespoke' and 'fine-tuned Llama-3.1-8B' do not match the model name used elsewhere.",
+     "evidence": "F1 P: 400 held-out NeurIPS 2024 and ICLR 2025 papers",
+     "severity": "minor"
+    },
+    {
+     "draft": "A",
+     "node": "E-F3",
+     "problem": "The same claim is repeated as 'rated higher' without a metric name. The reader cannot tell this is a mean recommendation score.",
+     "evidence": "F3 O: 'Average recommendation score'",
+     "severity": "minor"
+    },
+    {
+     "draft": "B",
+     "node": "E-F3",
+     "problem": "Table 2 is cited as the quote but the extraction's prose span is on page 4. The page label should follow the quoted text. No significance test is mentioned for any of these comparisons.",
+     "evidence": "F1 notes: 'No statistical significance test is reported'; F3 notes: prose on page 4, Table 2 on page 5",
+     "severity": "minor"
+    }
+   ],
+   "r1": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "Fine-tuned OpenReviewer matched a human reviewer's score on 400 NeurIPS and ICLR papers more often than GPT-4o, Claude-3.5-Sonnet, Llama-3.1-8B-Instruct and Llama-3.1-70B-Instruct (exact match = 55.5% vs 23.8%, 15.5%, 14.0%, 11.5%).",
+     "quote": "OpenReviewer matches at least one human reviewer for 55.5% of its generated reviews and has an average recommendation error of 0.96. In contrast, GPT4o matches at least one reviewer only in 23.8% of reviews with a higher average recommendation error of 2.34.",
+     "page": "4"
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "OpenReviewer's scores on 400 NeurIPS and ICLR papers fell closer to mean human scores than GPT-4o, Claude-3.5-Sonnet, Llama-3.1-8B-Instruct and Llama-3.1-70B-Instruct (average absolute error = 0.96 vs 2.34, 2.77, 2.95, 3.03 points).",
+     "quote": "Llama-3.1-8B-Instruct 14.0 2.95 ± 1.19\nLlama-3.1-70B-Instruct 11.5 3.03 ± 1.34\nClaude-3.5-Sonnet 15.5 2.77 ± 1.27\nGPT-4o (2024-11-20) 23.8 2.34 ± 1.17\nOpenReviewer 55.5 0.96 ± 0.85",
+     "page": "4"
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "On 400 NeurIPS and ICLR papers, OpenReviewer's mean score matched humans, while GPT-4o, Claude-3.5-Sonnet, Llama-3.1-8B-Instruct and Llama-3.1-70B-Instruct scored higher (mean recommendation = 5.4 for both vs 7.7, 7.6, 8.1, 6.9).",
+     "quote": "Llama-3.1-8B-Instruct 8.1 ± 1.4\nLlama-3.1-70B-Instruct 6.9 ± 2.8\nClaude-3.5-Sonnet 7.6 ± 1.7\nGPT-4o (2024-11-20) 7.7 ± 0.8\nOpenReviewer 5.4 ± 1.1\nHuman Reviewers 5.4 ± 1.2",
+     "page": "5"
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4o judged OpenReviewer's reviews of 400 NeurIPS and ICLR papers closer to human expert reviews than rival LLMs' (win rate = 60% vs GPT-4o, 69% vs Claude-3.5-Sonnet, 70% vs Llama-3.1-8B-Instruct, 76% vs Llama-3.1-70B-Instruct).",
+     "quote": "According to the LLM judge, OpenReviewer wins against other LLMs for most papers, achieving win rates ranging from 60% against GPT4o to 76% against Llama-3.1-70B-Instruct.",
+     "page": "5"
+    }
+   },
+   "r1_writing_rules": {
+    "E-F1": {
+     "chars": 232,
+     "fk_grade": 6.1,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F2": {
+     "chars": 232,
+     "fk_grade": 5.9,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F3": {
+     "chars": 229,
+     "fk_grade": 5.7,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F4": {
+     "chars": 230,
+     "fk_grade": 6.0,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    }
+   }
+  },
+  "sol": {
+   "r0": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "Bespoke OpenReviewer used fixed prompts to review 400 NeurIPS 2024 and ICLR 2025 AI research reports, beating GPT-4o, Claude-3.5-Sonnet, Llama-3.1-8B-Instruct and Llama-3.1-70B-Instruct (exact human score match = 55.5% vs 23.8%, 15.5%, 14%, 11.5%).",
+     "quote": "OpenReviewer matches at least one human reviewer for 55.5% of its generated reviews and has an average recommendation error of 0.96. In contrast, GPT4o matches at least one reviewer only in 23.8% of reviews with a higher average recommendation error of 2.34.",
+     "page": "4"
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "Bespoke OpenReviewer scored 400 NeurIPS 2024 and ICLR 2025 AI research reports closer to mean human scores than GPT-4o, Claude-3.5-Sonnet, Llama-3.1-8B-Instruct and Llama-3.1-70B-Instruct (mean absolute error = 0.96 vs 2.34, 2.77, 2.95, 3.03).",
+     "quote": "Llama-3.1-8B-Instruct 14.0 2.95 ± 1.19\nLlama-3.1-70B-Instruct 11.5 3.03 ± 1.34\nClaude-3.5-Sonnet 15.5 2.77 ± 1.27\nGPT-4o (2024-11-20) 23.8 2.34 ± 1.17\nOpenReviewer 55.5 0.96 ± 0.85",
+     "page": "4"
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "Bespoke OpenReviewer scored 400 NeurIPS 2024 and ICLR 2025 AI research reports like humans on average (mean recommendation = 5.4 for both; GPT-4o = 7.7, Claude-3.5-Sonnet = 7.6, Llama-3.1-8B-Instruct = 8.1, Llama-3.1-70B-Instruct = 6.9).",
+     "quote": "Llama-3.1-8B-Instruct 8.1 ± 1.4\nLlama-3.1-70B-Instruct 6.9 ± 2.8\nClaude-3.5-Sonnet 7.6 ± 1.7\nGPT-4o (2024-11-20) 7.7 ± 0.8\nOpenReviewer 5.4 ± 1.1\nHuman Reviewers 5.4 ± 1.2",
+     "page": "5"
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "Bespoke OpenReviewer reviewed 400 NeurIPS 2024 and ICLR 2025 AI research reports; GPT-4o judged it closer to human reviews (win rate vs GPT-4o = 60%, Claude-3.5-Sonnet = 69%, Llama-3.1-8B-Instruct = 70%, Llama-3.1-70B-Instruct = 76%).",
+     "quote": "According to the LLM judge, OpenReviewer wins against other LLMs for most papers, achieving win rates ranging from 60% against GPT4o to 76% against Llama-3.1-70B-Instruct.",
+     "page": "5"
+    }
+   },
+   "r0_writing_rules": {
+    "E-F1": {
+     "chars": 248,
+     "fk_grade": 5.6,
+     "length_ok": false,
+     "numbers_not_on_card": [
+      "14"
+     ],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F2": {
+     "chars": 243,
+     "fk_grade": 5.9,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F3": {
+     "chars": 237,
+     "fk_grade": 7.2,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F4": {
+     "chars": 234,
+     "fk_grade": 6.9,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    }
+   },
+   "critiques": [
+    {
+     "draft": "A",
+     "node": "E-F1",
+     "problem": "“Exact human score match” does not say that a match with any one human reviewer counts. It could be read as a match with the mean human score.",
+     "evidence": "F1.O and the page 4 Results span define exact match as matching at least one human reviewer's recommendation.",
+     "severity": "major"
+    },
+    {
+     "draft": "B",
+     "node": "E-F4",
+     "problem": "“Matched human expert reviews” suggests an exact match. GPT-4o instead judged which of two generated reviews aligned more closely with the human reviews.",
+     "evidence": "F4.O defines the outcome as pairwise win, tie, and loss rates based on section-by-section alignment.",
+     "severity": "major"
+    },
+    {
+     "draft": "B",
+     "node": "E-F1",
+     "problem": "The range hides which model scored 11.5% or 23.8% and omits the two intermediate results.",
+     "evidence": "F1.numbers, Table 1, gives a separate exact-match rate for each of the four baselines.",
+     "severity": "minor"
+    },
+    {
+     "draft": "B",
+     "node": "E-F2",
+     "problem": "The statement gives errors in points but omits the scale needed to interpret them.",
+     "evidence": "F2.O specifies a normalized 1–10 recommendation scale.",
+     "severity": "minor"
+    },
+    {
+     "draft": "A",
+     "node": "E-F2",
+     "problem": "The statement omits the units and scale for the mean absolute errors.",
+     "evidence": "F2.O and F2.numbers define the errors in points on a normalized 1–10 scale.",
+     "severity": "minor"
+    },
+    {
+     "draft": "B",
+     "node": "E-F3",
+     "problem": "The page 4 quote does not show the GPT-4o or Claude-3.5-Sonnet means given in the statement.",
+     "evidence": "F3.spans includes the complete Table 2 values on page 5.",
+     "severity": "minor"
+    },
+    {
+     "draft": "A",
+     "node": "E-F3",
+     "problem": "“Scored ... like humans” is broader than the reported result, which is that the overall means were equal. The statement also omits the rating scale.",
+     "evidence": "F3.O and Table 2 report average recommendations on a normalized 1–10 scale.",
+     "severity": "minor"
+    },
+    {
+     "draft": "B",
+     "node": "E-F4",
+     "problem": "The statement singles out the loss rate against GPT-4o but omits its tie rate and the loss rates against the other models. Report win rates consistently across comparators.",
+     "evidence": "F4.numbers, Figure 2, reports wins, ties, and losses for all four comparisons.",
+     "severity": "minor"
+    },
+    {
+     "draft": "A",
+     "node": "E-F1",
+     "problem": "The statement is 248 characters, one over the limit. It also renders the reported 14.0% as 14%.",
+     "evidence": "Draft A lint flags the length and numeric formatting; F1.numbers reports 14.0% in Table 1.",
+     "severity": "minor"
+    }
+   ],
+   "r1": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "On 400 NeurIPS and ICLR papers, OpenReviewer exactly matched at least one human reviewer's score on 55.5% of papers, vs. GPT-4o (23.8%), Claude-3.5-Sonnet (15.5%), Llama-3.1-8B-Instruct (14.0%) and Llama-3.1-70B-Instruct (11.5%).",
+     "quote": "Llama-3.1-8B-Instruct 14.0 2.95 ± 1.19\nLlama-3.1-70B-Instruct 11.5 3.03 ± 1.34\nClaude-3.5-Sonnet 15.5 2.77 ± 1.27\nGPT-4o (2024-11-20) 23.8 2.34 ± 1.17\nOpenReviewer 55.5 0.96 ± 0.85",
+     "page": "4"
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "On 400 papers, mean absolute error from mean human scores (1–10 scale) was 0.96 for OpenReviewer, 2.34 for GPT-4o, 2.77 for Claude-3.5-Sonnet, 2.95 for Llama-3.1-8B-Instruct and 3.03 for Llama-3.1-70B-Instruct.",
+     "quote": "Llama-3.1-8B-Instruct 14.0 2.95 ± 1.19\nLlama-3.1-70B-Instruct 11.5 3.03 ± 1.34\nClaude-3.5-Sonnet 15.5 2.77 ± 1.27\nGPT-4o (2024-11-20) 23.8 2.34 ± 1.17\nOpenReviewer 55.5 0.96 ± 0.85",
+     "page": "4"
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "On 400 papers, OpenReviewer and human reviewers both averaged 5.4 out of 10. GPT-4o (7.7), Claude-3.5-Sonnet (7.6), Llama-3.1-8B-Instruct (8.1) and Llama-3.1-70B-Instruct (6.9) gave higher mean recommendation scores.",
+     "quote": "Llama-3.1-8B-Instruct 8.1 ± 1.4\nLlama-3.1-70B-Instruct 6.9 ± 2.8\nClaude-3.5-Sonnet 7.6 ± 1.7\nGPT-4o (2024-11-20) 7.7 ± 0.8\nOpenReviewer 5.4 ± 1.1\nHuman Reviewers 5.4 ± 1.2",
+     "page": "5"
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "On 400 NeurIPS and ICLR papers, GPT-4o judged OpenReviewer closer to human reviews in 60% of pairs vs. GPT-4o itself, 69% vs. Claude-3.5-Sonnet, 70% vs. Llama-3.1-8B-Instruct and 76% vs. Llama-3.1-70B-Instruct.",
+     "quote": "According to the LLM judge, OpenReviewer wins against other LLMs for most papers, achieving win rates ranging from 60% against GPT4o to 76% against Llama-3.1-70B-Instruct.",
+     "page": "5"
+    }
+   },
+   "r1_writing_rules": {
+    "E-F1": {
+     "chars": 229,
+     "fk_grade": 5.1,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F2": {
+     "chars": 210,
+     "fk_grade": 4.1,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F3": {
+     "chars": 216,
+     "fk_grade": 8.0,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F4": {
+     "chars": 210,
+     "fk_grade": 4.0,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    }
+   }
+  },
+  "neon": {
+   "r0": {},
+   "r0_writing_rules": {},
+   "critiques": [
+    {
+     "draft": "A",
+     "node": "E-F1",
+     "problem": "Rounds Llama-3.1-8B-Instruct's exact match rate to '14%' instead of '14.0%', triggering a number mismatch with the extraction.",
+     "evidence": "F1.numbers ('Exact Match - Llama-3.1-8B-Instruct': '14.0%', Table 1) and lint.E-F1.numbers_not_on_card (['14']).",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F1",
+     "problem": "Statement is 248 characters long, exceeding the 247-character maximum.",
+     "evidence": "lint.E-F1.chars (248) and lint.E-F1.length_ok (false).",
+     "severity": "major"
+    },
+    {
+     "draft": "B",
+     "node": "E-F1",
+     "problem": "Collapses the four baseline comparators into a range ('11.5% to 23.8% for GPT-4o, Claude-3.5-Sonnet and two Llama models'), omitting exact Llama model names and individual scores for Claude-3.5-Sonnet (15.5%) and Llama-3.1-8B-Instruct (14.0%).",
+     "evidence": "F1.C and F1.numbers (Table 1).",
+     "severity": "major"
+    },
+    {
+     "draft": "B",
+     "node": "E-F1",
+     "problem": "Names the fine-tuned base model 'Llama-3.1-8B' instead of 'Llama-3.1-8B-Instruct'.",
+     "evidence": "F1.I ('full fine-tune of Llama-3.1-8B-Instruct').",
+     "severity": "minor"
+    },
+    {
+     "draft": "A",
+     "node": "E-F2",
+     "problem": "Omits the 1 to 10 recommendation scale, leaving the error values (0.96 vs 2.34 to 3.03) without scale context.",
+     "evidence": "F2.O and F2.numbers (unit: 'points (1-10 scale)').",
+     "severity": "minor"
+    },
+    {
+     "draft": "B",
+     "node": "E-F2",
+     "problem": "Omits the 1 to 10 scale and the conference venues (NeurIPS 2024 and ICLR 2025), and opens with a noun fragment ('400 machine learning research reports:') instead of an active sentence.",
+     "evidence": "F2.P, F2.O, and F2.numbers.",
+     "severity": "minor"
+    },
+    {
+     "draft": "A",
+     "node": "E-F3",
+     "problem": "Omits the 1 to 10 scale and does not explicitly state that general-purpose LLMs rated papers higher than human reviewers.",
+     "evidence": "F3.O and F3.spans[0].",
+     "severity": "minor"
+    },
+    {
+     "draft": "B",
+     "node": "E-F3",
+     "problem": "Omits the 1 to 10 scale and conference venues, and uses awkward syntax ('while GPT-4o 7.7, Claude-3.5-Sonnet 7.6, Llama-3.1-8B-Instruct 8.1 and Llama-3.1-70B-Instruct 6.9 rated higher').",
+     "evidence": "F3.P and F3.O.",
+     "severity": "minor"
+    },
+    {
+     "draft": "B",
+     "node": "E-F4",
+     "problem": "Reports a loss rate only for GPT-4o ('30% loss') while omitting tie and loss rates for the other three comparators, and omits the conference venues.",
+     "evidence": "F4.P and F4.numbers (Figure 2).",
+     "severity": "minor"
+    },
+    {
+     "draft": "B",
+     "node": "E-F1",
+     "problem": "All four statements in Draft B omit a closing period, and E-F1 and E-F2 append unpunctuated parenthetical metric labels at the end.",
+     "evidence": "Draft B nodes E-F1 through E-F4.",
+     "severity": "minor"
+    }
+   ],
+   "r1": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "On 400 NeurIPS 2024 and ICLR 2025 papers, fine-tuned OpenReviewer matched a human reviewer score more often than GPT-4o, Claude-3.5-Sonnet, Llama-3.1-8B-Instruct and Llama-3.1-70B-Instruct (exact match: 55.5% vs 23.8%, 15.5%, 14.0%, 11.5%).",
+     "quote": "OpenReviewer matches at least one human reviewer for 55.5% of its generated reviews and has an average recommendation error of 0.96. In contrast, GPT4o matches at least one reviewer only in 23.8% of reviews with a higher average recommendation error of 2.34.",
+     "page": "4"
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "On 400 NeurIPS 2024 and ICLR 2025 papers, OpenReviewer had lower average absolute error from mean human ratings (1 to 10 scale) than GPT-4o, Claude-3.5-Sonnet, Llama-3.1-8B-Instruct and Llama-3.1-70B-Instruct (0.96 vs 2.34, 2.77, 2.95, 3.03).",
+     "quote": "Llama-3.1-8B-Instruct 14.0 2.95 ± 1.19\nLlama-3.1-70B-Instruct 11.5 3.03 ± 1.34\nClaude-3.5-Sonnet 15.5 2.77 ± 1.27\nGPT-4o (2024-11-20) 23.8 2.34 ± 1.17\nOpenReviewer 55.5 0.96 ± 0.85",
+     "page": "4"
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "On 400 NeurIPS 2024 and ICLR 2025 papers (1 to 10 scale), OpenReviewer matched the human mean score (5.4 vs 5.4), while other LLMs rated higher: Llama-3.1-70B-Instruct 6.9, Claude-3.5-Sonnet 7.6, GPT-4o 7.7 and Llama-3.1-8B-Instruct 8.1.",
+     "quote": "Llama-3.1-8B-Instruct 8.1 ± 1.4\nLlama-3.1-70B-Instruct 6.9 ± 2.8\nClaude-3.5-Sonnet 7.6 ± 1.7\nGPT-4o (2024-11-20) 7.7 ± 0.8\nOpenReviewer 5.4 ± 1.1\nHuman Reviewers 5.4 ± 1.2",
+     "page": "5"
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q3",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "On 400 NeurIPS 2024 and ICLR 2025 papers, GPT-4o as judge preferred OpenReviewer for alignment with human expert reviews (win rate: 60% vs GPT-4o, 69% vs Claude-3.5-Sonnet, 70% vs Llama-3.1-8B-Instruct, 76% vs Llama-3.1-70B-Instruct).",
+     "quote": "According to the LLM judge, OpenReviewer wins against other LLMs for most papers, achieving win rates ranging from 60% against GPT4o to 76% against Llama-3.1-70B-Instruct.",
+     "page": "5"
+    }
+   },
+   "r1_writing_rules": {
+    "E-F1": {
+     "chars": 240,
+     "fk_grade": 6.1,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F2": {
+     "chars": 242,
+     "fk_grade": 5.4,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F3": {
+     "chars": 237,
+     "fk_grade": 4.0,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F4": {
+     "chars": 234,
+     "fk_grade": 6.1,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    }
+   }
+  }
+ },
+ "single": {
+  "author": "sonnet",
+  "nodes": {
+   "E-F5": {
+    "id": "E-F5",
+    "type": "EVD",
+    "source_id": "F5",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4"
+    ],
+    "statement": "OpenReviewer's training data: 36K machine learning research reports and 141K reviews from ICLR and NeurIPS (2022 onward) were collected, and about 79K high-confidence reviews were kept after length and confidence filters.",
+    "quote": "We filter papers and reviews by length, removing the top and bottom 1% quantile. Finally, we keep only high-confidence reviews. For each venue, we select a reviewer confidence threshold roughly equal to “Confident, but not absolutely certain”. After filtering, approximately 79K reviews are remaining.",
+    "page": "3"
+   },
+   "E-F6": {
+    "id": "E-F6",
+    "type": "EVD",
+    "source_id": "F6",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4"
+    ],
+    "statement": "Full fine-tuning of Llama-3.1-8B-Instruct for 3 epochs on the filtered training set took about 34 hours on 64 NVIDIA A100 80GB GPUs. The paper reports no inference time or cost per review.",
+    "quote": "The training process took approximately 34 hours using 64 NVIDIA A100 80GB GPUs.",
+    "page": "3"
+   },
+   "Q-Q1": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How well can LLMs review research reports?",
+    "original_wording": "We present OpenReviewer, an open-source system for generating high-quality peer reviews of machine learning and AI conference papers."
+   },
+   "Q-Q2": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "How do LLM-generated peer reviews compare to human-generated peer reviews in quality?",
+    "original_wording": "Our evaluation on 400 test papers shows that OpenReviewer produces considerably more critical and realistic reviews compared to general-purpose LLMs like GPT-4 and Claude-3.5."
+   },
+   "Q-Q3": {
+    "id": "Q-Q3",
+    "type": "QUE",
+    "source_id": "Q3",
+    "title": "How well can LLMs review research reports?",
+    "original_wording": "In this paper, we present OpenReviewer, an open-source system designed to generate human-like, high-quality reviews of machine learning and AI papers."
+   },
+   "Q-Q4": {
+    "id": "Q-Q4",
+    "type": "QUE",
+    "source_id": "Q4",
+    "title": "How do LLM-generated peer reviews compare to human-generated peer reviews in quality?",
+    "original_wording": "An evaluation demonstrating that OpenReviewer generates reviews that align considerably better with human expert reviews compared to state-of-the-art LLMs, including GPT-4o and Claude-3.5-Sonnet."
+   },
+   "C-C1": {
+    "id": "C-C1",
+    "type": "CLM",
+    "source_id": "C1",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3",
+     "Q-Q4"
+    ],
+    "statement": "OpenReviewer's generated reviews align considerably better with human expert judgments than reviews from general-purpose LLMs.",
+    "quote": "Our results demonstrate that OpenReviewer generates reviews that align considerably better with human expert judgments than general-purpose LLMs.",
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4"
+    ]
+   },
+   "C-C2": {
+    "id": "C-C2",
+    "type": "CLM",
+    "source_id": "C2",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q4"
+    ],
+    "statement": "Training on peer review data may help overcome the tendency of general-purpose LLMs to give overly favorable reviews.",
+    "quote": "This suggests that specialized training on peer review data helps overcome the tendency of LLMs to be overly favorable - a critical feature for providing constructive feedback that can help improve papers.",
+    "supports": [
+     "E-F3"
+    ]
+   },
+   "C-C3": {
+    "id": "C-C3",
+    "type": "CLM",
+    "source_id": "C3",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3",
+     "Q-Q4"
+    ],
+    "statement": "Training on peer review data could matter more than model size for review quality, though larger models might do better still.",
+    "quote": "While larger models might achieve better results, our evaluation suggests that specialized training on peer review data could be more important than the model scale.",
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4"
+    ]
+   },
+   "C-C4": {
+    "id": "C-C4",
+    "type": "CLM",
+    "source_id": "C4",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3",
+     "Q-Q4"
+    ],
+    "statement": "Fine-tuning on expert reviews made OpenReviewer's reviews more realistic and critical than those of general-purpose LLMs.",
+    "quote": "Through careful fine-tuning on expert reviews and evaluation against multiple baselines, we demonstrated that OpenReviewer produces more realistic and critical reviews than general-purpose LLMs.",
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4"
+    ]
+   },
+   "V-V1": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "The evaluation treats similarity to human reviews as quality, but human reviews are not tightly quality-controlled, so this may be wrong.",
+    "quote": "Our evaluation approach for OpenReviewer is based on comparing generated reviews to human reviews. This approach assumes that similarity to human reviews equals quality, which may not always be accurate as the quality control for human-written reviews is limited.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4"
+    ]
+   },
+   "V-V2": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "The test set has only 400 papers because of API costs, relies mostly on automated metrics instead of detailed human analysis, and compares against few baseline models.",
+    "quote": "Our evaluation scope is constrained by a test set of only 400 papers due to commercial LLM usage costs, focuses primarily on automated metrics rather than detailed human analysis, and compares against a limited set of baseline models due to resource constraints.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4"
+    ]
+   },
+   "V-V3": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "Training and test data come only from ICLR and NeurIPS machine learning papers from 2022 onward, so results may not carry over to other venues, fields or review formats.",
+    "quote": "Regarding data, our dataset is restricted to papers from 2022 onwards from only ICLR and NeurIPS conferences within the machine learning and AI domain.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5"
+    ]
+   },
+   "V-V4": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "Some papers were not anonymized, which may leak information into the data.",
+    "quote": "The partial use of non-anonymized papers may also introduce information leakage concerns.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5"
+    ]
+   },
+   "V-V5": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "OpenReviewer depends on how accurately PDFs are converted to markdown and uses a fairly small 8B parameter model that may understand documents less well than larger ones.",
+    "quote": "Technical limitations include OpenReviewer’s dependence on PDF-to-markdown conversion accuracy and its relatively modest 8B parameter size compared to larger models with potentially better document understanding capabilities.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4"
+    ]
+   },
+   "V-V6": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "OpenReviewer is meant as a pre-submission feedback tool and is not intended to replace human peer review.",
+    "quote": "While OpenReviewer shows promise as a pre-submission feedback tool, it is important to emphasize that it is not intended to replace human peer review.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4"
+    ]
+   },
+   "V-V7": {
+    "id": "V-V7",
+    "type": "CVT",
+    "source_id": "V7",
+    "limitation": "Training mainly on reviews from top ML and AI conferences may carry over the field's existing biases about what counts as good research.",
+    "quote": "Our training data comes primarily from top ML/AI conferences, which may encode existing biases in the field regarding what constitutes “good research”.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5"
+    ]
+   }
+  },
+  "writing_rules": {
+   "E-F5": {
+    "chars": 221,
+    "fk_grade": 17.4,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F6": {
+    "chars": 188,
+    "fk_grade": 6.4,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q1": {
+    "chars": 42,
+    "fk_grade": 4.0,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q2": {
+    "chars": 85,
+    "fk_grade": 13.7,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q3": {
+    "chars": 42,
+    "fk_grade": 4.0,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q4": {
+    "chars": 85,
+    "fk_grade": 13.7,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C1": {
+    "chars": 126,
+    "fk_grade": 19.4,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C2": {
+    "chars": 117,
+    "fk_grade": 13.7,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C3": {
+    "chars": 126,
+    "fk_grade": 10.6,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C4": {
+    "chars": 121,
+    "fk_grade": 15.7,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V1": {
+    "chars": 137,
+    "fk_grade": 15.1,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V2": {
+    "chars": 167,
+    "fk_grade": 16.8,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V3": {
+    "chars": 169,
+    "fk_grade": 13.5,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V4": {
+    "chars": 74,
+    "fk_grade": 10.7,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V5": {
+    "chars": 170,
+    "fk_grade": 17.2,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V6": {
+    "chars": 105,
+    "fk_grade": 11.9,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V7": {
+    "chars": 136,
+    "fk_grade": 11.8,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   }
+  },
+  "failed": false
+ },
+ "votes": {
+  "sol": {
+   "E-F1": {
+    "author": "sol",
+    "reason": "It explicitly defines an exact match as agreement with at least one human reviewer and quotes the table containing all five rates."
+   },
+   "E-F2": {
+    "author": "neon",
+    "reason": "It identifies the conference cohorts and the 1–10 scale while correctly reporting each model's mean absolute error relative to mean human ratings."
+   },
+   "E-F3": {
+    "author": "neon",
+    "reason": "It gives the conference years and rating scale and makes clear that OpenReviewer matched the aggregate human mean, not individual ratings."
+   },
+   "E-F4": {
+    "author": "neon",
+    "reason": "It identifies the conference cohorts and GPT-4o's role as judge, and correctly labels the four pairwise results as win rates for alignment with human expert reviews."
+   }
+  },
+  "sonnet": {
+   "E-F1": {
+    "author": "sol",
+    "reason": "It states the exact-match definition (at least one human reviewer's score) and gives each comparator's percentage beside its name, all supported by the extraction."
+   },
+   "E-F2": {
+    "author": "neon",
+    "reason": "It states the direction (lower error than each comparator), the 1 to 10 scale and the mean-human-rating reference, and every number matches Table 1."
+   },
+   "E-F3": {
+    "author": "neon",
+    "reason": "It reports 5.4 vs 5.4 and each comparator's mean exactly as in Table 2, with the scale and venues stated clearly."
+   },
+   "E-F4": {
+    "author": "neon",
+    "reason": "It correctly names GPT-4o as judge, says the judgement is about alignment with human expert reviews, and gives all four win rates accurately."
+   }
+  }
+ },
+ "finals": {
+  "E-F4": {
+   "node": {
+    "id": "E-F4",
+    "type": "EVD",
+    "source_id": "F4",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3",
+     "Q-Q4"
+    ],
+    "supports_EVD": [],
+    "statement": "On 400 NeurIPS 2024 and ICLR 2025 papers, GPT-4o as judge preferred OpenReviewer for alignment with human expert reviews (win rate: 60% vs GPT-4o, 69% vs Claude-3.5-Sonnet, 70% vs Llama-3.1-8B-Instruct, 76% vs Llama-3.1-70B-Instruct).",
+    "quote": "According to the LLM judge, OpenReviewer wins against other LLMs for most papers, achieving win rates ranging from 60% against GPT4o to 76% against Llama-3.1-70B-Instruct.",
+    "page": "5"
+   },
+   "author": "neon",
+   "how": "Sol and Sonnet agree",
+   "writing_rules": {
+    "chars": 234,
+    "fk_grade": 6.1,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.787,
+     "numbers_in_source": 0.924
+    },
+    "score": 0.787,
+    "spread": 0.024
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F4",
+    "claims": [
+     {
+      "claim": "The benchmark used 400 papers from NeurIPS 2024 and ICLR 2025.",
+      "verdict": "supported",
+      "words": "400 held-out papers and their human expert reviews from NeurIPS 2024 and ICLR 2025"
+     },
+     {
+      "claim": "GPT-4o judged pairwise alignment with human expert reviews and preferred OpenReviewer more often than each comparator.",
+      "verdict": "supported",
+      "words": "GPT-4o (2024-11-20) as an LLM-as-a-judge evaluating section-by-section alignment (excluding summary) with human expert reviews; According to the LLM judge, OpenReviewer wins against other LLMs for most papers"
+     },
+     {
+      "claim": "OpenReviewer won 60% against GPT-4o.",
+      "verdict": "supported",
+      "words": "60% against GPT4o"
+     },
+     {
+      "claim": "OpenReviewer won 69% against Claude-3.5-Sonnet.",
+      "verdict": "supported",
+      "words": "Claude-3.5-Sonnet 69% 12% 19%"
+     },
+     {
+      "claim": "OpenReviewer won 70% against Llama-3.1-8B-Instruct.",
+      "verdict": "supported",
+      "words": "Llama-3.1-8B-Instr. 70% 20% 10%"
+     },
+     {
+      "claim": "OpenReviewer won 76% against Llama-3.1-70B-Instruct.",
+      "verdict": "supported",
+      "words": "76% against Llama-3.1-70B-Instruct"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F2": {
+   "node": {
+    "id": "E-F2",
+    "type": "EVD",
+    "source_id": "F2",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3",
+     "Q-Q4"
+    ],
+    "supports_EVD": [],
+    "statement": "On 400 NeurIPS 2024 and ICLR 2025 papers, OpenReviewer had lower average absolute error from mean human ratings (1 to 10 scale) than GPT-4o, Claude-3.5-Sonnet, Llama-3.1-8B-Instruct and Llama-3.1-70B-Instruct (0.96 vs 2.34, 2.77, 2.95, 3.03).",
+    "quote": "Llama-3.1-8B-Instruct 14.0 2.95 ± 1.19\nLlama-3.1-70B-Instruct 11.5 3.03 ± 1.34\nClaude-3.5-Sonnet 15.5 2.77 ± 1.27\nGPT-4o (2024-11-20) 23.8 2.34 ± 1.17\nOpenReviewer 55.5 0.96 ± 0.85",
+    "page": "4"
+   },
+   "author": "neon",
+   "how": "Sol and Sonnet agree",
+   "writing_rules": {
+    "chars": 242,
+    "fk_grade": 5.4,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.904,
+     "numbers_in_source": 0.953
+    },
+    "score": 0.904,
+    "spread": 0.036
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F2",
+    "claims": [
+     {
+      "claim": "The benchmark used 400 papers from NeurIPS 2024 and ICLR 2025.",
+      "verdict": "supported",
+      "words": "400 held-out papers and their human reviews from NeurIPS 2024 and ICLR 2025"
+     },
+     {
+      "claim": "Error was the average absolute difference from the mean human recommendation on a normalized 1–10 scale.",
+      "verdict": "supported",
+      "words": "The average error is the average absolute difference between the LLM’s recommendations and the human reviewers’ average recommendation. The extraction defines the scale as a normalized 1 (strong reject) to 10 (strong accept) scale."
+     },
+     {
+      "claim": "OpenReviewer had an average absolute error of 0.96.",
+      "verdict": "supported",
+      "words": "OpenReviewer 55.5 0.96 ± 0.85"
+     },
+     {
+      "claim": "GPT-4o had a higher error of 2.34.",
+      "verdict": "supported",
+      "words": "GPT-4o (2024-11-20) 23.8 2.34 ± 1.17"
+     },
+     {
+      "claim": "Claude-3.5-Sonnet had a higher error of 2.77.",
+      "verdict": "supported",
+      "words": "Claude-3.5-Sonnet 15.5 2.77 ± 1.27"
+     },
+     {
+      "claim": "Llama-3.1-8B-Instruct had a higher error of 2.95.",
+      "verdict": "supported",
+      "words": "Llama-3.1-8B-Instruct 14.0 2.95 ± 1.19"
+     },
+     {
+      "claim": "Llama-3.1-70B-Instruct had a higher error of 3.03.",
+      "verdict": "supported",
+      "words": "Llama-3.1-70B-Instruct 11.5 3.03 ± 1.34"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F1": {
+   "node": {
+    "id": "E-F1",
+    "type": "EVD",
+    "source_id": "F1",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3",
+     "Q-Q4"
+    ],
+    "supports_EVD": [],
+    "statement": "On 400 NeurIPS and ICLR papers, OpenReviewer exactly matched at least one human reviewer's score on 55.5% of papers, vs. GPT-4o (23.8%), Claude-3.5-Sonnet (15.5%), Llama-3.1-8B-Instruct (14.0%) and Llama-3.1-70B-Instruct (11.5%).",
+    "quote": "Llama-3.1-8B-Instruct 14.0 2.95 ± 1.19\nLlama-3.1-70B-Instruct 11.5 3.03 ± 1.34\nClaude-3.5-Sonnet 15.5 2.77 ± 1.27\nGPT-4o (2024-11-20) 23.8 2.34 ± 1.17\nOpenReviewer 55.5 0.96 ± 0.85",
+    "page": "4"
+   },
+   "author": "sol",
+   "how": "Sol and Sonnet agree",
+   "writing_rules": {
+    "chars": 229,
+    "fk_grade": 5.1,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.882,
+     "numbers_in_source": 0.952
+    },
+    "score": 0.882,
+    "spread": 0.093
+   },
+   "detail_check": {
+    "checker": "sonnet",
+    "node": "E-F1",
+    "claims": [
+     {
+      "claim": "The evaluation used 400 NeurIPS and ICLR papers.",
+      "verdict": "supported",
+      "words": "400 held-out papers and their human reviews from NeurIPS 2024 and ICLR 2025"
+     },
+     {
+      "claim": "OpenReviewer exactly matched at least one human reviewer's score on 55.5% of papers.",
+      "verdict": "supported",
+      "words": "OpenReviewer matches at least one human reviewer for 55.5% of its generated reviews. Table 1 row: OpenReviewer 55.5. The setup generates one review per paper, so reviews and papers are the same count."
+     },
+     {
+      "claim": "GPT-4o matched at least one human reviewer on 23.8%.",
+      "verdict": "supported",
+      "words": "GPT-4o (2024-11-20) 23.8"
+     },
+     {
+      "claim": "Claude-3.5-Sonnet matched at least one human reviewer on 15.5%.",
+      "verdict": "supported",
+      "words": "Claude-3.5-Sonnet 15.5"
+     },
+     {
+      "claim": "Llama-3.1-8B-Instruct matched at least one human reviewer on 14.0%.",
+      "verdict": "supported",
+      "words": "Llama-3.1-8B-Instruct 14.0"
+     },
+     {
+      "claim": "Llama-3.1-70B-Instruct matched at least one human reviewer on 11.5%.",
+      "verdict": "supported",
+      "words": "Llama-3.1-70B-Instruct 11.5"
+     },
+     {
+      "claim": "OpenReviewer's rate is higher than every comparator's (the 'vs.' comparison).",
+      "verdict": "supported",
+      "words": "55.5 is above 23.8, 15.5, 14.0 and 11.5 in the Table 1 spans"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F3": {
+   "node": {
+    "id": "E-F3",
+    "type": "EVD",
+    "source_id": "F3",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3",
+     "Q-Q4"
+    ],
+    "supports_EVD": [],
+    "statement": "On 400 NeurIPS 2024 and ICLR 2025 papers (1 to 10 scale), OpenReviewer matched the human mean score (5.4 vs 5.4), while other LLMs rated higher: Llama-3.1-70B-Instruct 6.9, Claude-3.5-Sonnet 7.6, GPT-4o 7.7 and Llama-3.1-8B-Instruct 8.1.",
+    "quote": "Llama-3.1-8B-Instruct 8.1 ± 1.4\nLlama-3.1-70B-Instruct 6.9 ± 2.8\nClaude-3.5-Sonnet 7.6 ± 1.7\nGPT-4o (2024-11-20) 7.7 ± 0.8\nOpenReviewer 5.4 ± 1.1\nHuman Reviewers 5.4 ± 1.2",
+    "page": "5"
+   },
+   "author": "neon",
+   "how": "Sol and Sonnet agree",
+   "writing_rules": {
+    "chars": 237,
+    "fk_grade": 4.0,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.899,
+     "numbers_in_source": 0.949
+    },
+    "score": 0.899,
+    "spread": 0.076
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F3",
+    "claims": [
+     {
+      "claim": "The benchmark used 400 papers from NeurIPS 2024 and ICLR 2025.",
+      "verdict": "supported",
+      "words": "400 held-out papers and their human reviews from NeurIPS 2024 and ICLR 2025"
+     },
+     {
+      "claim": "Recommendations were scored on a 1–10 scale.",
+      "verdict": "supported",
+      "words": "with an average recommendation of 5.4 out of 10"
+     },
+     {
+      "claim": "OpenReviewer and human reviewers had the same reported mean of 5.4.",
+      "verdict": "supported",
+      "words": "OpenReviewer 5.4 ± 1.1\nHuman Reviewers 5.4 ± 1.2"
+     },
+     {
+      "claim": "Llama-3.1-70B-Instruct had a higher mean of 6.9.",
+      "verdict": "supported",
+      "words": "Llama-3.1-70B-Instruct 6.9 ± 2.8"
+     },
+     {
+      "claim": "Claude-3.5-Sonnet had a higher mean of 7.6.",
+      "verdict": "supported",
+      "words": "Claude-3.5-Sonnet 7.6 ± 1.7"
+     },
+     {
+      "claim": "GPT-4o had a higher mean of 7.7.",
+      "verdict": "supported",
+      "words": "GPT-4o (2024-11-20) 7.7 ± 0.8"
+     },
+     {
+      "claim": "Llama-3.1-8B-Instruct had a higher mean of 8.1.",
+      "verdict": "supported",
+      "words": "Llama-3.1-8B-Instruct 8.1 ± 1.4"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F5": {
+   "node": {
+    "id": "E-F5",
+    "type": "EVD",
+    "source_id": "F5",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4"
+    ],
+    "statement": "OpenReviewer's training data: 36K machine learning research reports and 141K reviews from ICLR and NeurIPS (2022 onward) were collected, and about 79K high-confidence reviews were kept after length and confidence filters.",
+    "quote": "We filter papers and reviews by length, removing the top and bottom 1% quantile. Finally, we keep only high-confidence reviews. For each venue, we select a reviewer confidence threshold roughly equal to “Confident, but not absolutely certain”. After filtering, approximately 79K reviews are remaining.",
+    "page": "3"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 221,
+    "fk_grade": 17.4,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.849,
+     "numbers_in_source": 0.966
+    },
+    "score": 0.849,
+    "spread": 0.1
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F5",
+    "claims": [
+     {
+      "claim": "The training-data collection contained 36K submitted research papers.",
+      "verdict": "supported",
+      "words": "we collected a dataset of 36K submitted papers"
+     },
+     {
+      "claim": "The initial collection contained 141K reviews.",
+      "verdict": "supported",
+      "words": "141K reviews"
+     },
+     {
+      "claim": "The papers and reviews came from ICLR and NeurIPS editions from 2022 onward.",
+      "verdict": "supported",
+      "words": "from the International Conference on Learning Representations (ICLR) and the Conference on Neural Information Processing Systems (NeurIPS), considering editions from 2022 onwards"
+     },
+     {
+      "claim": "The authors applied length and reviewer-confidence filters.",
+      "verdict": "supported",
+      "words": "We filter papers and reviews by length, removing the top and bottom 1% quantile. Finally, we keep only high-confidence reviews."
+     },
+     {
+      "claim": "Approximately 79K high-confidence reviews remained after filtering.",
+      "verdict": "supported",
+      "words": "After filtering, approximately 79K reviews are remaining."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "needs JP review"
+  },
+  "E-F6": {
+   "node": {
+    "id": "E-F6",
+    "type": "EVD",
+    "source_id": "F6",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4"
+    ],
+    "statement": "Full fine-tuning of Llama-3.1-8B-Instruct for 3 epochs on the filtered training set took about 34 hours on 64 NVIDIA A100 80GB GPUs. The paper reports no inference time or cost per review.",
+    "quote": "The training process took approximately 34 hours using 64 NVIDIA A100 80GB GPUs.",
+    "page": "3"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 188,
+    "fk_grade": 6.4,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.9,
+     "numbers_in_source": 0.959
+    },
+    "score": 0.9,
+    "spread": 0.015
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F6",
+    "claims": [
+     {
+      "claim": "The authors fully fine-tuned Llama-3.1-8B-Instruct.",
+      "verdict": "supported",
+      "words": "We full finetune Llama-3.1-8B-Instruct"
+     },
+     {
+      "claim": "Fine-tuning ran for three epochs on the filtered training set.",
+      "verdict": "supported",
+      "words": "for three epochs; Filtered training set of approximately 79K paper-review pairs"
+     },
+     {
+      "claim": "Training took approximately 34 hours.",
+      "verdict": "supported",
+      "words": "The training process took approximately 34 hours"
+     },
+     {
+      "claim": "Training used 64 NVIDIA A100 80GB GPUs.",
+      "verdict": "supported",
+      "words": "using 64 NVIDIA A100 80GB GPUs"
+     },
+     {
+      "claim": "Inference time per review was not reported.",
+      "verdict": "supported",
+      "words": "Inference latency and monetary cost per review are not reported."
+     },
+     {
+      "claim": "Monetary cost per review was not reported.",
+      "verdict": "supported",
+      "words": "Inference latency and monetary cost per review are not reported."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "Q-Q1": {
+   "node": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How well can LLMs review research reports?",
+    "original_wording": "We present OpenReviewer, an open-source system for generating high-quality peer reviews of machine learning and AI conference papers."
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 42,
+    "fk_grade": 4.0,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q2": {
+   "node": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "How do LLM-generated peer reviews compare to human-generated peer reviews in quality?",
+    "original_wording": "Our evaluation on 400 test papers shows that OpenReviewer produces considerably more critical and realistic reviews compared to general-purpose LLMs like GPT-4 and Claude-3.5."
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 85,
+    "fk_grade": 13.7,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q3": {
+   "node": {
+    "id": "Q-Q3",
+    "type": "QUE",
+    "source_id": "Q3",
+    "title": "How well can LLMs review research reports?",
+    "original_wording": "In this paper, we present OpenReviewer, an open-source system designed to generate human-like, high-quality reviews of machine learning and AI papers."
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 42,
+    "fk_grade": 4.0,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q4": {
+   "node": {
+    "id": "Q-Q4",
+    "type": "QUE",
+    "source_id": "Q4",
+    "title": "How do LLM-generated peer reviews compare to human-generated peer reviews in quality?",
+    "original_wording": "An evaluation demonstrating that OpenReviewer generates reviews that align considerably better with human expert reviews compared to state-of-the-art LLMs, including GPT-4o and Claude-3.5-Sonnet."
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 85,
+    "fk_grade": 13.7,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "C-C1": {
+   "node": {
+    "id": "C-C1",
+    "type": "CLM",
+    "source_id": "C1",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3",
+     "Q-Q4"
+    ],
+    "statement": "OpenReviewer's generated reviews align considerably better with human expert judgments than reviews from general-purpose LLMs.",
+    "quote": "Our results demonstrate that OpenReviewer generates reviews that align considerably better with human expert judgments than general-purpose LLMs.",
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 126,
+    "fk_grade": 19.4,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "C-C1",
+    "claims": [
+     {
+      "claim": "OpenReviewer reviews aligned considerably better with human expert judgments than the general-purpose LLM reviews tested.",
+      "verdict": "supported",
+      "words": "Our results demonstrate that OpenReviewer generates reviews that align considerably better with human expert judgments than general-purpose LLMs."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "C-C2": {
+   "node": {
+    "id": "C-C2",
+    "type": "CLM",
+    "source_id": "C2",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q4"
+    ],
+    "statement": "Training on peer review data may help overcome the tendency of general-purpose LLMs to give overly favorable reviews.",
+    "quote": "This suggests that specialized training on peer review data helps overcome the tendency of LLMs to be overly favorable - a critical feature for providing constructive feedback that can help improve papers.",
+    "supports": [
+     "E-F3"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 117,
+    "fk_grade": 13.7,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "C-C2",
+    "claims": [
+     {
+      "claim": "Specialized training on peer-review data may reduce overly favorable assessments by general-purpose LLMs.",
+      "verdict": "supported",
+      "words": "This suggests that specialized training on peer review data helps overcome the tendency of LLMs to be overly favorable"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "C-C3": {
+   "node": {
+    "id": "C-C3",
+    "type": "CLM",
+    "source_id": "C3",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3",
+     "Q-Q4"
+    ],
+    "statement": "Training on peer review data could matter more than model size for review quality, though larger models might do better still.",
+    "quote": "While larger models might achieve better results, our evaluation suggests that specialized training on peer review data could be more important than the model scale.",
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 126,
+    "fk_grade": 10.6,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "C-C3",
+    "claims": [
+     {
+      "claim": "Specialized training could matter more than model size for review quality.",
+      "verdict": "unsupported",
+      "words": "our evaluation suggests that specialized training on peer review data could be more important than the model scale; This approach assumes that similarity to human reviews equals quality, which may not always be accurate"
+     },
+     {
+      "claim": "Larger models might nevertheless achieve better results.",
+      "verdict": "supported",
+      "words": "While larger models might achieve better results"
+     }
+    ],
+    "overall": "fail",
+    "fix": "Replace 'for review quality' with 'for alignment with human reviews on this benchmark.' The extraction does not establish that the result extends to review quality independently of human-review alignment."
+   },
+   "status": "needs JP review"
+  },
+  "C-C4": {
+   "node": {
+    "id": "C-C4",
+    "type": "CLM",
+    "source_id": "C4",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3",
+     "Q-Q4"
+    ],
+    "statement": "Fine-tuning on expert reviews made OpenReviewer's reviews more realistic and critical than those of general-purpose LLMs.",
+    "quote": "Through careful fine-tuning on expert reviews and evaluation against multiple baselines, we demonstrated that OpenReviewer produces more realistic and critical reviews than general-purpose LLMs.",
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 121,
+    "fk_grade": 15.7,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "C-C4",
+    "claims": [
+     {
+      "claim": "OpenReviewer was fine-tuned on expert reviews.",
+      "verdict": "supported",
+      "words": "Through careful fine-tuning on expert reviews"
+     },
+     {
+      "claim": "The authors concluded that OpenReviewer produced more realistic reviews than the general-purpose baselines.",
+      "verdict": "supported",
+      "words": "OpenReviewer produces more realistic and critical reviews than general-purpose LLMs."
+     },
+     {
+      "claim": "The authors concluded that OpenReviewer produced more critical reviews than the general-purpose baselines.",
+      "verdict": "supported",
+      "words": "OpenReviewer produces more realistic and critical reviews than general-purpose LLMs."
+     },
+     {
+      "claim": "Fine-tuning made OpenReviewer's reviews more realistic and critical.",
+      "verdict": "partly",
+      "words": "Through careful fine-tuning on expert reviews and evaluation against multiple baselines, we demonstrated that OpenReviewer produces more realistic and critical reviews than general-purpose LLMs."
+     }
+    ],
+    "overall": "minor",
+    "fix": "Use 'After fine-tuning on expert reviews, OpenReviewer produced reviews the authors characterized as more realistic and critical than those of the tested general-purpose LLMs.' This keeps the authors' conclusion distinct from the benchmark measurements."
+   },
+   "status": "pass with notes"
+  },
+  "V-V1": {
+   "node": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "The evaluation treats similarity to human reviews as quality, but human reviews are not tightly quality-controlled, so this may be wrong.",
+    "quote": "Our evaluation approach for OpenReviewer is based on comparing generated reviews to human reviews. This approach assumes that similarity to human reviews equals quality, which may not always be accurate as the quality control for human-written reviews is limited.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 137,
+    "fk_grade": 15.1,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V1",
+    "claims": [
+     {
+      "claim": "The evaluation assumes similarity to human reviews reflects quality.",
+      "verdict": "supported",
+      "words": "This approach assumes that similarity to human reviews equals quality"
+     },
+     {
+      "claim": "That assumption may not hold because quality control for human reviews is limited.",
+      "verdict": "supported",
+      "words": "which may not always be accurate as the quality control for human-written reviews is limited"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V2": {
+   "node": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "The test set has only 400 papers because of API costs, relies mostly on automated metrics instead of detailed human analysis, and compares against few baseline models.",
+    "quote": "Our evaluation scope is constrained by a test set of only 400 papers due to commercial LLM usage costs, focuses primarily on automated metrics rather than detailed human analysis, and compares against a limited set of baseline models due to resource constraints.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 167,
+    "fk_grade": 16.8,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V2",
+    "claims": [
+     {
+      "claim": "Commercial LLM usage costs limited the test set to 400 papers.",
+      "verdict": "supported",
+      "words": "a test set of only 400 papers due to commercial LLM usage costs"
+     },
+     {
+      "claim": "The evaluation relied mainly on automated metrics rather than detailed human analysis.",
+      "verdict": "supported",
+      "words": "focuses primarily on automated metrics rather than detailed human analysis"
+     },
+     {
+      "claim": "The evaluation compared a limited set of baseline models.",
+      "verdict": "supported",
+      "words": "compares against a limited set of baseline models due to resource constraints"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V3": {
+   "node": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "Training and test data come only from ICLR and NeurIPS machine learning papers from 2022 onward, so results may not carry over to other venues, fields or review formats.",
+    "quote": "Regarding data, our dataset is restricted to papers from 2022 onwards from only ICLR and NeurIPS conferences within the machine learning and AI domain.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 169,
+    "fk_grade": 13.5,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V3",
+    "claims": [
+     {
+      "claim": "Training and test data were restricted to ICLR and NeurIPS ML/AI papers from 2022 onward.",
+      "verdict": "supported",
+      "words": "our dataset is restricted to papers from 2022 onwards from only ICLR and NeurIPS conferences within the machine learning and AI domain"
+     },
+     {
+      "claim": "Results may not generalize to other venues, fields, or review formats.",
+      "verdict": "supported",
+      "words": "potentially limiting generalization to other venues, domains, and review templates"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V4": {
+   "node": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "Some papers were not anonymized, which may leak information into the data.",
+    "quote": "The partial use of non-anonymized papers may also introduce information leakage concerns.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 74,
+    "fk_grade": 10.7,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V4",
+    "claims": [
+     {
+      "claim": "The study used some non-anonymized papers.",
+      "verdict": "supported",
+      "words": "The partial use of non-anonymized papers"
+     },
+     {
+      "claim": "This may leak information into the data.",
+      "verdict": "partly",
+      "words": "may also introduce information leakage concerns"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Say 'Using some non-anonymized papers may introduce information leakage' without specifying where the information would leak."
+   },
+   "status": "pass with notes"
+  },
+  "V-V5": {
+   "node": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "OpenReviewer depends on how accurately PDFs are converted to markdown and uses a fairly small 8B parameter model that may understand documents less well than larger ones.",
+    "quote": "Technical limitations include OpenReviewer’s dependence on PDF-to-markdown conversion accuracy and its relatively modest 8B parameter size compared to larger models with potentially better document understanding capabilities.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 170,
+    "fk_grade": 17.2,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V5",
+    "claims": [
+     {
+      "claim": "OpenReviewer depends on accurate PDF-to-markdown conversion.",
+      "verdict": "supported",
+      "words": "OpenReviewer’s dependence on PDF-to-markdown conversion accuracy"
+     },
+     {
+      "claim": "OpenReviewer uses a relatively small 8B-parameter model.",
+      "verdict": "supported",
+      "words": "its relatively modest 8B parameter size"
+     },
+     {
+      "claim": "Larger models may have better document understanding.",
+      "verdict": "supported",
+      "words": "compared to larger models with potentially better document understanding capabilities"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V6": {
+   "node": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "OpenReviewer is meant as a pre-submission feedback tool and is not intended to replace human peer review.",
+    "quote": "While OpenReviewer shows promise as a pre-submission feedback tool, it is important to emphasize that it is not intended to replace human peer review.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 105,
+    "fk_grade": 11.9,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V6",
+    "claims": [
+     {
+      "claim": "OpenReviewer is intended as a pre-submission feedback tool.",
+      "verdict": "supported",
+      "words": "OpenReviewer shows promise as a pre-submission feedback tool"
+     },
+     {
+      "claim": "It is not intended to replace human peer review.",
+      "verdict": "supported",
+      "words": "it is not intended to replace human peer review"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V7": {
+   "node": {
+    "id": "V-V7",
+    "type": "CVT",
+    "source_id": "V7",
+    "limitation": "Training mainly on reviews from top ML and AI conferences may carry over the field's existing biases about what counts as good research.",
+    "quote": "Our training data comes primarily from top ML/AI conferences, which may encode existing biases in the field regarding what constitutes “good research”.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 136,
+    "fk_grade": 11.8,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V7",
+    "claims": [
+     {
+      "claim": "Training data came primarily from top ML/AI conferences.",
+      "verdict": "supported",
+      "words": "Our training data comes primarily from top ML/AI conferences"
+     },
+     {
+      "claim": "The training data may encode existing field biases about what counts as good research.",
+      "verdict": "supported",
+      "words": "which may encode existing biases in the field regarding what constitutes “good research”"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  }
+ }
+}

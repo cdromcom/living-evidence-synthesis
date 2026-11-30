@@ -1,0 +1,1621 @@
+[
+ {
+  "ck": "Shahid-et-al-2025-Literature-Grounded-Novelty-As",
+  "id": "F1",
+  "tier": "primary",
+  "statement": "In the first formative study using three novelty categories (novel, moderately novel, not novel) across 51 ideas (46 Scideator-generated and 5 adapted from OpenReview ICLR 22 and NeurIPS 23), two expert annotators achieved moderate agreement with Cohen's Kappa of 0.64.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9694920526000795,
+    "fidelity": 0.8820472948928012,
+    "numbers_in_source": 0.9890345394759822,
+    "_tokens": 613
+   },
+   "liquid": {
+    "relevancy": 0.9678966119788345,
+    "fidelity": 0.9218847361366029,
+    "numbers_in_source": 0.9611605565287854,
+    "_tokens": 555
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.969,
+    "fidelity": 0.902,
+    "numbers_in_source": 0.975
+   },
+   "score": 0.902,
+   "spread": 0.04
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Shahid-et-al-2025-Literature-Grounded-Novelty-As/crops/F1.png",
+  "sol": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not explicitly identify this as the first formative study or state that exactly two experts annotated the ideas.",
+   "reason": "Both highlighted quotes are complete and match the supplied spans, and the crop confirms the three novelty categories, the 51-idea breakdown (46 and 5), and moderate agreement at Cohen’s Kappa of 0.64."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Shahid-et-al-2025-Literature-Grounded-Novelty-As",
+  "id": "F2",
+  "tier": "primary",
+  "statement": "In the second formative study restricting judgments solely to provided papers under a binary facet-based definition of novelty across 51 ideas (34 new Scideator ideas and 17 reannotated ideas), the two experts achieved a higher inter-rater agreement of Cohen's Kappa = 0.68.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9811026702995221,
+    "fidelity": 0.820846452149897,
+    "numbers_in_source": 0.9245955918720857,
+    "_tokens": 636
+   },
+   "liquid": {
+    "relevancy": 0.9287049376472643,
+    "fidelity": 0.8071467655778203,
+    "numbers_in_source": 0.9349716762364044,
+    "_tokens": 573
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.955,
+    "fidelity": 0.814,
+    "numbers_in_source": 0.93
+   },
+   "score": 0.814,
+   "spread": 0.052
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Shahid-et-al-2025-Literature-Grounded-Novelty-As/crops/F2.png",
+  "sol": {
+   "id": "F2",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The binary facet-based definition of novelty and the identification of the 34 new ideas as Scideator ideas.",
+   "reason": "The complete highlighted quote reports 51 ideas (34 new and 17 from the previous study) and explicitly states that agreement was higher after judgments were restricted to the relevant papers, with Cohen’s Kappa = 0.68."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Shahid-et-al-2025-Literature-Grounded-Novelty-As",
+  "id": "F3",
+  "tier": "secondary",
+  "statement": "Of the 8 expert disagreements in the second formative study, 4 occurred because one expert overlooked paper details, 2 reflected differing perceptions of subtle novelty contributions, and 2 had no specific comments provided.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9664919099509085,
+    "fidelity": 0.9742010223694249,
+    "numbers_in_source": 0.9930593639606956,
+    "_tokens": 485
+   },
+   "liquid": {
+    "relevancy": 0.8930882581019677,
+    "fidelity": 0.9407227453852336,
+    "numbers_in_source": 0.9530796190535459,
+    "_tokens": 442
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.93,
+    "fidelity": 0.957,
+    "numbers_in_source": 0.973
+   },
+   "score": 0.93,
+   "spread": 0.073
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Shahid-et-al-2025-Literature-Grounded-Novelty-As/crops/F3.png",
+  "sol": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not identify this as the second formative study.",
+   "reason": "The full highlighted quote matches and confirms the breakdown of 8 disagreements into 4 cases of overlooked paper details, 2 cases of differing perceptions of subtle novelty contributions, and 2 cases with no specific comments."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Shahid-et-al-2025-Literature-Grounded-Novelty-As",
+  "id": "F4",
+  "tier": "secondary",
+  "statement": "The benchmark dataset compiled from the formative study consists of 67 consensus-labeled ideas (39 novel and 28 non-novel), split into 35 training and 32 testing examples with a balanced class distribution.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.35781576842272983,
+    "fidelity": 0.9239705579952131,
+    "numbers_in_source": 0.9933295966981283,
+    "_tokens": 669
+   },
+   "liquid": {
+    "relevancy": 0.3017033575654374,
+    "fidelity": 0.867134676885783,
+    "numbers_in_source": 0.9629620113698568,
+    "_tokens": 603
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.33,
+    "fidelity": 0.896,
+    "numbers_in_source": 0.978
+   },
+   "score": 0.33,
+   "spread": 0.057
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Shahid-et-al-2025-Literature-Grounded-Novelty-As/crops/F4.png",
+  "sol": {
+   "id": "F4",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The full highlighted quote matches and confirms all five counts and the stated balance of novel and non-novel ideas across the splits."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F4",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "That the dataset is described as a 'benchmark' is not stated in the crop, which is headed only 'Dataset:'",
+   "reason": "The complete highlighted quote is visible and matches. It shows 67 consensus-labeled examples (39 novel, 28 non-novel), split into 35 training and 32 testing with a balanced distribution, exactly as the finding states."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Shahid-et-al-2025-Literature-Grounded-Novelty-As",
+  "id": "F5",
+  "tier": "secondary",
+  "statement": "Hyperparameter tuning over the number of in-context examples yielded the best performance with 15 expert-labeled idea examples (random seed 100) for Idea Novelty Checker and 5 idea-review pairs for the OpenReview baseline.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.7234915139317408,
+    "fidelity": 0.9539104903708068,
+    "numbers_in_source": 0.9813993359536868,
+    "_tokens": 633
+   },
+   "liquid": {
+    "relevancy": 0.6982966523528483,
+    "fidelity": 0.7382047600847068,
+    "numbers_in_source": 0.8553419865573185,
+    "_tokens": 588
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.711,
+    "fidelity": 0.846,
+    "numbers_in_source": 0.918
+   },
+   "score": 0.711,
+   "spread": 0.216
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Shahid-et-al-2025-Literature-Grounded-Novelty-As/crops/F5.png",
+  "sol": {
+   "id": "F5",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not explicitly identify the idea examples as expert-labeled or call the OpenReview setup a baseline.",
+   "reason": "The full highlighted quote matches and reports the best performance with 15 idea examples (random seed 100) and the best OpenReview setup with 5 idea-review pairs."
+  },
+  "dispute": false,
+  "opus": {
+   "id": "F5",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "That the 15 idea examples are 'expert-labeled', and that the OpenReview setting is a 'baseline' (the crop says only 'OpenReview examples').",
+   "reason": "The full highlighted quote matches and shows the best performance with 15 idea examples (random seed 100) and 5 idea-review pairs for the OpenReview examples, as the finding states."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Shahid-et-al-2025-Literature-Grounded-Novelty-As",
+  "id": "F6",
+  "tier": "primary",
+  "statement": "Idea Novelty Checker using gpt-4o with 15 expert-labeled in-context examples (idea, most relevant papers, class, and reasoning) achieved the highest overall performance on the 32-idea test set with Accuracy 0.81, Precision 0.84, Recall 0.78, F1 0.79, and Cohen's Kappa 0.59.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9904106851205375,
+    "fidelity": 0.856827039376667,
+    "numbers_in_source": 0.9549555152028295,
+    "table_cell_matches": 0.9889602111200574,
+    "_tokens": 846
+   },
+   "liquid": {
+    "relevancy": 0.9182549535824526,
+    "fidelity": 0.814714630399465,
+    "numbers_in_source": 0.9663267751911685,
+    "table_cell_matches": 0.9530796197114418,
+    "_tokens": 782
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.954,
+    "fidelity": 0.836,
+    "numbers_in_source": 0.961,
+    "table_cell_matches": 0.971
+   },
+   "score": 0.836,
+   "spread": 0.072
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Shahid-et-al-2025-Literature-Grounded-Novelty-As/crops/F6.png",
+  "sol": {
+   "id": "F6",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The model name (gpt-4o), the use of 15 expert-labeled in-context examples, the 32-idea test-set size, and the full set of configurations needed to confirm the highest overall performance.",
+   "reason": "The highlighted row shows the full quote and all five reported values, and its four directly comparable scores are higher than those in the row above."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Shahid-et-al-2025-Literature-Grounded-Novelty-As",
+  "id": "F7",
+  "tier": "primary",
+  "statement": "Using gpt-4o with expert-labeled in-context examples containing only the idea, most relevant papers, and class (without reasoning) achieved Accuracy 0.78, Precision 0.77, Recall 0.76, and F1 0.77 on the 32-idea test set.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9907553030090667,
+    "fidelity": 0.9749309178652632,
+    "numbers_in_source": 0.9857275684168846,
+    "table_cell_matches": 0.9941275005292585,
+    "_tokens": 713
+   },
+   "liquid": {
+    "relevancy": 0.9064276161885035,
+    "fidelity": 0.9105313988472797,
+    "numbers_in_source": 0.9663267767230503,
+    "table_cell_matches": 0.9530796165535408,
+    "_tokens": 649
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.949,
+    "fidelity": 0.943,
+    "numbers_in_source": 0.976,
+    "table_cell_matches": 0.974
+   },
+   "score": 0.943,
+   "spread": 0.084
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Shahid-et-al-2025-Literature-Grounded-Novelty-As/crops/F7.png",
+  "sol": {
+   "id": "F7",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The gpt-4o model, the expert-labeled in-context setting, the 32-idea test set size, and the metric column headers.",
+   "reason": "The full highlighted row matches the quote and shows 0.78, 0.77, 0.76, and 0.77 in the stated order; the finding makes no directional comparison."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Shahid-et-al-2025-Literature-Grounded-Novelty-As",
+  "id": "F8",
+  "tier": "primary",
+  "statement": "Using gpt-4o with expert-labeled in-context examples containing only the idea and reasoning (excluding relevant papers) achieved Accuracy 0.75, Precision 0.76, Recall 0.77, and F1 0.75, outperforming the OpenReview in-context baseline (Accuracy 0.59, F1 0.43).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9834823302268216,
+    "fidelity": 0.48087171910172966,
+    "numbers_in_source": 0.32372303951092185,
+    "table_cell_matches": 0.9810885288876924,
+    "_tokens": 745
+   },
+   "liquid": {
+    "relevancy": 0.8882825647183846,
+    "fidelity": 0.9021558278833455,
+    "numbers_in_source": 0.7285530761062846,
+    "table_cell_matches": 0.9592751785667064,
+    "_tokens": 678
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.936,
+    "fidelity": 0.692,
+    "numbers_in_source": 0.526,
+    "table_cell_matches": 0.97
+   },
+   "score": 0.526,
+   "spread": 0.421
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree",
+   "flagged: multi_page",
+   "Opus unsure"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Shahid-et-al-2025-Literature-Grounded-Novelty-As/crops/F8.png",
+  "sol": {
+   "id": "F8",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The gpt-4o model designation, the metric column headers, and the OpenReview baseline scores (Accuracy 0.59 and F1 0.43) are not visible.",
+   "reason": "The highlighted row shows all four reported scores in order, and the highlighted text explicitly states that the approach outperformed the OpenReview baseline even when relevant papers were excluded."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F8",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "the model (gpt-4o); the column headers that would map 0.75/0.76/0.77/0.75 to Accuracy/Precision/Recall/F1 (the table header is above the crop); the OpenReview baseline values (Accuracy 0.59, F1 0.43)",
+   "reason": "The crop shows the whole quoted sentence and the whole row 'with idea, reasoning' with 0.75, 0.76, 0.77 and 0.75, matching the quote, and the sentence says the approach still outperformed the OpenReview baseline after the relevant papers were excluded, which supports the direction claimed."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Shahid-et-al-2025-Literature-Grounded-Novelty-As",
+  "id": "F9",
+  "tier": "primary",
+  "statement": "Zero-shot prompting with gpt-4o achieved Accuracy 0.68, Precision 0.76, Recall 0.64, and F1 0.65 on the 32-idea test set.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.909165798620572,
+    "fidelity": 0.9202417886503598,
+    "numbers_in_source": 0.9757629065909489,
+    "table_cell_matches": 0.9748114656491664,
+    "_tokens": 579
+   },
+   "liquid": {
+    "relevancy": 0.8291578065318888,
+    "fidelity": 0.8426924807107029,
+    "numbers_in_source": 0.9646829732040466,
+    "table_cell_matches": 0.9379093587456344,
+    "_tokens": 526
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.869,
+    "fidelity": 0.881,
+    "numbers_in_source": 0.97,
+    "table_cell_matches": 0.956
+   },
+   "score": 0.869,
+   "spread": 0.08
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Shahid-et-al-2025-Literature-Grounded-Novelty-As/crops/F9.png",
+  "sol": {
+   "id": "F9",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The gpt-4o model and the 32-idea test set.",
+   "reason": "The highlighted Zero Shot row contains the full quote and all four reported values in order, and the finding makes no directional comparison."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Shahid-et-al-2025-Literature-Grounded-Novelty-As",
+  "id": "F10",
+  "tier": "primary",
+  "statement": "Refining the zero-shot prompt using Anthropic's prompt generator with gpt-4o achieved Accuracy 0.68, Precision 0.70, Recall 0.64, and F1 0.64 on the 32-idea test set, failing to improve over the manual zero-shot prompt.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9438784908599052,
+    "fidelity": 0.815749071603424,
+    "numbers_in_source": 0.9645960447896154,
+    "table_cell_matches": 0.9948393242463569,
+    "_tokens": 646
+   },
+   "liquid": {
+    "relevancy": 0.8291577898598435,
+    "fidelity": 0.7568318468916103,
+    "numbers_in_source": 0.9253664213533513,
+    "table_cell_matches": 0.9407227437444688,
+    "_tokens": 589
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.887,
+    "fidelity": 0.786,
+    "numbers_in_source": 0.945,
+    "table_cell_matches": 0.968
+   },
+   "score": 0.786,
+   "spread": 0.115
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Shahid-et-al-2025-Literature-Grounded-Novelty-As/crops/F10.png",
+  "sol": {
+   "id": "F10",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The gpt-4o model, the 32-idea test-set size, and the column headers are not shown; the comparator is labeled only “Zero Shot.”",
+   "reason": "The quoted row and all four values match, and compared with the Zero Shot row, accuracy and recall are unchanged while precision and F1 are lower."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Shahid-et-al-2025-Literature-Grounded-Novelty-As",
+  "id": "F11",
+  "tier": "primary",
+  "statement": "DSPy prompt optimization with gpt-4o using idea, most relevant papers, and class (without reasoning) achieved Accuracy 0.68, Precision 0.83, Recall 0.62, and F1 0.58 on the 32-idea test set.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9501748807370994,
+    "fidelity": 0.9526265753372729,
+    "numbers_in_source": 0.989600699390534,
+    "table_cell_matches": 0.978963330972374,
+    "_tokens": 663
+   },
+   "liquid": {
+    "relevancy": 0.8781030334443671,
+    "fidelity": 0.8071467729059975,
+    "numbers_in_source": 0.9592751785667064,
+    "table_cell_matches": 0.943416340391615,
+    "_tokens": 607
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.914,
+    "fidelity": 0.88,
+    "numbers_in_source": 0.974,
+    "table_cell_matches": 0.961
+   },
+   "score": 0.88,
+   "spread": 0.145
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Shahid-et-al-2025-Literature-Grounded-Novelty-As/crops/F11.png",
+  "sol": {
+   "id": "F11",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The gpt-4o model, the 32-idea test set, and the metric column headers are not shown.",
+   "reason": "The highlighted DSPy row matches the quoted configuration and shows 0.68, 0.83, 0.62, and 0.58 in the stated order; the finding makes no directional comparison."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Shahid-et-al-2025-Literature-Grounded-Novelty-As",
+  "id": "F12",
+  "tier": "primary",
+  "statement": "DSPy prompt optimization with gpt-4o including reasoning (idea, most relevant papers, class, reasoning) achieved Accuracy 0.66, Precision 0.82, Recall 0.58, and F1 0.52 on the 32-idea test set.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9787668132299039,
+    "fidelity": 0.9680950187394748,
+    "numbers_in_source": 0.9745250045532964,
+    "table_cell_matches": 0.9829058955230017,
+    "_tokens": 685
+   },
+   "liquid": {
+    "relevancy": 0.8671346701058603,
+    "fidelity": 0.8491262276507164,
+    "numbers_in_source": 0.9693955897054499,
+    "table_cell_matches": 0.9459945619917194,
+    "_tokens": 628
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.923,
+    "fidelity": 0.909,
+    "numbers_in_source": 0.972,
+    "table_cell_matches": 0.964
+   },
+   "score": 0.909,
+   "spread": 0.119
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Shahid-et-al-2025-Literature-Grounded-Novelty-As/crops/F12.png",
+  "sol": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "DSPy and gpt-4o labels, the 32-idea test set size, and the metric column headers.",
+   "reason": "The complete highlighted row matches the quote and shows 0.66, 0.82, 0.58, and 0.52 in the reported order; the finding makes no directional comparison."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Shahid-et-al-2025-Literature-Grounded-Novelty-As",
+  "id": "F13",
+  "tier": "primary",
+  "statement": "TextGRAD prompt optimization with gpt-4o (idea, most relevant papers, class) achieved Accuracy 0.78 (exact value 0.78125 in Figure 5), Precision 0.76, Recall 0.76, and F1 0.76 on the 32-idea test set, without improving upon its initial system prompt.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9680829100240762,
+    "fidelity": 0.7419237081823156,
+    "numbers_in_source": 0.9386407498798218,
+    "table_cell_matches": 0.9718665493262173,
+    "_tokens": 766
+   },
+   "liquid": {
+    "relevancy": 0.7993459360262514,
+    "fidelity": 0.8781030309248061,
+    "numbers_in_source": 0.9459945677039567,
+    "table_cell_matches": 0.9182549602083164,
+    "_tokens": 692
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.884,
+    "fidelity": 0.81,
+    "numbers_in_source": 0.942,
+    "table_cell_matches": 0.945
+   },
+   "score": 0.81,
+   "spread": 0.169
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Shahid-et-al-2025-Literature-Grounded-Novelty-As/crops/F13.png",
+  "sol": {
+   "id": "F13",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The test-set size of 32 ideas is not shown.",
+   "reason": "The highlighted TextGRAD row shows 0.78, 0.76, 0.76, and 0.76 in the stated order, and the caption gives the exact accuracy of 0.78125 and confirms that none of the optimized prompts outperformed the original."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Shahid-et-al-2025-Literature-Grounded-Novelty-As",
+  "id": "F14",
+  "tier": "primary",
+  "statement": "In-context prompting with gpt-4o using 5 OpenReview idea-review examples achieved Accuracy 0.59, Precision 0.55, Recall 0.51, and F1 0.43 on the 32-idea test set, substantially lower than expert-labeled in-context examples.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.953969112895562,
+    "fidelity": 0.5299488192401973,
+    "numbers_in_source": 0.9272743995030954,
+    "table_cell_matches": 0.9879372452991704,
+    "_tokens": 683
+   },
+   "liquid": {
+    "relevancy": 0.9349716823188251,
+    "fidelity": 0.8360373903688794,
+    "numbers_in_source": 0.9611605466430714,
+    "table_cell_matches": 0.9592751769574436,
+    "_tokens": 620
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.944,
+    "fidelity": 0.683,
+    "numbers_in_source": 0.944,
+    "table_cell_matches": 0.974
+   },
+   "score": 0.683,
+   "spread": 0.306
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Shahid-et-al-2025-Literature-Grounded-Novelty-As/crops/F14.png",
+  "sol": {
+   "id": "F14",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The gpt-4o model, the use of five examples, the 32-idea test set, and the expert-labeled scores needed to verify the size and direction of the comparison.",
+   "reason": "The crop shows the full quoted row and all four reported scores; the expert-labeled comparison is outside the crop."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Shahid-et-al-2025-Literature-Grounded-Novelty-As",
+  "id": "F15",
+  "tier": "primary",
+  "statement": "AI Scientist's novelty prompt (gpt-4o on fixed top-10 papers) achieved Accuracy 0.47, Precision 0.55, Recall 0.53, F1 0.44, and Cohen's Kappa 0.05, meaning Idea Novelty Checker achieved over 10 times higher expert agreement (Kappa 0.59 vs. 0.05).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9893692823539106,
+    "fidelity": 0.7518369937764735,
+    "numbers_in_source": 0.9080405096569663,
+    "table_cell_matches": 0.9509639328151416,
+    "_tokens": 886
+   },
+   "liquid": {
+    "relevancy": 0.9253664290753215,
+    "fidelity": 0.8553419865573185,
+    "numbers_in_source": 0.8727197425231619,
+    "table_cell_matches": 0.9379093590883341,
+    "_tokens": 802
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.957,
+    "fidelity": 0.804,
+    "numbers_in_source": 0.89,
+    "table_cell_matches": 0.944
+   },
+   "score": 0.804,
+   "spread": 0.104
+  },
+  "why_vision": [
+   "flagged: multi_page",
+   "Opus unsure"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Shahid-et-al-2025-Literature-Grounded-Novelty-As/crops/F15.png",
+  "sol": {
+   "id": "F15",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The gpt-4o setup with a fixed set of 10 papers, the Idea Novelty Checker's kappa of 0.59, and the table column headers are not visible.",
+   "reason": "The highlighted AI Scientist row shows all five listed values in order, and the highlighted prose explicitly reports over 10 times the expert agreement compared with AI Scientist."
+  },
+  "dispute": false,
+  "opus": {
+   "id": "F15",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers (Accuracy, Precision, Recall, F1, Cohen's Kappa) are outside the crop, so the metric assigned to each value is not confirmed. Also unseen: the Idea Novelty Checker's Kappa of 0.59 and the setup detail 'gpt-4o on fixed top-10 papers'.",
+   "reason": "The crop shows the full prose quote stating over 10 times more expert agreement than AI Scientist and the highlighted AI Scientist row with 0.47, 0.55, 0.53, 0.44 and 0.05 in the stated order. A Kappa of 0.05 is consistent with a more-than-tenfold comparison."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Shahid-et-al-2025-Literature-Grounded-Novelty-As",
+  "id": "F16",
+  "tier": "secondary",
+  "statement": "AI Scientist failed to reach a novelty decision and defaulted to \"not novel\" in 18 out of 32 test ideas.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9372376678064575,
+    "fidelity": 0.9401756488675993,
+    "numbers_in_source": 0.9957116983442971,
+    "_tokens": 561
+   },
+   "liquid": {
+    "relevancy": 0.8930882670921043,
+    "fidelity": 0.8291577998630709,
+    "numbers_in_source": 0.9770611385162477,
+    "_tokens": 511
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.915,
+    "fidelity": 0.885,
+    "numbers_in_source": 0.986
+   },
+   "score": 0.885,
+   "spread": 0.111
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Shahid-et-al-2025-Literature-Grounded-Novelty-As/crops/F16.png",
+  "sol": {
+   "id": "F16",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The full highlighted quote matches and states that AI Scientist defaulted to \"not novel\" when it failed to reach a novelty decision, which happened 18 out of 32 times."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Shahid-et-al-2025-Literature-Grounded-Novelty-As",
+  "id": "F17",
+  "tier": "primary",
+  "statement": "AI Researcher's novelty prompt using GPT-4o (on fixed top-10 papers) achieved Accuracy 0.78, Precision 0.81, Recall 0.74, F1 0.75, and Cohen's Kappa 0.52, while Idea Novelty Checker achieved approximately 13% higher expert agreement (Kappa 0.59 vs. 0.52).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9907472677882566,
+    "fidelity": 0.554009606188152,
+    "numbers_in_source": 0.6460309288138149,
+    "table_cell_matches": 0.97396551682865,
+    "_tokens": 928
+   },
+   "liquid": {
+    "relevancy": 0.9218847361366029,
+    "fidelity": 0.8671346728178293,
+    "numbers_in_source": 0.9218847238470216,
+    "table_cell_matches": 0.9508220523978161,
+    "_tokens": 846
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.956,
+    "fidelity": 0.711,
+    "numbers_in_source": 0.784,
+    "table_cell_matches": 0.962
+   },
+   "score": 0.711,
+   "spread": 0.313
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Shahid-et-al-2025-Literature-Grounded-Novelty-As/crops/F17.png",
+  "sol": {
+   "id": "F17",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The fixed top-10 paper setup, the table column headers, and the Idea Novelty Checker's exact kappa of 0.59 are not shown.",
+   "reason": "The highlighted GPT-4o row shows all five reported AI Researcher values in order, and the highlighted text reports approximately 13% higher expert agreement for the Idea Novelty Checker."
+  },
+  "dispute": false,
+  "opus": {
+   "id": "F17",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers (Accuracy, Precision, Recall, F1, Cohen's Kappa) are not in the crop, so the column assignment rests on the order of the values; the 'fixed top-10 papers' setting; the Idea Novelty Checker's Kappa of 0.59 (0.59/0.52 is about 13.5%, which fits 'approximately 13%')",
+   "reason": "Both quotes are fully shown and match. The highlighted GPT-4o row under 'AI Researcher (Si et al., 2024)' shows 0.78, 0.81, 0.74, 0.75 and 0.52 in the stated order, and the text says the Idea Novelty Checker has approximately 13% higher agreement than AI Researcher, which is the direction the statement draws."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Shahid-et-al-2025-Literature-Grounded-Novelty-As",
+  "id": "F18",
+  "tier": "primary",
+  "statement": "AI Researcher's novelty prompt using Claude-3.5-Sonnet (on fixed top-10 papers) achieved Accuracy 0.56, Precision 0.63, Recall 0.61, F1 0.56, and Cohen's Kappa 0.19 on the 32-idea test set.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9882406576307454,
+    "fidelity": 0.9816657367192082,
+    "numbers_in_source": 0.9748026126637163,
+    "table_cell_matches": 0.987344187734791,
+    "_tokens": 870
+   },
+   "liquid": {
+    "relevancy": 0.8832890723487007,
+    "fidelity": 0.8671346836657055,
+    "numbers_in_source": 0.9747409544162098,
+    "table_cell_matches": 0.9508220463441441,
+    "_tokens": 792
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.936,
+    "fidelity": 0.924,
+    "numbers_in_source": 0.975,
+    "table_cell_matches": 0.969
+   },
+   "score": 0.924,
+   "spread": 0.115
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Shahid-et-al-2025-Literature-Grounded-Novelty-As/crops/F18.png",
+  "sol": {
+   "id": "F18",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "AI Researcher novelty-prompt context, fixed top-10 paper setup, and 32-idea test-set size.",
+   "reason": "The full highlighted Claude-3.5-Sonnet row matches the quote and all five reported values in order, and the finding makes no directional comparison."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Shahid-et-al-2025-Literature-Grounded-Novelty-As",
+  "id": "F19",
+  "tier": "primary",
+  "statement": "On 58 'not novel' ideas (13 from the test set and 45 published NLP papers), the Complete System (keyword + snippet retrieval, SPECTER-2 embedding filtering, facet-based RankGPT re-ranking with gpt-4o, and novelty evaluation with o3-mini) achieved 89.66% accuracy in predicting \"not novel\".",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9666986537850056,
+    "fidelity": 0.9028879915809154,
+    "numbers_in_source": 0.9942805912139225,
+    "table_cell_matches": 0.8437383736370452,
+    "_tokens": 727
+   },
+   "liquid": {
+    "relevancy": 0.8360373742354359,
+    "fidelity": 0.9349716841077722,
+    "numbers_in_source": 0.9734966349715775,
+    "table_cell_matches": 0.9434163454178284,
+    "_tokens": 668
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.901,
+    "fidelity": 0.919,
+    "numbers_in_source": 0.984,
+    "table_cell_matches": 0.894
+   },
+   "score": 0.894,
+   "spread": 0.131
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Shahid-et-al-2025-Literature-Grounded-Novelty-As/crops/F19.png",
+  "sol": {
+   "id": "F19",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The full system configuration, including the use of SPECTER-2 and facet-based RankGPT, and the table heading defining the metric as accuracy for predicting 'not novel'.",
+   "reason": "All three quoted spans are visible, the sample counts match, and the Complete System row reports 89.66%, the highest value shown."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Shahid-et-al-2025-Literature-Grounded-Novelty-As",
+  "id": "F20",
+  "tier": "primary",
+  "statement": "Replacing facet-based RankGPT with general relevance RankGPT reduced accuracy in predicting \"not novel\" on the 58-idea ablation set from 89.66% to 13.79%.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9774250496049844,
+    "fidelity": 0.727898012089948,
+    "numbers_in_source": 0.29348990181253876,
+    "table_cell_matches": 0.9873665538607097,
+    "_tokens": 490
+   },
+   "liquid": {
+    "relevancy": 0.9319050981556414,
+    "fidelity": 0.906427617186749,
+    "numbers_in_source": 0.7658012573170664,
+    "table_cell_matches": 0.9459945710110412,
+    "_tokens": 433
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.955,
+    "fidelity": 0.817,
+    "numbers_in_source": 0.53,
+    "table_cell_matches": 0.967
+   },
+   "score": 0.53,
+   "spread": 0.472
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Shahid-et-al-2025-Literature-Grounded-Novelty-As/crops/F20.png",
+  "sol": {
+   "id": "F20",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 58-idea sample size, the accuracy column heading, and the description of the facet-based RankGPT baseline.",
+   "reason": "The highlighted Relevance RankGPT row fully shows 13.79%, which is lower than the Complete System value in the row above."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F20",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "That this is the 58-idea ablation set; that the metric is accuracy in predicting 'not novel'; that the ablation swaps facet-based RankGPT for general relevance RankGPT",
+   "reason": "The highlighted row '- Relevance RankGPT 13.79%' is fully visible and matches the quote, and the Complete System row above it is clipped at the top but still legibly reads 89.66%, so the crop supports the drop from 89.66% to 13.79%."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Shahid-et-al-2025-Literature-Grounded-Novelty-As",
+  "id": "F21",
+  "tier": "primary",
+  "statement": "Omitting the LLM re-ranker and relying solely on SPECTER-2 embedding filtering reduced \"not novel\" prediction accuracy on the 58-idea ablation set from 89.66% to 10.34%.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9772377049288766,
+    "fidelity": 0.760577721671217,
+    "numbers_in_source": 0.27048210383093335,
+    "table_cell_matches": 0.9811372857390062,
+    "_tokens": 484
+   },
+   "liquid": {
+    "relevancy": 0.9218847310512591,
+    "fidelity": 0.7658012657604623,
+    "numbers_in_source": 0.620965177756194,
+    "table_cell_matches": 0.9459945628936515,
+    "_tokens": 425
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.95,
+    "fidelity": 0.763,
+    "numbers_in_source": 0.446,
+    "table_cell_matches": 0.964
+   },
+   "score": 0.446,
+   "spread": 0.35
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Shahid-et-al-2025-Literature-Grounded-Novelty-As/crops/F21.png",
+  "sol": {
+   "id": "F21",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 89.66% baseline, the 58-idea sample size, the use of SPECTER-2, the omission of the LLM re-ranker, and the definition of the accuracy metric.",
+   "reason": "The full quoted row is visible and reports 10.34%, consistent with the lower accuracy stated for the ablation."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F21",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 89.66% baseline, that the metric is 'not novel' prediction accuracy, the 58-idea ablation set, SPECTER-2, and that this row means 'LLM re-ranker removed, embedding filtering only'. The leading '-' may instead mean 'without embedding filtering', so the row's meaning should be checked against the table header.",
+   "reason": "The quoted row '- Embedding Filtering 10.34%' is fully visible and matches the stated value; the crop is consistent with a low score, and the comparator and the meaning of the condition sit outside the crop."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Shahid-et-al-2025-Literature-Grounded-Novelty-As",
+  "id": "F22",
+  "tier": "primary",
+  "statement": "Using Semantic Scholar snippet retrieval alone (without embedding filtering or LLM re-ranking) yielded 8.62% accuracy in predicting \"not novel\" on the 58-idea ablation set.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9558572170409962,
+    "fidelity": 0.9236477536954718,
+    "numbers_in_source": 0.8924729587898832,
+    "table_cell_matches": 0.9838159526677694,
+    "_tokens": 467
+   },
+   "liquid": {
+    "relevancy": 0.7658012615387644,
+    "fidelity": 0.7830419160891692,
+    "numbers_in_source": 0.8671346782417676,
+    "table_cell_matches": 0.9319051086117676,
+    "_tokens": 419
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.861,
+    "fidelity": 0.853,
+    "numbers_in_source": 0.88,
+    "table_cell_matches": 0.958
+   },
+   "score": 0.853,
+   "spread": 0.19
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Shahid-et-al-2025-Literature-Grounded-Novelty-As/crops/F22.png",
+  "sol": {
+   "id": "F22",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show the Semantic Scholar source, the exclusion of embedding filtering and LLM re-ranking, the 'not novel' accuracy definition, the 58-idea sample size, or the table and page identifiers.",
+   "reason": "The full highlighted row reads “- Snippet Retrieval 8.62%,” matching the quoted text and reported value."
+  },
+  "dispute": false,
+  "opus": {
+   "id": "F22",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "That snippet retrieval was used alone, without embedding filtering or LLM re-ranking; that the metric is accuracy in predicting 'not novel'; that the ablation set has 58 ideas.",
+   "reason": "The highlighted row reads '- Snippet Retrieval 8.62%' in full, matching the quote and the stated 8.62% value, and the statement makes no comparison that the crop contradicts."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Shahid-et-al-2025-Literature-Grounded-Novelty-As",
+  "id": "F23",
+  "tier": "primary",
+  "statement": "Using Semantic Scholar keyword retrieval alone (without embedding filtering or LLM re-ranking) yielded the lowest accuracy at 5.17% in predicting \"not novel\" on the 58-idea ablation set.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9620366879246585,
+    "fidelity": 0.8940374390658412,
+    "numbers_in_source": 0.9204744969299151,
+    "table_cell_matches": 0.9775950180359875,
+    "_tokens": 468
+   },
+   "liquid": {
+    "relevancy": 0.8291577898598435,
+    "fidelity": 0.8491262216195331,
+    "numbers_in_source": 0.8360373935955678,
+    "table_cell_matches": 0.9484617366650643,
+    "_tokens": 420
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.896,
+    "fidelity": 0.872,
+    "numbers_in_source": 0.878,
+    "table_cell_matches": 0.963
+   },
+   "score": 0.872,
+   "spread": 0.133
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Shahid-et-al-2025-Literature-Grounded-Novelty-As/crops/F23.png",
+  "sol": {
+   "id": "F23",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 58-idea ablation set, the Semantic Scholar source, the full filtering and re-ranking setup, the definition of accuracy as predicting 'not novel,' and the other ablation rows.",
+   "reason": "The highlighted Keyword Retrieval row shows 5.17%, lower than the visible Snippet Retrieval result of 8.62%."
+  },
+  "dispute": false,
+  "opus": {
+   "id": "F23",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": false,
+   "overall": "cannot_verify",
+   "unseen": "That the retrieval is Semantic Scholar, the metric being accuracy at predicting 'not novel', the 58-idea ablation set, and the absence of embedding filtering and LLM re-ranking (the side text is partly visible but cut off)",
+   "reason": "The highlighted Keyword Retrieval row shows 5.17% and is below the one visible other row (Snippet Retrieval 8.62%), but the table is cut off at the top, so the crop cannot confirm the claim that 5.17% is the lowest of all setups."
+  },
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Shahid-et-al-2025-Literature-Grounded-Novelty-As",
+  "id": "F24",
+  "tier": "primary",
+  "statement": "Compared to the Complete System's top-10 retrieved papers, general Relevance RankGPT overlapped on an average of 7.97 papers with an average absolute rank shift of 0.67 among overlapping papers.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9478426464520088,
+    "fidelity": 0.975927500018642,
+    "numbers_in_source": 0.9905694938425104,
+    "table_cell_matches": 0.9747748396069348,
+    "_tokens": 546
+   },
+   "liquid": {
+    "relevancy": 0.8930882569782006,
+    "fidelity": 0.8613434905510947,
+    "numbers_in_source": 0.9611605518056111,
+    "table_cell_matches": 0.9105313911769839,
+    "_tokens": 488
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.92,
+    "fidelity": 0.919,
+    "numbers_in_source": 0.976,
+    "table_cell_matches": 0.943
+   },
+   "score": 0.919,
+   "spread": 0.115
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Shahid-et-al-2025-Literature-Grounded-Novelty-As/crops/F24.png",
+  "sol": {
+   "id": "F24",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The table headers, the top-10 cutoff, and the definition of rank shift as an average absolute shift among overlapping papers are not visible.",
+   "reason": "Both highlighted spans are complete, and the Relevance RankGPT row shows 7.97 and 0.67 in the stated order without contradicting the comparison."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Shahid-et-al-2025-Literature-Grounded-Novelty-As",
+  "id": "F25",
+  "tier": "primary",
+  "statement": "Compared to the Complete System's top-10 retrieved papers, Embedding Filtering alone overlapped on an average of 7.93 papers with an average absolute rank shift of 0.84 among overlapping papers.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9722060009561386,
+    "fidelity": 0.9447493134454485,
+    "numbers_in_source": 0.990747141021928,
+    "table_cell_matches": 0.9649138658847433,
+    "_tokens": 544
+   },
+   "liquid": {
+    "relevancy": 0.8360373871421909,
+    "fidelity": 0.9379093655996252,
+    "numbers_in_source": 0.9708266757829194,
+    "table_cell_matches": 0.9484617335008285,
+    "_tokens": 485
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.904,
+    "fidelity": 0.941,
+    "numbers_in_source": 0.981,
+    "table_cell_matches": 0.957
+   },
+   "score": 0.904,
+   "spread": 0.136
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Shahid-et-al-2025-Literature-Grounded-Novelty-As/crops/F25.png",
+  "sol": {
+   "id": "F25",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The table headers and caption, the Complete System top-10 reference set, and the definition of rank shift as an absolute change calculated only for overlapping papers.",
+   "reason": "Both quoted spans are fully visible, and the Embedding Filtering row shows 7.93 and 0.84 in the stated order without contradicting the comparison."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Shahid-et-al-2025-Literature-Grounded-Novelty-As",
+  "id": "F26",
+  "tier": "primary",
+  "statement": "Compared to the Complete System's top-10 retrieved papers, Snippet Retrieval alone overlapped on an average of 2.88 papers with an average absolute rank shift of 1.85 among overlapping papers.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9626126151672713,
+    "fidelity": 0.9731217905586956,
+    "numbers_in_source": 0.9889402697172601,
+    "table_cell_matches": 0.9764298048885953,
+    "_tokens": 526
+   },
+   "liquid": {
+    "relevancy": 0.8071467765700858,
+    "fidelity": 0.9021558237277519,
+    "numbers_in_source": 0.9646829712993802,
+    "table_cell_matches": 0.953079613658798,
+    "_tokens": 469
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.885,
+    "fidelity": 0.938,
+    "numbers_in_source": 0.977,
+    "table_cell_matches": 0.965
+   },
+   "score": 0.885,
+   "spread": 0.155
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Shahid-et-al-2025-Literature-Grounded-Novelty-As/crops/F26.png",
+  "sol": {
+   "id": "F26",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers, the Complete System top-10 comparator, and the definition of rank shift are not shown.",
+   "reason": "The highlighted Snippet Retrieval row shows 2.88 and 1.85 in the stated order and does not contradict the comparison."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Shahid-et-al-2025-Literature-Grounded-Novelty-As",
+  "id": "F27",
+  "tier": "primary",
+  "statement": "Compared to the Complete System's top-10 retrieved papers, Keyword Retrieval alone overlapped on an average of only 1.17 papers with an average absolute rank shift of 1.39 among overlapping papers.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9716893231365582,
+    "fidelity": 0.9696615422536665,
+    "numbers_in_source": 0.988847817686651,
+    "table_cell_matches": 0.9767236050182859,
+    "_tokens": 523
+   },
+   "liquid": {
+    "relevancy": 0.8291577931942526,
+    "fidelity": 0.9287049372576239,
+    "numbers_in_source": 0.9721927650383685,
+    "table_cell_matches": 0.9253664298881603,
+    "_tokens": 465
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.9,
+    "fidelity": 0.949,
+    "numbers_in_source": 0.981,
+    "table_cell_matches": 0.951
+   },
+   "score": 0.9,
+   "spread": 0.143
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Shahid-et-al-2025-Literature-Grounded-Novelty-As/crops/F27.png",
+  "sol": {
+   "id": "F27",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers, the Complete System's top-10 comparator, and the definition of rank shift as an absolute difference calculated only for overlapping papers.",
+   "reason": "The complete highlighted Keyword Retrieval row shows 1.17 followed by 1.39, matching the quoted values and their order."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Shahid-et-al-2025-Literature-Grounded-Novelty-As",
+  "id": "F28",
+  "tier": "primary",
+  "statement": "The starting prompt had 0.8 validation accuracy, and no displayed optimized prompt reached that value. The final held-out test accuracy was 0.78125, and the paper reports that none of the optimized prompts improved on the original.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.982167955226647,
+    "fidelity": 0.9484365871481726,
+    "numbers_in_source": 0.9887659526588376,
+    "table_cell_matches": 0.8658745505290886,
+    "_tokens": 918
+   },
+   "liquid": {
+    "relevancy": 0.9105313978884927,
+    "fidelity": 0.8832890687087779,
+    "numbers_in_source": 0.9349716869700875,
+    "table_cell_matches": 0.8491262125727576,
+    "_tokens": 840
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.946,
+    "fidelity": 0.916,
+    "numbers_in_source": 0.962,
+    "table_cell_matches": 0.858
+   },
+   "score": 0.858,
+   "spread": 0.072
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": null,
+  "sol": {
+   "overall": "cannot_verify",
+   "reason": "no crop could be made: the quoted span was not located in the PDF text, so there is nothing to look at"
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Shahid-et-al-2025-Literature-Grounded-Novelty-As",
+  "id": "F29",
+  "tier": "primary",
+  "statement": "Two TextGRAD-optimized prompts with similar instructions to assess unique methodologies and compare against existing work exhibited starkly different validation performance: Prompt 3 achieved 0 accuracy whereas Prompt 9 achieved 0.6 accuracy.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9888562911560996,
+    "fidelity": 0.9652551411637259,
+    "numbers_in_source": 0.993130303898388,
+    "table_cell_matches": 0.3579029903552935,
+    "_tokens": 496
+   },
+   "liquid": {
+    "relevancy": 0.9287049376472643,
+    "fidelity": 0.7745383798334267,
+    "numbers_in_source": 0.914472165767696,
+    "table_cell_matches": 0.7913111263073563,
+    "_tokens": 445
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.959,
+    "fidelity": 0.87,
+    "numbers_in_source": 0.954,
+    "table_cell_matches": 0.575
+   },
+   "score": 0.575,
+   "spread": 0.433
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Shahid-et-al-2025-Literature-Grounded-Novelty-As/crops/F29.png",
+  "sol": {
+   "id": "F29",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not identify the prompts as TextGRAD-optimized, specify that the accuracies are from validation, or show the referenced figures.",
+   "reason": "The complete highlighted quote states that both prompts assess methodological uniqueness and compare against existing work, while Prompt 9 has higher accuracy than Prompt 3 (0.6 vs. 0)."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F29",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "that the prompts were TextGRAD-optimized and that the accuracies are validation performance",
+   "reason": "The highlighted quote is fully visible and matches. It gives prompt 3 an accuracy of 0 and prompt 9 an accuracy of 0.6, and says both include instructions to evaluate unique methodologies and how the idea compares to existing work, which supports the claimed contrast."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Shahid-et-al-2025-Literature-Grounded-Novelty-As",
+  "id": "F30",
+  "tier": "secondary",
+  "statement": "In qualitative analysis of two expert-labeled 'novel' ideas (Figures 2–4), Idea Novelty Checker correctly classified both with concise literature-grounded justifications, AI Researcher classified both as novel without flagging any paper as citable despite similar purposes, and AI Scientist correctly classified Example 2 but misinterpreted Example 1 by focusing on code rather than the idea and defaulting to 'not novel'.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9132128848648787,
+    "fidelity": 0.2306695311195851,
+    "numbers_in_source": 0.7782030543893724,
+    "table_cell_matches": 0.853236202772984,
+    "_tokens": 629
+   },
+   "liquid": {
+    "relevancy": 0.8930882637208032,
+    "fidelity": 0.6325127074476207,
+    "numbers_in_source": 0.8291577998630709,
+    "table_cell_matches": 0.6209651777561939,
+    "_tokens": 582
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.903,
+    "fidelity": 0.432,
+    "numbers_in_source": 0.804,
+    "table_cell_matches": 0.737
+   },
+   "score": 0.432,
+   "spread": 0.402
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Shahid-et-al-2025-Literature-Grounded-Novelty-As/crops/F30.png",
+  "sol": {
+   "id": "F30",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The expert labels for both ideas, Idea Novelty Checker's classification of Example 2, and AI Scientist's exact verdicts for both examples.",
+   "reason": "The complete quotes match, and the crop confirms the two-idea comparison, Idea Novelty Checker's literature-grounded justifications, AI Researcher's novel classifications without flagging any paper as citable, and AI Scientist's shift in focus from the idea to the code."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F30",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "That the two ideas were expert-labeled 'novel'; that Idea Novelty Checker was correct on both ideas (the crop only says it correctly identified Example 1 as novel); which figures correspond to Example 1 and Example 2 (Figure 3 vs Figure 4); and that AI Scientist defaulted to 'not novel' on Example 1.",
+   "reason": "Both highlighted quotes are fully shown and match. The visible text confirms the two-idea comparison, Idea Novelty Checker's justifications grounded in similarities and differences with existing works, and AI Researcher's 'novel' classification with no paper flagged as citable. It also supports AI Scientist generally aligning with ground truth but sometimes shifting focus from the idea to the code, and nothing in the crop contradicts the statement."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Shahid-et-al-2025-Literature-Grounded-Novelty-As",
+  "id": "F31",
+  "tier": "tertiary",
+  "statement": "Filtering ICLR and NeurIPS submissions from the OpenReview API identified approximately 8,156 submissions discussing idea novelty, from which 20 core-idea review pairs were randomly sampled after manual selection.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.3170263656119704,
+    "fidelity": 0.9546297853426094,
+    "numbers_in_source": 0.9953558202992032,
+    "_tokens": 607
+   },
+   "liquid": {
+    "relevancy": 0.3017033377288661,
+    "fidelity": 0.9182549637421102,
+    "numbers_in_source": 0.9592751840841784,
+    "_tokens": 568
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.309,
+    "fidelity": 0.936,
+    "numbers_in_source": 0.977
+   },
+   "score": 0.309,
+   "spread": 0.036
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Shahid-et-al-2025-Literature-Grounded-Novelty-As/crops/F31.png",
+  "sol": {
+   "id": "F31",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not identify the venues as ICLR and NeurIPS or name the OpenReview API as the source.",
+   "reason": "The full highlighted quote matches and confirms that filtering identified approximately 8,156 submissions, reviews focused on the core idea were manually selected, and 20 idea-review pairs were then randomly sampled."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F31",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "That the submissions were from ICLR and NeurIPS and retrieved through the OpenReview API is not shown in the crop.",
+   "reason": "The full highlighted quote is visible and matches, and both numbers (approximately 8,156 submissions and 20 sampled idea-review pairs) appear in the order the statement gives: filtering, then manual selection of core-idea reviews, then random sampling."
+  },
+  "final": "pass"
+ }
+]

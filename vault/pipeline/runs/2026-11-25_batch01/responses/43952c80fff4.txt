@@ -1,0 +1,29 @@
+```json
+{"ratings": [
+{"signal": "construct-validity", "rating": "some-concerns", "quote": "Agreement was lower on evidence sentence and accuracy label annotations, although the agreement improved in the second phase to fair agreement levels (evidence sentence: 0.20 in the first phase to 0.37 in the second; accuracy labels: 0.18–0.31).", "locator": "3.2 Inter-annotator agreement, p.5"},
+{"signal": "internal-validity", "rating": "some-concerns", "quote": "For our baseline experiments, we used our training set to fine-tune the MultiVerS model trained on HealthVER (Sarrouti et al. 2021).", "locator": "2.5.3 Citation accuracy classification using MultiVerS, p.4"},
+{"signal": "external-validity", "rating": "some-concerns", "quote": "We collected 100 highly-cited research articles available in full text from the PubMed Central Open Access Subset (PMC-OA) to form our reference article set.", "locator": "2.1 Data collection and processing, p.2"},
+{"signal": "statistical-rigor", "rating": "some-concerns", "quote": "We assess whether the performance differences between the baseline MultiVerS model and the other models are statistically significant using McNemar's test.", "locator": "2.6 Model evaluation, p.5"},
+{"signal": "reproducibility", "rating": "some-concerns", "quote": "We evaluated two LLMs from OpenAI (GPT-3.5-turbo-0613 and GPT-4) for citation accuracy classification.", "locator": "2.5.4 In-context learning for citation accuracy classification, p.4"},
+{"signal": "baseline-adequacy", "rating": "addressed", "quote": "We compare this approach with a simple yet effective baseline, which simply uses the citance as the citation context.", "locator": "2.5.1 Citation context identification, p.4"},
+{"signal": "human-baseline", "rating": "partial", "quote": "Annotation was performed in three phases, and five annotators were involved in the annotation process. Annotators were graduate and undergraduate students in life sciences with experience in reading life sciences papers.", "locator": "2.3 Corpus annotation, p.3"},
+{"signal": "train-dev-test", "rating": "partial", "quote": "In experiments using the top 20 sentences along with annotated evidence, annotated sentences are only used in training.", "locator": "3.3.3 Citation accuracy classification, p.5"},
+{"signal": "ablation-experiments", "rating": "addressed", "quote": "We experimented with different k values (5, 10, and 20).", "locator": "2.5.2 Evidence sentence retrieval, p.4"},
+{"signal": "prompt-engineering", "rating": "partial", "quote": "However, we only experimented with slight variations on a manual prompt and better prompting strategies, specifically focusing on NOT_ACCURATE, could yield better results.", "locator": "4.2 NLP models, p.7"},
+{"signal": "confidence-intervals", "rating": "not-addressed", "quote": "none", "locator": "3.3 NLP results, p.5–6, Table 4"},
+{"signal": "chance-corrected-metrics", "rating": "partial", "quote": "Cohen's kappa (κ) was used for all tasks, and the average pairwise agreement between annotators was calculated.", "locator": "2.4 Inter-annotator agreement calculation, p.4"},
+{"signal": "multiple-comparisons", "rating": "not-addressed", "quote": "none", "locator": "2.6 Model evaluation, p.5"},
+{"signal": "data-leakage", "rating": "not-addressed", "quote": "none", "locator": "2.5.4 In-context learning for citation accuracy classification, p.4–5"},
+{"signal": "statistical-power", "rating": "not-addressed", "quote": "none", "locator": "2 Materials and Methods, p.2–5"},
+{"signal": "effect-size", "rating": "partial", "quote": "Using gold evidence sentences (oracle in Table 4) yields 14% and 23% points higher micro- and macro-F1, respectively.", "locator": "4.2 NLP models, p.7"},
+{"signal": "exact-p-values", "rating": "partial", "quote": "although the difference was not statistically significant (Student's t-test, P = .095)", "locator": "3.1 Corpus statistics, p.5"},
+{"signal": "spin", "rating": "partial", "quote": "The best performing model—which uses citation sentences as citation context, the BM25 model with MonoT5 reranker for retrieving top-20 sentences, and a fine-tuned MultiVerS model for accuracy label classification—yielded 0.59 micro-F1 and 0.52 macro-F1 score.", "locator": "Abstract, p.1"},
+{"signal": "registration", "rating": "not-disclosed", "quote": "none", "locator": "2 Materials and Methods, p.2"},
+{"signal": "protocol", "rating": "not-disclosed", "quote": "none", "locator": "2 Materials and Methods, p.2"},
+{"signal": "ethical-approval", "rating": "not-applicable", "quote": "none", "locator": "2.3 Corpus annotation, p.3"},
+{"signal": "funding-disclosure", "rating": "disclosed", "quote": "This study was supported by the Office of Research Integrity (ORI) of the US Department of Health and Human Services (HHS) (grant number: ORIIR220073).", "locator": "Funding, p.8"},
+{"signal": "coi-disclosure", "rating": "disclosed", "quote": "No competing interest is declared.", "locator": "Conflict of interest, p.7"},
+{"signal": "code-check", "rating": "partial", "quote": "We make the corpus and the best-performing NLP model publicly available at https://github.com/ScienceNLP-Lab/Citation-Integrity/.", "locator": "Abstract, p.1"},
+{"signal": "data-repo-check", "rating": "addressed", "quote": "We make the corpus and the best-performing NLP model publicly available at https://github.com/ScienceNLP-Lab/Citation-Integrity/.", "locator": "Abstract, p.1"}
+]}
+```

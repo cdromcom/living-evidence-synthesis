@@ -1,0 +1,543 @@
+{
+ "run_id": "2026-11-27_batch01",
+ "created_utc": "2026-11-28T01:00:08+00:00",
+ "status": "dry-run",
+ "jp_review": "pending",
+ "mode": "batch",
+ "cap_usd": 6.0,
+ "max_papers": 4,
+ "overrun_factor": 1.5,
+ "max_span_miss": 0.25,
+ "spent_usd": 0.0,
+ "question": "In benchmarking experiments, how accurately, quickly, and cost-effectively can Large Language Models (LLMs), Pretrained Language Models (PLMs), other NLP models, fine-tuned systems, and AI agents evaluate scholarly abstracts, preprints, and full research reports (including journal articles, conference proceedings, scholarly coursework, research proposals and ethics-review materials), across broad tasks such as peer review and narrower tasks such as error and limitation detection, critical appraisal, risk-of-bias assessment, reporting-guideline compliance, claim checking, novelty assessment, replicability prediction, ethics and style compliance, protocol and registration concordance, plagiarism and duplicate-publication detection, and distinguishing human-written from AI-generated scholarly writing? Evidence: empirical comparisons of AI judgments against human experts or another reference standard with quantitative results, plus time and cost where reported.",
+ "flag_medium": false,
+ "extract_effort": "high",
+ "models": {
+  "picost": "gemini-4-neon",
+  "recheck": "gpt-6.2-sol",
+  "adjudicate": "claude-sonnet-5-5"
+ },
+ "prompts": {
+  "picost": "pipeline/prompts/picost-v7.md",
+  "recheck": "pipeline/prompts/recheck-v2.md",
+  "adjudicate": "pipeline/prompts/adjudicate-v2.md"
+ },
+ "environment": {
+  "python": "3.14.3",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "packages": {
+   "anthropic": "0.96.0",
+   "openai": "2.29.0",
+   "pymupdf": "1.27.2.3"
+  },
+  "scripts_sha256": {
+   "lives_run.py": "45d4a022597bc75d",
+   "llm_batch.py": "9a3b34db1f924ae9",
+   "call_logger.py": "362c2bb5ad867505",
+   "pdf_pages.py": "73ae6e85e804dc92"
+  },
+  "prompts_sha256": {
+   "picost-v7.md": "bcf0b16c85dd7fa7",
+   "recheck-v2.md": "5e2ba6a1b6594f1a",
+   "adjudicate-v2.md": "e8b001bfc3b5e281"
+  }
+ },
+ "papers": {
+  "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo": {
+   "sha256": "0a95c3ae70deb9baa5bb62a4c405ca94c82886367f2f00d73b101a820e5f54d6",
+   "stages": {},
+   "pdf": "~/Documents/living-synthesis/sysrev/dgraph/source/pdfs/Woelfle et al. - 2024 - Benchmarking Human–AI collaboration for common evidence appraisal tools.pdf",
+   "preflight": {
+    "pages": 11,
+    "chars_per_page": 4672,
+    "text_layer": true,
+    "page_map": [
+     {
+      "pdf": 1,
+      "printed": "1",
+      "source": "label"
+     },
+     {
+      "pdf": 2,
+      "printed": "2",
+      "source": "label"
+     },
+     {
+      "pdf": 3,
+      "printed": "3",
+      "source": "label"
+     },
+     {
+      "pdf": 4,
+      "printed": "4",
+      "source": "label"
+     },
+     {
+      "pdf": 5,
+      "printed": "5",
+      "source": "label"
+     },
+     {
+      "pdf": 6,
+      "printed": "6",
+      "source": "label"
+     },
+     {
+      "pdf": 7,
+      "printed": "7",
+      "source": "label"
+     },
+     {
+      "pdf": 8,
+      "printed": "8",
+      "source": "label"
+     },
+     {
+      "pdf": 9,
+      "printed": "9",
+      "source": "label"
+     },
+     {
+      "pdf": 10,
+      "printed": "10",
+      "source": "label"
+     },
+     {
+      "pdf": 11,
+      "printed": "11",
+      "source": "label"
+     }
+    ],
+    "printed_page_source": "label",
+    "size_mb": 1.12
+   },
+   "source_pdf": "Woelfle et al. - 2024 - Benchmarking Human–AI collaboration for common evidence appraisal tools.pdf"
+  },
+  "Sarol-et-al-2024-Assessing-citation-integrity": {
+   "sha256": "c0596d5cb246dffe8a947cff01c0c31223fb8fdff44bbf0976cfec91669ecee1",
+   "stages": {},
+   "pdf": "~/Documents/living-synthesis/sysrev/dgraph/source/pdfs/Sarol et al. - 2024 - Assessing citation integrity.pdf",
+   "preflight": {
+    "pages": 9,
+    "chars_per_page": 6121,
+    "text_layer": true,
+    "page_map": [
+     {
+      "pdf": 1,
+      "printed": "1",
+      "source": "offset"
+     },
+     {
+      "pdf": 2,
+      "printed": "2",
+      "source": "text"
+     },
+     {
+      "pdf": 3,
+      "printed": "3",
+      "source": "text"
+     },
+     {
+      "pdf": 4,
+      "printed": "4",
+      "source": "text"
+     },
+     {
+      "pdf": 5,
+      "printed": "5",
+      "source": "text"
+     },
+     {
+      "pdf": 6,
+      "printed": "6",
+      "source": "text"
+     },
+     {
+      "pdf": 7,
+      "printed": "7",
+      "source": "text"
+     },
+     {
+      "pdf": 8,
+      "printed": "8",
+      "source": "text"
+     },
+     {
+      "pdf": 9,
+      "printed": "9",
+      "source": "text"
+     }
+    ],
+    "printed_page_source": "offset",
+    "size_mb": 1.1
+   },
+   "source_pdf": "Sarol et al. - 2024 - Assessing citation integrity.pdf"
+  },
+  "Bougie-et-al-2024-Generative-Adversarial-Reviews": {
+   "sha256": "0e111fca0e32470fb814502ea749e4da4a05172dcad5fa9c50b5c17148578399",
+   "stages": {},
+   "pdf": "~/Documents/living-synthesis/sysrev/dgraph/source/pdfs/Bougie et al. - 2024 - Generative Adversarial Reviews.pdf",
+   "preflight": {
+    "pages": 25,
+    "chars_per_page": 3707,
+    "text_layer": true,
+    "page_map": [
+     {
+      "pdf": 1,
+      "printed": "1",
+      "source": "text"
+     },
+     {
+      "pdf": 2,
+      "printed": "2",
+      "source": "text"
+     },
+     {
+      "pdf": 3,
+      "printed": "3",
+      "source": "text"
+     },
+     {
+      "pdf": 4,
+      "printed": "4",
+      "source": "text"
+     },
+     {
+      "pdf": 5,
+      "printed": "5",
+      "source": "text"
+     },
+     {
+      "pdf": 6,
+      "printed": "6",
+      "source": "text"
+     },
+     {
+      "pdf": 7,
+      "printed": "7",
+      "source": "text"
+     },
+     {
+      "pdf": 8,
+      "printed": "8",
+      "source": "text"
+     },
+     {
+      "pdf": 9,
+      "printed": "9",
+      "source": "text"
+     },
+     {
+      "pdf": 10,
+      "printed": "10",
+      "source": "text"
+     },
+     {
+      "pdf": 11,
+      "printed": "11",
+      "source": "text"
+     },
+     {
+      "pdf": 12,
+      "printed": "12",
+      "source": "text"
+     },
+     {
+      "pdf": 13,
+      "printed": "13",
+      "source": "text"
+     },
+     {
+      "pdf": 14,
+      "printed": "14",
+      "source": "text"
+     },
+     {
+      "pdf": 15,
+      "printed": "15",
+      "source": "text"
+     },
+     {
+      "pdf": 16,
+      "printed": "16",
+      "source": "text"
+     },
+     {
+      "pdf": 17,
+      "printed": "17",
+      "source": "text"
+     },
+     {
+      "pdf": 18,
+      "printed": "18",
+      "source": "text"
+     },
+     {
+      "pdf": 19,
+      "printed": "19",
+      "source": "text"
+     },
+     {
+      "pdf": 20,
+      "printed": "20",
+      "source": "text"
+     },
+     {
+      "pdf": 21,
+      "printed": "21",
+      "source": "text"
+     },
+     {
+      "pdf": 22,
+      "printed": "22",
+      "source": "text"
+     },
+     {
+      "pdf": 23,
+      "printed": "23",
+      "source": "text"
+     },
+     {
+      "pdf": 24,
+      "printed": "24",
+      "source": "text"
+     },
+     {
+      "pdf": 25,
+      "printed": "25",
+      "source": "text"
+     }
+    ],
+    "printed_page_source": "text",
+    "size_mb": 3.11
+   },
+   "source_pdf": "Bougie et al. - 2024 - Generative Adversarial Reviews.pdf"
+  },
+  "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua": {
+   "sha256": "e8158f0261f02227e3c2baeec2458b95d063893be330d8701e19ba80c94f374a",
+   "stages": {},
+   "pdf": "~/Documents/living-synthesis/sysrev/dgraph/source/pdfs/Tyser et al. - 2024 - AI-Driven Review Systems Evaluating LLMs in Scalable and Bias-Aware Academic Reviews.pdf",
+   "preflight": {
+    "pages": 42,
+    "chars_per_page": 2328,
+    "text_layer": true,
+    "page_map": [
+     {
+      "pdf": 1,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 2,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 3,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 4,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 5,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 6,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 7,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 8,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 9,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 10,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 11,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 12,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 13,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 14,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 15,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 16,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 17,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 18,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 19,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 20,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 21,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 22,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 23,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 24,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 25,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 26,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 27,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 28,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 29,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 30,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 31,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 32,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 33,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 34,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 35,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 36,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 37,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 38,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 39,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 40,
+      "printed": "12",
+      "source": "text"
+     },
+     {
+      "pdf": 41,
+      "printed": "13",
+      "source": "text"
+     },
+     {
+      "pdf": 42,
+      "printed": null,
+      "source": null
+     }
+    ],
+    "printed_page_source": null,
+    "size_mb": 10.39
+   },
+   "source_pdf": "Tyser et al. - 2024 - AI-Driven Review Systems Evaluating LLMs in Scalable and Bias-Aware Academic Reviews.pdf"
+  }
+ },
+ "stage_log": {}
+}

@@ -1,0 +1,13 @@
+{
+  "checks": [
+    {
+      "id": "F3",
+      "whole_quote": false,
+      "quote_matches": false,
+      "table_or_figure_supports": false,
+      "supports_statement": false,
+      "overall": "fail",
+      "reason": "The highlighted prose cuts off at “(p” and the table highlight includes the unquoted vanilla GAR row; the GAR> values match numerically, but missing column headers and comparison results prevent verification of the dataset assignments, sample sizes, baseline rankings, and claimed p-value."
+    }
+  ]
+}

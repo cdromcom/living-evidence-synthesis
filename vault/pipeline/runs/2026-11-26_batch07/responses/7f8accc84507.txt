@@ -1,0 +1,41 @@
+```json
+{"adjudications": [
+{"id": "F6", "verdict": "B", "fields": [
+{"field": "PRISMA 9/9 agreement (A numbers[6], B numbers[0])", "a": "88", "b": "88", "correct": "88", "pdf_page": 7, "table_or_figure": "Table 3", "row": "PRISMA / (3) Combined LLMs (consistent in 9/9)", "column": "Agreement (%, 95% CI)", "span": "679/776 (88%"},
+{"field": "PRISMA 5/9 deferring fraction (A numbers[5], B numbers[14])", "a": "4", "b": "4", "correct": "4", "pdf_page": 7, "table_or_figure": "Table 3", "row": "PRISMA / (3) Combined LLMs (consistent in 5/9)", "column": "Deferring fraction (%, 95% CI)", "span": "125/3024 (4%"},
+{"field": "PRISMA 8/9 deferring fraction (B numbers[5])", "a": "", "b": "53", "correct": "53", "pdf_page": 7, "table_or_figure": "Table 3", "row": "PRISMA / (3) Combined LLMs (consistent in 8/9)", "column": "Deferring fraction (%, 95% CI)", "span": "1608/3024 (53%"}],
+"reason": "Every value the two readers share matches Table 3. B's intermediate thresholds also match the table. A's composition of the nine assessments (2x Claude-3-Opus, etc.) cannot be checked on these pages, so B's fully supported version is preferred."},
+
+{"id": "F7", "verdict": "A", "fields": [
+{"field": "AMSTAR 9/9 agreement (A numbers[6], B numbers[0])", "a": "89", "b": "89", "correct": "89", "pdf_page": 7, "table_or_figure": "Table 3", "row": "AMSTAR / (3) Combined LLMs (consistent in 9/9)", "column": "Agreement (%, 95% CI)", "span": "173/194 (89%"},
+{"field": "AMSTAR 5/9 deferring fraction (A numbers[5], B numbers[14])", "a": "6", "b": "6", "correct": "6", "pdf_page": 7, "table_or_figure": "Table 3", "row": "AMSTAR / (3) Combined LLMs (consistent in 5/9)", "column": "Deferring fraction (%, 95% CI)", "span": "68/1232 (6%"},
+{"field": "AMSTAR 8/9 deferring fraction (B numbers[5])", "a": "", "b": "67", "correct": "67", "pdf_page": 7, "table_or_figure": "Table 3", "row": "AMSTAR / (3) Combined LLMs (consistent in 8/9)", "column": "Deferring fraction (%, 95% CI)", "span": "822/1232 (67%"}],
+"reason": "There is no numeric conflict. Every value from both readers matches Table 3. A's statement is supported by the prose saying the 9/9 threshold for AMSTAR was statistically indifferent from human performance. B is also correct."},
+
+{"id": "F8", "verdict": "B", "fields": [
+{"field": "PRECIS-2 5/9 deferring fraction (A numbers[6], B numbers[14])", "a": "18", "b": "18", "correct": "18", "pdf_page": 7, "table_or_figure": "Table 3", "row": "PRECIS-2 / (3) Combined LLMs (consistent in 5/9)", "column": "Deferring fraction (%, 95% CI)", "span": "89/504 (18%"},
+{"field": "Low end of deferring range in Results prose", "a": "", "b": "29 (prose) vs 18 (table)", "correct": "18 per Table 3; prose states 29", "pdf_page": 7, "table_or_figure": "Text (Section 3.1.3)", "row": "", "column": "", "span": "fractions from 29% to 88%"},
+{"field": "PRECIS-2 7/9 deferring fraction (B numbers[8])", "a": "", "b": "68", "correct": "68", "pdf_page": 7, "table_or_figure": "Table 3", "row": "PRECIS-2 / (3) Combined LLMs (consistent in 7/9)", "column": "Deferring fraction (%, 95% CI)", "span": "341/504 (68%"}],
+"reason": "Both readers' table values are correct (89/504 = 18%). B correctly flags that the Results prose gives 29% as the low end of the range, which contradicts Table 3. A human should note this internal inconsistency in the paper. 'Weighted' kappa cannot be verified here because the column reads 'Cohen's kappa'."},
+
+{"id": "F9", "verdict": "A", "fields": [
+{"field": "PRISMA Human Rater 1 & Claude-2 agreement", "a": "96", "b": "96", "correct": "96", "pdf_page": 7, "table_or_figure": "Table 3", "row": "PRISMA / (4) Human Rater 1 & Claude-2", "column": "Agreement (%, 95% CI)", "span": "1883/1970 (96%"},
+{"field": "PRISMA Human Rater 1 & GPT-4 deferring fraction", "a": "25", "b": "25", "correct": "25", "pdf_page": 7, "table_or_figure": "Table 3", "row": "PRISMA / (4) Human Rater 1 & GPT-4", "column": "Deferring fraction (%, 95% CI)", "span": "749/2943 (25%"},
+{"field": "PRISMA Human Rater 1 & Claude-3-Opus deferring fraction (B numbers[2])", "a": "", "b": "32", "correct": "32", "pdf_page": 7, "table_or_figure": "Table 3", "row": "PRISMA / (4) Human Rater 1 & Claude-3-Opus", "column": "Deferring fraction (%, 95% CI)", "span": "954/2943 (32%"},
+{"field": "PRISMA significantly better pairs (A numbers[7])", "a": "8", "b": "", "correct": "8 of 10", "pdf_page": 8, "table_or_figure": "Text (Section 3.1.4)", "row": "", "column": "", "span": "than either human rater 1 or 2 alone (8 of 10"}],
+"reason": "All shared and reader-specific table values match Table 3. A's additional prose claims (65% spared on page 7; 8 of 10 pairs on page 8) are verified. B is also correct."},
+
+{"id": "F10", "verdict": "A", "fields": [
+{"field": "AMSTAR highest Human Rater 1 pair agreement", "a": "96 (GPT-3.5)", "b": "96 (GPT-3.5); prose says 95 (Claude-3-Opus)", "correct": "96 for GPT-3.5 in Table 3; prose range ends at 95% (Claude-3-Opus)", "pdf_page": 7, "table_or_figure": "Table 3", "row": "AMSTAR / (4) Human Rater 1 & GPT-3.5", "column": "Agreement (%, 95% CI)", "span": "563/587 (96%"},
+{"field": "AMSTAR Human Rater 1 & Mixtral-8x22B deferring fraction (B numbers[14])", "a": "", "b": "44", "correct": "44", "pdf_page": 7, "table_or_figure": "Table 3", "row": "AMSTAR / (4) Human Rater 1 & Mixtral-8x22B", "column": "Deferring fraction (%, 95% CI)", "span": "542/1221 (44%"},
+{"field": "A spans[4] (8 of 10 pairs, not found)", "a": "Human–AI collaboration with Claude-3-Opus, ... Supplementary Figures 42-46).", "b": "", "correct": "8 of 10", "pdf_page": 8, "table_or_figure": "Text (Section 3.1.4)", "row": "", "column": "", "span": "GPT-3.5, and Mixtral-8x22B led to significantly more accurate responses than either human rater 1 or 2 alone (8 of 10"}],
+"reason": "Both readers' table values are correct. Table 3 gives 96% for GPT-3.5, while the prose range stops at 95% (Claude-3-Opus); both readers noted or handled this. A's unfound span exists on page 8 but with 'HumaneAI' ligature text, so the claim is verified."},
+
+{"id": "F11", "verdict": "A", "fields": [
+{"field": "PRECIS-2 Human Rater 1 & GPT-3.5 agreement", "a": "86", "b": "86", "correct": "86", "pdf_page": 7, "table_or_figure": "Table 3", "row": "PRECIS-2 / (4) Human Rater 1 & GPT-3.5", "column": "Agreement (%, 95% CI)", "span": "119/139 (86%"},
+{"field": "PRECIS-2 Human Rater 1 & Mixtral-8x22B deferring fraction (B numbers[14])", "a": "", "b": "70", "correct": "70", "pdf_page": 7, "table_or_figure": "Table 3", "row": "PRECIS-2 / (4) Human Rater 1 & Mixtral-8x22B", "column": "Deferring fraction (%, 95% CI)", "span": "355/504 (70%"},
+{"field": "PRECIS-2 Human Rater 1 & Claude-3-Opus kappa (B numbers[1])", "a": "", "b": "0.73", "correct": "0.73", "pdf_page": 7, "table_or_figure": "Table 3", "row": "PRECIS-2 / (4) Human Rater 1 & Claude-3-Opus", "column": "Cohen's kappa (95% CI)", "span": "(4) Human Rater 1 & Claude-3-Opus 0.73"},
+{"field": "PRECIS-2 significantly better pairs (A numbers[9])", "a": "1", "b": "", "correct": "1 of 10", "pdf_page": 8, "table_or_figure": "Text (Section 3.1.4)", "row": "", "column": "", "span": "Only the combination of human rater 2 with GPT-3.5 led to significantly more accurate responses than human rater 2 alone (1 of 10"}],
+"reason": "All values from both readers match Table 3 and the page-8 prose; B's claim that every pairing deferred at least 70% is correct. Whether the kappa is 'weighted' cannot be verified on these pages, since the column header reads 'Cohen's kappa'."}
+]}
+```

@@ -1,0 +1,114 @@
+{
+  "nodes": [
+    {
+      "id": "E-F2",
+      "type": "EVD",
+      "source_id": "F2",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports_EVD": [],
+      "statement": "Claude 3 Opus, Claude 2, GPT-4, GPT 3.5, and Mixtral-8x22B applied PRISMA to 112 pediatric surgery systematic reviews and agreed less with consensus than a human rater did (Cohen's kappa: 0.40-0.51 vs. 0.81; accuracy: 63-70% vs. 89%).",
+      "quote": "(2) Claude-3-Opus 0.51 (0.47–0.55)b 2073/2943 (70%, 68%–72%)b 0.68 (0.64-0.71)b 2318/2889 (80%, 78%-82%)b",
+      "page": "5"
+    },
+    {
+      "id": "E-F3",
+      "type": "EVD",
+      "source_id": "F3",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports_EVD": [],
+      "statement": "Claude 3 Opus, Claude 2, GPT-4, GPT 3.5, and Mixtral-8x22B applied AMSTAR to 112 pediatric surgery systematic reviews and agreed less with consensus than a human rater did (Cohen's kappa: 0.27-0.56 vs. 0.80; accuracy: 53-74% vs. 89%).",
+      "quote": "(2) Claude-3-Opus 0.56 (0.52–0.60)b 888/1199 (74%, 72%–76%)b 0.68 (0.63–0.72)b 947/1177 (80%, 78%–83%)b",
+      "page": "5"
+    },
+    {
+      "id": "E-F4",
+      "type": "EVD",
+      "source_id": "F4",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+      "supports_EVD": [],
+      "statement": "Claude 3 Opus, Claude 2, GPT-4, GPT 3.5, and Mixtral-8x22B applied PRECIS-2 to 56 PragMeta randomized trials and agreed less with consensus than a human rater did (weighted Cohen's kappa: 0.01-0.12 vs. 0.57; accuracy: 38-55% vs. 75%).",
+      "quote": "(2) GPT-3.5 0.04 (−0.05 to 0.12)b 265/486 (55%, 50%–58%)b 0.62 (0.52–0.71)b 370/477 (78%, 71%–84%)b",
+      "page": "5"
+    },
+    {
+      "id": "E-F5",
+      "type": "EVD",
+      "source_id": "F5",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports_EVD": [],
+      "statement": "Claude 3 Opus led Claude 2, GPT-4, Mixtral-8x22B, and GPT 3.5 against human consensus across PRISMA and AMSTAR on pediatric surgery reviews and PRECIS-2 on PragMeta trials (mean accuracy: 63% vs. 57-59%; mean Cohen's kappa: 0.40 vs. 0.24-0.31).",
+      "quote": "The best average accuracy was achieved by Claude-3-Opus (63%), followed by Claude-2 (59%), GPT-4 (59%), Mixtral-8x22B (57%), and GPT-3.5 (57%).",
+      "page": "6"
+    },
+    {
+      "id": "E-F6",
+      "type": "EVD",
+      "source_id": "F6",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q3"],
+      "supports_EVD": [],
+      "statement": "Combined PRISMA ratings for pediatric surgery reviews agreed more with human consensus when 9 model assessments had to agree rather than 5 (Cohen's kappa: 0.77 vs. 0.59; accuracy: 88% vs. 75%; deferral: 74% vs. 4% of 3024 ratings).",
+      "quote": "75% to 88% for PRISMA (while deferring 4%-74% of ratings)",
+      "page": "7"
+    },
+    {
+      "id": "E-F7",
+      "type": "EVD",
+      "source_id": "F7",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q3"],
+      "supports_EVD": [],
+      "statement": "Combined AMSTAR ratings for pediatric surgery reviews agreed more with human consensus when 9 model assessments had to agree rather than 5 (Cohen's kappa: 0.82 vs. 0.56; accuracy: 89% vs. 74%; deferral: 84% vs. 6% of 1232 ratings).",
+      "quote": "(3) Combined LLMs (consistent in 9/9) 0.82 (0.75–0.89) 173/194 (89%, 85%–94%) 1038/1232 (84%, 82%–87%)",
+      "page": "7"
+    },
+    {
+      "id": "E-F8",
+      "type": "EVD",
+      "source_id": "F8",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q3"],
+      "supports_EVD": [],
+      "statement": "Combined PRECIS-2 ratings for PragMeta trials agreed more with human consensus when 9 model assessments had to agree rather than 5 (weighted Cohen's kappa: 0.49 vs. 0.11; accuracy: 79% vs. 64%; deferral: 88% vs. 18% of 504 ratings).",
+      "quote": "89/504 (18%, 14%–21%)",
+      "page": "7"
+    },
+    {
+      "id": "E-F9",
+      "type": "EVD",
+      "source_id": "F9",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q4"],
+      "supports_EVD": [],
+      "statement": "Paired with the same human rater for PRISMA on pediatric surgery reviews, Claude 2 agreed more with consensus than GPT-4 on retained ratings but deferred more (Cohen's kappa: 0.92 vs. 0.81; accuracy: 96% vs. 89%; deferral: 35% vs. 25%).",
+      "quote": "(4) Human Rater 1 & Claude-2 0.92 (0.90–0.94) 1883/1970 (96%, 94%–97%) 1054/3024 (35%, 33%–37%)",
+      "page": "7"
+    },
+    {
+      "id": "E-F10",
+      "type": "EVD",
+      "source_id": "F10",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q4"],
+      "supports_EVD": [],
+      "statement": "Paired with the same human rater for AMSTAR on pediatric surgery reviews, GPT 3.5 agreed more with consensus than Claude 3 Opus or GPT-4 on retained ratings (accuracy: 96% vs. 95% vs. 91%; deferral: 52% vs. 30% vs. 27%).",
+      "quote": "(4) Human Rater 1 & GPT-3.5 0.93 (0.90–0.96) 563/587 (96%, 94%–97%) 645/1232 (52%, 49%–56%)",
+      "page": "7"
+    },
+    {
+      "id": "E-F11",
+      "type": "EVD",
+      "source_id": "F11",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q4"],
+      "supports_EVD": [],
+      "statement": "Paired with the same human rater for PRECIS-2 on PragMeta trials, GPT 3.5 agreed more with consensus than GPT-4 on retained ratings and deferred fewer (weighted Cohen's kappa: 0.68 vs. 0.63; accuracy: 86% vs. 80%; deferral: 71% vs. 76%).",
+      "quote": "(4) Human Rater 1 & GPT-3.5 0.68 (0.49–0.83)a 119/139 (86%, 79%–91%)a 347/486 (71%, 68%–75%)a",
+      "page": "7"
+    }
+  ]
+}

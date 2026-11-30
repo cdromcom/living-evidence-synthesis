@@ -1,0 +1,5053 @@
+{
+ "paper": {
+  "title": "Integrating large language models in systematic reviews: a framework and case study using ROBINS-I for risk of bias assessment",
+  "authors": "Bashar Hasan, Samer Saadi, Noora S Rajjoub, Moustafa Hegazi, Mohammad Al-Kordi, Farah Fleti, Magdoleen Farah, Irbaz B Riaz, Imon Banerjee, Zhen Wang, Mohammad Hassan Murad",
+  "year": "2024",
+  "venue": "BMJ Evidence-Based Medicine",
+  "doi": "10.1136/bmjebm-2023-112597",
+  "version": "published",
+  "printed_page_source": "text"
+ },
+ "questions": [
+  {
+   "id": "Q1",
+   "original_wording": "This study evaluates GPT-4 agreement with human reviewers in assessing the risk of bias using the Risk Of Bias In Non-randomised Studies of Interventions (ROBINS-I) tool and proposes a framework for integrating LLMs into systematic reviews.",
+   "kind": "aim",
+   "section": "Abstract",
+   "pdf_page": 1,
+   "printed_page": "1",
+   "reframed": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?",
+   "found": true
+  },
+  {
+   "id": "Q2",
+   "original_wording": "This study evaluates GPT-4 agreement with human reviewers in assessing the risk of bias using the Risk Of Bias In Non-randomised Studies of Interventions (ROBINS-I) tool and proposes a framework for integrating LLMs into systematic reviews.",
+   "kind": "aim",
+   "section": "Abstract",
+   "pdf_page": 1,
+   "printed_page": "1",
+   "reframed": "How can LLMs be structured and integrated into systematic review workflows?",
+   "found": true
+  },
+  {
+   "id": "Q3",
+   "original_wording": "In this exposition, we propose a framework for incorporating LLMs into systematic reviews and employ GPT-4 for RoB assessment in a case study using the Cochrane Collaboration’s Risk Of Bias In Non-randomised Studies of Interventions (ROBINS-I) tool.",
+   "kind": "aim",
+   "section": "Introduction",
+   "pdf_page": 2,
+   "printed_page": "2",
+   "reframed": "How can LLMs be structured and integrated into systematic review workflows?",
+   "found": true
+  },
+  {
+   "id": "Q4",
+   "original_wording": "In this exposition, we propose a framework for incorporating LLMs into systematic reviews and employ GPT-4 for RoB assessment in a case study using the Cochrane Collaboration’s Risk Of Bias In Non-randomised Studies of Interventions (ROBINS-I) tool.",
+   "kind": "aim",
+   "section": "Introduction",
+   "pdf_page": 2,
+   "printed_page": "2",
+   "reframed": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?",
+   "found": true
+  },
+  {
+   "id": "Q5",
+   "original_wording": "We chose the ROBINS-I tool for this case study because it is a modern tool that is quite detailed, relatively complicated, and requires a long time to apply, which makes it an ideal candidate to explore whether models such as GPT-4 can improve its consistency and time requirements.",
+   "kind": "statement",
+   "section": "Introduction",
+   "pdf_page": 2,
+   "printed_page": "2",
+   "reframed": "Can LLMs improve the consistency and reduce the time required for risk of bias assessment using ROBINS-I?",
+   "found": true
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "tier": "primary",
+   "tier_reason": "Directly measures overall agreement between GPT-4 and Cochrane human reviewers on ROBINS-I risk of bias assessment.",
+   "answers_QUE": [
+    "Q1",
+    "Q4"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "Across 307 non-randomised studies, agreement between GPT-4 and Cochrane reviewers on overall ROBINS-I risk of bias was 61% raw per cent agreement, 0.13 weighted Cohen's kappa, and 0.35 Kendall's τ coefficient, indicating fair overall agreement by Kendall's τ and slight agreement by kappa.",
+   "P": "307 unique non-randomised studies of interventions in medicine included in 36 published Cochrane systematic reviews with full ROBINS-I assessments",
+   "I": "GPT-4 accessed via ChatGPT Plus using iteratively developed zero-shot prompts on Methods and Results text extracted from PDFs converted to Word files",
+   "C": "Original ROBINS-I ordinal risk of bias judgements made by pairs of independent human Cochrane review authors",
+   "O": "Inter-rater agreement on overall ROBINS-I risk of bias judgement (raw per cent agreement, weighted Cohen's kappa, and Kendall's τ)",
+   "S": "Cross-sectional methodological case study evaluating inter-rater agreement",
+   "T": "AI assessments conducted between 14 August 2023 and 21 August 2023 (search and study publication dates: Not reported)",
+   "numbers": [
+    {
+     "label": "Overall raw per cent agreement",
+     "value": "61",
+     "unit": "%",
+     "printed_page": "2",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "Per cent agreements",
+     "column": "Overall"
+    },
+    {
+     "label": "Overall weighted Cohen's kappa",
+     "value": "0.13",
+     "unit": "kappa",
+     "printed_page": "2",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "Kappas",
+     "column": "Overall"
+    },
+    {
+     "label": "Overall Kendall coefficient",
+     "value": "0.35",
+     "unit": "Kendall's tau",
+     "printed_page": "2",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "Kendall coefficient",
+     "column": "Overall"
+    }
+   ],
+   "spans": [
+    {
+     "text": "Agreement about the overall RoB across domains was fair (61% raw agreement, Kendall coefficient 0.35).",
+     "pdf_page": 2,
+     "found": true,
+     "pages_found": [
+      2
+     ],
+     "bbox": [
+      [
+       476.4,
+       371.1,
+       515.1,
+       381.3
+      ],
+      [
+       518.4,
+       371.1,
+       538.6,
+       381.3
+      ],
+      [
+       304.6,
+       382.1,
+       315.7,
+       392.3
+      ],
+      [
+       319.7,
+       382.1,
+       344.1,
+       392.3
+      ],
+      [
+       348.1,
+       382.1,
+       362.6,
+       392.3
+      ],
+      [
+       366.6,
+       382.1,
+       388.5,
+       392.3
+      ],
+      [
+       392.6,
+       382.1,
+       422.7,
+       392.3
+      ],
+      [
+       426.7,
+       382.1,
+       440.2,
+       392.3
+      ],
+      [
+       444.2,
+       382.1,
+       456.5,
+       392.3
+      ],
+      [
+       460.6,
+       382.1,
+       478.2,
+       392.3
+      ],
+      [
+       482.2,
+       382.1,
+       495.5,
+       392.3
+      ],
+      [
+       499.5,
+       382.1,
+       538.5,
+       392.3
+      ],
+      [
+       304.6,
+       393.1,
+       331.6,
+       403.3
+      ],
+      [
+       334.1,
+       393.1,
+       371.5,
+       403.3
+      ],
+      [
+       374.0,
+       393.1,
+       393.7,
+       403.3
+      ]
+     ]
+    },
+    {
+     "text": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%",
+     "pdf_page": 2,
+     "found": true,
+     "pages_found": [
+      2
+     ],
+     "bbox": [
+      [
+       60.7,
+       690.4,
+       71.1,
+       699.0
+      ],
+      [
+       72.7,
+       690.4,
+       86.3,
+       699.0
+      ],
+      [
+       87.9,
+       690.4,
+       125.6,
+       699.0
+      ],
+      [
+       136.7,
+       690.4,
+       151.5,
+       699.0
+      ],
+      [
+       188.7,
+       690.4,
+       203.5,
+       699.0
+      ],
+      [
+       235.7,
+       690.4,
+       250.5,
+       699.0
+      ],
+      [
+       295.7,
+       690.4,
+       310.5,
+       699.0
+      ],
+      [
+       353.7,
+       690.4,
+       368.5,
+       699.0
+      ],
+      [
+       402.7,
+       690.4,
+       417.5,
+       699.0
+      ],
+      [
+       458.7,
+       690.4,
+       473.5,
+       699.0
+      ],
+      [
+       511.7,
+       690.4,
+       526.5,
+       699.0
+      ]
+     ]
+    },
+    {
+     "text": "Kappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13",
+     "pdf_page": 2,
+     "found": true,
+     "pages_found": [
+      2
+     ],
+     "bbox": [
+      [
+       60.7,
+       701.9,
+       84.2,
+       710.5
+      ],
+      [
+       136.7,
+       701.9,
+       151.4,
+       710.5
+      ],
+      [
+       188.7,
+       701.9,
+       203.4,
+       710.5
+      ],
+      [
+       235.7,
+       701.9,
+       250.4,
+       710.5
+      ],
+      [
+       295.7,
+       701.9,
+       310.4,
+       710.5
+      ],
+      [
+       353.7,
+       701.9,
+       368.4,
+       710.5
+      ],
+      [
+       402.7,
+       701.9,
+       417.4,
+       710.5
+      ],
+      [
+       458.7,
+       701.9,
+       473.4,
+       710.5
+      ],
+      [
+       511.7,
+       701.9,
+       526.4,
+       710.5
+      ]
+     ]
+    },
+    {
+     "text": "Kendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35",
+     "pdf_page": 2,
+     "found": true,
+     "pages_found": [
+      2
+     ],
+     "bbox": [
+      [
+       60.7,
+       713.4,
+       84.6,
+       722.0
+      ],
+      [
+       86.2,
+       713.4,
+       119.4,
+       722.0
+      ],
+      [
+       136.7,
+       713.4,
+       151.4,
+       722.0
+      ],
+      [
+       188.7,
+       713.4,
+       203.4,
+       722.0
+      ],
+      [
+       235.7,
+       713.4,
+       250.4,
+       722.0
+      ],
+      [
+       295.7,
+       713.4,
+       310.4,
+       722.0
+      ],
+      [
+       353.7,
+       713.4,
+       368.4,
+       722.0
+      ],
+      [
+       402.7,
+       713.4,
+       417.4,
+       722.0
+      ],
+      [
+       458.7,
+       713.4,
+       473.4,
+       722.0
+      ],
+      [
+       511.7,
+       713.4,
+       526.4,
+       722.0
+      ]
+     ]
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Results prose highlights 61% raw agreement and Kendall coefficient 0.35 as fair agreement but omits the overall weighted kappa of 0.13 (slight) shown in Table 1.",
+   "flags": [
+    "number_not_in_numbers_list"
+   ],
+   "numbers_list_gaps": {
+    "missing": [
+     "307"
+    ],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F2",
+   "tier": "primary",
+   "tier_reason": "Directly measures GPT-4 versus human reviewer agreement on ROBINS-I Domain 1 (confounding).",
+   "answers_QUE": [
+    "Q1",
+    "Q4"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "For ROBINS-I Domain 1 (confounding), GPT-4 and Cochrane reviewers achieved 47% raw per cent agreement, 0.07 weighted Cohen's kappa (slight), and 0.38 Kendall's τ coefficient (fair).",
+   "P": "307 unique non-randomised studies of interventions in medicine included in 36 published Cochrane systematic reviews with full ROBINS-I assessments",
+   "I": "GPT-4 accessed via ChatGPT Plus using iteratively developed zero-shot prompts on Methods and Results text extracted from PDFs converted to Word files",
+   "C": "Original ROBINS-I Domain 1 ordinal judgements by pairs of independent human Cochrane review authors",
+   "O": "Inter-rater agreement on ROBINS-I Domain 1 (confounding) measured by raw per cent agreement, weighted Cohen's kappa, and Kendall's τ",
+   "S": "Cross-sectional methodological case study evaluating inter-rater agreement",
+   "T": "AI assessments conducted between 14 August 2023 and 21 August 2023 (search and study publication dates: Not reported)",
+   "numbers": [
+    {
+     "label": "D1 raw per cent agreement",
+     "value": "47",
+     "unit": "%",
+     "printed_page": "2",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "Per cent agreements",
+     "column": "D1: confounding"
+    },
+    {
+     "label": "D1 weighted Cohen's kappa",
+     "value": "0.07",
+     "unit": "kappa",
+     "printed_page": "2",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "Kappas",
+     "column": "D1: confounding"
+    },
+    {
+     "label": "D1 Kendall coefficient",
+     "value": "0.38",
+     "unit": "Kendall's tau",
+     "printed_page": "2",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "Kendall coefficient",
+     "column": "D1: confounding"
+    }
+   ],
+   "spans": [
+    {
+     "text": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%",
+     "pdf_page": 2,
+     "found": true,
+     "pages_found": [
+      2
+     ],
+     "bbox": [
+      [
+       60.7,
+       690.4,
+       71.1,
+       699.0
+      ],
+      [
+       72.7,
+       690.4,
+       86.3,
+       699.0
+      ],
+      [
+       87.9,
+       690.4,
+       125.6,
+       699.0
+      ],
+      [
+       136.7,
+       690.4,
+       151.5,
+       699.0
+      ],
+      [
+       188.7,
+       690.4,
+       203.5,
+       699.0
+      ],
+      [
+       235.7,
+       690.4,
+       250.5,
+       699.0
+      ],
+      [
+       295.7,
+       690.4,
+       310.5,
+       699.0
+      ],
+      [
+       353.7,
+       690.4,
+       368.5,
+       699.0
+      ],
+      [
+       402.7,
+       690.4,
+       417.5,
+       699.0
+      ],
+      [
+       458.7,
+       690.4,
+       473.5,
+       699.0
+      ],
+      [
+       511.7,
+       690.4,
+       526.5,
+       699.0
+      ]
+     ]
+    },
+    {
+     "text": "Kappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13",
+     "pdf_page": 2,
+     "found": true,
+     "pages_found": [
+      2
+     ],
+     "bbox": [
+      [
+       60.7,
+       701.9,
+       84.2,
+       710.5
+      ],
+      [
+       136.7,
+       701.9,
+       151.4,
+       710.5
+      ],
+      [
+       188.7,
+       701.9,
+       203.4,
+       710.5
+      ],
+      [
+       235.7,
+       701.9,
+       250.4,
+       710.5
+      ],
+      [
+       295.7,
+       701.9,
+       310.4,
+       710.5
+      ],
+      [
+       353.7,
+       701.9,
+       368.4,
+       710.5
+      ],
+      [
+       402.7,
+       701.9,
+       417.4,
+       710.5
+      ],
+      [
+       458.7,
+       701.9,
+       473.4,
+       710.5
+      ],
+      [
+       511.7,
+       701.9,
+       526.4,
+       710.5
+      ]
+     ]
+    },
+    {
+     "text": "Kendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35",
+     "pdf_page": 2,
+     "found": true,
+     "pages_found": [
+      2
+     ],
+     "bbox": [
+      [
+       60.7,
+       713.4,
+       84.6,
+       722.0
+      ],
+      [
+       86.2,
+       713.4,
+       119.4,
+       722.0
+      ],
+      [
+       136.7,
+       713.4,
+       151.4,
+       722.0
+      ],
+      [
+       188.7,
+       713.4,
+       203.4,
+       722.0
+      ],
+      [
+       235.7,
+       713.4,
+       250.4,
+       722.0
+      ],
+      [
+       295.7,
+       713.4,
+       310.4,
+       722.0
+      ],
+      [
+       353.7,
+       713.4,
+       368.4,
+       722.0
+      ],
+      [
+       402.7,
+       713.4,
+       417.4,
+       722.0
+      ],
+      [
+       458.7,
+       713.4,
+       473.4,
+       722.0
+      ],
+      [
+       511.7,
+       713.4,
+       526.4,
+       722.0
+      ]
+     ]
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Agreement magnitude thresholds are defined in Methods (p. 2) as slight (0–0.20), fair (0.21–0.40), moderate (0.41–0.60, printed as 0.41–60), substantial (0.61–0.80), and almost perfect (0.81–1.0).",
+   "flags": [],
+   "numbers_list_gaps": {
+    "missing": [],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F3",
+   "tier": "primary",
+   "tier_reason": "Directly measures GPT-4 versus human reviewer agreement on ROBINS-I Domain 2 (participant selection).",
+   "answers_QUE": [
+    "Q1",
+    "Q4"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "For ROBINS-I Domain 2 (participant selection), GPT-4 and Cochrane reviewers achieved 46% raw per cent agreement, 0.28 weighted Cohen's kappa (fair, highest kappa across all domains), and 0.54 Kendall's τ coefficient (moderate, highest Kendall's τ across all domains).",
+   "P": "307 unique non-randomised studies of interventions in medicine included in 36 published Cochrane systematic reviews with full ROBINS-I assessments",
+   "I": "GPT-4 accessed via ChatGPT Plus using iteratively developed zero-shot prompts on Methods and Results text extracted from PDFs converted to Word files",
+   "C": "Original ROBINS-I Domain 2 ordinal judgements by pairs of independent human Cochrane review authors",
+   "O": "Inter-rater agreement on ROBINS-I Domain 2 (participant selection) measured by raw per cent agreement, weighted Cohen's kappa, and Kendall's τ",
+   "S": "Cross-sectional methodological case study evaluating inter-rater agreement",
+   "T": "AI assessments conducted between 14 August 2023 and 21 August 2023 (search and study publication dates: Not reported)",
+   "numbers": [
+    {
+     "label": "D2 raw per cent agreement",
+     "value": "46",
+     "unit": "%",
+     "printed_page": "2",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "Per cent agreements",
+     "column": "D2: participant selection"
+    },
+    {
+     "label": "D2 weighted Cohen's kappa",
+     "value": "0.28",
+     "unit": "kappa",
+     "printed_page": "2",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "Kappas",
+     "column": "D2: participant selection"
+    },
+    {
+     "label": "D2 Kendall coefficient",
+     "value": "0.54",
+     "unit": "Kendall's tau",
+     "printed_page": "2",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "Kendall coefficient",
+     "column": "D2: participant selection"
+    }
+   ],
+   "spans": [
+    {
+     "text": "Kendall agreement coefficient was highest for the domains of ‘Participant Selection’, ‘Missing Data’ and ‘Measurement of Outcomes’, suggesting moderate agreement in these domains.",
+     "pdf_page": 2,
+     "found": true,
+     "pages_found": [
+      1,
+      2
+     ],
+     "bbox": [
+      [
+       318.6,
+       322.0,
+       345.6,
+       332.2
+      ],
+      [
+       166.6,
+       333.0,
+       203.6,
+       343.2
+      ],
+      [
+       205.9,
+       333.0,
+       243.3,
+       343.2
+      ],
+      [
+       245.6,
+       333.0,
+       259.2,
+       343.2
+      ],
+      [
+       261.5,
+       333.0,
+       287.2,
+       343.2
+      ],
+      [
+       289.5,
+       333.0,
+       299.8,
+       343.2
+      ],
+      [
+       302.1,
+       333.0,
+       313.1,
+       343.2
+      ],
+      [
+       315.5,
+       333.0,
+       345.6,
+       343.2
+      ],
+      [
+       166.6,
+       344.0,
+       173.8,
+       354.2
+      ],
+      [
+       180.5,
+       344.0,
+       221.1,
+       354.2
+      ],
+      [
+       227.8,
+       344.0,
+       264.3,
+       354.2
+      ],
+      [
+       271.0,
+       344.0,
+       300.6,
+       354.2
+      ],
+      [
+       307.3,
+       344.0,
+       325.7,
+       354.2
+      ],
+      [
+       332.4,
+       344.0,
+       345.6,
+       354.2
+      ],
+      [
+       166.6,
+       355.0,
+       216.2,
+       365.2
+      ],
+      [
+       219.3,
+       355.0,
+       226.6,
+       365.2
+      ],
+      [
+       229.7,
+       355.0,
+       268.4,
+       365.2
+      ],
+      [
+       271.6,
+       355.0,
+       309.5,
+       365.2
+      ],
+      [
+       312.6,
+       355.0,
+       345.6,
+       365.2
+      ],
+      [
+       166.6,
+       366.0,
+       203.6,
+       376.2
+      ],
+      [
+       210.1,
+       366.0,
+       217.2,
+       376.2
+      ],
+      [
+       223.6,
+       366.0,
+       241.7,
+       376.2
+      ],
+      [
+       248.2,
+       366.0,
+       280.3,
+       376.2
+      ]
+     ]
+    },
+    {
+     "text": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%",
+     "pdf_page": 2,
+     "found": true,
+     "pages_found": [
+      2
+     ],
+     "bbox": [
+      [
+       60.7,
+       690.4,
+       71.1,
+       699.0
+      ],
+      [
+       72.7,
+       690.4,
+       86.3,
+       699.0
+      ],
+      [
+       87.9,
+       690.4,
+       125.6,
+       699.0
+      ],
+      [
+       136.7,
+       690.4,
+       151.5,
+       699.0
+      ],
+      [
+       188.7,
+       690.4,
+       203.5,
+       699.0
+      ],
+      [
+       235.7,
+       690.4,
+       250.5,
+       699.0
+      ],
+      [
+       295.7,
+       690.4,
+       310.5,
+       699.0
+      ],
+      [
+       353.7,
+       690.4,
+       368.5,
+       699.0
+      ],
+      [
+       402.7,
+       690.4,
+       417.5,
+       699.0
+      ],
+      [
+       458.7,
+       690.4,
+       473.5,
+       699.0
+      ],
+      [
+       511.7,
+       690.4,
+       526.5,
+       699.0
+      ]
+     ]
+    },
+    {
+     "text": "Kappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13",
+     "pdf_page": 2,
+     "found": true,
+     "pages_found": [
+      2
+     ],
+     "bbox": [
+      [
+       60.7,
+       701.9,
+       84.2,
+       710.5
+      ],
+      [
+       136.7,
+       701.9,
+       151.4,
+       710.5
+      ],
+      [
+       188.7,
+       701.9,
+       203.4,
+       710.5
+      ],
+      [
+       235.7,
+       701.9,
+       250.4,
+       710.5
+      ],
+      [
+       295.7,
+       701.9,
+       310.4,
+       710.5
+      ],
+      [
+       353.7,
+       701.9,
+       368.4,
+       710.5
+      ],
+      [
+       402.7,
+       701.9,
+       417.4,
+       710.5
+      ],
+      [
+       458.7,
+       701.9,
+       473.4,
+       710.5
+      ],
+      [
+       511.7,
+       701.9,
+       526.4,
+       710.5
+      ]
+     ]
+    },
+    {
+     "text": "Kendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35",
+     "pdf_page": 2,
+     "found": true,
+     "pages_found": [
+      2
+     ],
+     "bbox": [
+      [
+       60.7,
+       713.4,
+       84.6,
+       722.0
+      ],
+      [
+       86.2,
+       713.4,
+       119.4,
+       722.0
+      ],
+      [
+       136.7,
+       713.4,
+       151.4,
+       722.0
+      ],
+      [
+       188.7,
+       713.4,
+       203.4,
+       722.0
+      ],
+      [
+       235.7,
+       713.4,
+       250.4,
+       722.0
+      ],
+      [
+       295.7,
+       713.4,
+       310.4,
+       722.0
+      ],
+      [
+       353.7,
+       713.4,
+       368.4,
+       722.0
+      ],
+      [
+       402.7,
+       713.4,
+       417.4,
+       722.0
+      ],
+      [
+       458.7,
+       713.4,
+       473.4,
+       722.0
+      ],
+      [
+       511.7,
+       713.4,
+       526.4,
+       722.0
+      ]
+     ]
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Although prose states kappa was low across all domains, D2 kappa (0.28) reaches the paper's fair range (0.21–0.40) and is the highest kappa in Table 1.",
+   "merged_screenshot": "F3_merged_p1-2.png",
+   "flags": [],
+   "numbers_list_gaps": {
+    "missing": [],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F4",
+   "tier": "primary",
+   "tier_reason": "Directly measures GPT-4 versus human reviewer agreement on ROBINS-I Domain 3 (classification of interventions).",
+   "answers_QUE": [
+    "Q1",
+    "Q4"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "For ROBINS-I Domain 3 (classification of interventions), GPT-4 and Cochrane reviewers achieved the highest raw per cent agreement of any domain at 71%, alongside a weighted Cohen's kappa of 0.10 (slight) and the lowest Kendall's τ coefficient across domains at 0.23 (fair).",
+   "P": "307 unique non-randomised studies of interventions in medicine included in 36 published Cochrane systematic reviews with full ROBINS-I assessments",
+   "I": "GPT-4 accessed via ChatGPT Plus using iteratively developed zero-shot prompts on Methods and Results text extracted from PDFs converted to Word files",
+   "C": "Original ROBINS-I Domain 3 ordinal judgements by pairs of independent human Cochrane review authors",
+   "O": "Inter-rater agreement on ROBINS-I Domain 3 (classification of interventions) measured by raw per cent agreement, weighted Cohen's kappa, and Kendall's τ",
+   "S": "Cross-sectional methodological case study evaluating inter-rater agreement",
+   "T": "AI assessments conducted between 14 August 2023 and 21 August 2023 (search and study publication dates: Not reported)",
+   "numbers": [
+    {
+     "label": "D3 raw per cent agreement",
+     "value": "71",
+     "unit": "%",
+     "printed_page": "2",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "Per cent agreements",
+     "column": "D3: classification of interventions"
+    },
+    {
+     "label": "D3 weighted Cohen's kappa",
+     "value": "0.10",
+     "unit": "kappa",
+     "printed_page": "2",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "Kappas",
+     "column": "D3: classification of interventions"
+    },
+    {
+     "label": "D3 Kendall coefficient",
+     "value": "0.23",
+     "unit": "Kendall's tau",
+     "printed_page": "2",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "Kendall coefficient",
+     "column": "D3: classification of interventions"
+    }
+   ],
+   "spans": [
+    {
+     "text": "Raw per cent agreement was the highest for the domain of ‘Classification of Intervention’.",
+     "pdf_page": 2,
+     "found": true,
+     "pages_found": [
+      2
+     ],
+     "bbox": [
+      [
+       445.9,
+       316.1,
+       461.2,
+       326.3
+      ],
+      [
+       465.9,
+       316.1,
+       477.1,
+       326.3
+      ],
+      [
+       481.8,
+       316.1,
+       496.8,
+       326.3
+      ],
+      [
+       501.6,
+       316.1,
+       538.6,
+       326.3
+      ],
+      [
+       304.6,
+       327.1,
+       318.2,
+       337.3
+      ],
+      [
+       322.5,
+       327.1,
+       333.5,
+       337.3
+      ],
+      [
+       337.8,
+       327.1,
+       363.4,
+       337.3
+      ],
+      [
+       367.7,
+       327.1,
+       378.0,
+       337.3
+      ],
+      [
+       382.2,
+       327.1,
+       393.3,
+       337.3
+      ],
+      [
+       397.5,
+       327.1,
+       424.3,
+       337.3
+      ],
+      [
+       428.6,
+       327.1,
+       435.8,
+       337.3
+      ],
+      [
+       440.1,
+       327.1,
+       489.7,
+       337.3
+      ],
+      [
+       494.0,
+       327.1,
+       501.2,
+       337.3
+      ],
+      [
+       505.5,
+       327.1,
+       538.6,
+       337.3
+      ],
+      [
+       304.6,
+       338.1,
+       321.7,
+       348.3
+      ]
+     ]
+    },
+    {
+     "text": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%",
+     "pdf_page": 2,
+     "found": true,
+     "pages_found": [
+      2
+     ],
+     "bbox": [
+      [
+       60.7,
+       690.4,
+       71.1,
+       699.0
+      ],
+      [
+       72.7,
+       690.4,
+       86.3,
+       699.0
+      ],
+      [
+       87.9,
+       690.4,
+       125.6,
+       699.0
+      ],
+      [
+       136.7,
+       690.4,
+       151.5,
+       699.0
+      ],
+      [
+       188.7,
+       690.4,
+       203.5,
+       699.0
+      ],
+      [
+       235.7,
+       690.4,
+       250.5,
+       699.0
+      ],
+      [
+       295.7,
+       690.4,
+       310.5,
+       699.0
+      ],
+      [
+       353.7,
+       690.4,
+       368.5,
+       699.0
+      ],
+      [
+       402.7,
+       690.4,
+       417.5,
+       699.0
+      ],
+      [
+       458.7,
+       690.4,
+       473.5,
+       699.0
+      ],
+      [
+       511.7,
+       690.4,
+       526.5,
+       699.0
+      ]
+     ]
+    },
+    {
+     "text": "Kappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13",
+     "pdf_page": 2,
+     "found": true,
+     "pages_found": [
+      2
+     ],
+     "bbox": [
+      [
+       60.7,
+       701.9,
+       84.2,
+       710.5
+      ],
+      [
+       136.7,
+       701.9,
+       151.4,
+       710.5
+      ],
+      [
+       188.7,
+       701.9,
+       203.4,
+       710.5
+      ],
+      [
+       235.7,
+       701.9,
+       250.4,
+       710.5
+      ],
+      [
+       295.7,
+       701.9,
+       310.4,
+       710.5
+      ],
+      [
+       353.7,
+       701.9,
+       368.4,
+       710.5
+      ],
+      [
+       402.7,
+       701.9,
+       417.4,
+       710.5
+      ],
+      [
+       458.7,
+       701.9,
+       473.4,
+       710.5
+      ],
+      [
+       511.7,
+       701.9,
+       526.4,
+       710.5
+      ]
+     ]
+    },
+    {
+     "text": "Kendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35",
+     "pdf_page": 2,
+     "found": true,
+     "pages_found": [
+      2
+     ],
+     "bbox": [
+      [
+       60.7,
+       713.4,
+       84.6,
+       722.0
+      ],
+      [
+       86.2,
+       713.4,
+       119.4,
+       722.0
+      ],
+      [
+       136.7,
+       713.4,
+       151.4,
+       722.0
+      ],
+      [
+       188.7,
+       713.4,
+       203.4,
+       722.0
+      ],
+      [
+       235.7,
+       713.4,
+       250.4,
+       722.0
+      ],
+      [
+       295.7,
+       713.4,
+       310.4,
+       722.0
+      ],
+      [
+       353.7,
+       713.4,
+       368.4,
+       722.0
+      ],
+      [
+       402.7,
+       713.4,
+       417.4,
+       722.0
+      ],
+      [
+       458.7,
+       713.4,
+       473.4,
+       722.0
+      ],
+      [
+       511.7,
+       713.4,
+       526.4,
+       722.0
+      ]
+     ]
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Despite having the highest raw per cent agreement (71%), D3 has the lowest Kendall's τ (0.23) of any domain in Table 1.",
+   "flags": [],
+   "numbers_list_gaps": {
+    "missing": [],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F5",
+   "tier": "primary",
+   "tier_reason": "Directly measures GPT-4 versus human reviewer agreement on ROBINS-I Domain 4 (deviations from intended interventions).",
+   "answers_QUE": [
+    "Q1",
+    "Q4"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "For ROBINS-I Domain 4 (deviations from intended interventions), GPT-4 and Cochrane reviewers achieved the lowest raw per cent agreement (31%) and lowest weighted Cohen's kappa (0.02, slight) across all domains, but a Kendall's τ coefficient of 0.43 (moderate).",
+   "P": "307 unique non-randomised studies of interventions in medicine included in 36 published Cochrane systematic reviews with full ROBINS-I assessments",
+   "I": "GPT-4 accessed via ChatGPT Plus using iteratively developed zero-shot prompts on Methods and Results text extracted from PDFs converted to Word files",
+   "C": "Original ROBINS-I Domain 4 ordinal judgements by pairs of independent human Cochrane review authors",
+   "O": "Inter-rater agreement on ROBINS-I Domain 4 (deviations from intended interventions) measured by raw per cent agreement, weighted Cohen's kappa, and Kendall's τ",
+   "S": "Cross-sectional methodological case study evaluating inter-rater agreement",
+   "T": "AI assessments conducted between 14 August 2023 and 21 August 2023 (search and study publication dates: Not reported)",
+   "numbers": [
+    {
+     "label": "D4 raw per cent agreement",
+     "value": "31",
+     "unit": "%",
+     "printed_page": "2",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "Per cent agreements",
+     "column": "D4: deviations from intended interventions"
+    },
+    {
+     "label": "D4 weighted Cohen's kappa",
+     "value": "0.02",
+     "unit": "kappa",
+     "printed_page": "2",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "Kappas",
+     "column": "D4: deviations from intended interventions"
+    },
+    {
+     "label": "D4 Kendall coefficient",
+     "value": "0.43",
+     "unit": "Kendall's tau",
+     "printed_page": "2",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "Kendall coefficient",
+     "column": "D4: deviations from intended interventions"
+    }
+   ],
+   "spans": [
+    {
+     "text": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%",
+     "pdf_page": 2,
+     "found": true,
+     "pages_found": [
+      2
+     ],
+     "bbox": [
+      [
+       60.7,
+       690.4,
+       71.1,
+       699.0
+      ],
+      [
+       72.7,
+       690.4,
+       86.3,
+       699.0
+      ],
+      [
+       87.9,
+       690.4,
+       125.6,
+       699.0
+      ],
+      [
+       136.7,
+       690.4,
+       151.5,
+       699.0
+      ],
+      [
+       188.7,
+       690.4,
+       203.5,
+       699.0
+      ],
+      [
+       235.7,
+       690.4,
+       250.5,
+       699.0
+      ],
+      [
+       295.7,
+       690.4,
+       310.5,
+       699.0
+      ],
+      [
+       353.7,
+       690.4,
+       368.5,
+       699.0
+      ],
+      [
+       402.7,
+       690.4,
+       417.5,
+       699.0
+      ],
+      [
+       458.7,
+       690.4,
+       473.5,
+       699.0
+      ],
+      [
+       511.7,
+       690.4,
+       526.5,
+       699.0
+      ]
+     ]
+    },
+    {
+     "text": "Kappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13",
+     "pdf_page": 2,
+     "found": true,
+     "pages_found": [
+      2
+     ],
+     "bbox": [
+      [
+       60.7,
+       701.9,
+       84.2,
+       710.5
+      ],
+      [
+       136.7,
+       701.9,
+       151.4,
+       710.5
+      ],
+      [
+       188.7,
+       701.9,
+       203.4,
+       710.5
+      ],
+      [
+       235.7,
+       701.9,
+       250.4,
+       710.5
+      ],
+      [
+       295.7,
+       701.9,
+       310.4,
+       710.5
+      ],
+      [
+       353.7,
+       701.9,
+       368.4,
+       710.5
+      ],
+      [
+       402.7,
+       701.9,
+       417.4,
+       710.5
+      ],
+      [
+       458.7,
+       701.9,
+       473.4,
+       710.5
+      ],
+      [
+       511.7,
+       701.9,
+       526.4,
+       710.5
+      ]
+     ]
+    },
+    {
+     "text": "Kendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35",
+     "pdf_page": 2,
+     "found": true,
+     "pages_found": [
+      2
+     ],
+     "bbox": [
+      [
+       60.7,
+       713.4,
+       84.6,
+       722.0
+      ],
+      [
+       86.2,
+       713.4,
+       119.4,
+       722.0
+      ],
+      [
+       136.7,
+       713.4,
+       151.4,
+       722.0
+      ],
+      [
+       188.7,
+       713.4,
+       203.4,
+       722.0
+      ],
+      [
+       235.7,
+       713.4,
+       250.4,
+       722.0
+      ],
+      [
+       295.7,
+       713.4,
+       310.4,
+       722.0
+      ],
+      [
+       353.7,
+       713.4,
+       368.4,
+       722.0
+      ],
+      [
+       402.7,
+       713.4,
+       417.4,
+       722.0
+      ],
+      [
+       458.7,
+       713.4,
+       473.4,
+       722.0
+      ],
+      [
+       511.7,
+       713.4,
+       526.4,
+       722.0
+      ]
+     ]
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Results prose only names D2, D5, and D6 as showing moderate Kendall agreement, though D4 (0.43) also falls within the paper's moderate threshold (0.41–0.60).",
+   "flags": [],
+   "numbers_list_gaps": {
+    "missing": [],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F6",
+   "tier": "primary",
+   "tier_reason": "Directly measures GPT-4 versus human reviewer agreement on ROBINS-I Domain 5 (missing data).",
+   "answers_QUE": [
+    "Q1",
+    "Q4"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "For ROBINS-I Domain 5 (missing data), GPT-4 and Cochrane reviewers achieved 37% raw per cent agreement, 0.14 weighted Cohen's kappa (slight), and 0.49 Kendall's τ coefficient (moderate, second highest across domains).",
+   "P": "307 unique non-randomised studies of interventions in medicine included in 36 published Cochrane systematic reviews with full ROBINS-I assessments",
+   "I": "GPT-4 accessed via ChatGPT Plus using iteratively developed zero-shot prompts on Methods and Results text extracted from PDFs converted to Word files",
+   "C": "Original ROBINS-I Domain 5 ordinal judgements by pairs of independent human Cochrane review authors",
+   "O": "Inter-rater agreement on ROBINS-I Domain 5 (missing data) measured by raw per cent agreement, weighted Cohen's kappa, and Kendall's τ",
+   "S": "Cross-sectional methodological case study evaluating inter-rater agreement",
+   "T": "AI assessments conducted between 14 August 2023 and 21 August 2023 (search and study publication dates: Not reported)",
+   "numbers": [
+    {
+     "label": "D5 raw per cent agreement",
+     "value": "37",
+     "unit": "%",
+     "printed_page": "2",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "Per cent agreements",
+     "column": "D5: missing data"
+    },
+    {
+     "label": "D5 weighted Cohen's kappa",
+     "value": "0.14",
+     "unit": "kappa",
+     "printed_page": "2",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "Kappas",
+     "column": "D5: missing data"
+    },
+    {
+     "label": "D5 Kendall coefficient",
+     "value": "0.49",
+     "unit": "Kendall's tau",
+     "printed_page": "2",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "Kendall coefficient",
+     "column": "D5: missing data"
+    }
+   ],
+   "spans": [
+    {
+     "text": "Kendall agreement coefficient was highest for the domains of ‘Participant Selection’, ‘Missing Data’ and ‘Measurement of Outcomes’, suggesting moderate agreement in these domains.",
+     "pdf_page": 2,
+     "found": true,
+     "pages_found": [
+      1,
+      2
+     ],
+     "bbox": [
+      [
+       318.6,
+       322.0,
+       345.6,
+       332.2
+      ],
+      [
+       166.6,
+       333.0,
+       203.6,
+       343.2
+      ],
+      [
+       205.9,
+       333.0,
+       243.3,
+       343.2
+      ],
+      [
+       245.6,
+       333.0,
+       259.2,
+       343.2
+      ],
+      [
+       261.5,
+       333.0,
+       287.2,
+       343.2
+      ],
+      [
+       289.5,
+       333.0,
+       299.8,
+       343.2
+      ],
+      [
+       302.1,
+       333.0,
+       313.1,
+       343.2
+      ],
+      [
+       315.5,
+       333.0,
+       345.6,
+       343.2
+      ],
+      [
+       166.6,
+       344.0,
+       173.8,
+       354.2
+      ],
+      [
+       180.5,
+       344.0,
+       221.1,
+       354.2
+      ],
+      [
+       227.8,
+       344.0,
+       264.3,
+       354.2
+      ],
+      [
+       271.0,
+       344.0,
+       300.6,
+       354.2
+      ],
+      [
+       307.3,
+       344.0,
+       325.7,
+       354.2
+      ],
+      [
+       332.4,
+       344.0,
+       345.6,
+       354.2
+      ],
+      [
+       166.6,
+       355.0,
+       216.2,
+       365.2
+      ],
+      [
+       219.3,
+       355.0,
+       226.6,
+       365.2
+      ],
+      [
+       229.7,
+       355.0,
+       268.4,
+       365.2
+      ],
+      [
+       271.6,
+       355.0,
+       309.5,
+       365.2
+      ],
+      [
+       312.6,
+       355.0,
+       345.6,
+       365.2
+      ],
+      [
+       166.6,
+       366.0,
+       203.6,
+       376.2
+      ],
+      [
+       210.1,
+       366.0,
+       217.2,
+       376.2
+      ],
+      [
+       223.6,
+       366.0,
+       241.7,
+       376.2
+      ],
+      [
+       248.2,
+       366.0,
+       280.3,
+       376.2
+      ]
+     ]
+    },
+    {
+     "text": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%",
+     "pdf_page": 2,
+     "found": true,
+     "pages_found": [
+      2
+     ],
+     "bbox": [
+      [
+       60.7,
+       690.4,
+       71.1,
+       699.0
+      ],
+      [
+       72.7,
+       690.4,
+       86.3,
+       699.0
+      ],
+      [
+       87.9,
+       690.4,
+       125.6,
+       699.0
+      ],
+      [
+       136.7,
+       690.4,
+       151.5,
+       699.0
+      ],
+      [
+       188.7,
+       690.4,
+       203.5,
+       699.0
+      ],
+      [
+       235.7,
+       690.4,
+       250.5,
+       699.0
+      ],
+      [
+       295.7,
+       690.4,
+       310.5,
+       699.0
+      ],
+      [
+       353.7,
+       690.4,
+       368.5,
+       699.0
+      ],
+      [
+       402.7,
+       690.4,
+       417.5,
+       699.0
+      ],
+      [
+       458.7,
+       690.4,
+       473.5,
+       699.0
+      ],
+      [
+       511.7,
+       690.4,
+       526.5,
+       699.0
+      ]
+     ]
+    },
+    {
+     "text": "Kappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13",
+     "pdf_page": 2,
+     "found": true,
+     "pages_found": [
+      2
+     ],
+     "bbox": [
+      [
+       60.7,
+       701.9,
+       84.2,
+       710.5
+      ],
+      [
+       136.7,
+       701.9,
+       151.4,
+       710.5
+      ],
+      [
+       188.7,
+       701.9,
+       203.4,
+       710.5
+      ],
+      [
+       235.7,
+       701.9,
+       250.4,
+       710.5
+      ],
+      [
+       295.7,
+       701.9,
+       310.4,
+       710.5
+      ],
+      [
+       353.7,
+       701.9,
+       368.4,
+       710.5
+      ],
+      [
+       402.7,
+       701.9,
+       417.4,
+       710.5
+      ],
+      [
+       458.7,
+       701.9,
+       473.4,
+       710.5
+      ],
+      [
+       511.7,
+       701.9,
+       526.4,
+       710.5
+      ]
+     ]
+    },
+    {
+     "text": "Kendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35",
+     "pdf_page": 2,
+     "found": true,
+     "pages_found": [
+      2
+     ],
+     "bbox": [
+      [
+       60.7,
+       713.4,
+       84.6,
+       722.0
+      ],
+      [
+       86.2,
+       713.4,
+       119.4,
+       722.0
+      ],
+      [
+       136.7,
+       713.4,
+       151.4,
+       722.0
+      ],
+      [
+       188.7,
+       713.4,
+       203.4,
+       722.0
+      ],
+      [
+       235.7,
+       713.4,
+       250.4,
+       722.0
+      ],
+      [
+       295.7,
+       713.4,
+       310.4,
+       722.0
+      ],
+      [
+       353.7,
+       713.4,
+       368.4,
+       722.0
+      ],
+      [
+       402.7,
+       713.4,
+       417.4,
+       722.0
+      ],
+      [
+       458.7,
+       713.4,
+       473.4,
+       722.0
+      ],
+      [
+       511.7,
+       713.4,
+       526.4,
+       722.0
+      ]
+     ]
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "",
+   "merged_screenshot": "F6_merged_p1-2.png",
+   "flags": [],
+   "numbers_list_gaps": {
+    "missing": [],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F7",
+   "tier": "primary",
+   "tier_reason": "Directly measures GPT-4 versus human reviewer agreement on ROBINS-I Domain 6 (measurement of outcomes).",
+   "answers_QUE": [
+    "Q1",
+    "Q4"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "For ROBINS-I Domain 6 (measurement of outcomes), GPT-4 and Cochrane reviewers achieved 42% raw per cent agreement, 0.15 weighted Cohen's kappa (slight), and 0.46 Kendall's τ coefficient (moderate, third highest across domains).",
+   "P": "307 unique non-randomised studies of interventions in medicine included in 36 published Cochrane systematic reviews with full ROBINS-I assessments",
+   "I": "GPT-4 accessed via ChatGPT Plus using iteratively developed zero-shot prompts on Methods and Results text extracted from PDFs converted to Word files",
+   "C": "Original ROBINS-I Domain 6 ordinal judgements by pairs of independent human Cochrane review authors",
+   "O": "Inter-rater agreement on ROBINS-I Domain 6 (measurement of outcomes) measured by raw per cent agreement, weighted Cohen's kappa, and Kendall's τ",
+   "S": "Cross-sectional methodological case study evaluating inter-rater agreement",
+   "T": "AI assessments conducted between 14 August 2023 and 21 August 2023 (search and study publication dates: Not reported)",
+   "numbers": [
+    {
+     "label": "D6 raw per cent agreement",
+     "value": "42",
+     "unit": "%",
+     "printed_page": "2",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "Per cent agreements",
+     "column": "D6: measurement of outcomes"
+    },
+    {
+     "label": "D6 weighted Cohen's kappa",
+     "value": "0.15",
+     "unit": "kappa",
+     "printed_page": "2",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "Kappas",
+     "column": "D6: measurement of outcomes"
+    },
+    {
+     "label": "D6 Kendall coefficient",
+     "value": "0.46",
+     "unit": "Kendall's tau",
+     "printed_page": "2",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "Kendall coefficient",
+     "column": "D6: measurement of outcomes"
+    }
+   ],
+   "spans": [
+    {
+     "text": "Kendall agreement coefficient was highest for the domains of ‘Participant Selection’, ‘Missing Data’ and ‘Measurement of Outcomes’, suggesting moderate agreement in these domains.",
+     "pdf_page": 2,
+     "found": true,
+     "pages_found": [
+      1,
+      2
+     ],
+     "bbox": [
+      [
+       318.6,
+       322.0,
+       345.6,
+       332.2
+      ],
+      [
+       166.6,
+       333.0,
+       203.6,
+       343.2
+      ],
+      [
+       205.9,
+       333.0,
+       243.3,
+       343.2
+      ],
+      [
+       245.6,
+       333.0,
+       259.2,
+       343.2
+      ],
+      [
+       261.5,
+       333.0,
+       287.2,
+       343.2
+      ],
+      [
+       289.5,
+       333.0,
+       299.8,
+       343.2
+      ],
+      [
+       302.1,
+       333.0,
+       313.1,
+       343.2
+      ],
+      [
+       315.5,
+       333.0,
+       345.6,
+       343.2
+      ],
+      [
+       166.6,
+       344.0,
+       173.8,
+       354.2
+      ],
+      [
+       180.5,
+       344.0,
+       221.1,
+       354.2
+      ],
+      [
+       227.8,
+       344.0,
+       264.3,
+       354.2
+      ],
+      [
+       271.0,
+       344.0,
+       300.6,
+       354.2
+      ],
+      [
+       307.3,
+       344.0,
+       325.7,
+       354.2
+      ],
+      [
+       332.4,
+       344.0,
+       345.6,
+       354.2
+      ],
+      [
+       166.6,
+       355.0,
+       216.2,
+       365.2
+      ],
+      [
+       219.3,
+       355.0,
+       226.6,
+       365.2
+      ],
+      [
+       229.7,
+       355.0,
+       268.4,
+       365.2
+      ],
+      [
+       271.6,
+       355.0,
+       309.5,
+       365.2
+      ],
+      [
+       312.6,
+       355.0,
+       345.6,
+       365.2
+      ],
+      [
+       166.6,
+       366.0,
+       203.6,
+       376.2
+      ],
+      [
+       210.1,
+       366.0,
+       217.2,
+       376.2
+      ],
+      [
+       223.6,
+       366.0,
+       241.7,
+       376.2
+      ],
+      [
+       248.2,
+       366.0,
+       280.3,
+       376.2
+      ]
+     ]
+    },
+    {
+     "text": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%",
+     "pdf_page": 2,
+     "found": true,
+     "pages_found": [
+      2
+     ],
+     "bbox": [
+      [
+       60.7,
+       690.4,
+       71.1,
+       699.0
+      ],
+      [
+       72.7,
+       690.4,
+       86.3,
+       699.0
+      ],
+      [
+       87.9,
+       690.4,
+       125.6,
+       699.0
+      ],
+      [
+       136.7,
+       690.4,
+       151.5,
+       699.0
+      ],
+      [
+       188.7,
+       690.4,
+       203.5,
+       699.0
+      ],
+      [
+       235.7,
+       690.4,
+       250.5,
+       699.0
+      ],
+      [
+       295.7,
+       690.4,
+       310.5,
+       699.0
+      ],
+      [
+       353.7,
+       690.4,
+       368.5,
+       699.0
+      ],
+      [
+       402.7,
+       690.4,
+       417.5,
+       699.0
+      ],
+      [
+       458.7,
+       690.4,
+       473.5,
+       699.0
+      ],
+      [
+       511.7,
+       690.4,
+       526.5,
+       699.0
+      ]
+     ]
+    },
+    {
+     "text": "Kappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13",
+     "pdf_page": 2,
+     "found": true,
+     "pages_found": [
+      2
+     ],
+     "bbox": [
+      [
+       60.7,
+       701.9,
+       84.2,
+       710.5
+      ],
+      [
+       136.7,
+       701.9,
+       151.4,
+       710.5
+      ],
+      [
+       188.7,
+       701.9,
+       203.4,
+       710.5
+      ],
+      [
+       235.7,
+       701.9,
+       250.4,
+       710.5
+      ],
+      [
+       295.7,
+       701.9,
+       310.4,
+       710.5
+      ],
+      [
+       353.7,
+       701.9,
+       368.4,
+       710.5
+      ],
+      [
+       402.7,
+       701.9,
+       417.4,
+       710.5
+      ],
+      [
+       458.7,
+       701.9,
+       473.4,
+       710.5
+      ],
+      [
+       511.7,
+       701.9,
+       526.4,
+       710.5
+      ]
+     ]
+    },
+    {
+     "text": "Kendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35",
+     "pdf_page": 2,
+     "found": true,
+     "pages_found": [
+      2
+     ],
+     "bbox": [
+      [
+       60.7,
+       713.4,
+       84.6,
+       722.0
+      ],
+      [
+       86.2,
+       713.4,
+       119.4,
+       722.0
+      ],
+      [
+       136.7,
+       713.4,
+       151.4,
+       722.0
+      ],
+      [
+       188.7,
+       713.4,
+       203.4,
+       722.0
+      ],
+      [
+       235.7,
+       713.4,
+       250.4,
+       722.0
+      ],
+      [
+       295.7,
+       713.4,
+       310.4,
+       722.0
+      ],
+      [
+       353.7,
+       713.4,
+       368.4,
+       722.0
+      ],
+      [
+       402.7,
+       713.4,
+       417.4,
+       722.0
+      ],
+      [
+       458.7,
+       713.4,
+       473.4,
+       722.0
+      ],
+      [
+       511.7,
+       713.4,
+       526.4,
+       722.0
+      ]
+     ]
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "",
+   "merged_screenshot": "F7_merged_p1-2.png",
+   "flags": [],
+   "numbers_list_gaps": {
+    "missing": [],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F8",
+   "tier": "primary",
+   "tier_reason": "Directly measures GPT-4 versus human reviewer agreement on ROBINS-I Domain 7 (selective reporting).",
+   "answers_QUE": [
+    "Q1",
+    "Q4"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "For ROBINS-I Domain 7 (selective reporting), GPT-4 and Cochrane reviewers achieved 36% raw per cent agreement, 0.03 weighted Cohen's kappa (slight), and 0.38 Kendall's τ coefficient (fair).",
+   "P": "307 unique non-randomised studies of interventions in medicine included in 36 published Cochrane systematic reviews with full ROBINS-I assessments",
+   "I": "GPT-4 accessed via ChatGPT Plus using iteratively developed zero-shot prompts on Methods and Results text extracted from PDFs converted to Word files",
+   "C": "Original ROBINS-I Domain 7 ordinal judgements by pairs of independent human Cochrane review authors",
+   "O": "Inter-rater agreement on ROBINS-I Domain 7 (selective reporting) measured by raw per cent agreement, weighted Cohen's kappa, and Kendall's τ",
+   "S": "Cross-sectional methodological case study evaluating inter-rater agreement",
+   "T": "AI assessments conducted between 14 August 2023 and 21 August 2023 (search and study publication dates: Not reported)",
+   "numbers": [
+    {
+     "label": "D7 raw per cent agreement",
+     "value": "36",
+     "unit": "%",
+     "printed_page": "2",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "Per cent agreements",
+     "column": "D7: selective reporting"
+    },
+    {
+     "label": "D7 weighted Cohen's kappa",
+     "value": "0.03",
+     "unit": "kappa",
+     "printed_page": "2",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "Kappas",
+     "column": "D7: selective reporting"
+    },
+    {
+     "label": "D7 Kendall coefficient",
+     "value": "0.38",
+     "unit": "Kendall's tau",
+     "printed_page": "2",
+     "pdf_page": 2,
+     "table_or_figure": "Table 1",
+     "row": "Kendall coefficient",
+     "column": "D7: selective reporting"
+    }
+   ],
+   "spans": [
+    {
+     "text": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%",
+     "pdf_page": 2,
+     "found": true,
+     "pages_found": [
+      2
+     ],
+     "bbox": [
+      [
+       60.7,
+       690.4,
+       71.1,
+       699.0
+      ],
+      [
+       72.7,
+       690.4,
+       86.3,
+       699.0
+      ],
+      [
+       87.9,
+       690.4,
+       125.6,
+       699.0
+      ],
+      [
+       136.7,
+       690.4,
+       151.5,
+       699.0
+      ],
+      [
+       188.7,
+       690.4,
+       203.5,
+       699.0
+      ],
+      [
+       235.7,
+       690.4,
+       250.5,
+       699.0
+      ],
+      [
+       295.7,
+       690.4,
+       310.5,
+       699.0
+      ],
+      [
+       353.7,
+       690.4,
+       368.5,
+       699.0
+      ],
+      [
+       402.7,
+       690.4,
+       417.5,
+       699.0
+      ],
+      [
+       458.7,
+       690.4,
+       473.5,
+       699.0
+      ],
+      [
+       511.7,
+       690.4,
+       526.5,
+       699.0
+      ]
+     ]
+    },
+    {
+     "text": "Kappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13",
+     "pdf_page": 2,
+     "found": true,
+     "pages_found": [
+      2
+     ],
+     "bbox": [
+      [
+       60.7,
+       701.9,
+       84.2,
+       710.5
+      ],
+      [
+       136.7,
+       701.9,
+       151.4,
+       710.5
+      ],
+      [
+       188.7,
+       701.9,
+       203.4,
+       710.5
+      ],
+      [
+       235.7,
+       701.9,
+       250.4,
+       710.5
+      ],
+      [
+       295.7,
+       701.9,
+       310.4,
+       710.5
+      ],
+      [
+       353.7,
+       701.9,
+       368.4,
+       710.5
+      ],
+      [
+       402.7,
+       701.9,
+       417.4,
+       710.5
+      ],
+      [
+       458.7,
+       701.9,
+       473.4,
+       710.5
+      ],
+      [
+       511.7,
+       701.9,
+       526.4,
+       710.5
+      ]
+     ]
+    },
+    {
+     "text": "Kendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35",
+     "pdf_page": 2,
+     "found": true,
+     "pages_found": [
+      2
+     ],
+     "bbox": [
+      [
+       60.7,
+       713.4,
+       84.6,
+       722.0
+      ],
+      [
+       86.2,
+       713.4,
+       119.4,
+       722.0
+      ],
+      [
+       136.7,
+       713.4,
+       151.4,
+       722.0
+      ],
+      [
+       188.7,
+       713.4,
+       203.4,
+       722.0
+      ],
+      [
+       235.7,
+       713.4,
+       250.4,
+       722.0
+      ],
+      [
+       295.7,
+       713.4,
+       310.4,
+       722.0
+      ],
+      [
+       353.7,
+       713.4,
+       368.4,
+       722.0
+      ],
+      [
+       402.7,
+       713.4,
+       417.4,
+       722.0
+      ],
+      [
+       458.7,
+       713.4,
+       473.4,
+       722.0
+      ],
+      [
+       511.7,
+       713.4,
+       526.4,
+       722.0
+      ]
+     ]
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "",
+   "flags": [],
+   "numbers_list_gaps": {
+    "missing": [],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F9",
+   "tier": "primary",
+   "tier_reason": "Directly answers the paper's aim of proposing a structured framework for incorporating LLMs into systematic reviews.",
+   "answers_QUE": [
+    "Q2",
+    "Q3"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "The authors propose a four-domain framework for integrating LLMs into systematic review workflows: establishing a rationale, incorporating LLM details into the SR protocol (task definition, model/agent selection, iterative prompt engineering, data entry method, human supervision/remediation, and success metrics), execution (tracking challenges and protocol revisions), and transparent reporting (including model, interface, timestamp, and notifying peer reviewers and editors).",
+   "P": "Systematic reviews in healthcare and medical research",
+   "I": "Structured four-domain framework for integrating LLMs into systematic review workflows",
+   "C": "Not reported",
+   "O": "Methodological workflow domains and reporting elements beyond PRISMA",
+   "S": "Methodological framework development",
+   "T": "Not reported",
+   "numbers": [
+    {
+     "label": "Number of framework domains",
+     "value": "4",
+     "unit": "domains",
+     "printed_page": "2",
+     "pdf_page": 2,
+     "table_or_figure": "Figure 1",
+     "row": "Not reported",
+     "column": "Not reported"
+    }
+   ],
+   "spans": [
+    {
+     "text": "Figure 1 outlines the proposed framework for integrating LLMs into a systematic review workflow. The framework has four domains that relate to establishing a rationale, incorporating LLM in the protocol of the systematic review, execution and reporting.",
+     "pdf_page": 2,
+     "found": true,
+     "pages_found": [
+      2
+     ],
+     "bbox": [
+      [
+       304.6,
+       427.1,
+       327.2,
+       437.3
+      ],
+      [
+       330.8,
+       427.1,
+       335.2,
+       437.3
+      ],
+      [
+       338.8,
+       427.1,
+       367.0,
+       437.3
+      ],
+      [
+       370.6,
+       427.1,
+       381.7,
+       437.3
+      ],
+      [
+       385.3,
+       427.1,
+       417.4,
+       437.3
+      ],
+      [
+       421.1,
+       427.1,
+       459.4,
+       437.3
+      ],
+      [
+       463.0,
+       427.1,
+       473.2,
+       437.3
+      ],
+      [
+       476.8,
+       427.1,
+       516.1,
+       437.3
+      ],
+      [
+       519.7,
+       427.1,
+       538.6,
+       437.3
+      ],
+      [
+       304.6,
+       438.1,
+       318.8,
+       448.3
+      ],
+      [
+       324.1,
+       438.1,
+       328.2,
+       448.3
+      ],
+      [
+       333.4,
+       438.1,
+       370.6,
+       448.3
+      ],
+      [
+       375.9,
+       438.1,
+       399.3,
+       448.3
+      ],
+      [
+       404.6,
+       438.1,
+       439.7,
+       448.3
+      ],
+      [
+       445.0,
+       438.1,
+       457.7,
+       448.3
+      ],
+      [
+       463.0,
+       438.1,
+       501.3,
+       448.3
+      ],
+      [
+       506.5,
+       438.1,
+       518.5,
+       448.3
+      ],
+      [
+       523.8,
+       438.1,
+       538.6,
+       448.3
+      ],
+      [
+       304.6,
+       449.1,
+       334.7,
+       459.3
+      ],
+      [
+       337.1,
+       449.1,
+       351.1,
+       459.3
+      ],
+      [
+       353.5,
+       449.1,
+       373.2,
+       459.3
+      ],
+      [
+       375.6,
+       449.1,
+       382.7,
+       459.3
+      ],
+      [
+       385.1,
+       449.1,
+       427.4,
+       459.3
+      ],
+      [
+       429.8,
+       449.1,
+       433.9,
+       459.3
+      ],
+      [
+       436.3,
+       449.1,
+       469.9,
+       459.3
+      ],
+      [
+       472.2,
+       449.1,
+       520.6,
+       459.3
+      ],
+      [
+       523.0,
+       449.1,
+       538.6,
+       459.3
+      ],
+      [
+       304.6,
+       460.1,
+       311.7,
+       470.3
+      ],
+      [
+       314.3,
+       460.1,
+       325.3,
+       470.3
+      ],
+      [
+       327.8,
+       460.1,
+       357.3,
+       470.3
+      ],
+      [
+       359.8,
+       460.1,
+       367.0,
+       470.3
+      ],
+      [
+       369.6,
+       460.1,
+       380.6,
+       470.3
+      ],
+      [
+       383.1,
+       460.1,
+       420.3,
+       470.3
+      ],
+      [
+       422.8,
+       460.1,
+       447.9,
+       470.3
+      ],
+      [
+       450.4,
+       460.1,
+       485.1,
+       470.3
+      ],
+      [
+       487.6,
+       460.1,
+       500.8,
+       470.3
+      ],
+      [
+       503.4,
+       460.1,
+       538.2,
+       470.3
+      ]
+     ]
+    },
+    {
+     "text": "Importantly, the AI model and interface used need to be explicitly reported along with a timestamp of when AI was used because the output may vary over time for the same input and prompts.",
+     "pdf_page": 3,
+     "found": true,
+     "pages_found": [
+      3
+     ],
+     "bbox": [
+      [
+       128.7,
+       524.4,
+       172.3,
+       534.5
+      ],
+      [
+       175.1,
+       524.4,
+       186.1,
+       534.5
+      ],
+      [
+       189.0,
+       524.4,
+       197.3,
+       534.5
+      ],
+      [
+       200.1,
+       524.4,
+       221.9,
+       534.5
+      ],
+      [
+       224.7,
+       524.4,
+       237.9,
+       534.5
+      ],
+      [
+       240.7,
+       524.4,
+       271.8,
+       534.5
+      ],
+      [
+       274.6,
+       524.4,
+       290.6,
+       534.5
+      ],
+      [
+       56.7,
+       535.4,
+       73.4,
+       545.5
+      ],
+      [
+       77.0,
+       535.4,
+       84.1,
+       545.5
+      ],
+      [
+       87.7,
+       535.4,
+       95.9,
+       545.5
+      ],
+      [
+       99.5,
+       535.4,
+       132.7,
+       545.5
+      ],
+      [
+       136.3,
+       535.4,
+       165.8,
+       545.5
+      ],
+      [
+       169.4,
+       535.4,
+       189.4,
+       545.5
+      ],
+      [
+       193.0,
+       535.4,
+       208.8,
+       545.5
+      ],
+      [
+       212.4,
+       535.4,
+       216.5,
+       545.5
+      ],
+      [
+       220.1,
+       535.4,
+       257.0,
+       545.5
+      ],
+      [
+       260.6,
+       535.4,
+       267.8,
+       545.5
+      ],
+      [
+       271.4,
+       535.4,
+       290.6,
+       545.5
+      ],
+      [
+       56.7,
+       546.4,
+       65.1,
+       556.5
+      ],
+      [
+       67.7,
+       546.4,
+       81.3,
+       556.5
+      ],
+      [
+       84.0,
+       546.4,
+       100.0,
+       556.5
+      ],
+      [
+       102.7,
+       546.4,
+       130.5,
+       556.5
+      ],
+      [
+       133.2,
+       546.4,
+       144.2,
+       556.5
+      ],
+      [
+       146.9,
+       546.4,
+       170.2,
+       556.5
+      ],
+      [
+       172.9,
+       546.4,
+       188.2,
+       556.5
+      ],
+      [
+       190.9,
+       546.4,
+       206.8,
+       556.5
+      ],
+      [
+       209.5,
+       546.4,
+       225.1,
+       556.5
+      ],
+      [
+       227.7,
+       546.4,
+       243.3,
+       556.5
+      ],
+      [
+       246.0,
+       546.4,
+       256.3,
+       556.5
+      ],
+      [
+       258.9,
+       546.4,
+       270.0,
+       556.5
+      ],
+      [
+       272.7,
+       546.4,
+       290.6,
+       556.5
+      ],
+      [
+       304.6,
+       348.4,
+       323.4,
+       358.5
+      ],
+      [
+       326.3,
+       348.4,
+       339.6,
+       358.5
+      ],
+      [
+       342.5,
+       348.4,
+       373.5,
+       358.5
+      ]
+     ]
+    }
+   ],
+   "multi_page": true,
+   "confidence": "high",
+   "notes": "Framework details span Results text on pages 2–3 and Figure 1 on page 3.",
+   "merged_screenshot": "F9_merged_p2-3.png",
+   "flags": [
+    "multi_page"
+   ],
+   "numbers_list_gaps": {
+    "missing": [],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F10",
+   "tier": "primary",
+   "tier_reason": "Directly answers the paper's aim of structuring LLM integration into systematic reviews by defining task types and matched success metrics.",
+   "answers_QUE": [
+    "Q2",
+    "Q3"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "The framework identifies five basic LLM task types in systematic reviews and links each to evaluation metrics: selection (recall, precision), data extraction (proportion of correct items), judgment such as RoB assessment (statistical agreement measures), analysis (comparison with human analysis), and narration/writing (human review, appraisal, editing).",
+   "P": "Systematic reviews in healthcare and medical research",
+   "I": "Taxonomy of LLM tasks and corresponding success metrics within the proposed systematic review integration framework",
+   "C": "Not reported",
+   "O": "Task-specific success metrics for evaluating LLM performance in systematic reviews",
+   "S": "Methodological framework development",
+   "T": "Not reported",
+   "numbers": [
+    {
+     "label": "Number of basic systematic review task types",
+     "value": "5",
+     "unit": "task types",
+     "printed_page": "3",
+     "pdf_page": 3,
+     "table_or_figure": "Figure 1",
+     "row": "Task type",
+     "column": "Metrics"
+    }
+   ],
+   "spans": [
+    {
+     "text": "We identify five basic task types: selection (eg, of included studies), extraction (eg, of study characteristics and outcomes), judgement (eg, RoB assessment), analysis (quantitative and qualitative) and narration/editing (eg, writing a manuscript, abstract or a lay person or executive summary).",
+     "pdf_page": 3,
+     "found": true,
+     "pages_found": [
+      3
+     ],
+     "bbox": [
+      [
+       233.4,
+       359.4,
+       244.4,
+       369.5
+      ],
+      [
+       247.1,
+       359.4,
+       274.6,
+       369.5
+      ],
+      [
+       277.3,
+       359.4,
+       290.7,
+       369.5
+      ],
+      [
+       56.7,
+       370.4,
+       74.7,
+       380.5
+      ],
+      [
+       78.9,
+       370.4,
+       93.2,
+       380.5
+      ],
+      [
+       97.5,
+       370.4,
+       118.6,
+       380.5
+      ],
+      [
+       122.9,
+       370.4,
+       154.1,
+       380.5
+      ],
+      [
+       158.3,
+       370.4,
+       170.9,
+       380.5
+      ],
+      [
+       175.2,
+       370.4,
+       182.4,
+       380.5
+      ],
+      [
+       186.7,
+       370.4,
+       217.1,
+       380.5
+      ],
+      [
+       221.3,
+       370.4,
+       250.2,
+       380.5
+      ],
+      [
+       254.4,
+       370.4,
+       290.6,
+       380.5
+      ],
+      [
+       56.7,
+       381.4,
+       69.3,
+       391.5
+      ],
+      [
+       72.8,
+       381.4,
+       80.1,
+       391.5
+      ],
+      [
+       83.6,
+       381.4,
+       103.0,
+       391.5
+      ],
+      [
+       106.5,
+       381.4,
+       157.1,
+       391.5
+      ],
+      [
+       160.6,
+       381.4,
+       173.8,
+       391.5
+      ],
+      [
+       177.3,
+       381.4,
+       215.5,
+       391.5
+      ],
+      [
+       219.0,
+       381.4,
+       256.5,
+       391.5
+      ],
+      [
+       260.0,
+       381.4,
+       272.6,
+       391.5
+      ],
+      [
+       276.1,
+       381.4,
+       290.6,
+       391.5
+      ],
+      [
+       56.7,
+       392.4,
+       100.2,
+       402.5
+      ],
+      [
+       104.8,
+       392.4,
+       133.4,
+       402.5
+      ],
+      [
+       138.0,
+       392.4,
+       183.2,
+       402.5
+      ],
+      [
+       187.8,
+       392.4,
+       201.1,
+       402.5
+      ],
+      [
+       205.7,
+       392.4,
+       245.8,
+       402.5
+      ],
+      [
+       250.4,
+       392.4,
+       263.7,
+       402.5
+      ],
+      [
+       268.3,
+       392.4,
+       290.6,
+       402.5
+      ],
+      [
+       56.7,
+       403.4,
+       98.5,
+       413.5
+      ],
+      [
+       102.2,
+       403.4,
+       114.8,
+       413.5
+      ],
+      [
+       118.6,
+       403.4,
+       144.3,
+       413.5
+      ],
+      [
+       148.1,
+       403.4,
+       152.2,
+       413.5
+      ],
+      [
+       156.0,
+       403.4,
+       197.7,
+       413.5
+      ],
+      [
+       201.5,
+       403.4,
+       229.5,
+       413.5
+      ],
+      [
+       233.3,
+       403.4,
+       240.7,
+       413.5
+      ],
+      [
+       244.5,
+       403.4,
+       248.6,
+       413.5
+      ],
+      [
+       252.4,
+       403.4,
+       263.3,
+       413.5
+      ],
+      [
+       267.0,
+       403.4,
+       290.7,
+       413.5
+      ],
+      [
+       56.7,
+       414.4,
+       64.1,
+       424.5
+      ],
+      [
+       67.1,
+       414.4,
+       100.8,
+       424.5
+      ],
+      [
+       103.8,
+       414.4,
+       141.2,
+       424.5
+      ]
+     ]
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Task-to-metric mappings are visually depicted in Figure 1 on page 3.",
+   "flags": [],
+   "numbers_list_gaps": {
+    "missing": [],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F11",
+   "tier": "secondary",
+   "tier_reason": "Provides the corpus size and screening funnel that contextualise the sample underlying the ROBINS-I agreement findings.",
+   "answers_QUE": [],
+   "supports": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7",
+    "F8"
+   ],
+   "section": "Results",
+   "statement": "The initial Scopus search identified 98 Cochrane systematic reviews citing the ROBINS-I paper, of which 36 provided full ROBINS-I assessments, yielding a deduplicated final sample of 307 unique non-randomised studies.",
+   "P": "Published Cochrane systematic reviews in medicine citing the original ROBINS-I publication and their included non-randomised studies",
+   "I": "Scopus search, screening for full ROBINS-I assessments, and study-level deduplication across systematic reviews",
+   "C": "Not reported",
+   "O": "Number of included Cochrane systematic reviews and unique non-randomised studies",
+   "S": "Cross-sectional methodological case study (screening and inclusion)",
+   "T": "Not reported",
+   "numbers": [
+    {
+     "label": "Initial Cochrane SRs identified",
+     "value": "98",
+     "unit": "systematic reviews",
+     "printed_page": "2",
+     "pdf_page": 2,
+     "table_or_figure": "None",
+     "row": "Not reported",
+     "column": "Not reported"
+    },
+    {
+     "label": "Cochrane SRs with full ROBINS-I assessment",
+     "value": "36",
+     "unit": "systematic reviews",
+     "printed_page": "2",
+     "pdf_page": 2,
+     "table_or_figure": "None",
+     "row": "Not reported",
+     "column": "Not reported"
+    },
+    {
+     "label": "Unique non-randomised studies in final sample",
+     "value": "307",
+     "unit": "studies",
+     "printed_page": "2",
+     "pdf_page": 2,
+     "table_or_figure": "None",
+     "row": "Not reported",
+     "column": "Not reported"
+    }
+   ],
+   "spans": [
+    {
+     "text": "The initial search yielded 98 SRs, from which 36 provided full ROBINS-I assessment. After deduplicating studies that appeared in multiple SRs, we finalised our sample with 307 unique individual studies (online supplemental figure; box 1 and box 2).",
+     "pdf_page": 2,
+     "found": true,
+     "pages_found": [
+      2
+     ],
+     "bbox": [
+      [
+       304.6,
+       238.2,
+       317.4,
+       248.3
+      ],
+      [
+       321.2,
+       238.2,
+       342.1,
+       248.3
+      ],
+      [
+       345.9,
+       238.2,
+       368.4,
+       248.3
+      ],
+      [
+       372.2,
+       238.2,
+       397.7,
+       248.3
+      ],
+      [
+       401.5,
+       238.2,
+       410.3,
+       248.3
+      ],
+      [
+       414.1,
+       238.2,
+       429.1,
+       248.3
+      ],
+      [
+       432.9,
+       238.2,
+       449.9,
+       248.3
+      ],
+      [
+       453.6,
+       238.2,
+       475.1,
+       248.3
+      ],
+      [
+       478.9,
+       238.2,
+       487.7,
+       248.3
+      ],
+      [
+       491.5,
+       238.2,
+       522.6,
+       248.3
+      ],
+      [
+       526.4,
+       238.2,
+       538.6,
+       248.3
+      ],
+      [
+       304.6,
+       249.2,
+       338.8,
+       259.3
+      ],
+      [
+       340.9,
+       249.2,
+       382.0,
+       259.3
+      ],
+      [
+       384.1,
+       249.2,
+       402.3,
+       259.3
+      ],
+      [
+       404.3,
+       249.2,
+       452.7,
+       259.3
+      ],
+      [
+       454.8,
+       249.2,
+       479.2,
+       259.3
+      ],
+      [
+       481.3,
+       249.2,
+       495.3,
+       259.3
+      ],
+      [
+       497.4,
+       249.2,
+       529.4,
+       259.3
+      ],
+      [
+       531.5,
+       249.2,
+       538.6,
+       259.3
+      ],
+      [
+       304.6,
+       260.2,
+       333.9,
+       270.3
+      ],
+      [
+       336.6,
+       260.2,
+       351.5,
+       270.3
+      ],
+      [
+       354.2,
+       260.2,
+       364.1,
+       270.3
+      ],
+      [
+       366.7,
+       260.2,
+       397.0,
+       270.3
+      ],
+      [
+       399.6,
+       260.2,
+       411.6,
+       270.3
+      ],
+      [
+       414.2,
+       260.2,
+       439.0,
+       270.3
+      ],
+      [
+       441.6,
+       260.2,
+       457.4,
+       270.3
+      ],
+      [
+       460.0,
+       260.2,
+       472.8,
+       270.3
+      ],
+      [
+       475.4,
+       260.2,
+       499.8,
+       270.3
+      ],
+      [
+       502.5,
+       260.2,
+       538.5,
+       270.3
+      ],
+      [
+       304.6,
+       271.2,
+       329.1,
+       281.3
+      ],
+      [
+       331.6,
+       271.2,
+       356.3,
+       281.3
+      ],
+      [
+       358.8,
+       271.2,
+       406.1,
+       281.3
+      ],
+      [
+       408.6,
+       271.2,
+       432.1,
+       281.3
+      ],
+      [
+       434.6,
+       271.2,
+       448.0,
+       281.3
+      ],
+      [
+       450.6,
+       271.2,
+       455.0,
+       281.3
+      ],
+      [
+       457.5,
+       271.2,
+       470.7,
+       281.3
+      ],
+      [
+       473.3,
+       271.2,
+       486.6,
+       281.3
+      ],
+      [
+       489.2,
+       271.2,
+       498.0,
+       281.3
+      ]
+     ]
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "",
+   "flags": [],
+   "numbers_list_gaps": {
+    "missing": [],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F12",
+   "tier": "secondary",
+   "tier_reason": "Documents data-entry pilot test failures and token-limit constraints that shaped how study texts were fed to GPT-4 in the case study.",
+   "answers_QUE": [],
+   "supports": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7",
+    "F8"
+   ],
+   "section": "Methods",
+   "statement": "Pilot testing showed that directly uploading study PDFs to GPT-4 via Code Interpreter failed due to fragmented PDF text and poor quality of older PDFs, and pasting full study texts failed due to GPT-4's estimated 2500-word prompt limit, requiring PDF-to-Word conversion and extraction of only Methods and Results sections with truncation where necessary.",
+   "P": "Non-randomised studies of interventions from Cochrane systematic reviews evaluated during pilot testing and execution",
+   "I": "Three data-entry strategies into GPT-4 (direct PDF upload via Code Interpreter, full-text prompt pasting, and copy-pasting Methods and Results from Word-converted PDFs)",
+   "C": "Comparison across data-entry methods for producing sensical ROBINS-I outputs",
+   "O": "Feasibility of text ingestion and generation of sensical ROBINS-I outputs",
+   "S": "Iterative pilot testing within methodological case study",
+   "T": "Between 14 August 2023 and 21 August 2023",
+   "numbers": [
+    {
+     "label": "Estimated GPT-4 prompt word limit",
+     "value": "2500",
+     "unit": "words",
+     "printed_page": "2",
+     "pdf_page": 2,
+     "table_or_figure": "None",
+     "row": "Not reported",
+     "column": "Not reported"
+    }
+   ],
+   "spans": [
+    {
+     "text": "The initial approach involved directly uploading the study PDFs to GPT-4 via the Code Interpreter tool available to Plus users. However, the tool was unable to interpret the fragmented pieces of text from the PDFs.",
+     "pdf_page": 2,
+     "found": true,
+     "pages_found": [
+      2
+     ],
+     "bbox": [
+      [
+       56.7,
+       449.1,
+       69.5,
+       459.3
+      ],
+      [
+       72.7,
+       449.1,
+       93.6,
+       459.3
+      ],
+      [
+       96.8,
+       449.1,
+       129.6,
+       459.3
+      ],
+      [
+       132.8,
+       449.1,
+       163.7,
+       459.3
+      ],
+      [
+       166.9,
+       449.1,
+       193.7,
+       459.3
+      ],
+      [
+       196.9,
+       449.1,
+       232.7,
+       459.3
+      ],
+      [
+       235.9,
+       449.1,
+       246.9,
+       459.3
+      ],
+      [
+       250.1,
+       449.1,
+       269.5,
+       459.3
+      ],
+      [
+       272.7,
+       449.1,
+       290.6,
+       459.3
+      ],
+      [
+       56.7,
+       460.1,
+       63.8,
+       470.3
+      ],
+      [
+       67.7,
+       460.1,
+       90.4,
+       470.3
+      ],
+      [
+       94.4,
+       460.1,
+       105.3,
+       470.3
+      ],
+      [
+       109.2,
+       460.1,
+       120.2,
+       470.3
+      ],
+      [
+       124.2,
+       460.1,
+       141.7,
+       470.3
+      ],
+      [
+       145.6,
+       460.1,
+       183.0,
+       470.3
+      ],
+      [
+       186.9,
+       460.1,
+       200.8,
+       470.3
+      ],
+      [
+       204.7,
+       460.1,
+       236.7,
+       470.3
+      ],
+      [
+       240.7,
+       460.1,
+       247.8,
+       470.3
+      ],
+      [
+       251.7,
+       460.1,
+       266.7,
+       470.3
+      ],
+      [
+       270.6,
+       460.1,
+       290.7,
+       470.3
+      ],
+      [
+       56.7,
+       471.1,
+       89.6,
+       481.3
+      ],
+      [
+       92.8,
+       471.1,
+       103.8,
+       481.3
+      ],
+      [
+       106.9,
+       471.1,
+       120.8,
+       481.3
+      ],
+      [
+       123.9,
+       471.1,
+       137.5,
+       481.3
+      ],
+      [
+       140.6,
+       471.1,
+       164.5,
+       481.3
+      ],
+      [
+       167.7,
+       471.1,
+       174.8,
+       481.3
+      ],
+      [
+       177.9,
+       471.1,
+       208.3,
+       481.3
+      ],
+      [
+       211.4,
+       471.1,
+       222.5,
+       481.3
+      ],
+      [
+       225.6,
+       471.1,
+       266.1,
+       481.3
+      ],
+      [
+       269.2,
+       471.1,
+       290.6,
+       481.3
+      ],
+      [
+       56.7,
+       482.1,
+       64.0,
+       492.3
+      ],
+      [
+       66.5,
+       482.1,
+       80.4,
+       492.3
+      ],
+      [
+       82.9,
+       482.1,
+       99.9,
+       492.3
+      ],
+      [
+       102.5,
+       482.1,
+       113.5,
+       492.3
+      ],
+      [
+       116.0,
+       482.1,
+       136.0,
+       492.3
+      ]
+     ]
+    },
+    {
+     "text": "We then attempted to paste the full text of individual studies in the prompt, however, this was unsuccessful due to the current estimated 2500-word limit for GPT-4 prompts.",
+     "pdf_page": 2,
+     "found": true,
+     "pages_found": [
+      2
+     ],
+     "bbox": [
+      [
+       138.6,
+       482.1,
+       149.6,
+       492.3
+      ],
+      [
+       152.1,
+       482.1,
+       167.9,
+       492.3
+      ],
+      [
+       170.4,
+       482.1,
+       205.7,
+       492.3
+      ],
+      [
+       208.3,
+       482.1,
+       215.4,
+       492.3
+      ],
+      [
+       217.9,
+       482.1,
+       236.2,
+       492.3
+      ],
+      [
+       238.7,
+       482.1,
+       249.8,
+       492.3
+      ],
+      [
+       252.3,
+       482.1,
+       264.4,
+       492.3
+      ],
+      [
+       267.0,
+       482.1,
+       280.8,
+       492.3
+      ],
+      [
+       283.4,
+       482.1,
+       290.6,
+       492.3
+      ],
+      [
+       56.7,
+       493.1,
+       92.8,
+       503.3
+      ],
+      [
+       95.8,
+       493.1,
+       120.2,
+       503.3
+      ],
+      [
+       123.3,
+       493.1,
+       130.4,
+       503.3
+      ],
+      [
+       133.4,
+       493.1,
+       144.5,
+       503.3
+      ],
+      [
+       147.5,
+       493.1,
+       175.2,
+       503.3
+      ],
+      [
+       178.3,
+       493.1,
+       210.1,
+       503.3
+      ],
+      [
+       213.1,
+       493.1,
+       226.1,
+       503.3
+      ],
+      [
+       229.1,
+       493.1,
+       242.7,
+       503.3
+      ],
+      [
+       245.7,
+       493.1,
+       290.6,
+       503.3
+      ],
+      [
+       56.7,
+       504.1,
+       69.5,
+       514.3
+      ],
+      [
+       72.1,
+       504.1,
+       79.2,
+       514.3
+      ],
+      [
+       81.9,
+       504.1,
+       92.9,
+       514.3
+      ],
+      [
+       95.6,
+       504.1,
+       121.1,
+       514.3
+      ],
+      [
+       123.8,
+       504.1,
+       157.7,
+       514.3
+      ],
+      [
+       160.4,
+       504.1,
+       199.4,
+       514.3
+      ],
+      [
+       202.1,
+       504.1,
+       218.7,
+       514.3
+      ],
+      [
+       221.3,
+       504.1,
+       231.6,
+       514.3
+      ],
+      [
+       234.2,
+       504.1,
+       256.9,
+       514.3
+      ],
+      [
+       259.6,
+       504.1,
+       290.6,
+       514.3
+      ]
+     ]
+    },
+    {
+     "text": "We had a challenge with direct PDF or data set uploads due to the LLM token limits and the poor quality of older PDF documents.",
+     "pdf_page": 3,
+     "found": true,
+     "pages_found": [
+      3
+     ],
+     "bbox": [
+      [
+       121.7,
+       673.3,
+       143.3,
+       682.6
+      ],
+      [
+       145.0,
+       673.3,
+       157.1,
+       681.9
+      ],
+      [
+       158.8,
+       673.3,
+       162.6,
+       681.9
+      ],
+      [
+       164.3,
+       673.3,
+       194.9,
+       681.9
+      ],
+      [
+       196.6,
+       673.3,
+       210.3,
+       681.9
+      ],
+      [
+       212.0,
+       673.3,
+       230.2,
+       681.9
+      ],
+      [
+       231.9,
+       673.3,
+       243.8,
+       681.9
+      ],
+      [
+       245.4,
+       673.3,
+       252.0,
+       681.9
+      ],
+      [
+       253.7,
+       673.3,
+       267.8,
+       681.9
+      ],
+      [
+       269.5,
+       673.3,
+       279.3,
+       681.9
+      ],
+      [
+       280.9,
+       673.3,
+       306.5,
+       681.9
+      ],
+      [
+       308.1,
+       673.3,
+       320.2,
+       681.9
+      ],
+      [
+       321.9,
+       673.3,
+       328.2,
+       681.9
+      ],
+      [
+       329.9,
+       673.3,
+       340.3,
+       681.9
+      ],
+      [
+       342.0,
+       673.3,
+       354.8,
+       681.9
+      ],
+      [
+       356.5,
+       673.3,
+       374.4,
+       681.9
+      ],
+      [
+       376.1,
+       673.3,
+       394.0,
+       681.9
+      ],
+      [
+       395.6,
+       673.3,
+       407.7,
+       681.9
+      ],
+      [
+       409.4,
+       673.3,
+       419.7,
+       681.9
+      ],
+      [
+       421.4,
+       673.3,
+       436.2,
+       681.9
+      ],
+      [
+       437.8,
+       673.3,
+       459.8,
+       681.9
+      ],
+      [
+       461.4,
+       673.3,
+       467.7,
+       681.9
+      ],
+      [
+       469.3,
+       673.3,
+       485.7,
+       681.9
+      ],
+      [
+       487.4,
+       673.3,
+       499.4,
+       681.9
+      ],
+      [
+       501.0,
+       673.3,
+       538.5,
+       681.9
+      ]
+     ]
+    }
+   ],
+   "multi_page": true,
+   "confidence": "high",
+   "notes": "Reported in Methods (p. 2) and Table 2 Execution (p. 3); processes of data entry and prompt development were iterative and not prespecified.",
+   "merged_screenshot": "F12_merged_p2-3.png",
+   "flags": [
+    "multi_page"
+   ],
+   "numbers_list_gaps": {
+    "missing": [],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F13",
+   "tier": "secondary",
+   "tier_reason": "Provides operational and temporal metadata (interface and execution dates) needed to interpret reproducibility of GPT-4's ROBINS-I performance.",
+   "answers_QUE": [],
+   "supports": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7",
+    "F8",
+    "F9"
+   ],
+   "section": "Results",
+   "statement": "Applying the proposed framework to the case study documented that GPT-4 was accessed via ChatGPT Plus and executed between 14 August 2023 and 21 August 2023, with peer reviewers and editorial staff informed of LLM use.",
+   "P": "ROBINS-I risk of bias case study of 307 non-randomised studies",
+   "I": "Application of the proposed LLM integration framework (Rationale, Protocol, Execution, Reporting)",
+   "C": "Not reported",
+   "O": "Documented protocol, execution adaptations, and reporting metadata including AI use timestamp",
+   "S": "Case study application of methodological framework",
+   "T": "14 August 2023 to 21 August 2023",
+   "numbers": [],
+   "spans": [
+    {
+     "text": "Time stamp of AI use: between 14 August 2023 and 21 August 2023.",
+     "pdf_page": 3,
+     "found": true,
+     "pages_found": [
+      3
+     ],
+     "bbox": [
+      [
+       121.7,
+       703.8,
+       148.9,
+       713.1
+      ],
+      [
+       150.6,
+       703.9,
+       170.4,
+       712.5
+      ],
+      [
+       172.1,
+       703.9,
+       178.4,
+       712.5
+      ],
+      [
+       180.0,
+       703.9,
+       186.3,
+       712.5
+      ],
+      [
+       188.0,
+       703.9,
+       201.6,
+       712.5
+      ],
+      [
+       203.3,
+       703.9,
+       230.5,
+       712.5
+      ],
+      [
+       232.2,
+       703.9,
+       240.6,
+       712.5
+      ],
+      [
+       242.3,
+       703.9,
+       264.5,
+       712.5
+      ],
+      [
+       266.2,
+       703.9,
+       283.0,
+       712.5
+      ],
+      [
+       284.6,
+       703.9,
+       296.7,
+       712.5
+      ],
+      [
+       298.4,
+       703.9,
+       306.8,
+       712.5
+      ],
+      [
+       308.5,
+       703.9,
+       330.8,
+       712.5
+      ],
+      [
+       332.4,
+       703.9,
+       351.3,
+       712.5
+      ]
+     ]
+    },
+    {
+     "text": "GPT-4 model accessed via the ChatGPT plus version.",
+     "pdf_page": 3,
+     "found": true,
+     "pages_found": [
+      3
+     ],
+     "bbox": [
+      [
+       121.7,
+       623.8,
+       152.1,
+       633.1
+      ],
+      [
+       153.8,
+       623.8,
+       173.7,
+       632.4
+      ],
+      [
+       175.4,
+       623.8,
+       204.5,
+       632.4
+      ],
+      [
+       206.1,
+       623.8,
+       215.3,
+       632.4
+      ],
+      [
+       217.0,
+       623.8,
+       227.3,
+       632.4
+      ],
+      [
+       229.0,
+       623.8,
+       255.8,
+       632.4
+      ],
+      [
+       257.5,
+       623.8,
+       271.2,
+       632.4
+      ],
+      [
+       272.8,
+       623.8,
+       298.1,
+       632.4
+      ]
+     ]
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Exact model checkpoint/version string beyond 'GPT-4 model accessed via the ChatGPT plus version' is not reported.",
+   "flags": [
+    "number_not_in_numbers_list"
+   ],
+   "numbers_list_gaps": {
+    "missing": [
+     "14",
+     "21"
+    ],
+    "no_location": []
+   }
+  }
+ ],
+ "caveats": [
+  {
+   "id": "V1",
+   "section": "Discussion",
+   "text": "Using general-utility LLMs presents operational challenges including handling file types, word token limits, and the quality of prompt engineering.",
+   "applies_to": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7",
+    "F8",
+    "F12"
+   ],
+   "span": {
+    "text": "This work identifies several challenges for using general utility LLM models, such as handling file types, word token limits and the quality of prompt engineering.",
+    "pdf_page": 3
+   },
+   "found": true
+  },
+  {
+   "id": "V2",
+   "section": "Discussion",
+   "text": "Low weighted Cohen's kappa values across all ROBINS-I domains likely reflect a skewed distribution of risk of bias ratings, since kappa adjusts for chance agreement whereas Kendall's τ measures rank association.",
+   "applies_to": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7",
+    "F8"
+   ],
+   "span": {
+    "text": "the skewed distribution of the ratings. Kappa accounts for agreement occurring by chance, while Kendall’s τ measures the strength and direction of the association between two ranked variables.",
+    "pdf_page": 4
+   },
+   "found": true
+  },
+  {
+   "id": "V3",
+   "section": "Discussion",
+   "text": "Cochrane reviewers' ROBINS-I judgements are not a true reference standard and can have poor reliability for certain domains such as confounding.",
+   "applies_to": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7",
+    "F8"
+   ],
+   "span": {
+    "text": "While their RoB assessment is certainly not a reference standard and can be quite poor for some domains such as confounding, the rigorous and multidomain evaluation conducted by pairs of independent reviewers in these reviews makes them a reasonable comparison for novel LLM application.",
+    "pdf_page": 4
+   },
+   "found": true
+  },
+  {
+   "id": "V4",
+   "section": "Discussion",
+   "text": "Cochrane systematic reviews that used ROBINS-I without citing the original ROBINS-I publication would have been missed by the search and excluded from the sample.",
+   "applies_to": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7",
+    "F8",
+    "F11"
+   ],
+   "span": {
+    "text": "It is possible also that some systematic reviews used ROBINS-I but did not cite its original paper and were not included in our sample.",
+    "pdf_page": 4
+   },
+   "found": true
+  },
+  {
+   "id": "V5",
+   "section": "Discussion",
+   "text": "Translating non-English studies with ChatGPT, truncating lengthy text, and converting file formats may have affected GPT-4's risk of bias judgements (note that Discussion states ChatGPT translated a few non-English studies whereas Methods p. 2 states foreign-language studies were provided in their original language).",
+   "applies_to": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7",
+    "F8",
+    "F12"
+   ],
+   "span": {
+    "text": "We also had to use ChatGPT to translate a few studies published in languages other than English, truncate text when it was too lengthy and convert files format, all may have affected RoB judgements.",
+    "pdf_page": 4
+   },
+   "found": true
+  },
+  {
+   "id": "V6",
+   "section": "Practical implications",
+   "text": "LLMs exhibit inconsistent performance (producing different outputs for the same input), a propensity to generate favourable answers, and intrinsic or extrinsic artificial hallucinations, posing major risks in medicine.",
+   "applies_to": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7",
+    "F8",
+    "F9"
+   ],
+   "span": {
+    "text": "LLMs have displayed trends of inconsistency in performance—different output for the same input. LLMs have the propensity to generate favourable answers and to hallucinate. Hallucination is a major threat to the use of LLMs in research.",
+    "pdf_page": 4
+   },
+   "found": true
+  },
+  {
+   "id": "V7",
+   "section": "Results",
+   "text": "LLM outputs may vary over time for the exact same input and prompts, limiting temporal reproducibility unless model, interface, and timestamp are reported.",
+   "applies_to": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7",
+    "F8",
+    "F13"
+   ],
+   "span": {
+    "text": "Importantly, the AI model and interface used need to be explicitly reported along with a timestamp of when AI was used because the output may vary over time for the same input and prompts.",
+    "pdf_page": 3
+   },
+   "found": true
+  }
+ ],
+ "claims": [
+  {
+   "id": "C1",
+   "section": "Discussion",
+   "text": "ChatGPT-4 demonstrates overall fair agreement with Cochrane reviewers when using ROBINS-I to assess risk of bias in non-randomised studies of interventions.",
+   "answers_QUE": [
+    "Q1",
+    "Q4"
+   ],
+   "supports": [
+    "F1"
+   ],
+   "span": {
+    "text": "The current case study suggests an overall fair agreement between Cochrane reviewers and ChatGPT-4 in using ROBINS-I for assessing RoB in non-randomised studies of intervention.",
+    "pdf_page": 3
+   },
+   "found": true
+  },
+  {
+   "id": "C2",
+   "section": "Discussion",
+   "text": "The zero-shot benchmarking results provide a rationale for training risk-of-bias-specific systematic review models.",
+   "answers_QUE": [
+    "Q1",
+    "Q4"
+   ],
+   "supports": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7",
+    "F8"
+   ],
+   "span": {
+    "text": "Nonetheless, our study provides an assessment of zero-shot performance and a rationale for training RoB-specific systematic review models.",
+    "pdf_page": 3
+   },
+   "found": true
+  },
+  {
+   "id": "C3",
+   "section": "Discussion",
+   "text": "The proposed framework for incorporating LLMs into systematic reviews is a starting point given how rapidly the field is evolving.",
+   "answers_QUE": [
+    "Q2",
+    "Q3"
+   ],
+   "supports": [
+    "F9",
+    "F10"
+   ],
+   "span": {
+    "text": "The proposed framework is just a starting point since this field is very dynamic.",
+    "pdf_page": 3
+   },
+   "found": true
+  },
+  {
+   "id": "C4",
+   "section": "Discussion",
+   "text": "Reporting more than one reliability or agreement measure is helpful to evaluate robustness when assessing ordinal risk of bias ratings.",
+   "answers_QUE": [
+    "Q1",
+    "Q4"
+   ],
+   "supports": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7",
+    "F8"
+   ],
+   "span": {
+    "text": "Thus, using more than one measure is helpful to assess the robustness of results.",
+    "pdf_page": 4
+   },
+   "found": true
+  },
+  {
+   "id": "C5",
+   "section": "Conclusion",
+   "text": "Given the observed level of agreement with human reviewers and non-negligible error rate, pairing an LLM with an independent human reviewer remains required at present.",
+   "answers_QUE": [
+    "Q1",
+    "Q4",
+    "Q5"
+   ],
+   "supports": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7",
+    "F8"
+   ],
+   "span": {
+    "text": "Considering the agreement level with a human reviewer in the case study, pairing AI with an independent human reviewer remains required at present.",
+    "pdf_page": 4
+   },
+   "found": true
+  },
+  {
+   "id": "C6",
+   "section": "Conclusion",
+   "text": "Despite limitations, GPT-4's ability to assist in complex tasks under human supervision makes it a promising adjunct tool for risk of bias assessment in systematic reviews.",
+   "answers_QUE": [
+    "Q1",
+    "Q4",
+    "Q5"
+   ],
+   "supports": [
+    "F1",
+    "F3",
+    "F4",
+    "F6",
+    "F7"
+   ],
+   "span": {
+    "text": "While GPT-4 is not without its limitations, its ability to assist in complex tasks under human supervision makes it a promising tool for assessing RoB in systematic reviews.",
+    "pdf_page": 4
+   },
+   "found": true
+  }
+ ],
+ "not_reported": [
+  "Quantitative time measurements or speed comparison between GPT-4 and human reviewers (despite Q5 mentioning time requirements)",
+  "Financial cost of LLM usage (beyond using a ChatGPT Plus subscription)",
+  "Confidence intervals, standard errors, or p-values for raw per cent agreement, weighted Cohen's kappa, and Kendall's τ",
+  "Confusion matrices and category-level distributions of ROBINS-I ratings (Low, Moderate, Serious, Critical, No information)",
+  "Inter-rater reliability among human Cochrane reviewers within the study sample",
+  "Number of foreign-language studies translated or included and number of studies requiring text truncation",
+  "Exact GPT-4 model snapshot/version identifier and decoding parameters (e.g., temperature)",
+  "Date of the Scopus literature search and publication date range of the 36 Cochrane SRs and 307 included studies",
+  "Exact prompt wording (referred to online supplemental appendix, not included in the main PDF)",
+  "Intra-model test-retest consistency (repeat runs of GPT-4 on the same studies)"
+ ]
+}

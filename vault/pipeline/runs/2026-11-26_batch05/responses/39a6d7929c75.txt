@@ -1,0 +1,76 @@
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "page": 4,
+      "quote_start": "The evaluators were asked which of the two",
+      "quote_end": "through a series of one-on-one comparisons.",
+      "locator": "Section 3, Anonymous Human and LLM Evaluation",
+      "reason": "Expert preference captures perceived review quality, and the rubric and seeded-error tests add complementary evidence, but a preferred review is not necessarily more factually accurate or technically sound."
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "page": 4,
+      "quote_start": "To evaluate the quality of the LLM-generated reviews,",
+      "quote_end": "The human reviews were obtained from OpenReview submissions.",
+      "locator": "Section 3, Anonymous Human and LLM Evaluation",
+      "reason": "The 150-paper evaluation with five expert judges supports comparisons among the tested reviewers, but the broader arXiv and Nature deployment does not establish that those results transfer to other disciplines, venues, or model versions."
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "some-concerns",
+      "page": 2,
+      "quote_start": "The supplementary materials consist of 20 Appendices",
+      "quote_end": "papers, review questions and scores, evaluation results, and code.",
+      "locator": "Section 1, Introduction",
+      "reason": "The appendices provide example prompts and ranking code, but the paper does not supply the complete evaluation inputs, comparison labels, and generation settings needed for an exact end-to-end rerun."
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "addressed",
+      "page": 4,
+      "quote_start": "Each paper was randomly assigned two reviewers from",
+      "quote_end": "The human reviews were obtained from OpenReview submissions.",
+      "locator": "Section 3, Anonymous Human and LLM Evaluation",
+      "reason": "Anonymous comparisons on the same paper against actual OpenReview reviews and several alternative LLMs provide relevant baselines for the main reviewer-quality comparison."
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "addressed",
+      "page": 13,
+      "quote_start": "P1, P2, P3, P4, P5 ablate the increasing",
+      "quote_end": "documents used in the GPT-4 context prompt.",
+      "locator": "Appendix D, Review Scores, Figure 14",
+      "reason": "The paper reports score changes and variability across five prompt configurations that sequentially add venue documents, showing how recommendations respond to those additions."
+    },
+    {
+      "signal": "data-repo-check",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "We make the reviews of publicly available arXiv and",
+      "quote_end": "and revise their research papers and improve their quality.",
+      "locator": "Abstract",
+      "reason": "The paper identifies a public site for generated reviews but does not identify a repository containing the exact evaluation sample and its pairwise preference labels."
+    },
+    {
+      "signal": "tripod-7b",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "Reviewers are ranked based on the quality of",
+      "quote_end": "and learn from the top-rated reviews.",
+      "locator": "Section 2, Reviewer Arena, step 4 (Ranking)",
+      "reason": "The paper explains a concrete downstream use for the preference-based ranking: reviewers can benchmark their feedback and learn from reviews judged more useful."
+    },
+    {
+      "signal": "tripod-7c",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "The evaluators were asked which of the two",
+      "quote_end": "two reviews for each paper they preferred.",
+      "locator": "Section 3, Anonymous Human and LLM Evaluation",
+      "reason": "The primary comparison outcome is explicitly defined as the evaluator's choice between two anonymous reviews of the same paper."
+    }
+  ]
+}

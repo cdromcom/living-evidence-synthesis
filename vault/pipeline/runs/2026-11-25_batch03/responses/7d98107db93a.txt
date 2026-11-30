@@ -1,0 +1,29 @@
+```json
+{"ratings": [
+  {"signal": "construct-validity", "rating": "some-concerns", "quote": "A limitation in this work is that due to the token limits on various LLMs, we could not pass complete papers to the LLM through the prompt. Furthermore, because some information in papers is only contained in the figures, GPT-4 also struggled to answer questions relating to them.", "locator": "Section 6, p.48"},
+  {"signal": "internal-validity", "rating": "some-concerns", "quote": "Each entry is manually labeled by one computer science graduate student (first author of the present paper) with a past publication in the NeurIPS conference and experience as workflow chair in a top CS conference.", "locator": "Section 4.1, p.27"},
+  {"signal": "external-validity", "rating": "high-risk", "quote": "To fulfill these constraints, we resorted to handcrafting the papers. However, the quantity of such papers is quite limited, and we advocate for the development of larger datasets specifically tailored for peer review tasks. In our experiments on evaluating checklists, our sample of papers does not represent the full set of papers submitted to the NeurIPS 2022 conference as a large majority of rejected authors did not opt-in for public release of their papers.", "locator": "Section 6, p.49"},
+  {"signal": "statistical-rigor", "rating": "high-risk", "quote": "We queried GPT-4 for three responses per {question, paper} pair, taking the majority vote as the answer and evaluating its correctness against the ground truth label. If all three responses were different, we marked the answer as incorrect. In Table 2, we provide the results for our checklist experiment. We found that compared to the hand-labeled ground truth, GPT-4 achieves 86.6% accuracy across 119 examples.", "locator": "Section 4.2, p.28, Table 2"},
+  {"signal": "reproducibility", "rating": "some-concerns", "quote": "For this section’s experiments, we access the GPT-4 model through ChatGPT (May 3 and May 12 builds) [Ope23a].", "locator": "Section 3.1, p.5"},
+  {"signal": "baseline-adequacy", "rating": "partial", "quote": "In passing, it is worth noting that we subsequently also tried other models—Bard, Vicuna, Koala, Alpaca, LLaMa, Dolly, OpenAssistant, StableLM. For prompting, we used Prompt-Direct. None of these models were able to identify the error in any of the papers.", "locator": "Section 3.2, p.5"},
+  {"signal": "human-baseline", "rating": "not-addressed", "quote": "none", "locator": "none"},
+  {"signal": "train-dev-test", "rating": "partial", "quote": "We initially conducted pilot experiments to choose the model for our experiments. We created a fictitious short paper with an error, and asked several common LLMs to validate the correctness of the claims in it.", "locator": "Appendix A.1, p.53"},
+  {"signal": "ablation-experiments", "rating": "partial", "quote": "Removing this set of questions increases GPT-4’s accuracy to 92.8%, but the 86.6% statistic is more representative across the problems that current LLMs may face when deployed into checklist-verifying roles.", "locator": "Section 4.2, p.29"},
+  {"signal": "prompt-engineering", "rating": "addressed", "quote": "To ensure the LLM takes an objective role rather than that of an author, the system prompt and checklist questions were rephrased to a reviewer point-of-view, referencing the authors in third-person. We provide the checklist and prompts associated with each checklist item in Appendix B.2.", "locator": "Section 4.1, p.28"},
+  {"signal": "confidence-intervals", "rating": "not-addressed", "quote": "none", "locator": "none"},
+  {"signal": "chance-corrected-metrics", "rating": "not-addressed", "quote": "none", "locator": "none"},
+  {"signal": "multiple-comparisons", "rating": "not-addressed", "quote": "none", "locator": "none"},
+  {"signal": "data-leakage", "rating": "partial", "quote": "The papers we selected were published in NeurIPS after the GPT-4 training data cutoff, so it is unlikely that the model had previously seen their checklists.", "locator": "Section 4.1, p.27"},
+  {"signal": "statistical-power", "rating": "not-addressed", "quote": "none", "locator": "none"},
+  {"signal": "effect-size", "rating": "not-addressed", "quote": "none", "locator": "none"},
+  {"signal": "exact-p-values", "rating": "not-addressed", "quote": "none", "locator": "none"},
+  {"signal": "spin", "rating": "partial", "quote": "This rate is comparable to that of human peer reviewers [Bax+98; GGM98; Sch+04; Sch+08].", "locator": "Section 1, p.2"},
+  {"signal": "registration", "rating": "not-disclosed", "quote": "none", "locator": "none"},
+  {"signal": "protocol", "rating": "not-disclosed", "quote": "none", "locator": "none"},
+  {"signal": "ethical-approval", "rating": "not-applicable", "quote": "none", "locator": "none"},
+  {"signal": "funding-disclosure", "rating": "disclosed", "quote": "This work was supported by NSF CAREER 1942124.", "locator": "Acknowledgments, p.49"},
+  {"signal": "coi-disclosure", "rating": "not-disclosed", "quote": "none", "locator": "none"},
+  {"signal": "code-check", "rating": "partial", "quote": "More details on the code implementation, manual labels, the pilot, and all of GPT-4’s responses in the experiment are available at https://github.com/niharshah/ReviewerGPT2023.", "locator": "Section 4.1, p.28"},
+  {"signal": "data-repo-check", "rating": "addressed", "quote": "More details on the code implementation, manual labels, the pilot, and all of GPT-4’s responses in the experiment are available at https://github.com/niharshah/ReviewerGPT2023.", "locator": "Section 4.1, p.28"}
+]}
+```

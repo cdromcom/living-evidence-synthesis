@@ -1,0 +1,90 @@
+{"checks": [
+{"node":"E-F12","claims":[
+{"claim":"32 expert-rated ideas, GPT-4o, DSPy-optimized prompt with reasons","verdict":"supported","words":"32 expert-annotated test ideas ... DSPy-optimized prompt (... idea, most relevant papers, class, reasoning) with gpt-4o"},
+{"claim":"with reasons: accuracy 0.66, precision 0.82, recall 0.58, F1 0.52","verdict":"supported","words":"- with idea, most relevant papers, class, reasoning 0.66 0.82 0.58 0.52"},
+{"claim":"without reasons: accuracy 0.68, F1 0.58","verdict":"supported","words":"DSPy without reasoning (Accuracy 0.68, F1 0.58); F11 span: 0.68 0.83 0.62 0.58"}],
+"overall":"pass","fix":""},
+{"node":"E-F14","claims":[
+{"claim":"GPT-4o with 5 OpenReview idea-review examples on 32 expert-rated ideas","verdict":"supported","words":"gpt-4o with 5 OpenReview in-context idea-review pairs"},
+{"claim":"accuracy 0.59, precision 0.55, recall 0.51, F1 0.43","verdict":"supported","words":"- with idea & review (i.e., reasoning) 0.59 0.55 0.51 0.43 -"},
+{"claim":"checker with full expert examples reached accuracy 0.81 and F1 0.79","verdict":"supported","words":"Expert-labeled in-context examples with papers (Accuracy 0.81, F1 0.79)"}],
+"overall":"pass","fix":""},
+{"node":"E-F15","claims":[
+{"claim":"GPT-4o using only AI Scientist's novelty prompt, 32 ideas, fixed papers","verdict":"supported","words":"AI Scientist novelty assessment prompt (Lu et al., 2024) with gpt-4o; fixed top-10 most relevant papers; only the novelty assessment prompt (not the full retrieval system) was compared"},
+{"claim":"accuracy 0.47, precision 0.55, recall 0.53, F1 0.44, kappa 0.05","verdict":"supported","words":"AI Scientist (Lu et al., 2024) 0.47 0.55 0.53 0.44 0.05"},
+{"claim":"Idea Novelty Checker kappa 0.59","verdict":"supported","words":"Idea Novelty Checker (Accuracy 0.81, F1 0.79, Cohen's Kappa 0.59)"}],
+"overall":"pass","fix":""},
+{"node":"E-F13","claims":[
+{"claim":"TextGRAD with GPT-4o on 32 ideas: accuracy 0.78, precision 0.76, recall 0.76, F1 0.76","verdict":"supported","words":"- with idea, most relevant papers, class 0.78 0.76 0.76 0.76 -"},
+{"claim":"optimization did not improve on the starting prompt","verdict":"supported","words":"The TextGRAD prompt optimiser did not improve upon its initial system prompt."}],
+"overall":"pass","fix":""},
+{"node":"E-F25","claims":[
+{"claim":"58 ideas; SPECTER-2 filtering without reranking shares an average of 7.93 of the top 10 with the full checker","verdict":"supported","words":"Embedding Filtering 7.93 0.84; Average overlap with complete system top-10: 7.93 papers (out of 10)"},
+{"claim":"absolute rank shift among papers on both lists averaged 0.84","verdict":"supported","words":"Average rank shift 0.84 rank positions; mean absolute rank shift among overlapping papers"}],
+"overall":"pass","fix":"Optional: note the prose says 'approximately 30%' of papers differ, which conflicts with the table; the node correctly uses the table value."},
+{"node":"E-F17","claims":[
+{"claim":"GPT-4o with AI Researcher's novelty prompt only, 32 ideas, fixed papers","verdict":"supported","words":"AI Researcher novelty assessment prompt (Si et al., 2024) with GPT-4o; only the novelty prompt (not full retrieval) was compared"},
+{"claim":"accuracy 0.78, precision 0.81, recall 0.74, F1 0.75, kappa 0.52","verdict":"supported","words":"- GPT-4O 0.78 0.81 0.74 0.75 0.52"},
+{"claim":"Idea Novelty Checker kappa 0.59","verdict":"supported","words":"Cohen's Kappa 0.59"}],
+"overall":"pass","fix":""},
+{"node":"E-F6","claims":[
+{"claim":"32 ideas, fixed papers, GPT-4o with 15 expert examples (ideas, papers, labels, reasons)","verdict":"supported","words":"gpt-4o with 15 expert-labeled in-context examples (idea, most relevant papers, class, and reasoning)"},
+{"claim":"led the benchmark against expert consensus","verdict":"supported","words":"achieved the highest overall performance on the 32-idea test set; Underlined as the best-performing row across all five metrics"},
+{"claim":"accuracy 0.81, precision 0.84, recall 0.78, F1 0.79, kappa 0.59","verdict":"supported","words":"- with idea, most relevant papers, class, reasoning 0.81 0.84 0.78 0.79 0.59"}],
+"overall":"pass","fix":""},
+{"node":"E-F9","claims":[
+{"claim":"zero-shot GPT-4o (no prompt examples) on 32 ideas: accuracy 0.68, precision 0.76, recall 0.64, F1 0.65","verdict":"supported","words":"Zero Shot 0.68 0.76 0.64 0.65 -"},
+{"claim":"Idea Novelty Checker accuracy 0.81, F1 0.79","verdict":"supported","words":"Idea Novelty Checker (Accuracy 0.81, F1 0.79)"}],
+"overall":"pass","fix":""},
+{"node":"E-F10","claims":[
+{"claim":"GPT-4o with Anthropic-generated zero-shot prompt: accuracy 0.68, precision 0.70, recall 0.64, F1 0.64","verdict":"supported","words":"+ improved prompt using Anthropic prompt generator 0.68 0.70 0.64 0.64 -"},
+{"claim":"manual prompt tied on accuracy and scored 0.65 F1","verdict":"supported","words":"Manual zero-shot prompt (Accuracy 0.68, F1 0.65)"}],
+"overall":"pass","fix":""},
+{"node":"E-F11","claims":[
+{"claim":"GPT-4o with DSPy prompt without reasons: accuracy 0.68, precision 0.83, recall 0.62, F1 0.58","verdict":"supported","words":"- with idea, most relevant papers, class 0.68 0.83 0.62 0.58 -"},
+{"claim":"Idea Novelty Checker accuracy 0.81, F1 0.79","verdict":"supported","words":"Idea Novelty Checker (Accuracy 0.81, F1 0.79)"}],
+"overall":"pass","fix":""},
+{"node":"E-F23","claims":[
+{"claim":"58 ideas treated as not novel, keyword search only: 5.17% labeled correctly","verdict":"supported","words":"- Keyword Retrieval 5.17%"},
+{"claim":"o3-mini was the judge","verdict":"supported","words":"evaluated with o3-mini"},
+{"claim":"full checker 89.66%","verdict":"supported","words":"Complete System 89.66%"}],
+"overall":"pass","fix":""},
+{"node":"E-F22","claims":[
+{"claim":"58 ideas treated as not novel, snippet search only: 8.62% labeled correctly","verdict":"supported","words":"- Snippet Retrieval 8.62%"},
+{"claim":"o3-mini judged","verdict":"supported","words":"evaluated with o3-mini"},
+{"claim":"full checker 89.66%","verdict":"supported","words":"Complete System 89.66%"}],
+"overall":"pass","fix":""},
+{"node":"E-F2","claims":[
+{"claim":"two experts rated 51 ideas using only supplied papers, novel vs not novel","verdict":"supported","words":"Controlled binary novelty annotation (novel vs. not novel) grounded solely in provided relevant papers"},
+{"claim":"34 new and 17 rated again","verdict":"supported","words":"34 new ones ... and 17 from the previous study"},
+{"claim":"kappa 0.68, versus 0.64 in the earlier three-category study","verdict":"supported","words":"higher agreement rate (Cohen's Kappa = 0.68); first study 3-category (Cohen's Kappa = 0.64)"}],
+"overall":"pass","fix":""},
+{"node":"E-F21","claims":[
+{"claim":"58 ideas treated as not novel, accuracy fell from 89.66% to 10.34% with SPECTER-2 filtering only (no reranking)","verdict":"supported","words":"- Embedding Filtering 10.34%; Complete System (89.66% accuracy)"},
+{"claim":"o3-mini judged novelty in both cases","verdict":"supported","words":"evaluated with o3-mini; We use o3-mini for evaluating novelty (Step 3)"}],
+"overall":"pass","fix":""},
+{"node":"E-F7","claims":[
+{"claim":"GPT-4o with examples of idea, papers and labels but no reasons: accuracy 0.78, precision 0.77, recall 0.76, F1 0.77","verdict":"supported","words":"- with idea, most relevant papers, class 0.78 0.77 0.76 0.77 -"},
+{"claim":"full checker accuracy 0.81 and F1 0.79","verdict":"supported","words":"Full Idea Novelty Checker (Accuracy 0.81, F1 0.79)"}],
+"overall":"pass","fix":""},
+{"node":"E-F20","claims":[
+{"claim":"correct-label rate fell from 89.66% to 13.79%","verdict":"supported","words":"- Relevance RankGPT 13.79%; Complete System with facet-based RankGPT (89.66% accuracy)"},
+{"claim":"GPT-4o reranked by overall relevance instead of by facets","verdict":"supported","words":"general Relevance RankGPT (gpt-4o); facet-based RankGPT with gpt-4o"},
+{"claim":"o3-mini judged novelty in both cases","verdict":"supported","words":"with o3-mini novelty evaluation; We use o3-mini for evaluating novelty (Step 3)"}],
+"overall":"pass","fix":""},
+{"node":"E-F28","claims":[
+{"claim":"starting prompt validation accuracy 0.8","verdict":"supported","words":"Starting prompt validation accuracy 0.8"},
+{"claim":"no displayed TextGRAD prompt matched 0.8","verdict":"supported","words":"no displayed optimized prompt reached that value"},
+{"claim":"best displayed revision reached 0.7 on validation","verdict":"supported","words":"Prompt 2 and Prompt 4 validation accuracy 0.7; all other displayed prompts are lower"},
+{"claim":"held-out test accuracy 0.78125","verdict":"supported","words":"The final test accuracy was 0.78125, showing that none of the optimized prompts (1 to 12) improved over the original."}],
+"overall":"pass","fix":""},
+{"node":"E-F19","claims":[
+{"claim":"58 ideas treated as not novel, full checker correct-label rate 89.66%","verdict":"supported","words":"Complete System 89.66%"},
+{"claim":"highest of the compared variants","verdict":"supported","words":"other variants 13.79%, 10.34%, 8.62%, 5.17%"},
+{"claim":"SPECTER-2 filtering, GPT-4o facet-based reranking, o3-mini novelty judgment","verdict":"supported","words":"SPECTER-2 embedding filtering, facet-based RankGPT re-ranking with gpt-4o, and novelty evaluation with o3-mini"}],
+"overall":"pass","fix":""},
+{"node":"E-F18","claims":[
+{"claim":"Claude 3.5 Sonnet with AI Researcher prompt on 32 ideas, fixed papers: accuracy 0.56, precision 0.63, recall 0.61, F1 0.56, kappa 0.19","verdict":"supported","words":"- CLAUDE-3-5-SONNET 0.56 0.63 0.61 0.56 0.19"},
+{"claim":"GPT-4o with same prompt reached kappa 0.52","verdict":"supported","words":"AI Researcher with GPT-4o (Accuracy 0.78, Kappa 0.52)"}],
+"overall":"pass","fix":""}
+]}

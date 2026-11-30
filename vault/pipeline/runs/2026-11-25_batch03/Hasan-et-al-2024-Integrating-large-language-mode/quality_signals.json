@@ -1,0 +1,855 @@
+{
+ "raw": [
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "construct-validity",
+   "rater": "neon",
+   "counted": true,
+   "rating": "some-concerns",
+   "quote": "We also had to use ChatGPT to translate a few studies published in languages other than English, truncate text when it was too lengthy and convert files format, all may have affected RoB judgements.",
+   "locator": "Discussion, p. 4",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "internal-validity",
+   "rater": "neon",
+   "counted": true,
+   "rating": "high-risk",
+   "quote": "The processes of data entry and prompt development were done iteratively until data were appropriately uploaded and a sensical output was obtained (ie, these processes were not prespecified).",
+   "locator": "Methods, p. 2",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "external-validity",
+   "rater": "neon",
+   "counted": true,
+   "rating": "some-concerns",
+   "quote": "We limited our search to SRs conducted by Cochrane in the field of medicine that were fully published.",
+   "locator": "Methods, p. 2",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "statistical-rigor",
+   "rater": "neon",
+   "counted": true,
+   "rating": "high-risk",
+   "quote": "We measured the agreement between Cochrane reviewers and GPT-4 comparing the ordinal judgements about RoB using raw per cent agreement, weighted Cohen’s kappa and Kendall’s τ for correlation.",
+   "locator": "Methods, p. 2",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "reproducibility",
+   "rater": "neon",
+   "counted": true,
+   "rating": "high-risk",
+   "quote": "Data are available upon reasonable request. Search strategy, selection process flowchart, prompts and boxes containing included SRs and studies are available in the appendix. Analysed datasheet is available upon request.",
+   "locator": "Data availability statement, p. 4",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "baseline-adequacy",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "quote": "One reviewer extracted RoB judgements from each Cochrane SR and a second reviewer verified the extraction. We measured the agreement between Cochrane reviewers and GPT-4 comparing the ordinal judgements about RoB using raw per cent agreement, weighted Cohen’s kappa and Kendall’s τ for correlation.",
+   "locator": "Methods, p. 2",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "human-baseline",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "quote": "the rigorous and multidomain evaluation conducted by pairs of independent reviewers in these reviews makes them a reasonable comparison for novel LLM application.",
+   "locator": "Discussion, p. 4",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "train-dev-test",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "We conducted several pilot tests to determine the most effective method of obtaining RoB assessments using ChatGPT (GPT-4).",
+   "locator": "Methods, p. 2",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "ablation-experiments",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "prompt-engineering",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "quote": "Prompts used to instruct ChatGPT are presented in the appendix. The processes of data entry and prompt development were done iteratively until data were appropriately uploaded and a sensical output was obtained (ie, these processes were not prespecified).",
+   "locator": "Methods, p. 2",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "confidence-intervals",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "chance-corrected-metrics",
+   "rater": "neon",
+   "counted": true,
+   "rating": "addressed",
+   "quote": "We measured the agreement between Cochrane reviewers and GPT-4 comparing the ordinal judgements about RoB using raw per cent agreement, weighted Cohen’s kappa and Kendall’s τ for correlation.",
+   "locator": "Methods, p. 2",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "multiple-comparisons",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "data-leakage",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "statistical-power",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "effect-size",
+   "rater": "neon",
+   "counted": true,
+   "rating": "addressed",
+   "quote": "Agreement measures are summarised in table 1 for each ROBINS-I domain and for overall judgements.",
+   "locator": "Results, p. 2, Table 1",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "exact-p-values",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "spin",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "quote": "While GPT-4 is not without its limitations, its ability to assist in complex tasks under human supervision makes it a promising tool for assessing RoB in systematic reviews. Considering the agreement level with a human reviewer in the case study, pairing AI with an independent human reviewer remains required at present.",
+   "locator": "Conclusion, p. 4",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "registration",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-disclosed",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "protocol",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-disclosed",
+   "quote": "The processes of data entry and prompt development were done iteratively until data were appropriately uploaded and a sensical output was obtained (ie, these processes were not prespecified).",
+   "locator": "Methods, p. 2",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "ethical-approval",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-applicable",
+   "quote": "Ethics approval Not applicable.",
+   "locator": "Ethics approval, p. 4",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "funding-disclosure",
+   "rater": "neon",
+   "counted": true,
+   "rating": "disclosed",
+   "quote": "The authors have not declared a specific grant for this research from any funding agency in the public, commercial or not-for-profit sectors.",
+   "locator": "Funding, p. 4",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "coi-disclosure",
+   "rater": "neon",
+   "counted": true,
+   "rating": "disclosed",
+   "quote": "Competing interests None declared.",
+   "locator": "Competing interests, p. 4",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "code-check",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "data-repo-check",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "Data are available upon reasonable request. Search strategy, selection process flowchart, prompts and boxes containing included SRs and studies are available in the appendix. Analysed datasheet is available upon request.",
+   "locator": "Data availability statement, p. 4",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "construct-validity",
+   "rater": "opus",
+   "counted": true,
+   "rating": "some-concerns",
+   "quote": "While their RoB assessment is certainly not a reference standard and can be quite poor for some domains such as confounding",
+   "locator": "Discussion, p.4",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "internal-validity",
+   "rater": "opus",
+   "counted": true,
+   "rating": "high-risk",
+   "quote": "We also had to use ChatGPT to translate a few studies published in languages other than English, truncate text when it was too lengthy and convert files format, all may have affected RoB judgements.",
+   "locator": "Discussion, p.4",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "external-validity",
+   "rater": "opus",
+   "counted": true,
+   "rating": "some-concerns",
+   "quote": "We limited our search to SRs conducted by Cochrane in the field of medicine that were fully published.",
+   "locator": "Methods, p.2",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "statistical-rigor",
+   "rater": "opus",
+   "counted": true,
+   "rating": "high-risk",
+   "quote": "Kendall agreement coefficient was highest for the domains of ‘Participant Selection’, ‘Missing Data’ and ‘Measurement of Outcomes’, suggesting moderate agreement in these domains.",
+   "locator": "Results, p.2, Table 1",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "reproducibility",
+   "rater": "opus",
+   "counted": true,
+   "rating": "some-concerns",
+   "quote": "In some cases, we had to truncate the text as necessary without compromising the ROBINS-I assessment.",
+   "locator": "Framework for incorporating LLM’s in a systematic review, p.3, Table 2",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "baseline-adequacy",
+   "rater": "opus",
+   "counted": true,
+   "rating": "partial",
+   "quote": "We measured the agreement between Cochrane reviewers and GPT-4 comparing the ordinal judgements about RoB using raw per cent agreement, weighted Cohen’s kappa and Kendall’s τ for correlation.",
+   "locator": "Methods, p.2",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "human-baseline",
+   "rater": "opus",
+   "counted": true,
+   "rating": "partial",
+   "quote": "the rigorous and multidomain evaluation conducted by pairs of independent reviewers in these reviews makes them a reasonable comparison for novel LLM application.",
+   "locator": "Discussion, p.4",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "train-dev-test",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "The processes of data entry and prompt development were done iteratively until data were appropriately uploaded and a sensical output was obtained (ie, these processes were not prespecified).",
+   "locator": "Methods, p.2",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "ablation-experiments",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "Results, p.2",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "prompt-engineering",
+   "rater": "opus",
+   "counted": true,
+   "rating": "addressed",
+   "quote": "Prompts used to instruct ChatGPT are presented in the appendix.",
+   "locator": "Methods, p.2",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "confidence-intervals",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "Results, p.2, Table 1",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "chance-corrected-metrics",
+   "rater": "opus",
+   "counted": true,
+   "rating": "addressed",
+   "quote": "We found that the weighted kappa coefficient was low across all domains which likely reflects the skewed distribution of the ratings.",
+   "locator": "Discussion, p.3",
+   "quote_found": false,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "multiple-comparisons",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "Methods, p.2",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "data-leakage",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "Methods, p.2",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "statistical-power",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "Methods, p.2",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "effect-size",
+   "rater": "opus",
+   "counted": true,
+   "rating": "addressed",
+   "quote": "Raw agreement about the overall risk of bias across domains was 61% (Kendall coefficient=0.35).",
+   "locator": "Abstract, p.1",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "exact-p-values",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "Results, p.2, Table 1",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "spin",
+   "rater": "opus",
+   "counted": true,
+   "rating": "partial",
+   "quote": "its ability to assist in complex tasks under human supervision makes it a promising tool for assessing RoB in systematic reviews.",
+   "locator": "Conclusion, p.4",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "registration",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-disclosed",
+   "quote": "none",
+   "locator": "Methods, p.2",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "protocol",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-disclosed",
+   "quote": "none",
+   "locator": "Methods, p.2",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "ethical-approval",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-applicable",
+   "quote": "Ethics approval Not applicable.",
+   "locator": "Ethics approval, p.4",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "funding-disclosure",
+   "rater": "opus",
+   "counted": true,
+   "rating": "disclosed",
+   "quote": "The authors have not declared a specific grant for this research from any funding agency in the public, commercial or not-for-profit sectors.",
+   "locator": "Funding, p.4",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "coi-disclosure",
+   "rater": "opus",
+   "counted": true,
+   "rating": "disclosed",
+   "quote": "Competing interests None declared.",
+   "locator": "Competing interests, p.4",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "code-check",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "Methods, p.2",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "data-repo-check",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "Analysed datasheet is available upon request.",
+   "locator": "Data availability statement, p.4",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "reproducibility",
+   "rater": "sol",
+   "counted": true,
+   "rating": "some-concerns",
+   "quote": "In some cases, we had to truncate the text as necessary without compromising the ROBINS-I assessment.",
+   "locator": "Table 2, Execution, p. 3",
+   "quote_found": true,
+   "reason": "The paper identifies the model, interface, and dates of use and points to an appendix with prompts and study lists, but it does not specify exactly what text was truncated, does not report sharing analysis code, and makes the analysed datasheet available only on request."
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "prompt-engineering",
+   "rater": "sol",
+   "counted": true,
+   "rating": "partial",
+   "quote": "Prompts used to instruct ChatGPT are presented in the appendix. The processes of data entry and prompt development were done iteratively until data were appropriately uploaded and a sensical output was obtained (ie, these processes were not prespecified).",
+   "locator": "Methods, Data entry into ChatGPT, p. 2",
+   "quote_found": true,
+   "reason": "The paper points to the prompts in the appendix and describes iterative refinement, but does not detail how the prompts changed or define a clear criterion for accepting the output."
+  }
+ ],
+ "aggregate": [
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "construct-validity",
+   "votes": {
+    "some-concerns": 2
+   },
+   "majority": "some-concerns",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "internal-validity",
+   "votes": {
+    "high-risk": 2
+   },
+   "majority": "high-risk",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "external-validity",
+   "votes": {
+    "some-concerns": 2
+   },
+   "majority": "some-concerns",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "statistical-rigor",
+   "votes": {
+    "high-risk": 2
+   },
+   "majority": "high-risk",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "reproducibility",
+   "votes": {
+    "high-risk": 1,
+    "some-concerns": 2
+   },
+   "majority": "some-concerns",
+   "agreement": "Sol sided with one rater",
+   "adjudicated": true,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "baseline-adequacy",
+   "votes": {
+    "partial": 2
+   },
+   "majority": "partial",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "human-baseline",
+   "votes": {
+    "partial": 2
+   },
+   "majority": "partial",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "train-dev-test",
+   "votes": {
+    "not-addressed": 2
+   },
+   "majority": "not-addressed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "ablation-experiments",
+   "votes": {
+    "not-addressed": 2
+   },
+   "majority": "not-addressed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "prompt-engineering",
+   "votes": {
+    "partial": 2,
+    "addressed": 1
+   },
+   "majority": "partial",
+   "agreement": "Sol sided with one rater",
+   "adjudicated": true,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "confidence-intervals",
+   "votes": {
+    "not-addressed": 2
+   },
+   "majority": "not-addressed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "chance-corrected-metrics",
+   "votes": {
+    "addressed": 2
+   },
+   "majority": "addressed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 1
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "multiple-comparisons",
+   "votes": {
+    "not-addressed": 2
+   },
+   "majority": "not-addressed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "data-leakage",
+   "votes": {
+    "not-addressed": 2
+   },
+   "majority": "not-addressed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "statistical-power",
+   "votes": {
+    "not-addressed": 2
+   },
+   "majority": "not-addressed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "effect-size",
+   "votes": {
+    "addressed": 2
+   },
+   "majority": "addressed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "exact-p-values",
+   "votes": {
+    "not-addressed": 2
+   },
+   "majority": "not-addressed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "spin",
+   "votes": {
+    "partial": 2
+   },
+   "majority": "partial",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "registration",
+   "votes": {
+    "not-disclosed": 2
+   },
+   "majority": "not-disclosed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "protocol",
+   "votes": {
+    "not-disclosed": 2
+   },
+   "majority": "not-disclosed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "ethical-approval",
+   "votes": {
+    "not-applicable": 2
+   },
+   "majority": "not-applicable",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "funding-disclosure",
+   "votes": {
+    "disclosed": 2
+   },
+   "majority": "disclosed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "coi-disclosure",
+   "votes": {
+    "disclosed": 2
+   },
+   "majority": "disclosed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "code-check",
+   "votes": {
+    "not-addressed": 2
+   },
+   "majority": "not-addressed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Hasan-et-al-2024-Integrating-large-language-mode",
+   "signal": "data-repo-check",
+   "votes": {
+    "not-addressed": 2
+   },
+   "majority": "not-addressed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  }
+ ]
+}

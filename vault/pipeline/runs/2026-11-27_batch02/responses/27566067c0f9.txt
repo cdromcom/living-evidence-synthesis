@@ -1,0 +1,81 @@
+```json
+{
+  "bullets": [
+    {
+      "id": "E-F1",
+      "verdict": "supported",
+      "reason": "All F1, recall, and precision values for the citance baseline and fine-tuned PubMedBERT match Table 2 on page 5 in the numbers list and spans."
+    },
+    {
+      "id": "E-F2",
+      "verdict": "supported",
+      "reason": "The 5-shot GPT-3.5-turbo F1 score (0.89, Section 4.2, p. 6) and the citance baseline F1 score (0.94, Table 2, p. 5) match the node, numbers list, and spans."
+    },
+    {
+      "id": "E-F3",
+      "verdict": "partly",
+      "reason": "All Recall@20 and MRR numbers match Table 3 on page 6, but the bullet adds the claim 'The automatic check lacked the column headers; the supplied table text identifies them,' which is not in the node, numbers list, or spans."
+    },
+    {
+      "id": "E-F4",
+      "verdict": "supported",
+      "reason": "Every MultiVerS micro-F1, macro-F1, and per-class F1 score for top-20 sentences versus title and abstract, along with the lack of statistical significance, matches Table 4 on page 6 and the spans."
+    },
+    {
+      "id": "E-F5",
+      "verdict": "supported",
+      "reason": "The micro-F1, macro-F1, and not-accurate F1 scores for top-5, top-10, and top-20 plus annotated training evidence match Table 4 on page 6 and accurately compare against the top-20 baseline from E-F4."
+    },
+    {
+      "id": "E-F6",
+      "verdict": "supported",
+      "reason": "The GPT-4 scores with five retrieved sentences, the comparisons to top-20 MultiVerS, and the statistical significance against both baseline and top-20 MultiVerS match Table 4 on page 6 and the spans."
+    },
+    {
+      "id": "E-F7",
+      "verdict": "supported",
+      "reason": "The GPT-3.5-turbo micro-F1 (0.57), macro-F1 (0.38), and not-accurate F1 (0.05) scores, the comparisons to top-20 MultiVerS, and the lack of statistical significance match Table 4 on page 6 and the spans."
+    },
+    {
+      "id": "E-F8",
+      "verdict": "supported",
+      "reason": "The oracle micro-F1, macro-F1, and class F1 scores for gold evidence and gold evidence plus gold context match Table 4 on page 6 and the spans."
+    },
+    {
+      "id": "E-F9",
+      "verdict": "supported",
+      "reason": "The 63% versus 51% correct classification rates for MultiVerS based on whether gold evidence was retrieved match the node, numbers list, and spans on page 7, and the non-causal caveat stays within the evidence."
+    },
+    {
+      "id": "E-F10",
+      "verdict": "supported",
+      "reason": "All average pairwise Cohen's kappa values across the first two phases (0.96 for context, 0.20 to 0.37 for evidence, and 0.18 to 0.31 for accuracy labels) match the numbers list and spans on page 5."
+    },
+    {
+      "id": "E-F11",
+      "verdict": "supported",
+      "reason": "The counts and percentages for accurate citations (1,863; 60.82%), total errors (1,200; 39.18%), minor errors (648), and major errors (552) match Table 1 on page 5."
+    },
+    {
+      "id": "E-F12",
+      "verdict": "partly",
+      "reason": "All error counts match Table 1 on page 5, but the bullet refers to 'ambiguous citation style' and 'ambiguous-style cases' whereas the node, numbers list, and spans only label this category 'ETIQUETTE' or 'etiquette' without that definition."
+    },
+    {
+      "id": "E-F13",
+      "verdict": "supported",
+      "reason": "The totals of 3,063 citations, 3,791 evidence sentences, and 3,420 context sentences, as well as the medians of 27 citations and 22 citing articles, match the numbers list and spans on page 5."
+    },
+    {
+      "id": "E-F14",
+      "verdict": "supported",
+      "reason": "The Student's t-test result (p = 0.0085, page 5) matches the node and span, and the 21.16% minor versus 18.02% major error rates match Table 1 on page 5 in E-F11."
+    },
+    {
+      "id": "E-F15",
+      "verdict": "supported",
+      "reason": "The mean error rates (0.37 vs. 0.4), nonsignificant p-value (0.095), and average error types per article (0.52 vs. 0.54) for review versus original articles match the numbers list and spans on page 5."
+    }
+  ]
+}
+```

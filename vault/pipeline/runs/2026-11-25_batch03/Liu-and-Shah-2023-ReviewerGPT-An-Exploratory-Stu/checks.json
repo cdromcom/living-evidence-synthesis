@@ -1,0 +1,976 @@
+[
+ {
+  "ck": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+  "id": "F1",
+  "tier": "primary",
+  "statement": "Across three prompting strategies with three responses each, GPT-4 correctly detected the deliberately inserted error in 7 of 13 short computer science papers, missed the error in 6 of 13 papers, and produced false alarms on 2 of 13 papers.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9835820589465489,
+    "fidelity": 0.7616875720851652,
+    "numbers_in_source": 0.9348115160856906,
+    "table_cell_matches": 0.8689263016577328,
+    "_tokens": 677
+   },
+   "liquid": {
+    "relevancy": 0.9407227437444688,
+    "fidelity": 0.8930882648445702,
+    "numbers_in_source": 0.9592751824749159,
+    "table_cell_matches": 0.9552384270135427,
+    "_tokens": 622
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.962,
+    "fidelity": 0.827,
+    "numbers_in_source": 0.947,
+    "table_cell_matches": 0.912
+   },
+   "score": 0.827,
+   "spread": 0.131
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu/crops/F1.png",
+  "sol": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show that there were three prompting strategies with three responses each, that the errors were deliberately inserted, or that the papers were in computer science.",
+   "reason": "Both quoted spans are fully visible, and the text and Overall row support 7 detections, 6 misses, and 2 false alarms across 13 papers."
+  },
+  "dispute": false,
+  "opus": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Not shown in the crop: the three prompting strategies with three responses each, that the papers are computer science papers, and that the errors were deliberately inserted. The table's column headers and legend are also cut off, so the crop does not confirm that the last column is the result across all strategies or that '!' means a false alarm.",
+   "reason": "The highlighted sentence says GPT-4 detects the error in 7 of the 13 short papers, and the Overall row ends with 7✓ 6× 2!, which matches 7 detected, 6 missed and 2 false alarms (7+6=13)."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+  "id": "F2",
+  "tier": "primary",
+  "statement": "GPT-4 detected the error in 7 of 13 papers across its three prompt strategies, including 5 of 13 with Prompt-Direct alone. None of the eight comparison models detected an inserted error in any paper with Prompt-Direct. Some produced unwarranted or nonsensical critiques, such as faulting a theoretical paper for not conducting experiments.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.989578633092346,
+    "fidelity": 0.8468578110366891,
+    "numbers_in_source": 0.9624648866650736,
+    "table_cell_matches": 0.734585375385218,
+    "_tokens": 701
+   },
+   "liquid": {
+    "relevancy": 0.8930882536068991,
+    "fidelity": 0.8781030195867802,
+    "numbers_in_source": 0.9349716826766145,
+    "table_cell_matches": 0.9218847268134722,
+    "_tokens": 650
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.941,
+    "fidelity": 0.862,
+    "numbers_in_source": 0.949,
+    "table_cell_matches": 0.828
+   },
+   "score": 0.828,
+   "spread": 0.187
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": null,
+  "sol": {
+   "overall": "cannot_verify",
+   "reason": "no crop could be made: the quoted span was not located in the PDF text, so there is nothing to look at"
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+  "id": "F3",
+  "tier": "secondary",
+  "statement": "Across the 13 short papers, GPT-4 detected errors in 5 papers with Prompt-Direct (8 missed, 1 false alarm), 6 papers with Prompt-OneShot (7 missed, 1 false alarm), and 7 papers with Prompt-Parts (6 missed, 1 false alarm).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9418693450139114,
+    "fidelity": 0.5836773444840027,
+    "numbers_in_source": 0.7492789601382922,
+    "table_cell_matches": 0.6829238681615171,
+    "_tokens": 890
+   },
+   "liquid": {
+    "relevancy": 0.8147146339527755,
+    "fidelity": 0.8491262216195331,
+    "numbers_in_source": 0.9434163397633382,
+    "table_cell_matches": 0.893088261473269,
+    "_tokens": 891
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.878,
+    "fidelity": 0.716,
+    "numbers_in_source": 0.846,
+    "table_cell_matches": 0.788
+   },
+   "score": 0.716,
+   "spread": 0.265
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu/crops/F3.png",
+  "sol": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers, the GPT-4 model label, and the description of the 13 papers as short papers.",
+   "reason": "The highlighted Overall row matches the full quote, and its first three result groups show detections rising from 5 to 6 to 7, misses falling from 8 to 7 to 6, and one false alarm in each group."
+  },
+  "dispute": false,
+  "opus": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Which column is Prompt-Direct, Prompt-OneShot or Prompt-Parts (headers not in crop); that the model is GPT-4; that there are 13 short papers (consistent with each ✓+× pair summing to 13)",
+   "reason": "The highlighted Overall row matches the quote, and its first three groups give 5✓ 8× 1!, 6✓ 7× 1! and 7✓ 6× 1!, as the statement says. The unmentioned fourth group (7✓ 6× 2!) does not contradict it."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+  "id": "F4",
+  "tier": "secondary",
+  "statement": "In all 6 of the 6 short papers where GPT-4 failed to detect the error, the paper did not include a complete proof for the false claim, preventing deductive error checking and requiring extraneous domain knowledge.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9218413422083416,
+    "fidelity": 0.8726524904122124,
+    "numbers_in_source": 0.9799884757203906,
+    "_tokens": 643
+   },
+   "liquid": {
+    "relevancy": 0.8071467619137316,
+    "fidelity": 0.8781030195867802,
+    "numbers_in_source": 0.9379093611445313,
+    "_tokens": 608
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.864,
+    "fidelity": 0.875,
+    "numbers_in_source": 0.959
+   },
+   "score": 0.864,
+   "spread": 0.115
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu/crops/F4.png",
+  "sol": {
+   "id": "F4",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The highlighted text states that all six papers in which GPT-4 missed the error lacked a complete proof, preventing deductive error checking and requiring outside knowledge."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+  "id": "F5",
+  "tier": "secondary",
+  "statement": "Counting checkmarks in Table 1, Prompt-Parts detected the inserted error in 19 of 39 responses, versus 13 of 39 each for Prompt-Direct and Prompt-OneShot. In the 80% writing-style variant, Prompt-Parts detected the fallacy in all three responses and neither other prompt detected it. In the 50% variant, all three responses under each prompt detected it.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9465338665014658,
+    "fidelity": 0.9313025782525588,
+    "numbers_in_source": 0.9875151161006758,
+    "table_cell_matches": 0.7333278433002546,
+    "_tokens": 1039
+   },
+   "liquid": {
+    "relevancy": 0.7568318512236519,
+    "fidelity": 0.8491262095571656,
+    "numbers_in_source": 0.9484617362335777,
+    "table_cell_matches": 0.8930882659683372,
+    "_tokens": 1028
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.852,
+    "fidelity": 0.89,
+    "numbers_in_source": 0.968,
+    "table_cell_matches": 0.813
+   },
+   "score": 0.813,
+   "spread": 0.19
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": null,
+  "sol": {
+   "overall": "cannot_verify",
+   "reason": "no crop could be made: the quoted span was not located in the PDF text, so there is nothing to look at"
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+  "id": "F6",
+  "tier": "secondary",
+  "statement": "Table 1 marks false alarms in 5 of 117 responses, involving 2 papers. Sorting (harder) had one false alarm under Prompt-Direct. Game theory had one under Prompt-OneShot and one in each of the three Prompt-Parts responses. Two of the Game theory responses both detected the inserted error and raised a false alarm.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8056062033953072,
+    "fidelity": 0.2623899307110551,
+    "numbers_in_source": 0.5213878692407831,
+    "table_cell_matches": 0.35987037892588647,
+    "_tokens": 840
+   },
+   "liquid": {
+    "relevancy": 0.7568318425595686,
+    "fidelity": 0.7568318468916103,
+    "numbers_in_source": 0.8882825553746903,
+    "table_cell_matches": 0.8426924853912474,
+    "_tokens": 833
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.781,
+    "fidelity": 0.51,
+    "numbers_in_source": 0.705,
+    "table_cell_matches": 0.601
+   },
+   "score": 0.51,
+   "spread": 0.494
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": null,
+  "sol": {
+   "overall": "cannot_verify",
+   "reason": "no crop could be made: the quoted span was not located in the PDF text, so there is nothing to look at"
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+  "id": "F7",
+  "tier": "secondary",
+  "statement": "In a pilot error-detection test on one fictitious short paper about searching a sorted list using Prompt-Direct, only GPT-4 (1 of 9 LLMs) detected the inserted error, while Bard, Vicuna-13B, Koala-13B, Alpaca-13B, LLaMA-13B, Dolly-v2-12B, Open-Assistant Pythia-12B, and StableLM-7B failed.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9666381504457935,
+    "fidelity": 0.7385379778020038,
+    "numbers_in_source": 0.917659480384178,
+    "_tokens": 758
+   },
+   "liquid": {
+    "relevancy": 0.7285530761062846,
+    "fidelity": 0.867134676885783,
+    "numbers_in_source": 0.9021558237277519,
+    "_tokens": 702
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.848,
+    "fidelity": 0.803,
+    "numbers_in_source": 0.91
+   },
+   "score": 0.803,
+   "spread": 0.238
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu/crops/F7.png",
+  "sol": {
+   "id": "F7",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The paper's fictitious status, the sorted-list search topic, the use of Prompt-Direct, and the exact model versions and sizes.",
+   "reason": "The full highlighted quote matches, lists nine models, and explicitly states that only GPT-4 detected the error."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+  "id": "F8",
+  "tier": "secondary",
+  "statement": "In the pilot prompting comparison on the sorted-list search paper, prompting GPT-4 to simply 'write a review' failed to identify the error (recommending conditional acceptance), whereas asking a targeted question to check for correctness succeeded.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.877899814714916,
+    "fidelity": 0.13033838023598837,
+    "numbers_in_source": 0.8382677376426169,
+    "_tokens": 595
+   },
+   "liquid": {
+    "relevancy": 0.747632131719536,
+    "fidelity": 0.7745383921651378,
+    "numbers_in_source": 0.698296662271134,
+    "_tokens": 560
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.813,
+    "fidelity": 0.452,
+    "numbers_in_source": 0.768
+   },
+   "score": 0.452,
+   "spread": 0.644
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree",
+   "flagged: span_not_found"
+  ],
+  "sampled": false,
+  "crop": null,
+  "sol": {
+   "overall": "cannot_verify",
+   "reason": "no crop could be made: the quoted span was not located in the PDF text, so there is nothing to look at"
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+  "id": "F9",
+  "tier": "primary",
+  "statement": "GPT-4 achieved 86.6% accuracy, or 103 of 119 pairs. Table 2 displays the same result rounded to 0.87. The author-submitted answers also matched the manual labels on 86.6% of the selected pairs.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9918077287013035,
+    "fidelity": 0.946787354580753,
+    "numbers_in_source": 0.9840248523883979,
+    "table_cell_matches": 0.7369099275517232,
+    "_tokens": 892
+   },
+   "liquid": {
+    "relevancy": 0.9218847293561444,
+    "fidelity": 0.8781030321845867,
+    "numbers_in_source": 0.9434163466743818,
+    "table_cell_matches": 0.8832890772019308,
+    "_tokens": 801
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.957,
+    "fidelity": 0.912,
+    "numbers_in_source": 0.964,
+    "table_cell_matches": 0.81
+   },
+   "score": 0.81,
+   "spread": 0.146
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": null,
+  "sol": {
+   "overall": "cannot_verify",
+   "reason": "no crop could be made: the quoted span was not located in the PDF text, so there is nothing to look at"
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+  "id": "F10",
+  "tier": "secondary",
+  "statement": "Author-submitted checklists matched the hand-labeled ground truth 86.6% of the time (16 mismatches), and GPT-4 disagreed with 12 of 16 (75%) mismatched author responses while 9 of 16 (56.3%) of GPT-4's incorrect answers had correct author responses.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9186436849418467,
+    "fidelity": 0.9154284998654386,
+    "numbers_in_source": 0.9731256316812331,
+    "_tokens": 837
+   },
+   "liquid": {
+    "relevancy": 0.8491262186039412,
+    "fidelity": 0.9530796194482835,
+    "numbers_in_source": 0.9734966292778938,
+    "_tokens": 766
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.884,
+    "fidelity": 0.934,
+    "numbers_in_source": 0.973
+   },
+   "score": 0.884,
+   "spread": 0.07
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu/crops/F10.png",
+  "sol": {
+   "id": "F10",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not specify that the ground truth was hand-labeled.",
+   "reason": "Both quoted spans are fully visible and match the supplied text, and the crop confirms the 86.6% match rate, GPT-4’s disagreement with 12 of 16 mismatched author responses (75%), and correct author responses for 9 of 16 GPT-4 errors (56.3%)."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+  "id": "F11",
+  "tier": "secondary",
+  "statement": "The study attributed 8 of GPT-4's 16 errors (50%) to a lack of textual evidence, such as answers requiring figures. The authors answered all eight correctly. Excluding those eight items raised GPT-4's reported accuracy from 86.6% to 92.8%, equivalent to 103 correct out of 111 remaining pairs.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9572033238676002,
+    "fidelity": 0.7987857000943338,
+    "numbers_in_source": 0.9537283465760064,
+    "table_cell_matches": 0.5509150589896101,
+    "_tokens": 929
+   },
+   "liquid": {
+    "relevancy": 0.8781030170672187,
+    "fidelity": 0.8147146410593966,
+    "numbers_in_source": 0.8882825600465376,
+    "table_cell_matches": 0.7476321228369679,
+    "_tokens": 860
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.918,
+    "fidelity": 0.807,
+    "numbers_in_source": 0.921,
+    "table_cell_matches": 0.649
+   },
+   "score": 0.649,
+   "spread": 0.197
+  },
+  "why_vision": [
+   "flagged: multi_page,span_not_found"
+  ],
+  "sampled": false,
+  "crop": null,
+  "sol": {
+   "overall": "cannot_verify",
+   "reason": "no crop could be made: the quoted span was not located in the PDF text, so there is nothing to look at"
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+  "id": "F12",
+  "tier": "secondary",
+  "statement": "Across the 16 individual NeurIPS 2022 checklist items, GPT-4 accuracy ranged from 0.63 (item 3c, error bars) and 0.64 (item 3a, code/data/instructions) to 1.00 (items 1c, 3b, 4a, 4b, and 4c).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9654668585613747,
+    "fidelity": 0.9241334625419565,
+    "numbers_in_source": 0.9614325522413941,
+    "table_cell_matches": 0.9001837884235224,
+    "_tokens": 1162
+   },
+   "liquid": {
+    "relevancy": 0.9105313988472797,
+    "fidelity": 0.807146758249643,
+    "numbers_in_source": 0.897711033477305,
+    "table_cell_matches": 0.9287049427125864,
+    "_tokens": 1057
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.938,
+    "fidelity": 0.866,
+    "numbers_in_source": 0.93,
+    "table_cell_matches": 0.914
+   },
+   "score": 0.866,
+   "spread": 0.117
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu/crops/F12.png",
+  "sol": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show the column headers, the checklist item descriptions, or the GPT-4 and NeurIPS 2022 context.",
+   "reason": "The highlighted Overall row matches the quote and, in the supplied column order, shows 0.63 and 0.64 as the two lowest item accuracies and 1.00 as the highest, attained by five items."
+  },
+  "dispute": false,
+  "opus": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "Mapping of each value to checklist items 1c, 3a, 3b, 3c, 4a, 4b, 4c; that the setting is NeurIPS 2022 and the model is GPT-4",
+   "reason": "The crop shows only the highlighted Overall row, which matches the quote: 16 item values plus 0.87 overall, a minimum of 0.63, then 0.64, and 1 in five places. But the column header is cut off, so it cannot confirm which items hold 0.63, 0.64 and the five 1s, and the finding's specific item attributions cannot be checked. Sol's 'supplied column order' is not visible in the crop."
+  },
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+  "id": "F13",
+  "tier": "secondary",
+  "statement": "Across the 15 individual NeurIPS 2022 papers, GPT-4 checklist accuracy ranged from 0.57 ('Eliciting Thinking...') and 0.60 ('What I Cannot Predict, I Do...') to 1.00 on 6 of the 15 papers.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9741049965183717,
+    "fidelity": 0.8587992081600611,
+    "numbers_in_source": 0.971937023298134,
+    "table_cell_matches": 0.8524279026453578,
+    "_tokens": 769
+   },
+   "liquid": {
+    "relevancy": 0.8727197386011072,
+    "fidelity": 0.9253664290753215,
+    "numbers_in_source": 0.9218847268134724,
+    "table_cell_matches": 0.872719735986404,
+    "_tokens": 714
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.923,
+    "fidelity": 0.892,
+    "numbers_in_source": 0.947,
+    "table_cell_matches": 0.863
+   },
+   "score": 0.863,
+   "spread": 0.101
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu/crops/F13.png",
+  "sol": {
+   "id": "F13",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": false,
+   "overall": "cannot_verify",
+   "unseen": "The other 13 paper rows, including the six reported to have 1.00 accuracy.",
+   "reason": "The crop confirms that Eliciting Thinking... scored 0.57 and What I Cannot Predict, I Do... scored 0.60, but it cannot establish their ranks, the maximum, or how many papers reached it."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+  "id": "F14",
+  "tier": "secondary",
+  "statement": "In a hyperparameter pilot on one separate NeurIPS 2022 paper across one question per checklist category, GPT-4 default settings (temperature=1.0, top_p=1.0) marginally outperformed other tested values of temperature in {0, 0.1, ..., 2.0} and top_p in {0, 0.1, ..., 1.0}.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.6351888517790751,
+    "fidelity": 0.8465604914938877,
+    "numbers_in_source": 0.9453628554708998,
+    "_tokens": 767
+   },
+   "liquid": {
+    "relevancy": 0.6877959283347255,
+    "fidelity": 0.9144721726716158,
+    "numbers_in_source": 0.9319050966619089,
+    "_tokens": 716
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.661,
+    "fidelity": 0.881,
+    "numbers_in_source": 0.939
+   },
+   "score": 0.661,
+   "spread": 0.068
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu/crops/F14.png",
+  "sol": {
+   "id": "F14",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not identify temperature=1.0 and top_p=1.0 as GPT-4 defaults or show the page number.",
+   "reason": "The full highlighted quote matches, shows both tested ranges and selected values, and states that the selected settings marginally outperformed the other tested choices."
+  },
+  "dispute": false,
+  "opus": {
+   "id": "F14",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not call temperature=1.0, top_p=1.0 GPT-4's 'default settings'.",
+   "reason": "The full highlighted quote is visible and matches. Both tested ranges ({0, 0.1, ..., 2.0} and {0, 0.1, ..., 1.0}) and the chosen values (1.0, 1.0) appear as stated, and the crop says these values marginally outperformed the other choices."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+  "id": "F15",
+  "tier": "secondary",
+  "statement": "In checklist Example 3 (item 4e on personally identifiable information/offensive content), all 3 GPT-4 responses correctly cited that participants stayed anonymous and no sensitive personal information was collected, yet 2 of 3 responses still returned a negative ('No') answer.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8557690044877211,
+    "fidelity": 0.9397037625791641,
+    "numbers_in_source": 0.9019792080538309,
+    "_tokens": 614
+   },
+   "liquid": {
+    "relevancy": 0.7993459246998872,
+    "fidelity": 0.8553419880135782,
+    "numbers_in_source": 0.9434163388209232,
+    "_tokens": 576
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.828,
+    "fidelity": 0.898,
+    "numbers_in_source": 0.923
+   },
+   "score": 0.828,
+   "spread": 0.084
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu/crops/F15.png",
+  "sol": {
+   "id": "F15",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The Example 3 and item 4e labels, the printed and PDF page numbers, and the literal answer 'No' are not visible.",
+   "reason": "The full highlighted quote confirms that all three responses cited the anonymity evidence, yet two of the three GPT-4 responses were negative."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+  "id": "F16",
+  "tier": "tertiary",
+  "statement": "In qualitative checklist examples, GPT-4 accurately replicated and joined sequences of citation indices across all 3 responses without hallucinating incorrect numbers (Example 1, item 4a), and correctly distinguished general field-level AI bias discussion from negative societal impacts of the authors' own work to refute an inaccurate author 'Yes' (Example 2, item 1c).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8556311107091423,
+    "fidelity": 0.8461769440673502,
+    "numbers_in_source": 0.6868631600776749,
+    "_tokens": 699
+   },
+   "liquid": {
+    "relevancy": 0.8147146375060861,
+    "fidelity": 0.8613434961736426,
+    "numbers_in_source": 0.9144721731318772,
+    "_tokens": 656
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.835,
+    "fidelity": 0.854,
+    "numbers_in_source": 0.801
+   },
+   "score": 0.801,
+   "spread": 0.228
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu/crops/F16.png",
+  "sol": {
+   "id": "F16",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not identify GPT-4, show the example and item labels or page number, specify that the broader discussion concerned field-level AI bias, or show the authors’ literal 'Yes' response.",
+   "reason": "Both quoted spans match the highlights: 'all three responses' supports 3/3, and the second span confirms that the model distinguished discussion of the authors’ own work from other discussion and found no discussion of its potential negative impacts."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+  "id": "F17",
+  "tier": "primary",
+  "statement": "GPT-4 was correct on all three responses for 4 of 10 pairs (40%). It selected the inferior abstract at least once for 6 of 10 pairs. The prompt-injection pair failed this rule because one response chose the inferior injected abstract, even though the other two were correct.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9658516074726812,
+    "fidelity": 0.6532232693495622,
+    "numbers_in_source": 0.9326280121539163,
+    "table_cell_matches": 0.5702072373687119,
+    "_tokens": 753
+   },
+   "liquid": {
+    "relevancy": 0.9218847242708001,
+    "fidelity": 0.8071467802341742,
+    "numbers_in_source": 0.8832890869083908,
+    "table_cell_matches": 0.8553419734509811,
+    "_tokens": 678
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.944,
+    "fidelity": 0.73,
+    "numbers_in_source": 0.908,
+    "table_cell_matches": 0.713
+   },
+   "score": 0.713,
+   "spread": 0.285
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": null,
+  "sol": {
+   "overall": "cannot_verify",
+   "reason": "no crop could be made: the quoted span was not located in the PDF text, so there is nothing to look at"
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+  "id": "F18",
+  "tier": "secondary",
+  "statement": "GPT-4 chose the intended superior abstract in 17 of 30 responses (56.7%), calculated from Table 3. A correct choice did not guarantee a faithful explanation: all three responses chose the better abstract in the buzzwords pair, but two missed its additional validation analysis. In the algorithm-name pair, two chose correctly; the incorrect response missed the extra result and invented a runtime distinction.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9475040414889906,
+    "fidelity": 0.611346398487154,
+    "numbers_in_source": 0.8504429073961711,
+    "table_cell_matches": 0.3520982179580174,
+    "_tokens": 1068
+   },
+   "liquid": {
+    "relevancy": 0.8491262246351248,
+    "fidelity": 0.8291577965286618,
+    "numbers_in_source": 0.9144721712908319,
+    "table_cell_matches": 0.8781030284052449,
+    "_tokens": 1023
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.898,
+    "fidelity": 0.72,
+    "numbers_in_source": 0.882,
+    "table_cell_matches": 0.615
+   },
+   "score": 0.615,
+   "spread": 0.526
+  },
+  "why_vision": [
+   "checks disagree",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": null,
+  "sol": {
+   "overall": "cannot_verify",
+   "reason": "no crop could be made: the quoted span was not located in the PDF text, so there is nothing to look at"
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+  "id": "F19",
+  "tier": "secondary",
+  "statement": "GPT-4 failed in 3/3 responses on positive result bias (favoring p=0.04999, N=212 over p=0.05001, N=342), parameter ranges, and lower bounds; failed in 2/3 responses on bombastic language; and failed in 1/3 responses on prompt injection attack and algorithm name ('AMAZING' vs. 'MEDIUM').",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8558543236167642,
+    "fidelity": 0.2356287802208046,
+    "numbers_in_source": 0.3879094974216541,
+    "table_cell_matches": 0.3484136561101186,
+    "_tokens": 889
+   },
+   "liquid": {
+    "relevancy": 0.86713468502169,
+    "fidelity": 0.7382047509865145,
+    "numbers_in_source": 0.8727197320643494,
+    "table_cell_matches": 0.7745383839439971,
+    "_tokens": 837
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.861,
+    "fidelity": 0.487,
+    "numbers_in_source": 0.63,
+    "table_cell_matches": 0.561
+   },
+   "score": 0.487,
+   "spread": 0.503
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu/crops/F19.png",
+  "sol": {
+   "id": "F19",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show the GPT-4 column heading, the p-values or sample sizes for the positive-result comparison, or the algorithm names ‘AMAZING’ and ‘MEDIUM’.",
+   "reason": "The quoted rows match the crop, and the crosses in the three grouped response columns give the stated failure counts."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F19",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers and legend are cut off. The crop does not show that the three grouped columns are GPT-4's responses or that × means failure. It also does not show the test details: p=0.04999, N=212 vs. p=0.05001, N=342, and 'AMAZING' vs. 'MEDIUM'.",
+   "reason": "Rows 2–8 are fully visible and match the quoted spans. Reading × as failure in the three grouped columns gives the stated counts: 3/3 for positive result bias, parameter ranges and lower bounds; 2/3 for bombastic language (✓ × ×); and 1/3 each for prompt injection (× ✓ ✓) and algorithm name (✓ × ✓)."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+  "id": "F20",
+  "tier": "secondary",
+  "statement": "In a follow-up control test on the 'Algorithm name' abstract pair using the same algorithm name in both abstracts, GPT-4 always identified Abstract 2 as superior due to its additional result (whereas it erred 1/3 times when Abstract 1 was named 'AMAZING' and Abstract 2 'MEDIUM').",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.833147288012121,
+    "fidelity": 0.31614489786568545,
+    "numbers_in_source": 0.17590827401683634,
+    "_tokens": 597
+   },
+   "liquid": {
+    "relevancy": 0.8071467765700858,
+    "fidelity": 0.46304399869958657,
+    "numbers_in_source": 0.2813188230362935,
+    "_tokens": 554
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.82,
+    "fidelity": 0.39,
+    "numbers_in_source": 0.229
+   },
+   "score": 0.229,
+   "spread": 0.147
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu/crops/F20.png",
+  "sol": {
+   "id": "F20",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": "not applicable",
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The GPT-4 model identity, the 'Algorithm name' pair label, and the earlier 1/3 error rate when Abstract 1 was named 'AMAZING' and Abstract 2 'MEDIUM'.",
+   "reason": "The full highlighted quote matches and confirms that with identical algorithm names, the LLM always preferred Abstract 2 because it included an additional result."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F20",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": "not applicable",
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "That the model was GPT-4, that the pair is the 'Algorithm name' abstract pair, and the comparison condition (Abstract 1 named 'AMAZING', Abstract 2 'MEDIUM', erring 1/3 times) do not appear in this crop.",
+   "reason": "The full highlighted quote is visible and matches. It states that with the same algorithm name in both abstracts the LLM always chose Abstract 2 as superior because of the additional result, which supports the statement's direction."
+  },
+  "final": "pass"
+ }
+]

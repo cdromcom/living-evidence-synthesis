@@ -1,0 +1,222 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "high-risk",
+      "page": 4,
+      "quote_start": "The evaluators were asked which of the two reviews",
+      "quote_end": "evaluators through a series of one-on-one comparisons.",
+      "locator": "Section 3, Anonymous Human and LLM Evaluation"
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "high-risk",
+      "page": 14,
+      "quote_start": "Reviews written by humans but evaluated by GPT-4",
+      "quote_end": "written by GPT-4 and evaluated by itself scored 4.65.",
+      "locator": "Appendix F"
+    },
+    {
+      "signal": "external-validity",
+      "rating": "high-risk",
+      "page": 4,
+      "quote_start": "To evaluate the quality of the LLM-generated reviews,",
+      "quote_end": "The human reviews were obtained from OpenReview submissions.",
+      "locator": "Section 3, Anonymous Human and LLM Evaluation"
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "high-risk",
+      "page": 5,
+      "quote_start": "Inspired by autoevaluation we repeat our evaluation using GPT-4",
+      "quote_end": "(Angelopoulos, Duchi, and Zrnic 2023) of the BT coefficients.",
+      "locator": "Section 3, Table 2"
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "high-risk",
+      "page": 38,
+      "quote_start": "These are applied to all three quantized models",
+      "quote_end": "conducted for each model to explore the hyperparameter space.",
+      "locator": "Appendix N, Fine Tuning"
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "Each paper was randomly assigned two reviewers from",
+      "quote_end": "The human reviews were obtained from OpenReview submissions.",
+      "locator": "Section 3, Anonymous Human and LLM Evaluation"
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "To evaluate the quality of the LLM-generated reviews,",
+      "quote_end": "The human reviews were obtained from OpenReview submissions.",
+      "locator": "Section 3, Anonymous Human and LLM Evaluation"
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "partial",
+      "page": 13,
+      "quote_start": "Figure 14 shows the average and standard deviation scores",
+      "quote_end": "the increasing documents used in the GPT-4 context prompt.",
+      "locator": "Appendix D, Figure 14"
+    },
+    {
+      "signal": "prompt-engineering",
+      "rating": "partial",
+      "page": 30,
+      "quote_start": "The human editorial process is simulated given corresponding prompts",
+      "quote_end": "editorial process time from human months to machine minutes.",
+      "locator": "Appendix J"
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "partial",
+      "page": 15,
+      "quote_start": "Figure 15 shows average review scores for various types",
+      "quote_end": "with error bars showing the standard deviation.",
+      "locator": "Appendix G, Figure 15"
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "effect-size",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "This work quantifies and ranks reviewers based on",
+      "quote_end": "(BT) model coefficients, and logistic regression.",
+      "locator": "Section 3, Anonymous Human and LLM Evaluation"
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "spin",
+      "rating": "not-addressed",
+      "page": 1,
+      "quote_start": "This work identifies and addresses the limitations of",
+      "quote_end": "evaluators and enhances the quality of the reviewing process.",
+      "locator": "Abstract"
+    },
+    {
+      "signal": "sample-size-estimation",
+      "rating": "not-done",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "study-type",
+      "rating": "exploratory",
+      "page": 1,
+      "quote_start": "This work develops proof-of-concept LLM reviewing systems that",
+      "quote_end": "deliver consistent, high-quality reviews and evaluate their quality.",
+      "locator": "Abstract"
+    },
+    {
+      "signal": "registration",
+      "rating": "not-disclosed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "protocol",
+      "rating": "not-disclosed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "ethical-approval",
+      "rating": "not-disclosed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "funding-disclosure",
+      "rating": "not-disclosed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "coi-disclosure",
+      "rating": "not-disclosed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "code-check",
+      "rating": "partial",
+      "page": 40,
+      "quote_start": "Listing 2: Compute negative log likelihood",
+      "quote_end": "Bradley-Terry model using label index mapping.",
+      "locator": "Appendix P, Listing 2"
+    },
+    {
+      "signal": "data-repo-check",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    }
+  ]
+}
+```

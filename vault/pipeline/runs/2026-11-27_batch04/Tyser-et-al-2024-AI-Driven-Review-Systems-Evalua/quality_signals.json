@@ -1,0 +1,1889 @@
+{
+ "raw": [
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "construct-validity",
+   "rater": "neon",
+   "counted": true,
+   "rating": "high-risk",
+   "confidence": "medium",
+   "quote": "The evaluators were asked which of the two reviews for each paper they preferred. Therefore, this methodology evaluates the relative quality of each reviewer as determined by human evaluators through a series of one-on-one comparisons.",
+   "quote_raw": "The evaluators were asked which of the two reviews for each paper they preferred. Therefore, this methodology evaluates the relative quality of each reviewer as determined by human evaluators through a series of one-on-one comparisons.",
+   "quote_source": "anchors",
+   "pdf_page": 4,
+   "locator": "Section 3, Anonymous Human and LLM Evaluation; PDF p. 4",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/construct-validity__neon.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "internal-validity",
+   "rater": "neon",
+   "counted": true,
+   "rating": "high-risk",
+   "confidence": "high",
+   "quote": "Inspired by autoevaluation we repeat our evaluation using GPT-4 for providing preferences. Figure 5 and in Table 2. Using GPT-4 instead of a human evaluator to choose between two reviews allows to use the PPI++ estimate (Angelopoulos, Duchi, and Zrnic 2023) of the BT coefficients.",
+   "quote_raw": "Inspired by autoevaluation we repeat our evaluation using GPT-4 for providing preferences. Figure 5 and in Table 2. Using GPT-4 instead of a human evaluator to choose between two reviews allows to use the PPI++ estimate (Angelopoulos, Duchi, and Zrnic 2023) of the BT coefficients.",
+   "quote_source": "anchors",
+   "pdf_page": 5,
+   "locator": "Section 3, Anonymous Human and LLM Evaluation; PDF p. 5",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/internal-validity__neon.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "external-validity",
+   "rater": "neon",
+   "counted": true,
+   "rating": "high-risk",
+   "confidence": "medium",
+   "quote": "These venue-dependent documents result in our review score distributions being similar to human distributions and yielding quality reviews using the full range of scores; however, they require yearly updates. A problem with applying the prediction of human preferences to reviews is that different people may prefer different reviews.",
+   "quote_raw": "These venue-dependent documents result in our review score distributions being similar to hu- man distributions and yielding quality reviews using the full range of scores; however, they require yearly updates. A problem with applying the prediction of human preferences to reviews is that different people may prefer different re- views.",
+   "quote_source": "anchors",
+   "pdf_page": 7,
+   "locator": "Section 5, User Feedback and Limitations; PDF p. 7",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/external-validity__neon.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "statistical-rigor",
+   "rater": "neon",
+   "counted": true,
+   "rating": "high-risk",
+   "confidence": "high",
+   "quote": "The average overlap between human reviewers is 3.05, with a standard deviation of 1.56, which indicates a slight consensus among human reviewers about specific aspects of the papers they reviewed. The average overlap between human reviewers and the LLM is 3.67, with a standard deviation of 1.58, which is higher than the human-human average, suggesting that the LLM often aligns better with multiple points raised by human reviewers.",
+   "quote_raw": "The average overlap between human reviewers is 3.05, with a standard deviation of 1.56, which indicates a slight consensus among human reviewers about specific aspects of the papers they reviewed. The average overlap between human reviewers and the LLM is 3.67, with a standard deviation of 1.58, which is higher than the human-human average, suggesting that the LLM often aligns better with multiple points raised by human reviewers.",
+   "quote_source": "anchors",
+   "pdf_page": 29,
+   "locator": "Appendix I, Automatic Comparisons; PDF p. 29",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/statistical-rigor__neon.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "reproducibility",
+   "rater": "neon",
+   "counted": true,
+   "rating": "high-risk",
+   "confidence": "high",
+   "quote": "The supplementary materials consist of 20 Appendices including dataset details, user interface and feedback, prompts, example papers, review questions and scores, evaluation results, and code.",
+   "quote_raw": "The supplementary materials consist of 20 Appen- dices including dataset details, user interface and feedback, prompts, example papers, review questions and scores, eval- uation results, and code.",
+   "quote_source": "anchors",
+   "pdf_page": 2,
+   "locator": "Section 1, Introduction; PDF p. 2",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/reproducibility__neon.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "baseline-adequacy",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "high",
+   "quote": "Each paper was randomly assigned two reviewers from the list of five potential reviewers: Human, GPT-4 (Turbo-2024-04-09), Claude 3 Opus, Gemini Pro (Bard), and Command R+.",
+   "quote_raw": "Each paper was randomly assigned two reviewers from the list of five poten- tial reviewers: Human, GPT-4 (Turbo-2024-04-09), Claude 3 Opus, Gemini Pro (Bard), and Command R+.",
+   "quote_source": "anchors",
+   "pdf_page": 4,
+   "locator": "Section 3, Anonymous Human and LLM Evaluation; PDF p. 4",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/baseline-adequacy__neon.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "human-baseline",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "high",
+   "quote": "To evaluate the quality of the LLM-generated reviews, five expert evaluators were provided with 150 papers together with two anonymous reviews for each paper. Each paper was randomly assigned two reviewers from the list of five potential reviewers: Human, GPT-4 (Turbo-2024-04-09), Claude 3 Opus, Gemini Pro (Bard), and Command R+. The human reviews were obtained from OpenReview submissions.",
+   "quote_raw": "To evaluate the quality of the LLM-generated reviews, five expert evaluators were provided with 150 papers together with two anonymous reviews for each paper. Each paper was randomly assigned two reviewers from the list of five poten- tial reviewers: Human, GPT-4 (Turbo-2024-04-09), Claude 3 Opus, Gemini Pro (Bard), and Command R+. The human reviews were obtained from OpenReview submissions.",
+   "quote_source": "anchors",
+   "pdf_page": 4,
+   "locator": "Section 3, Anonymous Human and LLM Evaluation; PDF p. 4",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/human-baseline__neon.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "train-dev-test",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "Appendix N, Fine Tuning",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "ablation-experiments",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "medium",
+   "quote": "Figure 14 shows the average and standard deviation scores of the human reviewers and LLM review for paper correctness, technical novelty and significance, empirical novelty and significance, overall recommendation score, and confidence. P1, P2, P3, P4, P5 ablate the increasing documents used in the GPT-4 context prompt.",
+   "quote_raw": "Figure 14 shows the average and standard deviation scores of the human reviewers and LLM review for paper correctness, technical novelty and significance, empirical novelty and significance, overall recommendation score, and confidence. P1, P2, P3, P4, P5 ablate the increasing documents used in the GPT-4 context prompt.",
+   "quote_source": "anchors",
+   "pdf_page": 13,
+   "locator": "Appendix D, Figure 14; PDF p. 13",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/ablation-experiments__neon.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "prompt-engineering",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "high",
+   "quote": "The human editorial process is simulated given corresponding prompts described in Table 9 in the Appendix, reducing the editorial process time from human months to machine minutes.",
+   "quote_raw": "The human editorial process is simulated given corresponding prompts described in Table 9 in the Appendix, reducing the editorial process time from human months to machine minutes.",
+   "quote_source": "anchors",
+   "pdf_page": 30,
+   "locator": "Appendix J, Editorial Review Process; PDF p. 30",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/prompt-engineering__neon.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "confidence-intervals",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "medium",
+   "quote": "Figure 14 shows the average and standard deviation scores of the human reviewers and LLM review for paper correctness, technical novelty and significance, empirical novelty and significance, overall recommendation score, and confidence.",
+   "quote_raw": "Figure 14 shows the average and standard deviation scores of the human reviewers and LLM review for paper correctness, technical novelty and significance, empirical novelty and significance, overall recommendation score, and confidence.",
+   "quote_source": "anchors",
+   "pdf_page": 13,
+   "locator": "Appendix D, Figure 14; PDF p. 13",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/confidence-intervals__neon.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "chance-corrected-metrics",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "Appendix E, Confusion matrix",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "multiple-comparisons",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "Section 3, Anonymous Human and LLM Evaluation",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "data-leakage",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "Appendix B, Table 3",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "statistical-power",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "Section 3, Anonymous Human and LLM Evaluation",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "effect-size",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "medium",
+   "quote": "This work quantifies and ranks reviewers based on observed match outcomes using a win matrix, Bradley-Terry (BT) model coefficients, and logistic regression.",
+   "quote_raw": "This work quantifies and ranks reviewers based on ob- served match outcomes using a win matrix, Bradley-Terry (BT) model coefficients, and logistic regression.",
+   "quote_source": "anchors",
+   "pdf_page": 4,
+   "locator": "Section 3, Anonymous Human and LLM Evaluation; PDF p. 4",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/effect-size__neon.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "exact-p-values",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "Section 3, Anonymous Human and LLM Evaluation",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "spin",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "confidence": "low",
+   "quote": "We mitigate the risks of misuse, inflated review scores, overconfident ratings, and skewed score distributions by augmenting the LLM with multiple documents, including the review form, reviewer guide, code of ethics and conduct, area chair guidelines, and previous year statistics, by finding which errors and shortcomings of the paper may be detected by automated reviews, and evaluating pairwise reviewer preferences.",
+   "quote_raw": "We mitigate the risks of misuse, inflated review scores, overconfident ratings, and skewed score distributions by augmenting the LLM with multiple documents, including the review form, reviewer guide, code of ethics and conduct, area chair guidelines, and previous year statistics, by finding which errors and shortcomings of the paper may be detected by automated reviews, and evaluating pairwise reviewer pref- erences.",
+   "quote_source": "anchors",
+   "pdf_page": 1,
+   "locator": "Abstract; PDF p. 1",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/spin__neon.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "sample-size-estimation",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-done",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "Section 3, Anonymous Human and LLM Evaluation",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "study-type",
+   "rater": "neon",
+   "counted": true,
+   "rating": "exploratory",
+   "confidence": "high",
+   "quote": "This work develops proof-of-concept LLM reviewing systems that quickly deliver consistent, high-quality reviews and evaluate their quality.",
+   "quote_raw": "This work develops proof-of-concept LLM reviewing systems that quickly deliver consistent, high-quality reviews and evaluate their quality.",
+   "quote_source": "anchors",
+   "pdf_page": 1,
+   "locator": "Abstract; PDF p. 1",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/study-type__neon.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "registration",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-disclosed",
+   "confidence": "medium",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "None",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "protocol",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-disclosed",
+   "confidence": "medium",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "None",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "ethical-approval",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-disclosed",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "Section 3, Anonymous Human and LLM Evaluation",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "funding-disclosure",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-disclosed",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "Section 6, Conclusions",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "coi-disclosure",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-disclosed",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "Section 6, Conclusions",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "code-check",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "high",
+   "quote": "Listing 2: Compute negative log likelihood for Bradley-Terry model using label index mapping.",
+   "quote_raw": "Listing 2: Compute negative log likelihood for Bradley-Terry model using label index mapping.",
+   "quote_source": "anchors",
+   "pdf_page": 40,
+   "locator": "Appendix P, Listing 2; PDF p. 40 (printed p. 12)",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/code-check__neon.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "data-repo-check",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "Section 2, Review Systems",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-1",
+   "rater": "neon",
+   "counted": true,
+   "rating": "fully",
+   "confidence": "high",
+   "quote": "AI-Driven Review Systems: Evaluating LLMs in Scalable and Bias-Aware Academic Reviews",
+   "quote_raw": "AI-Driven Review Systems: Evaluating LLMs in Scalable and Bias-Aware Academic Reviews",
+   "quote_source": "anchors",
+   "pdf_page": 1,
+   "locator": "Title; PDF p. 1",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/tripod-1__neon.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-3a",
+   "rater": "neon",
+   "counted": true,
+   "rating": "fully",
+   "confidence": "high",
+   "quote": "The academic community acknowledges the acute need for having foundation models assist reviewing of papers at scale (Liu and Shah 2023; Robertson 2023; Petrescu and Krishen 2022; Schulz et al. 2022; Checco et al. 2021; Bao, Hong, and Li 2021; Vesper 2018; Latona et al. 2024; Kuznetsov et al. 2024), along with the risks involved (Kaddour et al. 2023; Spitale, Biller-Andorno, and Germani 2023; Zou et al. 2023). Previous work addresses the limitations of LLM’s ability to perform reviewing (Liu and Shah 2023) and their capabilities to review academic papers (Liang et al. 2023).",
+   "quote_raw": "The academic community acknowledges the acute need for having foundation models assist reviewing of papers at scale (Liu and Shah 2023; Robertson 2023; Petrescu and Krishen 2022; Schulz et al. 2022; Checco et al. 2021; Bao, Hong, and Li 2021; Vesper 2018; Latona et al. 2024; Kuznetsov et al. 2024), along with the risks involved (Kaddour et al. 2023; Spitale, Biller-Andorno, and Germani 2023; Zou et al. 2023). Previous work addresses the limitations of LLM’s ability to perform reviewing (Liu and Shah 2023) and their capabilities to review academic papers (Liang et al. 2023).",
+   "quote_source": "anchors",
+   "pdf_page": 1,
+   "locator": "Section 1 Introduction; PDF p. 1",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/tripod-3a__neon.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-3b",
+   "rater": "neon",
+   "counted": true,
+   "rating": "fully",
+   "confidence": "high",
+   "quote": "Researchers and authors may upload their work to instantly receive peer-review feedback at any point in the writing process. It aims to address the inherent delays and variability in quality of human reviews by providing instant, consistent, high-quality early reviews of academic papers. We identify requirements for system acceptance by authors and the community, such as journal editors and conference chairs.",
+   "quote_raw": "Researchers and authors may upload their work to instantly receive peer-review feedback at any point in the writing pro- cess. It aims to address the inherent delays and variability in quality of human reviews by providing instant, consistent, high-quality early reviews of academic papers. We identify requirements for system acceptance by au- thors and the community, such as journal editors and confer- ence chairs.",
+   "quote_source": "anchors",
+   "pdf_page": 2,
+   "locator": "Section 2 Review Systems, OpenReviewer; PDF p. 2",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/tripod-3b__neon.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-4",
+   "rater": "neon",
+   "counted": true,
+   "rating": "fully",
+   "confidence": "high",
+   "quote": "Our key contributions are: 1. Three AI review systems: (i) OpenReviewer for automatic peer review with LLMs; (ii) Papers with Reviews an online paper review platform; and (iii) Reviewer Arena for evaluating reviewers by preferences. 2. Four evaluation methods: (i) Human evaluation; (ii) Automatic LLM evaluation; (iii) Automatic LLM prediction of human preferences; and (iv) Automatic discovery of LLM review limitations, using synthesis and analysis to map errors and shortcomings in LLM based reviewing.",
+   "quote_raw": "Our key contributions are: 1. Three AI review systems: (i) OpenReviewer for au- tomatic peer review with LLMs; (ii) Papers with Re- views an online paper review platform; and (iii) Reviewer Arena for evaluating reviewers by preferences. 2. Four evaluation methods: (i) Human evaluation; (ii) Au- tomatic LLM evaluation; (iii) Automatic LLM prediction of human preferences; and (iv) Automatic discovery of LLM review limitations, using synthesis and analysis to map errors and shortcomings in LLM based reviewing.",
+   "quote_source": "anchors",
+   "pdf_page": 2,
+   "locator": "Section 1 Introduction; PDF p. 2",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/tripod-4__neon.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-5a",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "medium",
+   "quote": "To evaluate the quality of the LLM-generated reviews, five expert evaluators were provided with 150 papers together with two anonymous reviews for each paper. Each paper was randomly assigned two reviewers from the list of five potential reviewers: Human, GPT-4 (Turbo-2024-04-09), Claude 3 Opus, Gemini Pro (Bard), and Command R+. The human reviews were obtained from OpenReview submissions.",
+   "quote_raw": "To evaluate the quality of the LLM-generated reviews, five expert evaluators were provided with 150 papers together with two anonymous reviews for each paper. Each paper was randomly assigned two reviewers from the list of five poten- tial reviewers: Human, GPT-4 (Turbo-2024-04-09), Claude 3 Opus, Gemini Pro (Bard), and Command R+. The human reviews were obtained from OpenReview submissions.",
+   "quote_source": "anchors",
+   "pdf_page": 4,
+   "locator": "Section 3 Review Evaluation Methods, Anonymous Human and LLM Evaluation; PDF p. 4",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/human-baseline__neon.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-5b",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "high",
+   "quote": "Table 3: Number of papers collected by venue, with open reviews. Source Number of Papers ICLR 2024 7404 ICLR 2023 4955 NeurIPS 2023 12345 NeurIPS 2022 10411",
+   "quote_raw": "Table 3: Number of papers collected by venue, with open reviews. Source Number of Papers ICLR 2024 7404 ICLR 2023 4955 NeurIPS 2023 12345 NeurIPS 2022 10411",
+   "quote_source": "anchors",
+   "pdf_page": 10,
+   "locator": "Appendix B, Table 3; PDF p. 10",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/tripod-5b__neon.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-5c",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "high",
+   "quote": "Table 3: Number of papers collected by venue, with open reviews. Source Number of Papers ICLR 2024 7404 ICLR 2023 4955 NeurIPS 2023 12345 NeurIPS 2022 10411",
+   "quote_raw": "Table 3: Number of papers collected by venue, with open reviews. Source Number of Papers ICLR 2024 7404 ICLR 2023 4955 NeurIPS 2023 12345 NeurIPS 2022 10411",
+   "quote_source": "anchors",
+   "pdf_page": 10,
+   "locator": "Appendix B, Table 3; PDF p. 10",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/tripod-5b__neon.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-5d",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "medium",
+   "quote": "We perform data augmentation, hyperparameter tuning, and bias correction. We construct multiple augmented datasets to enhance the diversity and robustness of the training process.",
+   "quote_raw": "We perform data augmentation, hyperparameter tuning, and bias correction. We construct multiple augmented datasets to enhance the diversity and robustness of the training process.",
+   "quote_source": "anchors",
+   "pdf_page": 38,
+   "locator": "Appendix N, Fine Tuning; PDF p. 38",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/tripod-5d__neon.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-5e",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-reported",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-6a",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "high",
+   "quote": "Each paper was randomly assigned two reviewers from the list of five potential reviewers: Human, GPT-4 (Turbo-2024-04-09), Claude 3 Opus, Gemini Pro (Bard), and Command R+.",
+   "quote_raw": "Each paper was randomly assigned two reviewers from the list of five poten- tial reviewers: Human, GPT-4 (Turbo-2024-04-09), Claude 3 Opus, Gemini Pro (Bard), and Command R+.",
+   "quote_source": "anchors",
+   "pdf_page": 4,
+   "locator": "Section 3 Review Evaluation Methods, Anonymous Human and LLM Evaluation; PDF p. 4",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/baseline-adequacy__neon.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-6b",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "medium",
+   "quote": "We experimented with three open weight LLMs: Gemma-2-9b-it, Llama-3.1-8b, and Mistral-Nemo-Instruct-2407. We quantize these models into 4 bits. We perform data augmentation, hyperparameter tuning, and bias correction.",
+   "quote_raw": "We experimented with three open weight LLMs: Gemma-2-9b-it, Llama-3.1-8b, and Mistral-Nemo-Instruct-2407. We quantize these models into 4 bits. We perform data augmentation, hyperparameter tuning, and bias correction.",
+   "quote_source": "anchors",
+   "pdf_page": 38,
+   "locator": "Appendix N, Fine Tuning; PDF p. 38",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/tripod-6b__neon.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-6c",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "high",
+   "quote": "Inference. We optimize sequence lengths between 512 to 8192, with increments of 512, and batch size between values of 2, 4, and 8. These are applied to all three quantized models for a total of 100 trials conducted for each model to explore the hyperparameter space.",
+   "quote_raw": "Inference. We optimize sequence lengths between 512 to 8192, with increments of 512, and batch size between values of 2, 4, and 8. These are applied to all three quantized models for a total of 100 trials conducted for each model to explore the hyperparameter space.",
+   "quote_source": "anchors",
+   "pdf_page": 38,
+   "locator": "Appendix N, Fine Tuning; PDF p. 38",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/tripod-6c__neon.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-6d",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "medium",
+   "quote": "We use GPT-4 to extract points of summaries of human and LLM reviews. We use GPT-4 function calling to get structured responses of points and avoid spurious text.",
+   "quote_raw": "We use GPT-4 to extract points of summaries of hu- man and LLM reviews. We use GPT-4 function calling to get structured responses of points and avoid spurious text.",
+   "quote_source": "anchors",
+   "pdf_page": 6,
+   "locator": "Section 4 Review Generation Methods, Automatic Summary Comparisons; PDF p. 6",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/tripod-6d__neon.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-6e",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "medium",
+   "quote": "One paper that the LLM accepted with a score of at least 7 was rejected by the average of the human reviewers with a score of at most 3. Four papers that the LLM rejected with a score of at most 3 were accepted by the human reviewers with a score of at least 7.",
+   "quote_raw": "One paper that the LLM accepted with a score of at least 7 was rejected by the average of the human reviewers with a score of at most 3. Four papers that the LLM rejected with a score of at most 3 were accepted by the human reviewers with a score of at least 7.",
+   "quote_source": "anchors",
+   "pdf_page": 14,
+   "locator": "Appendix E, Confusion matrix; PDF p. 14",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/tripod-6e__neon.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-7a",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "medium",
+   "quote": "This work quantifies and ranks reviewers based on observed match outcomes using a win matrix, Bradley-Terry (BT) model coefficients, and logistic regression. The win matrix represents the outcomes of matches between competitors.",
+   "quote_raw": "This work quantifies and ranks reviewers based on ob- served match outcomes using a win matrix, Bradley-Terry (BT) model coefficients, and logistic regression. The win matrix represents the outcomes of matches between com- petitors.",
+   "quote_source": "anchors",
+   "pdf_page": 4,
+   "locator": "Section 3 Review Evaluation Methods, Anonymous Human and LLM Evaluation; PDF p. 4",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/tripod-7a__neon.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-7b",
+   "rater": "neon",
+   "counted": true,
+   "rating": "fully",
+   "confidence": "high",
+   "quote": "Our work introduces a live, dynamic source of review evaluation and utilizes human preferences as a direct metric, aiming to reflect real-world academic review evaluation more accurately. This dynamic approach helps overcome the limitations of static benchmarks, which become outdated and may not effectively capture the interactive and flexible use found in actual review scenarios.",
+   "quote_raw": "Our work introduces a live, dynamic source of re- view evaluation and utilizes human preferences as a direct metric, aiming to reflect real-world academic review eval- uation more accurately. This dynamic approach helps over- come the limitations of static benchmarks, which become outdated and may not effectively capture the interactive and flexible use found in actual review scenarios.",
+   "quote_source": "anchors",
+   "pdf_page": 4,
+   "locator": "Section 2 Review Systems, Reviewer Arena; PDF p. 4",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/tripod-7b__neon.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-7c",
+   "rater": "neon",
+   "counted": true,
+   "rating": "fully",
+   "confidence": "high",
+   "quote": "Considering the average human review rating as ground truth, we analyze false positives and negatives. We consider the LLM’s two types of errors: accepting a paper rejected by human reviewers and rejecting a paper that human reviewers accepted.",
+   "quote_raw": "Considering the average human review rating as ground truth, we analyze false positives and negatives. We consider the LLM’s two types of errors: accepting a paper rejected by human reviewers and rejecting a paper that human reviewers accepted.",
+   "quote_source": "anchors",
+   "pdf_page": 14,
+   "locator": "Appendix E, Confusion matrix; PDF p. 14",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/tripod-7c__neon.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-7d",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "medium",
+   "quote": "For instance, models may exhibit position bias, favoring the first option presented, or verbosity bias, where longer, more detailed responses are preferred irrespective of quality (Liu et al. 2024); (Saito et al. 2023). There is also a concern with self-enhancement bias, where models may favor responses that self-promote or present themselves in a positive light (Zheng et al. 2024). Our fine-tuned model is adapted to address these biases by training on a curated dataset and incorporating a series of alignment techniques.",
+   "quote_raw": "For instance, models may exhibit position bias, favoring the first option presented, or verbosity bias, where longer, more detailed responses are preferred irrespective of quality (Liu et al. 2024); (Saito et al. 2023). There is also a concern with self-enhancement bias, where models may favor responses that self-promote or present themselves in a positive light (Zheng et al. 2024). Our fine-tuned model is adapted to address these biases by training on a curated dataset and incorporating a series of alignment techniques.",
+   "quote_source": "anchors",
+   "pdf_page": 5,
+   "locator": "Section 3 Review Evaluation Methods, Automatic LLM Prediction of Human Preference; PDF p. 5",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/tripod-7d__neon.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-7e",
+   "rater": "neon",
+   "counted": true,
+   "rating": "fully",
+   "confidence": "high",
+   "quote": "Each paper was randomly assigned two reviewers from the list of five potential reviewers: Human, GPT-4 (Turbo-2024-04-09), Claude 3 Opus, Gemini Pro (Bard), and Command R+. The human reviews were obtained from OpenReview submissions.",
+   "quote_raw": "Each paper was randomly assigned two reviewers from the list of five poten- tial reviewers: Human, GPT-4 (Turbo-2024-04-09), Claude 3 Opus, Gemini Pro (Bard), and Command R+. The human reviews were obtained from OpenReview submissions.",
+   "quote_source": "anchors",
+   "pdf_page": 4,
+   "locator": "Section 3 Review Evaluation Methods, Anonymous Human and LLM Evaluation; PDF p. 4",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/tripod-7e__neon.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-8a",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "medium",
+   "quote": "The evaluation is on a scale of 0-5 (0 being the worst, five the best). For the third question, a score of 0 indicates a content-free review.",
+   "quote_raw": "The evaluation is on a scale of 0-5 (0 being the worst, five the best). For the third question, a score of 0 indicates a content-free review.",
+   "quote_source": "anchors",
+   "pdf_page": 14,
+   "locator": "Appendix E, Table 5; PDF p. 14",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/tripod-8a__neon.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-8b",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "high",
+   "quote": "To evaluate the quality of the LLM-generated reviews, five expert evaluators were provided with 150 papers together with two anonymous reviews for each paper.",
+   "quote_raw": "To evaluate the quality of the LLM-generated reviews, five expert evaluators were provided with 150 papers together with two anonymous reviews for each paper.",
+   "quote_source": "anchors",
+   "pdf_page": 4,
+   "locator": "Section 3 Review Evaluation Methods, Anonymous Human and LLM Evaluation; PDF p. 4",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/tripod-8b__neon.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-8c",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "medium",
+   "quote": "To evaluate the quality of the LLM-generated reviews, five expert evaluators were provided with 150 papers together with two anonymous reviews for each paper.",
+   "quote_raw": "To evaluate the quality of the LLM-generated reviews, five expert evaluators were provided with 150 papers together with two anonymous reviews for each paper.",
+   "quote_source": "anchors",
+   "pdf_page": 4,
+   "locator": "Section 3 Review Evaluation Methods, Anonymous Human and LLM Evaluation; PDF p. 4",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/tripod-8b__neon.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-9a",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "high",
+   "quote": "The LLM is set to play different roles: program chair (PC), senior area chair (SAC), area chair (AC), and reviewers (R). The human editorial process is simulated given corresponding prompts described in Table 9 in the Appendix, reducing the editorial process time from human months to machine minutes.",
+   "quote_raw": "The LLM is set to play different roles: program chair (PC), senior area chair (SAC), area chair (AC), and reviewers (R). The human editorial process is simulated given corresponding prompts described in Table 9 in the Appendix, reducing the editorial process time from human months to machine minutes.",
+   "quote_source": "anchors",
+   "pdf_page": 30,
+   "locator": "Appendix J, Editorial Review Process; PDF p. 30",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/tripod-9a__neon.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-9b",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-reported",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-10",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-reported",
+   "confidence": "low",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-11",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "medium",
+   "quote": "Our fine-tuned model is adapted to address these biases by training on a curated dataset and incorporating a series of alignment techniques.",
+   "quote_raw": "Our fine-tuned model is adapted to address these biases by training on a curated dataset and incorporating a series of alignment techniques.",
+   "quote_source": "anchors",
+   "pdf_page": 5,
+   "locator": "Section 3 Review Evaluation Methods, Automatic LLM Prediction of Human Preference; PDF p. 5",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/tripod-11__neon.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-12",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-reported",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-13",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-reported",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-14a",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-reported",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-14b",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-reported",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-14c",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-reported",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-14d",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-reported",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-14e",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "high",
+   "quote": "We review arXiv papers and make the reviews and scores publicly available online.",
+   "quote_raw": "We review arXiv papers and make the reviews and scores publicly available online.",
+   "quote_source": "anchors",
+   "pdf_page": 2,
+   "locator": "Section 1 Introduction; PDF p. 2",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/tripod-14e__neon.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-14f",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "high",
+   "quote": "The supplementary materials consist of 20 Appendices including dataset details, user interface and feedback, prompts, example papers, review questions and scores, evaluation results, and code.",
+   "quote_raw": "The supplementary materials consist of 20 Appen- dices including dataset details, user interface and feedback, prompts, example papers, review questions and scores, eval- uation results, and code.",
+   "quote_source": "anchors",
+   "pdf_page": 2,
+   "locator": "Section 1 Introduction; PDF p. 2",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/reproducibility__neon.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-15",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "medium",
+   "quote": "User feedback is used to assess the quality and trustworthiness of the automated feedback and to continually improve the system design. We collect feedback from users in Papers with Reviews.",
+   "quote_raw": "User feedback is used to assess the quality and trustworthi- ness of the automated feedback and to continually improve the system design. We collect feedback from users in Papers with Reviews.",
+   "quote_source": "anchors",
+   "pdf_page": 7,
+   "locator": "Section 5 User Feedback and Limitations; PDF p. 7",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/tripod-15__neon.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-16a",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-reported",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-16b",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "medium",
+   "quote": "Table 3: Number of papers collected by venue, with open reviews. Source Number of Papers ICLR 2024 7404 ICLR 2023 4955 NeurIPS 2023 12345 NeurIPS 2022 10411",
+   "quote_raw": "Table 3: Number of papers collected by venue, with open reviews. Source Number of Papers ICLR 2024 7404 ICLR 2023 4955 NeurIPS 2023 12345 NeurIPS 2022 10411",
+   "quote_source": "anchors",
+   "pdf_page": 10,
+   "locator": "Appendix B, Table 3; PDF p. 10",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/tripod-5b__neon.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-16c",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-reported",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-16d",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "high",
+   "quote": "To evaluate the quality of the LLM-generated reviews, five expert evaluators were provided with 150 papers together with two anonymous reviews for each paper.",
+   "quote_raw": "To evaluate the quality of the LLM-generated reviews, five expert evaluators were provided with 150 papers together with two anonymous reviews for each paper.",
+   "quote_source": "anchors",
+   "pdf_page": 4,
+   "locator": "Section 3 Review Evaluation Methods, Anonymous Human and LLM Evaluation; PDF p. 4",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/tripod-8b__neon.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-18",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-reported",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "spin",
+   "rater": "sol",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "medium",
+   "quote": "Our analysis reveals that the system facilitates a more efficient review process and enhances the accessibility and quality of academic literature for both authors and the broader scholarly community.",
+   "quote_raw": "Our analysis re- veals that the system facilitates a more efficient review pro- cess and enhances the accessibility and quality of academic literature for both authors and the broader scholarly commu- nity.",
+   "quote_source": "anchors",
+   "pdf_page": 7,
+   "locator": "Conclusions; PDF p. 7",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/qs_crops/spin__sol.png"
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-10",
+   "rater": "sol",
+   "counted": true,
+   "rating": "not-reported",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "Appendix I, Automatic Comparisons",
+   "quote_found": null,
+   "reason": ""
+  }
+ ],
+ "aggregate": [
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "construct-validity",
+   "votes": {
+    "high-risk": 1
+   },
+   "majority": "high-risk",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "internal-validity",
+   "votes": {
+    "high-risk": 1
+   },
+   "majority": "high-risk",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "external-validity",
+   "votes": {
+    "high-risk": 1
+   },
+   "majority": "high-risk",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "statistical-rigor",
+   "votes": {
+    "high-risk": 1
+   },
+   "majority": "high-risk",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "reproducibility",
+   "votes": {
+    "high-risk": 1
+   },
+   "majority": "high-risk",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "baseline-adequacy",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "human-baseline",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "train-dev-test",
+   "votes": {
+    "not-addressed": 1
+   },
+   "majority": "not-addressed",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "ablation-experiments",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "prompt-engineering",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "confidence-intervals",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "chance-corrected-metrics",
+   "votes": {
+    "not-addressed": 1
+   },
+   "majority": "not-addressed",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "multiple-comparisons",
+   "votes": {
+    "not-addressed": 1
+   },
+   "majority": "not-addressed",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "data-leakage",
+   "votes": {
+    "not-addressed": 1
+   },
+   "majority": "not-addressed",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "statistical-power",
+   "votes": {
+    "not-addressed": 1
+   },
+   "majority": "not-addressed",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "effect-size",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "exact-p-values",
+   "votes": {
+    "not-addressed": 1
+   },
+   "majority": "not-addressed",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "spin",
+   "votes": {
+    "not-addressed": 1,
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "fallback",
+   "agreement": "Sol rated it because Neon was not confident (Neon said not-addressed)",
+   "adjudicated": true,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "sample-size-estimation",
+   "votes": {
+    "not-done": 1
+   },
+   "majority": "not-done",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "study-type",
+   "votes": {
+    "exploratory": 1
+   },
+   "majority": "exploratory",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "registration",
+   "votes": {
+    "not-disclosed": 1
+   },
+   "majority": "not-disclosed",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "protocol",
+   "votes": {
+    "not-disclosed": 1
+   },
+   "majority": "not-disclosed",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "ethical-approval",
+   "votes": {
+    "not-disclosed": 1
+   },
+   "majority": "not-disclosed",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "funding-disclosure",
+   "votes": {
+    "not-disclosed": 1
+   },
+   "majority": "not-disclosed",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "coi-disclosure",
+   "votes": {
+    "not-disclosed": 1
+   },
+   "majority": "not-disclosed",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "code-check",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "data-repo-check",
+   "votes": {
+    "not-addressed": 1
+   },
+   "majority": "not-addressed",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-1",
+   "votes": {
+    "fully": 1
+   },
+   "majority": "fully",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-3a",
+   "votes": {
+    "fully": 1
+   },
+   "majority": "fully",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-3b",
+   "votes": {
+    "fully": 1
+   },
+   "majority": "fully",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-4",
+   "votes": {
+    "fully": 1
+   },
+   "majority": "fully",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-5a",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-5b",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-5c",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-5d",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-5e",
+   "votes": {
+    "not-reported": 1
+   },
+   "majority": "not-reported",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-6a",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-6b",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-6c",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-6d",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-6e",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-7a",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-7b",
+   "votes": {
+    "fully": 1
+   },
+   "majority": "fully",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-7c",
+   "votes": {
+    "fully": 1
+   },
+   "majority": "fully",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-7d",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-7e",
+   "votes": {
+    "fully": 1
+   },
+   "majority": "fully",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-8a",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-8b",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-8c",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-9a",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-9b",
+   "votes": {
+    "not-reported": 1
+   },
+   "majority": "not-reported",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-10",
+   "votes": {
+    "not-reported": 2
+   },
+   "majority": "not-reported",
+   "status": "fallback",
+   "agreement": "Sol rated it because Neon was not confident (same rating as Neon)",
+   "adjudicated": true,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-11",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-12",
+   "votes": {
+    "not-reported": 1
+   },
+   "majority": "not-reported",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-13",
+   "votes": {
+    "not-reported": 1
+   },
+   "majority": "not-reported",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-14a",
+   "votes": {
+    "not-reported": 1
+   },
+   "majority": "not-reported",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-14b",
+   "votes": {
+    "not-reported": 1
+   },
+   "majority": "not-reported",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-14c",
+   "votes": {
+    "not-reported": 1
+   },
+   "majority": "not-reported",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-14d",
+   "votes": {
+    "not-reported": 1
+   },
+   "majority": "not-reported",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-14e",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-14f",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-15",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-16a",
+   "votes": {
+    "not-reported": 1
+   },
+   "majority": "not-reported",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-16b",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-16c",
+   "votes": {
+    "not-reported": 1
+   },
+   "majority": "not-reported",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-16d",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "signal": "tripod-18",
+   "votes": {
+    "not-reported": 1
+   },
+   "majority": "not-reported",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  }
+ ]
+}

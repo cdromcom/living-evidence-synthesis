@@ -1,0 +1,114 @@
+{
+  "nodes": [
+    {
+      "id": "E-F2",
+      "type": "EVD",
+      "source_id": "F2",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports_EVD": [],
+      "statement": "On PRISMA for 112 pediatric surgery reviews, human rater 1 agreed with consensus better than all models (Cohen's kappa: human 0.81, Claude-3-Opus 0.51, Claude-2 0.51, GPT-4 0.45, Mixtral-8x22B 0.42, GPT-3.5 0.40).",
+      "quote": "(2) Claude-3-Opus 0.51 (0.47–0.55)b 2073/2943 (70%, 68%–72%)b 0.68 (0.64-0.71)b 2318/2889 (80%, 78%-82%)b",
+      "page": "5"
+    },
+    {
+      "id": "E-F3",
+      "type": "EVD",
+      "source_id": "F3",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports_EVD": [],
+      "statement": "On AMSTAR for 112 pediatric surgery reviews, human rater 1 agreed with consensus better than all models (Cohen's kappa: human 0.80, Claude-3-Opus 0.56, GPT-4 0.45, Claude-2 0.39, Mixtral-8x22B 0.34, GPT-3.5 0.27).",
+      "quote": "(2) Claude-3-Opus 0.56 (0.52–0.60)b 888/1199 (74%, 72%–76%)b 0.68 (0.63–0.72)b 947/1177 (80%, 78%–83%)b",
+      "page": "5"
+    },
+    {
+      "id": "E-F4",
+      "type": "EVD",
+      "source_id": "F4",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+      "supports_EVD": [],
+      "statement": "On PRECIS-2 for 56 PragMeta trial reports, human rater 1 agreed with consensus better than all models (weighted Cohen's kappa: human 0.57, Claude-3-Opus 0.12, Mixtral-8x22B 0.05, GPT-3.5 0.04, GPT-4 0.02, Claude-2 0.01).",
+      "quote": "(2) Claude-3-Opus 0.12 (0.06–0.19) 225/504 (45%, 40%–49%) 0.65 (0.57–0.71) 364/504 (72%, 68%–77%)",
+      "page": "5"
+    },
+    {
+      "id": "E-F5",
+      "type": "EVD",
+      "source_id": "F5",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports_EVD": [],
+      "statement": "Across PRISMA, AMSTAR and PRECIS-2, Claude-3-Opus agreed best with human consensus (mean Cohen's kappa: Claude-3-Opus 0.40, GPT-4 0.31, Claude-2 0.30, Mixtral-8x22B 0.27, GPT-3.5 0.24).",
+      "quote": "reflected by their average kappas: 0.40, 0.30, 0.31, 0.27, and 0.24, respectively.",
+      "page": "7"
+    },
+    {
+      "id": "E-F6",
+      "type": "EVD",
+      "source_id": "F6",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q3"],
+      "supports_EVD": [],
+      "statement": "On 3024 PRISMA ratings of pediatric surgery reviews, requiring 9 rather than 5 of 9 LLM ratings to agree improved agreement with human consensus on retained items (Cohen's kappa: 0.59 to 0.77; deferred: 4% to 74%).",
+      "quote": "75% to 88% for PRISMA (while deferring 4%-74% of ratings)",
+      "page": "7"
+    },
+    {
+      "id": "E-F7",
+      "type": "EVD",
+      "source_id": "F7",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q3"],
+      "supports_EVD": [],
+      "statement": "On 1232 AMSTAR ratings of pediatric surgery reviews, requiring 9 rather than 5 of 9 LLM ratings to agree improved agreement with human consensus on retained items (Cohen's kappa: 0.56 to 0.82; deferred: 6% to 84%).",
+      "quote": "(3) Combined LLMs (consistent in 9/9) 0.82 (0.75–0.89) 173/194 (89%, 85%–94%) 1038/1232 (84%, 82%–87%)",
+      "page": "7"
+    },
+    {
+      "id": "E-F8",
+      "type": "EVD",
+      "source_id": "F8",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q3"],
+      "supports_EVD": [],
+      "statement": "On 504 PRECIS-2 ratings of PragMeta trials, requiring 9 rather than 5 of 9 LLM ratings to agree improved agreement with human consensus on retained items (weighted Cohen's kappa: 0.11 to 0.49; deferred: 18% to 88%).",
+      "quote": "89/504 (18%, 14%–21%)",
+      "page": "7"
+    },
+    {
+      "id": "E-F9",
+      "type": "EVD",
+      "source_id": "F9",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q4"],
+      "supports_EVD": [],
+      "statement": "On PRISMA for up to 3024 pediatric surgery review items, human rater 1 agreed more with consensus when paired with Claude-2 than with GPT-4 on retained items (Cohen's kappa: 0.92 vs. 0.81; deferred: 35% vs. 25%).",
+      "quote": "(4) Human Rater 1 & Claude-2 0.92 (0.90–0.94) 1883/1970 (96%, 94%–97%) 1054/3024 (35%, 33%–37%)",
+      "page": "7"
+    },
+    {
+      "id": "E-F10",
+      "type": "EVD",
+      "source_id": "F10",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q4"],
+      "supports_EVD": [],
+      "statement": "On up to 1232 pediatric surgery AMSTAR ratings, human rater 1 paired with GPT-3.5, Claude-3-Opus or GPT-4 agreed with consensus on retained items (Cohen's kappa: 0.93, 0.92, 0.83; deferred: 52%, 30%, 27%, respectively).",
+      "quote": "(4) Human Rater 1 & GPT-3.5 0.93 (0.90–0.96) 563/587 (96%, 94%–97%) 645/1232 (52%, 49%–56%)",
+      "page": "7"
+    },
+    {
+      "id": "E-F11",
+      "type": "EVD",
+      "source_id": "F11",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q4"],
+      "supports_EVD": [],
+      "statement": "On up to 504 PragMeta PRECIS-2 ratings, human rater 1 paired with GPT-3.5, GPT-4 or Claude-2 agreed with consensus on retained items (weighted Cohen's kappa: 0.68, 0.63, 0.56; deferred: 71%, 76%, 75%, respectively).",
+      "quote": "(4) Human Rater 1 & GPT-3.5 0.68 (0.49–0.83)a 119/139 (86%, 79%–91%)a 347/486 (71%, 68%–75%)a",
+      "page": "7"
+    }
+  ]
+}

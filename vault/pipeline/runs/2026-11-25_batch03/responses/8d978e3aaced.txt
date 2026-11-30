@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F8",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The gpt-4o model designation, the metric column headers, and the OpenReview baseline scores (Accuracy 0.59 and F1 0.43) are not visible.",
+      "reason": "The highlighted row shows all four reported scores in order, and the highlighted text explicitly states that the approach outperformed the OpenReview baseline even when relevant papers were excluded."
+    }
+  ]
+}

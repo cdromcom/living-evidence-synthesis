@@ -1,0 +1,8 @@
+```json
+{
+  "who_is_right": "extraction_wrong",
+  "failure_type": "wrong_or_invented_value",
+  "reason": "Timeframe is given as \"Not reported\", but page 5 says \"The models were evaluated in February, 2024.\"; Sonnet passed the item with a reason about the Population slot (PMC-OA, test split) that never addresses the Timeframe slot under check.",
+  "fix": "Set Timeframe to \"Models evaluated February 2024 (p. 5)\" and tell the verifier to judge only the slot named in the check."
+}
+```

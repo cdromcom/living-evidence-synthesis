@@ -1,0 +1,646 @@
+[
+ {
+  "ck": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "id": "F1",
+  "tier": "primary",
+  "statement": "In blind pairwise comparisons by five human expert evaluators across 200 papers, GAR achieved the highest Bradley-Terry preference score (0.143), outperforming human OpenReview reviewers (0.112) and all four LLM baselines (AI-Scientist 0.000, AI-Review -0.245, ReviewerGPT -0.764, OpenReviewer -1.461).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.966678200834893,
+    "fidelity": 0.23462098921571772,
+    "quote_grounding": 0.044972544653607935,
+    "table_figure_grounding": 0.6448679121732059,
+    "_tokens": 770
+   },
+   "liquid": {
+    "relevancy": 0.969395580190464,
+    "fidelity": 0.8426924963125175,
+    "quote_grounding": 0.5613944930420245,
+    "table_figure_grounding": 0.9253664258239658,
+    "_tokens": 686
+   },
+   "jev": {
+    "error": "HTTP 400: {\"detail\":{\"error_type\":\"api_usage_error\",\"message\":\"Unknown model: jev-1.14.0\"}}",
+    "_tokens": 0
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.968,
+    "fidelity": 0.539,
+    "quote_grounding": 0.303,
+    "table_figure_grounding": 0.785
+   },
+   "score": 0.303,
+   "spread": 0.608
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch01/Bougie-et-al-2024-Generative-Adversarial-Reviews/crops/F1.png",
+  "sol": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": false,
+   "table_or_figure_supports": true,
+   "supports_statement": false,
+   "overall": "fail",
+   "reason": "The full passage and all six scores are visible, but the crop uses ‘≤’ rather than ‘<=’ and does not confirm blinding, five expert evaluators, 200 papers, or that the human reviews came from OpenReview."
+  },
+  "dispute": false,
+  "final": "fail"
+ },
+ {
+  "ck": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "id": "F2",
+  "tier": "primary",
+  "statement": "Under GPT-4o pairwise evaluation across 200 papers, GAR ranked first with a Bradley-Terry score of 0.684 (win rates of 0.56 vs Human and 0.62 to 0.80 vs LLM baselines), ahead of Human reviewers (0.523), AI-Scientist (0.242), ReviewerGPT (0.000), AI-Review (-0.365), and OpenReviewer (-0.632).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9825213412146082,
+    "fidelity": 0.6208979891746316,
+    "quote_grounding": 0.05725628056827218,
+    "table_figure_grounding": 0.5593619759642946,
+    "_tokens": 956
+   },
+   "liquid": {
+    "relevancy": 0.9530796181324912,
+    "fidelity": 0.7830419080912434,
+    "quote_grounding": 0.42648958363704076,
+    "table_figure_grounding": 0.9105313978884927,
+    "_tokens": 862
+   },
+   "jev": {
+    "error": "HTTP 400: {\"detail\":{\"error_type\":\"api_usage_error\",\"message\":\"Unknown model: jev-1.14.0\"}}",
+    "_tokens": 0
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.968,
+    "fidelity": 0.702,
+    "quote_grounding": 0.242,
+    "table_figure_grounding": 0.735
+   },
+   "score": 0.242,
+   "spread": 0.369
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree",
+   "flagged: multi_page,number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch01/Bougie-et-al-2024-Generative-Adversarial-Reviews/crops/F2.png",
+  "sol": {
+   "id": "F2",
+   "whole_quote": true,
+   "quote_matches": true,
+   "table_or_figure_supports": false,
+   "supports_statement": false,
+   "overall": "fail",
+   "reason": "The crop shows both quoted spans in full and confirms GAR’s first-place score of 0.684 and several comparison scores, but it does not show AI-Review’s score, the pairwise win rates, or the GPT-4o evaluation setup and 200-paper sample."
+  },
+  "dispute": false,
+  "final": "fail"
+ },
+ {
+  "ck": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "id": "F3",
+  "tier": "primary",
+  "statement": "Across 1,000-paper test sets from NeurIPS 23, ICLR 22, and ICLR 23, threshold-based GAR> achieved the highest Balanced Accuracy (0.68, 0.71, 0.70) and F1 scores (0.62, 0.67, 0.69; average F1 0.66), significantly outperforming vanilla GAR (Balanced Acc 0.64-0.68, F1 0.60-0.66), AI-Scientist (average F1 0.54), other LLM baselines, and the NeurIPS human consistency benchmark (0.66 Balanced Acc, 0.49 F1; paired t-test p < 0.002).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9400536092225131,
+    "fidelity": 0.24025320099052955,
+    "quote_grounding": 0.052961846469699085,
+    "table_figure_grounding": 0.5357005018171116,
+    "_tokens": 1790
+   },
+   "liquid": {
+    "relevancy": 0.9693955845551369,
+    "fidelity": 0.8291578065318888,
+    "quote_grounding": 0.4876613324012321,
+    "table_figure_grounding": 0.9379093652569258,
+    "_tokens": 1687
+   },
+   "jev": {
+    "error": "HTTP 400: {\"detail\":{\"error_type\":\"api_usage_error\",\"message\":\"Unknown model: jev-1.14.0\"}}",
+    "_tokens": 0
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.955,
+    "fidelity": 0.535,
+    "quote_grounding": 0.27,
+    "table_figure_grounding": 0.737
+   },
+   "score": 0.27,
+   "spread": 0.589
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree",
+   "flagged: multi_page,number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch01/Bougie-et-al-2024-Generative-Adversarial-Reviews/crops/F3.png",
+  "sol": {
+   "id": "F3",
+   "whole_quote": false,
+   "quote_matches": false,
+   "table_or_figure_supports": false,
+   "supports_statement": false,
+   "overall": "fail",
+   "reason": "The highlighted prose cuts off at “(p” and the table highlight includes the unquoted vanilla GAR row; the GAR> values match numerically, but missing column headers and comparison results prevent verification of the dataset assignments, sample sizes, baseline rankings, and claimed p-value."
+  },
+  "dispute": false,
+  "final": "fail"
+ },
+ {
+  "ck": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "id": "F4",
+  "tier": "primary",
+  "statement": "Across NeurIPS, ICLR 22, and ICLR 23, higher fixed simulated reviewer expertise levels consistently improved acceptance prediction (e.g., ICLR 23 thresholded Balanced Accuracy/F1 increased from 0.61/0.58 for Novice to 0.64/0.62 for Intermediate and 0.67/0.62 for Expert), while GAR> initialized with genuine OpenReview expertise outperformed even fixed Expert Reviewers on every dataset (0.68/0.62, 0.71/0.67, and 0.70/0.69).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9699033794256192,
+    "fidelity": 0.5149372462136389,
+    "quote_grounding": 0.1580868785488662,
+    "table_figure_grounding": 0.4806719817430094,
+    "_tokens": 1498
+   },
+   "liquid": {
+    "relevancy": 0.9708266797829689,
+    "fidelity": 0.8882825577106139,
+    "quote_grounding": 0.6551469213552649,
+    "table_figure_grounding": 0.89771103023508,
+    "_tokens": 1390
+   },
+   "jev": {
+    "error": "HTTP 400: {\"detail\":{\"error_type\":\"api_usage_error\",\"message\":\"Unknown model: jev-1.14.0\"}}",
+    "_tokens": 0
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.97,
+    "fidelity": 0.702,
+    "quote_grounding": 0.407,
+    "table_figure_grounding": 0.689
+   },
+   "score": 0.407,
+   "spread": 0.497
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch01/Bougie-et-al-2024-Generative-Adversarial-Reviews/crops/F4.png",
+  "sol": {
+   "id": "F4",
+   "whole_quote": true,
+   "quote_matches": false,
+   "table_or_figure_supports": false,
+   "supports_statement": false,
+   "overall": "fail",
+   "reason": "All quoted spans are visible, but the blue shading also covers unquoted GAR rows, and the crop omits the column headers and the Novice and Intermediate rows needed to verify the full dataset-specific comparison."
+  },
+  "dispute": false,
+  "final": "fail"
+ },
+ {
+  "ck": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "id": "F5",
+  "tier": "primary",
+  "statement": "Rated by GPT-4o on a 5-point human-likeness Likert scale, GAR scored significantly higher across NeurIPS (3.89±0.11), ICLR 22 (4.02±0.10), and ICLR 23 (3.99±0.09) than AI-Scientist (3.34-3.39), AI-Review (3.30-3.42), ReviewerGPT (3.25-3.29), and OpenReviewer (2.43-2.45).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8763371382149399,
+    "fidelity": 0.45593446675319493,
+    "quote_grounding": 0.05409637934681504,
+    "table_figure_grounding": 0.6615956345102162,
+    "_tokens": 1116
+   },
+   "liquid": {
+    "relevancy": 0.8360373935955678,
+    "fidelity": 0.6770987087182544,
+    "quote_grounding": 0.4876613324012321,
+    "table_figure_grounding": 0.8832890784152385,
+    "_tokens": 1027
+   },
+   "jev": {
+    "error": "HTTP 400: {\"detail\":{\"error_type\":\"api_usage_error\",\"message\":\"Unknown model: jev-1.14.0\"}}",
+    "_tokens": 0
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.856,
+    "fidelity": 0.567,
+    "quote_grounding": 0.271,
+    "table_figure_grounding": 0.772
+   },
+   "score": 0.271,
+   "spread": 0.434
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch01/Bougie-et-al-2024-Generative-Adversarial-Reviews/crops/F5.png",
+  "sol": {
+   "id": "F5",
+   "whole_quote": true,
+   "quote_matches": true,
+   "table_or_figure_supports": true,
+   "supports_statement": false,
+   "overall": "fail",
+   "reason": "The highlighted spans and Table 7 match the quoted text and scores, but the crop does not identify GPT-4o as the evaluator, establish a five-point Likert scale, or establish statistical significance against all four baselines."
+  },
+  "dispute": false,
+  "final": "fail"
+ },
+ {
+  "ck": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "id": "F6",
+  "tier": "primary",
+  "statement": "On 1,000 ICLR 2023 papers scored on a 1-to-4 scale, GAR achieved Pearson correlations with human reviewers of 0.72 for soundness, 0.78 for presentation, and 0.62 for contribution, exceeding AI-Scientist, OpenReviewer, ReviewerGPT, and AI-Review across all three criteria.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9831307776277828,
+    "fidelity": 0.19117677504254113,
+    "quote_grounding": 0.052283190032209374,
+    "table_figure_grounding": 0.8026451413479753,
+    "_tokens": 649
+   },
+   "liquid": {
+    "relevancy": 0.9663267759571094,
+    "fidelity": 0.8360373710087471,
+    "quote_grounding": 0.4876613324012321,
+    "table_figure_grounding": 0.8977110345580466,
+    "_tokens": 589
+   },
+   "jev": {
+    "error": "HTTP 400: {\"detail\":{\"error_type\":\"api_usage_error\",\"message\":\"Unknown model: jev-1.14.0\"}}",
+    "_tokens": 0
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.975,
+    "fidelity": 0.514,
+    "quote_grounding": 0.27,
+    "table_figure_grounding": 0.85
+   },
+   "score": 0.27,
+   "spread": 0.645
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree",
+   "flagged: multi_page,number_not_in_pdf_text",
+   "Opus unsure"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch01/Bougie-et-al-2024-Generative-Adversarial-Reviews/crops/F6.png",
+  "sol": {
+   "id": "F6",
+   "whole_quote": true,
+   "quote_matches": true,
+   "table_or_figure_supports": false,
+   "supports_statement": false,
+   "overall": "fail",
+   "reason": "Both quoted spans are fully visible and match the highlights, but the crop only references Figure 4 and does not show the exact correlations or establish that GAR outperformed all four baselines on every criterion."
+  },
+  "dispute": false,
+  "final": "fail"
+ },
+ {
+  "ck": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "id": "F7",
+  "tier": "secondary",
+  "statement": "Removing the memory module substantially reduced GAR> acceptance prediction (e.g., ICLR 23 Balanced Accuracy dropped from 0.70±0.05 to 0.64±0.05 and F1 from 0.69±0.05 to 0.54±0.05), while persona selection also mattered: neural-network-selected personas performed best (ICLR 23 GAR> 0.74±0.05 Balanced Accuracy, 0.70±0.06 F1), followed by historical initialization (0.70/0.69) and random personas (0.64/0.65).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8657571060141074,
+    "fidelity": 0.3312485960397388,
+    "quote_grounding": 0.27652794646122264,
+    "table_figure_grounding": 0.6543977457046287,
+    "_tokens": 1348
+   },
+   "liquid": {
+    "relevancy": 0.7476321228369679,
+    "fidelity": 0.7285530714511457,
+    "quote_grounding": 0.6439101958177847,
+    "table_figure_grounding": 0.8781030321845867,
+    "_tokens": 1231
+   },
+   "jev": {
+    "error": "HTTP 400: {\"detail\":{\"error_type\":\"api_usage_error\",\"message\":\"Unknown model: jev-1.14.0\"}}",
+    "_tokens": 0
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.807,
+    "fidelity": 0.53,
+    "quote_grounding": 0.46,
+    "table_figure_grounding": 0.766
+   },
+   "score": 0.46,
+   "spread": 0.397
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch01/Bougie-et-al-2024-Generative-Adversarial-Reviews/crops/F7.png",
+  "sol": {
+   "id": "F7",
+   "whole_quote": true,
+   "quote_matches": true,
+   "table_or_figure_supports": false,
+   "supports_statement": false,
+   "overall": "fail",
+   "reason": "All quoted spans are fully visible and match, but the crop omits the table column headers and random-persona row, so it cannot verify the metric assignments or the full persona ranking."
+  },
+  "dispute": false,
+  "final": "fail"
+ },
+ {
+  "ck": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "id": "F8",
+  "tier": "secondary",
+  "statement": "Community-based graph descriptors yielded the highest acceptance prediction performance across all three datasets (GAR> Balanced Acc 0.68-0.71, F1 0.62-0.69) compared to node-edge graphs (GAR> Balanced Acc 0.63-0.67, F1 0.57-0.63) and raw text (GAR> Balanced Acc 0.58-0.65, F1 0.53-0.64), except on ICLR 23 F1 where raw text GAR> (0.64±0.06) outperformed node-edge GAR> (0.57±0.05).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9075122888960392,
+    "fidelity": 0.3022086451733343,
+    "quote_grounding": 0.19094079496038752,
+    "table_figure_grounding": 0.43356710150351346,
+    "_tokens": 1119
+   },
+   "liquid": {
+    "relevancy": 0.6770986984253415,
+    "fidelity": 0.6770987035717979,
+    "quote_grounding": 0.5855387423586069,
+    "table_figure_grounding": 0.8781030271454642,
+    "_tokens": 1015
+   },
+   "jev": {
+    "error": "HTTP 400: {\"detail\":{\"error_type\":\"api_usage_error\",\"message\":\"Unknown model: jev-1.14.0\"}}",
+    "_tokens": 0
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.792,
+    "fidelity": 0.49,
+    "quote_grounding": 0.388,
+    "table_figure_grounding": 0.656
+   },
+   "score": 0.388,
+   "spread": 0.445
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree",
+   "flagged: number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch01/Bougie-et-al-2024-Generative-Adversarial-Reviews/crops/F8.png",
+  "sol": {
+   "id": "F8",
+   "whole_quote": false,
+   "quote_matches": false,
+   "table_or_figure_supports": false,
+   "supports_statement": false,
+   "overall": "fail",
+   "reason": "The prose quote and raw-text row are visible, but the quoted diamond label and the table headers and node-edge row are not shown, so the crop does not display all quoted spans exactly or verify the full comparison and ICLR 23 F1 exception."
+  },
+  "dispute": false,
+  "final": "fail"
+ },
+ {
+  "ck": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "id": "F9",
+  "tier": "secondary",
+  "statement": "Across five foundation LLM backbones, vanilla GAR with GPT-4o achieved the highest acceptance prediction performance across all datasets (Balanced Acc 0.73-0.75, F1 0.71-0.73; significantly higher F1, t-test p < 0.05), outperforming GPT-4o-mini> (Balanced Acc 0.68-0.71, F1 0.62-0.69), Llama-3.1 70b> (0.67-0.70, 0.65-0.68), Mistral-7b Instruct> (0.66-0.69, 0.64-0.67), and Llama-3.1 8b> (0.61-0.64, 0.59-0.62).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.899951842249837,
+    "fidelity": 0.1328526865719347,
+    "quote_grounding": 0.03914877619898277,
+    "table_figure_grounding": 0.5493754984272538,
+    "_tokens": 1391
+   },
+   "liquid": {
+    "relevancy": 0.8781030170672188,
+    "fidelity": 0.6982966523528483,
+    "quote_grounding": 0.5974659231483984,
+    "table_figure_grounding": 0.8291578031974798,
+    "_tokens": 1279
+   },
+   "jev": {
+    "error": "HTTP 400: {\"detail\":{\"error_type\":\"api_usage_error\",\"message\":\"Unknown model: jev-1.14.0\"}}",
+    "_tokens": 0
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.889,
+    "fidelity": 0.416,
+    "quote_grounding": 0.318,
+    "table_figure_grounding": 0.689
+   },
+   "score": 0.318,
+   "spread": 0.565
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch01/Bougie-et-al-2024-Generative-Adversarial-Reviews/crops/F9.png",
+  "sol": {
+   "id": "F9",
+   "whole_quote": true,
+   "quote_matches": true,
+   "table_or_figure_supports": false,
+   "supports_statement": false,
+   "overall": "fail",
+   "reason": "Both quoted spans are fully visible and match, but the crop omits the dataset and metric headers and does not define the unmarked row as vanilla GAR, so it cannot verify the full finding despite showing GPT-4o ahead in all six visible columns."
+  },
+  "dispute": false,
+  "final": "fail"
+ },
+ {
+  "ck": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "id": "F10",
+  "tier": "secondary",
+  "statement": "Across 11 human-annotated feedback aspects, GAR aligned more closely with human reviewers than baseline LLM frameworks, slightly overrepresenting Implications of the Research (log frequency ratio 0.3) and Add experiments on more datasets (0.13) while underrepresenting Missing Citations (-0.11) and Novelty (-0.33), whereas baselines showed larger deviations such as Novelty from -0.63 to -0.85 and ReviewerGPT Add experiments on more datasets at 0.91.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9760871301936855,
+    "fidelity": 0.7625969381703922,
+    "quote_grounding": 0.1721598857957821,
+    "table_figure_grounding": 0.590919608184443,
+    "_tokens": 954
+   },
+   "liquid": {
+    "relevancy": 0.9218847259659151,
+    "fidelity": 0.7913111224201902,
+    "quote_grounding": 0.46304399869958657,
+    "table_figure_grounding": 0.9105313935739514,
+    "_tokens": 868
+   },
+   "jev": {
+    "error": "HTTP 400: {\"detail\":{\"error_type\":\"api_usage_error\",\"message\":\"Unknown model: jev-1.14.0\"}}",
+    "_tokens": 0
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.949,
+    "fidelity": 0.777,
+    "quote_grounding": 0.318,
+    "table_figure_grounding": 0.751
+   },
+   "score": 0.318,
+   "spread": 0.32
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch01/Bougie-et-al-2024-Generative-Adversarial-Reviews/crops/F10.png",
+  "sol": {
+   "id": "F10",
+   "whole_quote": true,
+   "quote_matches": true,
+   "table_or_figure_supports": false,
+   "supports_statement": false,
+   "overall": "fail",
+   "reason": "Both highlighted excerpts are complete and match the supplied quote, but Figure 5 is not visible, and the prose supports only the visible per-aspect comparisons, not GAR’s overall advantage across all 11 aspects or AI-Review’s Novelty value."
+  },
+  "dispute": false,
+  "final": "fail"
+ },
+ {
+  "ck": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "id": "F11",
+  "tier": "tertiary",
+  "statement": "Across five foundation LLMs used inside GAR, GPT-4o achieved the highest GPT-4o-judged human-likeness scores (NeurIPS 3.91±0.10, ICLR 22 4.08±0.10, ICLR 23 4.11±0.10), closely followed by GPT-4o-mini (3.89-4.02), while open-weight models scored lower (Llama-3.1 70b: 3.63-3.73; Mistral-7b Instruct: 3.59-3.68; Llama-3.1 8b: 3.33-3.64).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8417324166949964,
+    "fidelity": 0.4619228406754537,
+    "quote_grounding": 0.03287900584780304,
+    "table_figure_grounding": 0.361374221168221,
+    "_tokens": 1159
+   },
+   "liquid": {
+    "relevancy": 0.8291577865254344,
+    "fidelity": 0.7186811674455774,
+    "quote_grounding": 0.3017033476471517,
+    "table_figure_grounding": 0.8727197412158103,
+    "_tokens": 1061
+   },
+   "jev": {
+    "error": "HTTP 400: {\"detail\":{\"error_type\":\"api_usage_error\",\"message\":\"Unknown model: jev-1.14.0\"}}",
+    "_tokens": 0
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.835,
+    "fidelity": 0.59,
+    "quote_grounding": 0.167,
+    "table_figure_grounding": 0.617
+   },
+   "score": 0.167,
+   "spread": 0.511
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch01/Bougie-et-al-2024-Generative-Adversarial-Reviews/crops/F11.png",
+  "sol": {
+   "id": "F11",
+   "whole_quote": true,
+   "quote_matches": true,
+   "table_or_figure_supports": false,
+   "supports_statement": false,
+   "overall": "fail",
+   "reason": "The crop shows both quoted spans in full and reports GPT-4o's lead across datasets, but it omits the table headers, the other models' scores, and the judge identity needed to verify the full finding."
+  },
+  "dispute": false,
+  "final": "fail"
+ },
+ {
+  "ck": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "id": "F12",
+  "tier": "tertiary",
+  "statement": "On ICLR 23 papers, violin plots show that GAR produced a broad distribution of scores from 1 to 10 (assigning >7 to high-quality papers and <=3 to strongly rejected papers), whereas AI-Scientist concentrated around 4 and ReviewerGPT and OpenReviewer skewed toward higher scores.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.960033898340831,
+    "fidelity": 0.8626456044754267,
+    "quote_grounding": 0.959842196134567,
+    "table_figure_grounding": 0.7458144254194413,
+    "_tokens": 620
+   },
+   "liquid": {
+    "relevancy": 0.872719745137865,
+    "fidelity": 0.8360373839155021,
+    "quote_grounding": 0.8882825693902316,
+    "table_figure_grounding": 0.6982966523528483,
+    "_tokens": 567
+   },
+   "jev": {
+    "relevancy": 0.9,
+    "fidelity": 0.35,
+    "quote_grounding": 0.68,
+    "table_figure_grounding": 0.61,
+    "_tokens": 809
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.911,
+    "fidelity": 0.683,
+    "quote_grounding": 0.843,
+    "table_figure_grounding": 0.685
+   },
+   "score": 0.683,
+   "spread": 0.513
+  },
+  "why_vision": [
+   "checks disagree",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch01/Bougie-et-al-2024-Generative-Adversarial-Reviews/crops/F12.png",
+  "sol": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": false,
+   "table_or_figure_supports": false,
+   "supports_statement": false,
+   "overall": "fail",
+   "reason": "Both passages are fully visible and support the reported score patterns, but the crop prints “≤3” rather than “<=3” and shows neither Figure 3 nor the ICLR 2023 context."
+  },
+  "dispute": false,
+  "final": "fail"
+ }
+]

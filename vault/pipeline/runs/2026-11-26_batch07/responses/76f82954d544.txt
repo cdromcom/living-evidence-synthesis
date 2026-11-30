@@ -1,0 +1,222 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "page": 10,
+      "quote_start": "Finally, the presented datasets do not contain",
+      "quote_end": "efficiency and potential time savings cannot be quantified.",
+      "locator": "Discussion"
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "some-concerns",
+      "page": 3,
+      "quote_start": "The 4 other models could only process full text",
+      "quote_end": "we used (gpt-4-32k-0613) had no vision capabilities yet.",
+      "locator": "Methods"
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "page": 9,
+      "quote_start": "Third, 2 of the 3 tools used have seen",
+      "quote_end": "the current results might only partly apply to them.",
+      "locator": "Discussion"
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "some-concerns",
+      "page": 7,
+      "quote_start": "The confidence intervals of bold cells are not overlapping",
+      "quote_end": "those of the human rater alone (compare Table 1)",
+      "locator": "Results, Table 3"
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "low-risk",
+      "page": 5,
+      "quote_start": "Codes and data are openly available on GitHub [29].",
+      "quote_end": "which allows interactive exploration of results [26].",
+      "locator": "Methods"
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "addressed",
+      "page": 5,
+      "quote_start": "Comparison of agreement between human consensus and (1) individual",
+      "quote_end": "GPT-4, GPT-3.5, Mixtral-8x22B) and their reliability",
+      "locator": "Results, Table 2"
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "addressed",
+      "page": 2,
+      "quote_start": "Human rater 1 was an experienced systematic-reviewer",
+      "quote_end": "item and agreed on a consensus on equal terms.",
+      "locator": "Methods"
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "Combining all 12 LLM ratings per tool and",
+      "quote_end": "increasing performances for all 3 tools measured by accuracy.",
+      "locator": "Methods, Figure 3"
+    },
+    {
+      "signal": "prompt-engineering",
+      "rating": "addressed",
+      "page": 3,
+      "quote_start": "Details on LLM queries, prompt engineering, and the",
+      "quote_end": "and quotes can be found the Supplementary Methods.",
+      "locator": "Methods"
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "addressed",
+      "page": 3,
+      "quote_start": "Bootstrapping with 1000 resamples on the",
+      "quote_end": "level was performed to derive 95% CIs.",
+      "locator": "Methods"
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "addressed",
+      "page": 3,
+      "quote_start": "Our main outcome was agreement with human",
+      "quote_end": "kappa was used (Supplementary Table 1).",
+      "locator": "Methods"
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "unresolved",
+      "page": 9,
+      "quote_start": "Even if they were part of an LLM training",
+      "quote_end": "would eliminate the risk of train/test contamination.",
+      "locator": "Discussion"
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "effect-size",
+      "rating": "addressed",
+      "page": 7,
+      "quote_start": "For PRISMA, combining human rater 1 with individual",
+      "quote_end": "of responses to the second human rater, respectively.",
+      "locator": "Results"
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "spin",
+      "rating": "addressed",
+      "page": 9,
+      "quote_start": "Overall, these levels of accuracy suggest that individual",
+      "quote_end": "their performance is worse in more complex situations.",
+      "locator": "Discussion"
+    },
+    {
+      "signal": "sample-size-estimation",
+      "rating": "not-done",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "study-type",
+      "rating": "exploratory",
+      "page": 2,
+      "quote_start": "We aimed to assess how much",
+      "quote_end": "and whether their combination increases accuracy.",
+      "locator": "Introduction"
+    },
+    {
+      "signal": "registration",
+      "rating": "not-disclosed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "protocol",
+      "rating": "not-disclosed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "ethical-approval",
+      "rating": "not-applicable",
+      "page": 2,
+      "quote_start": "For reporting and methodological rigor, we used human",
+      "quote_end": "(data kindly shared by Cullis and colleagues) [14].",
+      "locator": "Methods"
+    },
+    {
+      "signal": "funding-disclosure",
+      "rating": "disclosed",
+      "page": 1,
+      "quote_start": "Funding: The research activities of RC2NB (Research Center",
+      "quote_end": "Basel, including grants from Novartis and Roche.",
+      "locator": "Funding"
+    },
+    {
+      "signal": "coi-disclosure",
+      "rating": "disclosed",
+      "page": 10,
+      "quote_start": "There are no competing interests for",
+      "quote_end": "no competing interests for any author.",
+      "locator": "Declaration of competing interest"
+    },
+    {
+      "signal": "code-check",
+      "rating": "addressed",
+      "page": 5,
+      "quote_start": "Statistical analyses and visualizations were performed in R 4.3.",
+      "quote_end": "Codes and data are openly available on GitHub [29].",
+      "locator": "Methods"
+    },
+    {
+      "signal": "data-repo-check",
+      "rating": "addressed",
+      "page": 5,
+      "quote_start": "Codes and data are openly available on GitHub",
+      "quote_end": "All prompt templates are in the Supplement.",
+      "locator": "Methods"
+    }
+  ]
+}
+```

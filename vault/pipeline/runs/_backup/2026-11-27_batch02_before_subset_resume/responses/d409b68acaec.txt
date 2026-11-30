@@ -1,0 +1,249 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "page": 5,
+      "quote_start": "Agreement was lower on evidence sentence and accuracy label",
+      "quote_end": "0.37 in the second; accuracy labels: 0.18–0.31).",
+      "locator": "Results, Section 3.2",
+      "confidence": "medium"
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "some-concerns",
+      "page": 5,
+      "quote_start": "GPT models use the top five sentences only,",
+      "quote_end": "due to computational costs of longer evidence segments.",
+      "locator": "Results, Section 3.3.3",
+      "confidence": "medium"
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "page": 7,
+      "quote_start": "We excluded cases in which the relevant evidence was in",
+      "quote_end": "tables/figures or in Supplementary Material, which is fairly common.",
+      "locator": "Discussion, Section 4.3",
+      "confidence": "medium"
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "some-concerns",
+      "page": 5,
+      "quote_start": "We report standard evaluation metrics, precision, recall, and their",
+      "quote_end": "other models are statistically significant using McNemar’s test.",
+      "locator": "Materials and Methods, Section 2.6",
+      "confidence": "medium"
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "some-concerns",
+      "page": 5,
+      "quote_start": "The prompt template and an example are provided in",
+      "quote_end": "The models were evaluated in February, 2024.",
+      "locator": "Materials and Methods, Section 2.5.4",
+      "confidence": "medium"
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "Using title and abstract as the evidence is considered",
+      "quote_end": "due to computational costs of longer evidence segments.",
+      "locator": "Results, Section 3.3.3, Table 4",
+      "confidence": "medium"
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Results, Section 3.3, Tables 2–4",
+      "confidence": "low"
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "The prompt consists of a detailed task instruction along",
+      "quote_end": "NOT_ACCURATE). The test case follows the demonstrations.",
+      "locator": "Materials and Methods, Section 2.5.4",
+      "confidence": "high"
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "addressed",
+      "page": 5,
+      "quote_start": "The results for MultiVerS-based end-to-end models using various evidence",
+      "quote_end": "results with GPT-based approach are presented in Table 4.",
+      "locator": "Results, Section 3.3.3, Table 4",
+      "confidence": "high"
+    },
+    {
+      "signal": "prompt-engineering",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "However, we only experimented with slight variations on a",
+      "quote_end": "specifically focusing on NOT_ACCURATE, could yield better results.",
+      "locator": "Discussion, Section 4.2",
+      "confidence": "medium"
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Results, Tables 2–4",
+      "confidence": "high"
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "Cohen’s kappa (κ) was used for all tasks, and",
+      "quote_end": "the average pairwise agreement between annotators was calculated.",
+      "locator": "Materials and Methods, Section 2.4",
+      "confidence": "medium"
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Materials and Methods, Section 2.6; Results, Section 3.3.3",
+      "confidence": "high"
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "In experiments using the top 20 sentences along with",
+      "quote_end": "annotated evidence, annotated sentences are only used in training.",
+      "locator": "Results, Section 3.3.3",
+      "confidence": "medium"
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Materials and Methods",
+      "confidence": "high"
+    },
+    {
+      "signal": "effect-size",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "Using gold evidence sentences (oracle in Table 4) yields",
+      "quote_end": "14% and 23% points higher micro- and macro-F1, respectively.",
+      "locator": "Discussion, Section 4.2",
+      "confidence": "medium"
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "partial",
+      "page": 6,
+      "quote_start": "The performance differences between GPT-4 and the baseline MultiVerS",
+      "quote_end": "and the MultiverS models were not statistically significant.",
+      "locator": "Results, Section 3.3.3",
+      "confidence": "high"
+    },
+    {
+      "signal": "spin",
+      "rating": "addressed",
+      "page": 7,
+      "quote_start": "While the performance of the models are not yet",
+      "quote_end": "submitted manuscripts more effectively for citation integrity errors.",
+      "locator": "Conclusions, Section 5",
+      "confidence": "high"
+    },
+    {
+      "signal": "sample-size-estimation",
+      "rating": "not-done",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Materials and Methods, Section 2.1",
+      "confidence": "high"
+    },
+    {
+      "signal": "study-type",
+      "rating": "exploratory",
+      "page": 2,
+      "quote_start": "In this article, we pose the question of whether",
+      "quote_end": "of inaccurate citations in a scalable manner.",
+      "locator": "Introduction, Section 1",
+      "confidence": "high"
+    },
+    {
+      "signal": "registration",
+      "rating": "not-disclosed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "medium"
+    },
+    {
+      "signal": "protocol",
+      "rating": "not-disclosed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "medium"
+    },
+    {
+      "signal": "ethical-approval",
+      "rating": "not-applicable",
+      "page": 2,
+      "quote_start": "We collected 100 highly-cited research articles available in full",
+      "quote_end": "(PMC-OA) to form our reference article set.",
+      "locator": "Materials and Methods, Section 2.1",
+      "confidence": "medium"
+    },
+    {
+      "signal": "funding-disclosure",
+      "rating": "disclosed",
+      "page": 8,
+      "quote_start": "This study was supported by the Office of Research",
+      "quote_end": "and Human Services (HHS) (grant number: ORIIR220073).",
+      "locator": "Funding",
+      "confidence": "high"
+    },
+    {
+      "signal": "coi-disclosure",
+      "rating": "disclosed",
+      "page": 7,
+      "quote_start": "No competing interest is declared.",
+      "quote_end": "No competing interest is declared.",
+      "locator": "Conflict of interest",
+      "confidence": "high"
+    },
+    {
+      "signal": "code-check",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "We make the corpus and the best-performing NLP model",
+      "quote_end": "best-performing NLP model publicly available at https://github.com/ScienceNLP-Lab/Citation-Integrity/.",
+      "locator": "Abstract, Availability and implementation",
+      "confidence": "medium"
+    },
+    {
+      "signal": "data-repo-check",
+      "rating": "addressed",
+      "page": 1,
+      "quote_start": "We make the corpus and the best-performing NLP model",
+      "quote_end": "best-performing NLP model publicly available at https://github.com/ScienceNLP-Lab/Citation-Integrity/.",
+      "locator": "Abstract, Availability and implementation",
+      "confidence": "high"
+    }
+  ]
+}
+```

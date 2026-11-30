@@ -1,0 +1,891 @@
+{
+ "raw": [
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "construct-validity",
+   "rater": "neon",
+   "counted": true,
+   "rating": "some-concerns",
+   "quote": "A limitation in this work is that due to the token limits on various LLMs, we could not pass complete papers to the LLM through the prompt. Furthermore, because some information in papers is only contained in the figures, GPT-4 also struggled to answer questions relating to them.",
+   "locator": "Section 6, p.48",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "internal-validity",
+   "rater": "neon",
+   "counted": true,
+   "rating": "some-concerns",
+   "quote": "Each entry is manually labeled by one computer science graduate student (first author of the present paper) with a past publication in the NeurIPS conference and experience as workflow chair in a top CS conference.",
+   "locator": "Section 4.1, p.27",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "external-validity",
+   "rater": "neon",
+   "counted": true,
+   "rating": "high-risk",
+   "quote": "To fulfill these constraints, we resorted to handcrafting the papers. However, the quantity of such papers is quite limited, and we advocate for the development of larger datasets specifically tailored for peer review tasks. In our experiments on evaluating checklists, our sample of papers does not represent the full set of papers submitted to the NeurIPS 2022 conference as a large majority of rejected authors did not opt-in for public release of their papers.",
+   "locator": "Section 6, p.49",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "statistical-rigor",
+   "rater": "neon",
+   "counted": true,
+   "rating": "high-risk",
+   "quote": "We queried GPT-4 for three responses per {question, paper} pair, taking the majority vote as the answer and evaluating its correctness against the ground truth label. If all three responses were different, we marked the answer as incorrect. In Table 2, we provide the results for our checklist experiment. We found that compared to the hand-labeled ground truth, GPT-4 achieves 86.6% accuracy across 119 examples.",
+   "locator": "Section 4.2, p.28, Table 2",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "reproducibility",
+   "rater": "neon",
+   "counted": true,
+   "rating": "some-concerns",
+   "quote": "For this section’s experiments, we access the GPT-4 model through ChatGPT (May 3 and May 12 builds) [Ope23a].",
+   "locator": "Section 3.1, p.5",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "baseline-adequacy",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "quote": "In passing, it is worth noting that we subsequently also tried other models—Bard, Vicuna, Koala, Alpaca, LLaMa, Dolly, OpenAssistant, StableLM. For prompting, we used Prompt-Direct. None of these models were able to identify the error in any of the papers.",
+   "locator": "Section 3.2, p.5",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "human-baseline",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "train-dev-test",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "quote": "We initially conducted pilot experiments to choose the model for our experiments. We created a fictitious short paper with an error, and asked several common LLMs to validate the correctness of the claims in it.",
+   "locator": "Appendix A.1, p.53",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "ablation-experiments",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "quote": "Removing this set of questions increases GPT-4’s accuracy to 92.8%, but the 86.6% statistic is more representative across the problems that current LLMs may face when deployed into checklist-verifying roles.",
+   "locator": "Section 4.2, p.29",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "prompt-engineering",
+   "rater": "neon",
+   "counted": true,
+   "rating": "addressed",
+   "quote": "To ensure the LLM takes an objective role rather than that of an author, the system prompt and checklist questions were rephrased to a reviewer point-of-view, referencing the authors in third-person. We provide the checklist and prompts associated with each checklist item in Appendix B.2.",
+   "locator": "Section 4.1, p.28",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "confidence-intervals",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "chance-corrected-metrics",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "multiple-comparisons",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "data-leakage",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "quote": "The papers we selected were published in NeurIPS after the GPT-4 training data cutoff, so it is unlikely that the model had previously seen their checklists.",
+   "locator": "Section 4.1, p.27",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "statistical-power",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "effect-size",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "exact-p-values",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "spin",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "quote": "This rate is comparable to that of human peer reviewers [Bax+98; GGM98; Sch+04; Sch+08].",
+   "locator": "Section 1, p.2",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "registration",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-disclosed",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "protocol",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-disclosed",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "ethical-approval",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-applicable",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "funding-disclosure",
+   "rater": "neon",
+   "counted": true,
+   "rating": "disclosed",
+   "quote": "This work was supported by NSF CAREER 1942124.",
+   "locator": "Acknowledgments, p.49",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "coi-disclosure",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-disclosed",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "code-check",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "quote": "More details on the code implementation, manual labels, the pilot, and all of GPT-4’s responses in the experiment are available at https://github.com/niharshah/ReviewerGPT2023.",
+   "locator": "Section 4.1, p.28",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "data-repo-check",
+   "rater": "neon",
+   "counted": true,
+   "rating": "addressed",
+   "quote": "More details on the code implementation, manual labels, the pilot, and all of GPT-4’s responses in the experiment are available at https://github.com/niharshah/ReviewerGPT2023.",
+   "locator": "Section 4.1, p.28",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "construct-validity",
+   "rater": "opus",
+   "counted": true,
+   "rating": "some-concerns",
+   "quote": "We constructed 13 short papers (detailed in Section 3.3). In each of these papers, we deliberately inserted an error, encompassing mathematical mistakes to conceptual fallacies.",
+   "locator": "Section 3.1, p.4",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "internal-validity",
+   "rater": "opus",
+   "counted": true,
+   "rating": "some-concerns",
+   "quote": "If the labeler was not as familiar with the details, we deferred to the author-provided answer.",
+   "locator": "Section 4.1, p.27",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "external-validity",
+   "rater": "opus",
+   "counted": true,
+   "rating": "high-risk",
+   "quote": "However, the quantity of such papers is quite limited, and we advocate for the development of larger datasets specifically tailored for peer review tasks.",
+   "locator": "Section 6, p.49",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "statistical-rigor",
+   "rater": "opus",
+   "counted": true,
+   "rating": "high-risk",
+   "quote": "We found that compared to the hand-labeled ground truth, GPT-4 achieves 86.6% accuracy across 119 examples.",
+   "locator": "Section 4.2, p.28",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "reproducibility",
+   "rater": "opus",
+   "counted": true,
+   "rating": "some-concerns",
+   "quote": "For this section's experiments, we access the GPT-4 model through ChatGPT (May 3 and May 12 builds) [Ope23a].",
+   "locator": "Section 3.1, p.5",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "baseline-adequacy",
+   "rater": "opus",
+   "counted": true,
+   "rating": "partial",
+   "quote": "None of these models could identify any error in any of the 13 papers.",
+   "locator": "Section 1, p.2, footnote 1",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "human-baseline",
+   "rater": "opus",
+   "counted": true,
+   "rating": "partial",
+   "quote": "This rate is comparable to that of human peer reviewers [Bax+98; GGM98; Sch+04; Sch+08].",
+   "locator": "Section 1, p.2",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "train-dev-test",
+   "rater": "opus",
+   "counted": true,
+   "rating": "partial",
+   "quote": "for a separate NeurIPS 2022 paper and for one checklist question from each checklist category",
+   "locator": "Section 4.1, p.28",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "ablation-experiments",
+   "rater": "opus",
+   "counted": true,
+   "rating": "addressed",
+   "quote": "We subsequently tried giving this pair of abstracts as input to the LLM but with the same algorithm name in both abstracts",
+   "locator": "Section 5.3.8, p.45",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "prompt-engineering",
+   "rater": "opus",
+   "counted": true,
+   "rating": "addressed",
+   "quote": "In our pilot project focused on error detection, we initially utilized a strategy that involved prompting the LLM to write a review of a short research paper.",
+   "locator": "Appendix A.2, p.57",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "confidence-intervals",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "Section 4.2, p.28",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "chance-corrected-metrics",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "Section 4.2, p.28",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "multiple-comparisons",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "Section 4.2, p.28",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "data-leakage",
+   "rater": "opus",
+   "counted": true,
+   "rating": "addressed",
+   "quote": "The papers we selected were published in NeurIPS after the GPT-4 training data cutoff, so it is unlikely that the model had previously seen their checklists.",
+   "locator": "Section 4.1, p.27",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "statistical-power",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "Section 4.1, p.27",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "effect-size",
+   "rater": "opus",
+   "counted": true,
+   "rating": "partial",
+   "quote": "GPT-4 answers disagree with 12 out of 16 (75%) of mismatched author responses",
+   "locator": "Section 4.2, p.28",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "exact-p-values",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "Section 4.2, p.28",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "spin",
+   "rater": "opus",
+   "counted": true,
+   "rating": "partial",
+   "quote": "the responses generated are significantly more useful compared to requesting it to simply",
+   "locator": "Section 1, p.1",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "registration",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-disclosed",
+   "quote": "none",
+   "locator": "Section 4.1, p.27",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "protocol",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-disclosed",
+   "quote": "none",
+   "locator": "Section 4.1, p.27",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "ethical-approval",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-applicable",
+   "quote": "none",
+   "locator": "Section 4.1, p.27",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "funding-disclosure",
+   "rater": "opus",
+   "counted": true,
+   "rating": "disclosed",
+   "quote": "This work was supported by NSF CAREER 1942124.",
+   "locator": "Acknowledgments, p.49",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "coi-disclosure",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-disclosed",
+   "quote": "none",
+   "locator": "Acknowledgments, p.49",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "code-check",
+   "rater": "opus",
+   "counted": true,
+   "rating": "partial",
+   "quote": "More details on the code implementation, manual labels, the pilot, and all of GPT-4",
+   "locator": "Section 4.1, p.28",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "data-repo-check",
+   "rater": "opus",
+   "counted": true,
+   "rating": "partial",
+   "quote": "Additional responses from the LLM are available at",
+   "locator": "Section 3.3, p.5",
+   "quote_found": true,
+   "reason": ""
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "human-baseline",
+   "rater": "sol",
+   "counted": true,
+   "rating": "partial",
+   "quote": "This rate is comparable to that of human peer reviewers [Bax+98; GGM98; Sch+04; Sch+08].",
+   "locator": "Section 1, p. 2",
+   "quote_found": true,
+   "reason": "The paper compares error detection with prior human-review studies and checklist accuracy with author responses, but does not evaluate an independent human reviewer group on the same tasks."
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "ablation-experiments",
+   "rater": "sol",
+   "counted": true,
+   "rating": "addressed",
+   "quote": "We subsequently tried giving this pair of abstracts as input to the LLM but with the same algorithm name in both abstracts, and the response always identified Abstract 2 as being superior due to the additional result.",
+   "locator": "Section 5.3.8, p. 45",
+   "quote_found": true,
+   "reason": "The authors report a controlled follow-up that removes the algorithm-name difference and checks whether the model's choice changes."
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "data-leakage",
+   "rater": "sol",
+   "counted": true,
+   "rating": "partial",
+   "quote": "The papers we selected were published in NeurIPS after the GPT-4 training data cutoff, so it is unlikely that the model had previously seen their checklists.",
+   "locator": "Section 4.1, p. 27",
+   "quote_found": true,
+   "reason": "Handcrafting test examples and selecting papers published after the training cutoff reduce leakage risk, but publication timing does not rule out earlier availability or confirm exclusion from training."
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "effect-size",
+   "rater": "sol",
+   "counted": true,
+   "rating": "partial",
+   "quote": "Removing this set of questions increases GPT-4’s accuracy to 92.8%, but the 86.6% statistic is more representative across the problems that current LLMs may face when deployed into checklist-verifying roles.",
+   "locator": "Section 4.2, p. 29",
+   "quote_found": true,
+   "reason": "The paper reports raw performance differences, including a 6.2-percentage-point checklist accuracy difference, but does not systematically estimate effect sizes for its experimental comparisons."
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "data-repo-check",
+   "rater": "sol",
+   "counted": true,
+   "rating": "addressed",
+   "quote": "More details on the code implementation, manual labels, the pilot, and all of GPT-4’s responses in the experiment are available at https://github.com/niharshah/ReviewerGPT2023.",
+   "locator": "Section 4.1, p. 28",
+   "quote_found": true,
+   "reason": "The paper identifies a public repository and specifies that it contains manual labels and model responses."
+  }
+ ],
+ "aggregate": [
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "construct-validity",
+   "votes": {
+    "some-concerns": 2
+   },
+   "majority": "some-concerns",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "internal-validity",
+   "votes": {
+    "some-concerns": 2
+   },
+   "majority": "some-concerns",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "external-validity",
+   "votes": {
+    "high-risk": 2
+   },
+   "majority": "high-risk",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "statistical-rigor",
+   "votes": {
+    "high-risk": 2
+   },
+   "majority": "high-risk",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "reproducibility",
+   "votes": {
+    "some-concerns": 2
+   },
+   "majority": "some-concerns",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "baseline-adequacy",
+   "votes": {
+    "partial": 2
+   },
+   "majority": "partial",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "human-baseline",
+   "votes": {
+    "not-addressed": 1,
+    "partial": 2
+   },
+   "majority": "partial",
+   "agreement": "Sol sided with one rater",
+   "adjudicated": true,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "train-dev-test",
+   "votes": {
+    "partial": 2
+   },
+   "majority": "partial",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "ablation-experiments",
+   "votes": {
+    "partial": 1,
+    "addressed": 2
+   },
+   "majority": "addressed",
+   "agreement": "Sol sided with one rater",
+   "adjudicated": true,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "prompt-engineering",
+   "votes": {
+    "addressed": 2
+   },
+   "majority": "addressed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "confidence-intervals",
+   "votes": {
+    "not-addressed": 2
+   },
+   "majority": "not-addressed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "chance-corrected-metrics",
+   "votes": {
+    "not-addressed": 2
+   },
+   "majority": "not-addressed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "multiple-comparisons",
+   "votes": {
+    "not-addressed": 2
+   },
+   "majority": "not-addressed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "data-leakage",
+   "votes": {
+    "partial": 2,
+    "addressed": 1
+   },
+   "majority": "partial",
+   "agreement": "Sol sided with one rater",
+   "adjudicated": true,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "statistical-power",
+   "votes": {
+    "not-addressed": 2
+   },
+   "majority": "not-addressed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "effect-size",
+   "votes": {
+    "not-addressed": 1,
+    "partial": 2
+   },
+   "majority": "partial",
+   "agreement": "Sol sided with one rater",
+   "adjudicated": true,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "exact-p-values",
+   "votes": {
+    "not-addressed": 2
+   },
+   "majority": "not-addressed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "spin",
+   "votes": {
+    "partial": 2
+   },
+   "majority": "partial",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "registration",
+   "votes": {
+    "not-disclosed": 2
+   },
+   "majority": "not-disclosed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "protocol",
+   "votes": {
+    "not-disclosed": 2
+   },
+   "majority": "not-disclosed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "ethical-approval",
+   "votes": {
+    "not-applicable": 2
+   },
+   "majority": "not-applicable",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "funding-disclosure",
+   "votes": {
+    "disclosed": 2
+   },
+   "majority": "disclosed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "coi-disclosure",
+   "votes": {
+    "not-disclosed": 2
+   },
+   "majority": "not-disclosed",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "code-check",
+   "votes": {
+    "partial": 2
+   },
+   "majority": "partial",
+   "agreement": "both raters agree",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu",
+   "signal": "data-repo-check",
+   "votes": {
+    "addressed": 2,
+    "partial": 1
+   },
+   "majority": "addressed",
+   "agreement": "Sol sided with one rater",
+   "adjudicated": true,
+   "quotes_not_found": 0
+  }
+ ]
+}

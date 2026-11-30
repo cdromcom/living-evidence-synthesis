@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F17",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The claim that GPT-3.5 and Mixtral-8x22B often had minor, automatically fixable formatting issues.",
+      "reason": "The crop shows all quoted spans and confirms that Claude-2 processed every publication, while the other models had the stated failures and the three named models required reprompting for up to 13% of publications."
+    }
+  ]
+}

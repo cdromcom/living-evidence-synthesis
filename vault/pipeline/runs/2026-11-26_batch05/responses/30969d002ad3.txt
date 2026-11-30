@@ -1,0 +1,94 @@
+{
+  "ratings": [
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "not-addressed",
+      "page": 11,
+      "quote_start": "Our method outperforms previous state-of-the-art methods, including",
+      "quote_end": "with an average f1 score of 0.66.",
+      "locator": "Section 5.3, Paper Reviewing; see also Table 3 on PDF p. 12",
+      "reason": "The paper reports F1, balanced accuracy, and a random baseline, but none substitutes for a chance-corrected metric such as kappa or MCC."
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "not-addressed",
+      "page": 17,
+      "quote_start": "While GPT-4o exhibits significantly higher F1-score scores",
+      "quote_end": "achieves similar performance but with a lower inference time.",
+      "locator": "Section 5.12, Acceptance Prediction Across Foundation Models",
+      "reason": "The paper reports inequalities such as p < 0.05 and p < 0.002, not exact p-values."
+    },
+    {
+      "signal": "data-repo-check",
+      "rating": "partial",
+      "page": 9,
+      "quote_start": "The paper and review dataset for this simulation",
+      "quote_end": "and includes submissions from conferences such as ICLR.",
+      "locator": "Section 4, Environment Overview",
+      "reason": "OpenReview is identified as the repository for the source materials, but the paper does not identify a repository containing the assembled study dataset or its evaluation splits."
+    },
+    {
+      "signal": "tripod-1",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "GENERATIVE ADVERSARIAL REVIEWS: WHEN LLMS BECOME THE CRITIC",
+      "quote_end": "GENERATIVE ADVERSARIAL REVIEWS: WHEN LLMS BECOME THE CRITIC",
+      "locator": "Title",
+      "reason": "The title identifies LLMs and a reviewing role, but it does not explicitly name scientific manuscript peer review as the task."
+    },
+    {
+      "signal": "tripod-5e",
+      "rating": "partial",
+      "page": 12,
+      "quote_start": "aligned with the ”Weak Accept” category from ICLR’s review standards",
+      "quote_end": "and compare this threshold-based reviewers with vanilla GAR.",
+      "locator": "Section 5.3, threshold discussion following Table 4; see also Section 3.4 on PDF p. 9",
+      "reason": "The paper reports balanced accuracy and a decision-rule variant tied to conference acceptance rates, but does not directly characterize class imbalance or explain how missing records and study exclusions were handled."
+    },
+    {
+      "signal": "tripod-7a",
+      "rating": "partial",
+      "page": 10,
+      "quote_start": "Therefore, this experiment measures and ranks reviewers based",
+      "quote_end": "from the Bradley-Terry (BT) model, and logistic regression.",
+      "locator": "Section 5.1, LLM vs Human Reviews; see also Table 3 on PDF p. 12",
+      "reason": "The paper defines pairwise win rates and the Bradley–Terry ranking, but reports balanced accuracy and F1 without specifying their calculation or the F1 averaging convention."
+    },
+    {
+      "signal": "tripod-7c",
+      "rating": "fully",
+      "page": 11,
+      "quote_start": "To evaluate the effectiveness of our LLM-powered review system,",
+      "quote_end": "from the NeurIPS 23, ICLR 22, and ICLR 23 submissions.",
+      "locator": "Section 5.3, Paper Reviewing; decision labels in Section 3.4 on PDF p. 9",
+      "reason": "The paper defines the prediction outcome as manuscript acceptance or rejection and uses actual conference decisions as the reference standard."
+    },
+    {
+      "signal": "tripod-14e",
+      "rating": "partial",
+      "page": 9,
+      "quote_start": "The paper and review dataset for this simulation",
+      "quote_end": "and includes submissions from conferences such as ICLR.",
+      "locator": "Section 4, Environment Overview; dataset details in Sections 5 and 5.3",
+      "reason": "The paper names OpenReview and the conference cohorts, but does not provide access instructions or identifiers for the exact study data and splits."
+    },
+    {
+      "signal": "tripod-14f",
+      "rating": "partial",
+      "page": 9,
+      "quote_start": "The prompts and other implementation details can be",
+      "quote_end": "other implementation details can be found in the Appendix.",
+      "locator": "Section 5, Implementation; example prompt in Section 3.3 on PDF p. 8",
+      "reason": "The paper provides an example prompt and points to an appendix that is absent from the supplied PDF, but does not provide access to the complete prompts or code."
+    },
+    {
+      "signal": "tripod-15",
+      "rating": "not-reported",
+      "page": 11,
+      "quote_start": "As stated above, the evaluators were asked",
+      "quote_end": "the two reviews for each paper they preferred.",
+      "locator": "Section 5.2, Human Review Preferences",
+      "reason": "Human evaluators are described as supplying preference judgments, but the paper does not report whether intended users or other stakeholders helped shape or conduct the study beyond that evaluator role."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F1",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop does not identify OpenReview as the paper source or label the scores as Bradley–Terry coefficients.",
+      "reason": "The full quoted sentence and all five table rows are visible and match, with GPT-4 Turbo ranked first at 0.558 and human reviewers second at 0.501."
+    }
+  ]
+}

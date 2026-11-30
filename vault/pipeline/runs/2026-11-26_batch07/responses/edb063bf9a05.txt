@@ -1,0 +1,3 @@
+```json
+{"who_is_right": "unclear", "failure_type": "rating_defensible_quote_weak", "reason": "The passage 'Bootstrapping with 1000 resamples' shows a resampling method but never mentions confidence intervals; only Sonnet cites a continuation ('on the publication level was performed to derive 95% CIs') that is not in the passage, which explains why the other two verifiers scored lower (0.39, 0.73).", "fix": "Extend the extracted quote to the full sentence so it includes 'on the publication level was performed to derive 95% CIs'."}
+```

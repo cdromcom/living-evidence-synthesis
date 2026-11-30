@@ -1,0 +1,31 @@
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "page": 11,
+      "quote_start": "As stated above, the evaluators were asked",
+      "quote_end": "the two reviews for each paper they preferred.",
+      "locator": "Section 5.2, Human Review Preferences",
+      "reason": "Human pairwise judgments complement GPT-4o's ratings, but preference does not establish factual accuracy or technical rigor, and agreement with conference decisions does not establish manuscript quality."
+    },
+    {
+      "signal": "prompt-engineering",
+      "rating": "partial",
+      "page": 8,
+      "quote_start": "This retrieval-augmented scheme guides the agent in assessing",
+      "quote_end": "An example prompt block is provided below:",
+      "locator": "Section 3.3, Review Module, immediately before the example prompt block",
+      "reason": "The paper gives a concrete refinement prompt example and outlines other prompt structures, but it does not provide a complete set of prompts or explain how they were developed and tested."
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "not-addressed",
+      "page": 12,
+      "quote_start": "Table 3: Performance comparison of GAR and baselines",
+      "quote_end": "on three datasets, each consisting of 1,000 papers.",
+      "locator": "Section 5.3, Table 3",
+      "reason": "The acceptance evaluation reports balanced accuracy and F1 with random and always-reject baselines, but does not report kappa, MCC, or any other chance-corrected metric."
+    }
+  ]
+}

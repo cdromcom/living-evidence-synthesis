@@ -1,0 +1,29 @@
+```json
+{"ratings": [
+{"signal": "construct-validity", "rating": "high-risk", "quote": "This approach assumes that similarity to human reviews equals quality", "locator": "4 Evaluation, p.4"},
+{"signal": "internal-validity", "rating": "some-concerns", "quote": "The partial use of non-anonymized papers may also introduce information leakage concerns.", "locator": "Limitations, p.7"},
+{"signal": "external-validity", "rating": "some-concerns", "quote": "our dataset is restricted to papers from 2022 onwards from only ICLR and NeurIPS conferences within the machine learning and AI domain.", "locator": "Limitations, p.7"},
+{"signal": "statistical-rigor", "rating": "some-concerns", "quote": "We generate one review for each paper in the test set using greedy decoding (temperature of 0).", "locator": "4 Evaluation, p.4"},
+{"signal": "reproducibility", "rating": "some-concerns", "quote": "Make OpenReviewer and the LLM powering it openly available.", "locator": "Ethics and Broader Impact Statement, p.7"},
+{"signal": "baseline-adequacy", "rating": "partial", "quote": "compares against a limited set of baseline models due to resource constraints.", "locator": "Limitations, p.7"},
+{"signal": "human-baseline", "rating": "partial", "quote": "While human judgments could be more meaningful, they are expensive to obtain as, in our case, they would require annotators to be trained reviewers and study each paper in great detail.", "locator": "4.2 Review Arena, p.5"},
+{"signal": "train-dev-test", "rating": "partial", "quote": "a test set of 400 held-out papers and their reviews from NeurIPS 2024 and ICLR 2025, the most recent venues in our dataset.", "locator": "4 Evaluation, p.4"},
+{"signal": "ablation-experiments", "rating": "not-addressed", "quote": "none", "locator": "4 Evaluation, p.4"},
+{"signal": "prompt-engineering", "rating": "partial", "quote": "The verbatim prompts are shown in Section A.1.", "locator": "3.3 Prompt Design, p.3"},
+{"signal": "confidence-intervals", "rating": "partial", "quote": "0.96 ± 0.85", "locator": "4.1 Matching Recommendations, p.4, Table 1"},
+{"signal": "chance-corrected-metrics", "rating": "not-addressed", "quote": "none", "locator": "4.1 Matching Recommendations, p.4"},
+{"signal": "multiple-comparisons", "rating": "not-addressed", "quote": "none", "locator": "4 Evaluation, p.4"},
+{"signal": "data-leakage", "rating": "unresolved", "quote": "The partial use of non-anonymized papers may also introduce information leakage concerns.", "locator": "Limitations, p.7"},
+{"signal": "statistical-power", "rating": "not-addressed", "quote": "Our evaluation scope is constrained by a test set of only 400 papers due to commercial LLM usage costs", "locator": "Limitations, p.7"},
+{"signal": "effect-size", "rating": "partial", "quote": "OpenReviewer matches at least one human reviewer for 55.5% of its generated reviews and has an average recommendation error of 0.96.", "locator": "4.1 Matching Recommendations, p.4"},
+{"signal": "exact-p-values", "rating": "not-addressed", "quote": "none", "locator": "4 Evaluation, p.4"},
+{"signal": "spin", "rating": "partial", "quote": "In contrast, OpenReviewer’s average rating of 5.4 matches the human reviewer distribution exactly.", "locator": "5 Discussion, p.5"},
+{"signal": "registration", "rating": "not-disclosed", "quote": "none", "locator": "PDF p. 1"},
+{"signal": "protocol", "rating": "not-disclosed", "quote": "none", "locator": "PDF p. 1"},
+{"signal": "ethical-approval", "rating": "not-applicable", "quote": "none", "locator": "Ethics and Broader Impact Statement, p.7"},
+{"signal": "funding-disclosure", "rating": "disclosed", "quote": "This research was primarily supported by the Leibniz Young Investigator Grant program (project ARENA, LYIG-2023-01) of Leibniz University Hannover", "locator": "Acknowledgments, p.7"},
+{"signal": "coi-disclosure", "rating": "not-disclosed", "quote": "none", "locator": "Acknowledgments, p.7"},
+{"signal": "code-check", "rating": "partial", "quote": "users can clone and run the application on their hardware at any time if desired.", "locator": "3.1 Demo Interface, p.2"},
+{"signal": "data-repo-check", "rating": "not-addressed", "quote": "none", "locator": "3.2.1 Training Data, p.2"}
+]}
+```

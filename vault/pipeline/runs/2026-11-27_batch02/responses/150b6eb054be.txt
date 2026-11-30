@@ -1,0 +1,81 @@
+> [!success] **Summary**
+> Can language models tell when biomedical research reports misrepresent the papers they cite, and could they do it at scale? The authors annotated citations and compared trained and prompted models on finding citation context, retrieving evidence, and judging whether the cited report supported the claim. A simple rule that selected the sentence containing the citation worked best for finding context. The authors preferred a trained verifier for screening because it scored best at identifying inaccurate citations. The strongest prompted model scored higher across all citations but rarely identified inaccurate ones. Annotators often disagreed about evidence and accuracy, and the study excluded citations that relied on tables, figures, or supplementary material.
+
+### ❓ Question
+- [[Q-Q1]] How well can natural language processing (NLP) models detect citation errors in biomedical research reports?
+- [[Q-Q2]] Can these models check inaccurate citations at a scale that would be hard to manage by hand?
+- [[Q-Q3]] How well can an automated system screen research reports for citation errors?
+
+### 🔬 Methods
+- **Design.** The authors built a manually annotated corpus and benchmarked models against human judgments on citation context, evidence retrieval, and accuracy.
+- **Tools.**
+  - **OpCitance:** A dataset for counting and locating citations.
+  - **brat:** A tool for marking citation context and evidence in text.
+  - **PubMedBERT:** A model trained on biomedical text and fine-tuned to identify citation context.
+  - **BM25:** A keyword-based method for ranking candidate evidence sentences (Section 2.5.2, p. 4).
+  - **MonoT5:** A model that reorders candidate sentences by relevance (Section 2.5.2, p. 4).
+  - **MultiVerS:** A claim verification model fine-tuned from a version trained on HealthVER, a health claim dataset.
+  - **GPT-3.5-turbo-0613:** A large language model (LLM) prompted with examples to classify citation accuracy (Section 2.5.4, p. 4).
+  - **GPT-4:** An LLM tested with the same example-based approach to citation accuracy (Section 2.5.4, p. 4).
+- **Sample.** The authors selected 100 highly cited reference articles from the PubMed Central Open Access Subset (Section 2.1, p. 2).
+- **Sample, continued.** They excluded citations whose evidence appeared in tables, figures, or supplementary material. The final corpus contained 3,063 annotated citation instances (Table 1, p. 5).
+- **Procedure.**
+  1. Sample citing reports that reference a selected article more than once.
+  2. Extract the paragraph containing the target citation marker.
+  3. Ask annotators to mark the citation context, locate evidence in the cited article, and assign an accuracy label.
+  4. Reconcile or double-check the annotations.
+  5. Compare automatic context selection with a rule that keeps only the sentence containing the citation, called the citance.
+  6. Retrieve candidate evidence from the cited article and rerank it by relevance.
+  7. Group the human labels into accurate, not accurate, and irrelevant for model evaluation. Count indirect citations as accurate in this evaluation.
+  8. Compare the trained verifier and prompted models against the grouped human labels.
+- **Metrics.** Precision measures how often selections are correct, and recall measures how much of the annotated material the model finds.
+- **Metrics, continued.** F1 balances precision and recall; micro-F1 pools decisions across citations, while macro-F1 gives each class equal weight (Section 2.6, p. 5; Table 4, p. 6).
+
+**Table 1, p. 5.** Annotated citation sample and total errors, selected rows.
+
+| Label | Total | Percentage |
+| --- | --- | --- |
+| Total errors | 1200 | 39.18 |
+| Total | 3063 | 100 |
+
+### 📊 Findings
+- [[E-F1]] **The citation sentence beat the trained selector** (primary). For context selection, the citance rule scored 0.94 F1 versus 0.93 for fine-tuned PubMedBERT (Table 2, p. 5). Both had 0.90 recall, but the rule had higher precision: 1.00 versus 0.97 (Table 2, p. 5).
+- [[E-F2]] **Prompting did not improve context selection** (primary). With five examples in its prompt, GPT-3.5-turbo reached 0.89 F1 on citation context selection (Section 4.2, p. 6). The citance-only rule scored higher at 0.94 F1 (Table 2, p. 5).
+- [[E-F3]] **Longer queries retrieved slightly more evidence** (primary). At 20 results, BM25 with MonoT5 reached 0.55 recall with full context, versus 0.54 with annotated context and 0.53 with the citance (Table 3, p. 6). Mean reciprocal rank rewards placing the first relevant result higher; scores were 0.33, 0.31, and 0.32, respectively (Table 3, p. 6). The automatic check lacked the column headers; the supplied table text identifies them.
+- [[E-F4]] **Retrieved evidence raised MultiVerS scores numerically** (primary). Using the top 20 sentences, MultiVerS scored 0.59 micro-F1 and 0.52 macro-F1, versus 0.56 and 0.43 with title and abstract (Table 4, p. 6). F1 rose from 0.38 to 0.43 for not accurate and from 0.20 to 0.42 for irrelevant (Table 4, p. 6). F1 for accurate citations stayed at 0.69 (Table 4, p. 6). The difference from the baseline was not statistically significant.
+- [[E-F5]] **Other evidence setups did not improve MultiVerS** (primary). With five sentences, MultiVerS scored 0.58 micro-F1 and 0.50 macro-F1, versus 0.56 and 0.48 with ten (Table 4, p. 6). Adding annotated evidence during training yielded 0.58 micro-F1 and 0.50 macro-F1, below 0.59 and 0.52 with the top 20 alone (Table 4, p. 6). For not accurate, these setups scored 0.43, 0.41, and 0.43, respectively, versus 0.43 with the top 20 alone (Table 4, p. 6).
+- [[E-F6]] **GPT-4 scored higher overall but missed errors** (primary; Table 4, p. 6). With five retrieved sentences, GPT-4 scored 0.65 micro-F1 and 0.45 macro-F1, versus 0.59 and 0.52 for top-20 MultiVerS (Table 4, p. 6). GPT-4 beat MultiVerS for accurate and irrelevant citations, scoring 0.80 versus 0.69 and 0.48 versus 0.42 F1, respectively (Table 4, p. 6). For not accurate, GPT-4 scored 0.09 F1 versus 0.43 for MultiVerS (Table 4, p. 6). The overall difference was statistically significant against both the title-and-abstract baseline and the best MultiVerS setup.
+- [[E-F7]] **The smaller prompted model rarely detected errors** (primary). GPT-3.5-turbo scored 0.57 micro-F1 and 0.38 macro-F1, versus 0.59 and 0.52 for top-20 MultiVerS (Table 4, p. 6). Its not accurate F1 was 0.05 versus 0.43 for MultiVerS (Table 4, p. 6). The overall differences from MultiVerS were not statistically significant.
+- [[E-F8]] **Human-selected evidence improved classification more than context** (secondary). Human-selected evidence raised MultiVerS from 0.59 to 0.73 micro-F1 and from 0.52 to 0.75 macro-F1 compared with automatic retrieval (Table 4, p. 6). Adding human-selected citation context raised the scores further to 0.75 micro-F1 and 0.78 macro-F1 (Table 4, p. 6). Even with both human inputs, F1 was 0.57 for not accurate versus 0.96 for irrelevant (Table 4, p. 6).
+- [[E-F9]] **Finding annotated evidence went with more correct predictions** (secondary). MultiVerS correctly classified 63% of citations when retrieval found at least one human-marked evidence sentence, versus 51% when it found none (Section 4.2, p. 7). The comparison groups came from the same pipeline, so the result does not establish a causal effect.
+- [[E-F10]] **Annotators agreed more on context than accuracy** (secondary). For citation context, average pairwise Cohen’s kappa, which measures agreement beyond chance, was 0.96 across the first two phases (Section 3.2, p. 5). From phase one to phase two, kappa rose from 0.20 to 0.37 for evidence selection and from 0.18 to 0.31 for accuracy labels (Section 3.2, p. 5).
+- [[E-F11]] **Accurate citations outnumbered errors in the sample** (secondary). Annotators judged 1,863 citations accurate, or 60.82%, versus 1,200 with errors, or 39.18% (Table 1, p. 5). Minor errors outnumbered major errors: 648 versus 552 (Table 1, p. 5).
+- [[E-F12]] **Ambiguous citation style was the most common error** (tertiary). Among minor errors, annotators recorded 417 ambiguous-style cases, 111 oversimplifications, 82 indirect citations, and 38 misquotes (Table 1, p. 5). Among major errors, insufficient support was most common at 243, versus 217 irrelevant citations and 92 contradictions (Table 1, p. 5).
+- [[E-F13]] **Annotators marked more evidence than context sentences** (tertiary). Across 3,063 citations, annotators marked 3,791 evidence sentences versus 3,420 context sentences (Section 3.1, p. 5). The median reference article had 27 citation instances and 22 citing articles (Section 3.1, p. 5).
+- [[E-F14]] **Minor errors were more frequent than major errors** (tertiary). Minor errors accounted for 21.16% of citations, versus 18.02% for major errors (Table 1, p. 5). The difference in frequency per reference article was statistically significant by Student’s t-test, with p = 0.0085 (Section 3.1, p. 5).
+- [[E-F15]] **Reviews had slightly fewer errors than original reports** (tertiary). The mean error rate for citations to reviews was 0.37 versus 0.4 for original research, a nonsignificant difference (p = 0.095; Section 3.1, p. 5). Reviews averaged 0.52 error types per reference article versus 0.54 for original research (Section 3.1, p. 5).
+
+### 💡 Claim supported
+- [[C-C1]] The authors preferred MultiVerS with the largest retrieved sentence set. It tied for best on not accurate citations and ranked second on irrelevant citations.
+- [[C-C2]] The authors judged the stronger prompted model unsuitable for practical screening in this setup because it rarely identified inaccurate citations.
+- [[C-C3]] MultiVerS classified citations better when it received human-selected citation context as well as human-selected evidence. The authors suggest that selecting precise passages could help.
+- [[C-C4]] The tested models were not accurate enough for routine citation screening. In practice, a future tool could flag citations for human review rather than decide whether they are correct.
+
+### 🚧 Caveats
+- [[V-V1]] **Limited agreement on the benchmark.** Annotators lacked topic-specific expertise and reached only fair agreement on evidence selection and citation accuracy. "Our annotation yielded fair inter-annotator agreement for evidence sentence annotation and citation accuracy classification." (p. 7)
+- [[V-V2]] **Citation importance was not assessed.** The study did not separate citations central to the citing report from those mentioned in passing. "We did not consider whether or not a citation is significant for the citing article" (p. 7)
+- [[V-V3]] **Some evidence sources were excluded.** The results do not cover citations that require checking a table, figure, or supplement. "We excluded cases in which the relevant evidence was in tables/figures or in Supplementary Material" (p. 7)
+- [[V-V4]] **The model labels were broad.** The evaluation did not test whether models could distinguish specific errors such as misquotes and contradictions. "We focused on a three-way classification, whereas our annotation consists of fine-grained labels." (p. 7)
+- [[V-V5]] **The prompting comparison was narrow.** The prompted models received only the five highest-ranked evidence sentences (Section 3.3.3, p. 5). "However, we only experimented with slight variations on a manual prompt" (p. 7)
+- [[V-V6]] **The retriever missed annotated evidence.** The retriever was not trained on the study’s evidence annotations and found only 0.53 of them at 20 results with citance queries (Table 3, p. 6). "further improvements might be possible by training a dense retriever using the annotated evidence sentences." (p. 7)
+
+### 📭 Not reported
+- Training, validation, and test set sizes for the NLP experiments.
+- Classification precision and recall beyond the reported recall for accurate citations with GPT-4 (Section 3.3.3, p. 6).
+- Inference speed, runtime, and monetary or computational costs.
+- The exact snapshot identifier for the stronger prompted model.
+- Numerical results from additional fine-tuning and binary classification experiments with the smaller prompted model.
+- Exact p-values for McNemar’s tests.
+- Dates for corpus collection, annotation, and experiments with the context selector, retriever, and verifier.
+- Counts of review articles and original research articles in the reference set.
+- The total number of unique citing articles.

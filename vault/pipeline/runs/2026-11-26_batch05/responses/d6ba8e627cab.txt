@@ -1,0 +1,15 @@
+{
+  "picks": [
+    {"node": "E-F1", "pick": "B", "reason": "B correctly distinguishes the GPT-4o judge from the GPT-4o-mini reviewer and gives the score of the strongest AI baseline as well as the GAR and human scores."},
+    {"node": "E-F2", "pick": "A", "reason": "A retains all five GAR win rates and also reports that human reviews beat all four AI baselines."},
+    {"node": "E-F3", "pick": "A", "reason": "A explicitly identifies the five experts’ task as comparing pairs of reviews and preserves the Bradley–Terry results."},
+    {"node": "E-F4", "pick": "A", "reason": "A identifies the submissions as held out, attributes the 0.66 F1 to fixed-threshold GAR, and identifies the human result as coming from a separate NeurIPS study."},
+    {"node": "E-F5", "pick": "B", "reason": "B names the underlying model, reports both metrics for the two GAR variants, and labels the human result as a separate benchmark."},
+    {"node": "E-F6", "pick": "A", "reason": "A reports both balanced accuracy and F1 for fixed-threshold GAR, standard GAR, and AI-Scientist."},
+    {"node": "E-F7", "pick": "A", "reason": "A preserves both benchmark outcomes and shows how fixed-threshold GAR, standard GAR, and AI-Scientist compare on each."},
+    {"node": "E-F12", "pick": "B", "reason": "B captures the key metric-specific exception: expert personas improved balanced accuracy but trailed intermediate personas on fixed-threshold F1 for ICLR 2022."},
+    {"node": "E-F13", "pick": "A", "reason": "A clearly treats GAR as distinct from the baseline reviewers and correctly maps all three correlations to their criteria."},
+    {"node": "E-F14", "pick": "B", "reason": "B reports the strongest baseline score for each dataset rather than using AI-Scientist as the sole numerical comparator."},
+    {"node": "E-F15", "pick": "A", "reason": "A gives the 11-topic scope and makes a direct, verifiable comparison with AI-Review instead of generalizing from the largest baseline deviations."}
+  ]
+}

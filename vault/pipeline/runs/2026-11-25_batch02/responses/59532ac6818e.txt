@@ -1,0 +1,209 @@
+{
+  "findings": [
+    {
+      "id": "F1",
+      "found": true,
+      "P": "Citations to 100 highly cited biomedical reference articles available in full text in the PubMed Central Open Access Subset.",
+      "I": "Manual annotation of citation instances, citation context, and evidence in the reference articles.",
+      "C": "Not reported",
+      "O": "Totals and per-citation means for context and evidence sentences; median, range, and IQR for citations and citing articles per reference article.",
+      "S": "Descriptive corpus annotation study.",
+      "T": "Not reported",
+      "statement": "The corpus contained 3063 citation instances, 3420 context sentences, and 3791 evidence sentences, averaging 1.12 context sentences and 1.24 evidence sentences per citation. Per reference article, the median was 27 citations (range 11–74; IQR 8.25) and 22 citing articles (range 5–29; IQR 6).",
+      "numbers": [
+        {"label":"Reference articles","value":"100","unit":"articles","printed_page":"2","pdf_page":2,"table_or_figure":"None (Section 2.1 prose)","row":"Not applicable","column":"Not applicable"},
+        {"label":"Annotated citation instances","value":"3063","unit":"citation instances","printed_page":"5","pdf_page":5,"table_or_figure":"Table 1","row":"Total","column":"Total"},
+        {"label":"Citation context sentences","value":"3420","unit":"sentences","printed_page":"5","pdf_page":5,"table_or_figure":"None (Section 3.1 prose)","row":"Not applicable","column":"Not applicable"},
+        {"label":"Evidence sentences","value":"3791","unit":"sentences","printed_page":"5","pdf_page":5,"table_or_figure":"None (Section 3.1 prose)","row":"Not applicable","column":"Not applicable"},
+        {"label":"Mean context sentences per citation","value":"1.12","unit":"sentences per citation","printed_page":"5","pdf_page":5,"table_or_figure":"None (Section 3.1 prose)","row":"Not applicable","column":"Not applicable"},
+        {"label":"Mean evidence sentences per citation","value":"1.24","unit":"sentences per citation","printed_page":"5","pdf_page":5,"table_or_figure":"None (Section 3.1 prose)","row":"Not applicable","column":"Not applicable"},
+        {"label":"Median citations per reference article","value":"27","unit":"citations","printed_page":"5","pdf_page":5,"table_or_figure":"None (Section 3.1 prose)","row":"Not applicable","column":"Not applicable"},
+        {"label":"Range of citations per reference article","value":"11–74","unit":"citations","printed_page":"5","pdf_page":5,"table_or_figure":"None (Section 3.1 prose)","row":"Not applicable","column":"Not applicable"},
+        {"label":"IQR of citations per reference article","value":"8.25","unit":"citations","printed_page":"5","pdf_page":5,"table_or_figure":"None (Section 3.1 prose)","row":"Not applicable","column":"Not applicable"},
+        {"label":"Median citing articles per reference article","value":"22","unit":"citing articles","printed_page":"5","pdf_page":5,"table_or_figure":"None (Section 3.1 prose)","row":"Not applicable","column":"Not applicable"},
+        {"label":"Range of citing articles per reference article","value":"5–29","unit":"citing articles","printed_page":"5","pdf_page":5,"table_or_figure":"None (Section 3.1 prose)","row":"Not applicable","column":"Not applicable"},
+        {"label":"IQR of citing articles per reference article","value":"6","unit":"citing articles","printed_page":"5","pdf_page":5,"table_or_figure":"None (Section 3.1 prose)","row":"Not applicable","column":"Not applicable"}
+      ],
+      "spans": [
+        {"text":"We collected 100 highly-cited research articles available in\nfull text from the PubMed Central Open Access Subset","pdf_page":2},
+        {"text":"A total of 3063 citation instances corresponding 3420 cita­\ntion context sentences and 3791 evidence sentences were an­\nnotated (1.12 context and 1.24 evidence sentences per\ncitation).","pdf_page":5},
+        {"text":"The median number of citations per reference arti­\ncle was 27 (range: 11–74, IQR: 8.25). The median number of\nciting articles per reference article was 22 (range: 5–29, IQR:\n6).","pdf_page":5}
+      ],
+      "notes": "Page 2 describes reference-article selection; the corpus distributions are reported on page 5. Citation instances are not the same as distinct citing articles."
+    },
+    {
+      "id": "F3",
+      "found": true,
+      "P": "Annotated citations to the biomedical reference articles, analyzed per paper.",
+      "I": "Occurrence of minor citation errors.",
+      "C": "Occurrence of major citation errors.",
+      "O": "Student's t-test P-value for the per-paper difference in error occurrence.",
+      "S": "Corpus-based statistical comparison.",
+      "T": "Not reported",
+      "statement": "The paper reports a statistically significant per-paper difference in error occurrence (Student's t-test, P = .0085). The preceding comparison is between minor and major errors, which made up 21.16% and 18.02% of all annotated citation instances, respectively.",
+      "numbers": [
+        {"label":"Per-paper occurrence difference, Student's t-test P-value","value":"0.0085","unit":"P-value","printed_page":"5","pdf_page":5,"table_or_figure":"None (Section 3.1 prose)","row":"Not applicable","column":"Not applicable"},
+        {"label":"Minor errors in the corpus","value":"21.16","unit":"percent of all citation instances","printed_page":"5","pdf_page":5,"table_or_figure":"Table 1","row":"MINOR","column":"Percentage"},
+        {"label":"Major errors in the corpus","value":"18.02","unit":"percent of all citation instances","printed_page":"5","pdf_page":5,"table_or_figure":"Table 1","row":"MAJOR","column":"Percentage"}
+      ],
+      "spans": [
+        {"text":"were slightly more minor errors than major errors (21.16%\nversus 18.02%).","pdf_page":5},
+        {"text":"cant difference between the occurrence of minor and errors\n(Student’s t-test, P ¼ .0085).","pdf_page":5}
+      ],
+      "notes": "The test sentence reads 'minor and errors'; the preceding sentence supplies the minor-versus-major comparison. The percentages are corpus-wide, not per-paper means."
+    },
+    {
+      "id": "F5",
+      "found": true,
+      "P": "Annotations for citations to the 30 reference articles in the first two annotation phases.",
+      "I": "Independent annotation of citation context, reference-article evidence, and citation accuracy.",
+      "C": "Annotations by other annotators; phase one versus phase two for evidence and accuracy labels.",
+      "O": "Average pairwise Cohen's κ, measured at sentence level for context and evidence and at citation level for accuracy labels.",
+      "S": "Inter-annotator agreement analysis.",
+      "T": "First and second annotation phases.",
+      "statement": "Average pairwise κ was 0.96 for citation context. From phase one to phase two, κ rose from 0.20 to 0.37 for evidence sentences and from 0.18 to 0.31 for citation accuracy labels.",
+      "numbers": [
+        {"label":"Reference articles in the agreement analysis","value":"30","unit":"reference articles","printed_page":"5","pdf_page":5,"table_or_figure":"None (Section 3.2 prose)","row":"Not applicable","column":"Not applicable"},
+        {"label":"Citation context agreement","value":"0.96","unit":"Cohen's κ","printed_page":"5","pdf_page":5,"table_or_figure":"None (Section 3.2 prose)","row":"Not applicable","column":"Not applicable"},
+        {"label":"Evidence sentence agreement, phase one","value":"0.20","unit":"Cohen's κ","printed_page":"5","pdf_page":5,"table_or_figure":"None (Section 3.2 prose)","row":"Not applicable","column":"Not applicable"},
+        {"label":"Evidence sentence agreement, phase two","value":"0.37","unit":"Cohen's κ","printed_page":"5","pdf_page":5,"table_or_figure":"None (Section 3.2 prose)","row":"Not applicable","column":"Not applicable"},
+        {"label":"Citation accuracy label agreement, phase one","value":"0.18","unit":"Cohen's κ","printed_page":"5","pdf_page":5,"table_or_figure":"None (Section 3.2 prose)","row":"Not applicable","column":"Not applicable"},
+        {"label":"Citation accuracy label agreement, phase two","value":"0.31","unit":"Cohen's κ","printed_page":"5","pdf_page":5,"table_or_figure":"None (Section 3.2 prose)","row":"Not applicable","column":"Not applicable"}
+      ],
+      "spans": [
+        {"text":"notation (30 reference articles). We obtained high agreement\non citation context annotation (κ ¼ 0.96), as expected, as the\nagreement was measured at the sentence level","pdf_page":5},
+        {"text":"ond phase to fair agreement levels (evidence sentence: 0.20 in\nthe first phase to 0.37 in the second; accuracy labels:\n0.18–0.31).","pdf_page":5},
+        {"text":"agreement was calculated at the sentence level.","pdf_page":4}
+      ],
+      "notes": "Separate phase-specific κ values for citation context and pooled κ values for evidence or accuracy labels are not reported."
+    },
+    {
+      "id": "F8",
+      "found": true,
+      "P": "Citation queries paired with biomedical reference articles containing annotated evidence sentences.",
+      "I": "BM25 sentence retrieval followed by MonoT5 reranking.",
+      "C": "Queries using the ground truth citation context, the citance alone, or the full context (ground truth context sentences plus intervening sentences).",
+      "O": "Recall@1, Recall@5, Recall@10, Recall@20, and mean reciprocal rank over the top 20 retrieved sentences.",
+      "S": "Evidence retrieval benchmark against human annotations.",
+      "T": "Not reported",
+      "statement": "In the order Recall@1, Recall@5, Recall@10, Recall@20, and MRR, results were 0.09, 0.29, 0.41, 0.54, and 0.31 for ground truth context; 0.09, 0.28, 0.40, 0.53, and 0.32 for citance; and 0.10, 0.31, 0.44, 0.55, and 0.33 for full context.",
+      "numbers": [
+        {"label":"Ground truth context Recall@1","value":"0.09","unit":"recall","printed_page":"6","pdf_page":6,"table_or_figure":"Table 3","row":"Recall@1","column":"Ground truth context"},
+        {"label":"Ground truth context Recall@5","value":"0.29","unit":"recall","printed_page":"6","pdf_page":6,"table_or_figure":"Table 3","row":"Recall@5","column":"Ground truth context"},
+        {"label":"Ground truth context Recall@10","value":"0.41","unit":"recall","printed_page":"6","pdf_page":6,"table_or_figure":"Table 3","row":"Recall@10","column":"Ground truth context"},
+        {"label":"Ground truth context Recall@20","value":"0.54","unit":"recall","printed_page":"6","pdf_page":6,"table_or_figure":"Table 3","row":"Recall@20","column":"Ground truth context"},
+        {"label":"Ground truth context MRR","value":"0.31","unit":"MRR","printed_page":"6","pdf_page":6,"table_or_figure":"Table 3","row":"MRR","column":"Ground truth context"},
+        {"label":"Citance Recall@1","value":"0.09","unit":"recall","printed_page":"6","pdf_page":6,"table_or_figure":"Table 3","row":"Recall@1","column":"Citance"},
+        {"label":"Citance Recall@5","value":"0.28","unit":"recall","printed_page":"6","pdf_page":6,"table_or_figure":"Table 3","row":"Recall@5","column":"Citance"},
+        {"label":"Citance Recall@10","value":"0.40","unit":"recall","printed_page":"6","pdf_page":6,"table_or_figure":"Table 3","row":"Recall@10","column":"Citance"},
+        {"label":"Citance Recall@20","value":"0.53","unit":"recall","printed_page":"6","pdf_page":6,"table_or_figure":"Table 3","row":"Recall@20","column":"Citance"},
+        {"label":"Citance MRR","value":"0.32","unit":"MRR","printed_page":"6","pdf_page":6,"table_or_figure":"Table 3","row":"MRR","column":"Citance"},
+        {"label":"Full context Recall@1","value":"0.10","unit":"recall","printed_page":"6","pdf_page":6,"table_or_figure":"Table 3","row":"Recall@1","column":"Full context"},
+        {"label":"Full context Recall@5","value":"0.31","unit":"recall","printed_page":"6","pdf_page":6,"table_or_figure":"Table 3","row":"Recall@5","column":"Full context"},
+        {"label":"Full context Recall@10","value":"0.44","unit":"recall","printed_page":"6","pdf_page":6,"table_or_figure":"Table 3","row":"Recall@10","column":"Full context"},
+        {"label":"Full context Recall@20","value":"0.55","unit":"recall","printed_page":"6","pdf_page":6,"table_or_figure":"Table 3","row":"Recall@20","column":"Full context"},
+        {"label":"Full context MRR","value":"0.33","unit":"MRR","printed_page":"6","pdf_page":6,"table_or_figure":"Table 3","row":"MRR","column":"Full context"}
+      ],
+      "spans": [
+        {"text":"We only consider the top 20 retrieved sen­\ntences for MRR.","pdf_page":5},
+        {"text":"Metric            Ground truth context           Citance        Full context","pdf_page":6},
+        {"text":"Recall@1                   0.09                     0.09            0.10\nRecall@5                   0.29                     0.28            0.31\nRecall@10                  0.41                     0.40            0.44\nRecall@20                  0.54                     0.53            0.55\nMRR                        0.31                     0.32            0.33","pdf_page":6}
+      ],
+      "notes": "The full-context query scored slightly higher at every reported cutoff. The prose says query choice did not have a significant impact; it does not report a test statistic or P-value for that comparison."
+    },
+    {
+      "id": "F9",
+      "found": true,
+      "P": "Annotated biomedical citation instances used to evaluate three-way citation accuracy classification.",
+      "I": "Fine-tuned MultiVerS with automatically retrieved evidence, and few-shot GPT-3.5-turbo and GPT-4 with the top five retrieved sentences.",
+      "C": "MultiVerS with the reference title and abstract as the baseline; alternative evidence inputs and GPT models as comparators.",
+      "O": "Per-class F1 for ACCURATE, NOT_ACCURATE, and IRRELEVANT; micro-F1 and macro-F1; paired model comparisons using McNemar's test.",
+      "S": "Comparative NLP model evaluation with the citance as citation context.",
+      "T": "The GPT models were evaluated in February 2024. MultiVerS evaluation timing is not reported.",
+      "statement": "MultiVerS with the top 20 retrieved sentences scored 0.69, 0.43, and 0.42 for ACCURATE, NOT_ACCURATE, and IRRELEVANT, with 0.59 micro-F1 and 0.52 macro-F1. GPT-4 scored 0.80, 0.09, and 0.48 for those classes, with 0.65 micro-F1 and 0.45 macro-F1. GPT-4 differed significantly from baseline MultiVerS (P ≤ .001) and top-20 MultiVerS (P ≤ .05). GPT-3.5-turbo comparisons with MultiVerS and alternative automatic MultiVerS comparisons with the MultiVerS baseline were not significant.",
+      "numbers": [
+        {"label":"MultiVerS title+abstract ACCURATE F1","value":"0.69","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"Title+abstract / ACC","column":"F1"},
+        {"label":"MultiVerS title+abstract NOT_ACCURATE F1","value":"0.38","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"Title+abstract / N_ACC","column":"F1"},
+        {"label":"MultiVerS title+abstract IRRELEVANT F1","value":"0.20","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"Title+abstract / IRR","column":"F1"},
+        {"label":"MultiVerS title+abstract micro-F1","value":"0.56","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"Title+abstract","column":"Micro/Macro-F1"},
+        {"label":"MultiVerS title+abstract macro-F1","value":"0.43","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"Title+abstract","column":"Micro/Macro-F1"},
+        {"label":"MultiVerS top 5 ACCURATE F1","value":"0.69","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"Top 5 sentences / ACC","column":"F1"},
+        {"label":"MultiVerS top 5 NOT_ACCURATE F1","value":"0.43","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"Top 5 sentences / N_ACC","column":"F1"},
+        {"label":"MultiVerS top 5 IRRELEVANT F1","value":"0.37","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"Top 5 sentences / IRR","column":"F1"},
+        {"label":"MultiVerS top 5 micro-F1","value":"0.58","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"Top 5 sentences","column":"Micro/Macro-F1"},
+        {"label":"MultiVerS top 5 macro-F1","value":"0.50","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"Top 5 sentences","column":"Micro/Macro-F1"},
+        {"label":"MultiVerS top 10 ACCURATE F1","value":"0.67","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"Top 10 sentences / ACC","column":"F1"},
+        {"label":"MultiVerS top 10 NOT_ACCURATE F1","value":"0.41","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"Top 10 sentences / N_ACC","column":"F1"},
+        {"label":"MultiVerS top 10 IRRELEVANT F1","value":"0.36","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"Top 10 sentences / IRR","column":"F1"},
+        {"label":"MultiVerS top 10 micro-F1","value":"0.56","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"Top 10 sentences","column":"Micro/Macro-F1"},
+        {"label":"MultiVerS top 10 macro-F1","value":"0.48","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"Top 10 sentences","column":"Micro/Macro-F1"},
+        {"label":"MultiVerS top 20 ACCURATE F1","value":"0.69","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"Top 20 sentences / ACC","column":"F1"},
+        {"label":"MultiVerS top 20 NOT_ACCURATE F1","value":"0.43","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"Top 20 sentences / N_ACC","column":"F1"},
+        {"label":"MultiVerS top 20 IRRELEVANT F1","value":"0.42","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"Top 20 sentences / IRR","column":"F1"},
+        {"label":"MultiVerS top 20 micro-F1","value":"0.59","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"Top 20 sentences","column":"Micro/Macro-F1"},
+        {"label":"MultiVerS top 20 macro-F1","value":"0.52","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"Top 20 sentences","column":"Micro/Macro-F1"},
+        {"label":"MultiVerS top 20 plus annotated training evidence ACCURATE F1","value":"0.69","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"Top 20 sentences + annotated evidence / ACC","column":"F1"},
+        {"label":"MultiVerS top 20 plus annotated training evidence NOT_ACCURATE F1","value":"0.43","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"Top 20 sentences + annotated evidence / N_ACC","column":"F1"},
+        {"label":"MultiVerS top 20 plus annotated training evidence IRRELEVANT F1","value":"0.38","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"Top 20 sentences + annotated evidence / IRR","column":"F1"},
+        {"label":"MultiVerS top 20 plus annotated training evidence micro-F1","value":"0.58","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"Top 20 sentences + annotated evidence","column":"Micro/Macro-F1"},
+        {"label":"MultiVerS top 20 plus annotated training evidence macro-F1","value":"0.50","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"Top 20 sentences + annotated evidence","column":"Micro/Macro-F1"},
+        {"label":"GPT-3.5-turbo ACCURATE F1","value":"0.73","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"GPT-3.5-turbo / ACC","column":"F1"},
+        {"label":"GPT-3.5-turbo NOT_ACCURATE F1","value":"0.05","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"GPT-3.5-turbo / N_ACC","column":"F1"},
+        {"label":"GPT-3.5-turbo IRRELEVANT F1","value":"0.34","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"GPT-3.5-turbo / IRR","column":"F1"},
+        {"label":"GPT-3.5-turbo micro-F1","value":"0.57","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"GPT-3.5-turbo","column":"Micro/Macro-F1"},
+        {"label":"GPT-3.5-turbo macro-F1","value":"0.38","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"GPT-3.5-turbo","column":"Micro/Macro-F1"},
+        {"label":"GPT-4 ACCURATE F1","value":"0.80","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"GPT-4 / ACC","column":"F1"},
+        {"label":"GPT-4 NOT_ACCURATE F1","value":"0.09","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"GPT-4 / N_ACC","column":"F1"},
+        {"label":"GPT-4 IRRELEVANT F1","value":"0.48","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"GPT-4 / IRR","column":"F1"},
+        {"label":"GPT-4 micro-F1","value":"0.65","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"GPT-4","column":"Micro/Macro-F1"},
+        {"label":"GPT-4 macro-F1","value":"0.45","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"GPT-4","column":"Micro/Macro-F1"},
+        {"label":"GPT-4 versus baseline MultiVerS, McNemar P-value bound","value":"≤0.001","unit":"P-value","printed_page":"6","pdf_page":6,"table_or_figure":"None (Section 3.3.3 prose)","row":"Not applicable","column":"Not applicable"},
+        {"label":"GPT-4 versus top-20 MultiVerS, McNemar P-value bound","value":"≤0.05","unit":"P-value","printed_page":"6","pdf_page":6,"table_or_figure":"None (Section 3.3.3 prose)","row":"Not applicable","column":"Not applicable"},
+        {"label":"GPT model evaluation date","value":"February 2024","unit":"month and year","printed_page":"5","pdf_page":5,"table_or_figure":"None (Section 2.5.4 prose)","row":"Not applicable","column":"Not applicable"}
+      ],
+      "spans": [
+        {"text":"February, 2024.","pdf_page":5},
+        {"text":"notated evidence, annotated sentences are only used in\ntraining. GPT models use the top five sentences only, due to\ncomputational costs of longer evidence segments.","pdf_page":5},
+        {"text":"However, the differences of model performances from the\nbaseline were not statistically significant.","pdf_page":5},
+        {"text":"Top 20 sentences               ACC             0.69\n                               N_ACC           0.43            0.59/0.52\n                               IRR             0.42","pdf_page":6},
+        {"text":"GPT-4                          ACC             0.80\n                               N_ACC           0.09            0.65/0.45\n                               IRR             0.48","pdf_page":6},
+        {"text":"GPT-4 and the baseline MultiVerS and the best MultiVers\nmodel (top-20) were statistically significant (McNemar’s test:\nP ≤ :001 and P ≤ :05, respectively). The differences between\nGPT-3.5-turbo and the MultiverS models were not statisti­\ncally significant.","pdf_page":6}
+      ],
+      "notes": "At the precision shown in Table 4, top-20 MultiVerS ties the top-5 and top-20-plus-annotated-training-evidence variants on NOT_ACCURATE F1. The authors selected top-20 MultiVerS as their best model because they prioritized detecting citation errors. The annotated-evidence variant uses annotations only during training. Exact P-values for nonsignificant comparisons are not reported. Oracle results are extracted separately in F10."
+    },
+    {
+      "id": "F10",
+      "found": true,
+      "P": "Annotated biomedical citation instances used in the MultiVerS oracle evaluation.",
+      "I": "MultiVerS supplied with gold evidence and either the citance alone or gold citation context.",
+      "C": "MultiVerS using the citance and the top 20 automatically retrieved evidence sentences.",
+      "O": "Per-class F1 for ACCURATE, NOT_ACCURATE, and IRRELEVANT; micro-F1 and macro-F1; percentage-point gains over automatic retrieval.",
+      "S": "Comparative NLP oracle evaluation using human-annotated inputs.",
+      "T": "Not reported",
+      "statement": "With gold evidence and the citance, per-class F1 was 0.79 for ACCURATE, 0.52 for NOT_ACCURATE, and 0.93 for IRRELEVANT; micro-F1 was 0.73 and macro-F1 was 0.75. These were reported gains of 14 and 23 percentage points, respectively, over top-20 automatic retrieval. With both gold citation context and gold evidence, per-class F1 was 0.80, 0.57, and 0.96, with 0.75 micro-F1 and 0.78 macro-F1.",
+      "numbers": [
+        {"label":"Gold evidence with citance ACCURATE F1","value":"0.79","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"Oracle (gold evidence) / ACC","column":"F1"},
+        {"label":"Gold evidence with citance NOT_ACCURATE F1","value":"0.52","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"Oracle (gold evidence) / N_ACC","column":"F1"},
+        {"label":"Gold evidence with citance IRRELEVANT F1","value":"0.93","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"Oracle (gold evidence) / IRR","column":"F1"},
+        {"label":"Gold evidence with citance micro-F1","value":"0.73","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"Oracle (gold evidence)","column":"Micro/Macro-F1"},
+        {"label":"Gold evidence with citance macro-F1","value":"0.75","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"Oracle (gold evidence)","column":"Micro/Macro-F1"},
+        {"label":"Gold context and gold evidence ACCURATE F1","value":"0.80","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"Oracle (gold citation + gold evidence) / ACC","column":"F1"},
+        {"label":"Gold context and gold evidence NOT_ACCURATE F1","value":"0.57","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"Oracle (gold citation + gold evidence) / N_ACC","column":"F1"},
+        {"label":"Gold context and gold evidence IRRELEVANT F1","value":"0.96","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"Oracle (gold citation + gold evidence) / IRR","column":"F1"},
+        {"label":"Gold context and gold evidence micro-F1","value":"0.75","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"Oracle (gold citation + gold evidence)","column":"Micro/Macro-F1"},
+        {"label":"Gold context and gold evidence macro-F1","value":"0.78","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"Oracle (gold citation + gold evidence)","column":"Micro/Macro-F1"},
+        {"label":"Automatic top-20 retrieval micro-F1","value":"0.59","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"Top 20 sentences","column":"Micro/Macro-F1"},
+        {"label":"Automatic top-20 retrieval macro-F1","value":"0.52","unit":"F1","printed_page":"6","pdf_page":6,"table_or_figure":"Table 4","row":"Top 20 sentences","column":"Micro/Macro-F1"},
+        {"label":"Gold evidence with citance micro-F1 gain over automatic top-20 retrieval","value":"14","unit":"percentage points","printed_page":"7","pdf_page":7,"table_or_figure":"None (Section 4.2 prose)","row":"Not applicable","column":"Not applicable"},
+        {"label":"Gold evidence with citance macro-F1 gain over automatic top-20 retrieval","value":"23","unit":"percentage points","printed_page":"7","pdf_page":7,"table_or_figure":"None (Section 4.2 prose)","row":"Not applicable","column":"Not applicable"}
+      ],
+      "spans": [
+        {"text":"Oracle (gold citation þ        ACC             0.80\n gold evidence)                N_ACC           0.57            0.75/0.78\n                               IRR             0.96","pdf_page":6},
+        {"text":"Oracle (gold evidence)         ACC             0.79\n                               N_ACC           0.52            0.73/0.75\n                               IRR             0.93","pdf_page":6},
+        {"text":"that used gold evidence sentences along with the citance\nyielded 0.73 micro-F1 and 0.75 macro-F1, while the model\nthat also used gold citation contexts provided further im­\nprovement: 0.75 micro-F1 and 0.78 macro-F1.","pdf_page":6},
+        {"text":"evidence sentences (oracle in Table 4) yields 14% and 23%\npoints higher micro- and macro-F1, respectively.","pdf_page":7}
+      ],
+      "notes": "The explicitly reported percentage-point gains refer to replacing automatically retrieved evidence with gold evidence while keeping the citance. The paper does not state percentage-point gains for the oracle that also replaces the citance with gold citation context."
+    }
+  ]
+}

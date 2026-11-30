@@ -1,0 +1,119 @@
+{
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__opusvis__F18": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__opusvis__F18",
+  "ok": true,
+  "text": "{\"checks\": [{\"id\": \"F18\", \"whole_quote\": true, \"quote_matches\": true, \"numbers_match\": true, \"direction_right\": true, \"overall\": \"pass\", \"unseen\": \"The '1–3 quotes per item' prompt instruction is not shown; the crop starts mid-sentence at \\\"quotes from the full text'' per item.\\\" The earlier part of the sentence is cut off, but it is outside the quoted spans.\", \"reason\": \"Both highlighted spans are complete and match the quotes. The PRISMA (14, 5-17, 0.5), AMSTAR (7, 4-8, 0.6), PRECIS-2 (10, 9-10, 1) and 99% similarity figures all agree. The visible text also supports that Claude-3-Opus, Claude-2 and Mixtral-8x22B sometimes quoted from the briefings.\"}]}",
+  "tin": 1976,
+  "tout": 777,
+  "finish": "end_turn",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__opusvis__F10": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__opusvis__F10",
+  "ok": true,
+  "text": "{\"checks\": [{\"id\": \"F10\", \"whole_quote\": true, \"quote_matches\": true, \"numbers_match\": true, \"direction_right\": true, \"overall\": \"pass\", \"unseen\": \"The crop does not state outright that 0.18–0.31 for accuracy labels runs from the first phase to the second. This is inferred from the preceding 'agreement improved in the second phase' wording and the parallel evidence-sentence figures (0.20 to 0.37).\", \"reason\": \"The highlighted text shows 30 reference articles, κ = 0.96 for citation context, 0.20 to 0.37 for evidence sentences, and 0.18–0.31 for accuracy labels, in the context of agreement improving in the second phase.\"}]}",
+  "tin": 1820,
+  "tout": 747,
+  "finish": "end_turn",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__opusvis__F11": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__opusvis__F11",
+  "ok": true,
+  "text": "{\"checks\": [{\"id\": \"F11\", \"whole_quote\": true, \"quote_matches\": true, \"numbers_match\": true, \"direction_right\": true, \"overall\": \"pass\", \"unseen\": \"The table caption and column headers are not in the crop, so it does not show that the counts are 'annotated citation instances'. The ACCURATE row sits at the very top edge but is fully legible.\", \"reason\": \"All five highlighted rows match the quoted values (1863/60.82, 552/18.02, 648/21.16, 1200/39.18, 3063/100), and the major and minor errors sum to the 1200 total errors, which with the 1863 accurate gives 3063.\"}]}",
+  "tin": 1540,
+  "tout": 556,
+  "finish": "end_turn",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__opusvis__F12": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__opusvis__F12",
+  "ok": true,
+  "text": "{\"checks\": [{\"id\": \"F12\", \"whole_quote\": true, \"quote_matches\": true, \"numbers_match\": true, \"direction_right\": true, \"overall\": \"pass\", \"unseen\": \"The MAJOR group header and the 3063-citation total are not in the crop. The top CONTRADICT row is slightly clipped at the upper edge but its label, 92 and 3.00 are legible.\", \"reason\": \"All seven category rows show the stated counts and percentages (92/3.00, 243/7.93, 217/7.08, 38/1.24, 111/3.62, 82/2.68, 417/13.61), and the last four sit under the visible MINOR header.\"}]}",
+  "tin": 1502,
+  "tout": 1046,
+  "finish": "end_turn",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__opusvis__F13": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__opusvis__F13",
+  "ok": true,
+  "text": "{\"checks\": [{\"id\": \"F13\", \"whole_quote\": true, \"quote_matches\": true, \"numbers_match\": true, \"direction_right\": true, \"overall\": \"pass\", \"unseen\": \"\", \"reason\": \"All four highlighted spans are fully visible and match the quotes. The values 100, 3063, 3420, 3791, 1.12, 1.24, 27 (11–74, IQR 8.25) and 22 (5–29, IQR 6) all appear as stated, and the finding draws no comparison that could be reversed.\"}]}",
+  "tin": 1734,
+  "tout": 784,
+  "finish": "end_turn",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__opusvis__F14": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__opusvis__F14",
+  "ok": true,
+  "text": "{\"checks\": [{\"id\": \"F14\", \"whole_quote\": true, \"quote_matches\": true, \"numbers_match\": true, \"direction_right\": true, \"overall\": \"pass\", \"unseen\": \"The highlighted text reads 'minor and errors', with no word 'major' and no word 'citation'. The statement's 'major citation errors' comes from the surrounding paper, whose preceding sentence (the percentages before 'versus 18.02%') is cut off at the top of the crop. The crop also does not show which two error types the percentages describe.\", \"reason\": \"The highlighted span matches the quote exactly, P = .0085 matches 0.0085, and the text states a statistically significant difference per paper.\"}]}",
+  "tin": 1187,
+  "tout": 736,
+  "finish": "end_turn",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__opusvis__F15": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__opusvis__F15",
+  "ok": true,
+  "text": "{\"checks\": [{\"id\": \"F15\", \"whole_quote\": true, \"quote_matches\": true, \"numbers_match\": true, \"direction_right\": true, \"overall\": \"pass\", \"unseen\": \"\", \"reason\": \"The highlighted text runs from the bottom of the left column into the top of the right column and is complete. It shows 0.37 vs 0.4 (review articles lower), P = .095 (not significant), and 0.52 vs 0.54 error types per paper (both ranging 0 to 4), matching the finding.\"}]}",
+  "tin": 3005,
+  "tout": 813,
+  "finish": "end_turn",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__opusvis__F1": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__opusvis__F1",
+  "ok": true,
+  "text": "{\"checks\": [{\"id\": \"F1\", \"whole_quote\": true, \"quote_matches\": true, \"numbers_match\": true, \"direction_right\": true, \"overall\": \"pass\", \"unseen\": \"The judge model (GPT-4o, and the Table 1 caption saying GPT-4), the Bradley-Terry scoring method and the pairwise setup are not shown in the crop. The crop's 'five expert evaluators' sentence does not name the judge, and the following 'As LLM Evaluators Chiang & Lee' is cut off. The table's column headers and its AI-Review row's full context are also outside the crop.\", \"reason\": \"All four quoted spans are visible and match, and the scores 0.684, 0.523, 0.242, 0.000, -0.365 and -0.632 appear with the right systems, with GAR highest and OpenReviewer lowest.\"}]}",
+  "tin": 1759,
+  "tout": 850,
+  "finish": "end_turn",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__opusvis__F5": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__opusvis__F5",
+  "ok": true,
+  "text": "{\"checks\": [{\"id\": \"F5\", \"whole_quote\": true, \"quote_matches\": true, \"numbers_match\": true, \"direction_right\": true, \"overall\": \"pass\", \"unseen\": \"The column headers are not in the crop, so it does not show that the first two columns are Balanced Accuracy and F1. The crop also does not show the 1,000-paper NeurIPS sample, and it does not show that the 0.68/0.62 values are on the same dataset as the other rows.\", \"reason\": \"Every value in the first two columns matches the finding (GAR> 0.68±0.05/0.62±0.05, GAR 0.64±0.05/0.61±0.04, Human* 0.66/0.49, AI-Review, AI-Scientist, ReviewerGPT, OpenReviewer, Random Decision, Always Reject), and GAR> has the highest point estimate in both columns, though some margins are small, for example 0.68 vs 0.66 and 0.62 vs 0.61, and fall within the reported ± ranges.\"}]}",
+  "tin": 1755,
+  "tout": 1016,
+  "finish": "end_turn",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__opusvis__F6": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__opusvis__F6",
+  "ok": true,
+  "text": "{\"checks\": [{\"id\": \"F6\", \"whole_quote\": true, \"quote_matches\": true, \"numbers_match\": true, \"direction_right\": true, \"overall\": \"pass\", \"unseen\": \"\", \"reason\": \"The caption and both GAR rows are fully shown and match the quoted spans. Every ICLR 22 value in the finding matches the crop, and GAR> (0.71; 0.67) ranks first and GAR (0.68; 0.66) second on both metrics, above all listed baselines.\"}]}",
+  "tin": 2002,
+  "tout": 691,
+  "finish": "end_turn",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__opusvis__F11": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__opusvis__F11",
+  "ok": true,
+  "text": "{\"checks\": [{\"id\": \"F11\", \"whole_quote\": true, \"quote_matches\": true, \"numbers_match\": true, \"direction_right\": true, \"overall\": \"pass\", \"unseen\": \"The ICLR 23 paper set is not shown in the crop, and neither is how the scores were produced.\", \"reason\": \"All three highlighted spans are fully visible and match the quotes. The crop shows 4, 1 to 10, >7 and ≤3 as stated, with AI-Scientist concentrated around 4, GAR more variable, and ReviewerGPT and OpenReviewer skewing higher.\"}]}",
+  "tin": 1547,
+  "tout": 713,
+  "finish": "end_turn",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__opusvis__F20": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__opusvis__F20",
+  "ok": true,
+  "text": "{\"checks\": [{\"id\": \"F20\", \"whole_quote\": true, \"quote_matches\": true, \"numbers_match\": true, \"direction_right\": true, \"overall\": \"pass\", \"unseen\": \"The 1,000 held-out test papers (consistent with 3,797 − 2,797, but the split is not stated in the crop), the 'human reviewers' wording, the name GAR, and whether the 2,797 counts papers or reviews (the crop says 'remaining reviews (e.g., 2,797 for ICLR 23)').\", \"reason\": \"All three highlighted spans are fully shown and match the quotes, and the crop shows 3,797 papers, at least three reviewers per paper, and 2,797 remaining reviews used to initialize the memory module.\"}]}",
+  "tin": 1409,
+  "tout": 903,
+  "finish": "end_turn",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__opusvis__F17": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__opusvis__F17",
+  "ok": true,
+  "text": "{\"checks\": [{\"id\": \"F17\", \"whole_quote\": true, \"quote_matches\": true, \"numbers_match\": true, \"direction_right\": true, \"overall\": \"pass\", \"unseen\": \"The '15 open-access Nature journals' figure does not appear in the crop. The table's caption or column header is also not shown, so the crop does not confirm that the counts are papers rather than something else (e.g. reviews).\", \"reason\": \"The highlighted sentence and the four table rows (7404, 4955, 12345, 10411) match the quoted spans, and 'five hundred daily' and 'a thousand monthly' match the statement's 500 and 1000. The 15 journals and the unit of the table counts are outside the crop and need to be checked elsewhere in the paper.\"}]}",
+  "tin": 1632,
+  "tout": 928,
+  "finish": "end_turn",
+  "err": ""
+ }
+}

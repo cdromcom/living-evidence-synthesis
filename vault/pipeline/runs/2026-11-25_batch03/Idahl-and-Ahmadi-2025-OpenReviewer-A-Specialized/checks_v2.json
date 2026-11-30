@@ -1,0 +1,339 @@
+[
+ {
+  "ck": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+  "id": "F1",
+  "tier": "primary",
+  "statement": "On 400 held-out NeurIPS 2024 and ICLR 2025 papers, OpenReviewer's normalized recommendation score exactly matches at least one human reviewer in 55.5% of reviews, outperforming GPT-4o (23.8%), Claude-3.5-Sonnet (15.5%), Llama-3.1-8B-Instruct (14.0%), and Llama-3.1-70B-Instruct (11.5%).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9781984590201227,
+    "fidelity": 0.9762267891771639,
+    "quote_grounding": 0.9801685127219294,
+    "table_figure_grounding": 0.9816543962303373,
+    "_tokens": 1112
+   },
+   "liquid": {
+    "relevancy": 0.9105313873418359,
+    "fidelity": 0.9379093573748362,
+    "quote_grounding": 0.9349716837499829,
+    "table_figure_grounding": 0.9530796189219665,
+    "_tokens": 1015
+   },
+   "jev": {
+    "relevancy": 0.97,
+    "fidelity": 0.81,
+    "quote_grounding": 0.74,
+    "table_figure_grounding": 0.8,
+    "_tokens": 1303
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.953,
+    "fidelity": 0.908,
+    "quote_grounding": 0.885,
+    "table_figure_grounding": 0.912
+   },
+   "score": 0.885,
+   "spread": 0.24
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized/crops/F1.png",
+  "sol": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": true,
+   "table_or_figure_supports": true,
+   "supports_statement": false,
+   "overall": "cannot_verify",
+   "reason": "The crop confirms all five exact-match rates and OpenReviewer's lead, but does not show that the evaluation used normalized recommendation scores on 400 held-out NeurIPS 2024 and ICLR 2025 papers."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+  "id": "F2",
+  "tier": "primary",
+  "statement": "On the 400 held-out test papers, OpenReviewer achieves a lower average absolute recommendation error relative to mean human ratings (0.96 ± 0.85 on a 1–10 scale) than GPT-4o (2.34 ± 1.17), Claude-3.5-Sonnet (2.77 ± 1.27), Llama-3.1-8B-Instruct (2.95 ± 1.19), and Llama-3.1-70B-Instruct (3.03 ± 1.34).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9860917692276153,
+    "fidelity": 0.9596463632288419,
+    "quote_grounding": 0.9922964616873965,
+    "table_figure_grounding": 0.9519172532641734,
+    "_tokens": 1137
+   },
+   "liquid": {
+    "relevancy": 0.855341996751136,
+    "fidelity": 0.93497167909872,
+    "quote_grounding": 0.9552384262586853,
+    "table_figure_grounding": 0.8832890759886234,
+    "_tokens": 1031
+   },
+   "jev": {
+    "relevancy": 0.98,
+    "fidelity": 0.87,
+    "quote_grounding": 0.79,
+    "table_figure_grounding": 0.74,
+    "_tokens": 1324
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.94,
+    "fidelity": 0.922,
+    "quote_grounding": 0.913,
+    "table_figure_grounding": 0.858
+   },
+   "score": 0.858,
+   "spread": 0.212
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized/crops/F2.png",
+  "sol": {
+   "id": "F2",
+   "whole_quote": true,
+   "quote_matches": true,
+   "table_or_figure_supports": true,
+   "supports_statement": true,
+   "overall": "pass",
+   "reason": "The crop shows all quoted rows and the full error definition, and the caption and surrounding text confirm that OpenReviewer had the lowest average absolute error relative to mean human recommendations on 400 held-out papers rated on a 1–10 scale."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+  "id": "F3",
+  "tier": "primary",
+  "statement": "Across the 400 test papers on a normalized 1–10 scale, OpenReviewer's average recommendation (5.4 ± 1.1) matches the human reviewer average (5.4 ± 1.2), whereas general-purpose LLMs give overly positive average ratings ranging from 6.9 ± 2.8 (Llama-3.1-70B-Instruct) to 7.6 ± 1.7 (Claude-3.5-Sonnet), 7.7 ± 0.8 (GPT-4o), and 8.1 ± 1.4 (Llama-3.1-8B-Instruct).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9754825123730779,
+    "fidelity": 0.9495948322240471,
+    "quote_grounding": 0.9524538213006912,
+    "table_figure_grounding": 0.9335079249433046,
+    "_tokens": 1171
+   },
+   "liquid": {
+    "relevancy": 0.9021558268444471,
+    "fidelity": 0.8977110421232377,
+    "quote_grounding": 0.9064276221779762,
+    "table_figure_grounding": 0.9611605516957699,
+    "_tokens": 1111
+   },
+   "jev": {
+    "relevancy": 0.98,
+    "fidelity": 0.74,
+    "quote_grounding": 0.88,
+    "table_figure_grounding": 0.8,
+    "_tokens": 1364
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.953,
+    "fidelity": 0.862,
+    "quote_grounding": 0.913,
+    "table_figure_grounding": 0.898
+   },
+   "score": 0.862,
+   "spread": 0.21
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized/crops/F3.png",
+  "sol": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "table_or_figure_supports": true,
+   "supports_statement": false,
+   "overall": "cannot_verify",
+   "reason": "The highlighted passage and visible table rows support all six reported values and the direction of the comparison, but the crop does not show that the test set contained 400 papers or that the scores were normalized to a 1–10 scale."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+  "id": "F4",
+  "tier": "primary",
+  "statement": "In pairwise LLM-as-a-judge preference evaluations using GPT-4o (2024-11-20) to judge alignment with human expert reviews on the 400 test papers, OpenReviewer wins 70% vs. Llama-3.1-8B-Instruct (20% tie, 10% loss), 76% vs. Llama-3.1-70B-Instruct (12% tie, 12% loss), 69% vs. Claude-3.5-Sonnet (12% tie, 19% loss), and 60% vs. GPT-4o (10% tie, 30% loss).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9725040616011131,
+    "fidelity": 0.9306192028905154,
+    "quote_grounding": 0.9836557020231986,
+    "table_figure_grounding": 0.9431665228670896,
+    "_tokens": 1408
+   },
+   "liquid": {
+    "relevancy": 0.8613434821172726,
+    "fidelity": 0.8727197320643494,
+    "quote_grounding": 0.9253664185084148,
+    "table_figure_grounding": 0.9105313844654747,
+    "_tokens": 1276
+   },
+   "jev": {
+    "relevancy": 0.97,
+    "fidelity": 0.86,
+    "quote_grounding": 0.82,
+    "table_figure_grounding": 0.74,
+    "_tokens": 1628
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.935,
+    "fidelity": 0.888,
+    "quote_grounding": 0.91,
+    "table_figure_grounding": 0.865
+   },
+   "score": 0.865,
+   "spread": 0.203
+  },
+  "why_vision": [
+   "flagged: span_not_found"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized/crops/F4.png",
+  "sol": {
+   "id": "F4",
+   "whole_quote": false,
+   "quote_matches": true,
+   "table_or_figure_supports": null,
+   "supports_statement": null,
+   "overall": "cannot_verify",
+   "reason": "The highlighted prose matches the quoted sentence and confirms the 60%–76% win-rate range, but the crop omits the quoted Figure 2 rows and the methods needed to verify all win/tie/loss rates, the judge version, and the evaluation on 400 test papers against human expert reviews."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+  "id": "F5",
+  "tier": "secondary",
+  "statement": "From OpenReview, the authors collected 36K submitted papers and 141K reviews from ICLR and NeurIPS (2022 onwards) and retained approximately 79K high-confidence reviews after discarding appendices, removing the top and bottom 1% length quantiles, and filtering by reviewer confidence.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.31541938029051325,
+    "fidelity": 0.9025547610491713,
+    "quote_grounding": 0.9945995939286704,
+    "_tokens": 785
+   },
+   "liquid": {
+    "relevancy": 0.2914061502706864,
+    "fidelity": 0.8930882547306663,
+    "quote_grounding": 0.9407227421037042,
+    "_tokens": 742
+   },
+   "jev": {
+    "relevancy": 0.17,
+    "fidelity": 0.82,
+    "quote_grounding": 0.81,
+    "_tokens": 1001
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.259,
+    "fidelity": 0.872,
+    "quote_grounding": 0.915
+   },
+   "score": 0.259,
+   "spread": 0.185
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized/crops/F5.png",
+  "sol": {
+   "id": "F5",
+   "whole_quote": false,
+   "quote_matches": false,
+   "table_or_figure_supports": "not applicable",
+   "supports_statement": false,
+   "overall": "cannot_verify",
+   "reason": "The highlight matches the second quoted span and supports the length and confidence filters and the approximately 79K remaining reviews, but the crop omits the first quoted span and does not show enough of the preceding text to verify appendix removal."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized",
+  "id": "F6",
+  "tier": "secondary",
+  "statement": "Full fine-tuning of Llama-3.1-8B-Instruct for 3 epochs (effective batch size 64, learning rate 2 × 10^-5, bfloat16, max sequence length 128k / 131,072 tokens) took approximately 34 hours using 64 NVIDIA A100 80GB GPUs.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.6636838479512855,
+    "fidelity": 0.9848677936305329,
+    "quote_grounding": 0.9953694072077719,
+    "table_figure_grounding": 0.9330805663608979,
+    "_tokens": 826
+   },
+   "liquid": {
+    "relevancy": 0.7382047646338029,
+    "fidelity": 0.9434163407057534,
+    "quote_grounding": 0.9407227493230683,
+    "table_figure_grounding": 0.5246623165651004,
+    "_tokens": 760
+   },
+   "jev": {
+    "relevancy": 0.43,
+    "fidelity": 0.71,
+    "quote_grounding": 0.82,
+    "table_figure_grounding": 0.49,
+    "_tokens": 1014
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.611,
+    "fidelity": 0.879,
+    "quote_grounding": 0.919,
+    "table_figure_grounding": 0.649
+   },
+   "score": 0.611,
+   "spread": 0.443
+  },
+  "why_vision": [
+   "checks disagree",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch03/Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized/crops/F6.png",
+  "sol": {
+   "id": "F6",
+   "whole_quote": true,
+   "quote_matches": true,
+   "table_or_figure_supports": true,
+   "supports_statement": true,
+   "overall": "pass",
+   "reason": "All quoted spans are visible and match the supplied text after normalizing line-wrap hyphenation; the prose confirms the model, training settings, runtime, and hardware, and the visible configuration line gives the exact sequence length of 131,072 tokens."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F6",
+   "whole_quote": true,
+   "quote_matches": true,
+   "table_or_figure_supports": "not applicable",
+   "supports_statement": true,
+   "overall": "pass",
+   "reason": "All three quoted spans are fully visible and highlighted: the prose confirms the model, 3 epochs, batch size 64, learning rate 2 × 10^-5, bfloat16, 128k max length, and 34 hours on 64 A100 80GB GPUs, and the config line shows sequence_len: 131072 (128 × 1024)."
+  },
+  "final": "pass"
+ }
+]

@@ -1,0 +1,3 @@
+```json
+{"checks": [{"id": "F19", "whole_quote": true, "quote_matches": true, "numbers_match": true, "direction_right": true, "overall": "pass", "unseen": "The column headers and legend are cut off. The crop does not show that the three grouped columns are GPT-4's responses or that × means failure. It also does not show the test details: p=0.04999, N=212 vs. p=0.05001, N=342, and 'AMAZING' vs. 'MEDIUM'.", "reason": "Rows 2–8 are fully visible and match the quoted spans. Reading × as failure in the three grouped columns gives the stated counts: 3/3 for positive result bias, parameter ranges and lower bounds; 2/3 for bombastic language (✓ × ×); and 1/3 each for prompt injection (× ✓ ✓) and algorithm name (✓ × ✓)."}]}
+```

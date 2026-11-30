@@ -1,0 +1,13 @@
+{
+  "checks": [
+    {
+      "id": "F3",
+      "whole_quote": true,
+      "quote_matches": true,
+      "table_or_figure_supports": true,
+      "supports_statement": false,
+      "overall": "fail",
+      "reason": "The crop confirms the F1 ranges, top-20 scores, tie with top-5 on NOT_ACCURATE, and lack of statistical significance versus baseline, but it shows only four evidence-input conditions and does not establish that the models were fine-tuned or that the top-20 row used BM25 + MonoT5."
+    }
+  ]
+}

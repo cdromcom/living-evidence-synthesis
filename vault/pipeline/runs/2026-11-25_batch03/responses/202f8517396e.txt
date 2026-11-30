@@ -1,0 +1,24 @@
+{
+  "picks": [
+    {
+      "node": "E-F1",
+      "pick": "C",
+      "reason": "It explicitly defines an exact match as agreement with at least one human reviewer and quotes the table containing all five rates."
+    },
+    {
+      "node": "E-F2",
+      "pick": "A",
+      "reason": "It identifies the conference cohorts and the 1–10 scale while correctly reporting each model's mean absolute error relative to mean human ratings."
+    },
+    {
+      "node": "E-F3",
+      "pick": "A",
+      "reason": "It gives the conference years and rating scale and makes clear that OpenReviewer matched the aggregate human mean, not individual ratings."
+    },
+    {
+      "node": "E-F4",
+      "pick": "A",
+      "reason": "It identifies the conference cohorts and GPT-4o's role as judge, and correctly labels the four pairwise results as win rates for alignment with human expert reviews."
+    }
+  ]
+}

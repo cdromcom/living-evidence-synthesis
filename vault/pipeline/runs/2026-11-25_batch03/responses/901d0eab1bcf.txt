@@ -1,0 +1,13 @@
+{
+  "checks": [
+    {
+      "id": "F10",
+      "whole_quote": true,
+      "quote_matches": false,
+      "table_or_figure_supports": false,
+      "supports_statement": false,
+      "overall": "cannot_verify",
+      "reason": "The full quoted row is visible, but the highlight omits the leading '+' and trailing dash, and the crop lacks the metric headers, model identification, and test-set size needed to verify the full finding."
+    }
+  ]
+}

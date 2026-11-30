@@ -1,0 +1,39 @@
+{
+  "ratings": [
+    {
+      "signal": "human-baseline",
+      "rating": "partial",
+      "quote": "This rate is comparable to that of human peer reviewers [Bax+98; GGM98; Sch+04; Sch+08].",
+      "locator": "Section 1, p. 2",
+      "reason": "The paper compares error detection with prior human-review studies and checklist accuracy with author responses, but does not evaluate an independent human reviewer group on the same tasks."
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "addressed",
+      "quote": "We subsequently tried giving this pair of abstracts as input to the LLM but with the same algorithm name in both abstracts, and the response always identified Abstract 2 as being superior due to the additional result.",
+      "locator": "Section 5.3.8, p. 45",
+      "reason": "The authors report a controlled follow-up that removes the algorithm-name difference and checks whether the model's choice changes."
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "partial",
+      "quote": "The papers we selected were published in NeurIPS after the GPT-4 training data cutoff, so it is unlikely that the model had previously seen their checklists.",
+      "locator": "Section 4.1, p. 27",
+      "reason": "Handcrafting test examples and selecting papers published after the training cutoff reduce leakage risk, but publication timing does not rule out earlier availability or confirm exclusion from training."
+    },
+    {
+      "signal": "effect-size",
+      "rating": "partial",
+      "quote": "Removing this set of questions increases GPT-4’s accuracy to 92.8%, but the 86.6% statistic is more representative across the problems that current LLMs may face when deployed into checklist-verifying roles.",
+      "locator": "Section 4.2, p. 29",
+      "reason": "The paper reports raw performance differences, including a 6.2-percentage-point checklist accuracy difference, but does not systematically estimate effect sizes for its experimental comparisons."
+    },
+    {
+      "signal": "data-repo-check",
+      "rating": "addressed",
+      "quote": "More details on the code implementation, manual labels, the pilot, and all of GPT-4’s responses in the experiment are available at https://github.com/niharshah/ReviewerGPT2023.",
+      "locator": "Section 4.1, p. 28",
+      "reason": "The paper identifies a public repository and specifies that it contains manual labels and model responses."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F1",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "",
+      "reason": "All quoted spans are visible and match, and Table 2 confirms that fine-tuned PubMedBERT had lower precision and F1 than the citance baseline, with equal recall."
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "critiques": [
+    {
+      "draft": "B",
+      "node": "E-F9",
+      "problem": "Saying the framework 'requires' these steps turns the authors’ recommendations into requirements.",
+      "evidence": "F9.I identifies it as a proposed framework, and F9.statement describes the reporting elements as recommendations.",
+      "severity": "major"
+    },
+    {
+      "draft": "A",
+      "node": "E-F1",
+      "problem": "The sample description drops the non-randomised intervention design and makes it sound as though GPT-4 assessed whole reports.",
+      "evidence": "F1.P identifies 307 non-randomised studies of interventions, and F1.I specifies extracted Methods and Results text as the model input.",
+      "severity": "major"
+    },
+    {
+      "draft": "B",
+      "node": "E-F1",
+      "problem": "The statement identifies the study design but does not say that GPT-4 received only Methods and Results text.",
+      "evidence": "F1.I specifies Methods and Results text extracted from the study PDFs.",
+      "severity": "minor"
+    },
+    {
+      "draft": "B",
+      "node": "E-F4",
+      "problem": "Saying GPT-4 'rated intervention classification' blurs the distinction between classifying interventions and rating bias in how they were classified.",
+      "evidence": "F4.O identifies the outcome as agreement on the ROBINS-I Domain 3 risk-of-bias judgement.",
+      "severity": "minor"
+    },
+    {
+      "draft": "B",
+      "node": "E-F5",
+      "problem": "'Intervention deviations' omits what the deviations were from.",
+      "evidence": "F5.O and the Table 1 column name specify deviations from intended interventions.",
+      "severity": "minor"
+    },
+    {
+      "draft": "B",
+      "node": "E-F9",
+      "problem": "The statement names execution as a framework domain but gives no indication of what reviewers do during it.",
+      "evidence": "F9.statement and the Figure 1 span tell reviewers to refine prompts or procedures and document protocol changes.",
+      "severity": "minor"
+    },
+    {
+      "draft": "B",
+      "node": "E-F10",
+      "problem": "The proposed check for writing is reduced to human review, leaving out appraisal and editing.",
+      "evidence": "F10.statement lists human review, appraisal, and editing for narration or writing.",
+      "severity": "minor"
+    },
+    {
+      "draft": "A",
+      "node": "E-F1",
+      "problem": "The quote does not show the weighted Cohen's kappa reported in the statement.",
+      "evidence": "F1.numbers and the Table 1 'Kappas' span give the overall value of 0.13.",
+      "severity": "minor"
+    },
+    {
+      "draft": "A",
+      "node": "E-F2",
+      "problem": "The quote gives only the kappa row, leaving the other two reported metrics unsupported by the quote.",
+      "evidence": "F2.spans also contains the Table 1 percentage agreement and Kendall coefficient rows.",
+      "severity": "minor"
+    },
+    {
+      "draft": "B",
+      "node": "E-F3",
+      "problem": "The quote groups three domains and does not establish the exact values or that participant selection had the highest Kendall's tau.",
+      "evidence": "F3.numbers and the Table 1 spans identify 0.54 for participant selection, compared with 0.49 for missing data and 0.46 for outcome measurement.",
+      "severity": "minor"
+    },
+    {
+      "draft": "A",
+      "node": "E-F9",
+      "problem": "One sentence compresses the four domains into a long list of actions.",
+      "evidence": "F9.statement separates the rationale, protocol, execution, and reporting actions, which can be stated in short sentences.",
+      "severity": "minor"
+    },
+    {
+      "draft": "A",
+      "node": "E-F10",
+      "problem": "A single sentence stacks all five task-to-metric pairs, making it hard to see where each pair starts and ends.",
+      "evidence": "F10.statement and Figure 1 pair each task separately with its proposed check.",
+      "severity": "minor"
+    }
+  ],
+  "revised": {
+    "nodes": [
+      {
+        "id": "E-F1",
+        "type": "EVD",
+        "source_id": "F1",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q4"],
+        "supports_EVD": [],
+        "statement": "Zero-shot GPT-4 rated overall ROBINS-I risk of bias using Methods and Results text from 307 non-randomised medical studies. Against Cochrane reviewers: 61% raw agreement, weighted Cohen's kappa 0.13, Kendall's tau 0.35.",
+        "quote": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%\nKappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13\nKendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35",
+        "page": "2"
+      },
+      {
+        "id": "E-F2",
+        "type": "EVD",
+        "source_id": "F2",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q4"],
+        "supports_EVD": [],
+        "statement": "Zero-shot GPT-4 rated ROBINS-I bias from confounding in 307 non-randomised medical studies. Against Cochrane reviewers: 47% raw agreement, weighted Cohen's kappa 0.07, Kendall's tau 0.38.",
+        "quote": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%\nKappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13\nKendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35",
+        "page": "2"
+      },
+      {
+        "id": "E-F3",
+        "type": "EVD",
+        "source_id": "F3",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q4"],
+        "supports_EVD": [],
+        "statement": "Zero-shot GPT-4 rated ROBINS-I bias in participant selection in 307 non-randomised medical studies. Against Cochrane reviewers: 46% raw agreement, weighted Cohen's kappa 0.28, Kendall's tau 0.54. Both coefficients were highest across domains.",
+        "quote": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%\nKappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13\nKendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35",
+        "page": "2"
+      },
+      {
+        "id": "E-F4",
+        "type": "EVD",
+        "source_id": "F4",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q4"],
+        "supports_EVD": [],
+        "statement": "Zero-shot GPT-4 rated ROBINS-I bias in classifying interventions in 307 non-randomised medical studies. Against Cochrane reviewers: 71% raw agreement (highest), weighted Cohen's kappa 0.10, Kendall's tau 0.23 (lowest).",
+        "quote": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%\nKappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13\nKendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35",
+        "page": "2"
+      },
+      {
+        "id": "E-F5",
+        "type": "EVD",
+        "source_id": "F5",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q4"],
+        "supports_EVD": [],
+        "statement": "Zero-shot GPT-4 rated ROBINS-I bias from deviations from intended interventions in 307 non-randomised medical studies. Against Cochrane reviewers: 31% raw agreement (lowest), weighted Cohen's kappa 0.02 (lowest), Kendall's tau 0.43.",
+        "quote": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%\nKappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13\nKendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35",
+        "page": "2"
+      },
+      {
+        "id": "E-F6",
+        "type": "EVD",
+        "source_id": "F6",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q4"],
+        "supports_EVD": [],
+        "statement": "Zero-shot GPT-4 rated ROBINS-I bias from missing data in 307 non-randomised medical studies. Against Cochrane reviewers: 37% raw agreement, weighted Cohen's kappa 0.14, Kendall's tau 0.49.",
+        "quote": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%\nKappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13\nKendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35",
+        "page": "2"
+      },
+      {
+        "id": "E-F7",
+        "type": "EVD",
+        "source_id": "F7",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q4"],
+        "supports_EVD": [],
+        "statement": "Zero-shot GPT-4 rated ROBINS-I bias in outcome measurement in 307 non-randomised medical studies. Against Cochrane reviewers: 42% raw agreement, weighted Cohen's kappa 0.15, Kendall's tau 0.46.",
+        "quote": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%\nKappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13\nKendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35",
+        "page": "2"
+      },
+      {
+        "id": "E-F8",
+        "type": "EVD",
+        "source_id": "F8",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q4"],
+        "supports_EVD": [],
+        "statement": "Zero-shot GPT-4 rated ROBINS-I bias from selective reporting in 307 non-randomised medical studies. Against Cochrane reviewers: 36% raw agreement, weighted Cohen's kappa 0.03, Kendall's tau 0.38.",
+        "quote": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%\nKappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13\nKendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35",
+        "page": "2"
+      },
+      {
+        "id": "E-F9",
+        "type": "EVD",
+        "source_id": "F9",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q2", "Q-Q3"],
+        "supports_EVD": [],
+        "statement": "The authors propose four steps for LLM use in systematic reviews. Explain why it is needed. Plan the task and human checks. Log changes as you work. Report the model, how you accessed it, and when you used it.",
+        "quote": "The framework has four domains that relate to establishing a rationale, incorporating LLM in the protocol of the systematic review, execution and reporting.",
+        "page": "2"
+      },
+      {
+        "id": "E-F10",
+        "type": "EVD",
+        "source_id": "F10",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q2", "Q-Q3"],
+        "supports_EVD": [],
+        "statement": "The framework proposes recall and precision for study selection. Score extraction by the share of correct items. Measure agreement on judgments. Compare analyses with human work. Have people review, appraise, and edit the writing.",
+        "quote": "We identify five basic task types: selection (eg, of included studies), extraction (eg, of study characteristics and outcomes), judgement (eg, RoB assessment), analysis (quantitative and qualitative) and narration/editing (eg, writing a manuscript, abstract or a lay person or executive summary).",
+        "page": "3"
+      }
+    ]
+  }
+}

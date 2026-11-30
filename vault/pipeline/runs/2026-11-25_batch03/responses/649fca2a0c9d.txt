@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F31",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop does not identify the venues as ICLR and NeurIPS or name the OpenReview API as the source.",
+      "reason": "The full highlighted quote matches and confirms that filtering identified approximately 8,156 submissions, reviews focused on the core idea were manually selected, and 20 idea-review pairs were then randomly sampled."
+    }
+  ]
+}

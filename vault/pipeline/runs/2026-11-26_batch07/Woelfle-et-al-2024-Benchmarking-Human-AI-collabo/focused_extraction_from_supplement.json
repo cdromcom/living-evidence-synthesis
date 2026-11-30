@@ -1,0 +1,68 @@
+{
+ "F1": {
+  "numbers_added": 3,
+  "spans_added": 3,
+  "spans_rejected_not_in_supplement": [],
+  "contradictions": [],
+  "still_missing": [],
+  "note": "Supplementary Table 2 supports all of the statement's numbers. The Rater 1 values (89%/0.81, 89%/0.80, 75%/0.57) match. The Rater 2 values (90%, 89%, 73%) are in the Human Rater 2 columns of the 'alone' rows; those rows are labelled 'Human Rater 1 alone' in the supplement. The Rater 2 kappas (0.83, 0.80, 0.55) are not in the statement."
+ },
+ "F6": {
+  "numbers_added": 2,
+  "spans_added": 1,
+  "spans_rejected_not_in_supplement": [],
+  "contradictions": [],
+  "still_missing": [],
+  "note": "The supplement has no data for the combined-LLM results (75% and 88% agreement, kappa 0.59 and 0.77, 4% and 74% deferred). It only adds the human rater 1 PRISMA benchmark (kappa 0.81, agreement 89%, CI 87-90%) for the comparison with the 9/9 threshold. The 88% (85-90%) agreement overlaps this, consistent with the statement."
+ },
+ "F8": {
+  "numbers_added": 0,
+  "spans_added": 0,
+  "spans_rejected_not_in_supplement": [],
+  "contradictions": [],
+  "still_missing": [
+   "1"
+  ],
+  "note": "The supplement does not hold the missing values. Supplementary Table 2 covers only human raters combined with individual LLMs, and Table 3 covers formatting and quoting accuracy. The combined-LLM consistency-threshold results (5/9 to 9/9) for PRECIS-2 appear only as titles of Supplementary Figures 32-36 in mmc3, with no numbers in the text. The statement's numbers (64%, 0.11, 18%, 75%, 79%, 0.49, 88%, 5/9, 8/9, 9/9) are already in the numbers list and cannot be checked against the supplement. The only supplement figure for Human Rater 1 alone on PRECIS-2 is 379 / 504 (75%, 70-80%), but the statement's 'overlapping CIs' claim cannot be verified from the supplement text."
+ },
+ "F9": {
+  "numbers_added": 0,
+  "spans_added": 2,
+  "spans_rejected_not_in_supplement": [],
+  "contradictions": [],
+  "still_missing": [],
+  "note": "The numbers list already covers all numbers in the statement. Supplementary Table 2 confirms the Human Rater 1 values for Claude-2 (kappa 0.92, 96%, 35% deferred) and GPT-4 (kappa 0.81, 89%, 25% deferred). The supplement does not hold the 65% sparing figure or the 8 of 10 significant pairs count. Significance is only indicated by bold cells in Supplementary Table 2, and bolding cannot be read from the text. No numbers need adding."
+ },
+ "F10": {
+  "numbers_added": 0,
+  "spans_added": 3,
+  "spans_rejected_not_in_supplement": [],
+  "contradictions": [],
+  "still_missing": [],
+  "note": "The numbers list already covers all numbers in the statement. The supplement's Supplementary Table 2 repeats the values for Human Rater 1 with each LLM on AMSTAR, and these match the statement. In that table, 'Bold cells are significantly better than the human rater alone', but the bold formatting is not visible in the text. The supplement therefore cannot confirm the count of 8 of 10 significant pairs or the 70% spared responses."
+ },
+ "F13": {
+  "numbers_added": 0,
+  "spans_added": 0,
+  "spans_rejected_not_in_supplement": [],
+  "contradictions": [],
+  "still_missing": [],
+  "note": "The supplement has no table of intrarater (duplicate-run) reliability, so it holds none of the agreement or kappa values in this statement. The PRECIS-2 maximum kappa of 0.71 (Claude-2) has no matching span in the main-paper list, and the supplement does not contain it either. Supplementary Tables 2 and 3 cover human-AI collaboration and formatting/quoting accuracy only. The only related text is the methods sentence that temperature was set to zero, and that number is already in the numbers list."
+ },
+ "F14": {
+  "numbers_added": 0,
+  "spans_added": 0,
+  "spans_rejected_not_in_supplement": [],
+  "contradictions": [],
+  "still_missing": [],
+  "note": "The supplement does not hold the API cost or response-speed figures. Cost and response time are in Table 1 and Section 3.3 of the main paper. The supplement covers only agreement figures, formatting and quoting accuracy, human-AI collaboration, prompts and methods, with no per-publication cost or timing data. Nothing in the supplement supports or contradicts the statement's numbers."
+ },
+ "F15": {
+  "numbers_added": 5,
+  "spans_added": 6,
+  "spans_rejected_not_in_supplement": [],
+  "contradictions": [],
+  "still_missing": [],
+  "note": "Supplementary Table 3 reports failure percentages rounded to whole numbers (3/112 = 3%, 2/56 = 4%), consistent with the statement's 2.7% and 3.6%. The table also gives the successful-retry counts behind the 13% maximum (Mixtral 14/112). The Claude-2 0/112 figure was missing from the numbers list."
+ }
+}

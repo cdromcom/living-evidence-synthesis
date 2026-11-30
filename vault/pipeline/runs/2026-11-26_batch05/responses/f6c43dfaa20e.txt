@@ -1,0 +1,5 @@
+The crop does not support the statement's ranking: it orders Human* ahead of vanilla GAR, yet on the second metric Human* (0.49) is below vanilla GAR (0.61) and AI-Scientist (0.51). The verdict is `fail`; the automatic score of 0.87 does not change that.
+
+```json
+{"checks": [{"id": "F5", "whole_quote": true, "quote_matches": true, "numbers_match": true, "direction_right": false, "overall": "fail", "unseen": "The column headers are cropped out, so the crop does not show that the first two columns are Balanced Accuracy and F1, or that they are for the 1,000-paper NeurIPS set.", "reason": "Every quoted value matches the first two columns, and GAR> (0.68, 0.62) does have the highest point estimates, but the stated ranking is wrong: Human*'s second-metric score of 0.49 is below vanilla GAR (0.61) and AI-Scientist (0.51) and ties AI-Review (0.49), and ReviewerGPT (0.41) and OpenReviewer (0.39) are listed ahead of Random Decision (0.50) although they score below it on the first metric."}]}
+```

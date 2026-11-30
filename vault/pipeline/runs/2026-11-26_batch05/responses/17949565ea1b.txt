@@ -1,0 +1,8 @@
+```json
+{
+  "who_is_right": "unclear",
+  "failure_type": "value_outside_shown_passage",
+  "reason": "Page 5 supports \"4-shot\" (\"four demonstrations selected from the training set\") and loosely supports \"chain-of-thought\" (\"along with their reasoning for the prediction\"), but \"citance\" and \"top 5 BM25 + MonoT5 retrieved evidence sentences\" as GPT-4's input do not appear in the shown passage; they were probably described in the earlier Methods text that the passage starts partway through.",
+  "fix": "Send the earlier Methods page that describes the in-context learning input (the retrieval setup) to the verifiers along with page 5."
+}
+```

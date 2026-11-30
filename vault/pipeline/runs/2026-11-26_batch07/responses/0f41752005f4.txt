@@ -1,0 +1,308 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "page": 10,
+      "quote_start": "Finally, the presented datasets do not contain",
+      "quote_end": "the efficiency and potential time savings cannot be quantified.",
+      "locator": "Discussion, 4.1. Limitations"
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "some-concerns",
+      "page": 9,
+      "quote_start": "Nevertheless, only prospective replication of these results",
+      "quote_end": "would eliminate the risk of train/test contamination.",
+      "locator": "Discussion, 4.1. Limitations"
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "page": 9,
+      "quote_start": "Third, 2 of the 3 tools used have seen",
+      "quote_end": "meaning the current results might only partly apply to them.",
+      "locator": "Discussion, 4.1. Limitations"
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "some-concerns",
+      "page": 7,
+      "quote_start": "The confidence intervals of bold cells are not",
+      "quote_end": "with those of the human rater alone (compare Table 1)",
+      "locator": "Results, Table 3"
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "low-risk",
+      "page": 5,
+      "quote_start": "Codes and data are openly available on GitHub [29].",
+      "quote_end": "which allows interactive exploration of results [26].",
+      "locator": "Methods, 2.3.3. Code and data availability"
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "addressed",
+      "page": 5,
+      "quote_start": "Comparison of agreement between human consensus and (1)",
+      "quote_end": "GPT-4, GPT-3.5, Mixtral-8x22B) and their reliability",
+      "locator": "Results, Table 2"
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "addressed",
+      "page": 2,
+      "quote_start": "We selected datasets for which independent ratings from",
+      "quote_end": "2 human raters and their consensus were available.",
+      "locator": "Methods, 2.1. Selecting datasets and evidence appraisal tools"
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "By consecutively increasing the consistency threshold",
+      "quote_end": "accuracies and deferring fractions increased gradually (Fig 3).",
+      "locator": "Results, 3.1.3. Combined LLMs: consistency approach"
+    },
+    {
+      "signal": "prompt-engineering",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "Details on LLM queries, prompt engineering, and the",
+      "quote_end": "ratings and quotes can be found the Supplementary Methods.",
+      "locator": "Methods, 2.2. LLMs"
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "addressed",
+      "page": 3,
+      "quote_start": "Bootstrapping with 1000 resamples on the",
+      "quote_end": "was performed to derive 95% CIs.",
+      "locator": "Methods, 2.3.1. Agreement with human consensus"
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "addressed",
+      "page": 3,
+      "quote_start": "Our main outcome was agreement with human consensus",
+      "quote_end": "ratings between rater and human consensus) and Cohen’s kappa.",
+      "locator": "Methods, 2.3.1. Agreement with human consensus"
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "unresolved",
+      "page": 9,
+      "quote_start": "Nevertheless, only prospective replication of these results",
+      "quote_end": "would eliminate the risk of train/test contamination.",
+      "locator": "Discussion, 4.1. Limitations"
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "effect-size",
+      "rating": "addressed",
+      "page": 6,
+      "quote_start": "For PRISMA, individual LLM accuracies ranged from",
+      "quote_end": "to 55% (GPT-3.5) (Table 2, Fig 2, Supplementary Figs 7-21).",
+      "locator": "Results, 3.1.2. Individual LLMs"
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "spin",
+      "rating": "addressed",
+      "page": 10,
+      "quote_start": "Current LLMs alone appraised evidence substantially worse than humans.",
+      "quote_end": "complex tasks such as assessing pragmatism of clinical trials",
+      "locator": "5. Conclusion"
+    },
+    {
+      "signal": "sample-size-estimation",
+      "rating": "not-done",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "study-type",
+      "rating": "exploratory",
+      "page": 2,
+      "quote_start": "We aimed to assess how much complexity of assessment",
+      "quote_end": "handled by current LLMs and whether their combination increases accuracy.",
+      "locator": "1. Introduction"
+    },
+    {
+      "signal": "registration",
+      "rating": "not-disclosed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "protocol",
+      "rating": "not-disclosed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "ethical-approval",
+      "rating": "not-disclosed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "funding-disclosure",
+      "rating": "disclosed",
+      "page": 1,
+      "quote_start": "Funding: The research activities of RC2NB (Research",
+      "quote_end": "Neuroimmunology and Neuroscience Basel, including grants from",
+      "locator": "Title page, Footnote (Funding)"
+    },
+    {
+      "signal": "coi-disclosure",
+      "rating": "disclosed",
+      "page": 10,
+      "quote_start": "Declaration of competing interest There are",
+      "quote_end": "no competing interests for any author.",
+      "locator": "Declaration of competing interest"
+    },
+    {
+      "signal": "code-check",
+      "rating": "addressed",
+      "page": 5,
+      "quote_start": "Statistical analyses and visualizations were performed in R 4.3.",
+      "quote_end": "Codes and data are openly available on GitHub [29].",
+      "locator": "Methods, 2.3.3. Code and data availability"
+    },
+    {
+      "signal": "data-repo-check",
+      "rating": "addressed",
+      "page": 5,
+      "quote_start": "Codes and data are openly available on GitHub [29].",
+      "quote_end": "All prompt templates are in the Supplement.",
+      "locator": "Methods, 2.3.3. Code and data availability"
+    },
+    {
+      "signal": "tripod-1",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "Benchmarking Human–AI collaboration for common evidence",
+      "quote_end": "collaboration for common evidence appraisal tools",
+      "locator": "Title"
+    },
+    {
+      "signal": "tripod-3a",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "The assessment of reporting, methodological rigor, and design",
+      "quote_end": "for evidence-based medicine. However, these evaluations require extensive resources.",
+      "locator": "1. Introduction"
+    },
+    {
+      "signal": "tripod-3b",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "to identify areas where collaboration between humans and artificial",
+      "quote_end": "outperform the traditional consensus process of human raters in efficiency.",
+      "locator": "Abstract, Background and Objective"
+    },
+    {
+      "signal": "tripod-4",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "We aimed to assess how much complexity of assessment",
+      "quote_end": "handled by current LLMs and whether their combination increases accuracy.",
+      "locator": "1. Introduction"
+    },
+    {
+      "signal": "tripod-5a",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "For reporting and methodological rigor, we used human assessments",
+      "quote_end": "pediatric surgery (data kindly shared by Cullis and colleagues) [14].",
+      "locator": "Methods, 2.1. Selecting datasets and evidence appraisal tools"
+    },
+    {
+      "signal": "tripod-5b",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "For pragmatism in clinical trial design, we used human",
+      "quote_end": "1 (very explanatory) to 5 (very pragmatic) or NA [3].",
+      "locator": "Methods, 2.1. Selecting datasets and evidence appraisal tools"
+    },
+    {
+      "signal": "tripod-5c",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "LLMs used: name, context length, timeframe of queries",
+      "quote_end": "API used, median cost and response time per publication.",
+      "locator": "Methods, Table 1"
+    },
+    {
+      "signal": "tripod-5d",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "To fully take advantage of the multimodality, we converted",
+      "quote_end": "plain images (one PNG file per page) for this model.",
+      "locator": "Methods, 2.2. LLMs"
+    },
+    {
+      "signal": "tripod-5e",
+      "rating": "fully",
+      "page": 8,
+      "quote_start": "Claude-3-Opus could persistently not process 3 of 112",
+      "quote_end": "content filtering policy or being too long.",
+      "locator": "Results, 3.3. Cost, effort, formatting, and quoting accuracy"
+    },
+    {
+      "signal": "tripod-6a",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "Table 1. LLMs used: name, context length, timeframe",
+      "quote_end": "API used, median cost and response time per publication.",
+      "locator": "Methods, Table 1"
+    },
+    {
+      "signal": "tripod-6b",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "Five LLMs (Claude-3-Opus, Claude-2, GPT-4, GPT-3.5, Mixtral-8x22B) assessed",
+      "quote_end": "and 56 randomized controlled trials applying PRECIS-2.",
+      "locator": "Abstract, Study Design and Setting"
+    },
+    {

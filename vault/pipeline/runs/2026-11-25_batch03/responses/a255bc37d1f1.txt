@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F10",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The gpt-4o model, the 32-idea test-set size, and the column headers are not shown; the comparator is labeled only “Zero Shot.”",
+      "reason": "The quoted row and all four values match, and compared with the Zero Shot row, accuracy and recall are unchanged while precision and F1 are lower."
+    }
+  ]
+}

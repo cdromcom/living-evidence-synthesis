@@ -1,0 +1,32 @@
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "quote": "As LLM Evaluators Chiang & Lee (2023) achieve comparable performance with human evaluators, we use GPT-4o to evaluate the generated reviews.",
+      "locator": "Section 5.1, p. 10",
+      "reason": "The separate human preference study supports the review-quality assessment, but preference and GPT-4o-rated human-likeness do not establish technical correctness, and agreement with conference decisions measures a different outcome."
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "quote": "In some experiments, we also conducted experiments on the ICLR 2022, and NeurIPS 2023 Beygelzimer et al. (2021) datasets.",
+      "locator": "Section 5, p. 9",
+      "reason": "Testing across multiple conference datasets and model backends supports generalization within machine-learning peer review, but transfer to other disciplines and live review settings remains untested."
+    },
+    {
+      "signal": "prompt-engineering",
+      "rating": "partial",
+      "quote": "An example prompt block is provided below:",
+      "locator": "Section 3.3, p. 8",
+      "reason": "The paper gives an illustrative prompt block and outlines several prompt structures, but does not provide the full prompts or explain how they were developed and selected."
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "not-addressed",
+      "quote": "none",
+      "locator": "Section 5.3, Table 3, p. 12",
+      "reason": "Table 3 reports balanced accuracy and F1 alongside a random-decision baseline, but does not report kappa, MCC, or another chance-corrected metric."
+    }
+  ]
+}

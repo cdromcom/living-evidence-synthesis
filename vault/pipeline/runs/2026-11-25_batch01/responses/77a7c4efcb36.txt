@@ -1,0 +1,31 @@
+{
+  "picks": [
+    {"node":"E-F1","pick":"B","reason":"It captures the key trade-off: GPT-4 had higher micro-F1 than top-20 MultiVerS, but lower macro-F1 and much lower NOT_ACCURATE F1."},
+    {"node":"E-F2","pick":"B","reason":"It reports GPT-3.5-turbo's micro-F1, macro-F1, and weak NOT_ACCURATE result while preserving the nonsignificant comparison with MultiVerS."},
+    {"node":"E-F3","pick":"A","reason":"It gives both micro- and macro-F1 for top-20 retrieval and the title-and-abstract baseline without overstating the difference."},
+    {"node":"E-F4","pick":"B","reason":"It shows that lower precision, not lower recall, accounts for PubMedBERT's lower F1."},
+    {"node":"E-F5","pick":"B","reason":"It reports Recall@20 separately for all three query types and includes the mean reciprocal rank range."},
+    {"node":"E-F6","pick":"B","reason":"It explains the five-shot setup in plain language and gives both F1 scores."},
+    {"node":"E-F7","pick":"B","reason":"It makes clear that the 30 papers were cited references and shows how agreement changed between annotation phases."},
+    {"node":"E-F8","pick":"B","reason":"It distinguishes the macro-F1 gain from human-marked evidence from the additional gain from human-marked citation context."},
+    {"node":"E-F9","pick":"B","reason":"It identifies the test set and states the 63% versus 51% comparison without implying causation."},
+    {"node":"E-F10","pick":"B","reason":"It specifies the number of cited papers and distinguishes major and minor errors from the overall error rate."},
+    {"node":"E-F11","pick":"B","reason":"It clearly separates the overall error percentages from the statistically significant per-paper comparison."},
+    {"node":"E-F12","pick":"B","reason":"It identifies the 100-paper sample and accurately reports the subgroup rates and nonsignificant test result."},
+    {"node":"Q-Q1","pick":"A","reason":"The two versions are identical and faithfully state the study's main question."},
+    {"node":"Q-Q2","pick":"A","reason":"The two versions are identical and accurately frame the language-model evaluation."},
+    {"node":"Q-Q3","pick":"A","reason":"The two versions are identical and accurately frame the sentence-level citation-context task."},
+    {"node":"Q-Q4","pick":"A","reason":"The two versions are identical and accurately specify evidence retrieval from cited articles."},
+    {"node":"C-C1","pick":"B","reason":"It attributes the practical-use judgment to the authors and identifies poor NOT_ACCURATE performance as their reason."},
+    {"node":"C-C2","pick":"B","reason":"It preserves the distinction between future tools assisting authors and journals and replacing human judgment."},
+    {"node":"C-C3","pick":"A","reason":"It presents both proposed improvements as possibilities and grounds them in the gains observed with human-marked inputs."},
+    {"node":"C-C4","pick":"B","reason":"It preserves the comparison with reported claim-verification results and treats it as suggestive rather than conclusive."},
+    {"node":"C-C5","pick":"B","reason":"It correctly identifies the tie on NOT_ACCURATE and restricts the ranking to models without human-marked evidence at test time."},
+    {"node":"V-V1","pick":"A","reason":"It specifies that hiring topic experts for each reference article was infeasible and keeps that point distinct from the agreement result."},
+    {"node":"V-V2","pick":"B","reason":"It states the exclusion criterion directly and preserves all three excluded evidence locations."},
+    {"node":"V-V3","pick":"B","reason":"It concisely states both the simplified classification scheme and how indirect citations were handled."},
+    {"node":"V-V4","pick":"B","reason":"It clearly states both the five-sentence input limit and the limited variation in prompting."},
+    {"node":"V-V5","pick":"B","reason":"It concisely preserves the distinction between citations important to the paper and citations made in passing."},
+    {"node":"V-V6","pick":"B","reason":"It directly contrasts the off-the-shelf retriever with the untested option of training on human-marked evidence."}
+  ]
+}

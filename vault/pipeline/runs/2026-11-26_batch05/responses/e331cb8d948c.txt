@@ -1,0 +1,13 @@
+{"picks": [
+{"node": "E-F1", "pick": "B", "reason": "Both are accurate, but B also gives the best AI baseline score (0.242) and names GAR's backbone."},
+{"node": "E-F2", "pick": "A", "reason": "A gives all GAR win rates and also notes that human reviews beat all four AI baselines, which B omits."},
+{"node": "E-F3", "pick": "A", "reason": "Both are accurate and equivalent; A reads more cleanly."},
+{"node": "E-F4", "pick": "B", "reason": "Both state the fixed-threshold caveat correctly, but B's quote contains the 0.66 and 0.54 figures that A's quote lacks."},
+{"node": "E-F5", "pick": "B", "reason": "The numbers are identical, and B labels the metrics and GAR variants more clearly."},
+{"node": "E-F6", "pick": "A", "reason": "A reports both balanced accuracy and F1 with correct values, while B gives F1 only."},
+{"node": "E-F7", "pick": "A", "reason": "A reports both balanced accuracy and F1 with correct values, while B gives F1 only."},
+{"node": "E-F12", "pick": "A", "reason": "A states the main result accurately: experts led on balanced accuracy in all sets, and fixed-threshold GAR with real OpenReview expertise led overall (0.68 to 0.71)."},
+{"node": "E-F13", "pick": "A", "reason": "Both are accurate; A is clearer about GAR having the strongest correlations among AI reviewers."},
+{"node": "E-F14", "pick": "B", "reason": "B correctly gives the best baseline score per dataset (3.34, 3.42, 3.38), whereas A uses AI-Scientist, which is not the top baseline on ICLR 22."},
+{"node": "E-F15", "pick": "A", "reason": "A makes a precise, verifiable comparison with AI-Review (0.82, -0.79), while B's 'up to 0.82, -0.85' blends different baselines and overgeneralizes."}
+]}

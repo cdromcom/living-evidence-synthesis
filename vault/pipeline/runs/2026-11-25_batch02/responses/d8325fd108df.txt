@@ -1,0 +1,15 @@
+```json
+{
+  "critiques": [
+    {
+      "draft": "B",
+      "node": "E-F6",
+      "problem": "The statement is 254 characters, over the 247 limit. It also says GPT-4 'rated novelty higher' than humans, which hides that all venue documents moved novelty closer to humans.",
+      "evidence": "Lint length_ok is false. Figure 14 novelty: P1 to P3 3.13 to 3.17, P5 2.84, human 2.52 and 2.56.",
+      "severity": "major"
+    },
+    {
+      "draft": "B",
+      "node": "E-F2, E-F4, E-F14",
+      "problem": "Proportions are turned into percentages (73%, 27%, 60%, 40%, 54%, 17%, 29%). They no longer match the extraction numbers, and lint flags them as numbers not on the card.",
+      "evidence": "F2 win

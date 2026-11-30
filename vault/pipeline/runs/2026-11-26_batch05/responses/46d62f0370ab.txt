@@ -1,0 +1,3 @@
+```json
+{"who_is_right": "extraction_wrong", "failure_type": "detail_dropped", "reason": "The original's outcome is 'alignment of automatic paper reviews with human reviews' and its method is 'an arena of human preferences by pairwise comparisons', but the reframed question drops the method entirely, replaces 'alignment' with 'quality', and narrows 'automatic' to 'LLM-generated', which the passage does not say.", "fix": "Rewrite the question to keep the outcome and method, e.g. 'How well do automatic paper reviews align with human reviews when judged through pairwise human-preference comparisons in an arena?'"}
+```

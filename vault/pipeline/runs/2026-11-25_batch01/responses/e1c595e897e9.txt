@@ -1,0 +1,233 @@
+{
+  "nodes": [
+    {
+      "id": "E-F1",
+      "type": "EVD",
+      "source_id": "F1",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1"],
+      "supports_EVD": [],
+      "statement": "Across 150 research reports, GPT-4 Turbo ranked above human OpenReview reviewers, Command R+, Claude 3 Opus and Gemini Pro (Bard), but experts preferred human reviews over GPT-4 Turbo head-to-head (human win rate = 0.73).",
+      "quote": "Table 1: Human preference ranking of reviewers.",
+      "page": "Not reported"
+    },
+    {
+      "id": "E-F2",
+      "type": "EVD",
+      "source_id": "F2",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q2", "Q-Q1"],
+      "supports_EVD": [],
+      "statement": "In paired reviews of research reports, GPT-4 Turbo ranked itself first, then humans, Claude 3 Opus, Gemini Pro (Bard) and Command R+, but favored humans over itself head-to-head (human win rate = 0.60).",
+      "quote": "Table 2: LLM preference ranking of reviewers.",
+      "page": "Not reported"
+    },
+    {
+      "id": "E-F3",
+      "type": "EVD",
+      "source_id": "F3",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports_EVD": [],
+      "statement": "On 5% of ICLR 2023 research reports, humans rated score explanations similarly for full-context GPT-4 and human reviews (mean rating = 4.76 vs 4.80), while GPT-4 judges favored GPT-4 reviews (mean rating = 4.65 vs 4.27).",
+      "quote": "How well does the review explain the score? 4.80±0.39 4.76±0.51 4.27±0.65 4.65±0.52\nHow well does the review guide the authors to improve the paper? 4.66±0.51 4.79±0.71 4.14±0.50 4.27±0.45\nDoes the review contain content specific to the paper? 4.53±0.79 4.68±0.82 4.97±0.16 4.95±0.22",
+      "page": "14"
+    },
+    {
+      "id": "E-F4",
+      "type": "EVD",
+      "source_id": "F4",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1"],
+      "supports_EVD": [],
+      "statement": "When GPT-4 matched review points on the same research reports, its reviews shared more points with human reviews than human reviews shared with one another (mean overlap = 3.67 vs 3.05 points).",
+      "quote": "The average overlap between human reviewers is 3.05, with a standard deviation of 1.56, which indicates a slight consensus among human reviewers about specific aspects of the papers they reviewed. The average overlap between human reviewers and the LLM is 3.67, with a standard deviation of 1.58, which is higher than the human-human average",
+      "page": "29"
+    },
+    {
+      "id": "E-F5",
+      "type": "EVD",
+      "source_id": "F5",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q3"],
+      "supports_EVD": [],
+      "statement": "GPT-4 gave edited research reports lower scores than originals on average (mean change: about −3.4 for overclaiming vs −1.7 for technical errors), but some edits raised scores in the 18-report comparison.",
+      "quote": "Figure 17: Average LLM review score penalty for different types of errors or shortcomings.",
+      "page": "Not reported"
+    },
+    {
+      "id": "E-F6",
+      "type": "EVD",
+      "source_id": "F6",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q4"],
+      "supports_EVD": [],
+      "statement": "On conference research reports, GPT-4 came closer to human recommendations after adding prior-year statistics to venue guidelines (mean score = 5.56 vs 5.88) but still rated its confidence higher (mean confidence = 3.84 vs 3.57).",
+      "quote": "GPT-4 P5 score distributions were similar to human scores for correctness, technical and empirical novelty, and significance; however, they were skewed to higher values compared with the human distributions for confidence.",
+      "page": "13"
+    },
+    {
+      "id": "E-F7",
+      "type": "EVD",
+      "source_id": "F7",
+      "tier": "secondary",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F3", "E-F6"],
+      "statement": "Despite similar average ratings, full-context GPT-4 more often scored ICLR 2023 research reports low when humans scored them high than the reverse (paper counts = 4 vs 1 at strict cutoffs and 22 vs 8 at moderate cutoffs).",
+      "quote": "Eight papers that the LLM accepted with a score of at least 6 were rejected by the average of the human reviewers with a score of at most 4. 22 papers that the LLM rejected with a score of at most 4 were accepted by the human reviewers with a score of at least 6.",
+      "page": "14"
+    },
+    {
+      "id": "E-F8",
+      "type": "EVD",
+      "source_id": "F8",
+      "tier": "secondary",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F3"],
+      "statement": "Users of the bespoke Papers with Reviews system most often gave its research report reviews a 6 rather than a 5 or 7, but asked for clearer explanations of correctness and feedback tied to specific passages.",
+      "quote": "Recommendations in general are good and grounded in the details of the paper, however they do not often address specific locations or content within the paper.",
+      "page": "Not reported"
+    },
+    {
+      "id": "E-F9",
+      "type": "EVD",
+      "source_id": "F9",
+      "tier": "secondary",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F5"],
+      "statement": "On one research report about classifiers, GPT-4 spotted a flipped inequality and scored the edited version below the original (review score = 5 vs 7), showing it could catch a specific proof error.",
+      "quote": "In the example shown in Figures 21 and 22, the LLM detects that the inequality in the proof of Theorem 3 is flipped:",
+      "page": "Not reported"
+    },
+    {
+      "id": "E-F10",
+      "type": "EVD",
+      "source_id": "F10",
+      "tier": "tertiary",
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "The bespoke Papers with Reviews system collects about 500 arXiv research reports daily versus about 1,000 open-access Nature research reports monthly.",
+      "quote": "We deploy a system called Papers with Reviews illustrated in Figure 2 that collects around five hundred academic papers daily from arXiv and around a thousand open-access Nature journal papers monthly.",
+      "page": "3"
+    },
+    {
+      "id": "Q-Q1",
+      "type": "QUE",
+      "source_id": "Q1",
+      "title": "How do LLM-generated peer reviews compare to human-generated peer reviews in quality?",
+      "original_wording": "We evaluate the alignment of automatic paper reviews with human reviews using an arena of human preferences by pairwise comparisons."
+    },
+    {
+      "id": "Q-Q2",
+      "type": "QUE",
+      "source_id": "Q2",
+      "title": "How closely do LLMs and humans agree when judging peer review quality?",
+      "original_wording": "Gathering human preference may be time-consuming; therefore, we also use an LLM to automatically evaluate reviews to increase sample efficiency while reducing bias."
+    },
+    {
+      "id": "Q-Q3",
+      "type": "QUE",
+      "source_id": "Q3",
+      "title": "How well can LLMs identify errors in research reports?",
+      "original_wording": "We introduce errors and shortcomings into papers and evaluate the LLM’s ability to detect them by comparing its reviews before and after their introduction, giving a detailed map of which portions of the LLM review are trustworthy."
+    },
+    {
+      "id": "Q-Q4",
+      "type": "QUE",
+      "source_id": "Q4",
+      "title": "How does giving LLMs information about a venue's review process affect how closely their scores match human scores?",
+      "original_wording": "We mitigate the risks of misuse, inflated review scores, overconfident ratings, and skewed score distributions by augmenting the LLM with multiple documents, including the review form, reviewer guide, code of ethics and conduct, area chair guidelines, and previous year statistics"
+    },
+    {
+      "id": "Q-Q5",
+      "type": "QUE",
+      "source_id": "Q5",
+      "title": "How accurately can LLMs predict which of two peer reviews humans will prefer?",
+      "original_wording": "In addition to evaluating human and LLM preferences among LLM reviews, we fine-tune an LLM to predict human preferences, predicting which reviews humans will prefer in a head-to-head battle between LLMs."
+    },
+    {
+      "id": "C-C1",
+      "type": "CLM",
+      "source_id": "C1",
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "statement": "LLM-written reviews can perform comparably to human reviews in blind evaluations by humans and GPT-4.",
+      "quote": "LLM-generated reviews align well with human reviewers when evaluated by blind human evaluation and an automatic GPT-4 comparison.",
+      "supports": ["E-F1", "E-F2", "E-F3", "E-F4"]
+    },
+    {
+      "id": "C-C2",
+      "type": "CLM",
+      "source_id": "C2",
+      "answers_QUE": ["Q-Q4"],
+      "statement": "Giving GPT-4 venue guidelines and information about past editorial decisions can bring its recommendation scores closer to those of human reviewers.",
+      "quote": "When supplied with information about previous editorial decisions, the LLM aligns well with human reviewers.",
+      "supports": ["E-F6"]
+    },
+    {
+      "id": "C-C3",
+      "type": "CLM",
+      "source_id": "C3",
+      "answers_QUE": ["Q-Q3"],
+      "statement": "GPT-4 can flag overclaiming but may miss other shortcomings, such as failures to follow expected research practices.",
+      "quote": "Furthermore, the LLM performs well in detecting specific errors and shortcomings, such as overclaiming, but not others, such as detecting cases in which the authors needed to follow expected norms.",
+      "supports": ["E-F5", "E-F9"]
+    },
+    {
+      "id": "C-C4",
+      "type": "CLM",
+      "source_id": "C4",
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "statement": "Fully automated reviewing is not suitable for current academic peer review.",
+      "quote": "Finally, fully automated reviewing may be beneficial in automating the entire scientific process, but it is unsuitable for the current academic review process.",
+      "supports": ["E-F1", "E-F2", "E-F5", "E-F7"]
+    },
+    {
+      "id": "V-V1",
+      "type": "CVT",
+      "source_id": "V1",
+      "limitation": "The venue documents used to bring LLM scores closer to human scores need yearly updates.",
+      "quote": "These venue-dependent documents result in our review score distributions being similar to human distributions and yielding quality reviews using the full range of scores; however, they require yearly updates.",
+      "applies_to": ["E-F6"]
+    },
+    {
+      "id": "V-V2",
+      "type": "CVT",
+      "source_id": "V2",
+      "limitation": "People can prefer different reviews, so preferences measured in one group may not carry over to another.",
+      "quote": "A problem with applying the prediction of human preferences to reviews is that different people may prefer different reviews.",
+      "applies_to": ["E-F1", "E-F2"]
+    },
+    {
+      "id": "V-V3",
+      "type": "CVT",
+      "source_id": "V3",
+      "limitation": "LLM judges may favor reviews presented first, reviews that are longer, or their own outputs for reasons unrelated to review quality.",
+      "quote": "LLMs exhibit various biases that can affect their judgment. For instance, models may exhibit position bias, favoring the first option presented, or verbosity bias, where longer, more detailed responses are preferred irrespective of quality (Liu et al. 2024); (Saito et al. 2023). There is also a concern with self-enhancement bias",
+      "applies_to": ["E-F2", "E-F3"]
+    },
+    {
+      "id": "V-V4",
+      "type": "CVT",
+      "source_id": "V4",
+      "limitation": "The LLM often reports high confidence even though its ability to spot errors varies across papers and error types.",
+      "quote": "The LLM usually give itself a high confidence score in its rating, therefore knowing these difference values for each paper is essential for understanding which parts of the review can be trusted.",
+      "applies_to": ["E-F5", "E-F6"]
+    },
+    {
+      "id": "V-V5",
+      "type": "CVT",
+      "source_id": "V5",
+      "limitation": "Relying only on LLMs can introduce made-up information and biased judgments, including favoritism toward similar models or bias against some user groups.",
+      "quote": "Problems with solely using LLMs include evaluation bias, the risk of LLMs favoring results from similar LLMs, potential bias against specific user groups, misinformation, and hallucinations.",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F5", "E-F6"]
+    },
+    {
+      "id": "V-V6",
+      "type": "CVT",
+      "source_id": "V6",
+      "limitation": "Users found that automated reviews could suggest too many additions without pointing to specific passages or adequately explaining concerns about correctness.",
+      "quote": "Feedback suggests that while the reviews help propose additions to the papers, there is a balance to be struck with maintaining focus and conciseness, pointing out that recommendations could be more targeted and specific to enhance their utility.",
+      "applies_to": ["E-F8", "E-F3"]
+    }
+  ]
+}

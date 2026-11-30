@@ -1,0 +1,223 @@
+{
+  "checks": [
+    {
+      "node": "C-C3",
+      "claims": [
+        {
+          "claim": "Better evidence retrieval could improve citation accuracy classification.",
+          "verdict": "supported",
+          "words": "which suggests that a trained sentence retriever could further improve the results."
+        },
+        {
+          "claim": "Better selection of citation context spans could improve citation accuracy classification.",
+          "verdict": "supported",
+          "words": "suggesting that span-level citation context classification could benefit the accuracy classification task."
+        },
+        {
+          "claim": "Human-marked evidence raised classification scores relative to automatic retrieval.",
+          "verdict": "supported",
+          "words": "Using gold evidence sentences (oracle in Table 4) yields 14% and 23% points higher micro- and macro-F1, respectively."
+        },
+        {
+          "claim": "Human-marked citation context raised scores further when added to human-marked evidence.",
+          "verdict": "supported",
+          "words": "Using gold citation contexts in addition to gold evidence segments did improve citation accuracy classification (Table 4)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "Q-Q2",
+      "claims": [
+        {
+          "claim": "The question asks how well LLMs identify citation errors in research reports.",
+          "verdict": "supported",
+          "words": "How well can LLMs identify citation errors in research reports?"
+        },
+        {
+          "claim": "The original wording names GPT-3.5-turbo-0613 and GPT-4 as the two OpenAI models evaluated for citation accuracy classification.",
+          "verdict": "supported",
+          "words": "We evaluated two LLMs from OpenAI (GPT-3.5-turbo-0613 and GPT-4) for citation accuracy classification."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F9",
+      "claims": [
+        {
+          "claim": "The predictions were for citations from the biomedical PMC-OA corpus.",
+          "verdict": "supported",
+          "words": "3,063 citation instances from PMC-OA citing articles referencing 100 highly-cited PMC-OA biomedical reference articles"
+        },
+        {
+          "claim": "BM25 with MonoT5 was the sentence retriever.",
+          "verdict": "supported",
+          "words": "BM25 (top 60 sentences) followed by MonoT5 reranker"
+        },
+        {
+          "claim": "With some human-marked evidence retrieved, 63% of predictions were correct.",
+          "verdict": "supported",
+          "words": "in cases where some gold evidence sentences are retrieved by the sentence retriever, 63% of the predictions are correct."
+        },
+        {
+          "claim": "With no human-marked evidence retrieved, 51% of predictions were correct.",
+          "verdict": "supported",
+          "words": "when no gold evidence sentence is retrieved, 51% are correctly predicted"
+        },
+        {
+          "claim": "More predictions were correct when some human-marked evidence was retrieved.",
+          "verdict": "partly",
+          "words": "63% of the predictions are correct. On the other hand, when no gold evidence sentence is retrieved, 51% are correctly predicted",
+          "reason": "The extraction supports a higher proportion, not necessarily a larger number of correct predictions; subgroup counts were not reported."
+        }
+      ],
+      "overall": "fail",
+      "fix": "Replace “more predictions were correct” with “a higher proportion of predictions were correct.”"
+    },
+    {
+      "node": "E-F3",
+      "claims": [
+        {
+          "claim": "MultiVerS was evaluated on biomedical PMC-OA citations.",
+          "verdict": "supported",
+          "words": "Test split of citation instances from 3,063 annotated citations referencing 100 highly-cited biomedical PMC-OA articles"
+        },
+        {
+          "claim": "The comparison was between the top 20 retrieved sentences and the reference article title and abstract.",
+          "verdict": "supported",
+          "words": "The model that used as input the top 20 evidence sentences yielded the best overall results, while the baseline model yielded the lowest performance. / Baseline MultiVerS using reference article title + abstract as evidence"
+        },
+        {
+          "claim": "Micro-F1 was higher with top-20 retrieval: 0.59 versus 0.56.",
+          "verdict": "supported",
+          "words": "MultiVerS Top 20 sentences Micro / Macro-F1: 0.59 / 0.52; MultiVerS Title+abstract Micro / Macro-F1: 0.56 / 0.43"
+        },
+        {
+          "claim": "Macro-F1 was higher with top-20 retrieval: 0.52 versus 0.43.",
+          "verdict": "supported",
+          "words": "MultiVerS Top 20 sentences Micro / Macro-F1: 0.59 / 0.52; MultiVerS Title+abstract Micro / Macro-F1: 0.56 / 0.43"
+        },
+        {
+          "claim": "The performance difference from the baseline was not statistically significant.",
+          "verdict": "supported",
+          "words": "However, the differences of model performances from the baseline were not statistically significant."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "Q-Q1",
+      "claims": [
+        {
+          "claim": "The question asks how well NLP models identify citation integrity errors in research reports.",
+          "verdict": "supported",
+          "words": "How well can NLP models identify citation integrity errors in research reports?"
+        },
+        {
+          "claim": "The original wording asks whether NLP can help address inaccurate citations at scale.",
+          "verdict": "supported",
+          "words": "In this article, we pose the question of whether natural language processing (NLP) techniques can help address the problem of inaccurate citations in a scalable manner."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V1",
+      "claims": [
+        {
+          "claim": "Annotators reached only fair agreement on evidence sentence annotation.",
+          "verdict": "supported",
+          "words": "Our annotation yielded fair inter-annotator agreement for evidence sentence annotation and citation accuracy classification."
+        },
+        {
+          "claim": "Annotators reached only fair agreement on citation accuracy classification.",
+          "verdict": "supported",
+          "words": "Our annotation yielded fair inter-annotator agreement for evidence sentence annotation and citation accuracy classification."
+        },
+        {
+          "claim": "Hiring annotators with expertise in each reference article's topic was not feasible.",
+          "verdict": "supported",
+          "words": "Hiring annotators with specific expertise in the topic areas of the reference papers could have improved agreement, but was not feasible."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "Q-Q3",
+      "claims": [
+        {
+          "claim": "The question asks how accurately NLP models identify citation context sentences in research reports.",
+          "verdict": "supported",
+          "words": "How accurately can NLP models identify citation context sentences in research reports?"
+        },
+        {
+          "claim": "The task takes the citing paragraph and citation marker as inputs.",
+          "verdict": "supported",
+          "words": "given the citing paragraph and the citation marker"
+        },
+        {
+          "claim": "The task classifies each sentence as part of the citation context or not.",
+          "verdict": "supported",
+          "words": "the goal of this task is to classify each sentence as part of the citation context or not."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F6",
+      "claims": [
+        {
+          "claim": "The citation-context experiment used five-shot GPT-3.5-turbo.",
+          "verdict": "supported",
+          "words": "An additional experiment of 5-shot in-context learning with GPT-3.5-turbo"
+        },
+        {
+          "claim": "The task used citing paragraphs from the biomedical PMC-OA corpus.",
+          "verdict": "supported",
+          "words": "Sentences in citing paragraphs from the biomedical citation integrity corpus"
+        },
+        {
+          "claim": "GPT-3.5-turbo achieved 0.89 F1.",
+          "verdict": "supported",
+          "words": "An additional experiment of 5-shot in-context learning with GPT-3.5-turbo also did not improve results over baseline (0.89 F1 score)."
+        },
+        {
+          "claim": "The comparator labeled only the citation sentence as context and achieved 0.94 F1.",
+          "verdict": "supported",
+          "words": "The baseline method (simply labeling the citance as the citation context) yields perfect precision, because citation context always includes the citance, and leads to our best results (0.94 F1)."
+        },
+        {
+          "claim": "GPT-3.5-turbo scored lower than the citance-only baseline.",
+          "verdict": "supported",
+          "words": "did not improve results over baseline (0.89 F1 score)."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "Q-Q4",
+      "claims": [
+        {
+          "claim": "The question asks how accurately retrieval models locate relevant evidence sentences in cited articles.",
+          "verdict": "supported",
+          "words": "How accurately can retrieval models locate relevant evidence sentences in cited reference articles?"
+        },
+        {
+          "claim": "The original wording specifies recall@k and mean reciprocal rank for evaluating retrieval of annotated evidence.",
+          "verdict": "supported",
+          "words": "To evaluate whether sentence retrieval models are able to identify annotated evidence segments, we use recall@k and mean reciprocal rank (MRR)."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    }
+  ]
+}

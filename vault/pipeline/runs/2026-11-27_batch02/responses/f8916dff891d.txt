@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F5",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The caption stating the sample size of 1,000 papers and the column headers identifying the NeurIPS metrics are outside the crop.",
+      "reason": "All quoted rows and reported scores match the visible cells, and GAR> has the highest point estimate in both reported columns."
+    }
+  ]
+}

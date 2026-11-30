@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F13",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The test-set size of 32 ideas is not shown.",
+      "reason": "The highlighted TextGRAD row shows 0.78, 0.76, 0.76, and 0.76 in the stated order, and the caption gives the exact accuracy of 0.78125 and confirms that none of the optimized prompts outperformed the original."
+    }
+  ]
+}

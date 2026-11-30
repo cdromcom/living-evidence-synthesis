@@ -1,0 +1,3 @@
+```json
+{"checks": [{"id": "F5", "whole_quote": false, "quote_matches": true, "numbers_match": false, "direction_right": true, "overall": "cannot_verify", "unseen": "The first quoted span (OpenReview, 36K papers, 141K reviews, ICLR and NeurIPS 2022 onwards) and the appendix-discarding step; the crop begins mid-sentence at 'main and reference sections.'", "reason": "The crop shows only the second quoted span, which matches (1% length quantiles, confidence threshold, ~79K reviews), but the first quoted span with the 36K and 141K figures is not in the crop, so those numbers cannot be checked."}]}
+```

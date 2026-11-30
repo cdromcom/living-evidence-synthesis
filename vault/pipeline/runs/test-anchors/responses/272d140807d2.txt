@@ -1,0 +1,206 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "page": 5,
+      "quote_start": "Agreement was lower on evidence sentence and accuracy",
+      "quote_end": "0.37 in the second; accuracy labels: 0.18–0.31).",
+      "locator": "Results, Section 3.2"
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "some-concerns",
+      "page": 5,
+      "quote_start": "GPT models use the top five sentences only,",
+      "quote_end": "due to computational costs of longer evidence segments.",
+      "locator": "Results, Section 3.3.3"
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "page": 2,
+      "quote_start": "We collected 100 highly-cited research articles available in",
+      "quote_end": "Subset (PMC-OA) to form our reference article set.",
+      "locator": "Materials and Methods, Section 2.1"
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "some-concerns",
+      "page": 5,
+      "quote_start": "We report standard evaluation metrics, precision, recall, and",
+      "quote_end": "are statistically significant using McNemar’s test.",
+      "locator": "Materials and Methods, Section 2.6"
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "some-concerns",
+      "page": 4,
+      "quote_start": "We evaluated two LLMs from OpenAI (GPT-3.5-turbo-0613",
+      "quote_end": "and GPT-4) for citation accuracy classification.",
+      "locator": "Materials and Methods, Section 2.5.4"
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "Using title and abstract as the evidence is considered",
+      "quote_end": "due to computational costs of longer evidence segments.",
+      "locator": "Results, Section 3.3.3, Table 4"
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "Annotation was performed in three phases, and five",
+      "quote_end": "with experience in reading life sciences papers.",
+      "locator": "Materials and Methods, Section 2.3"
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "For our baseline experiments, we used our training set",
+      "quote_end": "MultiVerS model trained on HealthVER (Sarrouti et al. 2021).",
+      "locator": "Materials and Methods, Section 2.5.3"
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "addressed",
+      "page": 5,
+      "quote_start": "The results for MultiVerS-based end-to-end models using",
+      "quote_end": "results with GPT-based approach are presented in Table 4.",
+      "locator": "Results, Section 3.3.3, Table 4"
+    },
+    {
+      "signal": "prompt-engineering",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "However, we only experimented with slight variations on",
+      "quote_end": "specifically focusing on NOT_ACCURATE, could yield better results.",
+      "locator": "Discussion, Section 4.2"
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "not-addressed",
+      "page": 6,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Results, Table 4"
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "We calculated average pairwise inter-annotator agreement using",
+      "quote_end": "most cases, citation context sentences are simply the citances.",
+      "locator": "Results, Section 3.2"
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "not-addressed",
+      "page": 5,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Materials and Methods, Section 2.6"
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "The prompt consists of a detailed task instruction along",
+      "quote_end": "for ACCURATE and IRRELEVANT, and two for NOT_ACCURATE).",
+      "locator": "Materials and Methods, Section 2.5.4"
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "not-addressed",
+      "page": 2,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Materials and Methods, Section 2.1"
+    },
+    {
+      "signal": "effect-size",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "Using gold evidence sentences (oracle in Table 4)",
+      "quote_end": "14% and 23% points higher micro- and macro-F1, respectively.",
+      "locator": "Discussion, Section 4.2"
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "However, the differences of model performances from",
+      "quote_end": "the baseline were not statistically significant.",
+      "locator": "Results, Section 3.3.3"
+    },
+    {
+      "signal": "spin",
+      "rating": "addressed",
+      "page": 1,
+      "quote_start": "Citation quotation errors are often subtle, and it is",
+      "quote_end": "could serve to improve citation quality and accuracy.",
+      "locator": "Abstract"
+    },
+    {
+      "signal": "registration",
+      "rating": "not-disclosed",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Materials and Methods"
+    },
+    {
+      "signal": "protocol",
+      "rating": "not-disclosed",
+      "page": 2,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Materials and Methods"
+    },
+    {
+      "signal": "ethical-approval",
+      "rating": "not-applicable",
+      "page": 2,
+      "quote_start": "We collected 100 highly-cited research articles available in",
+      "quote_end": "Subset (PMC-OA) to form our reference article set.",
+      "locator": "Materials and Methods, Section 2.1"
+    },
+    {
+      "signal": "funding-disclosure",
+      "rating": "disclosed",
+      "page": 8,
+      "quote_start": "This study was supported by the Office of Research Integrity",
+      "quote_end": "Health and Human Services (HHS) (grant number: ORIIR220073).",
+      "locator": "Funding"
+    },
+    {
+      "signal": "coi-disclosure",
+      "rating": "disclosed",
+      "page": 7,
+      "quote_start": "No competing interest is declared.",
+      "quote_end": "No competing interest is declared.",
+      "locator": "Conflict of interest"
+    },
+    {
+      "signal": "code-check",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "We make the corpus and the best-performing NLP",
+      "quote_end": "model publicly available at https://github.com/ ScienceNLP-Lab/Citation-Integrity/.",
+      "locator": "Abstract, Availability and implementation"
+    },
+    {
+      "signal": "data-repo-check",
+      "rating": "addressed",
+      "page": 1,
+      "quote_start": "We make the corpus and the best-performing NLP",
+      "quote_end": "model publicly available at https://github.com/ ScienceNLP-Lab/Citation-Integrity/.",
+      "locator": "Abstract, Availability and implementation"
+    }
+  ]
+}
+```

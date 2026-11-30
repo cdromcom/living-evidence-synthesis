@@ -1,0 +1,1899 @@
+{
+ "raw": [
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "construct-validity",
+   "rater": "neon",
+   "counted": true,
+   "rating": "some-concerns",
+   "confidence": "medium",
+   "quote": "Agreement was lower on evidence sentence and accuracy la bel annotations, although the agreement improved in the sec ond phase to fair agreement levels (evidence sentence: 0.20 in the first phase to 0.37 in the second; accuracy labels: 0.18–0.31).",
+   "quote_raw": "Agreement was lower on evidence sentence and accuracy la­ bel annotations, although the agreement improved in the sec­ ond phase to fair agreement levels (evidence sentence: 0.20 in the first phase to 0.37 in the second; accuracy labels: 0.18–0.31).",
+   "quote_source": "anchors",
+   "pdf_page": 5,
+   "locator": "Results, Section 3.2; PDF p. 5",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/construct-validity__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "internal-validity",
+   "rater": "neon",
+   "counted": true,
+   "rating": "some-concerns",
+   "confidence": "medium",
+   "quote": "GPT models use the top five sentences only, due to computational costs of longer evidence segments.",
+   "quote_raw": "GPT models use the top five sentences only, due to computational costs of longer evidence segments.",
+   "quote_source": "anchors",
+   "pdf_page": 5,
+   "locator": "Results, Section 3.3.3; PDF p. 5",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/internal-validity__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "external-validity",
+   "rater": "neon",
+   "counted": true,
+   "rating": "some-concerns",
+   "confidence": "medium",
+   "quote": "We excluded cases in which the relevant evidence was in tables/figures or in Supplementary Material, which is fairly common.",
+   "quote_raw": "We excluded cases in which the relevant evidence was in tables/figures or in Supplementary Material, which is fairly common.",
+   "quote_source": "anchors",
+   "pdf_page": 7,
+   "locator": "Discussion, Section 4.3; PDF p. 7",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/external-validity__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "statistical-rigor",
+   "rater": "neon",
+   "counted": true,
+   "rating": "some-concerns",
+   "confidence": "medium",
+   "quote": "We report standard evaluation metrics, precision, recall, and their harmonic mean, Fscore, for citation context identifica tion and accuracy classification tasks. For citation accuracy classification, we report both microand macro-averaged results. We assess whether the performance differences be tween the baseline MultiVerS model and the other models are statistically significant using McNemar’s test.",
+   "quote_raw": "We report standard evaluation metrics, precision, recall, and their harmonic mean, Fscore, for citation context identifica­ tion and accuracy classification tasks. For citation accuracy classification, we report both micro- and macro-averaged results. We assess whether the performance differences be­ tween the baseline MultiVerS model and the other models are statistically significant using McNemar’s test.",
+   "quote_source": "anchors",
+   "pdf_page": 5,
+   "locator": "Materials and Methods, Section 2.6; PDF p. 5",
+   "quote_found": true,
+   "reason": "",
+   "crop": null
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "reproducibility",
+   "rater": "neon",
+   "counted": true,
+   "rating": "some-concerns",
+   "confidence": "medium",
+   "quote": "The prompt template and an example are provided in the Supplementary Material. The models were evaluated in February, 2024.",
+   "quote_raw": "The prompt template and an example are provided in the Supplementary Material. The models were evaluated in February, 2024.",
+   "quote_source": "anchors",
+   "pdf_page": 5,
+   "locator": "Materials and Methods, Section 2.5.4; PDF p. 5",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/reproducibility__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "baseline-adequacy",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "medium",
+   "quote": "Using title and abstract as the evidence is considered the base line. In experiments using the top 20 sentences along with an notated evidence, annotated sentences are only used in training. GPT models use the top five sentences only, due to computational costs of longer evidence segments.",
+   "quote_raw": "Using title and abstract as the evidence is considered the base­ line. In experiments using the top 20 sentences along with an­ notated evidence, annotated sentences are only used in training. GPT models use the top five sentences only, due to computational costs of longer evidence segments.",
+   "quote_source": "anchors",
+   "pdf_page": 5,
+   "locator": "Results, Section 3.3.3, Table 4; PDF p. 5",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/baseline-adequacy__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "human-baseline",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "confidence": "low",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "Results, Section 3.3, Tables 2–4",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "train-dev-test",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "high",
+   "quote": "The prompt consists of a detailed task instruction along with descriptions of three classes, which is followed by four demonstrations selected from the training set (one each for ACCURATE and IRRELEVANT, and two for NOT_ACCURATE). The test case follows the demonstra tions.",
+   "quote_raw": "The prompt consists of a detailed task instruction along with descriptions of three classes, which is followed by four demonstrations selected from the training set (one each for ACCURATE and IRRELEVANT, and two for NOT_ACCURATE). The test case follows the demonstra­ tions.",
+   "quote_source": "anchors",
+   "pdf_page": 5,
+   "locator": "Materials and Methods, Section 2.5.4; PDF p. 5",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/train-dev-test__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "ablation-experiments",
+   "rater": "neon",
+   "counted": true,
+   "rating": "addressed",
+   "confidence": "high",
+   "quote": "The results for MultiVerS-based end-to-end models using various evidence sentence retrieval strategies as well as the results with GPT-based approach are presented in Table 4.",
+   "quote_raw": "The results for MultiVerS-based end-to-end models using various evidence sentence retrieval strategies as well as the results with GPT-based approach are presented in Table 4.",
+   "quote_source": "anchors",
+   "pdf_page": 5,
+   "locator": "Results, Section 3.3.3, Table 4; PDF p. 5",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/ablation-experiments__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "prompt-engineering",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "medium",
+   "quote": "However, we only experimented with slight variations on a manual prompt and better prompting strate gies, specifically focusing on NOT_ACCURATE, could yield better results.",
+   "quote_raw": "However, we only experimented with slight variations on a manual prompt and better prompting strate­ gies, specifically focusing on NOT_ACCURATE, could yield better results.",
+   "quote_source": "anchors",
+   "pdf_page": 7,
+   "locator": "Discussion, Section 4.2; PDF p. 7",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/prompt-engineering__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "confidence-intervals",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "Results, Tables 2–4",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "chance-corrected-metrics",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "medium",
+   "quote": "Cohen’s kappa (κ) was used for all tasks, and the average pairwise agreement between annotators was calcu lated.",
+   "quote_raw": "Cohen’s kappa (κ) was used for all tasks, and the average pairwise agreement between annotators was calcu­ lated.",
+   "quote_source": "anchors",
+   "pdf_page": 4,
+   "locator": "Materials and Methods, Section 2.4; PDF p. 4",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/chance-corrected-metrics__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "multiple-comparisons",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "Materials and Methods, Section 2.6; Results, Section 3.3.3",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "data-leakage",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "medium",
+   "quote": "In experiments using the top 20 sentences along with an notated evidence, annotated sentences are only used in training.",
+   "quote_raw": "In experiments using the top 20 sentences along with an­ notated evidence, annotated sentences are only used in training.",
+   "quote_source": "anchors",
+   "pdf_page": 5,
+   "locator": "Results, Section 3.3.3; PDF p. 5",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/data-leakage__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "statistical-power",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "Materials and Methods",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "effect-size",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "medium",
+   "quote": "Using gold evidence sentences (oracle in Table 4) yields 14% and 23% points higher microand macro-F, respectively.",
+   "quote_raw": "Using gold evidence sentences (oracle in Table 4) yields 14% and 23% points higher micro- and macro-F, respectively.",
+   "quote_source": "anchors (start only: sentence end)",
+   "pdf_page": 7,
+   "locator": "Discussion, Section 4.2; PDF p. 7",
+   "quote_found": true,
+   "reason": "",
+   "crop": null
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "exact-p-values",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "high",
+   "quote": "The performance differences between GPT-4 and the baseline MultiVerS and the best MultiVers model (top-20) were statistically significant (McNemar’s test: P≤:001 and P≤:05, respectively). The differences between GPT-3.5-turbo and the MultiverS models were not statisti cally significant.",
+   "quote_raw": "The performance differences between GPT-4 and the baseline MultiVerS and the best MultiVers model (top-20) were statistically significant (McNemar’s test: P≤:001 and P≤:05, respectively). The differences between GPT-3.5-turbo and the MultiverS models were not statisti­ cally significant.",
+   "quote_source": "anchors",
+   "pdf_page": 6,
+   "locator": "Results, Section 3.3.3; PDF p. 6",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/exact-p-values__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "spin",
+   "rater": "neon",
+   "counted": true,
+   "rating": "addressed",
+   "confidence": "high",
+   "quote": "While the performance of the models are not yet high for practical use, with further improvements, such models could help authors in improving their citation practices and journals in scrutiniz ing submitted manuscripts more effectively for citation integ rity errors.",
+   "quote_raw": "While the performance of the models are not yet high for practical use, with further improvements, such models could help authors in improving their citation practices and journals in scrutiniz­ ing submitted manuscripts more effectively for citation integ­ rity errors.",
+   "quote_source": "anchors",
+   "pdf_page": 7,
+   "locator": "Conclusions, Section 5; PDF p. 7",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/spin__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "sample-size-estimation",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-done",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "Materials and Methods, Section 2.1",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "study-type",
+   "rater": "neon",
+   "counted": true,
+   "rating": "exploratory",
+   "confidence": "high",
+   "quote": "In this article, we pose the question of whether natural language processing (NLP) techniques can help address the problem of inaccurate citations in a scalable manner.",
+   "quote_raw": "In this article, we pose the question of whether natural language processing (NLP) techniques can help address the problem of inaccurate citations in a scalable manner.",
+   "quote_source": "anchors",
+   "pdf_page": 2,
+   "locator": "Introduction, Section 1; PDF p. 2",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/study-type__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "registration",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-disclosed",
+   "confidence": "medium",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "none",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "protocol",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-disclosed",
+   "confidence": "medium",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "none",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "ethical-approval",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-applicable",
+   "confidence": "medium",
+   "quote": "We collected 100 highly-cited research articles available in full text from the PubMed Central Open Access Subset (PMC-OA) to form our reference article set.",
+   "quote_raw": "We collected 100 highly-cited research articles available in full text from the PubMed Central Open Access Subset (PMC-OA) to form our reference article set.",
+   "quote_source": "anchors",
+   "pdf_page": 2,
+   "locator": "Materials and Methods, Section 2.1; PDF p. 2",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/ethical-approval__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "funding-disclosure",
+   "rater": "neon",
+   "counted": true,
+   "rating": "disclosed",
+   "confidence": "high",
+   "quote": "This study was supported by the Office of Research Integrity (ORI) of the US Department of Health and Human Services (HHS) (grant number: ORIIR220073).",
+   "quote_raw": "This study was supported by the Office of Research Integrity (ORI) of the US Department of Health and Human Services (HHS) (grant number: ORIIR220073).",
+   "quote_source": "anchors",
+   "pdf_page": 8,
+   "locator": "Funding; PDF p. 8",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/funding-disclosure__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "coi-disclosure",
+   "rater": "neon",
+   "counted": true,
+   "rating": "disclosed",
+   "confidence": "high",
+   "quote": "No competing interest is declared.",
+   "quote_raw": "No competing interest is declared.",
+   "quote_source": "anchors",
+   "pdf_page": 7,
+   "locator": "Conflict of interest; PDF p. 7",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/coi-disclosure__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "code-check",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "medium",
+   "quote": "We make the corpus and the best-performing NLP model publicly available at https://github.com/ ScienceNLP-Lab/Citation-Integrity/.",
+   "quote_raw": "We make the corpus and the best-performing NLP model publicly available at https://github.com/ ScienceNLP-Lab/Citation-Integrity/.",
+   "quote_source": "anchors",
+   "pdf_page": 1,
+   "locator": "Abstract, Availability and implementation; PDF p. 1",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/code-check__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "data-repo-check",
+   "rater": "neon",
+   "counted": true,
+   "rating": "addressed",
+   "confidence": "high",
+   "quote": "We make the corpus and the best-performing NLP model publicly available at https://github.com/ ScienceNLP-Lab/Citation-Integrity/.",
+   "quote_raw": "We make the corpus and the best-performing NLP model publicly available at https://github.com/ ScienceNLP-Lab/Citation-Integrity/.",
+   "quote_source": "anchors",
+   "pdf_page": 1,
+   "locator": "Abstract, Availability and implementation; PDF p. 1",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/code-check__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-1",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "high",
+   "quote": "Assessing citation integrity in biomedical publications: corpus annotation and NLP models",
+   "quote_raw": "Assessing citation integrity in biomedical publications: corpus annotation and NLP models",
+   "quote_source": "anchors",
+   "pdf_page": 1,
+   "locator": "Title; PDF p. 1",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/tripod-1__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-3a",
+   "rater": "neon",
+   "counted": true,
+   "rating": "fully",
+   "confidence": "high",
+   "quote": "Citation integrity errors are difficult to detect, because they require the reader, editor, or peer reviewer to be very familiar with the cited article and be able to judge whether the cited information is consistent with the original text. Given that an article on average cites about 45 articles (Dai et al. 2021) and the judgment requires expertise, this is a challenging task. In this article, we pose the question of whether natural language processing (NLP) techniques can help address the problem of inaccurate citations in a scalable manner.",
+   "quote_raw": "Citation integrity errors are difficult to detect, because they require the reader, editor, or peer reviewer to be very familiar with the cited article and be able to judge whether the cited information is consistent with the original text. Given that an article on average cites about 45 articles (Dai et al. 2021) and the judgment requires expertise, this is a challenging task. In this article, we pose the question of whether natural language processing (NLP) techniques can help address the problem of inaccurate citations in a scalable manner.",
+   "quote_source": "anchors",
+   "pdf_page": 2,
+   "locator": "1 Introduction; PDF p. 2",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/tripod-3a__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-3b",
+   "rater": "neon",
+   "counted": true,
+   "rating": "fully",
+   "confidence": "medium",
+   "quote": "While the performance of the models are not yet high for practical use, with further improvements, such models could help authors in improving their citation practices and journals in scrutiniz ing submitted manuscripts more effectively for citation integ rity errors.",
+   "quote_raw": "While the performance of the models are not yet high for practical use, with further improvements, such models could help authors in improving their citation practices and journals in scrutiniz­ ing submitted manuscripts more effectively for citation integ­ rity errors.",
+   "quote_source": "anchors",
+   "pdf_page": 7,
+   "locator": "5 Conclusions; PDF p. 7",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/spin__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-4",
+   "rater": "neon",
+   "counted": true,
+   "rating": "fully",
+   "confidence": "high",
+   "quote": "In this study, we aim to address this gap by developing an annotated corpus and NLP models toward automating cita tion integrity screening.",
+   "quote_raw": "In this study, we aim to address this gap by developing an annotated corpus and NLP models toward automating cita­ tion integrity screening.",
+   "quote_source": "anchors",
+   "pdf_page": 2,
+   "locator": "1 Introduction; PDF p. 2",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/tripod-4__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-5a",
+   "rater": "neon",
+   "counted": true,
+   "rating": "fully",
+   "confidence": "high",
+   "quote": "We collected 100 highly-cited research articles available in full text from the PubMed Central Open Access Subset (PMC-OA) to form our reference article set. To ensure a di verse set of articles, we searched PubMed for specific diseases (e.g. diabetes, COVID-19).",
+   "quote_raw": "We collected 100 highly-cited research articles available in full text from the PubMed Central Open Access Subset (PMC-OA) to form our reference article set. To ensure a di­ verse set of articles, we searched PubMed for specific diseases (e.g. diabetes, COVID-19).",
+   "quote_source": "anchors",
+   "pdf_page": 2,
+   "locator": "2.1 Data collection and processing; PDF p. 2",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/tripod-5a__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-5b",
+   "rater": "neon",
+   "counted": true,
+   "rating": "fully",
+   "confidence": "high",
+   "quote": "A total of 3063 citation instances corresponding 3420 cita tion context sentences and 3791 evidence sentences were an notated (1.12 context and 1.24 evidence sentences per citation).",
+   "quote_raw": "A total of 3063 citation instances corresponding 3420 cita­ tion context sentences and 3791 evidence sentences were an­ notated (1.12 context and 1.24 evidence sentences per citation).",
+   "quote_source": "anchors",
+   "pdf_page": 5,
+   "locator": "3.1 Corpus statistics, Table 1; PDF p. 5",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/tripod-5b__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-5c",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-reported",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "2.1 Data collection and processing",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-5d",
+   "rater": "neon",
+   "counted": true,
+   "rating": "fully",
+   "confidence": "high",
+   "quote": "After full texts of the citing articles were retrieved from the PMC-OA subset, we employed the process used in OpCitance to locate the citation marker in the citing article. For annotation, we extracted the paragraph containing the ci tation marker and highlighted the citation marker of interest in the paragraph.",
+   "quote_raw": "After full texts of the citing articles were retrieved from the PMC-OA subset, we employed the process used in OpCitance to locate the citation marker in the citing article. For annotation, we extracted the paragraph containing the ci­ tation marker and highlighted the citation marker of interest in the paragraph.",
+   "quote_source": "anchors",
+   "pdf_page": 2,
+   "locator": "2.1 Data collection and processing; PDF p. 2",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/tripod-5d__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-5e",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "medium",
+   "quote": "We excluded cases in which the relevant evidence was in tables/figures or in Supplementary Material, which is fairly common.",
+   "quote_raw": "We excluded cases in which the relevant evidence was in tables/figures or in Supplementary Material, which is fairly common.",
+   "quote_source": "anchors",
+   "pdf_page": 7,
+   "locator": "4.3 Limitations; PDF p. 7",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/external-validity__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-6a",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "medium",
+   "quote": "We evaluated two LLMs from OpenAI (GPT-3.5-turbo-0613 and GPT-4) for citation accuracy classification.",
+   "quote_raw": "We evaluated two LLMs from OpenAI (GPT-3.5-turbo-0613 and GPT-4) for citation accuracy classification.",
+   "quote_source": "anchors",
+   "pdf_page": 4,
+   "locator": "2.5.4 In-context learning for citation accuracy classification; PDF p. 4",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/tripod-6a__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-6b",
+   "rater": "neon",
+   "counted": true,
+   "rating": "fully",
+   "confidence": "medium",
+   "quote": "Generative large language models (LLMs) have been shown to be competitive for various NLP tasks when the task is specified by a natural language instruction (i.e. prompt) along with a few examples of the task (in-context learning) (Brown et al. 2020). Prompting the model to reason about the steps to arrive at a conclusion is shown to further improve perfor mance for complex reasoning tasks (Wei et al. 2022). We evaluated two LLMs from OpenAI (GPT-3.5-turbo-0613 and GPT-4) for citation accuracy classification.",
+   "quote_raw": "Generative large language models (LLMs) have been shown to be competitive for various NLP tasks when the task is specified by a natural language instruction (i.e. prompt) along with a few examples of the task (in-context learning) (Brown et al. 2020). Prompting the model to reason about the steps to arrive at a conclusion is shown to further improve perfor­ mance for complex reasoning tasks (Wei et al. 2022). We evaluated two LLMs from OpenAI (GPT-3.5-turbo-0613 and GPT-4) for citation accuracy classification.",
+   "quote_source": "anchors",
+   "pdf_page": 4,
+   "locator": "2.5.4 In-context learning for citation accuracy classification; PDF p. 4",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/tripod-6b__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-6c",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "high",
+   "quote": "The prompt consists of a detailed task instruction along with descriptions of three classes, which is followed by four demonstrations selected from the training set (one each for ACCURATE and IRRELEVANT, and two for NOT_ACCURATE). The test case follows the demonstra tions. XML-like tags and markdown elements are used to dif ferentiate between the different parts of the prompt.",
+   "quote_raw": "The prompt consists of a detailed task instruction along with descriptions of three classes, which is followed by four demonstrations selected from the training set (one each for ACCURATE and IRRELEVANT, and two for NOT_ACCURATE). The test case follows the demonstra­ tions. XML-like tags and markdown elements are used to dif­ ferentiate between the different parts of the prompt.",
+   "quote_source": "anchors",
+   "pdf_page": 5,
+   "locator": "2.5.4 In-context learning for citation accuracy classification; PDF p. 5",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/tripod-6c__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-6d",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "high",
+   "quote": "to return a prediction (ACCURATE, NOT_ACCURATE, or IRRELEVANT) along with their reasoning for the prediction.",
+   "quote_raw": "to return a prediction (ACCURATE, NOT_ACCURATE, or IRRELEVANT) along with their reasoning for the prediction.",
+   "quote_source": "anchors",
+   "pdf_page": 5,
+   "locator": "2.5.4 In-context learning for citation accuracy classification; PDF p. 5",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/tripod-6d__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-6e",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-applicable",
+   "confidence": "medium",
+   "quote": "The representation of the entire citation context and evidence sentences were then fed into a threeway classification head for citation accuracy classification.",
+   "quote_raw": "The representation of the entire citation context and evidence sentences were then fed into a three- way classification head for citation accuracy classification.",
+   "quote_source": "anchors",
+   "pdf_page": 4,
+   "locator": "2.5.3 Citation accuracy classification using MultiVerS; PDF p. 4",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/tripod-6e__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-7a",
+   "rater": "neon",
+   "counted": true,
+   "rating": "fully",
+   "confidence": "high",
+   "quote": "We report standard evaluation metrics, precision, recall, and their harmonic mean, Fscore, for citation context identifica tion and accuracy classification tasks. For citation accuracy classification, we report both microand macro-averaged results.",
+   "quote_raw": "We report standard evaluation metrics, precision, recall, and their harmonic mean, Fscore, for citation context identifica­ tion and accuracy classification tasks. For citation accuracy classification, we report both micro- and macro-averaged results.",
+   "quote_source": "anchors",
+   "pdf_page": 5,
+   "locator": "2.6 Model evaluation; PDF p. 5",
+   "quote_found": true,
+   "reason": "",
+   "crop": null
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-7b",
+   "rater": "neon",
+   "counted": true,
+   "rating": "fully",
+   "confidence": "high",
+   "quote": "On the other hand, its performance on NOT_ACCURATE class is quite poor, which makes it unsuitable for practical use as this is arguably the most im portant label.",
+   "quote_raw": "On the other hand, its performance on NOT_ACCURATE class is quite poor, which makes it unsuitable for practical use as this is arguably the most im­ portant label.",
+   "quote_source": "anchors",
+   "pdf_page": 7,
+   "locator": "4.2 NLP models; PDF p. 7",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/tripod-7b__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-7c",
+   "rater": "neon",
+   "counted": true,
+   "rating": "fully",
+   "confidence": "high",
+   "quote": "We consolidated our labels into the three categories used by MultiVerS. Specifically, we mapped the ACCURATE and INDIRECT labels to Support; CONTRADICT, NOT_SUBSTANTIATE, OVERSIMPLIFY, MISQUOTE, and ETIQUETTE to Refute; and IRRELEVANT to Not Enough Information.",
+   "quote_raw": "We consolidated our labels into the three categories used by MultiVerS. Specifically, we mapped the ACCURATE and INDIRECT labels to Support; CONTRADICT, NOT_SUBSTANTIATE, OVERSIMPLIFY, MISQUOTE, and ETIQUETTE to Refute; and IRRELEVANT to Not Enough Information.",
+   "quote_source": "anchors",
+   "pdf_page": 4,
+   "locator": "2.5.3 Citation accuracy classification using MultiVerS; PDF p. 4",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/tripod-7c__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-7d",
+   "rater": "neon",
+   "counted": true,
+   "rating": "fully",
+   "confidence": "medium",
+   "quote": "Citation er ror categories presented further challenges. For example, OVERSIMPLIFY and NOT_SUBSTANTIATE can be viewed as related categories differing in severity, but some subjectiv ity is involved in distinguishing them. This challenge led us to use a simplified three-way categorization in NLP develop ment.",
+   "quote_raw": "Citation er­ ror categories presented further challenges. For example, OVERSIMPLIFY and NOT_SUBSTANTIATE can be viewed as related categories differing in severity, but some subjectiv­ ity is involved in distinguishing them. This challenge led us to use a simplified three-way categorization in NLP develop­ ment.",
+   "quote_source": "anchors",
+   "pdf_page": 6,
+   "locator": "4.1 Annotation; PDF p. 6",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/tripod-7d__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-7e",
+   "rater": "neon",
+   "counted": true,
+   "rating": "fully",
+   "confidence": "high",
+   "quote": "The results for MultiVerS-based end-to-end models using various evidence sentence retrieval strategies as well as the results with GPT-based approach are presented in Table 4. Using title and abstract as the evidence is considered the base line.",
+   "quote_raw": "The results for MultiVerS-based end-to-end models using various evidence sentence retrieval strategies as well as the results with GPT-based approach are presented in Table 4. Using title and abstract as the evidence is considered the base­ line.",
+   "quote_source": "anchors",
+   "pdf_page": 5,
+   "locator": "3.3.3 Citation accuracy classification, Table 4; PDF p. 5",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/tripod-7e__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-8a",
+   "rater": "neon",
+   "counted": true,
+   "rating": "fully",
+   "confidence": "high",
+   "quote": "Initial annota tion guidelines were developed by the investigators, and they were extended and refined throughout the annotation pro cess. The guidelines, including screenshots from brat inter face, are provided in Supplementary Material.",
+   "quote_raw": "Initial annota­ tion guidelines were developed by the investigators, and they were extended and refined throughout the annotation pro­ cess. The guidelines, including screenshots from brat inter­ face, are provided in Supplementary Material.",
+   "quote_source": "anchors",
+   "pdf_page": 3,
+   "locator": "2.3 Corpus annotation; PDF p. 3",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/tripod-8a__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-8b",
+   "rater": "neon",
+   "counted": true,
+   "rating": "fully",
+   "confidence": "high",
+   "quote": "We calculated average pairwise inter-annotator agreement using Cohen’s κ for citation context, evidence sentence, and citation accuracy annotations over the first two phases of an notation (30 reference articles). We obtained high agreement on citation context annotation (κ 1⁄4 0.96), as expected, as the agreement was measured at the sentence level and in most cases, citation context sentences are simply the citances. Agreement was lower on evidence sentence and accuracy la bel annotations, although the agreement improved in the sec ond phase to fair agreement levels (evidence sentence: 0.20 in the first phase to 0.37 in the second; accuracy labels: 0.18–0.31).",
+   "quote_raw": "We calculated average pairwise inter-annotator agreement using Cohen’s κ for citation context, evidence sentence, and citation accuracy annotations over the first two phases of an­ notation (30 reference articles). We obtained high agreement on citation context annotation (κ ¼ 0.96), as expected, as the agreement was measured at the sentence level and in most cases, citation context sentences are simply the citances. Agreement was lower on evidence sentence and accuracy la­ bel annotations, although the agreement improved in the sec­ ond phase to fair agreement levels (evidence sentence: 0.20 in the first phase to 0.37 in the second; accuracy labels: 0.18–0.31).",
+   "quote_source": "anchors",
+   "pdf_page": 5,
+   "locator": "3.2 Inter-annotator agreement; PDF p. 5",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/tripod-8b__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-8c",
+   "rater": "neon",
+   "counted": true,
+   "rating": "fully",
+   "confidence": "high",
+   "quote": "Annotators were graduate and undergraduate students in life sciences with experience in reading life sciences papers.",
+   "quote_raw": "Annotators were graduate and undergraduate students in life sciences with experience in reading life sciences papers.",
+   "quote_source": "anchors",
+   "pdf_page": 3,
+   "locator": "2.3 Corpus annotation; PDF p. 3",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/tripod-8c__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-9a",
+   "rater": "neon",
+   "counted": true,
+   "rating": "fully",
+   "confidence": "high",
+   "quote": "XML-like tags and markdown elements are used to dif ferentiate between the different parts of the prompt. The prompt template and an example are provided in the Supplementary Material.",
+   "quote_raw": "XML-like tags and markdown elements are used to dif­ ferentiate between the different parts of the prompt. The prompt template and an example are provided in the Supplementary Material.",
+   "quote_source": "anchors",
+   "pdf_page": 5,
+   "locator": "2.5.4 In-context learning for citation accuracy classification; PDF p. 5",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/tripod-9a__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-9b",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "medium",
+   "quote": "The prompt consists of a detailed task instruction along with descriptions of three classes, which is followed by four demonstrations selected from the training set (one each for ACCURATE and IRRELEVANT, and two for NOT_ACCURATE). The test case follows the demonstra tions.",
+   "quote_raw": "The prompt consists of a detailed task instruction along with descriptions of three classes, which is followed by four demonstrations selected from the training set (one each for ACCURATE and IRRELEVANT, and two for NOT_ACCURATE). The test case follows the demonstra­ tions.",
+   "quote_source": "anchors",
+   "pdf_page": 5,
+   "locator": "2.5.4 In-context learning for citation accuracy classification; PDF p. 5",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/train-dev-test__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-10",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-applicable",
+   "confidence": "high",
+   "quote": "We evaluated two LLMs from OpenAI (GPT-3.5-turbo-0613 and GPT-4) for citation accuracy classification.",
+   "quote_raw": "We evaluated two LLMs from OpenAI (GPT-3.5-turbo-0613 and GPT-4) for citation accuracy classification.",
+   "quote_source": "anchors",
+   "pdf_page": 4,
+   "locator": "2.5.4 In-context learning for citation accuracy classification; PDF p. 4",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/tripod-6a__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-11",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-reported",
+   "confidence": "low",
+   "quote": "We performed additional experiments (fine-tuning, binary task formulation) with GPT-3.5-turbo, which showed mixed results (the results in Supplementary Material).",
+   "quote_raw": "We performed additional experiments (fine-tuning, binary task formulation) with GPT-3.5-turbo, which showed mixed results (the results in Supplementary Material).",
+   "quote_source": "anchors",
+   "pdf_page": 7,
+   "locator": "4.2 NLP models; PDF p. 7",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/tripod-11__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-12",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-reported",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "3.3.3 Citation accuracy classification",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-13",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-reported",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "Declarations",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-14a",
+   "rater": "neon",
+   "counted": true,
+   "rating": "fully",
+   "confidence": "high",
+   "quote": "This study was supported by the Office of Research Integrity (ORI) of the US Department of Health and Human Services (HHS) (grant number: ORIIR220073).",
+   "quote_raw": "This study was supported by the Office of Research Integrity (ORI) of the US Department of Health and Human Services (HHS) (grant number: ORIIR220073).",
+   "quote_source": "anchors",
+   "pdf_page": 8,
+   "locator": "Funding; PDF p. 8",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/funding-disclosure__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-14b",
+   "rater": "neon",
+   "counted": true,
+   "rating": "fully",
+   "confidence": "high",
+   "quote": "No competing interest is declared.",
+   "quote_raw": "No competing interest is declared.",
+   "quote_source": "anchors",
+   "pdf_page": 7,
+   "locator": "Conflict of interest; PDF p. 7",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/coi-disclosure__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-14c",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-reported",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "Declarations",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-14d",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-reported",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "Declarations",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-14e",
+   "rater": "neon",
+   "counted": true,
+   "rating": "fully",
+   "confidence": "high",
+   "quote": "We make the corpus and the best-performing NLP model publicly available at https://github.com/ ScienceNLP-Lab/Citation-Integrity/.",
+   "quote_raw": "We make the corpus and the best-performing NLP model publicly available at https://github.com/ ScienceNLP-Lab/Citation-Integrity/.",
+   "quote_source": "anchors",
+   "pdf_page": 1,
+   "locator": "Abstract, Availability and implementation; PDF p. 1",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/code-check__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-14f",
+   "rater": "neon",
+   "counted": true,
+   "rating": "fully",
+   "confidence": "medium",
+   "quote": "We make the corpus and the best-performing NLP model publicly available at https://github.com/ ScienceNLP-Lab/Citation-Integrity/.",
+   "quote_raw": "We make the corpus and the best-performing NLP model publicly available at https://github.com/ ScienceNLP-Lab/Citation-Integrity/.",
+   "quote_source": "anchors",
+   "pdf_page": 1,
+   "locator": "Abstract, Availability and implementation; PDF p. 1",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/code-check__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-15",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-applicable",
+   "confidence": "medium",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "2.3 Corpus annotation",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-16a",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "high",
+   "quote": "A total of 3063 citation instances corresponding 3420 cita tion context sentences and 3791 evidence sentences were an notated (1.12 context and 1.24 evidence sentences per citation). The median number of citations per reference arti cle was 27 (range: 11–74, IQR: 8.25). The median number of citing articles per reference article was 22 (range: 5–29, IQR: 6).",
+   "quote_raw": "A total of 3063 citation instances corresponding 3420 cita­ tion context sentences and 3791 evidence sentences were an­ notated (1.12 context and 1.24 evidence sentences per citation). The median number of citations per reference arti­ cle was 27 (range: 11–74, IQR: 8.25). The median number of citing articles per reference article was 22 (range: 5–29, IQR: 6).",
+   "quote_source": "anchors",
+   "pdf_page": 5,
+   "locator": "3.1 Corpus statistics; PDF p. 5",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/tripod-16a__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-16b",
+   "rater": "neon",
+   "counted": true,
+   "rating": "fully",
+   "confidence": "high",
+   "quote": "A total of 3063 citation instances corresponding 3420 cita tion context sentences and 3791 evidence sentences were an notated (1.12 context and 1.24 evidence sentences per citation). The median number of citations per reference arti cle was 27 (range: 11–74, IQR: 8.25). The median number of citing articles per reference article was 22 (range: 5–29, IQR: 6).",
+   "quote_raw": "A total of 3063 citation instances corresponding 3420 cita­ tion context sentences and 3791 evidence sentences were an­ notated (1.12 context and 1.24 evidence sentences per citation). The median number of citations per reference arti­ cle was 27 (range: 11–74, IQR: 8.25). The median number of citing articles per reference article was 22 (range: 5–29, IQR: 6).",
+   "quote_source": "anchors",
+   "pdf_page": 5,
+   "locator": "3.1 Corpus statistics, Table 1; PDF p. 5",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/tripod-16a__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-16c",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-reported",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "3.1 Corpus statistics",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-16d",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "high",
+   "quote": "We calculated average pairwise inter-annotator agreement using Cohen’s κ for citation context, evidence sentence, and citation accuracy annotations over the first two phases of an notation (30 reference articles).",
+   "quote_raw": "We calculated average pairwise inter-annotator agreement using Cohen’s κ for citation context, evidence sentence, and citation accuracy annotations over the first two phases of an­ notation (30 reference articles).",
+   "quote_source": "anchors",
+   "pdf_page": 5,
+   "locator": "3.2 Inter-annotator agreement; PDF p. 5",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/tripod-16d__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-18",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-reported",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "2.5.4 In-context learning for citation accuracy classification",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "human-baseline",
+   "rater": "sol",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "medium",
+   "quote": "We calculated average pairwise inter-annotator agreement using Cohen’s κ for citation context, evidence sentence, and citation accuracy annotations over the first two phases of an notation (30 reference articles).",
+   "quote_raw": "We calculated average pairwise inter-annotator agreement using Cohen’s κ for citation context, evidence sentence, and citation accuracy annotations over the first two phases of an­ notation (30 reference articles).",
+   "quote_source": "anchors",
+   "pdf_page": 5,
+   "locator": "Results, 3.2 Inter-annotator agreement; PDF p. 5",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/qs_crops/tripod-16d__neon.png"
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-11",
+   "rater": "sol",
+   "counted": true,
+   "rating": "not-reported",
+   "confidence": "low",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "Discussion, §4.2 NLP models",
+   "quote_found": null,
+   "reason": ""
+  }
+ ],
+ "aggregate": [
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "construct-validity",
+   "votes": {
+    "some-concerns": 1
+   },
+   "majority": "some-concerns",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "internal-validity",
+   "votes": {
+    "some-concerns": 1
+   },
+   "majority": "some-concerns",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "external-validity",
+   "votes": {
+    "some-concerns": 1
+   },
+   "majority": "some-concerns",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "statistical-rigor",
+   "votes": {
+    "some-concerns": 1
+   },
+   "majority": "some-concerns",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "reproducibility",
+   "votes": {
+    "some-concerns": 1
+   },
+   "majority": "some-concerns",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "baseline-adequacy",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "human-baseline",
+   "votes": {
+    "not-addressed": 1,
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "fallback",
+   "agreement": "Sol rated it because Neon was not confident (Neon said not-addressed)",
+   "adjudicated": true,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "train-dev-test",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "ablation-experiments",
+   "votes": {
+    "addressed": 1
+   },
+   "majority": "addressed",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "prompt-engineering",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "confidence-intervals",
+   "votes": {
+    "not-addressed": 1
+   },
+   "majority": "not-addressed",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "chance-corrected-metrics",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "multiple-comparisons",
+   "votes": {
+    "not-addressed": 1
+   },
+   "majority": "not-addressed",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "data-leakage",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "statistical-power",
+   "votes": {
+    "not-addressed": 1
+   },
+   "majority": "not-addressed",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "effect-size",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "exact-p-values",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "spin",
+   "votes": {
+    "addressed": 1
+   },
+   "majority": "addressed",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "sample-size-estimation",
+   "votes": {
+    "not-done": 1
+   },
+   "majority": "not-done",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "study-type",
+   "votes": {
+    "exploratory": 1
+   },
+   "majority": "exploratory",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "registration",
+   "votes": {
+    "not-disclosed": 1
+   },
+   "majority": "not-disclosed",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "protocol",
+   "votes": {
+    "not-disclosed": 1
+   },
+   "majority": "not-disclosed",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "ethical-approval",
+   "votes": {
+    "not-applicable": 1
+   },
+   "majority": "not-applicable",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "funding-disclosure",
+   "votes": {
+    "disclosed": 1
+   },
+   "majority": "disclosed",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "coi-disclosure",
+   "votes": {
+    "disclosed": 1
+   },
+   "majority": "disclosed",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "code-check",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "data-repo-check",
+   "votes": {
+    "addressed": 1
+   },
+   "majority": "addressed",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-1",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-3a",
+   "votes": {
+    "fully": 1
+   },
+   "majority": "fully",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-3b",
+   "votes": {
+    "fully": 1
+   },
+   "majority": "fully",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-4",
+   "votes": {
+    "fully": 1
+   },
+   "majority": "fully",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-5a",
+   "votes": {
+    "fully": 1
+   },
+   "majority": "fully",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-5b",
+   "votes": {
+    "fully": 1
+   },
+   "majority": "fully",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-5c",
+   "votes": {
+    "not-reported": 1
+   },
+   "majority": "not-reported",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-5d",
+   "votes": {
+    "fully": 1
+   },
+   "majority": "fully",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-5e",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-6a",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-6b",
+   "votes": {
+    "fully": 1
+   },
+   "majority": "fully",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-6c",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-6d",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-6e",
+   "votes": {
+    "not-applicable": 1
+   },
+   "majority": "not-applicable",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-7a",
+   "votes": {
+    "fully": 1
+   },
+   "majority": "fully",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-7b",
+   "votes": {
+    "fully": 1
+   },
+   "majority": "fully",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-7c",
+   "votes": {
+    "fully": 1
+   },
+   "majority": "fully",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-7d",
+   "votes": {
+    "fully": 1
+   },
+   "majority": "fully",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-7e",
+   "votes": {
+    "fully": 1
+   },
+   "majority": "fully",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-8a",
+   "votes": {
+    "fully": 1
+   },
+   "majority": "fully",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-8b",
+   "votes": {
+    "fully": 1
+   },
+   "majority": "fully",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-8c",
+   "votes": {
+    "fully": 1
+   },
+   "majority": "fully",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-9a",
+   "votes": {
+    "fully": 1
+   },
+   "majority": "fully",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-9b",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-10",
+   "votes": {
+    "not-applicable": 1
+   },
+   "majority": "not-applicable",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-11",
+   "votes": {
+    "not-reported": 2
+   },
+   "majority": "needs_human",
+   "status": "needs_human",
+   "agreement": "needs your judgment: Neon and Sol both reported low confidence or no valid rating",
+   "adjudicated": true,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-12",
+   "votes": {
+    "not-reported": 1
+   },
+   "majority": "not-reported",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-13",
+   "votes": {
+    "not-reported": 1
+   },
+   "majority": "not-reported",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-14a",
+   "votes": {
+    "fully": 1
+   },
+   "majority": "fully",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-14b",
+   "votes": {
+    "fully": 1
+   },
+   "majority": "fully",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-14c",
+   "votes": {
+    "not-reported": 1
+   },
+   "majority": "not-reported",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-14d",
+   "votes": {
+    "not-reported": 1
+   },
+   "majority": "not-reported",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-14e",
+   "votes": {
+    "fully": 1
+   },
+   "majority": "fully",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-14f",
+   "votes": {
+    "fully": 1
+   },
+   "majority": "fully",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-15",
+   "votes": {
+    "not-applicable": 1
+   },
+   "majority": "not-applicable",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-16a",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-16b",
+   "votes": {
+    "fully": 1
+   },
+   "majority": "fully",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-16c",
+   "votes": {
+    "not-reported": 1
+   },
+   "majority": "not-reported",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-16d",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "signal": "tripod-18",
+   "votes": {
+    "not-reported": 1
+   },
+   "majority": "not-reported",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+  "checks": [
+    {
+      "id": "F12",
+      "whole_quote": true,
+      "quote_matches": true,
+      "table_or_figure_supports": false,
+      "supports_statement": false,
+      "overall": "cannot_verify",
+      "reason": "The highlighted row matches the full quote and all four values, but the crop omits the metric headers and the context needed to verify DSPy, gpt-4o, and the 32-idea test set."
+    }
+  ]
+}

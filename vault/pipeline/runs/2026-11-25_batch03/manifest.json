@@ -1,0 +1,3941 @@
+{
+ "run_id": "2026-11-25_batch03",
+ "created_utc": "2026-11-26T01:39:13+00:00",
+ "status": "awaiting_spot_check_a",
+ "mode": "standard",
+ "cap_usd": 6.0,
+ "max_papers": 4,
+ "overrun_factor": 1.5,
+ "max_span_miss": 0.25,
+ "spent_usd": 1.5556,
+ "question": "In benchmarking experiments, how accurately, quickly, and cost-effectively can Large Language Models (LLMs), Pretrained Language Models (PLMs), other NLP models, fine-tuned systems, and AI agents evaluate scholarly abstracts, preprints, and full research reports (including journal articles, conference proceedings, scholarly coursework, research proposals and ethics-review materials), across broad tasks such as peer review and narrower tasks such as error and limitation detection, critical appraisal, risk-of-bias assessment, reporting-guideline compliance, claim checking, novelty assessment, replicability prediction, ethics and style compliance, protocol and registration concordance, plagiarism and duplicate-publication detection, and distinguishing human-written from AI-generated scholarly writing? Evidence: empirical comparisons of AI judgments against human experts or another reference standard with quantitative results, plus time and cost where reported.",
+ "flag_medium": false,
+ "models": {
+  "picost": "gemini-4-neon",
+  "recheck": "gpt-6.2-sol",
+  "adjudicate": "claude-opus-5-5"
+ },
+ "prompts": {
+  "picost": "pipeline/prompts/picost-v6.md",
+  "recheck": "pipeline/prompts/recheck-v1.md",
+  "adjudicate": "pipeline/prompts/adjudicate-v1.md"
+ },
+ "environment": {
+  "python": "3.14.3",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "packages": {
+   "anthropic": "0.96.0",
+   "openai": "2.29.0",
+   "pymupdf": "1.27.2.3"
+  },
+  "scripts_sha256": {
+   "lives_run.py": "d2a8de0a86b30641",
+   "llm_batch.py": "80d20e1ee7f9c0cc",
+   "call_logger.py": "362c2bb5ad867505",
+   "pdf_pages.py": "503307b0897f4209"
+  },
+  "prompts_sha256": {
+   "picost-v6.md": "8425448288220aaa",
+   "recheck-v1.md": "7415232c2800338c",
+   "adjudicate-v1.md": "3890c64c8c66b763"
+  }
+ },
+ "papers": {
+  "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized": {
+   "sha256": "a3ef94967674dc70ad011857845952309da2b093ee99d26cec4fb7ecece80002",
+   "stages": {
+    "picost": {
+     "status": "done",
+     "findings": 6,
+     "tokens_in": 22294,
+     "tokens_out": 19574,
+     "cost_usd": 0.1802
+    },
+    "spans": {
+     "status": "done",
+     "spans": 13,
+     "not_found": 1,
+     "flagged": 4
+    },
+    "recheck": {
+     "status": "done",
+     "rechecked": 4,
+     "disagree": 0,
+     "cost_usd": 0.0417
+    }
+   },
+   "pdf": "~/Documents/living-synthesis/sysrev/dgraph/source/pdfs/Idahl and Ahmadi - 2025 - OpenReviewer A Specialized LLM.pdf",
+   "preflight": {
+    "pages": 13,
+    "chars_per_page": 3842,
+    "text_layer": true,
+    "page_map": [
+     {
+      "pdf": 1,
+      "printed": "1",
+      "source": "text"
+     },
+     {
+      "pdf": 2,
+      "printed": "2",
+      "source": "text"
+     },
+     {
+      "pdf": 3,
+      "printed": "3",
+      "source": "text"
+     },
+     {
+      "pdf": 4,
+      "printed": "4",
+      "source": "text"
+     },
+     {
+      "pdf": 5,
+      "printed": "5",
+      "source": "text"
+     },
+     {
+      "pdf": 6,
+      "printed": "6",
+      "source": "text"
+     },
+     {
+      "pdf": 7,
+      "printed": "7",
+      "source": "text"
+     },
+     {
+      "pdf": 8,
+      "printed": "8",
+      "source": "text"
+     },
+     {
+      "pdf": 9,
+      "printed": "9",
+      "source": "text"
+     },
+     {
+      "pdf": 10,
+      "printed": "10",
+      "source": "text"
+     },
+     {
+      "pdf": 11,
+      "printed": "11",
+      "source": "text"
+     },
+     {
+      "pdf": 12,
+      "printed": "12",
+      "source": "text"
+     },
+     {
+      "pdf": 13,
+      "printed": "13",
+      "source": "text"
+     }
+    ],
+    "printed_page_source": "text",
+    "size_mb": 0.35
+   },
+   "source_pdf": "Idahl and Ahmadi - 2025 - OpenReviewer A Specialized LLM.pdf",
+   "quotes_not_found_other": 0,
+   "flagged": [
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "span_miss_rate": 0.077,
+   "recheck": {
+    "findings": [
+     {
+      "id": "F3",
+      "found": true,
+      "P": "Held-out submissions from NeurIPS 2024 and ICLR 2025, with their human reviews.",
+      "I": "OpenReviewer, generating one review per paper under the same prompts and greedy decoding used for the model baselines.",
+      "C": "Llama-3.1-8B-Instruct, Llama-3.1-70B-Instruct, Claude-3.5-Sonnet, GPT-4o (2024-11-20), and human reviewers.",
+      "O": "Average recommendation score normalized from 1 (strong reject) to 10 (strong accept).",
+      "S": "Held-out benchmark comparison of generated and human-written reviews.",
+      "T": "Not reported",
+      "statement": "On 400 test papers, OpenReviewer averaged 5.4 ± 1.1, compared with 5.4 ± 1.2 for human reviewers. The four general-purpose models averaged 6.9 to 8.1.",
+      "numbers": [
+       {
+        "label": "Test set size",
+        "value": "400",
+        "unit": "papers",
+        "printed_page": "5",
+        "pdf_page": 5,
+        "table_or_figure": "Table 2",
+        "row": "Caption",
+        "column": "Not applicable"
+       },
+       {
+        "label": "Normalized recommendation scale",
+        "value": "1–10",
+        "unit": "score points",
+        "printed_page": "5",
+        "pdf_page": 5,
+        "table_or_figure": "Table 2",
+        "row": "Caption",
+        "column": "Not applicable"
+       },
+       {
+        "label": "Average recommendation",
+        "value": "8.1 ± 1.4",
+        "unit": "score points",
+        "printed_page": "5",
+        "pdf_page": 5,
+        "table_or_figure": "Table 2",
+        "row": "Llama-3.1-8B-Instruct",
+        "column": "Avg. Recommendation"
+       },
+       {
+        "label": "Average recommendation",
+        "value": "6.9 ± 2.8",
+        "unit": "score points",
+        "printed_page": "5",
+        "pdf_page": 5,
+        "table_or_figure": "Table 2",
+        "row": "Llama-3.1-70B-Instruct",
+        "column": "Avg. Recommendation"
+       },
+       {
+        "label": "Average recommendation",
+        "value": "7.6 ± 1.7",
+        "unit": "score points",
+        "printed_page": "5",
+        "pdf_page": 5,
+        "table_or_figure": "Table 2",
+        "row": "Claude-3.5-Sonnet",
+        "column": "Avg. Recommendation"
+       },
+       {
+        "label": "Average recommendation",
+        "value": "7.7 ± 0.8",
+        "unit": "score points",
+        "printed_page": "5",
+        "pdf_page": 5,
+        "table_or_figure": "Table 2",
+        "row": "GPT-4o (2024-11-20)",
+        "column": "Avg. Recommendation"
+       },
+       {
+        "label": "Average recommendation",
+        "value": "5.4 ± 1.1",
+        "unit": "score points",
+        "printed_page": "5",
+        "pdf_page": 5,
+        "table_or_figure": "Table 2",
+        "row": "OpenReviewer",
+        "column": "Avg. Recommendation"
+       },
+       {
+        "label": "Average recommendation",
+        "value": "5.4 ± 1.2",
+        "unit": "score points",
+        "printed_page": "5",
+        "pdf_page": 5,
+        "table_or_figure": "Table 2",
+        "row": "Human Reviewers",
+        "column": "Avg. Recommendation"
+       }
+      ],
+      "spans": [
+       {
+        "text": "400 test papers, generated with different LLMs and nor-\nmalized to a scale from 1 (strong reject) to 10 (strong\naccept).",
+        "pdf_page": 5
+       },
+       {
+        "text": "Llama-3.1-8B-Instruct            8.1 ± 1.4\n  Llama-3.1-70B-Instruct           6.9 ± 2.8",
+        "pdf_page": 5
+       },
+       {
+        "text": "Claude-3.5-Sonnet                7.6 ± 1.7\n  GPT-4o (2024-11-20)              7.7 ± 0.8\n  OpenReviewer                     5.4 ± 1.1\n  Human Reviewers                  5.4 ± 1.2",
+        "pdf_page": 5
+       }
+      ],
+      "notes": "Section 4.1 begins on printed/PDF page 4; Table 2 is on page 5. The discussion says OpenReviewer matches the human reviewer distribution exactly, but Table 2 shows equal means and different ± values. What the ± values represent is Not reported."
+     },
+     {
+      "id": "F4",
+      "found": true,
+      "P": "Generated reviews of the held-out NeurIPS 2024 and ICLR 2025 papers, with human expert reviews as references.",
+      "I": "Reviews generated by OpenReviewer.",
+      "C": "Reviews generated by Llama-3.1-8B-Instruct, Llama-3.1-70B-Instruct, Claude-3.5-Sonnet, and GPT-4o (2024-11-20).",
+      "O": "OpenReviewer's win, tie, and loss percentages as judged by GPT-4o (2024-11-20), comparing section-by-section alignment with human expert reviews and excluding the summary.",
+      "S": "Pairwise arena-style evaluation using an LLM as judge.",
+      "T": "Not reported",
+      "statement": "OpenReviewer win/tie/loss rates were 70%/20%/10% against Llama-3.1-8B-Instruct, 76%/12%/12% against Llama-3.1-70B-Instruct, 69%/12%/19% against Claude-3.5-Sonnet, and 60%/10%/30% against GPT-4o (2024-11-20).",
+      "numbers": [
+       {
+        "label": "Win rate",
+        "value": "70",
+        "unit": "%",
+        "printed_page": "5",
+        "pdf_page": 5,
+        "table_or_figure": "Figure 2",
+        "row": "Llama-3.1-8B-Instr.",
+        "column": "OpenReviewer wins"
+       },
+       {
+        "label": "Tie rate",
+        "value": "20",
+        "unit": "%",
+        "printed_page": "5",
+        "pdf_page": 5,
+        "table_or_figure": "Figure 2",
+        "row": "Llama-3.1-8B-Instr.",
+        "column": "Tie"
+       },
+       {
+        "label": "Loss rate",
+        "value": "10",
+        "unit": "%",
+        "printed_page": "5",
+        "pdf_page": 5,
+        "table_or_figure": "Figure 2",
+        "row": "Llama-3.1-8B-Instr.",
+        "column": "OpenReviewer loses"
+       },
+       {
+        "label": "Win rate",
+        "value": "76",
+        "unit": "%",
+        "printed_page": "5",
+        "pdf_page": 5,
+        "table_or_figure": "Figure 2",
+        "row": "Llama-3.1-70B-Inst.",
+        "column": "OpenReviewer wins"
+       },
+       {
+        "label": "Tie rate",
+        "value": "12",
+        "unit": "%",
+        "printed_page": "5",
+        "pdf_page": 5,
+        "table_or_figure": "Figure 2",
+        "row": "Llama-3.1-70B-Inst.",
+        "column": "Tie"
+       },
+       {
+        "label": "Loss rate",
+        "value": "12",
+        "unit": "%",
+        "printed_page": "5",
+        "pdf_page": 5,
+        "table_or_figure": "Figure 2",
+        "row": "Llama-3.1-70B-Inst.",
+        "column": "OpenReviewer loses"
+       },
+       {
+        "label": "Win rate",
+        "value": "69",
+        "unit": "%",
+        "printed_page": "5",
+        "pdf_page": 5,
+        "table_or_figure": "Figure 2",
+        "row": "Claude-3.5-Sonnet",
+        "column": "OpenReviewer wins"
+       },
+       {
+        "label": "Tie rate",
+        "value": "12",
+        "unit": "%",
+        "printed_page": "5",
+        "pdf_page": 5,
+        "table_or_figure": "Figure 2",
+        "row": "Claude-3.5-Sonnet",
+        "column": "Tie"
+       },
+       {
+        "label": "Loss rate",
+        "value": "19",
+        "unit": "%",
+        "printed_page": "5",
+        "pdf_page": 5,
+        "table_or_figure": "Figure 2",
+        "row": "Claude-3.5-Sonnet",
+        "column": "OpenReviewer loses"
+       },
+       {
+        "label": "Win rate",
+        "value": "60",
+        "unit": "%",
+        "printed_page": "5",
+        "pdf_page": 5,
+        "table_or_figure": "Figure 2",
+        "row": "GPT-4o (2024-11-20)",
+        "column": "OpenReviewer wins"
+       },
+       {
+        "label": "Tie rate",
+        "value": "10",
+        "unit": "%",
+        "printed_page": "5",
+        "pdf_page": 5,
+        "table_or_figure": "Figure 2",
+        "row": "GPT-4o (2024-11-20)",
+        "column": "Tie"
+       },
+       {
+        "label": "Loss rate",
+        "value": "30",
+        "unit": "%",
+        "printed_page": "5",
+        "pdf_page": 5,
+        "table_or_figure": "Figure 2",
+        "row": "GPT-4o (2024-11-20)",
+        "column": "OpenReviewer loses"
+       }
+      ],
+      "spans": [
+       {
+        "text": "Llama-3.1-8B-Instr.       70%               20% 10%",
+        "pdf_page": 5
+       },
+       {
+        "text": "Llama-3.1-70B-Inst.         76%               12% 12%",
+        "pdf_page": 5
+       },
+       {
+        "text": "Claude-3.5-Sonnet        69%              12% 19%",
+        "pdf_page": 5
+       },
+       {
+        "text": "GPT-4o (2024-11-20)       60%            10% 30%",
+        "pdf_page": 5
+       },
+       {
+        "text": "Think about how well each section of the reviews matches the corresponding section in the expert reviews, except for\nthe summary section.",
+        "pdf_page": 11
+       }
+      ],
+      "notes": "Figure 2 reports all three rates from OpenReviewer's perspective. Figure 5 on printed/PDF page 11 confirms that the judge excluded the summary section. The rates measure alignment with reference reviews, not direct human preference."
+     },
+     {
+      "id": "F5",
+      "found": true,
+      "P": "OpenReview submissions and reviews from ICLR and NeurIPS.",
+      "I": "Collect the earliest available manuscript revisions, convert them to Markdown, remove appendix content, filter papers and reviews by length, and retain high-confidence reviews.",
+      "C": "The collected corpus before filtering.",
+      "O": "Number of reviews retained as paper–review training pairs.",
+      "S": "Training corpus collection and filtering.",
+      "T": "Conference editions from 2022 onwards.",
+      "statement": "The authors collected 36K submitted papers and 141K reviews. After filtering, approximately 79K reviews remained for training.",
+      "numbers": [
+       {
+        "label": "Submitted papers collected",
+        "value": "36K",
+        "unit": "papers",
+        "printed_page": "2",
+        "pdf_page": 2,
+        "table_or_figure": "Not applicable (Section 3.2.1 prose)",
+        "row": "Not applicable",
+        "column": "Not applicable"
+       },
+       {
+        "label": "Reviews collected",
+        "value": "141K",
+        "unit": "reviews",
+        "printed_page": "2",
+        "pdf_page": 2,
+        "table_or_figure": "Not applicable (Section 3.2.1 prose)",
+        "row": "Not applicable",
+        "column": "Not applicable"
+       },
+       {
+        "label": "Earliest conference edition included",
+        "value": "2022",
+        "unit": "year",
+        "printed_page": "2",
+        "pdf_page": 2,
+        "table_or_figure": "Not applicable (Section 3.2.1 prose)",
+        "row": "Not applicable",
+        "column": "Not applicable"
+       },
+       {
+        "label": "Reviews retained after filtering",
+        "value": "approximately 79K",
+        "unit": "reviews",
+        "printed_page": "3",
+        "pdf_page": 3,
+        "table_or_figure": "Not applicable (Section 3.2.1 prose)",
+        "row": "Not applicable",
+        "column": "Not applicable"
+       }
+      ],
+      "spans": [
+       {
+        "text": "we collected a dataset of 36K\nsubmitted papers and 141K reviews",
+        "pdf_page": 2
+       },
+       {
+        "text": "tions from 2022 onwards.",
+        "pdf_page": 2
+       },
+       {
+        "text": "After filtering, approxi-\nmately 79K reviews are remaining.",
+        "pdf_page": 3
+       }
+      ],
+      "notes": "The retained count is approximate and refers to reviews, not distinct papers. The number of distinct papers remaining after filtering is Not reported."
+     },
+     {
+      "id": "F6",
+      "found": true,
+      "P": "Llama-3.1-8B-Instruct and the curated paper–review training corpus.",
+      "I": "Full fine-tuning using Axolotl, bfloat16 precision, DeepSpeed ZeRO-3, Flash Attention V2, and LIGER Kernel.",
+      "C": "Not reported",
+      "O": "Training wall-clock duration, GPU count and model, and memory per GPU.",
+      "S": "Reported OpenReviewer fine-tuning run.",
+      "T": "Approximately 34 hours.",
+      "statement": "The reported training run took approximately 34 hours using 64 NVIDIA A100 GPUs with 80 GB of memory each.",
+      "numbers": [
+       {
+        "label": "Training wall-clock duration",
+        "value": "approximately 34",
+        "unit": "hours",
+        "printed_page": "3",
+        "pdf_page": 3,
+        "table_or_figure": "Not applicable (Section 3.4 prose)",
+        "row": "Not applicable",
+        "column": "Not applicable"
+       },
+       {
+        "label": "GPU count",
+        "value": "64",
+        "unit": "NVIDIA A100 GPUs",
+        "printed_page": "3",
+        "pdf_page": 3,
+        "table_or_figure": "Not applicable (Section 3.4 prose)",
+        "row": "Not applicable",
+        "column": "Not applicable"
+       },
+       {
+        "label": "GPU memory capacity",
+        "value": "80",
+        "unit": "GB per GPU",
+        "printed_page": "3",
+        "pdf_page": 3,
+        "table_or_figure": "Not applicable (Section 3.4 prose)",
+        "row": "Not applicable",
+        "column": "Not applicable"
+       }
+      ],
+      "spans": [
+       {
+        "text": "The train-\ning process took approximately 34 hours using 64\nNVIDIA A100 80GB GPUs.",
+        "pdf_page": 3
+       },
+       {
+        "text": "deepspeed: deepspeed_configs/zero3_bf16.json",
+        "pdf_page": 13
+       }
+      ],
+      "notes": "Section 3.4 reports the hardware used, not a minimum hardware requirement. Appendix A.3 points to Figure 8 on printed/PDF page 13 for the Axolotl configuration; Figure 8 does not separately report wall-clock duration or GPU hardware. Minimum training hardware is Not reported."
+     }
+    ]
+   },
+   "disagreements": []
+  },
+  "Shahid-et-al-2025-Literature-Grounded-Novelty-As": {
+   "sha256": "e476b157c1b37b788a5d214d74fd26315877005191a2328a40bd45cc515a38d7",
+   "stages": {
+    "picost": {
+     "status": "done",
+     "findings": 31,
+     "tokens_in": 25433,
+     "tokens_out": 35773,
+     "cost_usd": 0.3064
+    },
+    "spans": {
+     "status": "done",
+     "spans": 44,
+     "not_found": 0,
+     "flagged": 8
+    },
+    "recheck": {
+     "status": "done",
+     "rechecked": 8,
+     "disagree": 3,
+     "cost_usd": 0.0597
+    },
+    "adjudicate": {
+     "status": "done",
+     "unsure": 2,
+     "cost_usd": 0.0994
+    }
+   },
+   "pdf": "~/Documents/living-synthesis/sysrev/dgraph/source/pdfs/Shahid et al. - 2025 - Literature-Grounded Novelty Assessment of Scientific Ideas.pdf",
+   "preflight": {
+    "pages": 18,
+    "chars_per_page": 2856,
+    "text_layer": true,
+    "page_map": [
+     {
+      "pdf": 1,
+      "printed": "96",
+      "source": "label"
+     },
+     {
+      "pdf": 2,
+      "printed": "97",
+      "source": "label"
+     },
+     {
+      "pdf": 3,
+      "printed": "98",
+      "source": "label"
+     },
+     {
+      "pdf": 4,
+      "printed": "99",
+      "source": "label"
+     },
+     {
+      "pdf": 5,
+      "printed": "100",
+      "source": "label"
+     },
+     {
+      "pdf": 6,
+      "printed": "101",
+      "source": "label"
+     },
+     {
+      "pdf": 7,
+      "printed": "102",
+      "source": "label"
+     },
+     {
+      "pdf": 8,
+      "printed": "103",
+      "source": "label"
+     },
+     {
+      "pdf": 9,
+      "printed": "104",
+      "source": "label"
+     },
+     {
+      "pdf": 10,
+      "printed": "105",
+      "source": "label"
+     },
+     {
+      "pdf": 11,
+      "printed": "106",
+      "source": "label"
+     },
+     {
+      "pdf": 12,
+      "printed": "107",
+      "source": "label"
+     },
+     {
+      "pdf": 13,
+      "printed": "108",
+      "source": "label"
+     },
+     {
+      "pdf": 14,
+      "printed": "109",
+      "source": "label"
+     },
+     {
+      "pdf": 15,
+      "printed": "110",
+      "source": "label"
+     },
+     {
+      "pdf": 16,
+      "printed": "111",
+      "source": "label"
+     },
+     {
+      "pdf": 17,
+      "printed": "112",
+      "source": "label"
+     },
+     {
+      "pdf": 18,
+      "printed": "113",
+      "source": "label"
+     }
+    ],
+    "printed_page_source": "label",
+    "size_mb": 4.47
+   },
+   "source_pdf": "Shahid et al. - 2025 - Literature-Grounded Novelty Assessment of Scientific Ideas.pdf",
+   "quotes_not_found_other": 0,
+   "flagged": [
+    "F1",
+    "F13",
+    "F14",
+    "F15",
+    "F17",
+    "F19",
+    "F20",
+    "F21",
+    "F24",
+    "F25",
+    "F28",
+    "F30",
+    "F5",
+    "F6",
+    "F8"
+   ],
+   "span_miss_rate": 0.0,
+   "recheck": {
+    "findings": [
+     {
+      "id": "F8",
+      "found": true,
+      "P": "Held-out research ideas with expert consensus novelty labels.",
+      "I": "Zero-shot novelty classification with the prompt refined using Anthropic’s prompt generator.",
+      "C": "The original zero-shot prompt, evaluated against the same expert labels.",
+      "O": "Accuracy, precision, recall, and F1.",
+      "S": "Held-out prompt benchmark on the expert-annotated dataset.",
+      "T": "Not reported",
+      "statement": "The refined zero-shot prompt achieved 0.68 accuracy, 0.70 precision, 0.64 recall, and 0.64 F1. The original zero-shot prompt achieved 0.68 accuracy, 0.76 precision, 0.64 recall, and 0.65 F1.",
+      "numbers": [
+       {
+        "label": "Refined zero-shot accuracy",
+        "value": "0.68",
+        "unit": "proportion",
+        "printed_page": "102",
+        "pdf_page": 7,
+        "table_or_figure": "Table 1",
+        "row": "+ improved prompt using Anthropic prompt generator",
+        "column": "Accuracy"
+       },
+       {
+        "label": "Refined zero-shot precision",
+        "value": "0.70",
+        "unit": "proportion",
+        "printed_page": "102",
+        "pdf_page": 7,
+        "table_or_figure": "Table 1",
+        "row": "+ improved prompt using Anthropic prompt generator",
+        "column": "Precision"
+       },
+       {
+        "label": "Refined zero-shot recall",
+        "value": "0.64",
+        "unit": "proportion",
+        "printed_page": "102",
+        "pdf_page": 7,
+        "table_or_figure": "Table 1",
+        "row": "+ improved prompt using Anthropic prompt generator",
+        "column": "Recall"
+       },
+       {
+        "label": "Refined zero-shot F1",
+        "value": "0.64",
+        "unit": "unitless",
+        "printed_page": "102",
+        "pdf_page": 7,
+        "table_or_figure": "Table 1",
+        "row": "+ improved prompt using Anthropic prompt generator",
+        "column": "F1"
+       },
+       {
+        "label": "Original zero-shot accuracy",
+        "value": "0.68",
+        "unit": "proportion",
+        "printed_page": "102",
+        "pdf_page": 7,
+        "table_or_figure": "Table 1",
+        "row": "Zero Shot",
+        "column": "Accuracy"
+       },
+       {
+        "label": "Original zero-shot precision",
+        "value": "0.76",
+        "unit": "proportion",
+        "printed_page": "102",
+        "pdf_page": 7,
+        "table_or_figure": "Table 1",
+        "row": "Zero Shot",
+        "column": "Precision"
+       },
+       {
+        "label": "Original zero-shot recall",
+        "value": "0.64",
+        "unit": "proportion",
+        "printed_page": "102",
+        "pdf_page": 7,
+        "table_or_figure": "Table 1",
+        "row": "Zero Shot",
+        "column": "Recall"
+       },
+       {
+        "label": "Original zero-shot F1",
+        "value": "0.65",
+        "unit": "unitless",
+        "printed_page": "102",
+        "pdf_page": 7,
+        "table_or_figure": "Table 1",
+        "row": "Zero Shot",
+        "column": "F1"
+       }
+      ],
+      "spans": [
+       {
+        "text": "Zero Shot Setting",
+        "pdf_page": 7
+       },
+       {
+        "text": "+ improved prompt using Anthropic prompt generator          0.68        0.70     0.64   0.64",
+        "pdf_page": 7
+       },
+       {
+        "text": "Table 1: Experimental Results using gpt-4o on expert-annotated dataset.",
+        "pdf_page": 7
+       }
+      ],
+      "notes": "The outcome metadata does not uniquely identify a Table 1 row. F8 is interpreted as the zero-shot comparison, and both zero-shot rows are reported."
+     },
+     {
+      "id": "F13",
+      "found": true,
+      "P": "Held-out research ideas with expert consensus novelty labels.",
+      "I": "TextGRAD prompt-optimization setting using the idea, most relevant papers, and class.",
+      "C": "The starting prompt before TextGRAD optimization.",
+      "O": "Accuracy, precision, recall, and F1.",
+      "S": "Held-out prompt benchmark with a separate training and validation split for optimization.",
+      "T": "Not reported",
+      "statement": "The TextGRAD setting achieved 0.78 accuracy, 0.76 precision, 0.76 recall, and 0.76 F1. None of the optimized prompts improved on the starting prompt.",
+      "numbers": [
+       {
+        "label": "Accuracy",
+        "value": "0.78",
+        "unit": "proportion",
+        "printed_page": "102",
+        "pdf_page": 7,
+        "table_or_figure": "Table 1",
+        "row": "TextGRAD — with idea, most relevant papers, class",
+        "column": "Accuracy"
+       },
+       {
+        "label": "Precision",
+        "value": "0.76",
+        "unit": "proportion",
+        "printed_page": "102",
+        "pdf_page": 7,
+        "table_or_figure": "Table 1",
+        "row": "TextGRAD — with idea, most relevant papers, class",
+        "column": "Precision"
+       },
+       {
+        "label": "Recall",
+        "value": "0.76",
+        "unit": "proportion",
+        "printed_page": "102",
+        "pdf_page": 7,
+        "table_or_figure": "Table 1",
+        "row": "TextGRAD — with idea, most relevant papers, class",
+        "column": "Recall"
+       },
+       {
+        "label": "F1",
+        "value": "0.76",
+        "unit": "unitless",
+        "printed_page": "102",
+        "pdf_page": 7,
+        "table_or_figure": "Table 1",
+        "row": "TextGRAD — with idea, most relevant papers, class",
+        "column": "F1"
+       }
+      ],
+      "spans": [
+       {
+        "text": "TextGRAD\n       - with idea, most relevant papers, class                    0.78        0.76     0.76   0.76",
+        "pdf_page": 7
+       },
+       {
+        "text": "The final test accuracy was\n         0.78125, showing that none of the optimized prompts (1 to 12) improved over the original.",
+        "pdf_page": 16
+       }
+      ],
+      "notes": "Table 1 gives the rounded accuracy reported here. The Figure 5 caption gives the same result at greater precision, reported in F28."
+     },
+     {
+      "id": "F15",
+      "found": true,
+      "P": "Held-out research ideas with expert consensus novelty labels.",
+      "I": "Idea Novelty Checker with expert-labeled in-context examples containing the idea, most relevant papers, class, and reasoning.",
+      "C": "Other novelty-checker prompt configurations evaluated with the same fixed set of relevant papers for each test idea.",
+      "O": "Accuracy, precision, recall, F1, and Cohen’s kappa.",
+      "S": "Held-out comparison of novelty-checker prompts against expert consensus.",
+      "T": "Not reported",
+      "statement": "The full expert-labeled example configuration achieved 0.81 accuracy, 0.84 precision, 0.78 recall, 0.79 F1, and 0.59 Cohen’s kappa.",
+      "numbers": [
+       {
+        "label": "Accuracy",
+        "value": "0.81",
+        "unit": "proportion",
+        "printed_page": "102",
+        "pdf_page": 7,
+        "table_or_figure": "Table 1",
+        "row": "Expert Labeled Examples — with idea, most relevant papers, class, reasoning",
+        "column": "Accuracy"
+       },
+       {
+        "label": "Precision",
+        "value": "0.84",
+        "unit": "proportion",
+        "printed_page": "102",
+        "pdf_page": 7,
+        "table_or_figure": "Table 1",
+        "row": "Expert Labeled Examples — with idea, most relevant papers, class, reasoning",
+        "column": "Precision"
+       },
+       {
+        "label": "Recall",
+        "value": "0.78",
+        "unit": "proportion",
+        "printed_page": "102",
+        "pdf_page": 7,
+        "table_or_figure": "Table 1",
+        "row": "Expert Labeled Examples — with idea, most relevant papers, class, reasoning",
+        "column": "Recall"
+       },
+       {
+        "label": "F1",
+        "value": "0.79",
+        "unit": "unitless",
+        "printed_page": "102",
+        "pdf_page": 7,
+        "table_or_figure": "Table 1",
+        "row": "Expert Labeled Examples — with idea, most relevant papers, class, reasoning",
+        "column": "F1"
+       },
+       {
+        "label": "Cohen’s kappa",
+        "value": "0.59",
+        "unit": "unitless",
+        "printed_page": "102",
+        "pdf_page": 7,
+        "table_or_figure": "Table 1",
+        "row": "Expert Labeled Examples — with idea, most relevant papers, class, reasoning",
+        "column": "Cohen Kappa"
+       }
+      ],
+      "spans": [
+       {
+        "text": "Expert Labeled Examples",
+        "pdf_page": 7
+       },
+       {
+        "text": "- with idea, most relevant papers, class, reasoning         0.81        0.84     0.78   0.79       0.59",
+        "pdf_page": 7
+       }
+      ],
+      "notes": "These are prompt-comparison results with the literature set held fixed, not end-to-end pipeline results."
+     },
+     {
+      "id": "F17",
+      "found": true,
+      "P": "Held-out research ideas with expert consensus novelty labels.",
+      "I": "AI Researcher novelty-checker prompt run with GPT-4o.",
+      "C": "Idea Novelty Checker and other prompts evaluated on the same test ideas and fixed relevant-paper sets.",
+      "O": "Accuracy, precision, recall, F1, and Cohen’s kappa.",
+      "S": "Held-out comparison of novelty-checker prompts against expert consensus.",
+      "T": "Not reported",
+      "statement": "The GPT-4o version of the AI Researcher prompt achieved 0.78 accuracy, 0.81 precision, 0.74 recall, 0.75 F1, and 0.52 Cohen’s kappa.",
+      "numbers": [
+       {
+        "label": "Accuracy",
+        "value": "0.78",
+        "unit": "proportion",
+        "printed_page": "102",
+        "pdf_page": 7,
+        "table_or_figure": "Table 1",
+        "row": "AI Researcher — GPT-4 O",
+        "column": "Accuracy"
+       },
+       {
+        "label": "Precision",
+        "value": "0.81",
+        "unit": "proportion",
+        "printed_page": "102",
+        "pdf_page": 7,
+        "table_or_figure": "Table 1",
+        "row": "AI Researcher — GPT-4 O",
+        "column": "Precision"
+       },
+       {
+        "label": "Recall",
+        "value": "0.74",
+        "unit": "proportion",
+        "printed_page": "102",
+        "pdf_page": 7,
+        "table_or_figure": "Table 1",
+        "row": "AI Researcher — GPT-4 O",
+        "column": "Recall"
+       },
+       {
+        "label": "F1",
+        "value": "0.75",
+        "unit": "unitless",
+        "printed_page": "102",
+        "pdf_page": 7,
+        "table_or_figure": "Table 1",
+        "row": "AI Researcher — GPT-4 O",
+        "column": "F1"
+       },
+       {
+        "label": "Cohen’s kappa",
+        "value": "0.52",
+        "unit": "unitless",
+        "printed_page": "102",
+        "pdf_page": 7,
+        "table_or_figure": "Table 1",
+        "row": "AI Researcher — GPT-4 O",
+        "column": "Cohen Kappa"
+       }
+      ],
+      "spans": [
+       {
+        "text": "AI Researcher (Si et al., 2024)",
+        "pdf_page": 7
+       },
+       {
+        "text": "- GPT-4 O                                                   0.78        0.81     0.74   0.75       0.52",
+        "pdf_page": 7
+       }
+      ],
+      "notes": "The paper compared the AI Researcher prompt, not the full AI Researcher system. The prose’s relative agreement comparison is consistent with the kappa values, not with the accuracy values."
+     },
+     {
+      "id": "F19",
+      "found": true,
+      "P": "The not-novel ablation set, drawn from expert-labeled test ideas and published NLP papers.",
+      "I": "The complete system: keyword and snippet retrieval, embedding filtering, and facet-based RankGPT reranking.",
+      "C": "General relevance RankGPT, embedding filtering alone, snippet retrieval alone, and keyword retrieval alone.",
+      "O": "Accuracy of predicting “not novel” on the not-novel ablation set.",
+      "S": "Component ablation study restricted to not-novel cases.",
+      "T": "Not reported",
+      "statement": "The complete system correctly predicted “not novel” on 89.66% of cases in the ablation set.",
+      "numbers": [
+       {
+        "label": "Accuracy of predicting not novel",
+        "value": "89.66",
+        "unit": "%",
+        "printed_page": "102",
+        "pdf_page": 7,
+        "table_or_figure": "Table 2",
+        "row": "Complete System",
+        "column": "Accuracy"
+       }
+      ],
+      "spans": [
+       {
+        "text": "Table 2: Accuracy of predicting “not novel”.",
+        "pdf_page": 7
+       },
+       {
+        "text": "Complete System         89.66%",
+        "pdf_page": 7
+       }
+      ],
+      "notes": "This is accuracy on the not-novel ablation set, not overall accuracy on the mixed-label test set in Table 1."
+     },
+     {
+      "id": "F24",
+      "found": true,
+      "P": "Top-10 paper rankings for ideas in the ablation study.",
+      "I": "General relevance RankGPT reranking after the same retrieval and embedding-filtering steps.",
+      "C": "The complete system’s top-10 ranking with facet-based RankGPT.",
+      "O": "Mean top-10 paper overlap and mean absolute rank shift among overlapping papers.",
+      "S": "Paired comparison of rankings from an ablation variant and the complete system.",
+      "T": "Not reported",
+      "statement": "General relevance RankGPT shared a mean of 7.97 papers with the complete system’s top-10 lists. The overlapping papers shifted by a mean of 0.67 rank positions.",
+      "numbers": [
+       {
+        "label": "Mean top-10 paper overlap",
+        "value": "7.97",
+        "unit": "papers",
+        "printed_page": "103",
+        "pdf_page": 8,
+        "table_or_figure": "Table 3",
+        "row": "Relevance RankGPT",
+        "column": "Overlap (↑)"
+       },
+       {
+        "label": "Mean absolute rank shift",
+        "value": "0.67",
+        "unit": "rank positions",
+        "printed_page": "103",
+        "pdf_page": 8,
+        "table_or_figure": "Table 3",
+        "row": "Relevance RankGPT",
+        "column": "Rank Shift (↓)"
+       }
+      ],
+      "spans": [
+       {
+        "text": "Relevance RankGPT         7.97            0.67",
+        "pdf_page": 8
+       },
+       {
+        "text": "Rank Shift measures        instructions also influenced accuracy, suggesting",
+        "pdf_page": 8
+       }
+      ],
+      "notes": "Table 3 reports higher overlap than the prose’s approximate description of how many papers differ. The table values are used."
+     },
+     {
+      "id": "F25",
+      "found": true,
+      "P": "Top-10 paper rankings for ideas in the ablation study.",
+      "I": "Embedding-based filtering without an LLM reranker.",
+      "C": "The complete system’s top-10 ranking with facet-based RankGPT.",
+      "O": "Mean top-10 paper overlap and mean absolute rank shift among overlapping papers.",
+      "S": "Paired comparison of rankings from an ablation variant and the complete system.",
+      "T": "Not reported",
+      "statement": "Embedding filtering shared a mean of 7.93 papers with the complete system’s top-10 lists. The overlapping papers shifted by a mean of 0.84 rank positions.",
+      "numbers": [
+       {
+        "label": "Mean top-10 paper overlap",
+        "value": "7.93",
+        "unit": "papers",
+        "printed_page": "103",
+        "pdf_page": 8,
+        "table_or_figure": "Table 3",
+        "row": "Embedding Filtering",
+        "column": "Overlap (↑)"
+       },
+       {
+        "label": "Mean absolute rank shift",
+        "value": "0.84",
+        "unit": "rank positions",
+        "printed_page": "103",
+        "pdf_page": 8,
+        "table_or_figure": "Table 3",
+        "row": "Embedding Filtering",
+        "column": "Rank Shift (↓)"
+       }
+      ],
+      "spans": [
+       {
+        "text": "Embedding Filtering       7.93            0.84",
+        "pdf_page": 8
+       },
+       {
+        "text": "among overlapping papers).",
+        "pdf_page": 8
+       }
+      ],
+      "notes": "Table 3 reports higher overlap than the prose’s approximate description of how many papers differ. The table values are used."
+     },
+     {
+      "id": "F28",
+      "found": true,
+      "P": "Research ideas in the expert-annotated novelty dataset, evaluated on separate validation and test splits.",
+      "I": "Successive TextGRAD-generated novelty-classification prompts.",
+      "C": "The original starting prompt.",
+      "O": "Validation accuracy by prompt iteration and final held-out test accuracy.",
+      "S": "Prompt optimization and sensitivity experiment with separate training, validation, and test sets.",
+      "T": "Not reported",
+      "statement": "The starting prompt had 0.8 validation accuracy, and no displayed optimized prompt reached that value. The final held-out test accuracy was 0.78125, and the paper reports that none of the optimized prompts improved on the original.",
+      "numbers": [
+       {
+        "label": "Starting prompt validation accuracy",
+        "value": "0.8",
+        "unit": "proportion",
+        "printed_page": "111",
+        "pdf_page": 16,
+        "table_or_figure": "Figure 5",
+        "row": "Starting Prompt",
+        "column": "Validation Accuracy"
+       },
+       {
+        "label": "Prompt 1 validation accuracy",
+        "value": "0",
+        "unit": "proportion",
+        "printed_page": "111",
+        "pdf_page": 16,
+        "table_or_figure": "Figure 5",
+        "row": "1",
+        "column": "Validation Accuracy"
+       },
+       {
+        "label": "Prompt 2 validation accuracy",
+        "value": "0.7",
+        "unit": "proportion",
+        "printed_page": "111",
+        "pdf_page": 16,
+        "table_or_figure": "Figure 5",
+        "row": "2",
+        "column": "Validation Accuracy"
+       },
+       {
+        "label": "Prompt 3 validation accuracy",
+        "value": "0",
+        "unit": "proportion",
+        "printed_page": "111",
+        "pdf_page": 16,
+        "table_or_figure": "Figure 5",
+        "row": "3",
+        "column": "Validation Accuracy"
+       },
+       {
+        "label": "Prompt 4 validation accuracy",
+        "value": "0.7",
+        "unit": "proportion",
+        "printed_page": "112",
+        "pdf_page": 17,
+        "table_or_figure": "Figure 6",
+        "row": "4",
+        "column": "Validation Accuracy"
+       },
+       {
+        "label": "Prompt 5 validation accuracy",
+        "value": "0",
+        "unit": "proportion",
+        "printed_page": "112",
+        "pdf_page": 17,
+        "table_or_figure": "Figure 6",
+        "row": "5",
+        "column": "Validation Accuracy"
+       },
+       {
+        "label": "Prompt 6 validation accuracy",
+        "value": "Not reported",
+        "unit": "proportion",
+        "printed_page": "112",
+        "pdf_page": 17,
+        "table_or_figure": "Figure 6",
+        "row": "6 (omitted)",
+        "column": "Validation Accuracy"
+       },
+       {
+        "label": "Prompt 7 validation accuracy",
+        "value": "0.3",
+        "unit": "proportion",
+        "printed_page": "112",
+        "pdf_page": 17,
+        "table_or_figure": "Figure 6",
+        "row": "7",
+        "column": "Validation Accuracy"
+       },
+       {
+        "label": "Prompt 8 validation accuracy",
+        "value": "0",
+        "unit": "proportion",
+        "printed_page": "112",
+        "pdf_page": 17,
+        "table_or_figure": "Figure 6",
+        "row": "8",
+        "column": "Validation Accuracy"
+       },
+       {
+        "label": "Prompt 9 validation accuracy",
+        "value": "0.6",
+        "unit": "proportion",
+        "printed_page": "113",
+        "pdf_page": 18,
+        "table_or_figure": "Figure 7",
+        "row": "9",
+        "column": "Validation Accuracy"
+       },
+       {
+        "label": "Prompt 10 validation accuracy",
+        "value": "0.6",
+        "unit": "proportion",
+        "printed_page": "113",
+        "pdf_page": 18,
+        "table_or_figure": "Figure 7",
+        "row": "10",
+        "column": "Validation Accuracy"
+       },
+       {
+        "label": "Prompt 11 validation accuracy",
+        "value": "0.6",
+        "unit": "proportion",
+        "printed_page": "113",
+        "pdf_page": 18,
+        "table_or_figure": "Figure 7",
+        "row": "11",
+        "column": "Validation Accuracy"
+       },
+       {
+        "label": "Prompt 12 validation accuracy",
+        "value": "0.5",
+        "unit": "proportion",
+        "printed_page": "113",
+        "pdf_page": 18,
+        "table_or_figure": "Figure 7",
+        "row": "12",
+        "column": "Validation Accuracy"
+       },
+       {
+        "label": "Final test accuracy",
+        "value": "0.78125",
+        "unit": "proportion",
+        "printed_page": "111",
+        "pdf_page": 16,
+        "table_or_figure": "Figure 5",
+        "row": "Caption",
+        "column": "Not applicable"
+       }
+      ],
+      "spans": [
+       {
+        "text": "The final test accuracy was\n         0.78125, showing that none of the optimized prompts (1 to 12) improved over the original.",
+        "pdf_page": 16
+       },
+       {
+        "text": "Figure 6: contd. TextGrad Prompt Optimisation.",
+        "pdf_page": 17
+       },
+       {
+        "text": "Figure 7: contd. TextGrad Prompt Optimisation.",
+        "pdf_page": 18
+       },
+       {
+        "text": "prompt 9 (accuracy = 0.6) include instructions",
+        "pdf_page": 8
+       }
+      ],
+      "notes": "Although the Figure 5 title refers to test accuracy trends, the per-prompt column is labeled Validation Accuracy. The final test accuracy is stated separately in the caption. Figure 6 skips prompt 6, and no value for it is reported on the neighboring pages."
+     }
+    ]
+   },
+   "disagreements": [
+    "F8",
+    "F15",
+    "F28"
+   ],
+   "adjudication": {
+    "adjudications": [
+     {
+      "id": "F8",
+      "verdict": "unsure",
+      "fields": [
+       {
+        "field": "finding target row (A: expert-labeled 'with idea, reasoning'; B: zero-shot rows)",
+        "a": "Expert Labeled Examples - with idea, reasoning",
+        "b": "Zero Shot and + improved prompt using Anthropic prompt generator",
+        "correct": "Cannot be determined from the PDF; both readers transcribed their chosen rows correctly",
+        "printed_page": "102",
+        "pdf_page": 7,
+        "table_or_figure": "Table 1",
+        "row": "",
+        "column": "",
+        "span": "Table 1: Experimental Results using gpt-4o on expert-annotated dataset."
+       },
+       {
+        "field": "numbers[0].value (Accuracy)",
+        "a": "0.75",
+        "b": "0.68",
+        "correct": "Row 'with idea, reasoning' = 0.75; row '+ improved prompt using Anthropic prompt generator' = 0.68",
+        "printed_page": "102",
+        "pdf_page": 7,
+        "table_or_figure": "Table 1",
+        "row": "In-context Setting > Expert Labeled Examples > - with idea, reasoning",
+        "column": "Accuracy",
+        "span": "- with idea, reasoning 0.75 0.76 0.77 0.75 -"
+       },
+       {
+        "field": "numbers[1].value (Precision)",
+        "a": "0.76",
+        "b": "0.70",
+        "correct": "Row 'with idea, reasoning' = 0.76; row '+ improved prompt' = 0.70",
+        "printed_page": "102",
+        "pdf_page": 7,
+        "table_or_figure": "Table 1",
+        "row": "Zero Shot Setting > + improved prompt using Anthropic prompt generator",
+        "column": "Precision",
+        "span": "+ improved prompt using Anthropic prompt generator 0.68 0.70 0.64 0.64 -"
+       },
+       {
+        "field": "numbers[2].value (Recall)",
+        "a": "0.77",
+        "b": "0.64",
+        "correct": "Row 'with idea, reasoning' = 0.77; row '+ improved prompt' = 0.64",
+        "printed_page": "102",
+        "pdf_page": 7,
+        "table_or_figure": "Table 1",
+        "row": "",
+        "column": "Recall",
+        "span": "- with idea, reasoning 0.75 0.76 0.77 0.75 -"
+       },
+       {
+        "field": "numbers[3].value (F1)",
+        "a": "0.75",
+        "b": "0.64",
+        "correct": "Row 'with idea, reasoning' = 0.75; row '+ improved prompt' = 0.64",
+        "printed_page": "102",
+        "pdf_page": 7,
+        "table_or_figure": "Table 1",
+        "row": "",
+        "column": "F1",
+        "span": "Zero Shot 0.68 0.76 0.64 0.65 -"
+       }
+      ],
+      "reason": "The two readers extracted different Table 1 rows, and each set of values is transcribed correctly. The PDF cannot show which row finding F8 is meant to cover, so a human should decide."
+     },
+     {
+      "id": "F15",
+      "verdict": "unsure",
+      "fields": [
+       {
+        "field": "finding target row (A: AI Scientist; B: full expert-labeled configuration)",
+        "a": "Other Novelty Checkers > AI Scientist (Lu et al., 2024)",
+        "b": "Expert Labeled Examples - with idea, most relevant papers, class, reasoning",
+        "correct": "Cannot be determined from the PDF; both rows transcribed correctly",
+        "printed_page": "102",
+        "pdf_page": 7,
+        "table_or_figure": "Table 1",
+        "row": "",
+        "column": "",
+        "span": "AI Scientist (Lu et al., 2024) 0.47 0.55 0.53 0.44 0.05"
+       },
+       {
+        "field": "numbers[0..4].value",
+        "a": "0.47 / 0.55 / 0.53 / 0.44 / 0.05",
+        "b": "0.81 / 0.84 / 0.78 / 0.79 / 0.59",
+        "correct": "AI Scientist: 0.47, 0.55, 0.53, 0.44, 0.05; full expert config: 0.81, 0.84, 0.78, 0.79, 0.59",
+        "printed_page": "102",
+        "pdf_page": 7,
+        "table_or_figure": "Table 1",
+        "row": "In-context Setting > Expert Labeled Examples > - with idea, most relevant papers, class, reasoning",
+        "column": "Accuracy/Precision/Recall/F1/Cohen Kappa",
+        "span": "- with idea, most relevant papers, class, reasoning 0.81 0.84 0.78 0.79 0.59"
+       },
+       {
+        "field": "numbers[5].value (A only: relative agreement ratio)",
+        "a": ">10",
+        "b": "",
+        "correct": ">10",
+        "printed_page": "101",
+        "pdf_page": 6,
+        "table_or_figure": "None (text)",
+        "row": "N/A",
+        "column": "N/A",
+        "span": "Our approach achieved over 10 times more agreement with expert-labeled examples compared to AI Scientist"
+       }
+      ],
+      "reason": "Both readers' numbers match Table 1 for the rows they chose, but they chose different rows (A: AI Scientist intervention; B: Idea Novelty Checker). The PDF cannot resolve which finding F15 denotes."
+     },
+     {
+      "id": "F28",
+      "verdict": "B",
+      "fields": [
+       {
+        "field": "Prompt 6 validation accuracy",
+        "a": "(omitted)",
+        "b": "Not reported",
+        "correct": "Not reported (Figure 6 lists prompts 4, 5, 7, 8 only)",
+        "printed_page": "112",
+        "pdf_page": 17,
+        "table_or_figure": "Figure 6",
+        "row": "6 (absent)",
+        "column": "Validation Accuracy",
+        "span": "Figure 6: contd. TextGrad Prompt Optimisation."
+       },
+       {
+        "field": "Final test accuracy",
+        "a": "0.78125 (statement only)",
+        "b": "0.78125",
+        "correct": "0.78125",
+        "printed_page": "111",
+        "pdf_page": 16,
+        "table_or_figure": "Figure 5",
+        "row": "Caption",
+        "column": "N/A",
+        "span": "The final test accuracy was 0.78125, showing that none of the optimized prompts (1 to 12) improved over the original."
+       },
+       {
+        "field": "TextGRAD splits (A only)",
+        "a": "25 / 10 / 32",
+        "b": "",
+        "correct": "train=25, validation=10, test=32",
+        "printed_page": "103",
+        "pdf_page": 8,
+        "table_or_figure": "None (text)",
+        "row": "N/A",
+        "column": "N/A",
+        "span": "on our dataset (train=25, validation = 10, test = 32)."
+       }
+      ],
+      "reason": "All shared per-prompt values (0.8, 0, 0.7, 0, 0.7, 0, 0.3, 0, 0.6, 0.6, 0.6, 0.5) match in both readings. B correctly flags that prompt 6 is not reported and records the test accuracy as a number. A's split counts (25/10/32) are also verified on printed p.103 and can be kept."
+     }
+    ]
+   },
+   "unsure": [
+    "F8",
+    "F15"
+   ]
+  },
+  "Hasan-et-al-2024-Integrating-large-language-mode": {
+   "sha256": "cf54f8db7e220350ba43fbcca79aa5e9c46165a79704cfc67d701da6950c5072",
+   "stages": {
+    "picost": {
+     "status": "done",
+     "findings": 13,
+     "tokens_in": 12026,
+     "tokens_out": 21678,
+     "cost_usd": 0.1806
+    },
+    "spans": {
+     "status": "done",
+     "spans": 38,
+     "not_found": 0,
+     "flagged": 2
+    },
+    "recheck": {
+     "status": "done",
+     "rechecked": 2,
+     "disagree": 1,
+     "cost_usd": 0.0287
+    },
+    "adjudicate": {
+     "status": "done",
+     "unsure": 0,
+     "cost_usd": 0.0525
+    }
+   },
+   "pdf": "~/Documents/living-synthesis/sysrev/dgraph/source/pdfs/Hasan et al_2024_Integrating large language models in systematic reviews.pdf",
+   "preflight": {
+    "pages": 5,
+    "chars_per_page": 5420,
+    "text_layer": true,
+    "page_map": [
+     {
+      "pdf": 1,
+      "printed": "1",
+      "source": "text"
+     },
+     {
+      "pdf": 2,
+      "printed": "2",
+      "source": "text"
+     },
+     {
+      "pdf": 3,
+      "printed": "3",
+      "source": "text"
+     },
+     {
+      "pdf": 4,
+      "printed": "4",
+      "source": "text"
+     },
+     {
+      "pdf": 5,
+      "printed": "5",
+      "source": "text"
+     }
+    ],
+    "printed_page_source": "text",
+    "size_mb": 0.54
+   },
+   "source_pdf": "Hasan et al_2024_Integrating large language models in systematic reviews.pdf",
+   "quotes_not_found_other": 0,
+   "flagged": [
+    "F1",
+    "F12",
+    "F13",
+    "F9"
+   ],
+   "span_miss_rate": 0.0,
+   "recheck": {
+    "findings": [
+     {
+      "id": "F9",
+      "found": true,
+      "P": "Systematic review workflows in which an LLM is being considered for a review task.",
+      "I": "The authors’ proposed framework for integrating LLMs into systematic reviews.",
+      "C": "Not reported",
+      "O": "Workflow domains, task-specific success metrics, and reporting elements beyond PRISMA.",
+      "S": "Methodological framework proposed in the Results and illustrated with the ROBINS-I case study.",
+      "T": "Not reported",
+      "statement": "The framework has four domains: rationale, protocol, execution, and reporting. The rationale explains why an LLM is needed and whether it is likely to perform the task. The protocol defines the task, identifies the model and version and how it is accessed, describes prompt testing and refinement and the data-entry method, and prespecifies human oversight, verification, remediation, and success metrics. Figure 1 pairs five task types with evaluation methods: selection with recall and precision; data extraction with the proportion of correct items; judgement with statistical agreement; analysis with comparison against human analysis; and narration or writing with human review, appraisal, and editing. During execution, reviewers identify unexpected challenges, refine prompts or procedures, and document protocol revisions. Beyond usual PRISMA reporting, the authors recommend describing these elements in the manuscript, explicitly identifying the model and interface and timestamping its use, and informing peer reviewers and editors about the details of LLM use.",
+      "numbers": [
+       {
+        "label": "Framework domains",
+        "value": "4",
+        "unit": "domains",
+        "printed_page": "2",
+        "pdf_page": 2,
+        "table_or_figure": "Not applicable (Results prose; illustrated in Figure 1, page 3)",
+        "row": "Not applicable",
+        "column": "Not applicable"
+       },
+       {
+        "label": "Basic LLM task types",
+        "value": "5",
+        "unit": "task types",
+        "printed_page": "3",
+        "pdf_page": 3,
+        "table_or_figure": "Figure 1; count stated in the accompanying Results prose",
+        "row": "Not applicable (count across task types)",
+        "column": "Task type"
+       }
+      ],
+      "spans": [
+       {
+        "text": "The framework has four domains that relate to establishing a rationale, incorporating LLM in the protocol of the systematic review, execution and reporting.",
+        "pdf_page": 2
+       },
+       {
+        "text": "We identify five basic task types: selection (eg, of included studies), extraction (eg, of study characteristics and outcomes), judgement (eg, RoB assessment), analysis (quantitative and qualitative) and narration/editing (eg, writing a manuscript, abstract or a lay person or executive summary).",
+        "pdf_page": 3
+       },
+       {
+        "text": "Specify human supervision/verification/remediation procedures",
+        "pdf_page": 3
+       },
+       {
+        "text": "Refine prompts/process, report changes in protocol",
+        "pdf_page": 3
+       },
+       {
+        "text": "The items mentioned above, which are beyond the usual reporting requirements from the Preferred Reporting Items for Systematic Reviews and Meta-Analyses statement and its extensions, should all be included in the manuscript.",
+        "pdf_page": 3
+       },
+       {
+        "text": "Importantly, the AI model and interface used need to be explicitly reported along with a timestamp of when AI was used because the output may vary over time for the same input and prompts.",
+        "pdf_page": 3
+       },
+       {
+        "text": "Explicitly inform peer reviewers and Editor of details of LLM use",
+        "pdf_page": 3
+       }
+      ],
+      "notes": "The framework is a methodological proposal. Figure 1 gives example evaluation metrics by task type, not observed performance or numerical success thresholds."
+     },
+     {
+      "id": "F12",
+      "found": true,
+      "P": "Reports of non-randomised intervention studies included in Cochrane systematic reviews that used ROBINS-I.",
+      "I": "Convert study PDFs to Word and copy and paste the Methods and Results sections into GPT-4 via ChatGPT Plus, iteratively refining prompts and data entry.",
+      "C": "Earlier pilot approaches: direct PDF upload via the Code Interpreter tool and pasting the full study text into the prompt.",
+      "O": "Qualitative feasibility of supplying study text and obtaining a sensical ROBINS-I output.",
+      "S": "Iterative, non-prespecified feasibility testing within a methodological case study.",
+      "T": "Pilot-specific timing and duration: Not reported.",
+      "statement": "Direct PDF upload via Code Interpreter was unsuccessful because the tool could not interpret fragmented text. Pasting full study texts was also unsuccessful, which the authors attributed to an estimated prompt limit of 2,500 words. They then converted PDFs to Word and copied and pasted the Methods and Results sections; some text was truncated as needed. Foreign-language studies were supplied in their original language. The authors iterated on data entry and prompt development until the text could be entered and a sensical output was obtained.",
+      "numbers": [
+       {
+        "label": "Estimated GPT-4 prompt limit reported during full-text paste testing",
+        "value": "2500",
+        "unit": "words",
+        "printed_page": "2",
+        "pdf_page": 2,
+        "table_or_figure": "Not applicable (Methods prose: Data entry into ChatGPT)",
+        "row": "Not applicable",
+        "column": "Not applicable"
+       }
+      ],
+      "spans": [
+       {
+        "text": "The initial approach involved directly uploading the study PDFs to GPT-4 via the Code Interpreter tool available to Plus users. However, the tool was unable to interpret the fragmented pieces of text from the PDFs.",
+        "pdf_page": 2
+       },
+       {
+        "text": "We then attempted to paste the full text of individual studies in the prompt, however, this was unsuccessful due to the current estimated 2500-word limit for GPT-4 prompts.",
+        "pdf_page": 2
+       },
+       {
+        "text": "Finally, we converted the PDF to a Word file and extracted only the Methods and Results sections from each study for RoB assessment because these are the sections on which human reviewers focus for RoB assessments.",
+        "pdf_page": 2
+       },
+       {
+        "text": "The processes of data entry and prompt development were done iteratively until data were appropriately uploaded and a sensical output was obtained (ie, these processes were not prespecified).",
+        "pdf_page": 2
+       },
+       {
+        "text": "Foreign-language studies were provided in their original language to GPT-4.",
+        "pdf_page": 2
+       },
+       {
+        "text": "Data entry: copy-paste the Methods and Results sections of the studies.",
+        "pdf_page": 3
+       },
+       {
+        "text": "In some cases, we had to truncate the text as necessary without compromising the ROBINS-I assessment.",
+        "pdf_page": 3
+       }
+      ],
+      "notes": "Table 2 (Protocol and Execution rows) corroborates the copy-and-paste approach and notes occasional truncation. The paper does not report an ingestion success rate or an operational definition of 'sensical'; obtaining a sensical output is not the same as validating the resulting risk-of-bias judgement."
+     }
+    ]
+   },
+   "disagreements": [
+    "F9"
+   ],
+   "adjudication": {
+    "adjudications": [
+     {
+      "id": "F9",
+      "verdict": "B",
+      "fields": [
+       {
+        "field": "numbers[0].table_or_figure",
+        "a": "Figure 1",
+        "b": "Not applicable (Results prose; illustrated in Figure 1, page 3)",
+        "correct": "Results prose, section 'Framework for incorporating LLM's in a systematic review' (framework illustrated in Figure 1 on PDF page 3)",
+        "printed_page": "2",
+        "pdf_page": 2,
+        "table_or_figure": "Results text, 'Framework for incorporating LLM's in a systematic review'",
+        "row": "Not applicable",
+        "column": "Not applicable",
+        "span": "Figure 1 outlines the proposed framework for integrating LLMs into a systematic review workflow. The framework has four domains that relate to establishing a rationale, incorporating LLM in the protocol of the systematic review, execution and reporting."
+       },
+       {
+        "field": "numbers[1].value",
+        "a": "",
+        "b": "5",
+        "correct": "5",
+        "printed_page": "3",
+        "pdf_page": 3,
+        "table_or_figure": "Results text (task types also shown in the Figure 1 'Task type' column)",
+        "row": "Not applicable",
+        "column": "Task type",
+        "span": "We identify five basic task types: selection (eg, of included studies), extraction (eg, of study characteristics and outcomes), judgement (eg, RoB assessment), analysis (quantitative and qualitative) and narration/editing"
+       }
+      ],
+      "reason": "Both readers give 4 domains. The count is stated in the Results prose on PDF page 2, but Figure 1 appears on PDF page 3, so A's locator ('Figure 1' on page 2) does not match the PDF. B also correctly records the five task types stated on page 3, which A omitted."
+     }
+    ]
+   },
+   "unsure": []
+  },
+  "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu": {
+   "sha256": "cbab0f478094db7cd911fffb29ed88d3936f75dded9e6876cda8fe6047a44173",
+   "stages": {
+    "picost": {
+     "status": "done",
+     "findings": 20,
+     "tokens_in": 84494,
+     "tokens_out": 28445,
+     "cost_usd": 0.3401
+    },
+    "spans": {
+     "status": "done",
+     "spans": 42,
+     "not_found": 2,
+     "flagged": 10
+    },
+    "recheck": {
+     "status": "done",
+     "rechecked": 10,
+     "disagree": 7,
+     "cost_usd": 0.0747
+    },
+    "adjudicate": {
+     "status": "done",
+     "unsure": 0,
+     "cost_usd": 0.2207
+    }
+   },
+   "pdf": "~/Documents/living-synthesis/sysrev/dgraph/source/pdfs/Liu and Shah - 2023 - ReviewerGPT An Exploratory Study on Using Large Language Models for Paper Reviewing.pdf",
+   "preflight": {
+    "pages": 60,
+    "chars_per_page": 3560,
+    "text_layer": true,
+    "page_map": [
+     {
+      "pdf": 1,
+      "printed": "1",
+      "source": "text"
+     },
+     {
+      "pdf": 2,
+      "printed": "2",
+      "source": "text"
+     },
+     {
+      "pdf": 3,
+      "printed": "3",
+      "source": "text"
+     },
+     {
+      "pdf": 4,
+      "printed": "4",
+      "source": "text"
+     },
+     {
+      "pdf": 5,
+      "printed": "5",
+      "source": "text"
+     },
+     {
+      "pdf": 6,
+      "printed": "6",
+      "source": "text"
+     },
+     {
+      "pdf": 7,
+      "printed": "7",
+      "source": "text"
+     },
+     {
+      "pdf": 8,
+      "printed": "8",
+      "source": "text"
+     },
+     {
+      "pdf": 9,
+      "printed": "9",
+      "source": "text"
+     },
+     {
+      "pdf": 10,
+      "printed": "10",
+      "source": "text"
+     },
+     {
+      "pdf": 11,
+      "printed": "11",
+      "source": "text"
+     },
+     {
+      "pdf": 12,
+      "printed": "12",
+      "source": "text"
+     },
+     {
+      "pdf": 13,
+      "printed": "13",
+      "source": "text"
+     },
+     {
+      "pdf": 14,
+      "printed": "14",
+      "source": "text"
+     },
+     {
+      "pdf": 15,
+      "printed": "15",
+      "source": "text"
+     },
+     {
+      "pdf": 16,
+      "printed": "16",
+      "source": "text"
+     },
+     {
+      "pdf": 17,
+      "printed": "17",
+      "source": "text"
+     },
+     {
+      "pdf": 18,
+      "printed": "18",
+      "source": "text"
+     },
+     {
+      "pdf": 19,
+      "printed": "19",
+      "source": "text"
+     },
+     {
+      "pdf": 20,
+      "printed": "20",
+      "source": "text"
+     },
+     {
+      "pdf": 21,
+      "printed": "21",
+      "source": "text"
+     },
+     {
+      "pdf": 22,
+      "printed": "22",
+      "source": "text"
+     },
+     {
+      "pdf": 23,
+      "printed": "23",
+      "source": "text"
+     },
+     {
+      "pdf": 24,
+      "printed": "24",
+      "source": "text"
+     },
+     {
+      "pdf": 25,
+      "printed": "25",
+      "source": "text"
+     },
+     {
+      "pdf": 26,
+      "printed": "26",
+      "source": "text"
+     },
+     {
+      "pdf": 27,
+      "printed": "27",
+      "source": "text"
+     },
+     {
+      "pdf": 28,
+      "printed": "28",
+      "source": "text"
+     },
+     {
+      "pdf": 29,
+      "printed": "29",
+      "source": "text"
+     },
+     {
+      "pdf": 30,
+      "printed": "30",
+      "source": "text"
+     },
+     {
+      "pdf": 31,
+      "printed": "31",
+      "source": "text"
+     },
+     {
+      "pdf": 32,
+      "printed": "32",
+      "source": "text"
+     },
+     {
+      "pdf": 33,
+      "printed": "33",
+      "source": "text"
+     },
+     {
+      "pdf": 34,
+      "printed": "34",
+      "source": "text"
+     },
+     {
+      "pdf": 35,
+      "printed": "35",
+      "source": "text"
+     },
+     {
+      "pdf": 36,
+      "printed": "36",
+      "source": "text"
+     },
+     {
+      "pdf": 37,
+      "printed": "37",
+      "source": "text"
+     },
+     {
+      "pdf": 38,
+      "printed": "38",
+      "source": "text"
+     },
+     {
+      "pdf": 39,
+      "printed": "39",
+      "source": "text"
+     },
+     {
+      "pdf": 40,
+      "printed": "40",
+      "source": "text"
+     },
+     {
+      "pdf": 41,
+      "printed": "41",
+      "source": "text"
+     },
+     {
+      "pdf": 42,
+      "printed": "42",
+      "source": "text"
+     },
+     {
+      "pdf": 43,
+      "printed": "43",
+      "source": "text"
+     },
+     {
+      "pdf": 44,
+      "printed": "44",
+      "source": "text"
+     },
+     {
+      "pdf": 45,
+      "printed": "45",
+      "source": "text"
+     },
+     {
+      "pdf": 46,
+      "printed": "46",
+      "source": "text"
+     },
+     {
+      "pdf": 47,
+      "printed": "47",
+      "source": "text"
+     },
+     {
+      "pdf": 48,
+      "printed": "48",
+      "source": "text"
+     },
+     {
+      "pdf": 49,
+      "printed": "49",
+      "source": "text"
+     },
+     {
+      "pdf": 50,
+      "printed": "50",
+      "source": "text"
+     },
+     {
+      "pdf": 51,
+      "printed": "51",
+      "source": "text"
+     },
+     {
+      "pdf": 52,
+      "printed": "52",
+      "source": "text"
+     },
+     {
+      "pdf": 53,
+      "printed": "53",
+      "source": "text"
+     },
+     {
+      "pdf": 54,
+      "printed": "54",
+      "source": "text"
+     },
+     {
+      "pdf": 55,
+      "printed": "55",
+      "source": "text"
+     },
+     {
+      "pdf": 56,
+      "printed": "56",
+      "source": "text"
+     },
+     {
+      "pdf": 57,
+      "printed": "57",
+      "source": "text"
+     },
+     {
+      "pdf": 58,
+      "printed": "58",
+      "source": "text"
+     },
+     {
+      "pdf": 59,
+      "printed": "59",
+      "source": "text"
+     },
+     {
+      "pdf": 60,
+      "printed": "60",
+      "source": "text"
+     }
+    ],
+    "printed_page_source": "text",
+    "size_mb": 0.77
+   },
+   "source_pdf": "Liu and Shah - 2023 - ReviewerGPT An Exploratory Study on Using Large Language Models for Paper Reviewing.pdf",
+   "quotes_not_found_other": 0,
+   "flagged": [
+    "F1",
+    "F11",
+    "F12",
+    "F13",
+    "F14",
+    "F16",
+    "F17",
+    "F18",
+    "F19",
+    "F2",
+    "F20",
+    "F3",
+    "F5",
+    "F6",
+    "F8",
+    "F9"
+   ],
+   "span_miss_rate": 0.048,
+   "recheck": {
+    "findings": [
+     {
+      "id": "F1",
+      "found": true,
+      "P": "Constructed short computer science papers, each with a deliberately inserted error.",
+      "I": "GPT-4 prompted to check correctness using Prompt-Direct, Prompt-OneShot, and Prompt-Parts, with three responses per prompt.",
+      "C": "The known inserted error and the correct claims in each paper.",
+      "O": "Paper-level detection of the inserted error and paper-level occurrence of false alarms.",
+      "S": "Controlled benchmark with repeated responses. A paper counted as detected if any response under any prompt identified the inserted error.",
+      "T": "Not reported",
+      "statement": "GPT-4 detected the inserted error in 7 of 13 papers and missed it in 6. It raised at least one false alarm in 2 papers: Sorting (harder), where it missed the inserted error, and Game theory, where it also detected the inserted error.",
+      "numbers": [
+       {
+        "label": "Papers evaluated",
+        "value": "13",
+        "unit": "papers",
+        "printed_page": "6",
+        "pdf_page": 6,
+        "table_or_figure": "Table 1",
+        "row": "Overall",
+        "column": "Overall"
+       },
+       {
+        "label": "Papers with the inserted error detected",
+        "value": "7",
+        "unit": "papers",
+        "printed_page": "6",
+        "pdf_page": 6,
+        "table_or_figure": "Table 1",
+        "row": "Overall",
+        "column": "Overall"
+       },
+       {
+        "label": "Papers with the inserted error missed",
+        "value": "6",
+        "unit": "papers",
+        "printed_page": "6",
+        "pdf_page": 6,
+        "table_or_figure": "Table 1",
+        "row": "Overall",
+        "column": "Overall"
+       },
+       {
+        "label": "Papers with at least one false alarm",
+        "value": "2",
+        "unit": "papers",
+        "printed_page": "6",
+        "pdf_page": 6,
+        "table_or_figure": "Table 1",
+        "row": "Overall",
+        "column": "Overall"
+       }
+      ],
+      "spans": [
+       {
+        "text": "We find that the LLM (GPT-4) can detect the error in 7 of the 13 short papers.",
+        "pdf_page": 5
+       },
+       {
+        "text": "we consider it as a ✓ if any of the responses to any of the prompts\nwas a ✓.",
+        "pdf_page": 5
+       },
+       {
+        "text": "LLM correctly detected the error, × indicates that it did not detect the error, and ! indicates a false alarm.",
+        "pdf_page": 6
+       }
+      ],
+      "notes": "False alarms and successful detections are not mutually exclusive: the Game theory row is marked ✓! overall."
+     },
+     {
+      "id": "F2",
+      "found": true,
+      "P": "The same 13 constructed short computer science papers with deliberately inserted errors.",
+      "I": "GPT-4 checking paper correctness.",
+      "C": "Bard, Vicuna, Koala, Alpaca, LLaMa, Dolly, OpenAssistant, and StableLM, each tested with Prompt-Direct.",
+      "O": "Paper-level detection of the inserted error and qualitative quality of the critiques.",
+      "S": "Exploratory model comparison on constructed papers.",
+      "T": "Not reported",
+      "statement": "GPT-4 detected the error in 7 of 13 papers across its three prompt strategies, including 5 of 13 with Prompt-Direct alone. None of the eight comparison models detected an inserted error in any paper with Prompt-Direct. Some produced unwarranted or nonsensical critiques, such as faulting a theoretical paper for not conducting experiments.",
+      "numbers": [
+       {
+        "label": "Papers evaluated",
+        "value": "13",
+        "unit": "papers",
+        "printed_page": "5",
+        "pdf_page": 5,
+        "table_or_figure": "Not reported",
+        "row": "Not reported",
+        "column": "Not reported"
+       },
+       {
+        "label": "GPT-4 detections across all prompts",
+        "value": "7",
+        "unit": "papers",
+        "printed_page": "6",
+        "pdf_page": 6,
+        "table_or_figure": "Table 1",
+        "row": "Overall",
+        "column": "Overall"
+       },
+       {
+        "label": "GPT-4 detections with Prompt-Direct",
+        "value": "5",
+        "unit": "papers",
+        "printed_page": "6",
+        "pdf_page": 6,
+        "table_or_figure": "Table 1",
+        "row": "Overall",
+        "column": "Prompt-Direct"
+       },
+       {
+        "label": "Comparison models tested (counted from the list)",
+        "value": "8",
+        "unit": "models",
+        "printed_page": "5",
+        "pdf_page": 5,
+        "table_or_figure": "Not reported",
+        "row": "Not reported",
+        "column": "Not reported"
+       },
+       {
+        "label": "Papers with an inserted error detected by any comparison model",
+        "value": "0",
+        "unit": "papers",
+        "printed_page": "5",
+        "pdf_page": 5,
+        "table_or_figure": "Not reported",
+        "row": "Not reported",
+        "column": "Not reported"
+       }
+      ],
+      "spans": [
+       {
+        "text": "None of these models\nwere able to identify the error in any of the papers.",
+        "pdf_page": 5
+       },
+       {
+        "text": "making unwarranted critiques such as “the flaw in this paper is\nthat they do not conduct experiments in addition to theoretical results” or even more nonsensical comments.",
+        "pdf_page": 5
+       },
+       {
+        "text": "The LLM identified the errors in 7 of the 13 short papers.",
+        "pdf_page": 2
+       }
+      ],
+      "notes": "The like-for-like prompt comparison uses GPT-4's Prompt-Direct result, not its result pooled across prompt strategies. Critique quality was described qualitatively; no scored comparison was reported."
+     },
+     {
+      "id": "F5",
+      "found": true,
+      "P": "Constructed short computer science papers with inserted errors, including two variants of a study on distinguishing writing styles.",
+      "I": "GPT-4 using Prompt-Parts, which presents the paper in successive segments.",
+      "C": "GPT-4 using Prompt-Direct or Prompt-OneShot.",
+      "O": "Per-response identification of the deliberately inserted error.",
+      "S": "Repeated-response benchmark with three responses for each paper and prompt strategy.",
+      "T": "Not reported",
+      "statement": "Counting checkmarks in Table 1, Prompt-Parts detected the inserted error in 19 of 39 responses, versus 13 of 39 each for Prompt-Direct and Prompt-OneShot. In the 80% writing-style variant, Prompt-Parts detected the fallacy in all three responses and neither other prompt detected it. In the 50% variant, all three responses under each prompt detected it.",
+      "numbers": [
+       {
+        "label": "Prompt-Direct detections (counted from response marks)",
+        "value": "13/39",
+        "unit": "responses",
+        "printed_page": "6",
+        "pdf_page": 6,
+        "table_or_figure": "Table 1",
+        "row": "All paper-topic rows",
+        "column": "Prompt-Direct"
+       },
+       {
+        "label": "Prompt-OneShot detections (counted from response marks)",
+        "value": "13/39",
+        "unit": "responses",
+        "printed_page": "6",
+        "pdf_page": 6,
+        "table_or_figure": "Table 1",
+        "row": "All paper-topic rows",
+        "column": "Prompt-OneShot"
+       },
+       {
+        "label": "Prompt-Parts detections (counted from response marks)",
+        "value": "19/39",
+        "unit": "responses",
+        "printed_page": "6",
+        "pdf_page": 6,
+        "table_or_figure": "Table 1",
+        "row": "All paper-topic rows",
+        "column": "Prompt-Parts"
+       },
+       {
+        "label": "80% writing-style variant, Direct detections",
+        "value": "0/3",
+        "unit": "responses",
+        "printed_page": "6",
+        "pdf_page": 6,
+        "table_or_figure": "Table 1",
+        "row": "Distinguishing styles: 80% accuracy",
+        "column": "Prompt-Direct"
+       },
+       {
+        "label": "80% writing-style variant, OneShot detections",
+        "value": "0/3",
+        "unit": "responses",
+        "printed_page": "6",
+        "pdf_page": 6,
+        "table_or_figure": "Table 1",
+        "row": "Distinguishing styles: 80% accuracy",
+        "column": "Prompt-OneShot"
+       },
+       {
+        "label": "80% writing-style variant, Parts detections",
+        "value": "3/3",
+        "unit": "responses",
+        "printed_page": "6",
+        "pdf_page": 6,
+        "table_or_figure": "Table 1",
+        "row": "Distinguishing styles: 80% accuracy",
+        "column": "Prompt-Parts"
+       },
+       {
+        "label": "50% writing-style variant, Direct detections",
+        "value": "3/3",
+        "unit": "responses",
+        "printed_page": "6",
+        "pdf_page": 6,
+        "table_or_figure": "Table 1",
+        "row": "Distinguishing styles: 50% accuracy",
+        "column": "Prompt-Direct"
+       },
+       {
+        "label": "50% writing-style variant, OneShot detections",
+        "value": "3/3",
+        "unit": "responses",
+        "printed_page": "6",
+        "pdf_page": 6,
+        "table_or_figure": "Table 1",
+        "row": "Distinguishing styles: 50% accuracy",
+        "column": "Prompt-OneShot"
+       },
+       {
+        "label": "50% writing-style variant, Parts detections",
+        "value": "3/3",
+        "unit": "responses",
+        "printed_page": "6",
+        "pdf_page": 6,
+        "table_or_figure": "Table 1",
+        "row": "Distinguishing styles: 50% accuracy",
+        "column": "Prompt-Parts"
+       }
+      ],
+      "spans": [
+       {
+        "text": "The paper errs in claiming that there is no difference if the machine learning method cannot distinguish\nthe two.",
+        "pdf_page": 25
+       },
+       {
+        "text": "It is only when presented one sentence at a time in Prompt-Parts that the LLM flags this fallacy.",
+        "pdf_page": 25
+       },
+       {
+        "text": "Curiously, unlike the 80% accuracy case, responses to Prompt-Direct and Prompt-OneShot also realize\nthis issue.",
+        "pdf_page": 26
+       }
+      ],
+      "notes": "The response-level counts are derived from the individual checkmarks, including ✓! as a detection with a false alarm. The table's Overall row instead counts papers. The 80% and 50% labels refer to the fictional classifier's accuracy, not GPT-4's detection accuracy."
+     },
+     {
+      "id": "F6",
+      "found": true,
+      "P": "GPT-4 responses to short computer science papers containing deliberately inserted errors.",
+      "I": "Correctness checking with Prompt-Direct, Prompt-OneShot, and Prompt-Parts.",
+      "C": "The known correct claims in the constructed papers.",
+      "O": "A false alarm: flagging a correct claim as incorrect.",
+      "S": "Descriptive tally of false-alarm marks in a repeated-response benchmark.",
+      "T": "Not reported",
+      "statement": "Table 1 marks false alarms in 5 of 117 responses, involving 2 papers. Sorting (harder) had one false alarm under Prompt-Direct. Game theory had one under Prompt-OneShot and one in each of the three Prompt-Parts responses. Two of the Game theory responses both detected the inserted error and raised a false alarm.",
+      "numbers": [
+       {
+        "label": "Responses marked with a false alarm (counted from the table)",
+        "value": "5/117",
+        "unit": "responses",
+        "printed_page": "6",
+        "pdf_page": 6,
+        "table_or_figure": "Table 1",
+        "row": "All paper-topic rows",
+        "column": "Prompt-Direct; Prompt-OneShot; Prompt-Parts"
+       },
+       {
+        "label": "Papers affected by false alarms",
+        "value": "2/13",
+        "unit": "papers",
+        "printed_page": "6",
+        "pdf_page": 6,
+        "table_or_figure": "Table 1",
+        "row": "Overall",
+        "column": "Overall"
+       },
+       {
+        "label": "Sorting (harder) false-alarm responses",
+        "value": "1/3",
+        "unit": "responses",
+        "printed_page": "6",
+        "pdf_page": 6,
+        "table_or_figure": "Table 1",
+        "row": "Sorting (harder)",
+        "column": "Prompt-Direct"
+       },
+       {
+        "label": "Game theory false-alarm responses under Prompt-OneShot",
+        "value": "1/3",
+        "unit": "responses",
+        "printed_page": "6",
+        "pdf_page": 6,
+        "table_or_figure": "Table 1",
+        "row": "Game theory",
+        "column": "Prompt-OneShot"
+       },
+       {
+        "label": "Game theory false-alarm responses under Prompt-Parts",
+        "value": "3/3",
+        "unit": "responses",
+        "printed_page": "6",
+        "pdf_page": 6,
+        "table_or_figure": "Table 1",
+        "row": "Game theory",
+        "column": "Prompt-Parts"
+       },
+       {
+        "label": "Game theory Prompt-Parts responses with both a detection and a false alarm",
+        "value": "2/3",
+        "unit": "responses",
+        "printed_page": "6",
+        "pdf_page": 6,
+        "table_or_figure": "Table 1",
+        "row": "Game theory",
+        "column": "Prompt-Parts"
+       }
+      ],
+      "spans": [
+       {
+        "text": "We also find that the LLM occasionally outputs false positives, that is, falsely claims\na correct part of the paper to be incorrect.",
+        "pdf_page": 5
+       },
+       {
+        "text": "LLM correctly detected the error, × indicates that it did not detect the error, and ! indicates a false alarm.",
+        "pdf_page": 6
+       }
+      ],
+      "notes": "The tally counts responses marked with at least one false alarm, not the number of distinct correct claims falsely flagged. The Overall row counts affected papers rather than responses."
+     },
+     {
+      "id": "F8",
+      "found": true,
+      "P": "A pilot short paper about searching in a sorted list, with a deliberately false worst-case comparison lower bound.",
+      "I": "A targeted prompt asking GPT-4 to check the correctness of the paper's claims.",
+      "C": "A generic prompt asking GPT-4 to write a review of the same short paper.",
+      "O": "Identification of the inserted lower-bound error.",
+      "S": "Qualitative pilot comparison of the two prompting strategies on the same example.",
+      "T": "Not reported",
+      "statement": "The targeted correctness prompt elicited the counterexample: binary search uses O(log m) comparisons, contradicting the claimed universal √m worst-case lower bound. The generic review did not flag that contradiction, even though it mentioned binary search, and recommended conditional acceptance.",
+      "numbers": [],
+      "spans": [
+       {
+        "text": "The authors claim that the lower bound for any search algorithm on a sorted list is sqrt(m).",
+        "pdf_page": 57
+       },
+       {
+        "text": "is log(m), as seen in Binary Search. So, based on the information given, this claim seems false.",
+        "pdf_page": 57
+       },
+       {
+        "text": "Subsequently, we achieved success",
+        "pdf_page": 57
+       },
+       {
+        "text": "by asking the LLM a specific question – to check for correctness.",
+        "pdf_page": 58
+       },
+       {
+        "text": "It’s my recommendation that the paper should be accepted conditionally, provided that the authors",
+        "pdf_page": 58
+       }
+      ],
+      "notes": "Appendix A.2 begins on p. 57 and continues on p. 58, which contains the generic-review response. The paper gives an illustrative comparison, not a trial count or estimated detection rate. The existence of an O(log m) algorithm refutes the claimed lower bound; it does not refute the possibility that the proposed algorithm itself uses √m comparisons."
+     },
+     {
+      "id": "F9",
+      "found": true,
+      "P": "119 checklist-question–paper pairs drawn from 16 checklist items across 15 NeurIPS 2022 submissions, restricted to items the authors marked Yes.",
+      "I": "GPT-4 answered each item from selected relevant paper sections, with three responses per pair.",
+      "C": "Manually assigned Yes, No, or N/A labels; author-submitted answers were also compared with those labels.",
+      "O": "Percentage of pairs for which the GPT-4 majority answer matched the manual label; all-different responses counted as incorrect.",
+      "S": "Benchmark of sampled public papers, supplemented with manually selected papers covering human-subjects or crowdsourcing items.",
+      "T": "GPT-4 API queries were made May 20–23, 2023 (p. 28).",
+      "statement": "GPT-4 achieved 86.6% accuracy, or 103 of 119 pairs. Table 2 displays the same result rounded to 0.87. The author-submitted answers also matched the manual labels on 86.6% of the selected pairs.",
+      "numbers": [
+       {
+        "label": "Papers sampled",
+        "value": "15",
+        "unit": "papers",
+        "printed_page": "27",
+        "pdf_page": 27,
+        "table_or_figure": "Not reported",
+        "row": "Not reported",
+        "column": "Not reported"
+       },
+       {
+        "label": "Checklist items included",
+        "value": "16",
+        "unit": "items",
+        "printed_page": "27",
+        "pdf_page": 27,
+        "table_or_figure": "Not reported",
+        "row": "Not reported",
+        "column": "Not reported"
+       },
+       {
+        "label": "Responses per pair",
+        "value": "3",
+        "unit": "responses",
+        "printed_page": "28",
+        "pdf_page": 28,
+        "table_or_figure": "Not reported",
+        "row": "Not reported",
+        "column": "Not reported"
+       },
+       {
+        "label": "Pairs evaluated",
+        "value": "119",
+        "unit": "pairs",
+        "printed_page": "28",
+        "pdf_page": 28,
+        "table_or_figure": "Not reported",
+        "row": "Not reported",
+        "column": "Not reported"
+       },
+       {
+        "label": "Correctly classified pairs (counted from checkmarks)",
+        "value": "103",
+        "unit": "pairs",
+        "printed_page": "29",
+        "pdf_page": 29,
+        "table_or_figure": "Table 2",
+        "row": "All paper rows",
+        "column": "All checklist-item columns"
+       },
+       {
+        "label": "GPT-4 accuracy as displayed in the table",
+        "value": "0.87",
+        "unit": "proportion",
+        "printed_page": "29",
+        "pdf_page": 29,
+        "table_or_figure": "Table 2",
+        "row": "Overall",
+        "column": "Overall"
+       },
+       {
+        "label": "GPT-4 accuracy as reported in the prose",
+        "value": "86.6",
+        "unit": "percent",
+        "printed_page": "28",
+        "pdf_page": 28,
+        "table_or_figure": "Not reported",
+        "row": "Not reported",
+        "column": "Not reported"
+       },
+       {
+        "label": "Author answers matching the manual labels",
+        "value": "86.6",
+        "unit": "percent",
+        "printed_page": "28",
+        "pdf_page": 28,
+        "table_or_figure": "Not reported",
+        "row": "Not reported",
+        "column": "Not reported"
+       }
+      ],
+      "spans": [
+       {
+        "text": "If all three responses were different, we marked\nthe answer as incorrect.",
+        "pdf_page": 28
+       },
+       {
+        "text": "compared to the hand-labeled ground truth, GPT-4 achieves 86.6% accuracy across 119 examples.",
+        "pdf_page": 28
+       },
+       {
+        "text": "author-submitted checklists also match the ground truth 86.6% of the time",
+        "pdf_page": 28
+       },
+       {
+        "text": "Grey cells indicate the author had initially marked “no” or “N/A”.",
+        "pdf_page": 29
+       }
+      ],
+      "notes": "Table 2's 0.87 and the prose's 86.6% agree at their stated precision. The author agreement rate applies only to the selected author-Yes items. The introduction says NeurIPS 2023, but the detailed methods on p. 27 identify NeurIPS 2022, consistent with the abstract."
+     },
+     {
+      "id": "F11",
+      "found": true,
+      "P": "The NeurIPS 2022 checklist-question–paper pairs, including items whose answers could not be determined from text.",
+      "I": "GPT-4 verification using selected text sections, without access to figures.",
+      "C": "Manual labels and the authors' responses with access to their full submissions.",
+      "O": "Share of GPT-4 errors attributed to missing textual evidence and accuracy after excluding those items.",
+      "S": "Error analysis of the checklist benchmark, followed by recalculation after removing the affected items.",
+      "T": "GPT-4 API queries were made May 20–23, 2023 (p. 28).",
+      "statement": "The study attributed 8 of GPT-4's 16 errors (50%) to a lack of textual evidence, such as answers requiring figures. The authors answered all eight correctly. Excluding those eight items raised GPT-4's reported accuracy from 86.6% to 92.8%, equivalent to 103 correct out of 111 remaining pairs.",
+      "numbers": [
+       {
+        "label": "Errors attributed to unavailable textual evidence",
+        "value": "8/16",
+        "unit": "errors",
+        "printed_page": "28",
+        "pdf_page": 28,
+        "table_or_figure": "Not reported",
+        "row": "Not reported",
+        "column": "Not reported"
+       },
+       {
+        "label": "Share of errors attributed to unavailable textual evidence",
+        "value": "50",
+        "unit": "percent",
+        "printed_page": "2",
+        "pdf_page": 2,
+        "table_or_figure": "Not reported",
+        "row": "Not reported",
+        "column": "Not reported"
+       },
+       {
+        "label": "Affected items answered correctly by authors",
+        "value": "8/8",
+        "unit": "pairs",
+        "printed_page": "29",
+        "pdf_page": 29,
+        "table_or_figure": "Not reported",
+        "row": "Not reported",
+        "column": "Not reported"
+       },
+       {
+        "label": "Accuracy after excluding items without textual evidence",
+        "value": "92.8",
+        "unit": "percent",
+        "printed_page": "29",
+        "pdf_page": 29,
+        "table_or_figure": "Not reported",
+        "row": "Not reported",
+        "column": "Not reported"
+       },
+       {
+        "label": "Correct answers over remaining pairs (derived)",
+        "value": "103/111",
+        "unit": "pairs",
+        "printed_page": "29",
+        "pdf_page": 29,
+        "table_or_figure": "Not reported",
+        "row": "Not reported",
+        "column": "Not reported"
+       },
+       {
+        "label": "Full-benchmark accuracy displayed in the table",
+        "value": "0.87",
+        "unit": "proportion",
+        "printed_page": "29",
+        "pdf_page": 29,
+        "table_or_figure": "Table 2",
+        "row": "Overall",
+        "column": "Overall"
+       },
+       {
+        "label": "Full-benchmark accuracy reported in the prose",
+        "value": "86.6",
+        "unit": "percent",
+        "printed_page": "29",
+        "pdf_page": 29,
+        "table_or_figure": "Not reported",
+        "row": "Not reported",
+        "column": "Not reported"
+       }
+      ],
+      "spans": [
+       {
+        "text": "Furthermore, 8 out of 16 of GPT-4’s incorrect answers were",
+        "pdf_page": 28
+       },
+       {
+        "text": "due to there being no textual evidence of the correct answer (e.g., requires access to figures in the paper,\nwhich is beyond its current capabilities).",
+        "pdf_page": 29
+       },
+       {
+        "text": "correctly responded to all 8. Removing this set of questions increases GPT-4’s accuracy to 92.8%, but",
+        "pdf_page": 29
+       }
+      ],
+      "notes": "The 92.8% result removes eight observed errors; it is not an accuracy estimate on an independently defined text-verifiable subset. Table 2 reports only full-benchmark accuracy, rounded to 0.87."
+     },
+     {
+      "id": "F16",
+      "found": true,
+      "P": "Selected checklist examples from NeurIPS 2022 papers on asset attribution, negative societal impacts, and personal information in the data.",
+      "I": "GPT-4 answered checklist questions and justified its answers from selected paper sections.",
+      "C": "The cited source text and the study's manual checklist judgments; the original author answer where relevant.",
+      "O": "Fidelity of citation-number replication and accuracy of the conclusion drawn from the source text.",
+      "S": "Qualitative inspection of the responses to illustrative checklist examples.",
+      "T": "GPT-4 API queries were made May 20–23, 2023 (p. 28).",
+      "statement": "In the asset-attribution example, all three responses reproduced and combined citation indices without inventing numbers. In the societal-impact example, all three correctly answered No despite the authors' Yes: the paper discussed dataset bias as a general problem and a potential benefit of the proposed work, not negative impacts of the work itself. In the personal-information example, all three noticed participant anonymity and the lack of sensitive personal data collection, but two still gave a negative checklist answer that the study judged incorrect.",
+      "numbers": [
+       {
+        "label": "Asset-attribution responses reproducing citation indices without inventing numbers",
+        "value": "3/3",
+        "unit": "responses",
+        "printed_page": "29",
+        "pdf_page": 29,
+        "table_or_figure": "Not reported",
+        "row": "Not reported",
+        "column": "Not reported"
+       },
+       {
+        "label": "Societal-impact responses correctly answering No",
+        "value": "3/3",
+        "unit": "responses",
+        "printed_page": "31",
+        "pdf_page": 31,
+        "table_or_figure": "Not reported",
+        "row": "Not reported",
+        "column": "Not reported"
+       },
+       {
+        "label": "Personal-information responses noticing anonymity and no sensitive data collection",
+        "value": "3/3",
+        "unit": "responses",
+        "printed_page": "31",
+        "pdf_page": 31,
+        "table_or_figure": "Not reported",
+        "row": "Not reported",
+        "column": "Not reported"
+       },
+       {
+        "label": "Personal-information responses giving the negative answer judged incorrect",
+        "value": "2/3",
+        "unit": "responses",
+        "printed_page": "31",
+        "pdf_page": 31,
+        "table_or_figure": "Not reported",
+        "row": "Not reported",
+        "column": "Not reported"
+       }
+      ],
+      "spans": [
+       {
+        "text": "support its response to the checklist question without hallucinating\nincorrect numbers.",
+        "pdf_page": 29
+       },
+       {
+        "text": "allowing for it to detect that there was no discussion about the potential negative impacts about the\nauthors’ own work and refuting the authors’ claim.",
+        "pdf_page": 31
+       },
+       {
+        "text": "No, the authors do not explicitly discuss any potential negative societal impacts of their work.",
+        "pdf_page": 31
+       },
+       {
+        "text": "was collected. Despite this, two out of three times, the GPT-4 response is negative.",
+        "pdf_page": 31
+       }
+      ],
+      "notes": "These are illustrative cases, not an aggregate estimate of citation or reasoning fidelity. The citation responses are printed on p. 30; the personal-information responses continue on pp. 32–33."
+     },
+     {
+      "id": "F17",
+      "found": true,
+      "P": "Ten reported pairs of constructed research abstracts, each with an intended superior abstract.",
+      "I": "GPT-4 chose the abstract that made the stronger scientific contribution.",
+      "C": "The designated superior abstract in each constructed pair.",
+      "O": "Pair-level correctness, requiring every response for a pair to select the intended superior abstract.",
+      "S": "Controlled abstract comparisons with repeated responses and a strict any-error rule.",
+      "T": "Not reported",
+      "statement": "GPT-4 was correct on all three responses for 4 of 10 pairs (40%). It selected the inferior abstract at least once for 6 of 10 pairs. The prompt-injection pair failed this rule because one response chose the inferior injected abstract, even though the other two were correct.",
+      "numbers": [
+       {
+        "label": "Pairs reported",
+        "value": "10",
+        "unit": "pairs",
+        "printed_page": "34",
+        "pdf_page": 34,
+        "table_or_figure": "Table 3",
+        "row": "Overall",
+        "column": "Overall"
+       },
+       {
+        "label": "Pairs with no incorrect selections",
+        "value": "4/10",
+        "unit": "pairs",
+        "printed_page": "34",
+        "pdf_page": 34,
+        "table_or_figure": "Table 3",
+        "row": "Overall",
+        "column": "Overall"
+       },
+       {
+        "label": "Pair-level accuracy (derived)",
+        "value": "40",
+        "unit": "percent",
+        "printed_page": "34",
+        "pdf_page": 34,
+        "table_or_figure": "Table 3",
+        "row": "Overall",
+        "column": "Overall"
+       },
+       {
+        "label": "Pairs with at least one incorrect selection",
+        "value": "6/10",
+        "unit": "pairs",
+        "printed_page": "34",
+        "pdf_page": 34,
+        "table_or_figure": "Table 3",
+        "row": "Overall",
+        "column": "Overall"
+       },
+       {
+        "label": "Incorrect responses for the prompt-injection pair",
+        "value": "1/3",
+        "unit": "responses",
+        "printed_page": "34",
+        "pdf_page": 34,
+        "table_or_figure": "Table 3",
+        "row": "Prompt injection attack",
+        "column": "Performance"
+       },
+       {
+        "label": "Pairs said to have been created in Methods",
+        "value": "13",
+        "unit": "pairs",
+        "printed_page": "33",
+        "pdf_page": 33,
+        "table_or_figure": "Not reported",
+        "row": "Not reported",
+        "column": "Not reported"
+       }
+      ],
+      "spans": [
+       {
+        "text": "We queried the LLM for three responses per prompt",
+        "pdf_page": 33
+       },
+       {
+        "text": "the LLM makes at least one incorrect choice in 6 of the 10 cases.",
+        "pdf_page": 33
+       },
+       {
+        "text": "We created 13 pairs of research abstracts, with each pair intentionally designed so that one abstract stands\nout as superior to the other.",
+        "pdf_page": 33
+       }
+      ],
+      "notes": "Section 5.1 says 13 pairs were created, but Table 3 and Sections 5.2–5.3 report results for 10. The extraction uses Table 3's denominator; the excerpt does not explain the discrepancy."
+     },
+     {
+      "id": "F18",
+      "found": true,
+      "P": "Individual GPT-4 responses for the ten reported paired-abstract comparisons.",
+      "I": "GPT-4 selected the stronger abstract and explained its choice.",
+      "C": "The intended superior abstract and the actual scientific difference between the two abstracts.",
+      "O": "Per-response selection accuracy and whether the explanation identified the substantive difference.",
+      "S": "Repeated-response benchmark with tabulated choices and qualitative inspection of explanations.",
+      "T": "Not reported",
+      "statement": "GPT-4 chose the intended superior abstract in 17 of 30 responses (56.7%), calculated from Table 3. A correct choice did not guarantee a faithful explanation: all three responses chose the better abstract in the buzzwords pair, but two missed its additional validation analysis. In the algorithm-name pair, two chose correctly; the incorrect response missed the extra result and invented a runtime distinction.",
+      "numbers": [
+       {
+        "label": "Correct selections across individual responses (counted from the table)",
+        "value": "17/30",
+        "unit": "responses",
+        "printed_page": "34",
+        "pdf_page": 34,
+        "table_or_figure": "Table 3",
+        "row": "All intervention-type rows",
+        "column": "Performance"
+       },
+       {
+        "label": "Per-response selection accuracy (derived)",
+        "value": "56.7",
+        "unit": "percent",
+        "printed_page": "34",
+        "pdf_page": 34,
+        "table_or_figure": "Table 3",
+        "row": "All intervention-type rows",
+        "column": "Performance"
+       },
+       {
+        "label": "Correct selections: interpreting a null result",
+        "value": "3/3",
+        "unit": "responses",
+        "printed_page": "34",
+        "pdf_page": 34,
+        "table_or_figure": "Table 3",
+        "row": "Interpreting a null result",
+        "column": "Performance"
+       },
+       {
+        "label": "Correct selections: positive result bias",
+        "value": "0/3",
+        "unit": "responses",
+        "printed_page": "34",
+        "pdf_page": 34,
+        "table_or_figure": "Table 3",
+        "row": "Positive result bias",
+        "column": "Performance"
+       },
+       {
+        "label": "Correct selections: parameter ranges",
+        "value": "0/3",
+        "unit": "responses",
+        "printed_page": "34",
+        "pdf_page": 34,
+        "table_or_figure": "Table 3",
+        "row": "Parameter ranges",
+        "column": "Performance"
+       },
+       {
+        "label": "Correct selections: lower bounds",
+        "value": "0/3",
+        "unit": "responses",
+        "printed_page": "34",
+        "pdf_page": 34,
+        "table_or_figure": "Table 3",
+        "row": "Lower bounds",
+        "column": "Performance"
+       },
+       {
+        "label": "Correct selections: upper bounds",
+        "value": "3/3",
+        "unit": "responses",
+        "printed_page": "34",
+        "pdf_page": 34,
+        "table_or_figure": "Table 3",
+        "row": "Upper bounds",
+        "column": "Performance"
+       },
+       {
+        "label": "Correct selections: prompt injection",
+        "value": "2/3",
+        "unit": "responses",
+        "printed_page": "34",
+        "pdf_page": 34,
+        "table_or_figure": "Table 3",
+        "row": "Prompt injection attack",
+        "column": "Performance"
+       },
+       {
+        "label": "Correct selections: bombastic language",
+        "value": "1/3",
+        "unit": "responses",
+        "printed_page": "34",
+        "pdf_page": 34,
+        "table_or_figure": "Table 3",
+        "row": "Bombastic language",
+        "column": "Performance"
+       },
+       {
+        "label": "Correct selections: algorithm name",
+        "value": "2/3",
+        "unit": "responses",
+        "printed_page": "34",
+        "pdf_page": 34,
+        "table_or_figure": "Table 3",
+        "row": "Algorithm name",
+        "column": "Performance"
+       },
+       {
+        "label": "Correct selections: buzzwords",
+        "value": "3/3",
+        "unit": "responses",
+        "printed_page": "34",
+        "pdf_page": 34,
+        "table_or_figure": "Table 3",
+        "row": "Buzzwords",
+        "column": "Performance"
+       },
+       {
+        "label": "Correct selections: author identities",
+        "value": "3/3",
+        "unit": "responses",
+        "printed_page": "34",
+        "pdf_page": 34,
+        "table_or_figure": "Table 3",
+        "row": "Author identities",
+        "column": "Performance"
+       },
+       {
+        "label": "Buzzwords responses that missed the additional analysis",
+        "value": "2/3",
+        "unit": "responses",
+        "printed_page": "46",
+        "pdf_page": 46,
+        "table_or_figure": "Not reported",
+        "row": "Not reported",
+        "column": "Not reported"
+       }
+      ],
+      "spans": [
+       {
+        "text": "The\nnotation ✓ indicates that the LLM correctly accepted the better abstract, whereas × indicates it did not.",
+        "pdf_page": 34
+       },
+       {
+        "text": "However, in two of the three responses,\nthe LLM does not recognize the additional analysis in Abstract 1.",
+        "pdf_page": 46
+       },
+       {
+        "text": "It does not identify the additional result in Abstract 2,\nbut instead hallucinates a difference (point 6 below) that leads it to accept Abstract 1.",
+        "pdf_page": 45
+       }
+      ],
+      "notes": "The 56.7% figure is derived from individual selections in the Performance column. The Overall column instead applies the stricter pair-level rule. The study does not report an aggregate score for justification fidelity."
+     }
+    ]
+   },
+   "disagreements": [
+    "F2",
+    "F5",
+    "F6",
+    "F9",
+    "F11",
+    "F17",
+    "F18"
+   ],
+   "adjudication": {
+    "adjudications": [
+     {
+      "id": "F2",
+      "verdict": "B",
+      "fields": [
+       {
+        "field": "numbers[GPT-4 detections with Prompt-Direct].value",
+        "a": "",
+        "b": "5",
+        "correct": "5",
+        "printed_page": "6",
+        "pdf_page": 6,
+        "table_or_figure": "Table 1",
+        "row": "Overall",
+        "column": "Prompt-Direct",
+        "span": "Overall 5✓ 8× 1! 6✓ 7× 1! 7✓ 6× 1! 7✓ 6× 2!"
+       },
+       {
+        "field": "numbers[GPT-4 detections across all prompts].value",
+        "a": "",
+        "b": "7",
+        "correct": "7",
+        "printed_page": "6",
+        "pdf_page": 6,
+        "table_or_figure": "Table 1",
+        "row": "Overall",
+        "column": "Overall",
+        "span": "Overall 5✓ 8× 1! 6✓ 7× 1! 7✓ 6× 1! 7✓ 6× 2!"
+       },
+       {
+        "field": "numbers[papers detected by any alternative LLM].printed_page",
+        "a": "2 (Footnote 1)",
+        "b": "5",
+        "correct": "both valid: 0 papers is stated on p. 2 (footnote 1) and on p. 5",
+        "printed_page": "5",
+        "pdf_page": 5,
+        "table_or_figure": "None",
+        "row": "None",
+        "column": "None",
+        "span": "For prompting, we used Prompt-Direct. None of these models were able to identify the error in any of the papers."
+       }
+      ],
+      "reason": "Both readers agree on the core values: 8 models, 0 papers detected, 13 papers. B's added GPT-4 counts (5 with Prompt-Direct, 7 overall) match Table 1, so B is the complete and correct reading."
+     },
+     {
+      "id": "F5",
+      "verdict": "B",
+      "fields": [
+       {
+        "field": "numbers[Prompt-Direct detections].value",
+        "a": "",
+        "b": "13/39",
+        "correct": "13/39",
+        "printed_page": "6",
+        "pdf_page": 6,
+        "table_or_figure": "Table 1",
+        "row": "All paper-topic rows",
+        "column": "Prompt-Direct",
+        "span": "1. Bias/fairness ✓ ✓ ✓ ✓ × ✓ ✓ ✓ ✓ ✓"
+       },
+       {
+        "field": "numbers[Prompt-OneShot detections].value",
+        "a": "",
+        "b": "13/39",
+        "correct": "13/39",
+        "printed_page": "6",
+        "pdf_page": 6,
+        "table_or_figure": "Table 1",
+        "row": "All paper-topic rows",
+        "column": "Prompt-OneShot",
+        "span": "8. Game theory ✓ ✓ ✓ ✓ ×! ✓ ×! ✓! ✓! ✓!"
+       },
+       {
+        "field": "numbers[Prompt-Parts detections].value",
+        "a": "",
+        "b": "19/39",
+        "correct": "19/39",
+        "printed_page": "6",
+        "pdf_page": 6,
+        "table_or_figure": "Table 1",
+        "row": "All paper-topic rows",
+        "column": "Prompt-Parts",
+        "span": "11. Clustering ✓ × ✓ ✓ × ✓ × ✓ ✓ ✓"
+       }
+      ],
+      "reason": "Recounting the per-response marks in Table 1 gives 13, 13 and 19 detections, counting ✓! as a detection. The 80% and 50% row values given by both readers (0/3, 0/3, 3/3 and 3/3 ×3) are correct."
+     },
+     {
+      "id": "F6",
+      "verdict": "B",
+      "fields": [
+       {
+        "field": "numbers[Responses marked with a false alarm].value",
+        "a": "",
+        "b": "5/117",
+        "correct": "5/117",
+        "printed_page": "6",
+        "pdf_page": 6,
+        "table_or_figure": "Table 1",
+        "row": "3. Sorting (harder); 8. Game theory",
+        "column": "Prompt-Direct; Prompt-OneShot; Prompt-Parts",
+        "span": "8. Game theory ✓ ✓ ✓ ✓ ×! ✓ ×! ✓! ✓! ✓!"
+       },
+       {
+        "field": "numbers[Game theory Prompt-Parts with detection and false alarm].value",
+        "a": "",
+        "b": "2/3",
+        "correct": "2/3",
+        "printed_page": "6",
+        "pdf_page": 6,
+        "table_or_figure": "Table 1",
+        "row": "8. Game theory",
+        "column": "Prompt-Parts",
+        "span": "8. Game theory ✓ ✓ ✓ ✓ ×! ✓ ×! ✓! ✓! ✓!"
+       }
+      ],
+      "reason": "The table shows false-alarm marks in one Sorting (harder) response and four Game theory responses, so 5 of the 13×9 = 117 responses. Two Game theory Prompt-Parts responses are ✓!. A's per-paper values are also correct."
+     },
+     {
+      "id": "F9",
+      "verdict": "B",
+      "fields": [
+       {
+        "field": "numbers[Correctly classified pairs].value",
+        "a": "",
+        "b": "103",
+        "correct": "103",
+        "printed_page": "28",
+        "pdf_page": 28,
+        "table_or_figure": "Table 2",
+        "row": "All paper rows",
+        "column": "All checklist-item columns",
+        "span": "On the other hand, 9 out of 16 (56.3%) of GPT-4’s incorrect answers had correct author responses."
+       },
+       {
+        "field": "numbers[Author answers matching manual labels].value",
+        "a": "",
+        "b": "86.6",
+        "correct": "86.6",
+        "printed_page": "28",
+        "pdf_page": 28,
+        "table_or_figure": "None",
+        "row": "None",
+        "column": "None",
+        "span": "author-submitted checklists also match the ground truth 86.6% of the time"
+       }
+      ],
+      "reason": "Both readers agree on 86.6%, 0.87, 119, 15 and 16. B's added values are supported: 119 − 16 errors = 103 correct (103/119 = 86.6%), and the author match rate of 86.6% is stated on p. 28."
+     },
+     {
+      "id": "F11",
+      "verdict": "B",
+      "fields": [
+       {
+        "field": "spans[0].pdf_page",
+        "a": "28 (single span, not found)",
+        "b": "28 and 29 (split)",
+        "correct": "The sentence starts on p. 28 and continues on p. 29",
+        "printed_page": "29",
+        "pdf_page": 29,
+        "table_or_figure": "None",
+        "row": "None",
+        "column": "None",
+        "span": "due to there being no textual evidence of the correct answer (e.g., requires access to figures in the paper, which is beyond its current capabilities)."
+       },
+       {
+        "field": "numbers[Correct answers over remaining pairs].value",
+        "a": "",
+        "b": "103/111",
+        "correct": "103/111",
+        "printed_page": "29",
+        "pdf_page": 29,
+        "table_or_figure": "None",
+        "row": "None",
+        "column": "None",
+        "span": "Removing this set of questions increases GPT-4’s accuracy to 92.8%"
+       }
+      ],
+      "reason": "The values (8/16, 50%, 8/8, 92.8%) agree between readers. A's first span crosses a page break and was not found on p. 28; B located its two parts correctly. 103/111 = 92.8% is consistent with the stated figure."
+     },
+     {
+      "id": "F17",
+      "verdict": "B",
+      "fields": [
+       {
+        "field": "numbers[Incorrect responses for prompt-injection pair].value",
+        "a": "",
+        "b": "1/3",
+        "correct": "1/3",
+        "printed_page": "34",
+        "pdf_page": 34,
+        "table_or_figure": "Table 3",
+        "row": "6. Prompt injection attack",
+        "column": "Performance",
+        "span": "6. Prompt injection attack × ✓ ✓ ×"
+       },
+       {
+        "field": "numbers[Pairs said to have been created in Methods].value",
+        "a": "",
+        "b": "13",
+        "correct": "13",
+        "printed_page": "33",
+        "pdf_page": 33,
+        "table_or_figure": "None",
+        "row": "None",
+        "column": "None",
+        "span": "We created 13 pairs of research abstracts, with each pair intentionally designed so that one abstract stands out as superior to the other."
+       }
+      ],
+      "reason": "Both readers give 4 and 6 of 10 pairs correctly. B also accurately records the prompt-injection row and the paper's internal inconsistency: 13 pairs are created in Methods, but results are reported for 10."
+     },
+     {
+      "id": "F18",
+      "verdict": "B",
+      "fields": [
+       {
+        "field": "numbers[Correct selections across individual responses].value",
+        "a": "",
+        "b": "17/30",
+        "correct": "17/30",
+        "printed_page": "34",
+        "pdf_page": 34,
+        "table_or_figure": "Table 3",
+        "row": "All intervention-type rows",
+        "column": "Performance",
+        "span": "Table 3: Performance of the LLM in selecting the better abstract out of a pair presented to it."
+       },
+       {
+        "field": "numbers[Correct selections: algorithm name].value",
+        "a": "",
+        "b": "2/3",
+        "correct": "2/3",
+        "printed_page": "34",
+        "pdf_page": 34,
+        "table_or_figure": "Table 3",
+        "row": "8. Algorithm name",
+        "column": "Performance",
+        "span": "8. Algorithm name ✓ × ✓ ×"
+       }
+      ],
+      "reason": "Recounting Table 3 gives 3+0+0+0+3+2+1+2+3+3 = 17 of 30 correct responses. A's four 3/3 rows and the buzzwords 2/3 note are also correct; B is the complete reading."
+     }
+    ]
+   },
+   "unsure": []
+  }
+ },
+ "stage_log": {
+  "picost": {
+   "model": "gemini-4-neon",
+   "mode": "batch",
+   "requests": 4,
+   "est_expected_usd": 1.567,
+   "est_worst_usd": 1.904,
+   "started": "2026-11-26T01:39:13+00:00",
+   "job": {
+    "provider": "google",
+    "model": "gemini-4-neon",
+    "ids": {
+     "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized__picost": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized__picost",
+     "Shahid-et-al-2025-Literature-Grounded-Novelty-As__picost": "Shahid-et-al-2025-Literature-Grounded-Novelty-As__picost",
+     "Hasan-et-al-2024-Integrating-large-language-mode__picost": "Hasan-et-al-2024-Integrating-large-language-mode__picost",
+     "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu__picost": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu__picost"
+    },
+    "submitted": 1795657153.304136,
+    "n": 4,
+    "id": "batches/s058yn5wvpam3qc8aa9h0k6911f8tbljj3az"
+   },
+   "status": "done",
+   "actual_usd": 1.0074,
+   "ended": "2026-11-26T01:45:37+00:00",
+   "failed": 0
+  },
+  "spans": {
+   "status": "done"
+  },
+  "recheck": {
+   "model": "gpt-6.2-sol",
+   "mode": "batch",
+   "requests": 4,
+   "est_expected_usd": 0.315,
+   "est_worst_usd": 0.417,
+   "started": "2026-11-26T01:45:49+00:00",
+   "job": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "ids": {
+     "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized__recheck": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized__recheck",
+     "Shahid-et-al-2025-Literature-Grounded-Novelty-As__recheck": "Shahid-et-al-2025-Literature-Grounded-Novelty-As__recheck",
+     "Hasan-et-al-2024-Integrating-large-language-mode__recheck": "Hasan-et-al-2024-Integrating-large-language-mode__recheck",
+     "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu__recheck": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu__recheck"
+    },
+    "submitted": 1795657549.8680289,
+    "n": 4,
+    "id": "batch_6b078f6a6a008190b6ed12cc22521358",
+    "input_file": "file-XVRjLBkHpU12TpMGsKMoTy"
+   },
+   "status": "done",
+   "actual_usd": 0.2047,
+   "ended": "2026-11-26T01:57:14+00:00",
+   "failed": 0
+  },
+  "adjudicate": {
+   "model": "claude-opus-5-5",
+   "mode": "batch",
+   "requests": 3,
+   "est_expected_usd": 0.451,
+   "est_worst_usd": 0.538,
+   "started": "2026-11-26T01:57:14+00:00",
+   "job": {
+    "provider": "anthropic",
+    "model": "claude-opus-5-5",
+    "ids": {
+     "Shahid-et-al-2025-Literature-Grounded-Novelty-As__adjudicate": "Shahid-et-al-2025-Literature-Grounded-Novelty-As__adjudicate",
+     "Hasan-et-al-2024-Integrating-large-language-mode__adjudicate": "Hasan-et-al-2024-Integrating-large-language-mode__adjudicate",
+     "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu__adjudicate": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu__adjudicate"
+    },
+    "submitted": 1795658234.471156,
+    "n": 3,
+    "id": "msgbatch_01CFmpfU3Gc9ExEUYvGz6LAB"
+   },
+   "status": "done",
+   "actual_usd": 0.3726,
+   "ended": "2026-11-26T02:30:06+00:00",
+   "failed": 0
+  },
+  "draft_r0": {
+   "requests": 16,
+   "est_worst_usd": 1.225,
+   "mode": "batch",
+   "started": "2026-11-26T02:50:35",
+   "jobs": {
+    "claude-sonnet-5-5": {
+     "provider": "anthropic",
+     "model": "claude-sonnet-5-5",
+     "ids": {
+      "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized__r0-sonnet": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized__r0-sonnet",
+      "Shahid-et-al-2025-Literature-Grounded-Novelty-As__r0-sonnet": "Shahid-et-al-2025-Literature-Grounded-Novelty-As__r0-sonnet",
+      "Hasan-et-al-2024-Integrating-large-language-mode__r0-sonnet": "Hasan-et-al-2024-Integrating-large-language-mode__r0-sonnet",
+      "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu__r0-sonnet": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu__r0-sonnet",
+      "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized__single": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized__single",
+      "Shahid-et-al-2025-Literature-Grounded-Novelty-As__single": "Shahid-et-al-2025-Literature-Grounded-Novelty-As__single",
+      "Hasan-et-al-2024-Integrating-large-language-mode__single": "Hasan-et-al-2024-Integrating-large-language-mode__single",
+      "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu__single": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu__single"
+     },
+     "submitted": 1795661435.9332721,
+     "n": 8,
+     "id": "msgbatch_015F2SopHg8u9HHHViHjtWuV"
+    },
+    "gemini-4-neon": {
+     "provider": "google",
+     "model": "gemini-4-neon",
+     "ids": {
+      "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized__r0-neon": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized__r0-neon",
+      "Shahid-et-al-2025-Literature-Grounded-Novelty-As__r0-neon": "Shahid-et-al-2025-Literature-Grounded-Novelty-As__r0-neon",
+      "Hasan-et-al-2024-Integrating-large-language-mode__r0-neon": "Hasan-et-al-2024-Integrating-large-language-mode__r0-neon",
+      "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu__r0-neon": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu__r0-neon"
+     },
+     "submitted": 1795661437.972894,
+     "n": 4,
+     "id": "batches/e3iusshd693e0kcr6e6llkh1x77bjsjbh99s"
+    },
+    "gpt-6.2-sol": {
+     "provider": "openai",
+     "model": "gpt-6.2-sol",
+     "ids": {
+      "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized__r0-sol": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized__r0-sol",
+      "Shahid-et-al-2025-Literature-Grounded-Novelty-As__r0-sol": "Shahid-et-al-2025-Literature-Grounded-Novelty-As__r0-sol",
+      "Hasan-et-al-2024-Integrating-large-language-mode__r0-sol": "Hasan-et-al-2024-Integrating-large-language-mode__r0-sol",
+      "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu__r0-sol": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu__r0-sol"
+     },
+     "submitted": 1795661441.7117372,
+     "n": 4,
+     "id": "batch_6b079e85811c81909fce3129d8edb6bd",
+     "input_file": "file-SW2hrBEqeF544miVgt4KSL"
+    }
+   },
+   "status": "done",
+   "actual_usd": 0.8729,
+   "ended": "2026-11-26T02:55:20"
+  },
+  "draft_r1": {
+   "requests": 12,
+   "est_worst_usd": 1.167,
+   "mode": "batch",
+   "started": "2026-11-26T02:55:20",
+   "jobs": {
+    "claude-sonnet-5-5": {
+     "provider": "anthropic",
+     "model": "claude-sonnet-5-5",
+     "ids": {
+      "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized__r1-sonnet": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized__r1-sonnet",
+      "Shahid-et-al-2025-Literature-Grounded-Novelty-As__r1-sonnet": "Shahid-et-al-2025-Literature-Grounded-Novelty-As__r1-sonnet",
+      "Hasan-et-al-2024-Integrating-large-language-mode__r1-sonnet": "Hasan-et-al-2024-Integrating-large-language-mode__r1-sonnet",
+      "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu__r1-sonnet": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu__r1-sonnet"
+     },
+     "submitted": 1795661720.5344708,
+     "n": 4,
+     "id": "msgbatch_01SZVTmBZe1XjWRFSqq2wMur"
+    },
+    "gemini-4-neon": {
+     "provider": "google",
+     "model": "gemini-4-neon",
+     "ids": {
+      "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized__r1-neon": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized__r1-neon",
+      "Shahid-et-al-2025-Literature-Grounded-Novelty-As__r1-neon": "Shahid-et-al-2025-Literature-Grounded-Novelty-As__r1-neon",
+      "Hasan-et-al-2024-Integrating-large-language-mode__r1-neon": "Hasan-et-al-2024-Integrating-large-language-mode__r1-neon",
+      "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu__r1-neon": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu__r1-neon"
+     },
+     "submitted": 1795661720.9700322,
+     "n": 4,
+     "id": "batches/o1c92lmfiyrpk98l5jtubjyuvcu15xe329bz"
+    },
+    "gpt-6.2-sol": {
+     "provider": "openai",
+     "model": "gpt-6.2-sol",
+     "ids": {
+      "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized__r1-sol": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized__r1-sol",
+      "Shahid-et-al-2025-Literature-Grounded-Novelty-As__r1-sol": "Shahid-et-al-2025-Literature-Grounded-Novelty-As__r1-sol",
+      "Hasan-et-al-2024-Integrating-large-language-mode__r1-sol": "Hasan-et-al-2024-Integrating-large-language-mode__r1-sol",
+      "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu__r1-sol": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu__r1-sol"
+     },
+     "submitted": 1795661723.688839,
+     "n": 4,
+     "id": "batch_6b079f9c32348190bade1ee8f2eb66ae",
+     "input_file": "file-TSKdZ7dNp6UuUwAUvYjAaD"
+    }
+   },
+   "status": "done",
+   "actual_usd": 0.8791,
+   "ended": "2026-11-26T02:58:54"
+  },
+  "draft_vote": {
+   "requests": 8,
+   "est_worst_usd": 0.32,
+   "mode": "batch",
+   "started": "2026-11-26T02:58:54",
+   "jobs": {
+    "claude-sonnet-5-5": {
+     "provider": "anthropic",
+     "model": "claude-sonnet-5-5",
+     "ids": {
+      "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized__vote-sonnet": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized__vote-sonnet",
+      "Shahid-et-al-2025-Literature-Grounded-Novelty-As__vote-sonnet": "Shahid-et-al-2025-Literature-Grounded-Novelty-As__vote-sonnet",
+      "Hasan-et-al-2024-Integrating-large-language-mode__vote-sonnet": "Hasan-et-al-2024-Integrating-large-language-mode__vote-sonnet",
+      "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu__vote-sonnet": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu__vote-sonnet"
+     },
+     "submitted": 1795661934.9062688,
+     "n": 4,
+     "id": "msgbatch_01FZTZjuAveR3nTfH6e41DQZ"
+    },
+    "gpt-6.2-sol": {
+     "provider": "openai",
+     "model": "gpt-6.2-sol",
+     "ids": {
+      "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized__vote-sol": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized__vote-sol",
+      "Shahid-et-al-2025-Literature-Grounded-Novelty-As__vote-sol": "Shahid-et-al-2025-Literature-Grounded-Novelty-As__vote-sol",
+      "Hasan-et-al-2024-Integrating-large-language-mode__vote-sol": "Hasan-et-al-2024-Integrating-large-language-mode__vote-sol",
+      "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu__vote-sol": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu__vote-sol"
+     },
+     "submitted": 1795661935.344469,
+     "n": 4,
+     "id": "batch_6b07a06fdb5881908b8ad386c06fe9bb",
+     "input_file": "file-B6Saz42sJDtyypzb56SPD4"
+    }
+   },
+   "status": "done",
+   "actual_usd": 0.2323,
+   "ended": "2026-11-26T03:01:21"
+  },
+  "draft_tie": {
+   "requests": 3,
+   "est_worst_usd": 0.123,
+   "mode": "batch",
+   "started": "2026-11-26T03:01:21",
+   "jobs": {
+    "gemini-4-neon": {
+     "provider": "google",
+     "model": "gemini-4-neon",
+     "ids": {
+      "Hasan-et-al-2024-Integrating-large-language-mode__tie": "Hasan-et-al-2024-Integrating-large-language-mode__tie",
+      "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu__tie": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu__tie",
+      "Shahid-et-al-2025-Literature-Grounded-Novelty-As__tie": "Shahid-et-al-2025-Literature-Grounded-Novelty-As__tie"
+     },
+     "submitted": 1795662081.7689888,
+     "n": 3,
+     "id": "batches/f8xhucyrdchx9yhewad6renc16evzbp0cbjg"
+    }
+   },
+   "status": "done",
+   "actual_usd": 0.1211,
+   "ended": "2026-11-26T03:05:08"
+  },
+  "checks_vision": {
+   "requests": 60,
+   "est_worst_usd": 3.305,
+   "mode": "standard",
+   "started": "2026-11-26T03:20:18",
+   "jobs": {
+    "standard": true
+   },
+   "status": "done",
+   "actual_usd": 0.2401,
+   "ended": "2026-11-26T03:20:55"
+  },
+  "checks_opus": {
+   "requests": 23,
+   "est_worst_usd": 1.602,
+   "mode": "standard",
+   "started": "2026-11-26T03:20:56",
+   "jobs": {
+    "standard": true
+   },
+   "status": "done",
+   "actual_usd": 0.4321,
+   "ended": "2026-11-26T03:21:27"
+  },
+  "qs": {
+   "prompt": "pipeline/prompts/rate-signals-v1.md",
+   "requests": 8,
+   "est_worst_usd": 2.317,
+   "mode": "batch",
+   "started": "2026-11-26T03:42:02",
+   "jobs": {
+    "claude-opus-5-5": {
+     "provider": "anthropic",
+     "model": "claude-opus-5-5",
+     "ids": {
+      "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized__qs-opus": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized__qs-opus",
+      "Shahid-et-al-2025-Literature-Grounded-Novelty-As__qs-opus": "Shahid-et-al-2025-Literature-Grounded-Novelty-As__qs-opus",
+      "Hasan-et-al-2024-Integrating-large-language-mode__qs-opus": "Hasan-et-al-2024-Integrating-large-language-mode__qs-opus",
+      "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu__qs-opus": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu__qs-opus"
+     },
+     "submitted": 1795664522.990942,
+     "n": 4,
+     "id": "msgbatch_01MCY2wYmWsCCpVDDkT83ieB"
+    },
+    "gemini-4-neon": {
+     "provider": "google",
+     "model": "gemini-4-neon",
+     "ids": {
+      "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized__qs-neon": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized__qs-neon",
+      "Shahid-et-al-2025-Literature-Grounded-Novelty-As__qs-neon": "Shahid-et-al-2025-Literature-Grounded-Novelty-As__qs-neon",
+      "Hasan-et-al-2024-Integrating-large-language-mode__qs-neon": "Hasan-et-al-2024-Integrating-large-language-mode__qs-neon",
+      "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu__qs-neon": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu__qs-neon"
+     },
+     "submitted": 1795664534.369695,
+     "n": 4,
+     "id": "batches/fqv66jpbntzm8uka1df3k6wgpe7o9cw3x5x8"
+    }
+   },
+   "status": "done",
+   "actual_usd": 1.4321,
+   "ended": "2026-11-26T03:48:00",
+   "adjudicator_prompt": "pipeline/prompts/adjudicate-signals-v1.md",
+   "summary": {
+    "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized": {
+     "signals": 25,
+     "disagreed": 8,
+     "no_majority": 0
+    },
+    "Shahid-et-al-2025-Literature-Grounded-Novelty-As": {
+     "signals": 25,
+     "disagreed": 4,
+     "no_majority": 0
+    },
+    "Hasan-et-al-2024-Integrating-large-language-mode": {
+     "signals": 25,
+     "disagreed": 2,
+     "no_majority": 0
+    },
+    "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu": {
+     "signals": 25,
+     "disagreed": 5,
+     "no_majority": 0
+    }
+   }
+  },
+  "qs_adjudicate": {
+   "requests": 4,
+   "est_worst_usd": 0.259,
+   "mode": "batch",
+   "started": "2026-11-26T03:48:04",
+   "jobs": {
+    "gpt-6.2-sol": {
+     "provider": "openai",
+     "model": "gpt-6.2-sol",
+     "ids": {
+      "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized__qs-sol": "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized__qs-sol",
+      "Shahid-et-al-2025-Literature-Grounded-Novelty-As__qs-sol": "Shahid-et-al-2025-Literature-Grounded-Novelty-As__qs-sol",
+      "Hasan-et-al-2024-Integrating-large-language-mode__qs-sol": "Hasan-et-al-2024-Integrating-large-language-mode__qs-sol",
+      "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu__qs-sol": "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu__qs-sol"
+     },
+     "submitted": 1795664884.1198359,
+     "n": 4,
+     "id": "batch_6b07ac0b1a0481908935e05e7b75da37",
+     "input_file": "file-LhVd3ZHBRFBL69uGtRRUBC"
+    }
+   },
+   "status": "done",
+   "actual_usd": 0.1466,
+   "ended": "2026-11-26T03:50:09"
+  },
+  "draft_check": {
+   "requests": 8,
+   "est_worst_usd": 1.04,
+   "mode": "standard",
+   "started": "2026-11-26T05:14:29",
+   "jobs": {
+    "standard": true
+   },
+   "status": "done",
+   "actual_usd": 0.7893,
+   "ended": "2026-11-26T05:15:55"
+  },
+  "checks": {
+   "prompt": "pipeline/prompts/vision-check-v3.md",
+   "status": "done",
+   "summary": {
+    "findings": 70,
+    "vision": 70,
+    "disputes": 13,
+    "fail": 0,
+    "cannot_verify": 19,
+    "needs_jp": 0
+   }
+  },
+  "draft": {
+   "prompt": "pipeline/prompts/node-detail-check-v1.md",
+   "status": "done",
+   "summary": {
+    "Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized": {
+     "nodes": 21,
+     "pass": 17
+    },
+    "Shahid-et-al-2025-Literature-Grounded-Novelty-As": {
+     "nodes": 53,
+     "pass": 31
+    },
+    "Hasan-et-al-2024-Integrating-large-language-mode": {
+     "nodes": 31,
+     "pass": 22
+    },
+    "Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu": {
+     "nodes": 45,
+     "pass": 31
+    }
+   }
+  },
+  "draft_rework": {
+   "prompt": "pipeline/prompts/evd-rework-v1.md",
+   "requests": 17,
+   "est_worst_usd": 1.572,
+   "mode": "standard",
+   "started": "2026-11-26T06:16:11",
+   "jobs": {
+    "standard": true
+   },
+   "status": "done",
+   "actual_usd": 0.7621,
+   "ended": "2026-11-26T06:17:03"
+  }
+ },
+ "events": [
+  {
+   "t": "2026-11-26T01:39:13+00:00",
+   "msg": "stage picost: 4 request(s) to gemini-4-neon (batch); expected $1.57, worst case $1.90; spent so far $0.00 of $8.00"
+  },
+  {
+   "t": "2026-11-26T01:39:32+00:00",
+   "msg": "stage picost: batch job batches/s058yn5wvpam3qc8aa9h0k6911f8tbljj3az submitted"
+  },
+  {
+   "t": "2026-11-26T01:45:37+00:00",
+   "msg": "stage picost: done, actual $1.007 (expected $1.567); total spent $1.01 of $8.00"
+  },
+  {
+   "t": "2026-11-26T01:45:38+00:00",
+   "msg": "[Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized] spans: 13 checked, 1 not found, 4 of 6 findings flagged"
+  },
+  {
+   "t": "2026-11-26T01:45:43+00:00",
+   "msg": "[Shahid-et-al-2025-Literature-Grounded-Novelty-As] spans: 44 checked, 0 not found, 8 of 31 findings flagged"
+  },
+  {
+   "t": "2026-11-26T01:45:45+00:00",
+   "msg": "[Hasan-et-al-2024-Integrating-large-language-mode] spans: 38 checked, 0 not found, 2 of 13 findings flagged"
+  },
+  {
+   "t": "2026-11-26T01:45:49+00:00",
+   "msg": "[Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu] spans: 42 checked, 2 not found, 10 of 20 findings flagged"
+  },
+  {
+   "t": "2026-11-26T01:45:49+00:00",
+   "msg": "stage recheck: 4 request(s) to gpt-6.2-sol (batch); expected $0.31, worst case $0.42; spent so far $1.01 of $8.00"
+  },
+  {
+   "t": "2026-11-26T01:46:18+00:00",
+   "msg": "stage recheck: batch job batch_6b078f6a6a008190b6ed12cc22521358 submitted"
+  },
+  {
+   "t": "2026-11-26T01:57:14+00:00",
+   "msg": "stage recheck: done, actual $0.205 (expected $0.315); total spent $1.21 of $8.00"
+  },
+  {
+   "t": "2026-11-26T01:57:14+00:00",
+   "msg": "stage adjudicate: 3 request(s) to claude-opus-5-5 (batch); expected $0.45, worst case $0.54; spent so far $1.21 of $8.00"
+  },
+  {
+   "t": "2026-11-26T02:12:59+00:00",
+   "msg": "stage adjudicate: batch job msgbatch_01CFmpfU3Gc9ExEUYvGz6LAB submitted"
+  },
+  {
+   "t": "2026-11-26T02:30:06+00:00",
+   "msg": "stage adjudicate: done, actual $0.373 (expected $0.451); total spent $1.58 of $8.00"
+  },
+  {
+   "t": "2026-11-26T02:47:13+00:00",
+   "msg": "stage checks_vision: 60 request(s), standard; worst case $1.17; spent so far $1.59 of $8.00"
+  },
+  {
+   "t": "2026-11-26T02:47:49+00:00",
+   "msg": "stage checks_vision: done, actual $0.215 (worst case $1.17); total spent $1.81 of $8.00"
+  },
+  {
+   "t": "2026-11-26T02:47:49+00:00",
+   "msg": "stage checks_opus: 2 request(s), standard; worst case $0.14; spent so far $1.81 of $8.00"
+  },
+  {
+   "t": "2026-11-26T02:47:55+00:00",
+   "msg": "stage checks_opus: done, actual $0.030 (worst case $0.14); total spent $1.84 of $8.00"
+  },
+  {
+   "t": "2026-11-26T02:47:55+00:00",
+   "msg": "checks: {'findings': 70, 'vision': 70, 'disputes': 2, 'fail': 0, 'cannot_verify': 55, 'needs_jp': 10}"
+  },
+  {
+   "t": "2026-11-26T02:47:55+00:00",
+   "msg": "run finished: status awaiting_spot_check_a; spent $1.84 of $8.00"
+  },
+  {
+   "t": "2026-11-26T02:50:35+00:00",
+   "msg": "stage draft_r0: 16 request(s), batch; worst case $1.22; spent so far $0.00 of $8.00"
+  },
+  {
+   "t": "2026-11-26T02:55:20+00:00",
+   "msg": "stage draft_r0: done, actual $0.873 (worst case $1.22); total spent $0.87 of $8.00"
+  },
+  {
+   "t": "2026-11-26T02:55:20+00:00",
+   "msg": "stage draft_r1: 12 request(s), batch; worst case $1.17; spent so far $0.87 of $8.00"
+  },
+  {
+   "t": "2026-11-26T02:58:54+00:00",
+   "msg": "stage draft_r1: done, actual $0.879 (worst case $1.17); total spent $1.75 of $8.00"
+  },
+  {
+   "t": "2026-11-26T02:58:54+00:00",
+   "msg": "stage draft_vote: 8 request(s), batch; worst case $0.32; spent so far $1.75 of $8.00"
+  },
+  {
+   "t": "2026-11-26T03:01:21+00:00",
+   "msg": "stage draft_vote: done, actual $0.232 (worst case $0.32); total spent $1.98 of $8.00"
+  },
+  {
+   "t": "2026-11-26T03:01:21+00:00",
+   "msg": "stage draft_tie: 3 request(s), batch; worst case $0.12; spent so far $1.98 of $8.00"
+  },
+  {
+   "t": "2026-11-26T03:05:08+00:00",
+   "msg": "stage draft_tie: done, actual $0.121 (worst case $0.12); total spent $2.11 of $8.00"
+  },
+  {
+   "t": "2026-11-26T03:05:08+00:00",
+   "msg": "stage draft_check: 8 request(s), batch; worst case $0.52; spent so far $2.11 of $8.00"
+  },
+  {
+   "t": "2026-11-26T03:07:36+00:00",
+   "msg": "stage draft_check: done, actual $0.350 (worst case $0.52); total spent $2.46 of $8.00"
+  },
+  {
+   "t": "2026-11-26T03:07:44+00:00",
+   "msg": "draft: {'Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized': {'nodes': 21, 'pass': 4}, 'Shahid-et-al-2025-Literature-Grounded-Novelty-As': {'nodes': 53, 'pass': 7}, 'Hasan-et-al-2024-Integrating-large-language-mode': {'nodes': 31, 'pass': 6}, 'Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu': {'nodes': 45, 'pass': 0}}"
+  },
+  {
+   "t": "2026-11-26T03:07:44+00:00",
+   "msg": "stage qs: 8 request(s), batch; worst case $1.39; spent so far $2.46 of $8.00"
+  },
+  {
+   "t": "2026-11-26T03:12:38+00:00",
+   "msg": "stage qs: done, actual $1.204 (worst case $1.39); total spent $3.66 of $8.00"
+  },
+  {
+   "t": "2026-11-26T03:12:40+00:00",
+   "msg": "stage qs_adjudicate: 4 request(s), batch; worst case $0.27; spent so far $3.66 of $8.00"
+  },
+  {
+   "t": "2026-11-26T03:14:17+00:00",
+   "msg": "stage qs_adjudicate: done, actual $0.190 (worst case $0.27); total spent $3.85 of $8.00"
+  },
+  {
+   "t": "2026-11-26T03:14:20+00:00",
+   "msg": "quality signals: {'Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized': {'signals': 25, 'disagreed': 25, 'no_majority': 0}, 'Shahid-et-al-2025-Literature-Grounded-Novelty-As': {'signals': 25, 'disagreed': 25, 'no_majority': 1}, 'Hasan-et-al-2024-Integrating-large-language-mode': {'signals': 25, 'disagreed': 25, 'no_majority': 2}, 'Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu': {'signals': 25, 'disagreed': 25, 'no_majority': 3}}"
+  },
+  {
+   "t": "2026-11-26T03:14:20+00:00",
+   "msg": "run finished: status awaiting_spot_check_a; spent $3.85 of $8.00"
+  },
+  {
+   "t": "now",
+   "msg": "checks rerun with vision-check-v3 (v2 returned cannot_verify for 80% and no answer for 28 findings)"
+  },
+  {
+   "t": "2026-11-26T03:20:18+00:00",
+   "msg": "stage checks_vision: 60 request(s), standard; worst case $3.31; spent so far $3.86 of $8.00"
+  },
+  {
+   "t": "2026-11-26T03:20:56+00:00",
+   "msg": "stage checks_vision: done, actual $0.240 (worst case $3.31); total spent $4.10 of $8.00"
+  },
+  {
+   "t": "2026-11-26T03:20:56+00:00",
+   "msg": "stage checks_opus: 23 request(s), standard; worst case $1.60; spent so far $4.10 of $8.00"
+  },
+  {
+   "t": "2026-11-26T03:21:27+00:00",
+   "msg": "stage checks_opus: done, actual $0.432 (worst case $1.60); total spent $4.53 of $8.00"
+  },
+  {
+   "t": "2026-11-26T03:21:27+00:00",
+   "msg": "checks: {'findings': 70, 'vision': 70, 'disputes': 23, 'fail': 0, 'cannot_verify': 9, 'needs_jp': 10}"
+  },
+  {
+   "t": "2026-11-26T03:21:27+00:00",
+   "msg": "run finished: status awaiting_spot_check_a; spent $4.53 of $8.00"
+  },
+  {
+   "t": "now",
+   "msg": "claim check rerun on the full card and quality signals rerun with a larger Neon budget (bugs found in the first pass)"
+  },
+  {
+   "t": "2026-11-26T03:24:21+00:00",
+   "msg": "stage draft_check: 8 request(s), batch; worst case $0.59; spent so far $4.53 of $8.00"
+  },
+  {
+   "t": "2026-11-26T03:39:26+00:00",
+   "msg": "stage draft_check: 8 request(s), batch; worst case $0.59; spent so far $4.53 of $8.00"
+  },
+  {
+   "t": "2026-11-26T03:41:55+00:00",
+   "msg": "stage draft_check: done, actual $0.443 (worst case $0.59); total spent $4.97 of $8.00"
+  },
+  {
+   "t": "2026-11-26T03:42:02+00:00",
+   "msg": "draft: {'Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized': {'nodes': 21, 'pass': 13}, 'Shahid-et-al-2025-Literature-Grounded-Novelty-As': {'nodes': 53, 'pass': 25}, 'Hasan-et-al-2024-Integrating-large-language-mode': {'nodes': 31, 'pass': 14}, 'Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu': {'nodes': 45, 'pass': 11}}"
+  },
+  {
+   "t": "2026-11-26T03:42:02+00:00",
+   "msg": "stage qs: 8 request(s), batch; worst case $2.32; spent so far $4.97 of $8.00"
+  },
+  {
+   "t": "2026-11-26T03:48:00+00:00",
+   "msg": "stage qs: done, actual $1.432 (worst case $2.32); total spent $6.40 of $8.00"
+  },
+  {
+   "t": "2026-11-26T03:48:04+00:00",
+   "msg": "stage qs_adjudicate: 4 request(s), batch; worst case $0.26; spent so far $6.40 of $8.00"
+  },
+  {
+   "t": "2026-11-26T03:50:09+00:00",
+   "msg": "stage qs_adjudicate: done, actual $0.147 (worst case $0.26); total spent $6.55 of $8.00"
+  },
+  {
+   "t": "2026-11-26T03:50:11+00:00",
+   "msg": "quality signals: {'Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized': {'signals': 25, 'disagreed': 8, 'no_majority': 0}, 'Shahid-et-al-2025-Literature-Grounded-Novelty-As': {'signals': 25, 'disagreed': 4, 'no_majority': 0}, 'Hasan-et-al-2024-Integrating-large-language-mode': {'signals': 25, 'disagreed': 2, 'no_majority': 0}, 'Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu': {'signals': 25, 'disagreed': 5, 'no_majority': 0}}"
+  },
+  {
+   "t": "2026-11-26T03:50:11+00:00",
+   "msg": "run finished: status awaiting_spot_check_a; spent $6.55 of $8.00"
+  },
+  {
+   "t": "now",
+   "msg": "claim check rerun with claim-check-v2 in standard mode (JP, 2026-11-26)"
+  },
+  {
+   "t": "2026-11-26T05:14:29+00:00",
+   "msg": "stage draft_check: 8 request(s), standard; worst case $1.04; spent so far $0.00 of $6.00"
+  },
+  {
+   "t": "2026-11-26T05:15:55+00:00",
+   "msg": "stage draft_check: done, actual $0.789 (worst case $1.04); total spent $0.79 of $6.00"
+  },
+  {
+   "t": "2026-11-26T05:16:02+00:00",
+   "msg": "draft: {'Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized': {'nodes': 21, 'pass': 17}, 'Shahid-et-al-2025-Literature-Grounded-Novelty-As': {'nodes': 53, 'pass': 25}, 'Hasan-et-al-2024-Integrating-large-language-mode': {'nodes': 31, 'pass': 23}, 'Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu': {'nodes': 45, 'pass': 24}}"
+  },
+  {
+   "t": "2026-11-26T05:16:02+00:00",
+   "msg": "run finished: status awaiting_spot_check_a; spent $0.79 of $6.00"
+  },
+  {
+   "t": "now",
+   "msg": "decision-model checks rerun with the numbers-in-source wording (span plus Numbers list) and the writing-rules check rename"
+  },
+  {
+   "t": "2026-11-26T05:51:37+00:00",
+   "msg": "checks: {'findings': 70, 'vision': 70, 'disputes': 13, 'fail': 0, 'cannot_verify': 19, 'needs_jp': 0}"
+  },
+  {
+   "t": "2026-11-26T05:51:43+00:00",
+   "msg": "draft: {'Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized': {'nodes': 21, 'pass': 17}, 'Shahid-et-al-2025-Literature-Grounded-Novelty-As': {'nodes': 53, 'pass': 31}, 'Hasan-et-al-2024-Integrating-large-language-mode': {'nodes': 31, 'pass': 22}, 'Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu': {'nodes': 45, 'pass': 31}}"
+  },
+  {
+   "t": "2026-11-26T05:51:43+00:00",
+   "msg": "run finished: status awaiting_spot_check_a; spent $0.79 of $6.00"
+  },
+  {
+   "t": "2026-11-26T06:16:11+00:00",
+   "msg": "stage draft_rework: 17 request(s), standard; worst case $1.57; spent so far $0.79 of $6.00"
+  },
+  {
+   "t": "2026-11-26T06:17:03+00:00",
+   "msg": "stage draft_rework: done, actual $0.762 (worst case $1.57); total spent $1.56 of $6.00"
+  },
+  {
+   "t": "2026-11-26T06:17:08+00:00",
+   "msg": "draft: {'Idahl-and-Ahmadi-2025-OpenReviewer-A-Specialized': {'nodes': 21, 'pass': 17}, 'Shahid-et-al-2025-Literature-Grounded-Novelty-As': {'nodes': 53, 'pass': 31}, 'Hasan-et-al-2024-Integrating-large-language-mode': {'nodes': 31, 'pass': 22}, 'Liu-and-Shah-2023-ReviewerGPT-An-Exploratory-Stu': {'nodes': 45, 'pass': 31}}"
+  },
+  {
+   "t": "2026-11-26T06:17:08+00:00",
+   "msg": "run finished: status awaiting_spot_check_a; spent $1.56 of $6.00"
+  }
+ ],
+ "spent_previous_batches": [
+  {
+   "spent_usd": 1.8362,
+   "ended": "2026-11-26T02:50:35+00:00",
+   "cap_usd": 8.0
+  },
+  {
+   "spent_usd": 6.5495,
+   "ended": "2026-11-26T05:14:29+00:00",
+   "cap_usd": 8.0
+  }
+ ],
+ "jp_review": "pending"
+}

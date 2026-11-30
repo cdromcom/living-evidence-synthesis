@@ -1,0 +1,13 @@
+{
+  "checks": [
+    {
+      "id": "F8",
+      "whole_quote": true,
+      "quote_matches": false,
+      "table_or_figure_supports": false,
+      "supports_statement": true,
+      "overall": "fail",
+      "reason": "Both quoted spans are visible, but only the prose is highlighted; that prose supports the cost and response-time ranges, while the sole visible table row is for Claude-3-Opus and does not verify the endpoints."
+    }
+  ]
+}

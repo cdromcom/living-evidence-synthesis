@@ -1,0 +1,29 @@
+```json
+{"ratings": [
+{"signal": "construct-validity", "rating": "some-concerns", "quote": "As LLM Evaluators Chiang & Lee (2023) achieve comparable performance with human evaluators, we use GPT-4o to evaluate the generated reviews.", "locator": "Section 5.1, p.10"},
+{"signal": "internal-validity", "rating": "high-risk", "quote": "Are we certain that these papers are not already part of the LLMs’ training corpus?", "locator": "Section 6, p.18"},
+{"signal": "external-validity", "rating": "some-concerns", "quote": "We primary conduct the experiments on the ICLR 2023 dataset, which consists of 3,797 papers obtained from Openreview.", "locator": "Section 5, p.9"},
+{"signal": "statistical-rigor", "rating": "high-risk", "quote": "as indicated by paired t-tests at 95% confidence level", "locator": "Section 5.3, p.11"},
+{"signal": "reproducibility", "rating": "high-risk", "quote": "The prompts and other implementation details can be found in the Appendix.", "locator": "Section 5, p.9"},
+{"signal": "baseline-adequacy", "rating": "partial", "quote": "(*) Human scores are based on the NeurIPS experiment Beygelzimer et al. (2021).", "locator": "Section 5.3, p.12, Table 3"},
+{"signal": "human-baseline", "rating": "partial", "quote": "five expert evaluators were given 200 papers, each with two anonymous reviews.", "locator": "Section 5.1, p.10"},
+{"signal": "train-dev-test", "rating": "partial", "quote": "The remaining reviews (e.g., 2,797 for ICLR 23) in each dataset were utilized to initialize the memory module.", "locator": "Section 5.3, p.11"},
+{"signal": "ablation-experiments", "rating": "addressed", "quote": "Table 4: Ablation study of GAR on three datasets, each consisting of 1,000 papers.", "locator": "Section 5.4, p.12, Table 4"},
+{"signal": "prompt-engineering", "rating": "partial", "quote": "An example prompt block is provided below:", "locator": "Section 3.3, p.8"},
+{"signal": "confidence-intervals", "rating": "partial", "quote": "all results reported are averaged over 20 independent runs to ensure reliability and robustness of the findings.", "locator": "Section 5, p.9"},
+{"signal": "chance-corrected-metrics", "rating": "partial", "quote": "Table 3: Performance comparison of GAR and baselines on three datasets, each consisting of 1,000 papers.", "locator": "Section 5.3, p.12, Table 3"},
+{"signal": "multiple-comparisons", "rating": "not-addressed", "quote": "none", "locator": "Section 5, p.9"},
+{"signal": "data-leakage", "rating": "unresolved", "quote": "Are we certain that these papers are not already part of the LLMs’ training corpus?", "locator": "Section 6, p.18"},
+{"signal": "statistical-power", "rating": "not-addressed", "quote": "none", "locator": "Section 5, p.9"},
+{"signal": "effect-size", "rating": "partial", "quote": "GAR leads with a score of 0.684, outperforming the human reviewer at 0.523.", "locator": "Section 5.1, p.11"},
+{"signal": "exact-p-values", "rating": "partial", "quote": "The improvement of GAR over baselines is statistically significant (measured by student’s t-test at p < 0.05).", "locator": "Section 5.3, p.12, Table 3"},
+{"signal": "spin", "rating": "not-addressed", "quote": "We then demonstrate the potential of generative reviewers to achieve human-level feedback and accurately predict acceptance outcomes.", "locator": "Section 7, p.19"},
+{"signal": "registration", "rating": "not-disclosed", "quote": "none", "locator": "PDF p. 1"},
+{"signal": "protocol", "rating": "not-disclosed", "quote": "none", "locator": "PDF p. 1"},
+{"signal": "ethical-approval", "rating": "not-disclosed", "quote": "none", "locator": "Section 5.2, p.11"},
+{"signal": "funding-disclosure", "rating": "not-disclosed", "quote": "none", "locator": "PDF p. 1"},
+{"signal": "coi-disclosure", "rating": "not-disclosed", "quote": "none", "locator": "PDF p. 1"},
+{"signal": "code-check", "rating": "not-addressed", "quote": "none", "locator": "Section 5, p.9"},
+{"signal": "data-repo-check", "rating": "not-addressed", "quote": "The paper and review dataset for this simulation is sourced from OpenReview and includes submissions from conferences such as ICLR.", "locator": "Section 4, p.9"}
+]}
+```

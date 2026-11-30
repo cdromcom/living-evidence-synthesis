@@ -1,0 +1,202 @@
+{
+  "critiques": [
+    {
+      "draft": "B",
+      "node": "E-F7",
+      "problem": "Saying the combined ratings matched human rater 1 suggests equivalence across all items. The 89% agreement applies only to the 16% of ratings that were not deferred.",
+      "evidence": "F7, Table 3: at 9 of 9, 173 of 194 retained ratings agreed with consensus and 1038 of 1232 ratings were deferred.",
+      "severity": "major"
+    },
+    {
+      "draft": "B",
+      "node": "E-F11",
+      "problem": "The statement does not identify the only significant improvement or its specific comparator. It also leaves unclear that 80% to 86% agreement was measured only on retained ratings.",
+      "evidence": "F11, Table 3 and p. 8: only human rater 2 paired with GPT-3.5 significantly outperformed that same rater alone.",
+      "severity": "major"
+    },
+    {
+      "draft": "A",
+      "node": "E-F11",
+      "problem": "The comparison between two pairings with human rater 1 omits the key result that only one of ten pairings significantly improved on a human rater alone.",
+      "evidence": "F11, p. 8: the only significant improvement was for human rater 2 paired with GPT-3.5, compared with human rater 2 alone.",
+      "severity": "major"
+    },
+    {
+      "draft": "B",
+      "node": "E-F9",
+      "problem": "The statement gives 89% to 96% accuracy without saying that agreement was measured against human consensus on retained ratings only.",
+      "evidence": "F9, Table 3: the GPT-4 and Claude-2 pairings deferred 25% and 35% of ratings, respectively.",
+      "severity": "major"
+    },
+    {
+      "draft": "A",
+      "node": "E-F9",
+      "problem": "The statement compares two model pairings but omits the result against the human-only baseline.",
+      "evidence": "F9, p. 8: eight of ten human–AI pairs were significantly more accurate than either human rater alone.",
+      "severity": "major"
+    },
+    {
+      "draft": "B",
+      "node": "E-F10",
+      "problem": "The endpoints hide the Claude-3-Opus result, which shows that nearly the highest agreement was possible with substantially less deferral than GPT-3.5 required.",
+      "evidence": "F10, Table 3: Claude-3-Opus reached 95% agreement with 30% deferred, versus 96% agreement with 52% deferred for GPT-3.5.",
+      "severity": "major"
+    },
+    {
+      "draft": "A",
+      "node": "E-F10",
+      "problem": "The statement ranks three model pairings but omits the comparison with either human rater alone.",
+      "evidence": "F10, Results §3.1.4, p. 8: eight of ten human–AI pairs were significantly more accurate than either human rater alone.",
+      "severity": "major"
+    },
+    {
+      "draft": "A",
+      "node": "E-F8",
+      "problem": "The statement does not say that agreement and weighted kappa apply only to retained ratings or identify Table 3 as the source of the disputed 18% deferral figure.",
+      "evidence": "F8, Table 3 gives 89 of 504 ratings deferred at 5 of 9; the abstract and Results text instead give 29% as the lower endpoint.",
+      "severity": "major"
+    },
+    {
+      "draft": "B",
+      "node": "E-F8",
+      "problem": "The statement exceeds the 247-character limit and does not distinguish agreement on retained ratings from deferral across all ratings.",
+      "evidence": "F8, Table 3: at 5 of 9, agreement uses 415 retained ratings as its denominator, while deferral uses all 504 ratings.",
+      "severity": "major"
+    },
+    {
+      "draft": "B",
+      "node": "E-F6",
+      "problem": "The statement exceeds the 247-character limit and gives a range rather than explicitly pairing each agreement and deferral figure with its threshold.",
+      "evidence": "F6, Table 3 links 75% agreement and 4% deferral to 5 of 9, and 88% agreement and 74% deferral to 9 of 9.",
+      "severity": "major"
+    },
+    {
+      "draft": "B",
+      "node": "E-F4",
+      "problem": "“Lost badly” is imprecise and obscures the reference standard: both the models and human rater 1 were scored against human consensus.",
+      "evidence": "F4, C and O fields identify human consensus as the reference for agreement and weighted Cohen's kappa.",
+      "severity": "minor"
+    },
+    {
+      "draft": "A",
+      "node": "E-F5",
+      "problem": "The statement changes the model names and uses hyphens in numeric ranges that the writing check reads as negative values.",
+      "evidence": "F5, Results §3.1.2 uses Claude-3-Opus, Claude-2 and GPT-3.5 and reports positive kappas throughout.",
+      "severity": "minor"
+    }
+  ],
+  "revised": {
+    "nodes": [
+      {
+        "id": "E-F2",
+        "type": "EVD",
+        "source_id": "F2",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q2"],
+        "supports_EVD": [],
+        "statement": "On PRISMA for 112 pediatric surgery reviews, Claude-3-Opus, Claude-2, GPT-4, GPT-3.5 and Mixtral-8x22B agreed less with consensus than human rater 1 (agreement 63% to 70% vs. 89%; Cohen's kappa 0.40 to 0.51 vs. 0.81).",
+        "quote": "0.51 (0.47–0.55)b 2073/2943 (70%, 68%–72%)b",
+        "page": "5"
+      },
+      {
+        "id": "E-F3",
+        "type": "EVD",
+        "source_id": "F3",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q2"],
+        "supports_EVD": [],
+        "statement": "On AMSTAR for 112 pediatric surgery reviews, Claude-3-Opus, GPT-4, Claude-2, Mixtral-8x22B and GPT-3.5 agreed less with consensus than human rater 1 (agreement 53% to 74% vs. 89%; Cohen's kappa 0.27 to 0.56 vs. 0.80).",
+        "quote": "0.56 (0.52–0.60)b 888/1199 (74%, 72%–76%)b",
+        "page": "5"
+      },
+      {
+        "id": "E-F4",
+        "type": "EVD",
+        "source_id": "F4",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+        "supports_EVD": [],
+        "statement": "On PRECIS-2 for 56 randomized PragMeta trials, GPT-3.5, Mixtral-8x22B, Claude-3-Opus, Claude-2 and GPT-4 agreed less with consensus than human rater 1 (agreement 38% to 55% vs. 75%; weighted Cohen's kappa 0.01 to 0.12 vs. 0.57).",
+        "quote": "0.04 (−0.05 to 0.12)b 265/486 (55%, 50%–58%)b",
+        "page": "5"
+      },
+      {
+        "id": "E-F5",
+        "type": "EVD",
+        "source_id": "F5",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q2"],
+        "supports_EVD": [],
+        "statement": "Claude-3-Opus led four other models in mean agreement with human consensus across PRISMA and AMSTAR on 112 reviews and PRECIS-2 on 56 trials (agreement 63% vs. 57% to 59%; Cohen's kappa 0.40 vs. 0.24 to 0.31).",
+        "quote": "The best average accuracy was achieved by Claude-3-Opus (63%), followed by Claude-2 (59%), GPT-4 (59%), Mixtral-8x22B (57%), and GPT-3.5 (57%).",
+        "page": "6"
+      },
+      {
+        "id": "E-F6",
+        "type": "EVD",
+        "source_id": "F6",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q3"],
+        "supports_EVD": [],
+        "statement": "On PRISMA for pediatric surgery reviews, requiring 9 rather than 5 of 9 model ratings to match raised agreement with human consensus on retained items (agreement 88% vs. 75%; Cohen's kappa 0.77 vs. 0.59; deferral 74% vs. 4%).",
+        "quote": "75% to 88% for PRISMA (while deferring 4%-74% of ratings)",
+        "page": "7"
+      },
+      {
+        "id": "E-F7",
+        "type": "EVD",
+        "source_id": "F7",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q3"],
+        "supports_EVD": [],
+        "statement": "On AMSTAR for 112 pediatric surgery reviews, requiring 9 rather than 5 of 9 model ratings to match raised agreement with human consensus on retained items (agreement 89% vs. 74%; Cohen's kappa 0.82 vs. 0.56; deferral 84% vs. 6%).",
+        "quote": "(3) Combined LLMs (consistent in 9/9) 0.82 (0.75–0.89) 173/194 (89%, 85%–94%) 1038/1232 (84%, 82%–87%)",
+        "page": "7"
+      },
+      {
+        "id": "E-F8",
+        "type": "EVD",
+        "source_id": "F8",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q3"],
+        "supports_EVD": [],
+        "statement": "For PRECIS-2 on PragMeta trials, Table 3 shows that requiring 9 rather than 5 of 9 model ratings to match raised agreement with human consensus on retained items (agreement 79% vs. 64%; weighted Cohen's kappa 0.49 vs. 0.11; deferral 88% vs. 18%).",
+        "quote": "89/504 (18%, 14%–21%)",
+        "page": "7"
+      },
+      {
+        "id": "E-F9",
+        "type": "EVD",
+        "source_id": "F9",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q4"],
+        "supports_EVD": [],
+        "statement": "On PRISMA for 112 pediatric surgery reviews, human rater 1 with Claude-2 agreed with consensus on 96% of retained ratings. Eight of ten pairs significantly outperformed either rater alone (Cohen's kappa 0.92; deferral 35% for the Claude-2 pair).",
+        "quote": "(4) Human Rater 1 & Claude-2 0.92 (0.90–0.94) 1883/1970 (96%, 94%–97%) 1054/3024 (35%, 33%–37%)",
+        "page": "7"
+      },
+      {
+        "id": "E-F10",
+        "type": "EVD",
+        "source_id": "F10",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q4"],
+        "supports_EVD": [],
+        "statement": "On AMSTAR for 112 reviews, rater 1 with Claude-3-Opus deferred less than with GPT-3.5, with similar agreement with consensus on retained items (deferral 30% vs. 52%; agreement 95% vs. 96%; Cohen's kappa 0.92 vs. 0.93).",
+        "quote": "(4) Human Rater 1 & Claude-3-Opus 0.92 (0.89–0.94)a 798/837 (95%, 94%–97%)a 362/1199 (30%, 28%–33%)a",
+        "page": "7"
+      },
+      {
+        "id": "E-F11",
+        "type": "EVD",
+        "source_id": "F11",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q4"],
+        "supports_EVD": [],
+        "statement": "On PRECIS-2 for 56 PragMeta trials, only rater 2 with GPT-3.5 significantly outperformed the same rater alone. With rater 1, GPT-3.5 reached 86% agreement with consensus on retained items (weighted Cohen's kappa 0.68; deferral 71%).",
+        "quote": "Only the combination of human rater 2 with GPT-3.5 led to signiﬁcantly more accurate responses than human rater 2 alone",
+        "page": "8"
+      }
+    ]
+  }
+}

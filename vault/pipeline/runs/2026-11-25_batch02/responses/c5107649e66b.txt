@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F7",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The separately listed GAR (full) balanced-accuracy values are not shown as a row in this crop.",
+      "reason": "The highlighted caption and ablation rows match the quote, and compared with the historical-persona rows, removing memory lowers both metrics for GAR> and vanilla GAR on all three datasets."
+    }
+  ]
+}
