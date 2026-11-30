@@ -18,7 +18,7 @@ Part 1 is `Skill.md` (the step-by-step procedure for one paper). This file holds
 | Who checks crops and quotes | you check screenshots and quotes |
 | Step 6e: Decision-model check | you check extractions with the decision models |
 | Module Q: Quality signals | automatic after every batch (JP, 2026-11-26); Pangram included, once per paper (JP, 2026-11-28) |
-| Paper identity for Module Q | `citekey_resolver.py`: vault page, arXiv id (arXiv API, DataCite), OpenAlex (with key), Crossref, then a generated key; a person only when author, title and year are all missing (JP, 2026-11-28) |
+| Paper identity for Module Q | `citekey_resolver.py`: vault page, arXiv id (DataCite first, then the arXiv API), OpenAlex (with key), Crossref, then a generated key; a person only when author, title and year are all missing (JP, 2026-11-28) |
 
 ## The paper processor (`pipeline/scripts/lives_run.py`)
 
