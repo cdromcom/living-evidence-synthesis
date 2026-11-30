@@ -1,13 +1,13 @@
 #!/bin/bash
 # One cycle of the candidate update (JP, 2026-11-30): a headless Claude Code session searches Elicit and Undermind, the local script screens the new papers with the three embedding models and a majority vote, and one color-coded tab per update goes to the screening Google Sheet.
-# Runs every Monday at 18:30 (launchd, pipeline/config/edu.lives.candidate-update.plist) and once on 2026-11-30 at 14:00 (edu.lives.candidate-update-once.plist, then removed). Never at other times. Log: ~/.cache/lives-bench/screening/daily/run.log
+# Runs every Tuesday at 14:00 from 2026-12-08 (launchd, pipeline/config/edu.lives.candidate-update.plist) and once on 2026-11-30 at 14:00 (edu.lives.candidate-update-once.plist, then removed). Never at other times. Log: ~/.cache/lives-bench/screening/daily/run.log
 #   bash daily_candidates_run.sh [--once]
 export PATH="/Users/ppatel/.local/bin:/Library/Frameworks/Python.framework/Versions/3.14/bin:/usr/local/bin:/usr/bin:/bin"
 DIR="${LIVES_CANDIDATE_DIR:-$HOME/.cache/lives-bench/screening/daily}"; mkdir -p "$DIR"; LOG="$DIR/run.log"
 SCRIPTS="/Users/ppatel/Documents/living-synthesis/pipeline/scripts"; PROMPT="/Users/ppatel/Documents/living-synthesis/pipeline/prompts/daily-candidates-v1.md"
 TITLE="${LIVES_TAB_TITLE:-Candidates $(date +%Y-%m-%d)}"; [[ "$1" == "--once" ]] && TITLE="Candidates $(date +%Y-%m-%d) 2pm"
-# Today (2026-11-30) the extra run replaces the 18:30 run: the weekly job skips this one date.
-if [[ "$(date +%F)" == "2026-11-30" && "$1" != "--once" ]]; then echo "$(date '+%F %T') skipped: the extra run of 2026-11-30 replaces the 18:30 run" >> "$LOG"; exit 0; fi
+# The weekly job runs on Tuesdays at 14:00, starting 2026-12-08 (JP, 2026-11-30): the Tuesday of 2026-12-01 is skipped.
+if [[ "$(date +%F)" < "2026-12-08" && "$1" != "--once" ]]; then echo "$(date '+%F %T') skipped: the weekly updates start on 2026-12-08" >> "$LOG"; exit 0; fi
 echo "$(date '+%F %T') start ($TITLE)" >> "$LOG"
 # The cycle can be resumed (rows not sent stay in the state), so a session that stops early is started again: up to 3 attempts, the last one with Opus 5.5 (a Sonnet 5.5 session was once stopped by a safeguard message in the middle of a cycle).
 for ATTEMPT in 1 2 3; do

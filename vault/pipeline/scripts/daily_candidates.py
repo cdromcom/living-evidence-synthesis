@@ -18,6 +18,8 @@ from datetime import datetime, timedelta
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import screen_papers as SP, citekey_resolver as CR, config as C
+from rapidfuzz import process as _rfp, fuzz as _rff
+class RF: process = _rfp; fuzz = _rff
 
 DIR = Path(os.environ.get('LIVES_CANDIDATE_DIR') or Path.home() / '.cache/lives-bench/screening/daily'); STATE = DIR / 'state.json'   # LIVES_CANDIDATE_DIR: a separate state folder, for a test cycle
 MODELS = [m[0] for m in SP.MODELS]
@@ -104,20 +106,27 @@ def read_result(path):
     return 'undermind', parse_undermind(text)
 
 
-def write_rows(out, stamp, head, rows, summary, need_doi=None):
+def write_rows(out, stamp, head, rows, summary, need_doi=None, dups=None):
     j = lambda x: json.dumps(x, ensure_ascii=False)
-    Path(out).write_text('{"stamp": ' + j(stamp) + ', "summary": ' + j(summary) + ', "head": ' + j(head) + ', "need_doi": ' + j(need_doi or []) + ',\n"rows": [\n' + ',\n'.join(j(r) for r in rows) + '\n]}\n', encoding='utf-8')
+    Path(out).write_text('{"stamp": ' + j(stamp) + ', "summary": ' + j(summary) + ', "head": ' + j(head) + ', "need_doi": ' + j(need_doi or []) + ', "dups": ' + j(dups or []) + ',\n"rows": [\n' + ',\n'.join(j(r) for r in rows) + '\n]}\n', encoding='utf-8')
 
 
 def ingest(result, query_id='', source=None):
     src, ps = read_result(result); src = source or src; st = load_state(); now = datetime.now(); stamp = now.strftime('%Y%m%d_%H%M%S'); new = []; dup = 0
     while (DIR / f'rows_{stamp}.json').exists() or stamp in st['unsent']: stamp = (datetime.strptime(stamp, '%Y%m%d_%H%M%S') + timedelta(seconds=1)).strftime('%Y%m%d_%H%M%S')   # one file per ingest, even within the same second
+    dups = []; titles = [k[6:] for k in st['seen'] if k.startswith('title:')]; day = now.strftime('%Y-%m-%d'); label = f"{(source or src).capitalize()}: {query_id}"
     for p in ps:
         if not (p.get('title') or '').strip(): continue
-        ks = keys_of(p)
-        if any(k in st['seen'] for k in ks): dup += 1; continue
+        ks = keys_of(p); hit = next((k for k in ks if k in st['seen']), None); how = ''
+        if hit: how = 'same DOI' if hit.startswith('doi:') else 'same title'
+        else:
+            t = CR.norm_title(p['title']); m = RF.process.extractOne(t, titles, scorer=RF.fuzz.ratio, score_cutoff=92) if (t and titles) else None
+            if m: hit = 'title:' + m[0]; how = f'similar title ({m[1]:.0f}% match: a preprint and its published version, or a retitled copy)'
+        if hit:
+            dup += 1; dups.append([day, label, p['title'].strip(), CR.norm_doi(p.get('doi') or ''), how, st['seen'].get(hit, ''), hit[6:100] if hit.startswith('title:') else hit[4:]]); continue
         new.append(p)
-        for k in ks: st['seen'][k] = now.strftime('%Y-%m-%d')
+        for k in ks: st['seen'][k] = day
+        if ks and ks[-1].startswith('title:'): titles.append(ks[-1][6:])
     sd = seeds(); rows = []; cnt = {'include': 0, 'maybe': 0, 'exclude': 0}; need = []
     if new:
         texts = [SP.text_of(p['title'], p.get('abstract') or '') for p in new]; res, th, _ = SP.score(texts, [SP.text_of(s['title'], s['abstract']) for s in sd])
@@ -130,7 +139,7 @@ def ingest(result, query_id='', source=None):
             rows.append(row)
             if src == 'undermind' and not doi and p.get('source_id'): need.append(p['source_id'])
     DIR.mkdir(parents=True, exist_ok=True); out = DIR / f'rows_{stamp}.json'
-    write_rows(out, stamp, HEAD, rows, {'source': src, 'query': query_id, 'papers_in_result': len(ps), 'already_seen': dup, 'new': len(new), **cnt}, need)
+    write_rows(out, stamp, HEAD, rows, {'source': src, 'query': query_id, 'papers_in_result': len(ps), 'already_seen': dup, 'new': len(new), **cnt}, need, dups)
     st['unsent'].append(stamp); st['runs'].append({'stamp': stamp, 'source': src, 'query': query_id, 'in_result': len(ps), 'new': len(new), **cnt}); save_state(st)
     with open(DIR / 'log.txt', 'a', encoding='utf-8') as f: f.write(f"{now.isoformat(timespec='seconds')} {src} {query_id}: {len(ps)} in result, {dup} seen, {len(new)} new (include {cnt['include']}, maybe {cnt['maybe']}, exclude {cnt['exclude']}); {out.name}\n")
     print(json.dumps({'rows_file': str(out), 'stamp': stamp, 'source': src, 'in_result': len(ps), 'already_seen': dup, 'new': len(new), 'need_doi_keys': need, **cnt}))
@@ -149,7 +158,7 @@ def adddois(stamp, file):
         if hit[0] == 'DOI': r[12] = CR.norm_doi(hit[1]); r[14] = f'https://doi.org/{r[12]}'; st['seen']['doi:' + r[12]] = r[0]
         else: r[14] = hit[1]
         n += 1
-    write_rows(f, d['stamp'], d['head'], d['rows'], d['summary'], []); save_state(st); print(f'{n} of {len(d["rows"])} rows got a DOI or link')
+    write_rows(f, d['stamp'], d['head'], d['rows'], d['summary'], [], d.get('dups')); save_state(st); print(f'{n} of {len(d["rows"])} rows got a DOI or link')
 
 
 # ---------------------------------------------------------------- the workbook of one update
@@ -158,9 +167,9 @@ def package(title=None):
     from openpyxl.comments import Comment
     from openpyxl.styles import PatternFill, Font, Alignment
     from openpyxl.worksheet.datavalidation import DataValidation
-    st = load_state(); stamps = list(st['unsent']); rows = []; summ = []
+    st = load_state(); stamps = list(st['unsent']); rows = []; summ = []; dup_rows = []
     for s in stamps:
-        d = json.loads((DIR / f'rows_{s}.json').read_text(encoding='utf-8')); rows += d['rows']; summ.append(d['summary'])
+        d = json.loads((DIR / f'rows_{s}.json').read_text(encoding='utf-8')); rows += d['rows']; summ.append(d['summary']); dup_rows += d.get('dups', [])
     now = datetime.now(); title = title or f'Candidates {now.strftime("%Y-%m-%d")}'; seen_t = set(); uniq = []
     for r in rows:
         k = CR.norm_doi(r[12]) or CR.norm_title(r[5])
@@ -176,14 +185,26 @@ def package(title=None):
     for k, w in enumerate([11, 7, 22, 9, 8, 60, 7, 10, 10, 10, 10, 40, 24, 24, 34, 40, 90, 14, 14, 30], 1): ws.column_dimensions[ws.cell(1, k).column_letter].width = w
     ws.freeze_panes = 'A2'; ws.auto_filter.ref = f'A1:T{max(len(rows) + 1, 2)}'
     dv = DataValidation(type='list', formula1='"yes,no"', allow_blank=True); ws.add_data_validation(dv); dv.add(f'S2:S{max(len(rows) + 1, 2) + 2000}')
+    dup_title = title.replace('Candidates', 'Duplicates', 1) if title.startswith('Candidates') else 'Duplicates ' + title
+    if dup_rows:
+        wd = wb.create_sheet(dup_title); dh = ['Date', 'Source and search', 'Title', 'DOI', 'Why it is a duplicate', 'First seen', 'Matched record (title start or DOI)']
+        dn = ['The day the record was returned by a search.', 'Where this copy came from (Elicit or Undermind) and which search.', 'Title of the returned record.', 'DOI of the returned record (blank when none).',
+              'Same DOI, same title, or a title that matches an earlier title by at least 92% (a preprint and its published version, or a retitled copy). The first copy is kept; nothing else is deleted.', 'The day the kept (first) copy was found.', 'The kept record: the start of its normalized title, or its DOI.']
+        wd.append(dh)
+        for k, h in enumerate(dh, 1): c = wd.cell(1, k); c.font = Font(bold=True); c.comment = Comment(dn[k - 1], 'candidate update')
+        for r in dup_rows: wd.append(r)
+        for k, w in enumerate([11, 24, 70, 26, 40, 11, 50], 1): wd.column_dimensions[wd.cell(1, k).column_letter].width = w
+        wd.freeze_panes = 'A2'
     out = DIR / f'cycle_{now.strftime("%Y%m%d_%H%M%S")}.xlsx'; wb.save(out); sha = hashlib.sha256(out.read_bytes()).hexdigest()
     T = f'INDIRECT("\'"&INDEX($A:$A,ROW())&"\'!$%s$2:$%s$2000")'; L = T % ('S', 'S'); D = T % ('D', 'D')
     cnt = lambda lab, dec: f'COUNTIFS({L},"{lab}",{D},"{dec}")'
     arow = [title, '=' + cnt('yes', 'include'), '=' + cnt('yes', 'maybe') + '+' + cnt('yes', 'exclude'), '=' + cnt('no', 'include'), '=' + cnt('no', 'maybe') + '+' + cnt('no', 'exclude'),
             '=' + cnt('yes', 'include') + '+' + cnt('yes', 'maybe'), '=' + cnt('yes', 'exclude'), '=' + cnt('no', 'include') + '+' + cnt('no', 'maybe'), '=' + cnt('no', 'exclude')]
     c = {k: sum(s.get(k, 0) for s in summ) for k in ('papers_in_result', 'already_seen', 'new', 'include', 'maybe', 'exclude')}
-    logrow = [now.strftime('%Y-%m-%d %H:%M'), title, len(stamps), c['papers_in_result'], c['already_seen'], c['new'], f"include {c['include']} / maybe {c['maybe']} / exclude {c['exclude']}", ', '.join(f"{s['source']} {s['query']}" for s in summ)]
-    print(json.dumps({'xlsx': str(out), 'sha256': sha, 'tab_title': title, 'rows': len(rows), 'counts': c, 'analysis_row': arow, 'log_row': logrow, 'stamps': stamps}, ensure_ascii=False))
+    per = {}
+    for s_ in summ: per[s_['source']] = per.get(s_['source'], 0) + s_.get('papers_in_result', 0)
+    logrow = [now.strftime('%Y-%m-%d %H:%M'), title, len(stamps), c['papers_in_result'], c['already_seen'], c['new'], f"include {c['include']} / maybe {c['maybe']} / exclude {c['exclude']}", f"Elicit {per.get('elicit', 0)} results, Undermind {per.get('undermind', 0)} results; duplicates removed {c['already_seen']}; searches: " + ', '.join(dict.fromkeys(f"{s['source']} {s['query']}" for s in summ))]
+    print(json.dumps({'xlsx': str(out), 'sha256': sha, 'tab_title': title, 'dup_tab_title': dup_title if dup_rows else '', 'duplicates': len(dup_rows), 'rows': len(rows), 'counts': c, 'analysis_row': arow, 'log_row': logrow, 'stamps': stamps}, ensure_ascii=False))
 
 
 def confirm_all():
