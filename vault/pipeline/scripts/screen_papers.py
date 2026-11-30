@@ -5,6 +5,7 @@
 
 DATASET is a local .xlsx, .csv or .tsv file, or a link to one (a Google Sheets link works when the sheet is shared with 'anyone with the link'; otherwise download it as .xlsx first).
   candidates   the first tab (or --candidates TAB): one row per paper, with a title column and, if there is one, an abstract column (headers are found by name: title, abstract, year, doi, authors, url)
+  negatives    an optional tab whose name has 'negative': papers that are NOT relevant; they are scored too and give the specificity
   seeds        a tab whose name has 'seed', 'example' or 'include' (or --seeds TAB); --vault-seeds uses the papers of the vault instead (the titles in the file names of sysrev/dgraph/source/pdfs, else the source pages)
 Models (the three local embedding models of screen_all.py, JP's 2026-11-25 choice): EmbeddingGemma 2, harrier-oss-v1-0.6b and DNA-VL-STEER-2B. For every candidate each model gives the similarity to its nearest seed paper; a model votes 'similar'
 when that is at or above its own threshold, the 10th percentile of the same figure for the seeds themselves (each seed against the other seeds). Decision: include when at least 2 of the 3 models vote similar (majority), maybe when 1 does, exclude when none does.
@@ -92,12 +93,13 @@ def vault_seeds(vault):
 
 def load(dataset, cand_tab=None, seed_tab=None, use_vault=False, vault=None):
     tabs = read_tabs(fetch(dataset)); names = list(tabs)
-    seed_name = seed_tab or next((n for n in names if re.search(r'seed|example|include', n, re.I)), None)
-    cand_name = cand_tab or next((n for n in names if n != seed_name), None)
+    neg_name = next((n for n in names if re.search(r'negative', n, re.I)), None)   # known not-relevant papers (optional tab named like Negatives)
+    seed_name = seed_tab or next((n for n in names if re.search(r'seed|example|include', n, re.I) and n != neg_name), None)
+    cand_name = cand_tab or next((n for n in names if n not in (seed_name, neg_name)), None)
     if cand_name is None: raise SystemExit('the dataset has no candidate tab (the first tab that is not the seed tab); tabs: ' + ', '.join(names))
     seeds = papers_of(tabs[seed_name]) if seed_name and not use_vault else []
     if use_vault or not seeds: seeds = vault_seeds(vault or Path(os.environ.get('LIVES_VAULT') or Path(__file__).resolve().parents[2])); seed_name = 'vault source pages'
-    return papers_of(tabs[cand_name]), seeds, cand_name, seed_name
+    return papers_of(tabs[cand_name]), seeds, cand_name, seed_name, (papers_of(tabs[neg_name]) if neg_name else [])
 
 
 # ---------------------------------------------------------------- embedding (runs under the embedding environment)
@@ -158,44 +160,128 @@ def score(cand_texts, seed_texts, th=None):
     return out, th, Es
 
 
-def loo_sensitivity(seed_texts):
-    """How many seeds the rule gives back when each seed is judged against the other seeds (thresholds from the other seeds only)."""
-    texts = list(seed_texts); embed_missing(texts); Es = vectors(texts); n = len(texts); hit = 0
+def loo_table(seed_texts):
+    """For each seed: what each model and the majority say when that seed is judged against the other seeds only (thresholds from the other seeds)."""
+    texts = list(seed_texts); embed_missing(texts); Es = vectors(texts); n = len(texts); out = []
     for k in range(n):
-        keep = [j for j in range(n) if j != k]; votes = 0
+        keep = [j for j in range(n) if j != k]; row = {'models': {}}; votes = 0
         for name, E in Es.items():
-            S = E[keep] @ E[keep].T; np.fill_diagonal(S, -1); th = float(np.percentile(S.max(axis=1), PCT)); votes += float((E[k] @ E[keep].T).max()) >= th
-        hit += votes >= len(Es) // 2 + 1
-    return hit, n
+            S = E[keep] @ E[keep].T; np.fill_diagonal(S, -1); th = float(np.percentile(S.max(axis=1), PCT)); sim = float((E[k] @ E[keep].T).max()); v = sim >= th; votes += v; row['models'][name] = (sim, th, v)
+        row['votes'] = int(votes); row['majority'] = votes >= len(Es) // 2 + 1; out.append(row)
+    return out
+
+
+def loo_sensitivity(seed_texts):
+    t = loo_table(seed_texts); return sum(r['majority'] for r in t), len(t)
 
 
 # ---------------------------------------------------------------- the result file
-def write_xlsx(out, cands, seeds, res, th, cand_name, seed_name, loo, source):
+NOTES = {
+ 'Rank': 'Position when the candidates are sorted by the margin over the thresholds (1 = most like the seed papers).',
+ 'Decision': 'Majority rule: include = at least 2 of the 3 models vote similar; maybe = exactly 1; exclude = none.',
+ 'Votes (of 3)': 'How many of the 3 models voted similar (their similarity reached their own threshold).',
+ 'Title': 'Title of the candidate paper from the dataset.', 'Year': 'Year or date from the dataset.',
+ 'Margin over thresholds': 'Mean over the 3 models of (similarity minus that model\'s threshold). Higher = more like the seed papers; used for the rank.',
+ 'Nearest seed (majority model)': 'The seed paper that most models found nearest to this candidate.', 'DOI': 'DOI from the dataset.', 'URL': 'Link from the dataset.',
+ 'JP: relevant? (yes/no)': 'YOUR LABEL: is this paper relevant to the review (yes) or not (no)? The Analysis tab uses these labels for recall, specificity, precision and F1. Leave blank when unsure.',
+ 'JP: note': 'Anything you want to record about this paper.'}
+
+
+def write_xlsx(out, cands, seeds, res, th, cand_name, seed_name, loo, source, loo_rows=None, negs=None, neg_res=None):
+    """The workbook: ABOUT, Candidates (ranked), Seed papers, Seed leave-one-out, Negatives, Analysis. The Analysis tab is made of formulas that read the other tabs, so it fills itself as labels and negative examples are added."""
     from openpyxl import Workbook
+    from openpyxl.comments import Comment
+    from openpyxl.styles import Font
     import sheet_style as SS
-    wb = Workbook(); ab = wb.active; ab.title = 'ABOUT'; names = [m[0] for m in MODELS]
+    wb = Workbook(); ab = wb.active; ab.title = 'ABOUT'; names = [m[0] for m in MODELS]; nm = {n: n for n in names}
     for r in [('Screening of candidate papers against seed papers', ''), ('Dataset', str(source)), ('Candidate tab', f'{cand_name} ({len(cands)} papers)'), ('Seed papers', f'{seed_name} ({len(seeds)} papers)'),
               ('Models', 'EmbeddingGemma 2, harrier-oss-v1-0.6b, DNA-VL-STEER-2B (local)'), ('Rule', 'Each model gives the similarity of a candidate to its nearest seed paper; it votes "similar" at or above its own threshold (10th percentile of the seeds\' similarity to their nearest other seed). include = 2 or 3 votes, maybe = 1 vote, exclude = 0.'),
-              ('Thresholds', '; '.join(f'{n}: {th[n]:.3f}' for n in names)), ('Check on the seeds', f'{loo[0]} of {loo[1]} seed papers are given back by the majority rule when each is judged against the other seeds. This measures sensitivity only; there are no negative examples, so false includes are not measured.'),
-              ('Counts', ', '.join(f'{k}: {v}' for k, v in collections.Counter(r['decision'] for r in res).items())), ('What to do', 'Read the Candidates tab from the top. Fill the yellow JP columns. Nothing is dropped by the script.')]: ab.append(list(r))
-    ws = wb.create_sheet('Candidates (ranked)'); hdr = ['Rank', 'Decision', 'Votes (of 3)', 'Title', 'Year', 'Margin over thresholds'] + [f'{n} similarity' for n in names] + ['Nearest seed (majority model)', 'DOI', 'URL', 'JP: include? (yes/no)', 'JP: note']; ws.append(hdr)
-    order = sorted(range(len(cands)), key=lambda i: -res[i]['score'])
-    for rank, i in enumerate(order, 1):
-        c, r = cands[i], res[i]; nm = collections.Counter(r['nearest'].values()).most_common(1)[0][0]
-        ws.append([rank, r['decision'], r['votes'], c['title'], c['year'], round(r['score'], 3)] + [round(r['sims'][n], 3) for n in names] + [seeds[nm]['title'][:100], c['doi'], c['url'], '', ''])
+              ('Thresholds', '; '.join(f'{n}: {th[n]:.3f}' for n in names)), ('Check on the seeds', f'{loo[0]} of {loo[1]} seed papers are given back by the majority rule when each is judged against the other seeds (tab Seed leave-one-out). This measures sensitivity only.'),
+              ('Counts', ', '.join(f'{k}: {v}' for k, v in collections.Counter(r['decision'] for r in res).items())), ('What to do', 'Read Candidates (ranked) from the top and fill the yellow JP columns; add negative examples in the Negatives tab. The Analysis tab then fills in. Nothing is dropped by the script.')]: ab.append(list(r))
+    # candidates
+    ws = wb.create_sheet('Candidates (ranked)'); hdr = ['Rank', 'Decision', 'Votes (of 3)', 'Title', 'Year', 'Margin over thresholds']
+    for n in names: hdr += [f'{n} similarity', f'{n} votes similar']
+    hdr += ['Nearest seed (majority model)', 'DOI', 'URL', 'JP: relevant? (yes/no)', 'JP: note']; ws.append(hdr)
+    for rank, i in enumerate(sorted(range(len(cands)), key=lambda i: -res[i]['score']), 1):
+        c, r = cands[i], res[i]; nn = collections.Counter(r['nearest'].values()).most_common(1)[0][0]; row = [rank, r['decision'], r['votes'], c['title'], c['year'], round(r['score'], 3)]
+        for n in names: row += [round(r['sims'][n], 3), 'yes' if r['sims'][n] >= th[n] else 'no']
+        ws.append(row + [seeds[nn]['title'][:100], c['doi'], c['url'], '', ''])
     SS.polish(ws, jp_from=len(hdr) - 1)
-    for i, wdt in enumerate([6, 10, 8, 70, 7, 10, 12, 12, 12, 50, 24, 30, 14, 30], 1): ws.column_dimensions[ws.cell(1, i).column_letter].width = wdt
-    wk = wb.create_sheet('Seed papers'); wk.append(['Title', 'Abstract or question used']); [wk.append([s['title'], s['abstract'][:300]]) for s in seeds]; SS.polish(wk); wk.column_dimensions['A'].width = 70; wk.column_dimensions['B'].width = 70
+    for k, h in enumerate(hdr, 1):
+        txt = NOTES.get(h) or (f'Similarity of the candidate to its nearest seed paper under {h.rsplit(" similarity", 1)[0]} (cosine, 0 to 1).' if h.endswith(' similarity') else (f'yes when this model\'s similarity reached its own threshold ({h.rsplit(" votes similar", 1)[0]}).' if h.endswith(' votes similar') else ''))
+        if txt: ws.cell(1, k).comment = Comment(txt, 'screening')
+    for k, wdt in enumerate([6, 10, 8, 70, 7, 10] + [12, 10] * 3 + [50, 24, 30, 14, 30], 1): ws.column_dimensions[ws.cell(1, k).column_letter].width = wdt
+    wk = wb.create_sheet('Seed papers'); wk.append(['Title', 'Abstract or question used']); [wk.append([x['title'], x['abstract'][:300]]) for x in seeds]; SS.polish(wk); wk.column_dimensions['A'].width = 70; wk.column_dimensions['B'].width = 70
+    # seed leave-one-out
+    wl = wb.create_sheet('Seed leave-one-out'); lh = ['Seed paper']
+    for n in names: lh += [f'{n} similarity to nearest other seed', f'{n} threshold', f'{n} votes similar']
+    wl.append(lh + ['Votes (of 3)', 'Majority gives the seed back? (yes/no)'])
+    for sd, r in zip(seeds, loo_rows or []): wl.append([sd['title']] + [x for n in names for x in (round(r['models'][n][0], 3), round(r['models'][n][1], 3), 'yes' if r['models'][n][2] else 'no')] + [r['votes'], 'yes' if r['majority'] else 'no'])
+    SS.polish(wl); wl.column_dimensions['A'].width = 70
+    for k, h in enumerate(lh + ['Votes (of 3)', 'Majority gives the seed back? (yes/no)'], 1):
+        wl.cell(1, k).comment = Comment('Each seed paper is judged against the other seeds only, as if it were a candidate: its similarity to the nearest other seed, the model\'s threshold computed from the other seeds, and whether the model votes similar. Majority = at least 2 of the 3 models.' if k == 1 else ('A model votes similar when the similarity reaches its threshold.' if 'votes' in h.lower() or 'threshold' in h.lower() else h + '.'), 'screening')
+    # negatives
+    wn = wb.create_sheet('Negatives'); nh = ['Title', 'Abstract', 'Decision', 'Votes (of 3)'] + [f'{n} votes similar' for n in names]
+    if negs:
+        wn.append(nh)
+        for ng, r in zip(negs, neg_res): wn.append([ng['title'], ng['abstract'][:300], r['decision'], r['votes']] + ['yes' if r['sims'][n] >= th[n] else 'no' for n in names])
+        wn.cell(1, 1).comment = Comment('Papers you gave as NOT relevant. They are scored like candidates; a negative that is included is a false include. Used for specificity on the Analysis tab.', 'screening')
+    else:
+        wn.append(nh); wn.append(['(add papers that are NOT relevant to the review here: title and abstract; then run the screening again, or send the tab to Claude)', '', '', '']); wn.cell(1, 1).comment = Comment('TODO for JP: add negative example papers (title, optionally abstract). They give the specificity on the Analysis tab. The script scores them when the screening is run again.', 'screening')
+    SS.polish(wn); wn.column_dimensions['A'].width = 70; wn.column_dimensions['B'].width = 70
+    # analysis
+    wa = wb.create_sheet('Analysis'); bold = Font(bold=True); CR = "'Candidates (ranked)'!"; LR = "'Seed leave-one-out'!"; NR = 'Negatives!'; last = max(len(cands), len(seeds), 50) + 5
+    def put(r, c, v, note=None, b=False):
+        cell = wa.cell(r, c, v)
+        if b: cell.font = bold
+        if note: cell.comment = Comment(note, 'screening')
+        return cell
+    put(1, 1, 'Analysis of the screening (formulas that read the other tabs; blank until the data they need exists)', b=True)
+    put(2, 1, 'Sensitivity needs only the seed papers and is available now. Recall, specificity, precision and the F1 scores need your labels (Candidates (ranked), column JP: relevant?) or negative examples (Negatives tab).')
+    put(4, 1, 'A. Sensitivity from the seed papers (each seed left out in turn)', b=True)
+    for c, (h, t) in enumerate([('Method', 'The model, or the majority rule (at least 2 of 3 models vote similar).'), ('Seed papers', 'Number of seed papers.'), ('Given back', 'Seeds that the method judges similar to the other seeds when left out.'), ('Sensitivity', 'Given back divided by seed papers. It measures whether the method recovers papers that are known to be relevant. It does not measure false includes.')], 1): put(5, c, h, t, True)
+    cols = {names[0]: 'D', names[1]: 'G', names[2]: 'J'}
+    for r, (lab, col) in enumerate([(n, cols[n]) for n in names] + [('Majority (2 of 3)', 'L')], 6):
+        put(r, 1, lab); put(r, 2, f'=COUNTA({LR}A2:A{last})'); put(r, 3, f'=COUNTIF({LR}{col}2:{col}{last},"yes")'); put(r, 4, f'=IF(B{r}=0,"",C{r}/B{r})')
+    put(11, 1, 'B. Specificity from negative examples (Negatives tab)', b=True)
+    for c, (h, t) in enumerate([('Method', 'The model, or the majority rule.'), ('Negatives', 'Number of papers you listed as not relevant.'), ('Excluded', 'Negatives that the method does not include.'), ('Specificity', 'Excluded divided by negatives: the share of not-relevant papers that the method keeps out. Blank until negatives are added.')], 1): put(12, c, h, t, True)
+    ncols = {names[0]: 'E', names[1]: 'F', names[2]: 'G'}
+    for r, lab in enumerate(names + ['Majority (2 of 3)'], 13):
+        put(r, 1, lab)
+        if lab in ncols: put(r, 2, f'=COUNTIF({NR}{ncols[lab]}2:{ncols[lab]}{last},"yes")+COUNTIF({NR}{ncols[lab]}2:{ncols[lab]}{last},"no")'); put(r, 3, f'=COUNTIF({NR}{ncols[lab]}2:{ncols[lab]}{last},"no")')
+        else: put(r, 2, f'=COUNTIF({NR}C2:C{last},"include")+COUNTIF({NR}C2:C{last},"maybe")+COUNTIF({NR}C2:C{last},"exclude")'); put(r, 3, f'=COUNTIF({NR}C2:C{last},"maybe")+COUNTIF({NR}C2:C{last},"exclude")')
+        put(r, 4, f'=IF(B{r}=0,"",C{r}/B{r})')
+    put(19, 1, 'C. Labeled candidates (needs your labels in Candidates (ranked), column JP: relevant?)', b=True)
+    hdrC = [('Method', 'The model, or a vote rule: Majority = at least 2 of 3 models (include); Lenient = at least 1; Strict = all 3.'), ('True positives', 'Labeled relevant and predicted include.'), ('False negatives', 'Labeled relevant but predicted not include.'), ('False positives', 'Labeled not relevant but predicted include.'), ('True negatives', 'Labeled not relevant and predicted not include.'),
+            ('Labeled', 'Candidates with a yes or no label.'), ('Recall', 'True positives / (true positives + false negatives): the share of the relevant papers in the candidate set that the method includes. Blank until relevant papers are labeled.'), ('Specificity', 'True negatives / (true negatives + false positives): the share of not-relevant candidates kept out.'),
+            ('Precision', 'True positives / (true positives + false positives): the share of included papers that are relevant.'), ('F1 (include class)', 'Harmonic mean of precision and recall for the include class.'), ('F1 (exclude class)', 'Harmonic mean of precision and recall for the exclude class (recall = specificity; precision = true negatives / (true negatives + false negatives)).'),
+            ('Macro-F1', 'Mean of the F1 of the include class and the F1 of the exclude class: both classes count the same, whatever their size.'), ('Micro-F1', 'F1 pooled over both classes. With one label per paper and two classes it equals accuracy: (true positives + true negatives) / labeled.')]
+    for c, (h, t) in enumerate(hdrC, 1): put(20, c, h, t, True)
+    L = f'{CR}$P$2:$P${last}'; meths = [(names[0], f'{CR}$H$2:$H${last}', '"yes"', f'{CR}$H$2:$H${last}', '"no"'), (names[1], f'{CR}$J$2:$J${last}', '"yes"', f'{CR}$J$2:$J${last}', '"no"'), (names[2], f'{CR}$L$2:$L${last}', '"yes"', f'{CR}$L$2:$L${last}', '"no"'),
+        ('Majority (2 of 3)', f'{CR}$B$2:$B${last}', '"include"', f'{CR}$B$2:$B${last}', '"<>include"'), ('Lenient (1 or more of 3)', f'{CR}$C$2:$C${last}', '">=1"', f'{CR}$C$2:$C${last}', '0'), ('Strict (3 of 3)', f'{CR}$C$2:$C${last}', '3', f'{CR}$C$2:$C${last}', '"<3"')]
+    for r, (lab, pr, pc, nr, nc) in enumerate(meths, 21):
+        put(r, 1, lab); put(r, 2, f'=COUNTIFS({L},"yes",{pr},{pc})'); put(r, 3, f'=COUNTIFS({L},"yes",{nr},{nc})'); put(r, 4, f'=COUNTIFS({L},"no",{pr},{pc})'); put(r, 5, f'=COUNTIFS({L},"no",{nr},{nc})'); put(r, 6, f'=B{r}+C{r}+D{r}+E{r}')
+        put(r, 7, f'=IF(B{r}+C{r}=0,"",B{r}/(B{r}+C{r}))'); put(r, 8, f'=IF(E{r}+D{r}=0,"",E{r}/(E{r}+D{r}))'); put(r, 9, f'=IF(B{r}+D{r}=0,"",B{r}/(B{r}+D{r}))')
+        put(r, 10, f'=IF(OR(G{r}="",I{r}=""),"",IF(G{r}+I{r}=0,"",2*G{r}*I{r}/(G{r}+I{r})))'); put(r, 11, f'=IF(OR(H{r}="",E{r}+C{r}=0),"",IF(H{r}+E{r}/(E{r}+C{r})=0,"",2*H{r}*(E{r}/(E{r}+C{r}))/(H{r}+E{r}/(E{r}+C{r}))))')
+        put(r, 12, f'=IF(OR(J{r}="",K{r}=""),"",(J{r}+K{r})/2)'); put(r, 13, f'=IF(F{r}=0,"",(B{r}+E{r})/F{r})')
+    put(28, 1, 'D. Headline slots (majority rule on the labeled candidates)', b=True)
+    for k, (lab, ref, t) in enumerate([('F1 overall', 'J23', 'F1 of the include class for the majority rule (2 of 3 models): the headline number once candidates are labeled.'), ('Macro-F1', 'L23', 'Mean of the include-class and exclude-class F1 for the majority rule.'), ('Micro-F1', 'M23', 'F1 pooled over both classes (equals accuracy) for the majority rule.')], 29):
+        put(k, 1, lab, t, True); put(k, 2, f'=IF({ref}="","",{ref})')
+    put(33, 1, 'TODO for JP', b=True)
+    for k, t in enumerate(['Label the candidates in Candidates (ranked), column JP: relevant? (yes/no). Even the top 30 and bottom 30 give a first recall and precision.', 'Add negative examples (papers that are NOT relevant) in the Negatives tab; they give specificity without labeling every candidate.',
+                           'Say whether "maybe" (1 vote) should count as included or not; both rules are in table C (Majority and Lenient).', 'The seed papers are titles only when the vault is the seed source; add abstracts to the Seed papers tab (or a Seeds tab in the dataset) if you want the abstracts used.', 'Decide a threshold rule other than the 10th percentile of the seeds if labeled data show a better trade-off.'], 34): put(k, 1, f'{k - 33}. {t}')
+    for c, wdt in enumerate([34, 12, 12, 12, 12, 10, 10, 11, 10, 13, 13, 11, 11], 1): wa.column_dimensions[wa.cell(5, c).column_letter].width = wdt
     out.parent.mkdir(parents=True, exist_ok=True); wb.save(out)
 
 
 def run(dataset, out_dir, cand_tab=None, seed_tab=None, use_vault=False):
     """Screens the dataset and writes out_dir/screening.xlsx; returns (candidates, results, thresholds, seeds)."""
-    cands, seeds, cn, sn = load(dataset, cand_tab, seed_tab, use_vault)
+    cands, seeds, cn, sn, negs = load(dataset, cand_tab, seed_tab, use_vault)
     if len(seeds) < 3: raise SystemExit(f'only {len(seeds)} seed paper(s) found; at least 3 are needed (a tab named "Seeds" in the dataset, or --vault-seeds)')
     seed_texts = [text_of(s['title'], s['abstract']) for s in seeds]; cand_texts = [text_of(c['title'], c['abstract']) for c in cands]
-    res, th, _ = score(cand_texts, seed_texts); loo = loo_sensitivity(seed_texts); out = Path(out_dir) / 'screening.xlsx'; write_xlsx(out, cands, seeds, res, th, cn, sn, loo, dataset)
-    cnt = collections.Counter(r['decision'] for r in res); print(f'screened {len(cands)} candidate(s) against {len(seeds)} seed(s) from {sn}: include {cnt["include"]}, maybe {cnt["maybe"]}, exclude {cnt["exclude"]}; seeds given back when left out: {loo[0]} of {loo[1]}; result: {out}')
+    res, th, _ = score(cand_texts, seed_texts); lt = loo_table(seed_texts); loo = (sum(r['majority'] for r in lt), len(lt)); neg_res = score([text_of(x['title'], x['abstract']) for x in negs], seed_texts, th)[0] if negs else None
+    out = Path(out_dir) / 'screening.xlsx'; write_xlsx(out, cands, seeds, res, th, cn, sn, loo, dataset, lt, negs, neg_res)
+    cnt = collections.Counter(r['decision'] for r in res); print(f'screened {len(cands)} candidate(s) against {len(seeds)} seed(s) from {sn}: include {cnt["include"]}, maybe {cnt["maybe"]}, exclude {cnt["exclude"]}; seeds given back when left out: {loo[0]} of {loo[1]}' + (f'; {len(negs)} negative example(s) scored' if negs else '') + f'; result: {out}')
     return cands, res, th, seeds
 
 

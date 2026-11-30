@@ -345,6 +345,26 @@ check('caption matching: the table and figure captions of a PDF are found by the
 with _tf.TemporaryDirectory() as _d5:
     (Path(_d5) / 'caption_check.json').write_text(json.dumps({'summary': {'flagged': ['Figure 18', 'Table 3']}}), encoding='utf-8')
     check('caption matching: the flagged labels of a paper are read back (and none when the check was not run)', CM.flagged_labels(_d5) == {'Figure 18', 'Table 3'} and CM.flagged_labels(Path(_d5) / 'nope') == set())
+import link_review as LRV
+with _tf.TemporaryDirectory() as _d6:
+    _p6 = Path(_d6); (_p6 / 'P1').mkdir()
+    _fin6 = {'Q-Q1': {'node': {'id': 'Q-Q1', 'type': 'QUE', 'title': 'How well does A do?'}}, 'Q-Q2': {'node': {'id': 'Q-Q2', 'type': 'QUE', 'title': 'How fast is A?'}},
+             'E-F1': {'node': {'id': 'E-F1', 'type': 'EVD', 'statement': 'A scored 71%', 'answers_QUE': ['Q-Q1', 'Q-Q2'], 'link_reasons': {'Q-Q1': 'A score answers how well A does', 'Q-Q2': 'A score says nothing about speed'}, 'link_doubts': {'Q-Q2': 'The score is not about speed'}}},
+             'C-C1': {'node': {'id': 'C-C1', 'type': 'CLM', 'statement': 'A does well', 'answers_QUE': ['Q-Q1'], 'supports': ['E-F1'], 'link_reasons': {'Q-Q1': 'It states the answer', 'E-F1': 'The score supports it'}}}}
+    (_p6 / 'P1' / 'drafts.json').write_text(json.dumps({'finals': _fin6}), encoding='utf-8')
+    _M6 = _ty.SimpleNamespace(m={'run_id': 'R7', 'papers': {'P1': {}}}, dir=_p6, save=lambda: None)
+    _r6 = LRV.rows(_M6)
+    check('link review: the links of the kept nodes are listed with the flagged link first, and a flagged link without a decision is open', len(_r6) == 4 and _r6[0]['doubt'] and _r6[0]['to'] == 'Q-Q2' and LRV.open_doubts(_M6) == ['P1 E-F1 -> Q-Q2'])
+    _t6 = _p6 / 'decisions.tsv'; _t6.write_text('run\tpaper\tfrom\tto\tJP: link decision (keep / remove / change)\tJP: new target id\tJP: corrected reason\tJP: note\nR7\tP1\tE-F1\tQ-Q2\tremove\t\t\ttoo loose\nR7\tP1\tC-C1\tQ-Q1\tkeep\t\tIt states the answer to the question\t\nR8\tP1\tC-C1\tE-F1\tremove\t\t\tanother run: skipped\n', encoding='utf-8')
+    _ok6 = LRV.apply(_M6, str(_t6)); _d6x = json.loads((_p6 / 'P1' / 'drafts.json').read_text(encoding='utf-8'))['finals']
+    check('link review: apply removes a removed link and its reason and doubt, keeps a kept one with the corrected reason, stores who and when, and the flagged link no longer blocks the run', _ok6 and _d6x['E-F1']['node']['answers_QUE'] == ['Q-Q1'] and 'Q-Q2' not in _d6x['E-F1']['node']['link_reasons'] and not _d6x['E-F1']['node'].get('link_doubts') and _d6x['E-F1']['node']['jp_link_review']['Q-Q2']['decision'] == 'remove' and _d6x['C-C1']['node']['link_reasons']['Q-Q1'].startswith('It states the answer to') and (_p6 / 'P1' / 'drafts.before-link-review.json').exists())
+    LRV.decide(_M6, 'P1', 'C-C1', 'Q-Q1', 'change', 'Q-Q2', 'The claim also covers speed'); _d6y = json.loads((_p6 / 'P1' / 'drafts.json').read_text(encoding='utf-8'))['finals']['C-C1']['node']
+    check('link review: a changed link points at the new node with the new reason', _d6y['answers_QUE'] == ['Q-Q2'] and _d6y['link_reasons']['Q-Q2'] == 'The claim also covers speed' and _d6y['supports'] == ['E-F1'])
+    _bad6 = 0
+    for _tg in ('Q-Q99', 'E-F1'):   # not a node, and a node of the wrong type for an answers-question link
+        try: LRV.decide(_M6, 'P1', 'C-C1', 'Q-Q2', 'change', _tg, 'x')
+        except ValueError: _bad6 += 1
+    check('link review: a change to an id that is not a node, or to a node of the wrong type, is refused', _bad6 == 2)
 check('tool grouping: the Tools list is found and numbered; a list of fewer than three lines is left alone', len(_l) == 3 and ST.tool_lines('- **Tools.**\n  - **A.** a\n  - **B.** b\n') == [])
 _g = ST.parse('{"groups":[{"type":"LLMs","items":[3]},{"type":"Datasets","items":[1,2]}]}', 3)
 _r = ST.rebuild(_t, _g)

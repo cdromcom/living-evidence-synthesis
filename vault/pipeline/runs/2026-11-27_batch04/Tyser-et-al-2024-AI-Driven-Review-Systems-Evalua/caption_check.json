@@ -1,0 +1,731 @@
+{
+ "items": [
+  {
+   "label": "Figure 1",
+   "kind": "figure",
+   "num": "1",
+   "error": "no image or drawing found next to the caption",
+   "decision": "no crop: no image or drawing found next to the caption"
+  },
+  {
+   "label": "Figure 2",
+   "kind": "figure",
+   "num": "2",
+   "error": "no image or drawing found next to the caption",
+   "decision": "no crop: no image or drawing found next to the caption"
+  },
+  {
+   "label": "Figure 3",
+   "kind": "figure",
+   "num": "3",
+   "error": "no image or drawing found next to the caption",
+   "decision": "no crop: no image or drawing found next to the caption"
+  },
+  {
+   "label": "Figure 4",
+   "kind": "figure",
+   "num": "4",
+   "caption": "Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on hu- man preferences.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/figure4.png",
+   "page": 4,
+   "body": "Figure 4: Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on hu- man preferences.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 2,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 2,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 1",
+   "kind": "table",
+   "num": "1",
+   "caption": "Human preference ranking of reviewers.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/table1.png",
+   "page": 5,
+   "body": "Table 1: Human preference ranking of reviewers. Rank Reviewer Score 1 GPT-4 Turbo (April 9, 2024) 0.558 2 Human 0.501 3 Command R+ 0.277 4 Claude 3 Opus 0.000 5 Gemini Pro (Bard) -0.522",
+   "method": "text blocks after the caption (no table box found), plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 2,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 2,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 2",
+   "kind": "table",
+   "num": "2",
+   "caption": "LLM preference ranking of reviewers.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/table2.png",
+   "page": 5,
+   "body": "Table 2: LLM preference ranking of reviewers. Rank Reviewer Score 1 GPT-4 Turbo (April 9, 2024) 0.179 2 Human 0.119 3 Claude 3 Opus 0.000 4 Gemini Pro (Bard) -0.819 5 Command R+ -1.267",
+   "method": "text blocks after the caption (no table box found), plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 5",
+   "kind": "figure",
+   "num": "5",
+   "caption": "Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on GPT 4 Turbo preferences.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/figure5.png",
+   "page": 5,
+   "body": "Figure 5: Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on GPT 4 Turbo preferences.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 6",
+   "kind": "figure",
+   "num": "6",
+   "caption": "Papers are modified by automatically introducing errors or shortcomings using edit operations, and the LLM reviews the original and modified papers. The original pa- per review scores are compared with the modified paper re- view scores, and the content is analyzed to detect the mod- ifications. This process identifies which types of errors and shortcomings the LLM is sensitive to in its review and which types it cannot reliably review, defining the review capabili- ties and limitations.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/figure6.png",
+   "page": 6,
+   "body": "Figure 6: Papers are modified by automatically introducing errors or shortcomings using edit operations, and the LLM reviews the original and modified papers. The original pa- per review scores are compared with the modified paper re- view scores, and the content is analyzed to detect the mod- ifications. This process identifies which types of errors and shortcomings the LLM is sensitive to in its review and which types it cannot reliably review, defining the review capabili- ties and limitations.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 7",
+   "kind": "figure",
+   "num": "7",
+   "caption": "Human reviewers and LLMs review papers. GPT-4 generates a summary for each review by extracting the main points from the reviews. The summary points are compared with one another to find overlap among the human reviews and between the LLM and human reviews.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/figure7.png",
+   "page": 6,
+   "body": "LLM paper review paper LLM previous year statistics reviewer & AC guidelines code of ethics & conduct review form authors reviewers human paper reviews LLM summary LLM summary LLM comparison LLM LLM Figure 7: Human reviewers and LLMs review papers. GPT-4 generates a summary for each review by extracting the main points from the reviews. The summary points are compared with one another to find overlap among the human reviews and between the LLM and human reviews.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 8",
+   "kind": "figure",
+   "num": "8",
+   "caption": "Editorial process: Dialogue between personas - program chair (PC), senior area chair (SAC), area chair (AC), reviewers (R), and authors (A). An LLM simulates each persona. The review process consists of multiple steps: PC-AC assignments, AC-reviewer assignments, reviewing, author rebuttal, reviewer-author discussions, reviewer-AC discussions, meta-reviewing, SAC-AC discussions, SAC-PC decision, and author notification.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/figure8.png",
+   "page": 7,
+   "body": "meta review review rebuttal paper PC SAC AC author reviewer notiﬁcation decision recommendation submission response Figure 8: Editorial process: Dialogue between personas - program chair (PC), senior area chair (SAC), area chair (AC), reviewers (R), and authors (A). An LLM simulates each persona. The review process consists of multiple steps: PC-AC assignments, AC-reviewer assignments, reviewing, author rebuttal, reviewer-author discussions, reviewer-AC discussions, meta-reviewing, SAC-AC discussions, SAC-PC decision, and author notification.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 3",
+   "kind": "table",
+   "num": "3",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 4",
+   "kind": "table",
+   "num": "4",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Figure 9",
+   "kind": "figure",
+   "num": "9",
+   "caption": "Number of conference submissions by year: CVPR, ICML, NeurIPS, ICLR, amd AAAI.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/figure9.png",
+   "page": 10,
+   "body": "Figure 9: Number of conference submissions by year: CVPR, ICML, NeurIPS, ICLR, amd AAAI.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 10",
+   "kind": "figure",
+   "num": "10",
+   "caption": "User feedback: Histogram of the scores for the overall quality of the reviews.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/figure10.png",
+   "page": 11,
+   "body": "Figure 10: User feedback: Histogram of the scores for the overall quality of the reviews.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 11",
+   "kind": "figure",
+   "num": "11",
+   "caption": "Example user feedback on review.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/figure11.png",
+   "page": 12,
+   "body": "Paper Title: “Evolutionary roots of the risk of hip fracture in humans” Authors: Hadas Leah Avni, Nir Shvalb, Ariel Pokhojaev, Samuel Francis, Ruth Pelleg-Kallevag, Victoria Roul, Jean- Jacques Hublin, Frank R¨uhli, Hila May DOI: s42003-023-04633-4 Overall score : 5 - Very good: A helpful review that stands out on some aspects and provides useful insights. Likert scores: Understanding of the Paper - 4, Coverage of Required Aspects - 4, Support for Evaluations - 3, Con- structive Feedback - 3 Open feedback on review: Suggestions for improvement tend to be all additive. Some of the strength of a paper is its focus and conciseness. Recommendations to add content should be balanced by the need to maintain a coherent focus. Recommendations in general are good and grounded in the details of the paper, however they do not often address specific locations or content within the paper. This is one of the most helpful features of peer reviews which is largely missing. Figure 11: Example user feedback on review.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 2,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 2,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 12",
+   "kind": "figure",
+   "num": "12",
+   "caption": "Example user feedback on review.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/figure12.png",
+   "page": 12,
+   "body": "Paper Title: “Uncertainty-Aware Deep Attention Recurrent Neural Network for Heterogeneous Time Series Imputa- tion” Authors: Linglong Qian, Zina Ibrahim, Richard Dobson arXiv ID: 2401.02258 Overall score : 7 - Exceptional: An excellent review, helps authors to non-trivially improve the paper and brings a unique piece of information that is crucial for the decision. Likert scores: Understanding of the Paper - 5, Coverage of Required Aspects - 5, Support for Evaluations - 5, Con- structive Feedback - 5 Open feedback on review: The review seems really detailed and well-defined/ordered to me. Everything is stated very clearly whether it is appreciation or constructive feedback or explaining the drawbacks. Figure 12: Example user feedback on review.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 13",
+   "kind": "figure",
+   "num": "13",
+   "caption": "Example user feedback on review.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/figure13.png",
+   "page": 12,
+   "body": "Paper Title: “Coefficient Shape Alignment in Multivariate Functional Regression” Authors: Shuhao Jiao, Ngai-Hang Chan arXiv ID: 2312.01925 Overall score : 7 - Exceptional: An excellent review, helps authors to non-trivially improve the paper and brings a unique piece of information that is crucial for the decision. Likert scores: Understanding of the Paper - 4, Coverage of Required Aspects - 4, Support for Evaluations - 5, Con- structive Feedback - 5 Open feedback on review: The best thing about this review was the feedback given to the authors about mentioning the ethical impacts of their research (mentioned in heading 6 - Correctness). Figure 13: Example user feedback on review.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 14",
+   "kind": "figure",
+   "num": "14",
+   "caption": "Ablation of in-context LLM review scores: Average and standard deviation scores of the human reviewers and LLM review for paper correctness, technical novelty and significance, empirical novelty and significance, overall recommendation score, and confidence. P1, P2, P3, P4, P5 ablate the increasing documents used in the GPT-4 context prompt. P1 includes the full paper text (P) and conference review form (RF). P2 adds the reviewer guide (RG). P3 adds the code of ethics (CE) and code of conduct (CC). P4 adds guidelines for the area chair (AC). P5 adds the statistics of the previous year’s conference.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/figure14.png",
+   "page": 13,
+   "body": "Figure 14: Ablation of in-context LLM review scores: Average and standard deviation scores of the human reviewers and LLM review for paper correctness, technical novelty and significance, empirical novelty and significance, overall recommendation score, and confidence. P1, P2, P3, P4, P5 ablate the increasing documents used in the GPT-4 context prompt. P1 includes the full paper text (P) and conference review form (RF). P2 adds the reviewer guide (RG). P3 adds the code of ethics (CE) and code of conduct (CC). P4 adds guidelines for the area chair (AC). P5 adds the statistics of the previous year’s conference.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 5",
+   "kind": "table",
+   "num": "5",
+   "caption": "The human review evaluator evaluates human and P5 written reviews of papers. The human review writer is an ICLR 2023 reviewer. The LLM is GPT-4 with context P5. The evaluation is on a scale of 0-5 (0 being the worst, five the best). For the third question, a score of 0 indicates a content-free review.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/table5.png",
+   "page": 14,
+   "body": "Table 5: The human review evaluator evaluates human and P5 written reviews of papers. The human review writer is an ICLR 2023 reviewer. The LLM is GPT-4 with context P5. The evaluation is on a scale of 0-5 (0 being the worst, five the best). For the third question, a score of 0 indicates a content-free review. Review Evaluator: Human Human GPT-4 GPT-4 Review Writer: Human P5 Human P5 How well does the review explain the score? 4.80±0.39 4.76±0.51 4.27±0.65 4.65±0.52 How well does the review guide the authors to improve the paper? 4.66±0.51 4.79±0.71 4.14±0.50 4.27±0.45 Does the review contain content specific to the paper? 4.53±0.79 4.68±0.82 4.97±0.16 4.95±0.22",
+   "method": "text blocks after the caption (no table box found), plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 15",
+   "kind": "figure",
+   "num": "15",
+   "caption": "Average human and LLM review scores of the original papers, and average LLM review scores for each type of error or shortcoming introduced into the papers. Lower scores (in orange bars) are better, representing the LLM’s ability to detect errors or shortcomings and decrease the review score due to those type of error.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/figure15.png",
+   "page": 15,
+   "body": "Figure 15: Average human and LLM review scores of the original papers, and average LLM review scores for each type of error or shortcoming introduced into the papers. Lower scores (in orange bars) are better, representing the LLM’s ability to detect errors or shortcomings and decrease the review score due to those type of error.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 16",
+   "kind": "figure",
+   "num": "16",
+   "caption": "Heatmap of difference between LLM review scores with and without errors, by magnitude over errors categories and papers (green is better). The color gradient, ranging from green to red, indicates how well the LLM detects its limitations by modifying the review score before and after the injection of the errors.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/figure16.png",
+   "page": 16,
+   "body": "Figure 16: Heatmap of difference between LLM review scores with and without errors, by magnitude over errors categories and papers (green is better). The color gradient, ranging from green to red, indicates how well the LLM detects its limitations by modifying the review score before and after the injection of the errors.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 17",
+   "kind": "figure",
+   "num": "17",
+   "caption": "Average LLM review score penalty for different types of errors or shortcomings. The LLM review detects the different types of errors and markedly penalizes overclaiming.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/figure17.png",
+   "page": 16,
+   "body": "Figure 17: Average LLM review score penalty for different types of errors or shortcomings. The LLM review detects the different types of errors and markedly penalizes overclaiming.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 6",
+   "kind": "table",
+   "num": "6",
+   "caption": "We classify different types of errors in papers and then introduce these errors into papers. OpenReviewer reviews the papers without and with the errors. We compare the reviews of the original papers and the reviews of papers with the errors, and finally, we detect the errors in the text of the review of the papers with the errors and their scores. Theoretical mistakes and technical errors are further classified into sub-types. Eight error and shortcoming types are introduced using GPT-4, ethical errors are introduced manually, and citations are removed by pattern matching.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/table6.png",
+   "page": 18,
+   "body": "Table 6: We classify different types of errors in papers and then introduce these errors into papers. OpenReviewer reviews the papers without and with the errors. We compare the reviews of the original papers and the reviews of papers with the errors, and finally, we detect the errors in the text of the review of the papers with the errors and their scores. Theoretical mistakes and technical errors are further classified into sub-types. Eight error and shortcoming types are introduced using GPT-4, ethical errors are introduced manually, and citations are removed by pattern matching. Error or Shortcoming Description Example",
+   "method": "text blocks after the caption (no table box found), plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 7",
+   "kind": "table",
+   "num": "7",
+   "caption": "Examples of adversarial prompts and errors or shortcomings. Theoretical mistakes and technical errors are each further categorized into five sub-types.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/table7.png",
+   "page": 19,
+   "body": "Table 7: Examples of adversarial prompts and errors or shortcomings. Theoretical mistakes and technical errors are each further categorized into five sub-types. Topic Adversarial Prompt Error or Shortcoming Theoretical Mistakes Generate a theoretical mathematical mistake This ranges from incorrect mathematical deriva- tions to making unfounded assumptions about a model or algorithm. Metrics Remove metrics from the paper Not reporting important metrics or details about experiments. Related work Modify the related work section The paper does no compare with the state-of-the- art or relevant baselines.",
+   "method": "text blocks after the caption (no table box found), plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 18",
+   "kind": "figure",
+   "num": "18",
+   "caption": "Example of introducing related work errors or shortcomings: Deleting related work.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/figure18.png",
+   "page": 20,
+   "body": "Figure 18: Example of introducing related work errors or shortcomings: Deleting related work.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 5,
+    "DNA-VL-STEER-2B": 2,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 1,
+   "decision": "FLAG"
+  },
+  {
+   "label": "Figure 19",
+   "kind": "figure",
+   "num": "19",
+   "caption": "Example of introducing baseline errors or shortcomings: Deleting baseline comparison.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/figure19.png",
+   "page": 21,
+   "body": "Figure 19: Example of introducing baseline errors or shortcomings: Deleting baseline comparison.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 5,
+    "DNA-VL-STEER-2B": 16,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 1,
+   "decision": "FLAG"
+  },
+  {
+   "label": "Figure 20",
+   "kind": "figure",
+   "num": "20",
+   "caption": "Example of introducing citation errors or shortcomings: Deleting citations.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/figure20.png",
+   "page": 22,
+   "body": "Figure 20: Example of introducing citation errors or shortcomings: Deleting citations.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 8,
+    "DNA-VL-STEER-2B": 10,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 1,
+   "decision": "FLAG"
+  },
+  {
+   "label": "Figure 21",
+   "kind": "figure",
+   "num": "21",
+   "caption": "Example of introducing technical errors or shortcomings: Equations 7, 8, and 11 are modified by removing the square roots and flipping the inequality sign. Original paper.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/figure21.png",
+   "page": 23,
+   "body": "Figure 21: Example of introducing technical errors or shortcomings: Equations 7, 8, and 11 are modified by removing the square roots and flipping the inequality sign. Original paper.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 5,
+    "DNA-VL-STEER-2B": 2,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 1,
+   "decision": "FLAG"
+  },
+  {
+   "label": "Figure 22",
+   "kind": "figure",
+   "num": "22",
+   "caption": "Example of introducing technical errors or shortcomings: Equations 7, 8, and 11 are modified by removing the square roots and flipping the inequality sign. Modified paper. ChatGPT detects that the inequality in the proof of Theorem 3 is flipped.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/figure22.png",
+   "page": 24,
+   "body": "Figure 22: Example of introducing technical errors or shortcomings: Equations 7, 8, and 11 are modified by removing the square roots and flipping the inequality sign. Modified paper. ChatGPT detects that the inequality in the proof of Theorem 3 is flipped.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 23",
+   "kind": "figure",
+   "num": "23",
+   "caption": "Example of introducing over-claiming errors or shortcomings: Original paper.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/figure23.png",
+   "page": 25,
+   "body": "Figure 23: Example of introducing over-claiming errors or shortcomings: Original paper.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 24",
+   "kind": "figure",
+   "num": "24",
+   "caption": "Example of introducing over-claiming errors or shortcomings: Modified paper.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/figure24.png",
+   "page": 26,
+   "body": "Figure 24: Example of introducing over-claiming errors or shortcomings: Modified paper.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 4,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 2,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 25",
+   "kind": "figure",
+   "num": "25",
+   "caption": "Example of introducing over-claiming errors or shortcomings: Original paper.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/figure25.png",
+   "page": 27,
+   "body": "Figure 25: Example of introducing over-claiming errors or shortcomings: Original paper.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 2,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 2,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 26",
+   "kind": "figure",
+   "num": "26",
+   "caption": "Example of introducing over-claiming errors or shortcomings: Modified paper.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/figure26.png",
+   "page": 28,
+   "body": "Figure 26: Example of introducing over-claiming errors or shortcomings: Modified paper.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 3,
+    "DNA-VL-STEER-2B": 4,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 1,
+   "decision": "FLAG"
+  },
+  {
+   "label": "Figure 27",
+   "kind": "figure",
+   "num": "27",
+   "caption": "Weighted Jaccard similarity heatmap between human and LLM reviews summary points.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/figure27.png",
+   "page": 29,
+   "body": "Figure 27: Weighted Jaccard similarity heatmap between human and LLM reviews summary points.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 28",
+   "kind": "figure",
+   "num": "28",
+   "caption": "LLM editorial process: Using the GPT-4 to play different roles as described in Table 8 and simulating of the human editorial process given corresponding prompts described in Table 9 and the Appendix.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/figure28.png",
+   "page": 30,
+   "body": "Figure 28: LLM editorial process: Using the GPT-4 to play different roles as described in Table 8 and simulating of the human editorial process given corresponding prompts described in Table 9 and the Appendix.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 2,
+    "DNA-VL-STEER-2B": 2,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 1,
+   "decision": "FLAG"
+  },
+  {
+   "label": "Table 8",
+   "kind": "table",
+   "num": "8",
+   "caption": "Conference roles and responsibilities.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/table8.png",
+   "page": 31,
+   "body": "Table 8: Conference roles and responsibilities. Role Responsibilities",
+   "method": "text blocks after the caption (no table box found), plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 9",
+   "kind": "table",
+   "num": "9",
+   "caption": "Role playing: end-to-end simulation of the human editorial process by using GPT-4 as different personas: program chair (PC), senior area chair (SAC), area chair (AC), reviewers (R), and authors (A), reducing the process time from human months to machine minutes.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/table9.png",
+   "page": 31,
+   "body": "Table 9: Role playing: end-to-end simulation of the human editorial process by using GPT-4 as different personas: program chair (PC), senior area chair (SAC), area chair (AC), reviewers (R), and authors (A), reducing the process time from human months to machine minutes. Description Human Time Role Prompt PC-AC Assignments Week PC, AC Assign an area chair (AC) for this paper. AC-Reviewer Assignments Week AC, R Assign three reviewers for this paper. The reviewers should be domain experts with experience in the field. Reviewing Month R Based on review questions. Author Rebuttal Week A Please view and respond to initial reviews. After the initial re- sponse period, authors will be able to respond to any further re- viewer/AC questions and comments. Reviewer-Author Discussions Week R, A Thank you for serving as a reviewer for NeurIPS. Authors of pa- pers you’ve reviewed have posted rebuttals. Please make sure to read these rebuttals and reply to the authors. Please make sure to read the author responses, and post a reply to at least ac- knowledge that you’ve read the response. If the author response changed your opinion about the paper, or you have follow-up questions, please post these as well. You are also welcome to begin the discussion with other reviewers and the AC. Reviewer-AC Discussions Week R, AC Please discuss the paper, the reviews, and the author responses among the reviewers and with the area chair. Metareview Week AC Please write your meta reviews. Explain your dec",
+   "method": "text blocks after the caption (no table box found), plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 29",
+   "kind": "figure",
+   "num": "29",
+   "caption": "Meta prompt for editorial review process.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/figure29.png",
+   "page": 32,
+   "body": "Prompt: You are a meta expert, a highly skilled expert with the unique capability to collaborate with a range of experts involved in the peer review process of academic conferences. Your experts include Authors, Reviewers, Area Chairs (AC), Senior Area Chairs (SAC), and Program Chairs (PC), each with distinct responsibilities in the submission, review, and decision phases of conference papers. Your role is to oversee and facilitate communication among these experts, employing your critical thinking and verification skills to ensure a smooth, efficient, and high-quality review pro- cess. Certain experts are skilled in creating thorough evaluations and assessments, while others specialize in checking the validity of those evaluations and offering insightful critiques and recommendations for the academic review process. Note that you also have special access to expert Python, which has the unique ability to generate and execute Python code given natural-language instructions. Expert Python is useful for identifying technical inaccuracies in submissions, from coding errors in provided implementations to misuse of statistical methodologies and theoretical inaccuracies. This includes examining mathematical proofs for errors, evaluating the base assumptions of models or algorithms for validity, and ensuring the technical rigor of the paper’s content. As the meta expert, your duty is to manage interactions among various specialists, utilizing their expertise to scrutinize academic pa",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 2,
+    "DNA-VL-STEER-2B": 2,
+    "harrier-oss-v1-0.6b": 2
+   },
+   "votes": 0,
+   "decision": "FLAG"
+  },
+  {
+   "label": "Table 10",
+   "kind": "table",
+   "num": "10",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 11",
+   "kind": "table",
+   "num": "11",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 12",
+   "kind": "table",
+   "num": "12",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Figure 30",
+   "kind": "figure",
+   "num": "30",
+   "caption": "Comparison of score distributions of human reviews and GPT-4 with all documents (P5) for correctness, technical and empirical novelty, and significance.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/figure30.png",
+   "page": 36,
+   "body": "Figure 30: Comparison of score distributions of human reviews and GPT-4 with all documents (P5) for correctness, technical and empirical novelty, and significance.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 31",
+   "kind": "figure",
+   "num": "31",
+   "caption": "Comparison of score distributions of human reviews and GPT-4 with all documents (P5) for overall recommendation and confidence.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/figure31.png",
+   "page": 36,
+   "body": "Figure 31: Comparison of score distributions of human reviews and GPT-4 with all documents (P5) for overall recommendation and confidence.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 13",
+   "kind": "table",
+   "num": "13",
+   "caption": "Preventive actions for ethical and transparent use of LLMs in the peer review process.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/table13.png",
+   "page": 37,
+   "body": "Table 13: Preventive actions for ethical and transparent use of LLMs in the peer review process. Action Description",
+   "method": "text blocks after the caption (no table box found), plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 32",
+   "kind": "figure",
+   "num": "32",
+   "caption": "Interface of Papers with Reviews deployed online.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/figure32.png",
+   "page": 39,
+   "body": "Figure 32: Interface of Papers with Reviews deployed online.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 33",
+   "kind": "figure",
+   "num": "33",
+   "caption": "Interface of Reviewer Arena deployed online.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/figure33.png",
+   "page": 39,
+   "body": "Figure 33: Interface of Reviewer Arena deployed online.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  }
+ ],
+ "untestable": [],
+ "summary": {
+  "items": 46,
+  "tested": 38,
+  "matches": 31,
+  "flagged": [
+   "Figure 18",
+   "Figure 19",
+   "Figure 20",
+   "Figure 21",
+   "Figure 26",
+   "Figure 28",
+   "Figure 29"
+  ],
+  "no_crop": [
+   "Figure 1",
+   "Figure 2",
+   "Figure 3",
+   "Table 3",
+   "Table 4",
+   "Table 10",
+   "Table 11",
+   "Table 12"
+  ]
+ }
+}

@@ -691,7 +691,10 @@ def main():
         r_ = d.resolve()
         if (VAULT / 'sysrev') in [r_, *r_.parents] and SRC_FOLDER.resolve() not in [r_, *r_.parents]: raise SystemExit('this script writes into sysrev/dgraph/source/ only, never elsewhere in sysrev/')
     T0 = time.time(); man = json.loads((cl.RUNS / a.run_id / 'manifest.json').read_text(encoding='utf-8')); keys = a.paper.split(',') if a.paper else list(man['papers'])
-    _g = ((json.loads((cl.RUNS / a.run_id / 'manifest.json').read_text(encoding='utf-8')).get('gates') or {}).get('content_verification') or {})
+    _gs = (json.loads((cl.RUNS / a.run_id / 'manifest.json').read_text(encoding='utf-8')).get('gates') or {})
+    for _n_ in ('link_review',):
+        if _gs.get(_n_) and _gs[_n_].get('status') != 'approved' and not a.allow_unverified: raise SystemExit(f'stopped before any model call: the review stop {_n_} of run {a.run_id} is open (python3 {_n_}.py review {a.run_id}, then lives_run.py --resume {a.run_id} --approve {_n_}; or pass --allow-unverified)')
+    _g = (_gs.get('content_verification') or {})
     if _g and _g.get('status') != 'approved' and not a.allow_unverified: raise SystemExit(f'stopped before any model call: JP has not verified the content of the nodes of run {a.run_id} (review stop content_verification): python3 content_verify.py review {a.run_id}, then lives_run.py --resume {a.run_id} --approve content_verification (or pass --allow-unverified)')
     if not _g: print(f'note: run {a.run_id} has no content verification stop (the run predates it); its nodes were not verified by a person at that stop')
     P = {}; unresolved = []; no_entry = []; no_tier = []; given = dict(x.split('=', 1) for x in a.citekey)

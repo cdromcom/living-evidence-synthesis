@@ -4,4 +4,6 @@ For every link of every node, write the reason first, then decide whether the li
 
 If you cannot write a one-line reason because the linked node is about something else, do not invent one: put the link in `doubts` with a short reason of why it looks wrong. A link that is only weak (the evidence answers a broader or a narrower question) still gets a reason; mention the mismatch in `doubts`.
 
+A node that already has `link_reasons` (written by the drafter or an earlier pass): do not rewrite its reasons. Read each one, and put in `doubts` every link whose reason does not hold against the two texts, or whose match is only loose; answer `link_reasons` as an empty object for that node.
+
 Answer with JSON and nothing else: {"nodes": {"E-F1": {"link_reasons": {"Q-Q1": "reason for this link"}, "doubts": {"Q-Q6": "why this link looks wrong"}}, "C-C1": {"link_reasons": {"Q-Q1": "...", "E-F1": "..."}, "doubts": {}}}}. Use every node id that has at least one link, and every link id of that node, exactly as given.

@@ -261,9 +261,13 @@ Every EVD's frontmatter carries 8 inherited **paper-level rigor tags**. They sum
 > [!info] Updated 2026-11-25 (pipeline v2)
 > Papers go through the steps below in **batches of four (at most)**, with human checks along the way. The steps are in `pipeline/skills/Skill.md` and the run controls, drafting, checks and optional modules in `pipeline/skills/Skill-controls.md`; models, prices and tools are in `pipeline/skills/Tools-and-Models.md`. Quality signals are a separate, optional stage (Module Q) that runs only when asked.
 
+> [!info] Updated 2026-11-30 (MVP flow, six stops for a person)
+> The run now starts by **screening candidate papers** against seed papers (EmbeddingGemma 2, harrier-oss-v1-0.6b and DNA-VL-STEER-2B, majority vote; `screen_papers.py`), and JP chooses the papers. After the drafting stage: Sonnet 5.5 (high effort) proposes the **question tiers** and a person confirms them (only **primary questions** and the evidence, claims and caveats that connect to them go on); the drafter writes a **one-line reason for every link between nodes** and Sonnet 5.5 flags doubtful links; a person reviews the **node names**; a **human expert reviews the links**, doubts first, in the sheet tab *Links (review)*; JP then **verifies the content of every kept node against the paper** (source crops, link reasons and a table and figure caption check beside each node) before the quality-signal run and before any SRC page is drafted. The other stops are the question merges (early) and JP's validation in the review sheets. Details: `pipeline/skills/Skill.md` (MVP scope, link review, content verification, screening, caption check) and the LIVES-DP Explorer.
+
 ```mermaid
 flowchart TB
     subgraph IN["1. Ingest and read"]
+        Z0["Screen candidate papers<br/>3 local embedding models, majority vote<br/>against seed papers; JP chooses"]
         A["Choose up to 3 papers<br/>PDFs, most recent version<br/>older versions go to the Archive folder"]
         B["Preflight check (PyMuPDF)<br/>born-digital or scanned? columns?<br/>tables as images? page labels"]
         C1["Read 1: Gemini 4 Neon, High thinking<br/>PICOST findings in three tiers (primary, secondary, tertiary)<br/>with printed page numbers and verbatim spans"]
@@ -287,6 +291,9 @@ flowchart TB
     end
 
     subgraph FT["4. Fit into the graph"]
+        T1["Question tiers: Sonnet 5.5 (high) proposes,<br/>a person confirms; only primary questions go on"]
+        T2["Link review: one-line reason for every link,<br/>models flag doubts, a human expert reviews (doubts first)"]
+        T3["Content verification: JP checks every kept node<br/>against the paper, with source crops and caption flags"]
         N1["EmbeddingGemma 2 (local)<br/>proposes matches to existing questions and claims<br/>and near-duplicates, same type only"]
         N2["GPT-6.2 Sol and Claude Sonnet 5.5<br/>judge each pair separately"]
         N3["A person verifies every merge or split<br/>subtle differences: do not merge"]
@@ -307,6 +314,7 @@ flowchart TB
 
     MQ["Module Q, automatic after every batch<br/>quality signal tables, Statistical Accuracy scripts,<br/>provenance scripts, decision-model check of quotes"]
 
+    Z0 --> A
     A --> B
     B --> C1
     B --> C2
@@ -324,7 +332,10 @@ flowchart TB
     K --> L
     L -->|"pass"| M
     L -.->|"fail: re-crop up to 2 times, then flag"| K
-    M --> N1
+    M --> T1
+    T1 --> T2
+    T2 --> T3
+    T3 --> N1
     N1 --> N2
     N2 --> N3
     N3 --> N4
@@ -342,9 +353,9 @@ flowchart TB
     classDef tool fill:#F1F8E9,stroke:#2E7D32,color:#1B5E20;
     classDef human fill:#FFF8E1,stroke:#F57F17,color:#5D4037;
     classDef out fill:#FCE4EC,stroke:#AD1457,color:#880E4F;
-    class C1,E,J,H,N2 model;
-    class B,C2,G,K,M,N1,N4,Q tool;
-    class A,I,N3,O1,O2,P human;
+    class C1,E,J,H,N2,T1 model;
+    class B,C2,G,K,M,N1,N4,Q,Z0 tool;
+    class A,I,N3,O1,O2,P,T2,T3 human;
     class F,R,S,MQ out;
 ```
 
@@ -359,6 +370,10 @@ flowchart TB
 | Write | Sol (Medium) drafts every node alone (EVD, QUE, CLM, CVT); Neon (Medium) checks node details and fixes EVDs with low decision-model scores | vault markdown nodes | none until review |
 | Crop | PyMuPDF, `pdftoppm`; Sol QA, Sonnet 5.5 on disputes | verified screenshots | spot check B |
 | Audit | scripts (`verbatim_audit.py`, `check_links.py`, `pdf_pages.py`) | verbatim, numbers, page and link checks | none |
+| Screen (before step 1) | EmbeddingGemma 2, harrier-oss-v1-0.6b, DNA-VL-STEER-2B (local, majority vote) | ranked candidates in a sheet (include, maybe, exclude) with an Analysis tab | JP chooses the papers |
+| Question tiers | Sonnet 5.5 (high effort) | a tier and a reason per question | a person confirms; only primary questions go on |
+| Link review | Sol writes a reason per link; Sonnet 5.5 (high) flags doubts | tab Links (review) | a human expert reviews the links, doubts first; corrections are applied |
+| Content verification | scripts; 3 embedding models and Sonnet 5.5 (medium) check table and figure captions | a page with each kept node beside its source crops | JP verifies every kept node against the paper |
 | Fit into the graph | EmbeddingGemma 2, GPT-6.2 Sol, Sonnet 5.5 | proposed links, merges and splits with reasons, all logged | a person verifies every merge or split |
 | Footer | `call_logger.py` | AI-use footer from the call log | none |
 | Review | `vault_to_gsheet.py` | the mirror Google Sheet | JP judges accuracy there |

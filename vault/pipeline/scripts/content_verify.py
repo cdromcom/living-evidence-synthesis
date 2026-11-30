@@ -45,7 +45,7 @@ def rows(M):
         f = M.dir / ck / 'drafts.json'
         if p.get('failed') or not f.exists(): continue
         d = json.loads(f.read_text(encoding='utf-8')); nodes = {i: v['node'] for i, v in d['finals'].items()}; kept = _kept(M, ck, nodes)
-        if ck not in flagged: flagged[ck] = CM.flagged_labels(M.dir / ck)
+        if ck not in flagged: flagged[ck] = CM.needs_person(M.dir / ck) if (M.dir / ck / 'caption_verify.json').exists() else CM.flagged_labels(M.dir / ck)   # once Sonnet has looked at the flagged crops, only the ones it did not pass are shown
         for nid, v in sorted(d['finals'].items(), key=lambda kv: ('QUE CLM EVD CVT'.split().index(kv[1]['node']['type']), kv[0])):
             if nid not in kept: continue
             n = v['node']; links = []
@@ -56,7 +56,7 @@ def rows(M):
             if n.get('applies_to'): links.append('applies to evidence ' + ', '.join(f'{e}{rs_(e)}' for e in n['applies_to']))
             cited = {f"{'Table' if w.lower().startswith('t') else 'Figure'} {num}" for w, num in re.findall(r'\b(Tables?|Figures?|Fig\.)\s+(\d+)', ' '.join(str(n.get(k, '')) for k in ('statement', 'quote', 'limitation', 'title')))}
             flag = sorted(cited & flagged.get(ck, set()))
-            if flag: links.append('CAPTION CHECK: ' + ', '.join(flag) + ' flagged (the crop and the caption did not match for a majority of the 3 embedding models; look at the source crop)')
+            if flag: links.append('CAPTION CHECK: ' + ', '.join(flag) + ' flagged (the 3 embedding models did not match the crop to its caption and Sonnet 5.5 did not confirm it, or did not look yet; look at the source crop)')
             out.append({'paper': ck, 'type': n['type'], 'id': nid, 'text': n.get(FIELD[n['type']], ''), 'quote': n.get('quote') or n.get('original_wording') or '', 'page': n.get('page') or '', 'links': ' | '.join(links), 'checks': NR.checks_of(v),
                         'images': _images(M.dir / ck, n), 'dec': n.get('jp_content') or {}})
     return out

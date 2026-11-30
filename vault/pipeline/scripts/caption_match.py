@@ -3,6 +3,7 @@
 
   python3 caption_match.py PDF [--out DIR]          every table and figure of the PDF
   python3 caption_match.py RUN PAPER_FOLDER         the PDF of that run's paper; writes <run>/<paper>/caption_check.json and .tsv
+  python3 caption_match.py verify RUN PAPER_FOLDER  Sonnet 5.5 (medium effort, batch) looks at each flagged crop and says whether it goes with its caption; the ones it does not pass are for a person (caption_verify.tsv)
 
 For each table (and each figure) the script cuts the same crop that the SRC page uses (src_crops.make_crop) and asks, separately for tables and for figures: of all the captions of this kind in the paper, which one does the crop match best?
   EmbeddingGemma 2 and DNA-VL-STEER-2B (both embed images and text in one space): the crop image against the captions. harrier-oss-v1-0.6b (text only): the text printed inside the crop region against the captions.
@@ -97,6 +98,39 @@ def write(res, outdir, stem='caption_check'):
         for i in res['items']: f.write('\t'.join([i['label'], str(i.get('page', '')), i['decision'], str(i.get('votes', ''))] + [str((i.get('ranks') or {}).get(n, '')) for n in names] + [(i.get('caption') or '')[:160]]) + '\n')
 
 
+def verify(run, paper, cap=0.5):
+    """Sonnet 5.5 (roles.caption_verify, medium effort, batch API) looks at each flagged crop and says whether it goes with its caption. One request per paper with all its flagged crops; writes caption_verify.json and caption_verify.tsv in the paper folder and returns the items (verdict, best_label, reason)."""
+    import call_logger as cl, config as C, llm_batch as L, write_src as WS
+    pdir = cl.RUNS / run / paper; f = pdir / 'caption_check.json'
+    if not f.exists(): raise SystemExit(f'no caption_check.json in {pdir}; run caption_match.py {run} {paper} first')
+    res = json.loads(f.read_text(encoding='utf-8')); flagged = [i for i in res['items'] if i.get('decision') == 'FLAG']
+    if not flagged: print(f'{paper}: nothing flagged'); return []
+    role = C.ROLES['caption_verify']; model, effort = C.role_model(role), C.role_effort(role, 'medium'); pf = 'pipeline/prompts/caption-verify-v1.md'
+    lines = []
+    for n, it in enumerate(flagged, 1):
+        others = '; '.join(f"{o['label']}: {(o.get('caption') or '')[:70]}" for o in res['items'] if o['kind'] == it['kind'] and o['label'] != it['label'] and 'caption' in o)
+        lines.append(f"Image {n}: {it['label']} (page {it['page']}). Own caption: {it['caption'][:400]}\nOther captions of the same kind: {others}")
+    req = {paper: L.Req(f'{paper}__caption_verify', model, '\n\n'.join(lines), system=WS.system_prompt(pf), effort=effort, max_tokens=6000, images=[it['crop'] for it in flagged])}
+    r, _, _ = WS.run_stage(run, 'caption_verify', model, effort, pf, req, {paper: pdir}, 6000, cap)
+    try: ans = json.loads(re.search(r'\{.*\}', r[paper].text, re.S).group(0))['items']
+    except Exception: raise SystemExit('no usable answer from the verifier; see ' + str(pdir / 'caption_verify_response.json'))
+    by = {x.get('label'): x for x in ans}; out = []
+    for it in flagged:
+        x = by.get(it['label'], {}); out.append({'label': it['label'], 'page': it['page'], 'caption': it['caption'], 'crop': it['crop'], 'embedding_votes': it.get('votes'), 'verdict': x.get('verdict', 'no answer'), 'best_label': x.get('best_label', ''), 'reason': x.get('reason', '')})
+    (pdir / 'caption_verify.json').write_text(json.dumps(out, indent=1, ensure_ascii=False), encoding='utf-8')
+    with open(pdir / 'caption_verify.tsv', 'w', encoding='utf-8') as fh:
+        fh.write('\t'.join(['label', 'page', 'embedding votes (of 3)', 'Sonnet verdict', 'Sonnet best label', 'Sonnet reason', 'caption', 'crop file', 'JP: crop goes with its caption? (yes/no)', 'JP: note']) + '\n')
+        for o in out: fh.write('\t'.join([o['label'], str(o['page']), str(o['embedding_votes']), o['verdict'], o['best_label'], o['reason'], o['caption'][:200], Path(o['crop']).name, '', '']) + '\n')
+    print(f"{paper}: {sum(o['verdict'] == 'matches' for o in out)} of {len(out)} flagged crops pass the Sonnet check; for a person: " + ', '.join(o['label'] for o in out if o['verdict'] != 'matches'))
+    return out
+
+
+def needs_person(paper_dir):
+    """Labels whose Sonnet verdict is not 'matches' (empty when the verification was not run)."""
+    f = Path(paper_dir) / 'caption_verify.json'
+    return {o['label'] for o in json.loads(f.read_text(encoding='utf-8')) if o['verdict'] != 'matches'} if f.exists() else set()
+
+
 def flagged_labels(paper_dir):
     """Set of 'Table 5' style labels flagged in <paper_dir>/caption_check.json (empty when the check was not run)."""
     f = Path(paper_dir) / 'caption_check.json'
@@ -112,6 +146,7 @@ def run_for_run(M):
         try:
             res = check(fitz.open(pdf), M.dir / ck / 'caption_crops'); write(res, M.dir / ck); s = res['summary']
             print(f"caption check {ck[:30]}: {s['tested']} of {s['items']} tables and figures tested, flagged: {', '.join(s['flagged']) or 'none'}")
+            if s['flagged']: verify(M.m['run_id'], ck)   # Sonnet 5.5 (medium) looks at each flagged crop; only the ones it does not pass go to a person
         except BaseException as e: print(f'caption check skipped for {ck[:30]} ({type(e).__name__}: {str(e)[:100]})')
 
 
@@ -123,6 +158,7 @@ def pdf_of(run, paper):
 if __name__ == '__main__':
     a = sys.argv[1:]
     if a[:1] == ['_vote']: _worker(a[1], a[2]); sys.exit(0)
+    if a[:1] == ['verify']: verify(a[1], a[2]); sys.exit(0)
     if not a: print(__doc__); sys.exit(0)
     import fitz
     if a[0].lower().endswith('.pdf'): pdf = Path(a[0]); out = Path(a[a.index('--out') + 1]) if '--out' in a else Path('caption_check')
