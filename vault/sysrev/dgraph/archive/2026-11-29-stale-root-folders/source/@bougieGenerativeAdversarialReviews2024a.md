@@ -35,18 +35,18 @@ tags:
   - rigor/chance-corrected-metrics/not-addressed
   - rigor/ablation-experiments/addressed
 doi: 10.48550/arXiv.2412.10415
-license: "unknown"
-license_source: "none found (Crossref and OpenAlex)"
-oa_status: "green"
+license: unknown
+license_source: none found (Crossref and OpenAlex)
+oa_status: green
 nameConsistency: consistent
 predatoryPublisherFlag: false
 authorTrackRecord: not-checked
-predatoryPublisherNote: "arXiv preprint — not applicable (not a journal publisher)"
+predatoryPublisherNote: arXiv preprint — not applicable (not a journal publisher)
 critiqueStatus: not-registered
-critiqueNote: "No retraction registry exists for arXiv preprints (checked via DataCite)"
+critiqueNote: No retraction registry exists for arXiv preprints (checked via DataCite)
 authors:
-  - "Bougie, Nicolas"
-  - "Watanabe, Narimasa"
+  - Bougie, Nicolas
+  - Watanabe, Narimasa
 pubType: preprint
 selfCitationRate: not-assessable
 doajListed: not-applicable
@@ -54,17 +54,17 @@ pubpeerCommentCount: 0
 crossNodeChecked: 3
 crossNodeCorroborated: 3
 apaTitle: "Generative Adversarial Reviews: When LLMs Become the Critic"
-apaContainer: "arXiv"
+apaContainer: arXiv
 apaYear: 2024
-apaLandingUrl: "https://arxiv.org/abs/2412.10415"
+apaLandingUrl: https://arxiv.org/abs/2412.10415
 apaAuthors:
-  - given: "Nicolas"
-    family: "Bougie"
-  - given: "Narimasa"
-    family: "Watanabe"
+  - given: Nicolas
+    family: Bougie
+  - given: Narimasa
+    family: Watanabe
 peerReviewStatus: not-applicable
-peerReviewNote: "Preprint — not peer reviewed"
-curatedWithModel: "Claude Sonnet 5"
+peerReviewNote: Preprint — not peer reviewed
+curatedWithModel: Claude Sonnet 5
 curatedWithModelDate: 2026-08-25
 citekey: bougieGenerativeAdversarialReviews2024a
 nodeTypeId: node_WloBZlAOaEodMKQ82S_Dn
