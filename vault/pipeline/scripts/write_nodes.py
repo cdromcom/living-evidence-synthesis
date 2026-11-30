@@ -120,6 +120,12 @@ def build(n, nodes, notes, ck, short, pic, pdf, pdir, run_id, nid, today, dry, c
     pg = pg or str(item.get('printed_page') or sp.get('printed_page') or sp.get('pdf_page') or item.get('pdf_page') or ''); sec = item.get('section') or ''
     f = next((x for x in (pic or {}).get('findings', []) if x['id'] == sid), None) if t == 'EVD' else None
     ids = lambda lst: [link(nodes[x], notes) for x in lst if x in nodes]
+    def why(a_, b_):   # the one-line reason of the link between two nodes, from whichever node holds it (JP, 2026-11-30)
+        for x_, y_ in ((a_, b_), (b_, a_)):
+            r_ = ((nodes.get(x_) or {}).get('link_reasons') or {}).get(y_)
+            if r_: return str(r_).strip().rstrip('.')
+        return ''
+    ids2 = lambda lst, other: [link(nodes[x], notes) + (f': {why(x, other)}' if why(x, other) else '') for x in lst if x in nodes]   # a link line with its reason
     fm = ['---', 'NodeFormality: draft', 'human_reviewed: no', 'status: "test, not validated"']
     if t == 'CLM': fm.append('TruthValue: 0.5')
     fm += ['aliases:', f'  - {q(full)}'] + [f'  - {q("QUE - " + N.node_title(m))}' for m in also]   # a merged question keeps every wording as an alias
@@ -157,19 +163,19 @@ def build(n, nodes, notes, ck, short, pic, pdf, pdir, run_id, nid, today, dry, c
             out += ['## Other Notes', '', f'> [!info] TRIPOD-LLM item 17 (Performance), EVD-specific. For the other items see [[sysrev/dgraph/source/{ck}#TRIPOD-LLM reporting|the TRIPOD-LLM table of the source page]].', '']
             if nums: out += ['| Measure | Value | Unit | PDF page |', '| --- | --- | --- | --- |'] + [f"| {x.get('label', '')} | {x.get('value', '')} | {x.get('unit', '')} | {x.get('pdf_page', '')} |" for x in nums] + ['']
         cv = [x for x, v in nodes.items() if v['type'] == 'CVT' and i in (v.get('applies_to') or [])]; cl_ = [x for x, v in nodes.items() if v['type'] == 'CLM' and i in (v.get('supports') or [])]
-        if cv: out += ['## Caveats', '', '> [!info] Caveats applying to this evidence', ''] + [f'- {x}' for x in ids(cv)] + ['']
-        if cl_: out += ['## Supports Claim(s)', '', '> [!info] Claims this evidence supports (drafted from the paper; verify before citing)', ''] + [f'- {x}' for x in ids(cl_)] + ['']
-        if n.get('answers_QUE'): out += ['## Answers Question(s)', ''] + [f'- {x}' for x in ids(n['answers_QUE'])] + ['']
+        if cv: out += ['## Caveats', '', '> [!info] Caveats applying to this evidence', ''] + [f'- {x}' for x in ids2(cv, i)] + ['']
+        if cl_: out += ['## Supports Claim(s)', '', '> [!info] Claims this evidence supports (drafted from the paper; verify before citing)', ''] + [f'- {x}' for x in ids2(cl_, i)] + ['']
+        if n.get('answers_QUE'): out += ['## Answers Question(s)', ''] + [f'- {x}' for x in ids2(n['answers_QUE'], i)] + ['']
     elif t == 'CLM':
         sup = [x for x in (n.get('supports') or []) if x in nodes]
         out += ['## Claim', '', N.node_title(n), '', '### Key Papers Making This Claim', '', '> [!info] Papers', '>', f'> {src}', '', '### Snippet: Quote(s) & Screenshots', '', '> [!info] Quotes', '>'] + qline + gl
-        out += ['### Supporting Evidence', '', '> [!info] EVDs from the cited paper (drafted from the paper; verify before citing)', ''] + [f'- {x}' for x in ids(sup)] + ['']
-        if n.get('answers_QUE'): out += ['### Answers Question(s)', ''] + [f'- {x}' for x in ids(n['answers_QUE'])] + ['']
+        out += ['### Supporting Evidence', '', '> [!info] EVDs from the cited paper (drafted from the paper; verify before citing)', ''] + [f'- {x}' for x in ids2(sup, i)] + ['']
+        if n.get('answers_QUE'): out += ['### Answers Question(s)', ''] + [f'- {x}' for x in ids2(n['answers_QUE'], i)] + ['']
         cv = sorted({c for e in sup for c, v in nodes.items() if v['type'] == 'CVT' and e in (v.get('applies_to') or [])})
         if cv: out += ['### Caveats', '', '> [!info] Caveats that apply to the evidence under this claim', ''] + [f'- {x}' for x in ids(cv)] + ['']
     elif t == 'CVT':
         out += ['## Source', '', src, '', '### Caveat', '', n.get('limitation', ''), '', '### Supporting Quote', '', '> [!info] Quotes', '>'] + qline + gl
-        out += ['### Applies To', ''] + [f'- {x}' for x in ids(n.get('applies_to') or [])] + ['']
+        out += ['### Applies To', ''] + [f'- {x}' for x in ids2(n.get('applies_to') or [], i)] + ['']
     else:   # QUE: the title and aliases carry the question; no Summary section
         mem = [i] + [m['id'] for m in also]
         clm = [x for x, v in nodes.items() if v['type'] == 'CLM' and any(k in (v.get('answers_QUE') or []) for k in mem)]; evd = [x for x, v in nodes.items() if v['type'] == 'EVD' and any(k in (v.get('answers_QUE') or []) for k in mem)]
@@ -183,8 +189,8 @@ def build(n, nodes, notes, ck, short, pic, pdf, pdir, run_id, nid, today, dry, c
         under = set()
         for c in clm:
             kids = [e for e in (nodes[c].get('supports') or []) if e in nodes]; under.update(kids)
-            out += [f'- {link(nodes[c], notes)}'] + [f'    - {link(nodes[e], notes)}' for e in kids] + ['']
-        out += [f'- {link(nodes[e], notes)}' for e in evd if e not in under] + ([''] if any(e not in under for e in evd) else [])
+            out += [f'- {link(nodes[c], notes)}' + next((f': {why(c, k_)}' for k_ in mem if why(c, k_)), '')] + [f'    - {link(nodes[e], notes)}' + (f': {why(e, c)}' if why(e, c) else '') for e in kids] + ['']
+        out += [f'- {link(nodes[e], notes)}' + next((f': {why(e, k_)}' for k_ in mem if why(e, k_)), '') for e in evd if e not in under] + ([''] if any(e not in under for e in evd) else [])
         out += ['## Refuted By', '', 'None recorded. The extraction does not yet say whether an evidence item supports or refutes a claim.', '']
     out += ['', cl.render_footer(calls, roles='extracted and drafted this node from the PDF', sections='all') if calls else '']
     return '\n'.join(out).rstrip() + '\n', shot

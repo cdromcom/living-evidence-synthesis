@@ -26,7 +26,7 @@ def first_drafts(d):
 
 def checks_of(v):
     c = []; wr = v.get('writing_rules') or {}
-    if wr and not wr.get('pass'): c.append('writing rules: ' + ', '.join(k for k in ('length_ok', 'parentheses_ok', 'caps_ok', 'has_quote', 'links_to_question', 'no_emdash', 'no_statistics', 'single_focus', 'question_ok') if wr.get(k) is False) + ('; numbers not on card ' + ', '.join(wr['numbers_not_on_card']) if wr.get('numbers_not_on_card') else ''))
+    if wr and not wr.get('pass'): c.append('writing rules: ' + ', '.join(k for k in ('length_ok', 'parentheses_ok', 'caps_ok', 'has_quote', 'links_to_question', 'link_reasons_ok', 'no_emdash', 'no_statistics', 'single_focus', 'question_ok') if wr.get(k) is False) + ('; numbers not on card ' + ', '.join(wr['numbers_not_on_card']) if wr.get('numbers_not_on_card') else ''))
     dc = v.get('detail_check') or {}
     if dc.get('overall') and dc['overall'] != 'pass': c.append('detail check: ' + dc['overall'] + (' (' + dc['fix'] + ')' if dc.get('fix') else ''))
     dm = v.get('dm') or {}

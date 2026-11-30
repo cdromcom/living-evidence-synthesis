@@ -873,7 +873,17 @@
     "supports_EVD": [],
     "statement": "Fine-tuned PubMedBERT identified citation contexts in PMC-OA biomedical research reports but scored slightly below the baseline that selected only the citation sentence (F1 score: 0.93 vs. 0.94).",
     "quote": "Fine-tuned BERT model 0.97 0.90 0.93",
-    "page": "5"
+    "page": "5",
+    "link_reasons": {
+     "Q-Q1": "PubMedBERT finding citation contexts is a preliminary step toward judging citation errors, and it did not beat the citation-sentence baseline.",
+     "Q-Q2": "It shows an automated model run over many PMC-OA citations, but only for context identification and with no gain over the simple baseline.",
+     "Q-Q3": "It tests whether a model can pick out the text to check when screening reports, and the result was no better than the citation sentence alone."
+    },
+    "link_doubts": {
+     "Q-Q1": "It measures context identification, not error detection, so it answers a narrower question.",
+     "Q-Q2": "It measures context identification, not inaccuracy detection, so it answers a narrower question.",
+     "Q-Q3": "It covers only the first step of screening, not the screening itself."
+    }
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -937,7 +947,17 @@
     "supports_EVD": [],
     "statement": "GPT-3.5-turbo used 5-shot prompting to identify citation contexts in PMC-OA biomedical research reports but scored below the baseline that selected only the citation sentence (F1 score: 0.89 vs. 0.94).",
     "quote": "An additional experiment of 5-shot in-context learning with GPT-3.5-turbo also did not improve results over baseline (0.89 F1 score).",
-    "page": "6"
+    "page": "6",
+    "link_reasons": {
+     "Q-Q1": "GPT-3.5-turbo with 5-shot prompting at finding citation contexts did worse than the baseline, a preliminary-step result on error detection.",
+     "Q-Q2": "It shows that a large language model run over many citations gained nothing on context identification.",
+     "Q-Q3": "It tests whether prompting can select the right context for screening, and the model scored below the citation-sentence baseline."
+    },
+    "link_doubts": {
+     "Q-Q1": "It measures context identification, not error detection.",
+     "Q-Q2": "It measures context identification, not inaccuracy detection.",
+     "Q-Q3": "It covers only a sub-step of screening."
+    }
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -996,7 +1016,17 @@
     "supports_EVD": [],
     "statement": "BM25 with MonoT5 retrieved evidence in PMC-OA biomedical research reports, with full-context queries ahead of annotated context and citance alone (recall at 20: 0.55 vs. 0.54 vs. 0.53; mean reciprocal rank: 0.33 vs. 0.31 vs. 0.32).",
     "quote": "Recall@20 0.54 0.53 0.55",
-    "page": "6"
+    "page": "6",
+    "link_reasons": {
+     "Q-Q1": "Retrieval of evidence sentences is the first stage of checking a citation, and recall of about 0.55 shows how much of it is found.",
+     "Q-Q2": "BM25 with MonoT5 retrieves evidence automatically across many citations, with recall at 20 around 0.55.",
+     "Q-Q3": "The retrieval scores show that a screening pipeline recovers only about half of the human-annotated evidence."
+    },
+    "link_doubts": {
+     "Q-Q1": "It measures evidence retrieval, not error classification.",
+     "Q-Q2": "It measures evidence retrieval, not inaccuracy detection.",
+     "Q-Q3": "It covers only the retrieval stage of screening."
+    }
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1065,7 +1095,12 @@
     "supports_EVD": [],
     "statement": "MultiVerS checked biomedical citations from a corpus of 3063; 20 retrieved sentences did not significantly beat title and abstract (F1 score: 0.59 vs. 0.56; accurate 0.69 vs. 0.69; not accurate 0.43 vs. 0.38; irrelevant 0.42 vs. 0.20).",
     "quote": "Top 20 sentences ACC 0.69 N_ACC 0.43 0.59/0.52 IRR 0.42",
-    "page": "6"
+    "page": "6",
+    "link_reasons": {
+     "Q-Q1": "MultiVerS classified citations as accurate, not accurate or irrelevant with F1 around 0.59, which directly measures error detection.",
+     "Q-Q2": "It was run over a 3063-citation corpus, and its performance on the not-accurate class was low.",
+     "Q-Q3": "It shows a screening model with retrieved sentences gaining little over title and abstract."
+    }
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1134,7 +1169,12 @@
     "supports_EVD": [],
     "statement": "MultiVerS checked biomedical citations against human labels with top 5, top 10 or top 20 plus training annotations (F1 score overall, accurate, not accurate, irrelevant: 0.58, 0.69, 0.43, 0.37; 0.56, 0.67, 0.41, 0.36; 0.58, 0.69, 0.43, 0.38).",
     "quote": "Top 20 sentences + annotated evidence ACC 0.69 N_ACC 0.43 0.58/0.50 IRR 0.38",
-    "page": "6"
+    "page": "6",
+    "link_reasons": {
+     "Q-Q1": "Adding training annotations to the retrieved sentences left MultiVerS at about 0.58 F1 against human labels, a direct measure of error detection.",
+     "Q-Q2": "Varying top 5, 10 and 20 across the corpus shows that detection of inaccurate citations stayed weak at scale.",
+     "Q-Q3": "It compares retrieval-depth settings for screening and shows none helps much."
+    }
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1198,7 +1238,12 @@
     "supports_EVD": [],
     "statement": "GPT-4 used 4-shot prompting to check biomedical citations from a corpus of 3063 with 5 retrieved sentences, scoring higher overall than MultiVerS (F1 score: 0.65 overall; 0.80 accurate; 0.09 not accurate; 0.48 irrelevant).",
     "quote": "GPT-4 ACC 0.80 N_ACC 0.09 0.65/0.45 IRR 0.48",
-    "page": "6"
+    "page": "6",
+    "link_reasons": {
+     "Q-Q1": "GPT-4 with 4-shot prompting reached 0.65 F1 on three-way citation accuracy, but only 0.09 on not accurate.",
+     "Q-Q2": "It was run on the 3063-citation corpus, showing a large language model can scale but misses most inaccurate citations.",
+     "Q-Q3": "It gives the best screening result among the models tested, which is still weak on errors."
+    }
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1262,7 +1307,12 @@
     "supports_EVD": [],
     "statement": "GPT-3.5-turbo-0613 used 4-shot prompting to check biomedical citations from a corpus of 3063 and did not differ significantly from MultiVerS (F1 score: 0.57 overall; 0.73 accurate; 0.05 not accurate; 0.34 irrelevant).",
     "quote": "GPT-3.5-turbo ACC 0.73 N_ACC 0.05 0.57/0.38 IRR 0.34",
-    "page": "6"
+    "page": "6",
+    "link_reasons": {
+     "Q-Q1": "GPT-3.5-turbo reached 0.57 F1 and only 0.05 on not accurate, showing it detects errors poorly.",
+     "Q-Q2": "Run over the 3063-citation corpus, it shows a cheaper language model fails to flag inaccurate citations at scale.",
+     "Q-Q3": "It is a screening-model comparison point that did not differ significantly from MultiVerS."
+    }
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1339,7 +1389,16 @@
     "statement": "MultiVerS checked biomedical citations better with gold evidence than top-20 retrieval, and improved with added gold context (F1 score, overall: 0.75 to 0.78; accurate: 0.79 to 0.80; not accurate: 0.52 to 0.57; irrelevant: 0.93 to 0.96).",
     "quote": "Oracle (gold citation + gold evidence) ACC 0.80 N_ACC 0.57 0.75/0.78 IRR 0.96",
     "page": 6,
-    "answers_QUE_via": "all parent EVDs E-F4, E-F5, E-F6, E-F7"
+    "answers_QUE_via": "all parent EVDs E-F4, E-F5, E-F6, E-F7",
+    "link_reasons": {
+     "Q-Q1": "The gold-evidence oracle shows MultiVerS performance when retrieval is perfect, at 0.75 to 0.78 F1.",
+     "Q-Q2": "It shows how much of the weak performance at scale comes from imperfect evidence retrieval.",
+     "Q-Q3": "It gives an upper bound for a screening pipeline that finds the right evidence.",
+     "E-F4": "The oracle with gold evidence sets an upper bound against which the top-20 retrieval result in F4 can be compared.",
+     "E-F5": "The oracle bound shows how far the retrieval-plus-annotation settings in F5 fall short of perfect evidence.",
+     "E-F6": "The oracle result gives a ceiling for GPT-4 with retrieved sentences in F6.",
+     "E-F7": "The oracle result gives a ceiling for GPT-3.5-turbo with retrieved sentences in F7."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -1411,7 +1470,14 @@
     "statement": "MultiVerS checked biomedical citations more accurately when its top-20 retriever found at least one human-annotated evidence sentence than when it found none (accuracy: 63% vs. 51%).",
     "quote": "Examining the model predictions, we find that in cases where some gold evidence sentences are retrieved by the sentence retriever, 63% of the predictions are correct.",
     "page": 7,
-    "answers_QUE_via": "all parent EVDs E-F3, E-F4"
+    "answers_QUE_via": "all parent EVDs E-F3, E-F4",
+    "link_reasons": {
+     "Q-Q1": "Accuracy of 63% when gold evidence was retrieved versus 51% when it was not links detection quality to retrieval success.",
+     "Q-Q2": "It shows that classification of citations at scale depends on whether the retriever surfaces the right evidence.",
+     "Q-Q3": "It identifies the retriever as a bottleneck for screening models.",
+     "E-F3": "It shows that evidence found by the retriever drives accuracy, which gives meaning to the retrieval recall in F3.",
+     "E-F4": "It explains why top-20 retrieval in F4 produced limited accuracy: the gold evidence is often not retrieved."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -1478,7 +1544,19 @@
     "statement": "Human raters, the screening benchmark, agreed more on citation context than on evidence or accuracy for 30 biomedical research reports (Cohen's kappa: context 0.96; evidence 0.20 to 0.37; accuracy 0.18 to 0.31 from phase one to two).",
     "quote": "Agreement was lower on evidence sentence and accuracy label annotations, although the agreement improved in the second phase to fair agreement levels (evidence sentence: 0.20 in the first phase to 0.37 in the second; accuracy labels: 0.18–0.31).",
     "page": 5,
-    "answers_QUE_via": "all parent EVDs E-F1, E-F2, E-F3, E-F4, E-F5, E-F6, E-F7"
+    "answers_QUE_via": "all parent EVDs E-F1, E-F2, E-F3, E-F4, E-F5, E-F6, E-F7",
+    "link_reasons": {
+     "Q-Q1": "Human agreement is the benchmark against which model error detection is judged, and it was low on evidence and accuracy.",
+     "Q-Q2": "Low human agreement on accuracy bounds what automated detection at scale can be expected to match.",
+     "Q-Q3": "Human raters are the screening benchmark, and their low agreement on evidence and accuracy frames the model scores.",
+     "E-F1": "High human agreement on context (kappa 0.96) shows the context labels used to evaluate F1 are reliable.",
+     "E-F2": "High human agreement on context makes the labels used to score GPT-3.5-turbo trustworthy.",
+     "E-F3": "Low human agreement on evidence sentences (0.20 to 0.37) limits how far retrieval recall in F3 can be trusted.",
+     "E-F4": "Fair agreement on accuracy labels bounds the reliability of the F1 scores in F4.",
+     "E-F5": "Fair agreement on accuracy labels bounds the reliability of the F1 scores in F5.",
+     "E-F6": "Fair agreement on accuracy labels bounds the reliability of the GPT-4 scores in F6.",
+     "E-F7": "Fair agreement on accuracy labels bounds the reliability of the GPT-3.5-turbo scores in F7."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -1542,7 +1620,16 @@
     "statement": "Human raters, the screening benchmark, found fewer errors than accurate citations among 3063 biomedical citations in PubMed Central Open Access (1200 errors, 39.18% vs. 1863 accurate, 60.82%; 552 major, 18.02%; 648 minor, 21.16%).",
     "quote": "Total errors 1200 39.18",
     "page": 5,
-    "answers_QUE_via": "all parent EVDs E-F4, E-F5, E-F6, E-F7"
+    "answers_QUE_via": "all parent EVDs E-F4, E-F5, E-F6, E-F7",
+    "link_reasons": {
+     "Q-Q1": "The human-labelled error rate of 39% among 3063 citations gives the ground truth that models must detect.",
+     "Q-Q2": "The numbers show how many inaccurate citations exist at scale, with errors common and about half of them major.",
+     "Q-Q3": "The human screening benchmark found 1200 errors, which sets the target for model screening.",
+     "E-F4": "The human label distribution provides the ground truth against which MultiVerS in F4 is scored.",
+     "E-F5": "The human label distribution provides the ground truth against which MultiVerS variants in F5 are scored.",
+     "E-F6": "The human label distribution provides the ground truth against which GPT-4 in F6 is scored.",
+     "E-F7": "The human label distribution provides the ground truth against which GPT-3.5-turbo in F7 is scored."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -1878,7 +1965,18 @@
      "E-F10",
      "E-F11",
      "E-F12"
-    ]
+    ],
+    "link_reasons": {
+     "E-F3": "Fair agreement on evidence sentences limits how reliable the retrieval recall against those labels is.",
+     "E-F4": "Weak annotator agreement on accuracy labels limits how far the F1 scores can be trusted.",
+     "E-F5": "Weak annotator agreement limits the reliability of the labels used to score these variants.",
+     "E-F6": "Weak annotator agreement limits the reliability of the labels used to score GPT-4.",
+     "E-F7": "Weak annotator agreement limits the reliability of the labels used to score GPT-3.5-turbo.",
+     "E-F8": "Noisy gold evidence and accuracy labels qualify the oracle upper bound.",
+     "E-F10": "The caveat explains the low kappa values, which reflect annotators lacking topic expertise.",
+     "E-F11": "Error counts rest on labels with only fair agreement, so they may be over- or under-counted.",
+     "E-F12": "Error-type counts rest on labels with only fair agreement."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -1917,7 +2015,14 @@
      "E-F6",
      "E-F7",
      "E-F11"
-    ]
+    ],
+    "link_reasons": {
+     "E-F4": "Perfunctory citations were treated like important ones, so model accuracy may be judged on citations that matter little.",
+     "E-F5": "Perfunctory citations were treated like important ones in these model scores.",
+     "E-F6": "Perfunctory citations were treated like important ones in the GPT-4 score.",
+     "E-F7": "Perfunctory citations were treated like important ones in the GPT-3.5-turbo score.",
+     "E-F11": "The error rate counts all citations equally, whether or not they mattered to the citing report."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -1958,7 +2063,16 @@
      "E-F7",
      "E-F11",
      "E-F13"
-    ]
+    ],
+    "link_reasons": {
+     "E-F3": "Evidence in tables, figures or supplements was excluded, so retrieval recall covers only text evidence.",
+     "E-F4": "Excluding non-text evidence limits what these results show about real-world citation checking.",
+     "E-F5": "Excluding non-text evidence limits what these results show about real-world citation checking.",
+     "E-F6": "Excluding non-text evidence limits what the GPT-4 result shows.",
+     "E-F7": "Excluding non-text evidence limits what the GPT-3.5-turbo result shows.",
+     "E-F11": "The error counts come from citations whose evidence is in text, leaving out a common case.",
+     "E-F13": "The counts of citation and evidence sentences exclude evidence in tables, figures and supplements."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -1996,7 +2110,13 @@
      "E-F5",
      "E-F6",
      "E-F7"
-    ]
+    ],
+    "link_reasons": {
+     "E-F4": "The model was scored on three broad classes, so it says nothing about specific error types.",
+     "E-F5": "The three-way scoring hides how the models handle fine-grained error types.",
+     "E-F6": "The three-way scoring hides how GPT-4 handles fine-grained error types.",
+     "E-F7": "The three-way scoring hides how GPT-3.5-turbo handles fine-grained error types."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2032,7 +2152,11 @@
     "applies_to": [
      "E-F6",
      "E-F7"
-    ]
+    ],
+    "link_reasons": {
+     "E-F6": "GPT-4 was tried with only five sentences and near-identical prompts, so better prompting might do better.",
+     "E-F7": "GPT-3.5-turbo was tried with only five sentences and near-identical prompts, so its low scores may reflect weak prompting."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2077,7 +2201,15 @@
      "E-F6",
      "E-F7",
      "E-F9"
-    ]
+    ],
+    "link_reasons": {
+     "E-F3": "The pre-trained retriever missed many gold evidence sentences, which caps the recall reported here.",
+     "E-F4": "Misses in retrieval limit the evidence MultiVerS sees in this result.",
+     "E-F5": "Misses in retrieval limit the evidence MultiVerS sees in these variants.",
+     "E-F6": "Misses in retrieval limit the evidence GPT-4 sees in this result.",
+     "E-F7": "Misses in retrieval limit the evidence GPT-3.5-turbo sees in this result.",
+     "E-F9": "The retriever missing nearly half the gold evidence explains the accuracy gap between hits and misses."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2124,7 +2256,19 @@
      "E-F3",
      "E-F8",
      "E-F9"
-    ]
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim says better-selected context would raise error classification, which speaks to how well models can detect errors.",
+     "Q-Q2": "The claim points to span-level context as a way to improve accuracy classification at scale.",
+     "Q-Q3": "The claim suggests context selection is a route to better screening.",
+     "E-F3": "Full-context queries retrieved slightly more evidence than citance alone, which loosely hints that context helps.",
+     "E-F8": "Adding gold citation context to gold evidence raised scores, which is the direct basis for the claim.",
+     "E-F9": "Accuracy depends on retrieved evidence, which is context the model receives."
+    },
+    "link_doubts": {
+     "E-F3": "The retrieval gains are tiny (0.55 vs 0.53) and concern evidence retrieval, not classification.",
+     "E-F9": "It is about retrieval of gold evidence, not about giving citation context, so the link is indirect."
+    }
    },
    "author": "sol (rewritten by Claude Sonnet 5.5 at JP's request)",
    "how": "claim rewrite 2026-11-28, approved by JP; not rechecked by the decision models",
@@ -2159,7 +2303,19 @@
      "E-F5",
      "E-F6",
      "E-F7"
-    ]
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim concludes models are not yet accurate enough to detect citation errors in practice.",
+     "Q-Q2": "The claim concludes performance at scale is too low for practical use.",
+     "Q-Q3": "The claim concludes current models cannot yet serve as routine screening tools.",
+     "E-F1": "The fine-tuned model did not beat the simple baseline on context identification, showing the limit of the first step.",
+     "E-F2": "GPT-3.5-turbo prompting also failed to beat the baseline on context identification.",
+     "E-F3": "Evidence retrieval recall around 0.55 shows models miss many relevant sentences.",
+     "E-F4": "MultiVerS reached only about 0.59 F1 and low scores on not accurate.",
+     "E-F5": "MultiVerS variants stayed at about 0.58 F1 against human labels.",
+     "E-F6": "Even the best model, GPT-4, found only 9% on not accurate.",
+     "E-F7": "GPT-3.5-turbo found only 5% on not accurate."
+    }
    },
    "author": "sol (rewritten by Claude Sonnet 5.5 at JP's request)",
    "how": "claim rewrite 2026-11-28, approved by JP; not rechecked by the decision models",
