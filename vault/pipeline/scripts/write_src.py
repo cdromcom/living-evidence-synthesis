@@ -60,7 +60,7 @@ def vault_citekey(doi, fallback, title=None, authors=None, year=None):
 
 def pdf_pages_text(doc):
     pm = {r['pdf']: r['printed'] for r in pp.page_map(doc)}
-    return '\n\n'.join(f"[PDF page {i + 1} | printed page {pm.get(i + 1)}]\n{pp.page_text(p)}" for i, p in enumerate(doc))
+    return '\n\n'.join(f"[PDF page {i + 1} | printed page {pm.get(i + 1) or str(i + 1) + ' (the paper prints none; cite this PDF page number)'}]\n{pp.page_text(p)}" for i, p in enumerate(doc))
 
 
 def slim_finding(f):
@@ -366,7 +366,7 @@ def build_grounding(body, doc, citekey, att_dir):
         pg = f[0]; name = K.embed_name(citekey, kind, num, pg); r = K.make_crop(doc, kind, num, Path(att_dir) / name)
         if 'error' in r: recs.append({'cited': f'{kind} {num}', 'error': r['error']}); flags.append({'kind': 'screenshot', 'what': f"{kind} {num}: crop not made ({r['error']})"}); continue
         cap = re.sub(r'^\s*\S+\s+\S+\s*[.:]\s*', '', r['caption']); cap = re.split(r'(?<=[.!?])\s+(?=[A-Z(])', cap)[0]; cap = cap if len(cap) <= 220 else cap[:220].rsplit(' ', 1)[0].rstrip(' ,;:') + ' ...'
-        out += [f"> Grounding {kind} ({kind.capitalize()} {num}, p. {pm.get(pg)}): {cap}", f'> ![[{name}]]', '']
+        out += [f"> Grounding {kind} ({kind.capitalize()} {num}, p. {pm.get(pg) or pg}): {cap}", f'> ![[{name}]]', '']
         recs.append({'cited': f'{kind} {num}', **r})
     return ('\n'.join(out) + '\n') if recs else '', recs, flags
 
@@ -381,7 +381,7 @@ def grounding_blocks(body, doc, citekey, att_dir, source_cite, notes=None):
         pg = f[0]; name = K.embed_name(citekey, kind, num, pg); r = K.make_crop(doc, kind, num, Path(att_dir) / name)
         if 'error' in r: recs.append({'cited': f'{kind} {num}', 'error': r['error']}); flags.append({'kind': 'screenshot', 'what': f"{kind} {num}: crop not made ({r['error']})"}); continue
         cap = re.sub(r'^\s*\S+\s+\S+\s*[.:]\s*', '', r['caption']); cap = re.split(r'(?<=[.!?])\s+(?=[A-Z(])', cap)[0]; cap = cap if len(cap) <= 220 else cap[:220].rsplit(' ', 1)[0].rstrip(' ,;:') + ' ...'
-        label = f"{kind.capitalize()} {num}, p. {pm.get(pg)}"; by = SL.cited_by_notes(notes or {}, kind, num) or SL.cited_by(body, kind, num)
+        label = f"{kind.capitalize()} {num}, p. {pm.get(pg) or pg}"; by = SL.cited_by_notes(notes or {}, kind, num) or SL.cited_by(body, kind, num)
         blocks[(kind, num)] = [f'> [!grounding]- Grounding screenshot: {label}', f'> **Caption:** {cap}', '>'] + ([f"> **Cited by:** {', '.join(by)}", '>'] if by else []) + [f'> **Source:** {source_cite}, {label}.', '>', f'> ![[{name}]]']
         recs.append({'cited': f'{kind} {num}', **r})
     return blocks, recs, flags
@@ -629,10 +629,27 @@ def hide_table(section, label):
     return f'{head}\n\n<details class="table-hidden">\n<summary>Show the {label}</summary>\n\n{rest.strip()}\n\n</details>\n'
 
 
+def fix_unnumbered(body, doc):
+    """A paper that prints no page numbers: the model may write 'p. unnumbered' after a table or figure; replace it by the PDF page of that table's or figure's caption (JP, 2026-11-30)."""
+    def sub(m):
+        f = K.find_caption(doc, 'table' if m.group(1).lower().startswith('table') else 'figure', m.group(2)); return f"{m.group(1)}{m.group(2)}{m.group(3)}, p. {f[0]}" if f else m.group(0)
+    def section_page(m):   # a numbered heading: the number alone on a line (or before the title) followed by a title of two or more words; the first page that has it
+        n = m.group(1)
+        for i, pg in enumerate(doc):
+            ls = pg.get_text().splitlines()
+            for j, l in enumerate(ls):
+                t = re.match(rf'^\s*{re.escape(n)}\s*$', l); nxt = ls[j + 1].strip() if j + 1 < len(ls) else ''
+                inline = re.match(rf'^\s*{re.escape(n)}\.?\s+([A-Z][\w\-]*(?:\s+[\w\-,:]+){{1,8}})\s*$', l)
+                if (t and re.match(r'^[A-Z][\w\-]*(\s+[\w\-,:]+)+$', nxt) and len(nxt) <= 70) or (inline and i > 0 and ':' not in l and len(l) <= 60 and sum(w[:1].isupper() for w in l.split()[1:]) >= 0.6 * len(l.split()[1:])): return f'Section {n}, p. {i + 1}'
+        return m.group(0)
+    body = re.sub(r'Section\s+(\d+), p\. unnumbered', section_page, body)
+    return re.sub(r'(Tables?\s+|Figures?\s+)(\d+)((?:\s*(?:and|,|&)\s*\d+)*), p\. unnumbered', sub, body)
+
+
 def assemble_page(citekey, inp, body_resolved, run_id, usd, doc, att_dir, out_dir, flags, human, prompt_id=PROMPT_ID):
     """The whole page: front matter, test banner, Properties, the model's text (Summary to Not reported), Quality appraisal, TRIPOD-LLM reporting, Grounding with its crops, Evidence provenance, AI use.
     Returns (page text, extra flags, extras for the audit)."""
-    paper = X.load_paper(citekey); printed = printed_map(doc); extra = []; info = {'quality_export': bool(paper)}
+    body_resolved = fix_unnumbered(body_resolved, doc); paper = X.load_paper(citekey); printed = printed_map(doc); extra = []; info = {'quality_export': bool(paper)}
     info['node_notes'] = SL.node_notes(body_resolved.strip()); body_text = SL.restyle_headings(SL.link_only(body_resolved.strip())); body_text = space_lists(body_text)   # node bullets are links only; their text goes to the node pages; headings renamed
     pp_ = inp['picost']['paper']; readable_short = SL.readable_title(pp_.get('authors', ''), pp_.get('year', ''), '').strip(' -')
     full_text = SL.restyle_headings(body_resolved.strip())   # the model's whole text: the tables and figures that the node texts cite count too, although those texts now live on the node pages

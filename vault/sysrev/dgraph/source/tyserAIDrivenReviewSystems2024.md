@@ -138,13 +138,13 @@ checked_by: "write_src.py checks only; no human has read this page"
   - **Reviewer Arena.** Presents pairs of anonymous reviews and ranks reviewers from the votes.
   - **OpenReviewer.** Generates reviews and revision advice from reports and venue materials.
   - **Papers with Reviews.** Displays model reviews of public reports and collects user feedback.
-  - **GPT-4 Turbo.** Wrote reviews and judged pairs of reviews (Tables 1 and 2, p. unnumbered).
+  - **GPT-4 Turbo.** Wrote reviews and judged pairs of reviews (Tables 1 and 2, p. 5).
   - **Command R+.** Wrote comparison reviews.
-  - **Claude 3 Opus.** Wrote comparison reviews (Table 1, p. unnumbered).
+  - **Claude 3 Opus.** Wrote comparison reviews (Table 1, p. 5).
   - **Gemini Pro (Bard).** Wrote comparison reviews.
   - **Chatbot Arena.** Supplied conversation preference data for fine-tuning, rather than peer-review preference data.
 
-- **Sample.** Five experts received 150 reports with two anonymous reviews per report (Section 3, p. unnumbered). The paper does not give the initial pool size or exclusions for this comparison.
+- **Sample.** Five experts received 150 reports with two anonymous reviews per report (Section 3, p. 4). The paper does not give the initial pool size or exclusions for this comparison.
 
 - **Procedure.**
   1. Collect human reviews from OpenReview.
@@ -158,7 +158,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 - **Page locators.** The cited report pages have no printed page numbers.
 
-**Table 3, p. unnumbered.** Conference reports collected with open reviews.
+**Table 3, p. 10.** Conference reports collected with open reviews.
 
 | Source | Number of Papers |
 | --- | --- |
@@ -171,23 +171,23 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 - [[sysrev/dgraph/evidence/EVD - Experts ranked GPT-4 Turbo first overall|EVD E-F1 · Experts ranked GPT-4 Turbo first overall]]
 
-> [!grounding]- Grounding screenshot: Table 1, p. None
+> [!grounding]- Grounding screenshot: Table 1, p. 5
 > **Caption:** Human preference ranking of reviewers.
 >
 > **Cited by:** E-F1, E-F3
 >
-> **Source:** Tyser et al. 2024, Table 1, p. None.
+> **Source:** Tyser et al. 2024, Table 1, p. 5.
 >
 > ![[tyserAIDrivenReviewSystems2024-src-table1-p5.png]]
 
 - [[sysrev/dgraph/evidence/EVD - Experts preferred human reviews head-to-head|EVD E-F2 · Experts preferred human reviews head-to-head]]
 
-> [!grounding]- Grounding screenshot: Figure 4, p. None
+> [!grounding]- Grounding screenshot: Figure 4, p. 4
 > **Caption:** Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on hu- man preferences.
 >
 > **Cited by:** E-F2
 >
-> **Source:** Tyser et al. 2024, Figure 4, p. None.
+> **Source:** Tyser et al. 2024, Figure 4, p. 4.
 >
 > ![[tyserAIDrivenReviewSystems2024-src-figure4-p4.png]]
 
@@ -195,45 +195,45 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 - [[sysrev/dgraph/evidence/EVD - The model judge also preferred human reviews head-to-head|EVD E-F4 · The model judge also preferred human reviews head-to-head]]
 
-> [!grounding]- Grounding screenshot: Figure 5, p. None
+> [!grounding]- Grounding screenshot: Figure 5, p. 5
 > **Caption:** Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on GPT 4 Turbo preferences.
 >
 > **Cited by:** E-F4
 >
-> **Source:** Tyser et al. 2024, Figure 5, p. None.
+> **Source:** Tyser et al. 2024, Figure 5, p. 5.
 >
 > ![[tyserAIDrivenReviewSystems2024-src-figure5-p5.png]]
 
 - [[sysrev/dgraph/evidence/EVD - Venue documents moved scores toward human ratings|EVD E-F5 · Venue documents moved scores toward human ratings]]
 
-> [!grounding]- Grounding screenshot: Figure 14, p. None
+> [!grounding]- Grounding screenshot: Figure 14, p. 13
 > **Caption:** Ablation of in-context LLM review scores: Average and standard deviation scores of the human reviewers and LLM review for paper correctness, technical novelty and significance, empirical novelty and significance ...
 >
 > **Cited by:** E-F5
 >
-> **Source:** Tyser et al. 2024, Figure 14, p. None.
+> **Source:** Tyser et al. 2024, Figure 14, p. 13.
 >
 > ![[tyserAIDrivenReviewSystems2024-src-figure14-p13.png]]
 
 - [[sysrev/dgraph/evidence/EVD - Model recommendations were lower, but confidence higher|EVD E-F7 · Model recommendations were lower, but confidence higher]]
 
-> [!grounding]- Grounding screenshot: Figure 31, p. None
+> [!grounding]- Grounding screenshot: Figure 31, p. 36
 > **Caption:** Comparison of score distributions of human reviews and GPT-4 with all documents (P5) for overall recommendation and confidence.
 >
 > **Cited by:** E-F7
 >
-> **Source:** Tyser et al. 2024, Figure 31, p. None.
+> **Source:** Tyser et al. 2024, Figure 31, p. 36.
 >
 > ![[tyserAIDrivenReviewSystems2024-src-figure31-p36.png]]
 
 - [[sysrev/dgraph/evidence/EVD - Judges differed on which reviews explained scores better|EVD E-F9 · Judges differed on which reviews explained scores better]]
 
-> [!grounding]- Grounding screenshot: Table 5, p. None
+> [!grounding]- Grounding screenshot: Table 5, p. 14
 > **Caption:** The human review evaluator evaluates human and P5 written reviews of papers.
 >
 > **Cited by:** E-F9, E-F10, E-F11
 >
-> **Source:** Tyser et al. 2024, Table 5, p. None.
+> **Source:** Tyser et al. 2024, Table 5, p. 14.
 >
 > ![[tyserAIDrivenReviewSystems2024-src-table5-p14.png]]
 
@@ -249,12 +249,12 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 - [[sysrev/dgraph/evidence/EVD - Submitted user ratings were all high|EVD E-F17 · Submitted user ratings were all high]]
 
-> [!grounding]- Grounding screenshot: Figure 10, p. None
+> [!grounding]- Grounding screenshot: Figure 10, p. 11
 > **Caption:** User feedback: Histogram of the scores for the overall quality of the reviews.
 >
 > **Cited by:** E-F17
 >
-> **Source:** Tyser et al. 2024, Figure 10, p. None.
+> **Source:** Tyser et al. 2024, Figure 10, p. 11.
 >
 > ![[tyserAIDrivenReviewSystems2024-src-figure10-p11.png]]
 
@@ -262,12 +262,12 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 - [[sysrev/dgraph/evidence/EVD - The fully prompted model rated novelty higher|EVD E-F8 · The fully prompted model rated novelty higher]]
 
-> [!grounding]- Grounding screenshot: Figure 30, p. None
+> [!grounding]- Grounding screenshot: Figure 30, p. 36
 > **Caption:** Comparison of score distributions of human reviews and GPT-4 with all documents (P5) for correctness, technical and empirical novelty, and significance.
 >
 > **Cited by:** E-F8
 >
-> **Source:** Tyser et al. 2024, Figure 30, p. None.
+> **Source:** Tyser et al. 2024, Figure 30, p. 36.
 >
 > ![[tyserAIDrivenReviewSystems2024-src-figure30-p36.png]]
 
