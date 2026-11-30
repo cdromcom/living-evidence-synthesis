@@ -10060,3 +10060,9 @@ New: `provenance/live_links.py`, `provenance/ai_writing.py`, `provenance/github_
 - First run (14:09 to 14:26): 2846 results, 533 new papers in the tab "Candidates 2026-11-30 2pm" (481 include, 45 maybe, 7 exclude). The session retried some steps and repeated some searches; rows files with the same second in their name overwrote each other (fixed: one file per ingest; duplicates across files are dropped when packaging; no seen paper was found missing a rows file). One paper (Yan23b) appeared twice before the duplicate check was added.
 - selftest: 156 passed, 0 failed.
 
+## 2026-11-30 (evening): Tuesday schedule, duplicates tab, screening folders
+- Schedule changed: the weekly update now runs every Tuesday at 14:00, starting 2026-12-08 (the date check in `daily_candidates_run.sh` skips earlier dates, including 2026-12-01).
+- Connector accounts checked: the Elicit connector is the account that owns the project "Living AI-assisted Evidence Synthesis (LIVES)" (list_projects); the Undermind connector is the account that was upgraded to the academic Pro plan (get_orientation).
+- `daily_candidates.py`: titles that match an earlier title by at least 92% (rapidfuzz) count as duplicates (a preprint and its published version, or a retitled copy); every dropped record goes to a tab "Duplicates <date>" with the reason; the Update log row gives results per source and duplicates removed. Added the research question of the protocol as an Undermind search (rq-protocol-prompt). selftest: 157 passed, 0 failed.
+- Drive: new folder "00 Protocol and search" (Search strategies; Elicit exports 2026-11-24 with the CSV and RIS files from sysrevMA; Undermind exports; Database exports); folder 03 renamed "03 Appraisal (AI raters and quality signals)"; the screening workbook moved to "01 Screening" and renamed; its ABOUT tab now has a README, PRISMA 2020 (with living-review rows) and TRIPOD-LLM sections.
+

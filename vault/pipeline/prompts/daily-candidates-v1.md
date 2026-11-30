@@ -2,8 +2,8 @@ You run one cycle of the candidate update for the LIVES screening Google Sheet. 
 
 Fixed values:
 - Script: python3 /Users/ppatel/Documents/living-synthesis/pipeline/scripts/daily_candidates.py (call it as `python3 <that path> <command> ...`).
-- Screening sheet id: 1-HYOPTTPEb67lKQMMCco2hplE_DNNLs4_XGpRq1JChs. Tabs: Analysis, Update log, and one tab per update named "Candidates ...".
-- Drive folder for temporary files: 1JIYLmi3m9tcUzfW-VrUIxqsW0HX9q7Ni.
+- Screening sheet id: 1-HYOPTTPEb67lKQMMCco2hplE_DNNLs4_XGpRq1JChs. Tabs: ABOUT, Analysis, Update log, and per update one tab "Candidates ..." and, when duplicates were removed, one tab "Duplicates ...".
+- Drive folder for temporary files: 1jpTOPIWIQm6zEiX-NclrYlrFS2xsp8c- (the 01 Screening folder).
 - The tab title for this cycle is given on the first line of your instructions ("Tab title: ...").
 
 Steps:
@@ -16,9 +16,9 @@ Steps:
 7. Run `package --title "<the tab title>"`. It prints JSON: xlsx, sha256, tab_title, rows, counts, analysis_row, log_row, stamps.
 8. If rows is 0, only add the log row (step 10) and finish. Otherwise upload and copy the tab, with no retyping of any paper data:
    a. Drive create_file with title "tmp candidate update (delete me)", parentId = the Drive folder, contentMimeType application/vnd.openxmlformats-officedocument.spreadsheetml.sheet and base64Content = "sha256:<sha256>:<xlsx path>" (the file reference, exactly). Note the id of the new file.
-   b. Sheets get_spreadsheet on that id with fields ["sheets.properties.sheetId","sheets.properties.title"]. Note the sheetId.
-   c. Sheets copy_sheet_to_another_spreadsheet (spreadsheetId = the temporary id, sheetId, destinationSpreadsheetId = the screening sheet). Note the new sheetId in the answer.
-   d. Sheets update_spreadsheet on the screening sheet: updateSheetProperties with that sheetId, title = tab_title, index 6 (fields "title,index").
+   b. Sheets get_spreadsheet on that id with fields ["sheets.properties.sheetId","sheets.properties.title"]. Note the sheetId of each tab (the candidate tab, and the duplicates tab when dup_tab_title is not empty).
+   c. Sheets copy_sheet_to_another_spreadsheet (spreadsheetId = the temporary id, sheetId, destinationSpreadsheetId = the screening sheet) once for the candidate tab and, when dup_tab_title is not empty, once for the duplicates tab. Note each new sheetId in the answers.
+   d. Sheets update_spreadsheet on the screening sheet: updateSheetProperties for each copied tab with title = tab_title (index 7) and dup_tab_title (index 8) (fields "title,index").
    e. Sheets get_values on 'Analysis'!A48:A300 and count the non-empty cells n; call update_values on 'Analysis'!A<48+n>:I<48+n> with one row: analysis_row exactly as printed.
    f. Drive trash_file on the temporary file.
 9. Check: Sheets get_spreadsheet on the screening sheet with fields ["sheets.properties.title"] and make sure that the tab with the tab title exists once. Only then run `confirm-all`.
