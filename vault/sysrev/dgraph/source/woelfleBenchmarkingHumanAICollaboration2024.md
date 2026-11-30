@@ -114,8 +114,6 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs judge how closely clinical trial designs reflect routine care|QUE Q-Q5 - How accurately can LLMs judge how closely clinical trial designs reflect routine care]]
 
-- [[sysrev/dgraph/questions/QUE - How does LLM accuracy change as evidence appraisal tasks get harder|QUE Q-Q6 - How does LLM accuracy change as evidence appraisal tasks get harder]]
-
 - [[sysrev/dgraph/questions/QUE - Does combining multiple LLMs improve accuracy in evidence appraisal|QUE Q-Q7 - Does combining multiple LLMs improve accuracy in evidence appraisal]]
 
 - [[sysrev/dgraph/questions/QUE - Can pairing a human rater with an LLM make evidence appraisal more efficient than using two human raters|QUE Q-Q8 - Can pairing a human rater with an LLM make evidence appraisal more efficient than using two human raters]]
@@ -125,14 +123,16 @@ checked_by: "write_src.py checks only; no human has read this page"
 - **Design.** The study benchmarked model ratings against existing consensus ratings from independent human raters who resolved disagreements by discussion.
 
 - **Tools.**
-  - **PRISMA:** Preferred Reporting Items for Systematic Reviews and Meta-Analyses, a checklist for review reporting.
-  - **AMSTAR:** A Measurement Tool to Assess Systematic Reviews, a checklist for review methods.
-  - **PRECIS-2:** Pragmatic Explanatory Continuum Indicator Summary 2, a tool for judging how closely trial design reflects routine care (Section 2.1, p. 2).
-  - **Claude-3-Opus:** Anthropic model that assessed page images, including figures and tables (Section 2.2, pp. 2–3).
-  - **Claude-2:** Older Anthropic model that assessed extracted text (Table 1, p. 3; Section 2.2, pp. 2–3).
-  - **GPT-4:** OpenAI model that assessed extracted text in the version tested (Table 1, p. 3; Section 2.2, p. 3).
-  - **GPT-3.5:** Older OpenAI model that assessed extracted text (Table 1, p. 3; Section 2.2, pp. 2–3).
-  - **Mixtral-8x22B:** Open-source Mistral AI model that assessed extracted text (Table 1, p. 3; Section 2.2, pp. 2–3).
+  - **LLMs.**
+    - **Claude-3-Opus:** Anthropic model that assessed page images, including figures and tables (Section 2.2, pp. 2–3).
+    - **Claude-2:** Older Anthropic model that assessed extracted text (Table 1, p. 3; Section 2.2, pp. 2–3).
+    - **GPT-4:** OpenAI model that assessed extracted text in the version tested (Table 1, p. 3; Section 2.2, p. 3).
+    - **GPT-3.5:** Older OpenAI model that assessed extracted text (Table 1, p. 3; Section 2.2, pp. 2–3).
+    - **Mixtral-8x22B:** Open-source Mistral AI model that assessed extracted text (Table 1, p. 3; Section 2.2, pp. 2–3).
+  - **Instruments & Guidelines.**
+    - **PRISMA:** Preferred Reporting Items for Systematic Reviews and Meta-Analyses, a checklist for review reporting.
+    - **AMSTAR:** A Measurement Tool to Assess Systematic Reviews, a checklist for review methods.
+    - **PRECIS-2:** Pragmatic Explanatory Continuum Indicator Summary 2, a tool for judging how closely trial design reflects routine care (Section 2.1, p. 2).
 
 - **Sample.** The benchmark used 112 pediatric surgery systematic reviews and meta-analyses for PRISMA and AMSTAR, and 56 randomized trials from PragMeta for PRECIS-2 (Section 2.1, p. 2). Usable ratings varied by model; the second rater’s individual PRISMA and AMSTAR ratings were missing for 15 reviews (Table 2, p. 5).
 
@@ -545,7 +545,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Gemini 4 Neon | judged the Evidence bullets; rated the two tables | extracted findings from the PDF, checked node details, fixed low-scoring EVDs, judged Evidence bullets, rated quality signals and TRIPOD items | `gemini-4-neon`, 2026-11-28 | draft-nodes-v4<br>evd-fix-v1<br>picost-v7<br>rate-signals-v3<br>src-judge-v1 | high, medium | not yet human-checked | quotes located by script; second read; flagged nodes go to a person; decision models rescore; verdicts are audit flags for a person; quote found in PDF by script; verifier models score it |
 | GPT-6.2 Sol | wrote the prose; rated the two tables | read quote screenshots, second read of the findings, looked at finding crops, drafted nodes, wrote this page, rated quality signals and TRIPOD items | `gpt-6.2-sol`, 2026-11-28 | draft-nodes-v4<br>quote-check-v1<br>rate-signals-v3<br>recheck-v2<br>src-write-v3 | high, low, medium | not yet human-checked | compared with quote text by script; compared with the first read by script; disputes to another model; writing-rules script; detail check by another model; script checks numbers, quotes, links, tables; Neon judges Evidence bullets; quote found in PDF by script; verifier models score it |
-| Claude Sonnet 5.5 | made the nodes this page links to | settled read disagreements, settled crop disputes | `claude-sonnet-5-5`, 2026-11-28 | adjudicate-v2<br>draft-nodes-v4 | high, medium | not yet human-checked | person spot-checks |
+| Claude Sonnet 5.5 | made the nodes this page links to | settled read disagreements, settled crop disputes | `claude-sonnet-5-5`, 2026-11-28 to 2026-11-30 | adjudicate-v2<br>draft-nodes-v4<br>src-tools-v1 | high, low, medium | not yet human-checked | person spot-checks |
 | Scripts (no model) | built the tables from data; cut the crops from the PDF | checks | `write_src.py`, `src_sections.py`, `src_crops.py` | n/a | n/a | not yet human-checked | tests in selftest.py; checks listed in the audit |
 
 Key elements of the GAMER checklist (tool and version, purpose, prompts, who reviewed, how verified). The nine GAMER items for the project are answered in [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]; the unedited responses are in `pipeline/runs/<run>/responses/`.

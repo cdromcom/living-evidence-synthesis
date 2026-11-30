@@ -107,7 +107,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 ---
 
 > [!note]- Test page, not validated
-> 40 item(s) are flagged for a human to examine in `tyserAIDrivenReviewSystems2024.audit.json`.
+> 39 item(s) are flagged for a human to examine in `tyserAIDrivenReviewSystems2024.audit.json`.
 
 > [!success] **Summary**
 > This preprint asks whether large language models (LLMs) can write useful peer reviews, judge review quality, predict human preferences, and spot problems in research reports. The authors compared anonymous reviews, tested reports with deliberately added errors, varied the review instructions, and collected user ratings.
@@ -118,31 +118,28 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 - [[sysrev/dgraph/questions/QUE - How do LLM-generated peer reviews compare to human-generated peer reviews in quality|QUE Q-Q1 - How do LLM-generated peer reviews compare to human-generated peer reviews in quality]]
 
-- [[sysrev/dgraph/questions/QUE - How closely do LLMs agree with human evaluators when ranking peer reviews|QUE Q-Q2 - How closely do LLMs agree with human evaluators when ranking peer reviews]]
-
-- [[sysrev/dgraph/questions/QUE - How well can LLMs predict which of two LLM-generated reviews people will prefer|QUE Q-Q3 - How well can LLMs predict which of two LLM-generated reviews people will prefer]]
-
 - [[sysrev/dgraph/questions/QUE - How well can LLMs identify errors in research reports|QUE Q-Q4 - How well can LLMs identify errors in research reports]]
 
 - [[sysrev/dgraph/questions/QUE - How closely do LLM review scores match human review scores|QUE Q-Q5 - How closely do LLM review scores match human review scores]]
 
 - [[sysrev/dgraph/questions/QUE - How well can LLMs review research reports|QUE Q-Q6 - How well can LLMs review research reports]]
 
-- [[sysrev/dgraph/questions/QUE - How do users rate LLM-generated peer reviews|QUE Q-Q7 - How do users rate LLM-generated peer reviews]]
-
 ### 🔬 Methods
 
 - **Design.** The authors randomly matched anonymous reviews of the same report and compared the preferences of expert and model judges.
 
 - **Tools.**
-  - **Reviewer Arena.** Presents pairs of anonymous reviews and ranks reviewers from the votes.
-  - **OpenReviewer.** Generates reviews and revision advice from reports and venue materials.
-  - **Papers with Reviews.** Displays model reviews of public reports and collects user feedback.
-  - **GPT-4 Turbo.** Wrote reviews and judged pairs of reviews (Tables 1 and 2, p. 5).
-  - **Command R+.** Wrote comparison reviews.
-  - **Claude 3 Opus.** Wrote comparison reviews (Table 1, p. 5).
-  - **Gemini Pro (Bard).** Wrote comparison reviews.
-  - **Chatbot Arena.** Supplied conversation preference data for fine-tuning, rather than peer-review preference data.
+  - **LLMs.**
+    - **OpenReviewer.** Generates reviews and revision advice from reports and venue materials.
+    - **GPT-4 Turbo.** Wrote reviews and judged pairs of reviews (Tables 1 and 2, p. 5).
+    - **Command R+.** Wrote comparison reviews.
+    - **Claude 3 Opus.** Wrote comparison reviews (Table 1, p. 5).
+    - **Gemini Pro (Bard).** Wrote comparison reviews.
+  - **Datasets.**
+    - **Chatbot Arena.** Supplied conversation preference data for fine-tuning, rather than peer-review preference data.
+  - **Platforms & Apps.**
+    - **Reviewer Arena.** Presents pairs of anonymous reviews and ranks reviewers from the votes.
+    - **Papers with Reviews.** Displays model reviews of public reports and collects user feedback.
 
 - **Sample.** Five experts received 150 reports with two anonymous reviews per report (Section 3, p. 4). The paper does not give the initial pool size or exclusions for this comparison.
 
@@ -247,17 +244,6 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 - [[sysrev/dgraph/evidence/EVD - The model found more shared points with humans|EVD E-F15 · The model found more shared points with humans]]
 
-- [[sysrev/dgraph/evidence/EVD - Submitted user ratings were all high|EVD E-F17 · Submitted user ratings were all high]]
-
-> [!grounding]- Grounding screenshot: Figure 10, p. 11
-> **Caption:** User feedback: Histogram of the scores for the overall quality of the reviews.
->
-> **Cited by:** E-F17
->
-> **Source:** Tyser et al. 2024, Figure 10, p. 11.
->
-> ![[tyserAIDrivenReviewSystems2024-src-figure10-p11.png]]
-
 - [[sysrev/dgraph/evidence/EVD - Prompt changes did not remove higher model confidence|EVD E-F6 · Prompt changes did not remove higher model confidence]]
 
 - [[sysrev/dgraph/evidence/EVD - The fully prompted model rated novelty higher|EVD E-F8 · The fully prompted model rated novelty higher]]
@@ -275,8 +261,6 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 - [[sysrev/dgraph/evidence/EVD - Review overlap sets had limited similarity|EVD E-F16 · Review overlap sets had limited similarity]]
 
-- [[sysrev/dgraph/evidence/EVD - The NeurIPS collections were larger than ICLR's|EVD E-F18 · The NeurIPS collections were larger than ICLR's]]
-
 ### 💡 Claims
 
 - [[sysrev/dgraph/claims/CLM - LLM reviews align well with human reviews in blind human evaluation|CLM C-C1a - LLM reviews align well with human reviews in blind human evaluation.]]
@@ -286,8 +270,6 @@ checked_by: "write_src.py checks only; no human has read this page"
 - [[sysrev/dgraph/claims/CLM - When the LLM had information about past editorial decisions, its review scores broadly resembled those of human|CLM C-C2 - When the LLM had information about past editorial decisions, its review scores broadly resembled those of human reviewers.]]
 
 - [[sysrev/dgraph/claims/CLM - LLM reviewers detect some problems, such as overclaiming, better than others|CLM C-C3 - LLM reviewers detect some problems, such as overclaiming, better than others.]]
-
-- [[sysrev/dgraph/claims/CLM - Users who gave feedback generally rated OpenReviewer reviews as very good to exceptional|CLM C-C4 - Users who gave feedback generally rated OpenReviewer reviews as very good to exceptional.]]
 
 ### 🛑 Caveats
 
@@ -300,8 +282,6 @@ checked_by: "write_src.py checks only; no human has read this page"
 - [[sysrev/dgraph/caveats/CVT - Error detection varied by report|CVT V-V4 - GPT-4 often gave high confidence scores despite uneven error detection across papers and a tendency to miss ethical concerns and technical errors.]]
 
 - [[sysrev/dgraph/caveats/CVT - Calibration did not fix confidence|CVT V-V5 - Even with all venue documents, GPT-4 gave higher confidence ratings more often than human reviewers did.]]
-
-- [[sysrev/dgraph/caveats/CVT - Some users wanted fuller explanations|CVT V-V6 - Some users wanted more detailed explanations in review sections such as correctness.]]
 
 - [[sysrev/dgraph/caveats/CVT - Model-only review introduces further risks|CVT V-V7 - Relying on LLMs alone for peer review risks bias against some user groups, favoritism toward outputs from similar models, and false or fabricated information.]]
 
@@ -547,7 +527,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 | `keywords` | not extracted by the pipeline yet |
 | `rating` | set by JP after review |
 | `tags` | quality-signals export (signal tag plus rating) |
-| `doi` | citekey_resolver.py (vault-pattern) |
+| `doi` | citekey_resolver.py (given) |
 | `license` | link check in the provenance store |
 | `license_source` | n/a |
 | `oa_status` | needs the open-access lookup (oa_lookup.py) |
@@ -591,7 +571,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Gemini 4 Neon | judged the Evidence bullets; rated the two tables | extracted findings from the PDF, checked node details, fixed low-scoring EVDs, judged Evidence bullets, rated quality signals and TRIPOD items | `gemini-4-neon`, 2026-11-28 | draft-nodes-v4<br>evd-fix-v1<br>picost-v7<br>rate-signals-v3<br>src-judge-v1 | high, medium | not yet human-checked | quotes located by script; second read; flagged nodes go to a person; decision models rescore; verdicts are audit flags for a person; quote found in PDF by script; verifier models score it |
 | GPT-6.2 Sol | wrote the prose | read quote screenshots, second read of the findings, looked at finding crops, drafted nodes, wrote this page | `gpt-6.2-sol`, 2026-11-28 | draft-nodes-v4<br>quote-check-v1<br>recheck-v2<br>src-write-v3 | high, low, medium | not yet human-checked | compared with quote text by script; compared with the first read by script; disputes to another model; writing-rules script; detail check by another model; script checks numbers, quotes, links, tables; Neon judges Evidence bullets |
-| Claude Sonnet 5.5 | made the nodes this page links to | settled read disagreements, settled crop disputes | `claude-sonnet-5-5`, 2026-11-28 | adjudicate-v2<br>draft-nodes-v4 | high, medium | not yet human-checked | person spot-checks |
+| Claude Sonnet 5.5 | made the nodes this page links to | settled read disagreements, settled crop disputes | `claude-sonnet-5-5`, 2026-11-28 to 2026-11-30 | adjudicate-v2<br>draft-nodes-v4<br>src-tools-v1 | high, low, medium | not yet human-checked | person spot-checks |
 | Claude Opus 5.5 | rated the two tables | rated quality signals and TRIPOD items | `claude-opus-5-5`, 2026-11-28 | rate-signals-v3 | medium | not yet human-checked | quote found in PDF by script; verifier models score it |
 | Scripts (no model) | built the tables from data; cut the crops from the PDF | checks | `write_src.py`, `src_sections.py`, `src_crops.py` | n/a | n/a | not yet human-checked | tests in selftest.py; checks listed in the audit |
 

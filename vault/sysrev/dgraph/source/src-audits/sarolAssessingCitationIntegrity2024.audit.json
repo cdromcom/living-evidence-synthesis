@@ -3,9 +3,9 @@
  "citekey": "sarolAssessingCitationIntegrity2024",
  "citekey_resolution": {
   "citekey": "sarolAssessingCitationIntegrity2024",
-  "how": "vault-doi",
+  "how": "given",
   "doi": "10.1093/bioinformatics/btae420",
-  "evidence": "DOI equals the doi of the source page",
+  "evidence": "passed with --citekey",
   "meta": {
    "doi": "10.1093/bioinformatics/btae420",
    "arxiv_id": null,
@@ -29,7 +29,7 @@
  "prompt": {
   "id": "src-write-v3",
   "file": "pipeline/prompts/src-write-v3.md",
-  "sha256": "726a61368cafcb4f1adf5425780b40a528c5ee112e9c57c6ad0d7963847e5992",
+  "sha256": "6326910a3404a00a8d4a86134f9e9d109966698970579d94b2d94cec1289a2c8",
   "saved_answer": true
  },
  "judge": {
@@ -45,13 +45,14 @@
   "tokens_out": 0,
   "usd_batch_price": 0.0,
   "judge_usd_batch_price": 0.0,
+  "tools_usd_batch_price": 0.0015,
   "seconds_submit_to_answer": null
  },
- "date_utc": "2026-11-29T09:44:28+00:00",
+ "date_utc": "2026-11-30T07:02:12+00:00",
  "summary": {
-  "flags_for_human_examination": 31,
+  "flags_for_human_examination": 27,
   "numbers": {
-   "found_in_paper": 111
+   "found_in_paper": 91
   },
   "quotes": {
    "located": 6
@@ -69,15 +70,59 @@
   ],
   "style_flags": 1,
   "cited_numbers": {
-   "ok": 9,
-   "not_on_cited_page": 26,
-   "uncited": 3
+   "ok": 5,
+   "not_on_cited_page": 23,
+   "uncited": 2
   },
   "copied_tables": 1,
   "summary_words": 110,
   "writing_rules_pass": true,
   "embeds": {
    "resolved": 4
+  }
+ },
+ "scope": {
+  "kept": [
+   "C-C3",
+   "C-C4",
+   "E-F1",
+   "E-F10",
+   "E-F11",
+   "E-F2",
+   "E-F3",
+   "E-F4",
+   "E-F5",
+   "E-F6",
+   "E-F7",
+   "E-F8",
+   "E-F9",
+   "Q-Q1",
+   "Q-Q2",
+   "Q-Q3",
+   "V-V1",
+   "V-V2",
+   "V-V3",
+   "V-V4",
+   "V-V5",
+   "V-V6"
+  ],
+  "left_out": [
+   "E-F12",
+   "E-F13",
+   "E-F14",
+   "E-F15"
+  ],
+  "rule": "QUE primary; EVD answers a primary QUE or supports a kept EVD; CLM answers a primary QUE or is supported by a kept EVD; CVT applies to a kept EVD"
+ },
+ "tools_grouping": {
+  "model": "claude-sonnet-5-5",
+  "prompt": "src-tools-v1",
+  "groups": {
+   "Datasets": 1,
+   "Platforms & Apps": 1,
+   "PLMs": 3,
+   "Scripts & Packages": 1,
+   "LLMs": 2
   }
  },
  "flags_for_human_examination": [
@@ -203,26 +248,6 @@
   },
   {
    "kind": "citation",
-   "what": "number(s) ['417', '111', '82', '38'] not printed in ['Table 1, p. 5']",
-   "context": "Among minor errors, annotators recorded 417 ambiguous-style cases, 111 oversimplifications, 82 indirect citations, and 38 misquotes (Table 1, p. 5)."
-  },
-  {
-   "kind": "citation",
-   "what": "number(s) ['243,', '217', '92'] not printed in ['Table 1, p. 5']",
-   "context": "Among major errors, insufficient support was most common at 243, versus 217 irrelevant citations and 92 contradictions (Table 1, p. 5)."
-  },
-  {
-   "kind": "citation",
-   "what": "number(s) ['21.16', '18.02'] not printed in ['Table 1, p. 5']",
-   "context": "Minor errors accounted for 21.16% of citations, versus 18.02% for major errors (Table 1, p. 5)."
-  },
-  {
-   "kind": "citation",
-   "what": "sentence with number(s) ['0.37', '0.4', '0.095', '3.1'] has no table, figure or page citation",
-   "context": "The mean error rate for citations to reviews was 0.37 versus 0.4 for original research, a nonsignificant difference (p = 0.095; Section 3.1, p. 5)."
-  },
-  {
-   "kind": "citation",
    "what": "number(s) ['0.53', '20'] not printed in ['Table 3, p. 6']",
    "context": "[[V-V6]] **The retriever missed annotated evidence.** The retriever was not trained on the study’s evidence annotations and found only 0.53 of them at 20 results with cit"
   },
@@ -249,10 +274,6 @@
     "E-F1",
     "E-F10",
     "E-F11",
-    "E-F12",
-    "E-F13",
-    "E-F14",
-    "E-F15",
     "E-F2",
     "E-F3",
     "E-F4",
@@ -1099,176 +1120,6 @@
     "context": "- [[E-F11]] **Accurate citations outnumbered errors in the sample** (secondary). Annotators judged 1,863 citations accurate, or 60.82%, versus 1,200 with errors, or 39.18"
    },
    {
-    "number": "417",
-    "status": "found_in_paper",
-    "pdf_pages": [
-     5
-    ],
-    "context": "- [[E-F12]] **Ambiguous citation style was the most common error** (tertiary). Among minor errors, annotators recorded 417 ambiguous-style cases, 111 oversimplifications,"
-   },
-   {
-    "number": "111",
-    "status": "found_in_paper",
-    "pdf_pages": [
-     5
-    ],
-    "context": "- [[E-F12]] **Ambiguous citation style was the most common error** (tertiary). Among minor errors, annotators recorded 417 ambiguous-style cases, 111 oversimplifications,"
-   },
-   {
-    "number": "82",
-    "status": "found_in_paper",
-    "pdf_pages": [
-     5
-    ],
-    "context": "- [[E-F12]] **Ambiguous citation style was the most common error** (tertiary). Among minor errors, annotators recorded 417 ambiguous-style cases, 111 oversimplifications,"
-   },
-   {
-    "number": "38",
-    "status": "found_in_paper",
-    "pdf_pages": [
-     5
-    ],
-    "context": "- [[E-F12]] **Ambiguous citation style was the most common error** (tertiary). Among minor errors, annotators recorded 417 ambiguous-style cases, 111 oversimplifications,"
-   },
-   {
-    "number": "243,",
-    "status": "found_in_paper",
-    "pdf_pages": [
-     5,
-     8
-    ],
-    "context": "- [[E-F12]] **Ambiguous citation style was the most common error** (tertiary). Among minor errors, annotators recorded 417 ambiguous-style cases, 111 oversimplifications,"
-   },
-   {
-    "number": "217",
-    "status": "found_in_paper",
-    "pdf_pages": [
-     5
-    ],
-    "context": "- [[E-F12]] **Ambiguous citation style was the most common error** (tertiary). Among minor errors, annotators recorded 417 ambiguous-style cases, 111 oversimplifications,"
-   },
-   {
-    "number": "92",
-    "status": "found_in_paper",
-    "pdf_pages": [
-     5,
-     8
-    ],
-    "context": "- [[E-F12]] **Ambiguous citation style was the most common error** (tertiary). Among minor errors, annotators recorded 417 ambiguous-style cases, 111 oversimplifications,"
-   },
-   {
-    "number": "3,063",
-    "status": "found_in_paper",
-    "pdf_pages": [
-     1,
-     5
-    ],
-    "context": "- [[E-F13]] **Annotators marked more evidence than context sentences** (tertiary). Across 3,063 citations, annotators marked 3,791 evidence sentences versus 3,420 context"
-   },
-   {
-    "number": "3,791",
-    "status": "found_in_paper",
-    "pdf_pages": [
-     5
-    ],
-    "context": "- [[E-F13]] **Annotators marked more evidence than context sentences** (tertiary). Across 3,063 citations, annotators marked 3,791 evidence sentences versus 3,420 context"
-   },
-   {
-    "number": "3,420",
-    "status": "found_in_paper",
-    "pdf_pages": [
-     5
-    ],
-    "context": "- [[E-F13]] **Annotators marked more evidence than context sentences** (tertiary). Across 3,063 citations, annotators marked 3,791 evidence sentences versus 3,420 context"
-   },
-   {
-    "number": "27",
-    "status": "found_in_paper",
-    "pdf_pages": [
-     5,
-     9
-    ],
-    "context": "- [[E-F13]] **Annotators marked more evidence than context sentences** (tertiary). Across 3,063 citations, annotators marked 3,791 evidence sentences versus 3,420 context"
-   },
-   {
-    "number": "22",
-    "status": "found_in_paper",
-    "pdf_pages": [
-     5,
-     8
-    ],
-    "context": "- [[E-F13]] **Annotators marked more evidence than context sentences** (tertiary). Across 3,063 citations, annotators marked 3,791 evidence sentences versus 3,420 context"
-   },
-   {
-    "number": "21.16",
-    "status": "found_in_paper",
-    "pdf_pages": [
-     5
-    ],
-    "context": "- [[E-F14]] **Minor errors were more frequent than major errors** (tertiary). Minor errors accounted for 21.16% of citations, versus 18.02% for major errors (Table 1, p. "
-   },
-   {
-    "number": "18.02",
-    "status": "found_in_paper",
-    "pdf_pages": [
-     5
-    ],
-    "context": "- [[E-F14]] **Minor errors were more frequent than major errors** (tertiary). Minor errors accounted for 21.16% of citations, versus 18.02% for major errors (Table 1, p. "
-   },
-   {
-    "number": "0.0085",
-    "status": "found_in_paper",
-    "pdf_pages": [
-     5
-    ],
-    "context": "- [[E-F14]] **Minor errors were more frequent than major errors** (tertiary). Minor errors accounted for 21.16% of citations, versus 18.02% for major errors (Table 1, p. "
-   },
-   {
-    "number": "0.37",
-    "status": "found_in_paper",
-    "pdf_pages": [
-     5,
-     6
-    ],
-    "context": "- [[E-F15]] **Reviews had slightly fewer errors than original reports** (tertiary). The mean error rate for citations to reviews was 0.37 versus 0.4 for original research"
-   },
-   {
-    "number": "0.4",
-    "status": "found_in_paper",
-    "pdf_pages": [
-     5,
-     6
-    ],
-    "context": "- [[E-F15]] **Reviews had slightly fewer errors than original reports** (tertiary). The mean error rate for citations to reviews was 0.37 versus 0.4 for original research"
-   },
-   {
-    "number": "0.095",
-    "status": "found_in_paper",
-    "pdf_pages": [
-     5
-    ],
-    "context": "- [[E-F15]] **Reviews had slightly fewer errors than original reports** (tertiary). The mean error rate for citations to reviews was 0.37 versus 0.4 for original research"
-   },
-   {
-    "number": "0.52",
-    "status": "found_in_paper",
-    "pdf_pages": [
-     1,
-     5,
-     6
-    ],
-    "context": "- [[E-F15]] **Reviews had slightly fewer errors than original reports** (tertiary). The mean error rate for citations to reviews was 0.37 versus 0.4 for original research"
-   },
-   {
-    "number": "0.54",
-    "status": "found_in_paper",
-    "pdf_pages": [
-     5,
-     6
-    ],
-    "context": "- [[E-F15]] **Reviews had slightly fewer errors than original reports** (tertiary). The mean error rate for citations to reviews was 0.37 versus 0.4 for original research"
-   },
-   {
     "number": "0.53",
     "status": "found_in_paper",
     "pdf_pages": [
@@ -1865,115 +1716,6 @@
    {
     "status": "not_on_cited_page",
     "numbers": [
-     "417",
-     "111",
-     "82",
-     "38"
-    ],
-    "missing": [
-     "417",
-     "111",
-     "82",
-     "38"
-    ],
-    "cited": [
-     "Table 1, p. 5"
-    ],
-    "sentence": "Among minor errors, annotators recorded 417 ambiguous-style cases, 111 oversimplifications, 82 indirect citations, and 38 misquotes (Table 1, p. 5)."
-   },
-   {
-    "status": "not_on_cited_page",
-    "numbers": [
-     "243,",
-     "217",
-     "92"
-    ],
-    "missing": [
-     "243,",
-     "217",
-     "92"
-    ],
-    "cited": [
-     "Table 1, p. 5"
-    ],
-    "sentence": "Among major errors, insufficient support was most common at 243, versus 217 irrelevant citations and 92 contradictions (Table 1, p. 5)."
-   },
-   {
-    "status": "ok",
-    "numbers": [
-     "3,063",
-     "3,791",
-     "3,420"
-    ],
-    "missing": [],
-    "cited": [
-     "Section 3.1, p. 5"
-    ],
-    "sentence": "Across 3,063 citations, annotators marked 3,791 evidence sentences versus 3,420 context sentences (Section 3.1, p. 5)."
-   },
-   {
-    "status": "ok",
-    "numbers": [
-     "27",
-     "22"
-    ],
-    "missing": [],
-    "cited": [
-     "Section 3.1, p. 5"
-    ],
-    "sentence": "The median reference article had 27 citation instances and 22 citing articles (Section 3.1, p. 5)."
-   },
-   {
-    "status": "not_on_cited_page",
-    "numbers": [
-     "21.16",
-     "18.02"
-    ],
-    "missing": [
-     "21.16",
-     "18.02"
-    ],
-    "cited": [
-     "Table 1, p. 5"
-    ],
-    "sentence": "Minor errors accounted for 21.16% of citations, versus 18.02% for major errors (Table 1, p. 5)."
-   },
-   {
-    "status": "ok",
-    "numbers": [
-     "0.0085"
-    ],
-    "missing": [],
-    "cited": [
-     "Section 3.1, p. 5"
-    ],
-    "sentence": "The difference in frequency per reference article was statistically significant by Student’s t-test, with p = 0.0085 (Section 3.1, p. 5)."
-   },
-   {
-    "status": "uncited",
-    "numbers": [
-     "0.37",
-     "0.4",
-     "0.095",
-     "3.1"
-    ],
-    "sentence": "The mean error rate for citations to reviews was 0.37 versus 0.4 for original research, a nonsignificant difference (p = 0.095; Section 3.1, p. 5)."
-   },
-   {
-    "status": "ok",
-    "numbers": [
-     "0.52",
-     "0.54"
-    ],
-    "missing": [],
-    "cited": [
-     "Section 3.1, p. 5"
-    ],
-    "sentence": "Reviews averaged 0.52 error types per reference article versus 0.54 for original research (Section 3.1, p. 5)."
-   },
-   {
-    "status": "not_on_cited_page",
-    "numbers": [
      "0.53",
      "20"
     ],
@@ -2106,38 +1848,6 @@
     "headline": "Accurate citations outnumbered errors in the sample",
     "level": null,
     "result": "(secondary). Annotators judged 1,863 citations accurate, or 60.82%, versus 1,200 with errors, or 39.18% (Table 1, p. 5). Minor errors outnumbered major errors: 648 versus 552 (Table 1, p. 5)."
-   },
-   "E-F12": {
-    "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - Ambiguous citation style was the most common error",
-    "label": "EVD E-F12 - Human raters classified major and minor errors across 3063 PubMed Central Open Access biomedical citations (major 92 contradict, 243 not substantiate, 217 irrelevant; minor 38 misquote, 111 oversimplify, 82 indirect, 417 etiquette).",
-    "headline": "Ambiguous citation style was the most common error",
-    "level": null,
-    "result": "(tertiary). Among minor errors, annotators recorded 417 ambiguous-style cases, 111 oversimplifications, 82 indirect citations, and 38 misquotes (Table 1, p. 5). Among major errors, insufficient support was most common at 243, versus 217 irrelevant citations and 92 contradictions (Table 1, p. 5)."
-   },
-   "E-F13": {
-    "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - Annotators marked more evidence than context sentences",
-    "label": "EVD E-F13 - Raters counted more evidence than context sentences for 3063 citations to 100 biomedical research reports in PubMed Central Open Access (3791 vs. 3420; 1.24 vs. 1.12 per citation; medians per report 27 citations and 22 citing reports).",
-    "headline": "Annotators marked more evidence than context sentences",
-    "level": null,
-    "result": "(tertiary). Across 3,063 citations, annotators marked 3,791 evidence sentences versus 3,420 context sentences (Section 3.1, p. 5). The median reference article had 27 citation instances and 22 citing articles (Section 3.1, p. 5)."
-   },
-   "E-F14": {
-    "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - Minor errors were more frequent than major errors",
-    "label": "EVD E-F14 - In citations to 100 biomedical research reports in PubMed Central Open Access, minor and major citation errors differed significantly in frequency per report (Student's t-test, p = 0.0085).",
-    "headline": "Minor errors were more frequent than major errors",
-    "level": null,
-    "result": "(tertiary). Minor errors accounted for 21.16% of citations, versus 18.02% for major errors (Table 1, p. 5). The difference in frequency per reference article was statistically significant by Student’s t-test, with p = 0.0085 (Section 3.1, p. 5)."
-   },
-   "E-F15": {
-    "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - Reviews had slightly fewer errors than original reports",
-    "label": "EVD E-F15 - Biomedical reviews in PubMed Central Open Access had a slightly lower citation error rate than original research reports, but not significantly so (mean error rate 0.37 vs. 0.4, p = 0.095; mean error types 0.52 vs. 0.54, both 0-4).",
-    "headline": "Reviews had slightly fewer errors than original reports",
-    "level": null,
-    "result": "(tertiary). The mean error rate for citations to reviews was 0.37 versus 0.4 for original research, a nonsignificant difference (p = 0.095; Section 3.1, p. 5). Reviews averaged 0.52 error types per reference article versus 0.54 for original research (Section 3.1, p. 5)."
    },
    "C-C3": {
     "type": "CLM",
@@ -2375,7 +2085,7 @@
  "timing_seconds": {
   "src_write_wait": 0.0,
   "src_judge_wait": 0.0,
-  "src_local": 3.9,
-  "src_paper": 3.9
+  "src_local": 7.5,
+  "src_paper": 7.5
  }
 }

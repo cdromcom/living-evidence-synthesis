@@ -1,7 +1,7 @@
 ---
 type: template-spec
 title: QUE tiers (primary, secondary, tertiary)
-status: prototype, for JP's decision
+status: applied to the four pilot papers on 2026-11-30 (JP: show only primary questions in the MVP)
 written: 2026-11-29
 ---
 
@@ -20,7 +20,8 @@ Every question taken from a paper (QUE) carries one tier. The tier says how dire
 2. A secondary question must name the primary question(s) it supports (`supports_QUE`). One with no primary parent is a sign that the primary question is missing from the vault or that the tier is wrong.
 3. A primary question must name which PICOST elements of the overarching RQ it fills (`answers_RQ`). If it fills none, it is not primary.
 4. Evidence follows the same chain: an EVD answers a question; a secondary EVD (see `Spec - EVD tiers.md`) answers the questions that all of its parent EVDs answer. The tier of a QUE does not change the tier of its evidence.
-5. A human confirms every tier; the model's proposal and reason are stored (`que_tier_reason`) and shown at the stop `node_review`.
+5. **MVP scope (JP, 2026-11-30): only primary questions are shown**, with the evidence, claims and caveats that connect to them (`scripts/que_scope.py`). The tiers are stored in `config/que_tiers.json`; `que_tier.py` proposes them with Sonnet 5.5 and a person confirms. Secondary and tertiary questions stay in the run files and can be shown again with `--all-nodes`.
+6. A human confirms every tier; the model's proposal and reason are stored (`que_tier_reason`) and shown at the stop `node_review`.
 
 **Properties on the QUE page (also in `T - Question`).**
 `que_tier: primary | secondary | tertiary`, `que_tier_reason: <one sentence>`, `answers_RQ: <PICOST letters>` (primary), `supports_QUE: <links>` (secondary).

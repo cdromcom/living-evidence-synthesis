@@ -3,9 +3,9 @@
  "citekey": "tyserAIDrivenReviewSystems2024",
  "citekey_resolution": {
   "citekey": "tyserAIDrivenReviewSystems2024",
-  "how": "vault-pattern",
-  "doi": "",
-  "evidence": "first author, title words and year match an existing key",
+  "how": "given",
+  "doi": "10.48550/arxiv.2408.10365",
+  "evidence": "passed with --citekey",
   "meta": {
    "doi": "10.48550/arxiv.2408.10365",
    "arxiv_id": "2408.10365",
@@ -29,7 +29,7 @@
  "prompt": {
   "id": "src-write-v3",
   "file": "pipeline/prompts/src-write-v3.md",
-  "sha256": "726a61368cafcb4f1adf5425780b40a528c5ee112e9c57c6ad0d7963847e5992",
+  "sha256": "6326910a3404a00a8d4a86134f9e9d109966698970579d94b2d94cec1289a2c8",
   "saved_answer": true
  },
  "judge": {
@@ -45,25 +45,26 @@
   "tokens_out": 0,
   "usd_batch_price": 0.0,
   "judge_usd_batch_price": 0.0,
+  "tools_usd_batch_price": 0.0035,
   "seconds_submit_to_answer": null
  },
- "date_utc": "2026-11-29T09:45:28+00:00",
+ "date_utc": "2026-11-30T07:03:03+00:00",
  "summary": {
-  "flags_for_human_examination": 40,
+  "flags_for_human_examination": 39,
   "numbers": {
-   "found_in_paper": 57,
+   "found_in_paper": 53,
    "not_found": 1,
    "found_in_extraction_only": 10
   },
   "quotes": {
-   "located": 10
+   "located": 9
   },
   "quote_page_mismatch": 0,
   "unknown_node_ids": [],
   "nodes_not_linked": [],
   "tables": [
    {
-    "line": 40,
+    "line": 36,
     "status": "checked",
     "matched": 10,
     "cells": 10
@@ -71,13 +72,67 @@
   ],
   "style_flags": 1,
   "cited_numbers": {
-   "uncited": 26
+   "uncited": 25
   },
   "copied_tables": 1,
   "summary_words": 115,
   "writing_rules_pass": true,
   "embeds": {
-   "resolved": 8
+   "resolved": 7
+  }
+ },
+ "scope": {
+  "kept": [
+   "C-C1a",
+   "C-C1b",
+   "C-C2",
+   "C-C3",
+   "E-F1",
+   "E-F10",
+   "E-F11",
+   "E-F12",
+   "E-F13",
+   "E-F14",
+   "E-F15",
+   "E-F16",
+   "E-F2",
+   "E-F3",
+   "E-F4",
+   "E-F5",
+   "E-F6",
+   "E-F7",
+   "E-F8",
+   "E-F9",
+   "Q-Q1",
+   "Q-Q4",
+   "Q-Q5",
+   "Q-Q6",
+   "V-V1",
+   "V-V2",
+   "V-V3",
+   "V-V4",
+   "V-V5",
+   "V-V7",
+   "V-V8"
+  ],
+  "left_out": [
+   "C-C4",
+   "E-F17",
+   "E-F18",
+   "Q-Q2",
+   "Q-Q3",
+   "Q-Q7",
+   "V-V6"
+  ],
+  "rule": "QUE primary; EVD answers a primary QUE or supports a kept EVD; CLM answers a primary QUE or is supported by a kept EVD; CVT applies to a kept EVD"
+ },
+ "tools_grouping": {
+  "model": "claude-sonnet-5-5",
+  "prompt": "src-tools-v1",
+  "groups": {
+   "Platforms & Apps": 2,
+   "LLMs": 5,
+   "Datasets": 1
   }
  },
  "flags_for_human_examination": [
@@ -143,127 +198,122 @@
   {
    "kind": "citation",
    "what": "sentence with number(s) ['1', '2,'] has no table, figure or page citation",
-   "context": "**GPT-4 Turbo.** Wrote reviews and judged pairs of reviews (Tables 1 and 2, p. 5)."
+   "context": "**GPT-4 Turbo.** Wrote reviews and judged pairs of reviews (Tables 1 and 2, p. unnumbered)."
   },
   {
    "kind": "citation",
    "what": "sentence with number(s) ['1,'] has no table, figure or page citation",
-   "context": "**Claude 3 Opus.** Wrote comparison reviews (Table 1, p. 5)."
+   "context": "**Claude 3 Opus.** Wrote comparison reviews (Table 1, p. unnumbered)."
   },
   {
    "kind": "citation",
    "what": "sentence with number(s) ['150', '3,'] has no table, figure or page citation",
-   "context": "**Sample.** Five experts received 150 reports with two anonymous reviews per report (Section 3, p. 4)."
+   "context": "**Sample.** Five experts received 150 reports with two anonymous reviews per report (Section 3, p. unnumbered)."
   },
   {
    "kind": "citation",
    "what": "sentence with number(s) ['0.558', '0.501', '0.277', '1,'] has no table, figure or page citation",
-   "context": "Bradley-Terry scores from expert preferences were 0.558 for GPT-4 Turbo, 0.501 for humans, and 0.277 for Command R+ (Table 1, p. 5)."
+   "context": "Bradley-Terry scores from expert preferences were 0.558 for GPT-4 Turbo, 0.501 for humans, and 0.277 for Command R+ (Table 1, p. unnumbered)."
   },
   {
    "kind": "citation",
    "what": "sentence with number(s) ['0.000', '-0.522', '1,'] has no table, figure or page citation",
-   "context": "Claude 3 Opus was the reference at 0.000, and Gemini Pro scored -0.522 (Table 1, p. 5)."
+   "context": "Claude 3 Opus was the reference at 0.000, and Gemini Pro scored -0.522 (Table 1, p. unnumbered)."
   },
   {
    "kind": "citation",
    "what": "sentence with number(s) ['73', '27', '4,'] has no table, figure or page citation",
-   "context": "In direct comparisons, experts chose human reviews 73% of the time and GPT-4 Turbo reviews 27% (Figure 4, p. 4)."
+   "context": "In direct comparisons, experts chose human reviews 73% of the time and GPT-4 Turbo reviews 27% (Figure 4, p. unnumbered)."
   },
   {
    "kind": "citation",
    "what": "sentence with number(s) ['1', '2,'] has no table, figure or page citation",
-   "context": "GPT-4 Turbo and humans ranked first and second with both judges, but Command R+ moved from third with experts to last with the model (Tables 1 and 2, p. 5)."
+   "context": "GPT-4 Turbo and humans ranked first and second with both judges, but Command R+ moved from third with experts to last with the model (Tables 1 and 2, p. unnumbered)."
   },
   {
    "kind": "citation",
    "what": "sentence with number(s) ['60', '40', '5,'] has no table, figure or page citation",
-   "context": "In direct comparisons, GPT-4 Turbo chose human reviews 60% of the time and its own reviews 40% (Figure 5, p. 5)."
+   "context": "In direct comparisons, GPT-4 Turbo chose human reviews 60% of the time and its own reviews 40% (Figure 5, p. unnumbered)."
   },
   {
    "kind": "citation",
    "what": "sentence with number(s) ['7.21', '5.88', '14,'] has no table, figure or page citation",
-   "context": "The paper and review form yielded a model mean recommendation of 7.21, compared with 5.88 for humans (Figure 14, p. 13)."
+   "context": "The paper and review form yielded a model mean recommendation of 7.21, compared with 5.88 for humans (Figure 14, p. unnumbered)."
   },
   {
    "kind": "citation",
    "what": "sentence with number(s) ['4.61', '5.56', '14,'] has no table, figure or page citation",
-   "context": "Adding area chair guidelines lowered the model mean to 4.61, and adding prior conference statistics brought it to 5.56 (Figure 14, p. 13)."
+   "context": "Adding area chair guidelines lowered the model mean to 4.61, and adding prior conference statistics brought it to 5.56 (Figure 14, p. unnumbered)."
   },
   {
    "kind": "citation",
    "what": "sentence with number(s) ['5.58', '5.92', '31,'] has no table, figure or page citation",
-   "context": "With all venue documents, the model's mean recommendation was 5.58 versus 5.92 for humans (Figure 31, p. 36)."
+   "context": "With all venue documents, the model's mean recommendation was 5.58 versus 5.92 for humans (Figure 31, p. unnumbered)."
   },
   {
    "kind": "citation",
    "what": "sentence with number(s) ['3.85', '3.67', '31,'] has no table, figure or page citation",
-   "context": "Its mean confidence was 3.85 versus 3.67 for humans (Figure 31, p. 36)."
+   "context": "Its mean confidence was 3.85 versus 3.67 for humans (Figure 31, p. unnumbered)."
   },
   {
    "kind": "citation",
    "what": "sentence with number(s) ['0', '5', '4.76', '4.80', '5,'] has no table, figure or page citation",
-   "context": "On the 0 to 5 scale, experts rated model reviews 4.76 and human reviews 4.80 for explaining scores (Table 5, p. 14)."
+   "context": "On the 0 to 5 scale, experts rated model reviews 4.76 and human reviews 4.80 for explaining scores (Table 5, p. unnumbered)."
   },
   {
    "kind": "citation",
    "what": "sentence with number(s) ['4.65', '4.27', '5,'] has no table, figure or page citation",
-   "context": "The model judge rated model reviews 4.65 and human reviews 4.27 on the same task (Table 5, p. 14)."
+   "context": "The model judge rated model reviews 4.65 and human reviews 4.27 on the same task (Table 5, p. unnumbered)."
   },
   {
    "kind": "citation",
    "what": "sentence with number(s) ['4.79', '4.66', '5,'] has no table, figure or page citation",
-   "context": "Experts rated model reviews 4.79 and human reviews 4.66 for guiding revisions (Table 5, p. 14)."
+   "context": "Experts rated model reviews 4.79 and human reviews 4.66 for guiding revisions (Table 5, p. unnumbered)."
   },
   {
    "kind": "citation",
    "what": "sentence with number(s) ['4.27', '4.14', '5,'] has no table, figure or page citation",
-   "context": "The model judge rated model reviews 4.27 and human reviews 4.14 on the same task (Table 5, p. 14)."
+   "context": "The model judge rated model reviews 4.27 and human reviews 4.14 on the same task (Table 5, p. unnumbered)."
   },
   {
    "kind": "citation",
    "what": "sentence with number(s) ['4.68', '4.53', '5,'] has no table, figure or page citation",
-   "context": "Experts rated model reviews 4.68 and human reviews 4.53 for report-specific content (Table 5, p. 14)."
+   "context": "Experts rated model reviews 4.68 and human reviews 4.53 for report-specific content (Table 5, p. unnumbered)."
   },
   {
    "kind": "citation",
    "what": "sentence with number(s) ['4.95', '4.97', '5,'] has no table, figure or page citation",
-   "context": "The model judge rated model reviews 4.95 and human reviews 4.97 on the same task (Table 5, p. 14)."
+   "context": "The model judge rated model reviews 4.95 and human reviews 4.97 on the same task (Table 5, p. unnumbered)."
   },
   {
    "kind": "citation",
    "what": "sentence with number(s) ['4', '1', '3', '7'] has no table, figure or page citation",
-   "context": "Against mean human ratings, the model had 4 false rejections versus 1 false acceptance at thresholds of at most 3 and at least 7 (Appendix E, p. 14)."
+   "context": "Against mean human ratings, the model had 4 false rejections versus 1 false acceptance at thresholds of at most 3 and at least 7 (Appendix E, p. unnumbered)."
   },
   {
    "kind": "citation",
    "what": "sentence with number(s) ['4', '6,', '22', '8'] has no table, figure or page citation",
-   "context": "At thresholds of at most 4 and at least 6, it had 22 false rejections versus 8 false acceptances (Appendix E, p. 14)."
+   "context": "At thresholds of at most 4 and at least 6, it had 22 false rejections versus 8 false acceptances (Appendix E, p. unnumbered)."
   },
   {
    "kind": "citation",
    "what": "sentence with number(s) ['3.67', '3.05'] has no table, figure or page citation",
-   "context": "The model matched an average of 3.67 points between model and human reviews, compared with 3.05 between human reviews (Appendix I, p. 29)."
-  },
-  {
-   "kind": "citation",
-   "what": "sentence with number(s) ['5', '7', '1', '7', '10,'] has no table, figure or page citation",
-   "context": "Users gave model reviews scores of 5 to 7 on a scale of 1 to 7 (Figure 10, p. 11)."
+   "context": "The model matched an average of 3.67 points between model and human reviews, compared with 3.05 between human reviews (Appendix I, p. unnumbered)."
   },
   {
    "kind": "citation",
    "what": "sentence with number(s) ['2.83', '2.64', '2.86', '2.67', '30,'] has no table, figure or page citation",
-   "context": "Technical novelty and significance averaged 2.83 for the model versus 2.64 for humans, and empirical novelty averaged 2.86 versus 2.67 (Figure 30, p. 36)."
+   "context": "Technical novelty and significance averaged 2.83 for the model versus 2.64 for humans, and empirical novelty averaged 2.86 versus 2.67 (Figure 30, p. unnumbered)."
   },
   {
    "kind": "citation",
    "what": "sentence with number(s) ['2.81', '3.22', '30,'] has no table, figure or page citation",
-   "context": "Correctness went the other way, at 2.81 versus 3.22 (Figure 30, p. 36)."
+   "context": "Correctness went the other way, at 2.81 versus 3.22 (Figure 30, p. unnumbered)."
   },
   {
    "kind": "citation",
    "what": "sentence with number(s) ['7,', '5,', '3'] has no table, figure or page citation",
-   "context": "For one report, the model gave the original 7, the version with changed equations 5, and the version with overclaiming 3 (Appendix G, p. 15)."
+   "context": "For one report, the model gave the original 7, the version with changed equations 5, and the version with overclaiming 3 (Appendix G, p. unnumbered)."
   },
   {
    "kind": "citation",
@@ -291,7 +341,6 @@
     "C-C1b",
     "C-C2",
     "C-C3",
-    "C-C4",
     "E-F1",
     "E-F10",
     "E-F11",
@@ -300,8 +349,6 @@
     "E-F14",
     "E-F15",
     "E-F16",
-    "E-F17",
-    "E-F18",
     "E-F2",
     "E-F3",
     "E-F4",
@@ -311,18 +358,14 @@
     "E-F8",
     "E-F9",
     "Q-Q1",
-    "Q-Q2",
-    "Q-Q3",
     "Q-Q4",
     "Q-Q5",
     "Q-Q6",
-    "Q-Q7",
     "V-V1",
     "V-V2",
     "V-V3",
     "V-V4",
     "V-V5",
-    "V-V6",
     "V-V7",
     "V-V8"
    ],
@@ -359,7 +402,7 @@
      40,
      41
     ],
-    "context": "- **GPT-4 Turbo.** Wrote reviews and judged pairs of reviews (Tables 1 and 2, p. 5)."
+    "context": "- **GPT-4 Turbo.** Wrote reviews and judged pairs of reviews (Tables 1 and 2, p. unnumbered)."
    },
    {
     "number": "1",
@@ -380,7 +423,7 @@
      40,
      41
     ],
-    "context": "- **GPT-4 Turbo.** Wrote reviews and judged pairs of reviews (Tables 1 and 2, p. 5)."
+    "context": "- **GPT-4 Turbo.** Wrote reviews and judged pairs of reviews (Tables 1 and 2, p. unnumbered)."
    },
    {
     "number": "2,",
@@ -398,7 +441,7 @@
      40,
      41
     ],
-    "context": "- **GPT-4 Turbo.** Wrote reviews and judged pairs of reviews (Tables 1 and 2, p. 5)."
+    "context": "- **GPT-4 Turbo.** Wrote reviews and judged pairs of reviews (Tables 1 and 2, p. unnumbered)."
    },
    {
     "number": "3",
@@ -423,7 +466,7 @@
      40,
      41
     ],
-    "context": "- **Claude 3 Opus.** Wrote comparison reviews (Table 1, p. 5)."
+    "context": "- **Claude 3 Opus.** Wrote comparison reviews (Table 1, p. unnumbered)."
    },
    {
     "number": "150",
@@ -431,7 +474,7 @@
     "pdf_pages": [
      4
     ],
-    "context": "- **Sample.** Five experts received 150 reports with two anonymous reviews per report (Section 3, p. 4). The paper does not give the initial pool size or exclusi"
+    "context": "- **Sample.** Five experts received 150 reports with two anonymous reviews per report (Section 3, p. unnumbered). The paper does not give the initial pool size or exclusi"
    },
    {
     "number": "4",
@@ -1096,94 +1139,6 @@
     "context": "- [[E-F15]] **The model found more shared points with humans.** Primary evidence. The model matched an average of 3.67 points between model and human reviews, compared wi"
    },
    {
-    "number": "5",
-    "status": "found_in_paper",
-    "pdf_pages": [
-     2,
-     5,
-     6,
-     7,
-     8,
-     9,
-     11,
-     12,
-     14,
-     15,
-     17,
-     33,
-     34,
-     35,
-     40,
-     41
-    ],
-    "context": "- [[E-F17]] **Submitted user ratings were all high.** Primary evidence, not yet confirmed by a human. Users gave model reviews scores of 5 to 7 on a scale of 1 to 7 (Figu"
-   },
-   {
-    "number": "7",
-    "status": "found_in_paper",
-    "pdf_pages": [
-     6,
-     9,
-     11,
-     12,
-     14,
-     15,
-     17,
-     19,
-     23,
-     24,
-     33,
-     34,
-     35,
-     40,
-     41
-    ],
-    "context": "- [[E-F17]] **Submitted user ratings were all high.** Primary evidence, not yet confirmed by a human. Users gave model reviews scores of 5 to 7 on a scale of 1 to 7 (Figu"
-   },
-   {
-    "number": "1",
-    "status": "found_in_paper",
-    "pdf_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     8,
-     9,
-     17,
-     33,
-     34,
-     35,
-     38,
-     40,
-     41
-    ],
-    "context": "- [[E-F17]] **Submitted user ratings were all high.** Primary evidence, not yet confirmed by a human. Users gave model reviews scores of 5 to 7 on a scale of 1 to 7 (Figu"
-   },
-   {
-    "number": "7",
-    "status": "found_in_paper",
-    "pdf_pages": [
-     6,
-     9,
-     11,
-     12,
-     14,
-     15,
-     17,
-     19,
-     23,
-     24,
-     33,
-     34,
-     35,
-     40,
-     41
-    ],
-    "context": "- [[E-F17]] **Submitted user ratings were all high.** Primary evidence, not yet confirmed by a human. Users gave model reviews scores of 5 to 7 on a scale of 1 to 7 (Figu"
-   },
-   {
     "number": "2.83",
     "status": "found_in_extraction_only",
     "pdf_pages": [],
@@ -1384,18 +1339,6 @@
     "page_ok": null
    },
    {
-    "quote": "A few responses suggest that certain sections, such as correctness, could benefit from more detailed explanations or elaboration.",
-    "found": true,
-    "pdf_pages": [
-     11
-    ],
-    "printed_pages": [
-     null
-    ],
-    "cited_printed": null,
-    "page_ok": null
-   },
-   {
     "quote": "the risk of LLMs favoring results from similar LLMs",
     "found": true,
     "pdf_pages": [
@@ -1430,7 +1373,7 @@
   },
   "tables": [
    {
-    "line": 40,
+    "line": 36,
     "status": "checked",
     "table": "3",
     "pdf_page": 10,
@@ -1458,14 +1401,14 @@
      "1",
      "2,"
     ],
-    "sentence": "**GPT-4 Turbo.** Wrote reviews and judged pairs of reviews (Tables 1 and 2, p. 5)."
+    "sentence": "**GPT-4 Turbo.** Wrote reviews and judged pairs of reviews (Tables 1 and 2, p. unnumbered)."
    },
    {
     "status": "uncited",
     "numbers": [
      "1,"
     ],
-    "sentence": "**Claude 3 Opus.** Wrote comparison reviews (Table 1, p. 5)."
+    "sentence": "**Claude 3 Opus.** Wrote comparison reviews (Table 1, p. unnumbered)."
    },
    {
     "status": "uncited",
@@ -1473,7 +1416,7 @@
      "150",
      "3,"
     ],
-    "sentence": "**Sample.** Five experts received 150 reports with two anonymous reviews per report (Section 3, p. 4)."
+    "sentence": "**Sample.** Five experts received 150 reports with two anonymous reviews per report (Section 3, p. unnumbered)."
    },
    {
     "status": "uncited",
@@ -1483,7 +1426,7 @@
      "0.277",
      "1,"
     ],
-    "sentence": "Bradley-Terry scores from expert preferences were 0.558 for GPT-4 Turbo, 0.501 for humans, and 0.277 for Command R+ (Table 1, p. 5)."
+    "sentence": "Bradley-Terry scores from expert preferences were 0.558 for GPT-4 Turbo, 0.501 for humans, and 0.277 for Command R+ (Table 1, p. unnumbered)."
    },
    {
     "status": "uncited",
@@ -1492,7 +1435,7 @@
      "-0.522",
      "1,"
     ],
-    "sentence": "Claude 3 Opus was the reference at 0.000, and Gemini Pro scored -0.522 (Table 1, p. 5)."
+    "sentence": "Claude 3 Opus was the reference at 0.000, and Gemini Pro scored -0.522 (Table 1, p. unnumbered)."
    },
    {
     "status": "uncited",
@@ -1501,7 +1444,7 @@
      "27",
      "4,"
     ],
-    "sentence": "In direct comparisons, experts chose human reviews 73% of the time and GPT-4 Turbo reviews 27% (Figure 4, p. 4)."
+    "sentence": "In direct comparisons, experts chose human reviews 73% of the time and GPT-4 Turbo reviews 27% (Figure 4, p. unnumbered)."
    },
    {
     "status": "uncited",
@@ -1509,7 +1452,7 @@
      "1",
      "2,"
     ],
-    "sentence": "GPT-4 Turbo and humans ranked first and second with both judges, but Command R+ moved from third with experts to last with the model (Tables 1 and 2, p. 5)."
+    "sentence": "GPT-4 Turbo and humans ranked first and second with both judges, but Command R+ moved from third with experts to last with the model (Tables 1 and 2, p. unnumbered)."
    },
    {
     "status": "uncited",
@@ -1518,7 +1461,7 @@
      "40",
      "5,"
     ],
-    "sentence": "In direct comparisons, GPT-4 Turbo chose human reviews 60% of the time and its own reviews 40% (Figure 5, p. 5)."
+    "sentence": "In direct comparisons, GPT-4 Turbo chose human reviews 60% of the time and its own reviews 40% (Figure 5, p. unnumbered)."
    },
    {
     "status": "uncited",
@@ -1527,7 +1470,7 @@
      "5.88",
      "14,"
     ],
-    "sentence": "The paper and review form yielded a model mean recommendation of 7.21, compared with 5.88 for humans (Figure 14, p. 13)."
+    "sentence": "The paper and review form yielded a model mean recommendation of 7.21, compared with 5.88 for humans (Figure 14, p. unnumbered)."
    },
    {
     "status": "uncited",
@@ -1536,7 +1479,7 @@
      "5.56",
      "14,"
     ],
-    "sentence": "Adding area chair guidelines lowered the model mean to 4.61, and adding prior conference statistics brought it to 5.56 (Figure 14, p. 13)."
+    "sentence": "Adding area chair guidelines lowered the model mean to 4.61, and adding prior conference statistics brought it to 5.56 (Figure 14, p. unnumbered)."
    },
    {
     "status": "uncited",
@@ -1545,7 +1488,7 @@
      "5.92",
      "31,"
     ],
-    "sentence": "With all venue documents, the model's mean recommendation was 5.58 versus 5.92 for humans (Figure 31, p. 36)."
+    "sentence": "With all venue documents, the model's mean recommendation was 5.58 versus 5.92 for humans (Figure 31, p. unnumbered)."
    },
    {
     "status": "uncited",
@@ -1554,7 +1497,7 @@
      "3.67",
      "31,"
     ],
-    "sentence": "Its mean confidence was 3.85 versus 3.67 for humans (Figure 31, p. 36)."
+    "sentence": "Its mean confidence was 3.85 versus 3.67 for humans (Figure 31, p. unnumbered)."
    },
    {
     "status": "uncited",
@@ -1565,7 +1508,7 @@
      "4.80",
      "5,"
     ],
-    "sentence": "On the 0 to 5 scale, experts rated model reviews 4.76 and human reviews 4.80 for explaining scores (Table 5, p. 14)."
+    "sentence": "On the 0 to 5 scale, experts rated model reviews 4.76 and human reviews 4.80 for explaining scores (Table 5, p. unnumbered)."
    },
    {
     "status": "uncited",
@@ -1574,7 +1517,7 @@
      "4.27",
      "5,"
     ],
-    "sentence": "The model judge rated model reviews 4.65 and human reviews 4.27 on the same task (Table 5, p. 14)."
+    "sentence": "The model judge rated model reviews 4.65 and human reviews 4.27 on the same task (Table 5, p. unnumbered)."
    },
    {
     "status": "uncited",
@@ -1583,7 +1526,7 @@
      "4.66",
      "5,"
     ],
-    "sentence": "Experts rated model reviews 4.79 and human reviews 4.66 for guiding revisions (Table 5, p. 14)."
+    "sentence": "Experts rated model reviews 4.79 and human reviews 4.66 for guiding revisions (Table 5, p. unnumbered)."
    },
    {
     "status": "uncited",
@@ -1592,7 +1535,7 @@
      "4.14",
      "5,"
     ],
-    "sentence": "The model judge rated model reviews 4.27 and human reviews 4.14 on the same task (Table 5, p. 14)."
+    "sentence": "The model judge rated model reviews 4.27 and human reviews 4.14 on the same task (Table 5, p. unnumbered)."
    },
    {
     "status": "uncited",
@@ -1601,7 +1544,7 @@
      "4.53",
      "5,"
     ],
-    "sentence": "Experts rated model reviews 4.68 and human reviews 4.53 for report-specific content (Table 5, p. 14)."
+    "sentence": "Experts rated model reviews 4.68 and human reviews 4.53 for report-specific content (Table 5, p. unnumbered)."
    },
    {
     "status": "uncited",
@@ -1610,7 +1553,7 @@
      "4.97",
      "5,"
     ],
-    "sentence": "The model judge rated model reviews 4.95 and human reviews 4.97 on the same task (Table 5, p. 14)."
+    "sentence": "The model judge rated model reviews 4.95 and human reviews 4.97 on the same task (Table 5, p. unnumbered)."
    },
    {
     "status": "uncited",
@@ -1620,7 +1563,7 @@
      "3",
      "7"
     ],
-    "sentence": "Against mean human ratings, the model had 4 false rejections versus 1 false acceptance at thresholds of at most 3 and at least 7 (Appendix E, p. 14)."
+    "sentence": "Against mean human ratings, the model had 4 false rejections versus 1 false acceptance at thresholds of at most 3 and at least 7 (Appendix E, p. unnumbered)."
    },
    {
     "status": "uncited",
@@ -1630,7 +1573,7 @@
      "22",
      "8"
     ],
-    "sentence": "At thresholds of at most 4 and at least 6, it had 22 false rejections versus 8 false acceptances (Appendix E, p. 14)."
+    "sentence": "At thresholds of at most 4 and at least 6, it had 22 false rejections versus 8 false acceptances (Appendix E, p. unnumbered)."
    },
    {
     "status": "uncited",
@@ -1638,18 +1581,7 @@
      "3.67",
      "3.05"
     ],
-    "sentence": "The model matched an average of 3.67 points between model and human reviews, compared with 3.05 between human reviews (Appendix I, p. 29)."
-   },
-   {
-    "status": "uncited",
-    "numbers": [
-     "5",
-     "7",
-     "1",
-     "7",
-     "10,"
-    ],
-    "sentence": "Users gave model reviews scores of 5 to 7 on a scale of 1 to 7 (Figure 10, p. 11)."
+    "sentence": "The model matched an average of 3.67 points between model and human reviews, compared with 3.05 between human reviews (Appendix I, p. unnumbered)."
    },
    {
     "status": "uncited",
@@ -1660,7 +1592,7 @@
      "2.67",
      "30,"
     ],
-    "sentence": "Technical novelty and significance averaged 2.83 for the model versus 2.64 for humans, and empirical novelty averaged 2.86 versus 2.67 (Figure 30, p. 36)."
+    "sentence": "Technical novelty and significance averaged 2.83 for the model versus 2.64 for humans, and empirical novelty averaged 2.86 versus 2.67 (Figure 30, p. unnumbered)."
    },
    {
     "status": "uncited",
@@ -1669,7 +1601,7 @@
      "3.22",
      "30,"
     ],
-    "sentence": "Correctness went the other way, at 2.81 versus 3.22 (Figure 30, p. 36)."
+    "sentence": "Correctness went the other way, at 2.81 versus 3.22 (Figure 30, p. unnumbered)."
    },
    {
     "status": "uncited",
@@ -1678,7 +1610,7 @@
      "5,",
      "3"
     ],
-    "sentence": "For one report, the model gave the original 7, the version with changed equations 5, and the version with overclaiming 3 (Appendix G, p. 15)."
+    "sentence": "For one report, the model gave the original 7, the version with changed equations 5, and the version with overclaiming 3 (Appendix G, p. unnumbered)."
    },
    {
     "status": "uncited",
@@ -1708,18 +1640,6 @@
     "label": "QUE Q-Q1 - How do LLM-generated peer reviews compare to human-generated peer reviews in quality",
     "prose": "How does the quality of model-written peer reviews compare with that of human-written reviews?"
    },
-   "Q-Q2": {
-    "type": "QUE",
-    "target": "sysrev/dgraph/questions/QUE - How closely do LLMs agree with human evaluators when ranking peer reviews",
-    "label": "QUE Q-Q2 - How closely do LLMs agree with human evaluators when ranking peer reviews",
-    "prose": "How closely do model judges and human judges agree when they rank peer reviews?"
-   },
-   "Q-Q3": {
-    "type": "QUE",
-    "target": "sysrev/dgraph/questions/QUE - How well can LLMs predict which of two LLM-generated reviews people will prefer",
-    "label": "QUE Q-Q3 - How well can LLMs predict which of two LLM-generated reviews people will prefer",
-    "prose": "How well can a model predict which of two model-written reviews people will prefer?"
-   },
    "Q-Q4": {
     "type": "QUE",
     "target": "sysrev/dgraph/questions/QUE - How well can LLMs identify errors in research reports",
@@ -1737,12 +1657,6 @@
     "target": "sysrev/dgraph/questions/QUE - How well can LLMs review research reports",
     "label": "QUE Q-Q6 - How well can LLMs review research reports",
     "prose": "How well can models review research reports?"
-   },
-   "Q-Q7": {
-    "type": "QUE",
-    "target": "sysrev/dgraph/questions/QUE - How do users rate LLM-generated peer reviews",
-    "label": "QUE Q-Q7 - How do users rate LLM-generated peer reviews",
-    "prose": "How do users rate model-written peer reviews?"
    },
    "E-F1": {
     "type": "EVD",
@@ -1840,14 +1754,6 @@
     "level": "Primary evidence",
     "result": "The model matched an average of 3.67 points between model and human reviews, compared with 3.05 between human reviews (Appendix I, p. 29). The same model wrote the automated reviews and judged which points matched."
    },
-   "E-F17": {
-    "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - Submitted user ratings were all high",
-    "label": "EVD E-F17 - OpenReviewer reviews scored at the high end of the user feedback scale on Papers with Reviews, with no human review comparison (observed scores 5-7 on a 1-7 scale).",
-    "headline": "Submitted user ratings were all high",
-    "level": "Primary evidence, not yet confirmed by a human",
-    "result": "Users gave model reviews scores of 5 to 7 on a scale of 1 to 7 (Figure 10, p. 11). The survey included no comparison with human-written reviews."
-   },
    "E-F6": {
     "type": "EVD",
     "target": "sysrev/dgraph/evidence/EVD - Prompt changes did not remove higher model confidence",
@@ -1880,14 +1786,6 @@
     "level": "Secondary evidence, not yet confirmed by a human",
     "result": "Weighted Jaccard similarity, which compares shared points with all points while weighting match strength, averaged 0.214 across pairs of overlap sets (Appendix I, p. 29). These sets came from human-only and human–model comparisons."
    },
-   "E-F18": {
-    "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - The NeurIPS collections were larger than ICLR's",
-    "label": "EVD E-F18 - The open-review dataset contained more research reports per NeurIPS year than per ICLR year (NeurIPS 2023 12,345; NeurIPS 2022 10,411; ICLR 2024 7,404; ICLR 2023 4,955).",
-    "headline": "The NeurIPS collections were larger than ICLR's",
-    "level": "Tertiary evidence",
-    "result": "Each listed NeurIPS year contributed more reports than either listed ICLR year. These are corpus counts, not the number of reports in the preference experiment."
-   },
    "C-C1a": {
     "type": "CLM",
     "target": "sysrev/dgraph/claims/CLM - LLM reviews align well with human reviews in blind human evaluation",
@@ -1911,12 +1809,6 @@
     "target": "sysrev/dgraph/claims/CLM - LLM reviewers detect some problems, such as overclaiming, better than others",
     "label": "CLM C-C3 - LLM reviewers detect some problems, such as overclaiming, better than others.",
     "prose": "LLM reviewers detect some problems, such as overclaiming, better than others."
-   },
-   "C-C4": {
-    "type": "CLM",
-    "target": "sysrev/dgraph/claims/CLM - Users who gave feedback generally rated OpenReviewer reviews as very good to exceptional",
-    "label": "CLM C-C4 - Users who gave feedback generally rated OpenReviewer reviews as very good to exceptional.",
-    "prose": "Users who submitted feedback rated the automated reviews from very good to exceptional. The paper does not establish how representative those users were."
    },
    "V-V1": {
     "type": "CVT",
@@ -1957,14 +1849,6 @@
     "quote": "\"however, they were skewed to higher values compared with the human distributions for confidence.\" (p. 13)",
     "headline": "Calibration did not fix confidence",
     "prose": "Even with all the venue documents, model confidence ratings remained higher than human confidence ratings."
-   },
-   "V-V6": {
-    "type": "CVT",
-    "target": "sysrev/dgraph/caveats/CVT - Some users wanted fuller explanations",
-    "label": "CVT V-V6 - Some users wanted more detailed explanations in review sections such as correctness.",
-    "quote": "\"A few responses suggest that certain sections, such as correctness, could benefit from more detailed explanations or elaboration.\" (p. 11)",
-    "headline": "Some users wanted fuller explanations",
-    "prose": "Positive overall ratings did not rule out requests for clearer reasoning about correctness."
    },
    "V-V7": {
     "type": "CVT",
@@ -2057,23 +1941,6 @@
     ]
    },
    {
-    "cited": "figure 10",
-    "file": "tyserAIDrivenReviewSystems2024-src-figure10-p11.png",
-    "pdf_page": 11,
-    "bbox": [
-     124.6,
-     350.0,
-     487.4,
-     545.6
-    ],
-    "caption": "Figure 10: User feedback: Histogram of the scores for the overall quality of the reviews.",
-    "method": "images and drawings next to the caption",
-    "pixels": [
-     1008,
-     544
-    ]
-   },
-   {
     "cited": "figure 14",
     "file": "tyserAIDrivenReviewSystems2024-src-figure14-p13.png",
     "pdf_page": 13,
@@ -2130,7 +1997,6 @@
    "table 5",
    "figure 4",
    "figure 5",
-   "figure 10",
    "figure 14",
    "figure 30",
    "figure 31"
@@ -2232,10 +2098,6 @@
     "found": true
    },
    {
-    "embed": "tyserAIDrivenReviewSystems2024-src-figure10-p11.png",
-    "found": true
-   },
-   {
     "embed": "tyserAIDrivenReviewSystems2024-src-figure30-p36.png",
     "found": true
    }
@@ -2244,7 +2106,7 @@
  "timing_seconds": {
   "src_write_wait": 0.0,
   "src_judge_wait": 0.0,
-  "src_local": 12.0,
-  "src_paper": 12.0
+  "src_local": 24.7,
+  "src_paper": 24.7
  }
 }

@@ -8,7 +8,6 @@ appliesTo:
   - "[[sysrev/dgraph/evidence/EVD - The model judge ranked GAR first|EVD E-F1 · The model judge ranked GAR first]]"
   - "[[sysrev/dgraph/evidence/EVD - Human judges gave GAR a narrow lead|EVD E-F3 · Human judges gave GAR a narrow lead]]"
   - "[[sysrev/dgraph/evidence/EVD - Learned personas usually beat random selection|EVD E-F8 · Learned personas usually beat random selection]]"
-  - "[[sysrev/dgraph/evidence/EVD - Expert personas improved balanced accuracy, not every metric|EVD E-F12 · Expert personas improved balanced accuracy, not every metric]]"
 created: 2026-11-29
 updated: 2026-11-29
 nodeID: 01a22515-723a-78b8-a3ce-f8abfaec78ea
@@ -53,7 +52,6 @@ Historical human reviews can be superficial because reviewing is time-intensive 
 - [[sysrev/dgraph/evidence/EVD - The model judge ranked GAR first|EVD E-F1 · The model judge ranked GAR first]]
 - [[sysrev/dgraph/evidence/EVD - Human judges gave GAR a narrow lead|EVD E-F3 · Human judges gave GAR a narrow lead]]
 - [[sysrev/dgraph/evidence/EVD - Learned personas usually beat random selection|EVD E-F8 · Learned personas usually beat random selection]]
-- [[sysrev/dgraph/evidence/EVD - Expert personas improved balanced accuracy, not every metric|EVD E-F12 · Expert personas improved balanced accuracy, not every metric]]
 
 
 > [!info]- AI use: Gemini 4 Neon, GPT-6.2 Sol, Sonnet 5.5 · 2026-11-28 · not yet human-checked

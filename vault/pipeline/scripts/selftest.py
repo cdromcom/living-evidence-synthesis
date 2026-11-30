@@ -294,6 +294,25 @@ check("a paper stopped with status needs JP is not counted by the 'two or more p
 _sg = (here / 'lives_stages.py').read_text(encoding='utf-8'); _lr = (here / 'lives_run.py').read_text(encoding='utf-8')
 check('every LLM stage goes through the ladder: S.dispatch (checks, drafts, qs, src, verify) and lives_run.run_stage (picost, recheck, adjudicate) both call cutoff_ladder', 'res = cutoff_ladder(M, key, reqs, res, mode)' in _sg and 'S.cutoff_ladder(M, stage, reqs, first, mode)' in _lr)
 check('budgets are the model limits: picost 65000 (Gemini batch), recheck and adjudicate at the limit of their models, none above the model limit; Gemini standard allows 65536', R.STAGE_MAX_OUT['picost'] == 65000 and all(R.STAGE_MAX_OUT[k] <= C.max_output(C.role_model(R.STAGE_MODEL[k])) for k in R.STAGE_MAX_OUT) and C.max_output('gemini-4-neon', batch=False) == 65536 and C.PIPE['no_cutoff']['largest_seed_pdf']['pages'] == 60 and R.max_out('picost', 60) == 65000)
+print('question scope and tool grouping (JP, 2026-11-30; no model calls)')
+import que_scope as QS, src_tools as ST
+_n = {'Q-Q1': {'id': 'Q-Q1', 'type': 'QUE'}, 'Q-Q2': {'id': 'Q-Q2', 'type': 'QUE'}, 'E-F1': {'id': 'E-F1', 'type': 'EVD', 'answers_QUE': ['Q-Q1']}, 'E-F2': {'id': 'E-F2', 'type': 'EVD', 'answers_QUE': ['Q-Q2']},
+      'E-F3': {'id': 'E-F3', 'type': 'EVD', 'answers_QUE': [], 'supports_EVD': ['E-F1']}, 'C-C1': {'id': 'C-C1', 'type': 'CLM', 'answers_QUE': ['Q-Q2'], 'supports': ['E-F2']}, 'C-C2': {'id': 'C-C2', 'type': 'CLM', 'answers_QUE': [], 'supports': ['E-F3']},
+      'V-V1': {'id': 'V-V1', 'type': 'CVT', 'applies_to': ['E-F2']}, 'V-V2': {'id': 'V-V2', 'type': 'CVT', 'applies_to': ['E-F1', 'E-F2']}}
+_k, _o = QS.scope(_n, {'Q-Q1': 'primary', 'Q-Q2': 'secondary'})
+check('question scope: a primary question, the evidence that answers it, evidence that supports a kept evidence item, claims supported by kept evidence and caveats on kept evidence stay', _k == {'Q-Q1', 'E-F1', 'E-F3', 'C-C2', 'V-V2'}, str(sorted(_k)))
+check('question scope: a secondary question and everything that connects only to it is left out', _o == {'Q-Q2', 'E-F2', 'C-C1', 'V-V1'}, str(sorted(_o)))
+_b = '### Evidence\n\n- [[sysrev/dgraph/evidence/EVD - a|EVD E-F2 - a]] text\n  - quote line\n\n- [[E-F1]] **kept.** text\n- [[E-F2]] **raw form.** text\n\n### Claims\n'
+_f = QS.filter_body(_b, {'E-F2'})
+check('question scope: the bullets of a left-out node (resolved or bare link) go with their indented lines and one blank line; other bullets stay', 'E-F2' not in _f and 'quote line' not in _f and '[[E-F1]]' in _f and '### Claims' in _f, _f)
+check('question scope: a paper with no confirmed tiers returns None (the writers stop before any call)', QS.tiers('noSuchPaper2099') is None)
+_t = '- **Design.** d\n\n- **Tools.**\n  - **A.** a\n  - **B.** b\n  - **C.** c\n\n- **Sample.** s'
+_l = ST.tool_lines(_t)
+check('tool grouping: the Tools list is found and numbered; a list of fewer than three lines is left alone', len(_l) == 3 and ST.tool_lines('- **Tools.**\n  - **A.** a\n  - **B.** b\n') == [])
+_g = ST.parse('{"groups":[{"type":"LLMs","items":[3]},{"type":"Datasets","items":[1,2]}]}', 3)
+_r = ST.rebuild(_t, _g)
+check('tool grouping: the lines come back unchanged under one sub-bullet per type, in the fixed order (LLMs before Datasets), and the rest of the section is untouched', _r.index('**LLMs.**') < _r.index('**Datasets.**') and '    - **C.** c' in _r and '    - **A.** a' in _r and _r.startswith('- **Design.** d') and _r.endswith('- **Sample.** s'), _r)
+check('tool grouping: an answer that repeats, drops or invents a line number is refused', ST.parse('{"groups":[{"type":"LLMs","items":[1,1,2]}]}', 3) is None and ST.parse('{"groups":[{"type":"LLMs","items":[1,2]}]}', 3) is None and ST.parse('{"groups":[{"type":"LLMs","items":[1,2,3,4]}]}', 3) is None)
 print('review workbook: formulas and upload size (no model calls; reads the finished run 2026-11-26_batch07 and writes only to a temporary folder)')
 import os, openpyxl
 os.environ.setdefault('LIVES_NO_PROBE', '1')

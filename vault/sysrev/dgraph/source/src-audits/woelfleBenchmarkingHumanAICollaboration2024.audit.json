@@ -3,9 +3,9 @@
  "citekey": "woelfleBenchmarkingHumanAICollaboration2024",
  "citekey_resolution": {
   "citekey": "woelfleBenchmarkingHumanAICollaboration2024",
-  "how": "vault-doi",
+  "how": "given",
   "doi": "10.1016/j.jclinepi.2024.111533",
-  "evidence": "DOI equals the doi of the source page",
+  "evidence": "passed with --citekey",
   "meta": {
    "doi": "10.1016/j.jclinepi.2024.111533",
    "arxiv_id": null,
@@ -29,7 +29,7 @@
  "prompt": {
   "id": "src-write-v3",
   "file": "pipeline/prompts/src-write-v3.md",
-  "sha256": "726a61368cafcb4f1adf5425780b40a528c5ee112e9c57c6ad0d7963847e5992",
+  "sha256": "6326910a3404a00a8d4a86134f9e9d109966698970579d94b2d94cec1289a2c8",
   "saved_answer": true
  },
  "judge": {
@@ -45,9 +45,10 @@
   "tokens_out": 0,
   "usd_batch_price": 0.0,
   "judge_usd_batch_price": 0.0,
+  "tools_usd_batch_price": 0.0013,
   "seconds_submit_to_answer": null
  },
- "date_utc": "2026-11-29T09:44:19+00:00",
+ "date_utc": "2026-11-30T07:02:04+00:00",
  "summary": {
   "flags_for_human_examination": 9,
   "numbers": {
@@ -61,7 +62,7 @@
   "nodes_not_linked": [],
   "tables": [
    {
-    "line": 38,
+    "line": 37,
     "status": "checked",
     "matched": 12,
     "cells": 12
@@ -78,6 +79,66 @@
   "writing_rules_pass": true,
   "embeds": {
    "resolved": 3
+  }
+ },
+ "scope": {
+  "kept": [
+   "C-C1a",
+   "C-C1b",
+   "C-C1c",
+   "C-C2",
+   "C-C3",
+   "C-C4a",
+   "C-C4b",
+   "C-C4c",
+   "C-C5",
+   "E-F1",
+   "E-F10",
+   "E-F11",
+   "E-F12",
+   "E-F13",
+   "E-F14",
+   "E-F15",
+   "E-F16",
+   "E-F17",
+   "E-F18",
+   "E-F19",
+   "E-F2",
+   "E-F3",
+   "E-F4",
+   "E-F5",
+   "E-F6",
+   "E-F7",
+   "E-F8",
+   "E-F9",
+   "Q-Q1",
+   "Q-Q2",
+   "Q-Q3",
+   "Q-Q4",
+   "Q-Q5",
+   "Q-Q7",
+   "Q-Q8",
+   "V-V1",
+   "V-V2",
+   "V-V3",
+   "V-V4",
+   "V-V5",
+   "V-V6",
+   "V-V7",
+   "V-V8",
+   "V-V9"
+  ],
+  "left_out": [
+   "Q-Q6"
+  ],
+  "rule": "QUE primary; EVD answers a primary QUE or supports a kept EVD; CLM answers a primary QUE or is supported by a kept EVD; CVT applies to a kept EVD"
+ },
+ "tools_grouping": {
+  "model": "claude-sonnet-5-5",
+  "prompt": "src-tools-v1",
+  "groups": {
+   "Instruments & Guidelines": 3,
+   "LLMs": 5
   }
  },
  "flags_for_human_examination": [
@@ -167,7 +228,6 @@
     "Q-Q3",
     "Q-Q4",
     "Q-Q5",
-    "Q-Q6",
     "Q-Q7",
     "Q-Q8",
     "V-V1",
@@ -2243,7 +2303,7 @@
   },
   "tables": [
    {
-    "line": 38,
+    "line": 37,
     "status": "checked",
     "table": "1",
     "pdf_page": 3,
@@ -2827,12 +2887,6 @@
     "label": "QUE Q-Q5 - How accurately can LLMs judge how closely clinical trial designs reflect routine care",
     "prose": "How accurately can LLMs judge how closely clinical trial designs reflect routine care?"
    },
-   "Q-Q6": {
-    "type": "QUE",
-    "target": "sysrev/dgraph/questions/QUE - How does LLM accuracy change as evidence appraisal tasks get harder",
-    "label": "QUE Q-Q6 - How does LLM accuracy change as evidence appraisal tasks get harder",
-    "prose": "How does LLM accuracy change across appraisal tasks of increasing difficulty?"
-   },
    "Q-Q7": {
     "type": "QUE",
     "target": "sysrev/dgraph/questions/QUE - Does combining multiple LLMs improve accuracy in evidence appraisal",
@@ -3277,7 +3331,7 @@
  "timing_seconds": {
   "src_write_wait": 0.0,
   "src_judge_wait": 0.0,
-  "src_local": 3.9,
-  "src_paper": 3.9
+  "src_local": 7.8,
+  "src_paper": 7.8
  }
 }

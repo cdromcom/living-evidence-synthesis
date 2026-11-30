@@ -77,20 +77,16 @@ checked_by: "write_src.py checks only; no human has read this page"
 ---
 
 > [!note]- Test page, not validated
-> 28 item(s) are flagged for a human to examine in `bougieGenerativeAdversarialReviews2024a.audit.json`.
+> 26 item(s) are flagged for a human to examine in `bougieGenerativeAdversarialReviews2024a.audit.json`.
 
 > [!success] **Summary**
 > The paper asks whether large language models can give useful peer feedback and predict conference decisions. It also asks how reviewer expertise affects feedback and whether human reviews are fair. The authors built simulated reviewers that group manuscript claims with their evidence, consult earlier reviews and related research, and revise their feedback before a final decision. The system ranked first in human and model preference tests and predicted past decisions better than the automated baselines. Expert personas improved balanced accuracy, though not every measure. The human preference lead was small, the human decision benchmark came from a different set of submissions, and the paper reports no direct fairness test.
 
 ### ❓ Questions
 
-- [[sysrev/dgraph/questions/QUE - How does reviewer expertise affect the quality of LLM-generated peer reviews|QUE Q-Q2 - How does reviewer expertise affect the quality of LLM-generated peer reviews]]
-
 - [[sysrev/dgraph/questions/QUE - How do LLM-generated peer reviews compare to human-generated peer reviews in quality|QUE Q-Q3 - How do LLM-generated peer reviews compare to human-generated peer reviews in quality]]
 
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs predict whether conferences will accept research reports|QUE Q-Q4 - How accurately can LLMs predict whether conferences will accept research reports]]
-
-- [[sysrev/dgraph/questions/QUE - How fair are human peer reviews of research reports|QUE Q-Q6 - How fair are human peer reviews of research reports]]
 
 ### 🔬 Methods
 
@@ -209,17 +205,6 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 - [[sysrev/dgraph/evidence/EVD - The cutoff raised ICLR acceptance scores|EVD E-F7 · The cutoff raised ICLR acceptance scores]]
 
-- [[sysrev/dgraph/evidence/EVD - Expert personas improved balanced accuracy, not every metric|EVD E-F12 · Expert personas improved balanced accuracy, not every metric]]
-
-> [!grounding]- Grounding screenshot: Table 6, p. 14
-> **Caption:** Performance for predicting the acceptance of manuscripts with varying levels of review expertise.
->
-> **Cited by:** E-F12
->
-> **Source:** Bougie and Watanabe 2024, Table 6, p. 14.
->
-> ![[bougieGenerativeAdversarialReviews2024a-src-table6-p14.png]]
-
 - [[sysrev/dgraph/evidence/EVD - GAR matched presentation scores most closely|EVD E-F13 · GAR matched presentation scores most closely]]
 
 > [!grounding]- Grounding screenshot: Figure 4, p. 15
@@ -304,8 +289,6 @@ checked_by: "write_src.py checks only; no human has read this page"
 > ![[bougieGenerativeAdversarialReviews2024a-src-table9-p17.png]]
 
 - [[sysrev/dgraph/evidence/EVD - Only one backend had reported timing|EVD E-F19 · Only one backend had reported timing]]
-
-- [[sysrev/dgraph/evidence/EVD - The test reports stayed out of memory|EVD E-F20 · The test reports stayed out of memory]]
 
 ### 💡 Claims
 
@@ -577,7 +560,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 | `keywords` | not extracted by the pipeline yet |
 | `rating` | set by JP after review |
 | `tags` | quality-signals export (signal tag plus rating) |
-| `doi` | citekey_resolver.py (vault-pattern) |
+| `doi` | citekey_resolver.py (given) |
 | `license` | link check in the provenance store |
 | `license_source` | n/a |
 | `oa_status` | needs the open-access lookup (oa_lookup.py) |

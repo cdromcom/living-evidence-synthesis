@@ -94,7 +94,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 ---
 
 > [!note]- Test page, not validated
-> 31 item(s) are flagged for a human to examine in `sarolAssessingCitationIntegrity2024.audit.json`.
+> 27 item(s) are flagged for a human to examine in `sarolAssessingCitationIntegrity2024.audit.json`.
 
 > [!success] **Summary**
 > Can language models tell when biomedical research reports misrepresent the papers they cite, and could they do it at scale? The authors annotated citations and compared trained and prompted models on finding citation context, retrieving evidence, and judging whether the cited report supported the claim. A simple rule that selected the sentence containing the citation worked best for finding context. The authors preferred a trained verifier for screening because it scored best at identifying inaccurate citations. The strongest prompted model scored higher across all citations but rarely identified inaccurate ones. Annotators often disagreed about evidence and accuracy, and the study excluded citations that relied on tables, figures, or supplementary material.
@@ -108,14 +108,19 @@ checked_by: "write_src.py checks only; no human has read this page"
 - **Design.** The authors built a manually annotated corpus and benchmarked models against human judgments on citation context, evidence retrieval, and accuracy.
 
 - **Tools.**
-  - **OpCitance:** A dataset for counting and locating citations.
-  - **brat:** A tool for marking citation context and evidence in text.
-  - **PubMedBERT:** A model trained on biomedical text and fine-tuned to identify citation context.
-  - **BM25:** A keyword-based method for ranking candidate evidence sentences (Section 2.5.2, p. 4).
-  - **MonoT5:** A model that reorders candidate sentences by relevance (Section 2.5.2, p. 4).
-  - **MultiVerS:** A claim verification model fine-tuned from a version trained on HealthVER, a health claim dataset.
-  - **GPT-3.5-turbo-0613:** A large language model (LLM) prompted with examples to classify citation accuracy (Section 2.5.4, p. 4).
-  - **GPT-4:** An LLM tested with the same example-based approach to citation accuracy (Section 2.5.4, p. 4).
+  - **LLMs.**
+    - **GPT-3.5-turbo-0613:** A large language model (LLM) prompted with examples to classify citation accuracy (Section 2.5.4, p. 4).
+    - **GPT-4:** An LLM tested with the same example-based approach to citation accuracy (Section 2.5.4, p. 4).
+  - **PLMs.**
+    - **PubMedBERT:** A model trained on biomedical text and fine-tuned to identify citation context.
+    - **MonoT5:** A model that reorders candidate sentences by relevance (Section 2.5.2, p. 4).
+    - **MultiVerS:** A claim verification model fine-tuned from a version trained on HealthVER, a health claim dataset.
+  - **Datasets.**
+    - **OpCitance:** A dataset for counting and locating citations.
+  - **Scripts & Packages.**
+    - **BM25:** A keyword-based method for ranking candidate evidence sentences (Section 2.5.2, p. 4).
+  - **Platforms & Apps.**
+    - **brat:** A tool for marking citation context and evidence in text.
 
 - **Sample.** The authors selected 100 highly cited reference articles from the PubMed Central Open Access Subset (Section 2.1, p. 2).
 
@@ -145,7 +150,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 > [!grounding]- Grounding screenshot: Table 1, p. 5
 > **Caption:** Distribution of citation accuracy labels.
 >
-> **Cited by:** E-F11, E-F12, E-F14
+> **Cited by:** E-F11
 >
 > **Source:** Sarol et al. 2024, Table 1, p. 5.
 >
@@ -201,14 +206,6 @@ checked_by: "write_src.py checks only; no human has read this page"
 - [[sysrev/dgraph/evidence/EVD - Annotators agreed more on context than accuracy|EVD E-F10 · Annotators agreed more on context than accuracy]]
 
 - [[sysrev/dgraph/evidence/EVD - Accurate citations outnumbered errors in the sample|EVD E-F11 · Accurate citations outnumbered errors in the sample]]
-
-- [[sysrev/dgraph/evidence/EVD - Ambiguous citation style was the most common error|EVD E-F12 · Ambiguous citation style was the most common error]]
-
-- [[sysrev/dgraph/evidence/EVD - Annotators marked more evidence than context sentences|EVD E-F13 · Annotators marked more evidence than context sentences]]
-
-- [[sysrev/dgraph/evidence/EVD - Minor errors were more frequent than major errors|EVD E-F14 · Minor errors were more frequent than major errors]]
-
-- [[sysrev/dgraph/evidence/EVD - Reviews had slightly fewer errors than original reports|EVD E-F15 · Reviews had slightly fewer errors than original reports]]
 
 ### 💡 Claims
 
@@ -514,7 +511,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Gemini 4 Neon | judged the Evidence bullets; rated the two tables | extracted findings from the PDF, checked node details, judged Evidence bullets, rated quality signals and TRIPOD items | `gemini-4-neon`, 2026-11-28 | draft-nodes-v4<br>picost-v7<br>rate-signals-v3<br>src-judge-v1 | high, medium | not yet human-checked | quotes located by script; second read; flagged nodes go to a person; verdicts are audit flags for a person; quote found in PDF by script; verifier models score it |
 | GPT-6.2 Sol | wrote the prose; rated the two tables | read quote screenshots, second read of the findings, looked at finding crops, drafted nodes, wrote this page, rated quality signals and TRIPOD items | `gpt-6.2-sol`, 2026-11-28 | draft-nodes-v4<br>quote-check-v1<br>rate-signals-v3<br>recheck-v2<br>src-write-v3 | high, low, medium | not yet human-checked | compared with quote text by script; compared with the first read by script; disputes to another model; writing-rules script; detail check by another model; script checks numbers, quotes, links, tables; Neon judges Evidence bullets; quote found in PDF by script; verifier models score it |
-| Claude Sonnet 5.5 | made the nodes this page links to | settled read disagreements, settled crop disputes | `claude-sonnet-5-5`, 2026-11-28 | adjudicate-v2<br>draft-nodes-v4 | high, medium | not yet human-checked | person spot-checks |
+| Claude Sonnet 5.5 | made the nodes this page links to | settled read disagreements, settled crop disputes | `claude-sonnet-5-5`, 2026-11-28 to 2026-11-30 | adjudicate-v2<br>draft-nodes-v4<br>src-tools-v1 | high, low, medium | not yet human-checked | person spot-checks |
 | Scripts (no model) | built the tables from data; cut the crops from the PDF | checks | `write_src.py`, `src_sections.py`, `src_crops.py` | n/a | n/a | not yet human-checked | tests in selftest.py; checks listed in the audit |
 
 Key elements of the GAMER checklist (tool and version, purpose, prompts, who reviewed, how verified). The nine GAMER items for the project are answered in [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]; the unedited responses are in `pipeline/runs/<run>/responses/`.
