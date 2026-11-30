@@ -684,13 +684,16 @@ def main():
     ap.add_argument('--mode', default='batch', choices=['batch'], help='batch only (JP, 2026-11-27)')
     ap.add_argument('--out', default=str(OUT_DEFAULT)); ap.add_argument('--attachments', help='folder for the table and figure crops (default: <out>/src-attachments)'); ap.add_argument('--citekey', action='append', default=[], metavar='PAPER=KEY', help='the vault citekey of a paper (the run folder name = the citekey, for example Bougie-et-al-2024-Generative-Adversarial-Reviews=bougieGenerativeAdversarialReviews2024a); needed when the script cannot find it'); ap.add_argument('--no-quality-ok', action='store_true', help='write the page even though the provenance store has no entry for the citekey (the Quality sections are then left out)'); ap.add_argument('--cap-usd', type=float, default=1.0, help='hard cap per stage')
     ap.add_argument('--parsers', default='mineru,pymupdf'); ap.add_argument('--no-judge', action='store_true'); ap.add_argument('--no-tools', action='store_true', help='leave the Tools list of Methods ungrouped (no Sonnet call)')
-    ap.add_argument('--all-nodes', action='store_true', help='write every drafted node, not only those that connect to a primary question (que_scope.py; the MVP default is primary only)')
+    ap.add_argument('--allow-unverified', action='store_true', help='write the SRC page although the content verification stop of the run is still open'); ap.add_argument('--all-nodes', action='store_true', help='write every drafted node, not only those that connect to a primary question (que_scope.py; the MVP default is primary only)')
     ap.add_argument('--saved-answer', help='offline: use this saved model answer (a src_write_response.json or a text file) for the one --paper instead of calling the model; no judge runs'); ap.add_argument('--saved-prompt', default='unknown', help='prompt id the saved answer was written with'); a = ap.parse_args()
     C.assert_allowed(SRC_MODEL); C.assert_allowed(JUDGE_MODEL); out = Path(a.out); out.mkdir(parents=True, exist_ok=True); att = Path(a.attachments) if a.attachments else out / 'src-attachments'; aud = out / 'src-audits'; aud.mkdir(parents=True, exist_ok=True)
     for d in (out, att):
         r_ = d.resolve()
         if (VAULT / 'sysrev') in [r_, *r_.parents] and SRC_FOLDER.resolve() not in [r_, *r_.parents]: raise SystemExit('this script writes into sysrev/dgraph/source/ only, never elsewhere in sysrev/')
     T0 = time.time(); man = json.loads((cl.RUNS / a.run_id / 'manifest.json').read_text(encoding='utf-8')); keys = a.paper.split(',') if a.paper else list(man['papers'])
+    _g = ((json.loads((cl.RUNS / a.run_id / 'manifest.json').read_text(encoding='utf-8')).get('gates') or {}).get('content_verification') or {})
+    if _g and _g.get('status') != 'approved' and not a.allow_unverified: raise SystemExit(f'stopped before any model call: JP has not verified the content of the nodes of run {a.run_id} (review stop content_verification): python3 content_verify.py review {a.run_id}, then lives_run.py --resume {a.run_id} --approve content_verification (or pass --allow-unverified)')
+    if not _g: print(f'note: run {a.run_id} has no content verification stop (the run predates it); its nodes were not verified by a person at that stop')
     P = {}; unresolved = []; no_entry = []; no_tier = []; given = dict(x.split('=', 1) for x in a.citekey)
     store = json.loads((VAULT / 'pipeline' / 'provenance' / 'provenance-quality-signals.json').read_text(encoding='utf-8')).get('papers', {})
     for k in keys:

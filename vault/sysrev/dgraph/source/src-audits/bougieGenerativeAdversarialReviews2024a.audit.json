@@ -45,10 +45,10 @@
   "tokens_out": 0,
   "usd_batch_price": 0.0,
   "judge_usd_batch_price": 0.0,
-  "tools_usd_batch_price": 0.0,
+  "tools_usd_batch_price": 0.0049,
   "seconds_submit_to_answer": null
  },
- "date_utc": "2026-11-30T07:02:38+00:00",
+ "date_utc": "2026-11-30T08:23:53+00:00",
  "summary": {
   "flags_for_human_examination": 26,
   "numbers": {
@@ -124,7 +124,15 @@
   ],
   "rule": "QUE primary; EVD answers a primary QUE or supports a kept EVD; CLM answers a primary QUE or is supported by a kept EVD; CVT applies to a kept EVD"
  },
- "tools_grouping": null,
+ "tools_grouping": {
+  "model": "claude-sonnet-5-5",
+  "prompt": "src-tools-v1",
+  "groups": {
+   "LLMs": 7,
+   "PLMs": 1,
+   "Scripts & Packages": 6
+  }
+ },
  "flags_for_human_examination": [
   {
    "kind": "number",
@@ -2857,7 +2865,7 @@
  "timing_seconds": {
   "src_write_wait": 0.0,
   "src_judge_wait": 0.0,
-  "src_local": 25.9,
-  "src_paper": 25.9
+  "src_local": 26.6,
+  "src_paper": 26.6
  }
 }

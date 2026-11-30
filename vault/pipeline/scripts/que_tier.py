@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Question tiers: a model proposes them, a person decides which questions are primary (shown) and which are left out (JP, 2026-11-30).
 
-  python3 que_tier.py propose RUN_ID [--cap-usd 0.5]   Sonnet 5.5, one batch for every paper of the run (prompt que-tier-v1); stores the proposals in config/que_tiers.json with confirmed_by null.
+  python3 que_tier.py propose RUN_ID [--cap-usd 0.5]   Sonnet 5.5, one batch for every paper of the run (prompt que-tier-v2: the reason is written before the tier); stores the proposals in config/que_tiers.json with confirmed_by null.
                                                         lives_run.py calls this after the drafting stage and then stops at the review stop question_tiers.
   python3 que_tier.py review RUN_ID [--by NAME]         the person goes through every question in the terminal: Enter keeps the proposed tier, p / s / t sets primary / secondary / tertiary, w shows the wording in the paper,
                                                         q saves and stops. After each paper the person confirms the tiers (or not); a confirmed paper is written with confirmed_by.
@@ -16,7 +16,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import config as C, call_logger as cl, llm_batch as L, que_scope as QS, citekey_resolver as CR, write_src as WS
 
-STAGE = 'question_tier'; PROMPT_FILE = 'pipeline/prompts/que-tier-v1.md'; ROLE = C.ROLES['question_tier']; MODEL = C.role_model(ROLE); EFFORT = C.role_effort(ROLE, 'medium'); MAX_TOKENS = 4000
+STAGE = 'question_tier'; PROMPT_FILE = 'pipeline/prompts/que-tier-v2.md'; ROLE = C.ROLES['question_tier']; MODEL = C.role_model(ROLE); EFFORT = C.role_effort(ROLE, 'medium'); MAX_TOKENS = 4000
 NAME = {'p': 'primary', 's': 'secondary', 't': 'tertiary'}
 
 
@@ -48,7 +48,7 @@ def propose_run(M, cap=0.5):
         miss = [q['id'] for q in ques if q['id'] not in ans]
         if miss: print(f'question tiers: the model gave no tier for {miss} in {k}; nothing stored for this paper'); continue
         r = CR.resolve(inp['picost']['paper'], k); ck = r['citekey'] or k
-        d[ck] = {'run': run, 'paper_folder': k, 'confirmed_by': None, 'proposed_by': f'{MODEL}, que-tier-v1', 'questions': {q['id']: ans[q['id']] for q in ques}}; done.append(k)
+        d[ck] = {'run': run, 'paper_folder': k, 'confirmed_by': None, 'proposed_by': f'{MODEL}, que-tier-v2', 'questions': {q['id']: ans[q['id']] for q in ques}}; done.append(k)
     _save(d)
     M.m.setdefault('stage_log', {})[STAGE] = {'status': 'done', 'mode': 'batch', 'started': t0.isoformat(timespec='seconds'), 'ended': datetime.now(timezone.utc).isoformat(timespec='seconds'), 'job': {'n': len(reqs)},
                                               'note': 'proposed by que_tier.py; a person confirms the tiers at the review stop question_tiers'}; M.save()

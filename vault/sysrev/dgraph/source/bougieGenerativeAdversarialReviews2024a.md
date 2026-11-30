@@ -92,33 +92,24 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 - **Design.** The study compared anonymous reviews in pairs, compared model scores with human scores, and tested predictions against past conference decisions.
 
-- **GAR.** Generative Agent Reviewers combines a manuscript graph, simulated reviewer profiles, a search for prior work, and a memory of past reviews.
-
-- **GPT-4o-mini.** The main large language model (LLM) behind the review agents (Section 5, p. 9).
-
-- **GPT-4o.** An alternative review model, a review judge, and a tool for describing results shown in figures (Section 4, p. 9; Section 5.1, p. 10; Table 9, p. 17).
-
-- **Mistral-7b Instruct.** An alternative model for generating reviews (Table 8, p. 16).
-
-- **Llama-3.1 (8b).** A smaller open-weight review model run through Ollama, a tool for running models locally (Section 5, p. 9).
-
-- **Llama-3.1 (70b).** A larger open-weight review model also run through Ollama (Section 5, p. 9).
-
-- **Nougat.** Converts manuscript PDFs to Markdown while preserving document structure.
-
-- **Molmo-7b.** Identifies figures that show experimental results (Section 4, p. 9).
-
-- **Leiden.** Groups connected claims, methods, and evidence in the manuscript graph.
-
-- **mxbai-embed-large.** Encodes manuscript summaries so the system can retrieve similar summaries and their reviews.
-
-- **AI-Scientist.** An automated research system whose reviewer served as a baseline.
-
-- **OpenReviewer.** An automated review baseline.
-
-- **ReviewerGPT.** A baseline for manuscript assessment.
-
-- **AI-Review.** A language-model review baseline.
+- **Tools.**
+  - **LLMs.**
+    - **GPT-4o-mini.** The main large language model (LLM) behind the review agents (Section 5, p. 9).
+    - **GPT-4o.** An alternative review model, a review judge, and a tool for describing results shown in figures (Section 4, p. 9; Section 5.1, p. 10; Table 9, p. 17).
+    - **Mistral-7b Instruct.** An alternative model for generating reviews (Table 8, p. 16).
+    - **Llama-3.1 (8b).** A smaller open-weight review model run through Ollama, a tool for running models locally (Section 5, p. 9).
+    - **Llama-3.1 (70b).** A larger open-weight review model also run through Ollama (Section 5, p. 9).
+    - **Molmo-7b.** Identifies figures that show experimental results (Section 4, p. 9).
+    - **OpenReviewer.** An automated review baseline.
+  - **PLMs.**
+    - **mxbai-embed-large.** Encodes manuscript summaries so the system can retrieve similar summaries and their reviews.
+  - **Scripts & Packages.**
+    - **GAR.** Generative Agent Reviewers combines a manuscript graph, simulated reviewer profiles, a search for prior work, and a memory of past reviews.
+    - **Nougat.** Converts manuscript PDFs to Markdown while preserving document structure.
+    - **Leiden.** Groups connected claims, methods, and evidence in the manuscript graph.
+    - **AI-Scientist.** An automated research system whose reviewer served as a baseline.
+    - **ReviewerGPT.** A baseline for manuscript assessment.
+    - **AI-Review.** A language-model review baseline.
 
 - **Sample.** The main OpenReview corpus contained 3,797 ICLR 2023 research reports, each with at least three reviewers (Section 5, p. 9). The authors held out 1,000 reports for testing and used reviews of the other 2,797 to build memory (Section 5.3, pp. 11–12).
 
@@ -604,7 +595,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Gemini 4 Neon | judged the Evidence bullets; rated the two tables | extracted findings from the PDF, checked node details, judged Evidence bullets, rated quality signals and TRIPOD items | `gemini-4-neon`, 2026-11-28 | draft-nodes-v4<br>picost-v7<br>rate-signals-v3<br>src-judge-v1 | high, low, medium | not yet human-checked | quotes located by script; second read; flagged nodes go to a person; verdicts are audit flags for a person; quote found in PDF by script; verifier models score it |
 | GPT-6.2 Sol | wrote the prose | read quote screenshots, second read of the findings, looked at finding crops, drafted nodes, wrote this page | `gpt-6.2-sol`, 2026-11-28 | draft-nodes-v4<br>quote-check-v1<br>recheck-v2<br>src-write-v3 | high, low, medium | not yet human-checked | compared with quote text by script; compared with the first read by script; disputes to another model; writing-rules script; detail check by another model; script checks numbers, quotes, links, tables; Neon judges Evidence bullets |
-| Claude Sonnet 5.5 | made the nodes this page links to | settled read disagreements, settled crop disputes | `claude-sonnet-5-5`, 2026-11-28 | adjudicate-v2<br>draft-nodes-v4 | high, medium | not yet human-checked | person spot-checks |
+| Claude Sonnet 5.5 | made the nodes this page links to | settled read disagreements, settled crop disputes | `claude-sonnet-5-5`, 2026-11-28 to 2026-11-30 | adjudicate-v2<br>draft-nodes-v4<br>que-tier-v1<br>que-tier-v2<br>src-tools-v1 | high, low, medium | not yet human-checked | person spot-checks |
 | Claude Opus 5.5 | rated the two tables | rated quality signals and TRIPOD items | `claude-opus-5-5`, 2026-11-28 | rate-signals-v3 | medium | not yet human-checked | quote found in PDF by script; verifier models score it |
 | Scripts (no model) | built the tables from data; cut the crops from the PDF | checks | `write_src.py`, `src_sections.py`, `src_crops.py` | n/a | n/a | not yet human-checked | tests in selftest.py; checks listed in the audit |
 
