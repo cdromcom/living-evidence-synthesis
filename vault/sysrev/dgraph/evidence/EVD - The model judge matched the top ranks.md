@@ -15,7 +15,7 @@ updated: 2026-11-29
 nodeID: 01a22515-b8fd-7478-ad8d-39800539f608
 draftID: E-F3
 title: "The model judge matched the top ranks"
-summary: "The model judge matched the top ranks. GPT-4 Turbo and humans ranked first and second with both judges, but Command R+ moved from third with experts to last with the model (Tables 1 and 2, p. unnumbered)."
+summary: "The model judge matched the top ranks. GPT-4 Turbo and humans ranked first and second with both judges, but Command R+ moved from third with experts to last with the model (Tables 1 and 2, p. 5)."
 source: "[[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]"
 citekey: tyserAIDrivenReviewSystems2024
 run_id: 2026-11-27_batch04

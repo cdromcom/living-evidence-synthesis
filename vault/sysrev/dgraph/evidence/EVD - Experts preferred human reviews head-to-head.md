@@ -16,7 +16,7 @@ updated: 2026-11-29
 nodeID: 01a22515-b8ec-767f-b258-4cf0296d9d49
 draftID: E-F2
 title: "Experts preferred human reviews head-to-head"
-summary: "Experts preferred human reviews head-to-head. In direct comparisons, experts chose human reviews 73% of the time and GPT-4 Turbo reviews 27% (Figure 4, p. unnumbered)."
+summary: "Experts preferred human reviews head-to-head. In direct comparisons, experts chose human reviews 73% of the time and GPT-4 Turbo reviews 27% (Figure 4, p. 4)."
 source: "[[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]"
 citekey: tyserAIDrivenReviewSystems2024
 run_id: 2026-11-27_batch04

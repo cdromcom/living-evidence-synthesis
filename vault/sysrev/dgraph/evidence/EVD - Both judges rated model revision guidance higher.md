@@ -16,7 +16,7 @@ updated: 2026-11-29
 nodeID: 01a22515-dbd5-7e57-a377-88e480fd8c11
 draftID: E-F10
 title: "Both judges rated model revision guidance higher"
-summary: "Both judges rated model revision guidance higher. Experts rated model reviews 4.79 and human reviews 4.66 for guiding revisions (Table 5, p. unnumbered). The model judge rated model reviews 4.27 and human reviews 4.14 on the same task (Table 5, p. unnumbered)."
+summary: "Both judges rated model revision guidance higher. Experts rated model reviews 4.79 and human reviews 4.66 for guiding revisions (Table 5, p. 14). The model judge rated model reviews 4.27 and human reviews 4.14 on the same task (Table 5, p. 14)."
 source: "[[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]"
 citekey: tyserAIDrivenReviewSystems2024
 run_id: 2026-11-27_batch04

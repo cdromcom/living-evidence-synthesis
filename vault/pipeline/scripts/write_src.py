@@ -16,7 +16,7 @@ import argparse, collections, hashlib, json, re, sys, time
 from datetime import datetime, timezone
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import citekey_resolver as CR, timing as TM, call_logger as cl, config as C, llm_batch as L, pdf_pages as pp, methods_table_check as M, node_names as N, src_crops as K, src_sections as X, src_layout as SL
+import page_labels as PL, citekey_resolver as CR, timing as TM, call_logger as cl, config as C, llm_batch as L, pdf_pages as pp, methods_table_check as M, node_names as N, src_crops as K, src_sections as X, src_layout as SL
 import fitz
 fitz.TOOLS.mupdf_display_errors(False)
 
@@ -629,27 +629,10 @@ def hide_table(section, label):
     return f'{head}\n\n<details class="table-hidden">\n<summary>Show the {label}</summary>\n\n{rest.strip()}\n\n</details>\n'
 
 
-def fix_unnumbered(body, doc):
-    """A paper that prints no page numbers: the model may write 'p. unnumbered' after a table or figure; replace it by the PDF page of that table's or figure's caption (JP, 2026-11-30)."""
-    def sub(m):
-        f = K.find_caption(doc, 'table' if m.group(1).lower().startswith('table') else 'figure', m.group(2)); return f"{m.group(1)}{m.group(2)}{m.group(3)}, p. {f[0]}" if f else m.group(0)
-    def section_page(m):   # a numbered heading: the number alone on a line (or before the title) followed by a title of two or more words; the first page that has it
-        n = m.group(1)
-        for i, pg in enumerate(doc):
-            ls = pg.get_text().splitlines()
-            for j, l in enumerate(ls):
-                t = re.match(rf'^\s*{re.escape(n)}\s*$', l); nxt = ls[j + 1].strip() if j + 1 < len(ls) else ''
-                inline = re.match(rf'^\s*{re.escape(n)}\.?\s+([A-Z][\w\-]*(?:\s+[\w\-,:]+){{1,8}})\s*$', l)
-                if (t and re.match(r'^[A-Z][\w\-]*(\s+[\w\-,:]+)+$', nxt) and len(nxt) <= 70) or (inline and i > 0 and ':' not in l and len(l) <= 60 and sum(w[:1].isupper() for w in l.split()[1:]) >= 0.6 * len(l.split()[1:])): return f'Section {n}, p. {i + 1}'
-        return m.group(0)
-    body = re.sub(r'Section\s+(\d+), p\. unnumbered', section_page, body)
-    return re.sub(r'(Tables?\s+|Figures?\s+)(\d+)((?:\s*(?:and|,|&)\s*\d+)*), p\. unnumbered', sub, body)
-
-
 def assemble_page(citekey, inp, body_resolved, run_id, usd, doc, att_dir, out_dir, flags, human, prompt_id=PROMPT_ID):
     """The whole page: front matter, test banner, Properties, the model's text (Summary to Not reported), Quality appraisal, TRIPOD-LLM reporting, Grounding with its crops, Evidence provenance, AI use.
     Returns (page text, extra flags, extras for the audit)."""
-    body_resolved = fix_unnumbered(body_resolved, doc); paper = X.load_paper(citekey); printed = printed_map(doc); extra = []; info = {'quality_export': bool(paper)}
+    body_resolved = PL.fix_unnumbered(body_resolved, doc); paper = X.load_paper(citekey); printed = printed_map(doc); extra = [{'kind': 'page label', 'what': 'a page label could not be set: ' + x} for x in PL.leftover(body_resolved)]; info = {'quality_export': bool(paper)}
     info['node_notes'] = SL.node_notes(body_resolved.strip()); body_text = SL.restyle_headings(SL.link_only(body_resolved.strip())); body_text = space_lists(body_text)   # node bullets are links only; their text goes to the node pages; headings renamed
     pp_ = inp['picost']['paper']; readable_short = SL.readable_title(pp_.get('authors', ''), pp_.get('year', ''), '').strip(' -')
     full_text = SL.restyle_headings(body_resolved.strip())   # the model's whole text: the tables and figures that the node texts cite count too, although those texts now live on the node pages

@@ -15,7 +15,7 @@ updated: 2026-11-29
 nodeID: 01a22515-fe81-7e25-a704-ff8c2c698867
 draftID: E-F15
 title: "The model found more shared points with humans"
-summary: "The model found more shared points with humans. The model matched an average of 3.67 points between model and human reviews, compared with 3.05 between human reviews (Appendix I, p. unnumbered). The same model wrote the automated reviews and judged which points matched."
+summary: "The model found more shared points with humans. The model matched an average of 3.67 points between model and human reviews, compared with 3.05 between human reviews (Appendix I, p. 29). The same model wrote the automated reviews and judged which points matched."
 source: "[[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]"
 citekey: tyserAIDrivenReviewSystems2024
 run_id: 2026-11-27_batch04

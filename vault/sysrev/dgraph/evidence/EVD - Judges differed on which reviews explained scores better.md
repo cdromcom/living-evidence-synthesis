@@ -16,7 +16,7 @@ updated: 2026-11-29
 nodeID: 01a22515-d313-7574-9fd6-ad053453e7e3
 draftID: E-F9
 title: "Judges differed on which reviews explained scores better"
-summary: "Judges differed on which reviews explained scores better. On the 0 to 5 scale, experts rated model reviews 4.76 and human reviews 4.80 for explaining scores (Table 5, p. unnumbered). The model judge rated model reviews 4.65 and human reviews 4.27 on the same task (Table 5, p. unnumbered)."
+summary: "Judges differed on which reviews explained scores better. On the 0 to 5 scale, experts rated model reviews 4.76 and human reviews 4.80 for explaining scores (Table 5, p. 14). The model judge rated model reviews 4.65 and human reviews 4.27 on the same task (Table 5, p. 14)."
 source: "[[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]"
 citekey: tyserAIDrivenReviewSystems2024
 run_id: 2026-11-27_batch04

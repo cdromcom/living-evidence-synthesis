@@ -16,7 +16,7 @@ updated: 2026-11-29
 nodeID: 01a22515-e48c-7bdf-9288-54b95a54cc46
 draftID: E-F11
 title: "Judges differed on which reviews were more specific"
-summary: "Judges differed on which reviews were more specific. Experts rated model reviews 4.68 and human reviews 4.53 for report-specific content (Table 5, p. unnumbered). The model judge rated model reviews 4.95 and human reviews 4.97 on the same task (Table 5, p. unnumbered)."
+summary: "Judges differed on which reviews were more specific. Experts rated model reviews 4.68 and human reviews 4.53 for report-specific content (Table 5, p. 14). The model judge rated model reviews 4.95 and human reviews 4.97 on the same task (Table 5, p. 14)."
 source: "[[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]"
 citekey: tyserAIDrivenReviewSystems2024
 run_id: 2026-11-27_batch04
