@@ -5,6 +5,7 @@
   python3 lives_run.py --resume RUN_ID              continue a stopped or interrupted run (a submitted batch job is picked up again, not paid twice)
 
 Stages (one request per paper, or per paper with flagged findings, per stage; the whole stage goes out as ONE batch or one parallel standard run):
+  0 screening   (JP, 2026-11-30) before the first step the run asks for a dataset (a .xlsx, .csv or Google Sheet with candidate papers and, in a tab named Seeds, example papers; or the vault's own papers as seeds) and screens the candidates and the given PDFs against the seeds with three local embedding models and a majority vote (screen_papers.py); JP reads the result and decides; nothing is dropped. --screen DATASET gives it without the question; --no-screen skips it
   1 picost      Gemini 4 Neon reads each PDF and returns PICOST records with locators and verbatim spans (prompts/picost-v6.md)
   2 spans       local, free: PyMuPDF finds every span, returns bounding boxes, saves highlighted pages, checks that each number is on the page; flags low-confidence,
                 multi-page, scanned and not-found items
@@ -480,6 +481,7 @@ def recheck_numbers_list(run):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); ap.add_argument('pdfs', nargs='*'); ap.add_argument('--mode', choices=['standard', 'batch'], default='batch', help='batch (default, JP 2026-11-26: standard mode is too expensive) is about half price and slower; standard answers now at full price')
     ap.add_argument('--cap', type=float, default=CAP); ap.add_argument('--question', default=C.PIPE.get('project_question', ''), help='the overarching project question (default: project_question in pipeline.json); every question found in a paper is taken to fit under it. Pass "" to leave it out'); ap.add_argument('--dry-run', action='store_true'); ap.add_argument('--resume'); ap.add_argument('--new-batch', action='store_true', help='with --resume: start a new batch of the same run with a fresh cap (the earlier spend is kept in spent_previous_batches)'); ap.add_argument('--run-id')
+    ap.add_argument('--screen', metavar='DATASET', help='a spreadsheet (.xlsx, .csv, .tsv or a Google Sheets link) of candidate papers (title, abstract) with a Seeds tab; the candidates and the PDFs are screened against the seed papers before the run (screen_papers.py)'); ap.add_argument('--screen-seeds', help='the tab of seed papers (default: a tab named like seed, example or include)'); ap.add_argument('--vault-seeds', action='store_true', help='screen against the papers of the vault instead of a Seeds tab'); ap.add_argument('--no-screen', action='store_true', help='do not ask for a screening dataset')
     ap.add_argument('--approve', nargs='+', choices=['question_merges', 'question_tiers', 'node_review', 'content_verification'], metavar='REVIEW', help='with --resume: record JP\'s approval of a review stop (question_merges is approved by deciding every proposal; node_review after the expert review of the drafted nodes)')
     ap.add_argument('--extract-effort', choices=['medium', 'high'], default='high', help='Gemini thinking level for the extraction; use medium for a long, table-heavy paper whose extraction ends with finishReason CONTINUATION (the thinking tokens leave too little room for the answer)'); ap.add_argument('--recheck-numbers-list', metavar='RUN', help='apply the numbers-list check to a finished run (local, free) and print what it finds'); ap.add_argument('--mark-reviewed', nargs='+', metavar='RUN', help='record that JP has reviewed these batches (spot checks A and B, drafts, rework and question groups). Run this only when JP says so'); ap.add_argument('--review-status', choices=['done', 'superseded'], default='done'); ap.add_argument('--waive-review', metavar='REASON', help='start a new batch although an earlier one is not reviewed; only when JP says so, and the reason is recorded in the manifest'); ap.add_argument('--fast', action='store_true', help='standard mode for every stage, and drafting and quality signals at the same time: about 25 minutes for four papers, at about twice the cost'); ap.add_argument('--skip', nargs='*', default=[], choices=['checks', 'draft', 'qs', 'verify', 'qs_export'], help='leave out the later stages'); ap.add_argument('--allow-repeat', action='store_true'); ap.add_argument('--flag-medium', action='store_true', help='also send medium-confidence findings to the independent recheck (more cost, fewer misses)'); a = ap.parse_args()
     cl.load_env()
@@ -504,6 +506,8 @@ def main():
         if a.new_batch:
             M.m.setdefault('spent_previous_batches', []).append({'spent_usd': M.m['spent_usd'], 'ended': now(), 'cap_usd': M.m['cap_usd']}); M.m['spent_usd'] = 0.0; M.m['cap_usd'] = min(a.cap, CAP) if a.cap else CAP; M.save()
     else:
+        if not a.pdfs and a.screen:   # screening only: rank the candidates, then stop (download the PDFs of the papers JP includes and start the run)
+            import screen_papers as SP; sd_ = RUNS / '_screening' / datetime.now().strftime('%Y-%m-%d_%H%M%S'); SP.run(a.screen, sd_, None, a.screen_seeds, a.vault_seeds); print('Read the result, mark the papers to include, get their PDFs, then start the run with the PDFs.'); return
         if not a.pdfs: ap.error('give 1 to %d PDFs' % MAX_PAPERS)
         if len(a.pdfs) > MAX_PAPERS: sys.exit(f'Refused: {len(a.pdfs)} PDFs. The limit is {MAX_PAPERS} papers per batch.')
         if a.cap > CAP: sys.exit(f'Refused: the cap per batch is ${CAP}; --cap can only lower it.')
@@ -515,6 +519,13 @@ def main():
             if not p.exists() or p.suffix.lower() != '.pdf': sys.exit(f'Not a PDF: {p}')
         if len({str(p) for p in pdfs}) != len(pdfs): sys.exit('The same PDF is listed twice.')
         papers = {}; seen = seen_hashes(); day = datetime.now().strftime('%Y-%m-%d'); n = 1 + len(list(RUNS.glob(f'{day}_batch*'))); run_id = a.run_id or f'{day}_batch{n:02d}'; mode = 'standard' if a.fast else a.mode
+        screening_info = None; ds_ = a.screen   # JP, 2026-11-30: screen the candidates and the given PDFs against seed papers before the first step
+        if not ds_ and sys.stdin.isatty() and not a.no_screen and not a.dry_run: ds_ = input('\nScreen candidate papers against seed papers before the run? Give a spreadsheet path or link (.xlsx, .csv, .tsv or a Google Sheet shared by link; a tab named Seeds holds the example papers), or press Enter to skip: ').strip() or None
+        if ds_ and not a.dry_run:
+            import screen_papers as SP
+            c_, res_, th_, seeds_ = SP.run(ds_, RUNS / run_id / 'screening', None, a.screen_seeds, a.vault_seeds); pd_ = SP.screen_pdfs(pdfs, seeds_, th_); screening_info = {'dataset': str(ds_), 'file': str(RUNS / run_id / 'screening' / 'screening.xlsx'), 'pdfs': {p.name: r['decision'] for p, r in zip(pdfs, pd_)}}
+            for p, r in zip(pdfs, pd_): print(f"  {p.name}: {r['decision']} ({r['votes']} of 3 models similar to the seed papers)")
+            if any(r['decision'] == 'exclude' for r in pd_) and sys.stdin.isatty() and input('Some of these PDFs look unlike the seed papers. Continue anyway? [y/N] ').strip().lower() not in ('y', 'yes'): sys.exit('Stopped after the screening; nothing was processed.')
         for p in pdfs:
             h = sha(p.read_bytes()); ck = slug(p)
             if h in seen and not a.allow_repeat: sys.exit(f'Refused: {p.name} was already processed in an earlier run (same SHA-256). Use --allow-repeat to run it again.')
@@ -525,7 +536,7 @@ def main():
                 entry['supplements'] = [{'file': n_, 'pages': k} for n_, k in sp[1:]]; entry['main_pages'] = sp[0][1]; entry['supplement_sha256'] = [sha(x.read_bytes())[:16] for x in supps]
                 print(f"{p.name}: {len(supps)} supplementary file(s) combined after the paper ({sp[0][1]} + {sum(k for _, k in sp[1:])} pages)")
             entry['pdf'] = str(src).replace(str(Path.home()), '~'); entry['preflight'] = preflight(src); entry['source_pdf'] = p.name; papers[ck] = entry
-        M = Manifest(run_id, {'run_id': run_id, 'created_utc': now(), 'status': 'planned', 'jp_review': 'pending', 'mode': mode, 'cap_usd': a.cap, 'max_papers': MAX_PAPERS, 'overrun_factor': OVERRUN, 'max_span_miss': MAX_SPAN_MISS, 'spent_usd': 0.0,
+        M = Manifest(run_id, {'run_id': run_id, 'created_utc': now(), 'status': 'planned', 'screening': screening_info, 'jp_review': 'pending', 'mode': mode, 'cap_usd': a.cap, 'max_papers': MAX_PAPERS, 'overrun_factor': OVERRUN, 'max_span_miss': MAX_SPAN_MISS, 'spent_usd': 0.0,
                               'question': a.question, 'flag_medium': a.flag_medium, 'extract_effort': a.extract_effort, 'models': STAGE_MODEL, 'prompts': STAGE_PROMPT, 'environment': environment(), 'papers': papers, 'stage_log': {}})
         M.save()
     print(f"run {M.m['run_id']}: {len(M.m['papers'])} paper(s), mode {mode}, cap ${M.m['cap_usd']}")

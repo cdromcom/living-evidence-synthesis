@@ -1314,7 +1314,15 @@
     "supports_EVD": [],
     "statement": "Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B checked 112 pediatric surgery systematic reviews against PRISMA and agreed less with expert consensus than human rater 1 did (Cohen's kappa: 0.40-0.51 vs. 0.81).",
     "quote": "(1) Human Rater 1 0.81 (0.78–0.83) 2686/3024 (89%, 87%–90%)",
-    "page": "5"
+    "page": "5",
+    "link_reasons": {
+     "Q-Q1": "Kappa of 0.40-0.51 for the LLMs against 0.81 for the human rater measures how closely LLM PRISMA checks match consensus.",
+     "Q-Q3": "PRISMA is a reporting guideline, so this result directly measures LLM accuracy on reporting-guideline adherence.",
+     "Q-Q6": "It gives the PRISMA data point that can be compared with AMSTAR and PRECIS-2 as tasks get harder."
+    },
+    "link_doubts": {
+     "Q-Q6": "A single-task result says nothing about difficulty by itself; it only matters when compared with the other tools."
+    }
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1381,7 +1389,15 @@
     "supports_EVD": [],
     "statement": "Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B appraised 112 pediatric surgery systematic reviews with AMSTAR and agreed less with expert consensus than human rater 1 did (Cohen's kappa: 0.27-0.56 vs. 0.80).",
     "quote": "(1) Human Rater 1 0.80 (0.76–0.83) 1096/1232 (89%, 87%–91%)",
-    "page": "5"
+    "page": "5",
+    "link_reasons": {
+     "Q-Q1": "Kappa of 0.27-0.56 for the LLMs against 0.80 for the human rater shows how far LLM AMSTAR appraisals fall from consensus.",
+     "Q-Q4": "AMSTAR assesses methodological rigor of reviews, so this measures LLM accuracy on that task.",
+     "Q-Q6": "It gives the AMSTAR data point for comparing accuracy across tasks of different difficulty."
+    },
+    "link_doubts": {
+     "Q-Q6": "A single-task result only informs difficulty when read against the other tools."
+    }
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1443,7 +1459,12 @@
     "supports_EVD": [],
     "statement": "Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B rated 56 randomized trials from PragMeta with PRECIS-2 and agreed less with consensus than human rater 1 did (weighted Cohen's kappa: 0.01-0.12 vs. 0.57).",
     "quote": "(1) Human Rater 1 0.57 (0.48–0.65) 379/504 (75%, 70%–80%)",
-    "page": "5"
+    "page": "5",
+    "link_reasons": {
+     "Q-Q1": "Weighted kappa of 0.01-0.12 for the LLMs against 0.57 for the human rater shows near-absent agreement with consensus.",
+     "Q-Q5": "PRECIS-2 rates how pragmatic a trial is, so this measures LLM accuracy on that judgment.",
+     "Q-Q6": "PRECIS-2 is the hardest task and LLM accuracy collapses here, which speaks to difficulty."
+    }
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1507,7 +1528,14 @@
     "supports_EVD": [],
     "statement": "Claude 3 Opus led Claude 2, GPT-4, Mixtral-8x22B and GPT 3.5 on PRISMA, AMSTAR and PRECIS-2 across 112 pediatric surgery systematic reviews and 56 PragMeta trials (mean accuracy: 63% vs. 57-59%; mean Cohen's kappa: 0.40 vs. 0.24-0.31).",
     "quote": "The best average accuracy was achieved by Claude-3-Opus (63%), followed by Claude-2 (59%), GPT-4 (59%), Mixtral-8x22B (57%), and GPT-3.5 (57%).",
-    "page": "6"
+    "page": "6",
+    "link_reasons": {
+     "Q-Q1": "Average accuracy and kappa across all three tools summarize how closely each LLM matches consensus.",
+     "Q-Q3": "Its PRISMA component contributes to the average LLM accuracy on reporting appraisal.",
+     "Q-Q4": "Its AMSTAR component contributes to the average LLM accuracy on methodological rigor.",
+     "Q-Q5": "Its PRECIS-2 component contributes to the average LLM accuracy on trial pragmatism.",
+     "Q-Q6": "Pooled averages across the three tools show how accuracy varies with task type."
+    }
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1576,7 +1604,16 @@
     "supports_EVD": [],
     "statement": "Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B agreed more with consensus on PRISMA for 112 pediatric surgery systematic reviews when all 9 ratings matched vs. 5 (Cohen's kappa: 0.77 vs. 0.59; deferred: 74% vs. 4%).",
     "quote": "(3) Combined LLMs (consistent in 9/9) 0.77 (0.72–0.81) 679/776 (88%, 85%–90%) 2248/3024 (74%, 72%–77%)",
-    "page": "7"
+    "page": "7",
+    "link_reasons": {
+     "Q-Q1": "Kappa of 0.77 at full agreement vs. 0.59 shows how closely combined LLM PRISMA ratings track consensus.",
+     "Q-Q3": "It reports LLM accuracy on PRISMA reporting checks when ratings are combined.",
+     "Q-Q6": "It shows that on this easier task combined LLMs can match human accuracy, though only with heavy deferral.",
+     "Q-Q7": "It compares ratings that agree in all 9 runs with ratings that agree in only 5, testing whether combining LLMs helps."
+    },
+    "link_doubts": {
+     "Q-Q6": "It covers one task only, so the link to task difficulty is indirect."
+    }
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1638,7 +1675,16 @@
     "supports_EVD": [],
     "statement": "Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B agreed more with consensus on AMSTAR for 112 pediatric surgery systematic reviews when all 9 ratings matched vs. 5 (Cohen's kappa: 0.82 vs. 0.56; deferred: 84% vs. 6%).",
     "quote": "(3) Combined LLMs (consistent in 9/9) 0.82 (0.75–0.89) 173/194 (89%, 85%–94%) 1038/1232 (84%, 82%–87%)",
-    "page": "7"
+    "page": "7",
+    "link_reasons": {
+     "Q-Q1": "Kappa of 0.82 at full agreement vs. 0.56 shows how closely combined LLM AMSTAR ratings track consensus.",
+     "Q-Q4": "It reports LLM accuracy on AMSTAR methodological appraisal when ratings are combined.",
+     "Q-Q6": "It adds the AMSTAR point showing that agreement rises while deferral grows as the criterion tightens.",
+     "Q-Q7": "It compares unanimous with 5-of-9 agreement to test the benefit of combining LLMs."
+    },
+    "link_doubts": {
+     "Q-Q6": "It covers one task only, so the link to task difficulty is indirect."
+    }
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1700,7 +1746,13 @@
     "supports_EVD": [],
     "statement": "Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B agreed more with consensus on PRECIS-2 for 56 randomized trials from PragMeta when all 9 ratings matched vs. 5 (weighted Cohen's kappa: 0.49 vs. 0.11; deferred: 88% vs. 18%).",
     "quote": "(3) Combined LLMs (consistent in 9/9) 0.49 (0.20–0.73) 49/62 (79%, 67%–89%) 442/504 (88%, 84%–91%)",
-    "page": "7"
+    "page": "7",
+    "link_reasons": {
+     "Q-Q1": "Weighted kappa of 0.49 at full agreement vs. 0.11 shows how closely combined LLM PRECIS-2 ratings track consensus.",
+     "Q-Q5": "It reports LLM accuracy on PRECIS-2 pragmatism ratings when ratings are combined.",
+     "Q-Q6": "On the hardest task, only 88% deferral brings agreement to a modest level.",
+     "Q-Q7": "It compares unanimous with 5-of-9 agreement to test the benefit of combining LLMs."
+    }
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1761,7 +1813,15 @@
     "supports_EVD": [],
     "statement": "Claude 2 and human rater 1 checked 112 pediatric surgery systematic reviews against PRISMA, beating the rater alone on items where they agreed (Cohen's kappa: 0.92; accuracy: 96%; deferred to a second rater: 35%).",
     "quote": "(4) Human Rater 1 & Claude-2 0.92 (0.90–0.94) 1883/1970 (96%, 94%–97%) 1054/3024 (35%, 33%–37%)",
-    "page": "7"
+    "page": "7",
+    "link_reasons": {
+     "Q-Q2": "Claude 2 plus a human reaching high accuracy while deferring only 35% suggests savings on PRISMA.",
+     "Q-Q3": "It concerns PRISMA reporting appraisal, though through human-LLM pairing rather than LLM accuracy alone.",
+     "Q-Q8": "It shows a human-LLM pair reaching very high accuracy while deferring a fraction of items to a second rater."
+    },
+    "link_doubts": {
+     "Q-Q3": "The result concerns human-AI pairing, not LLM accuracy alone, so it only partly fits this question."
+    }
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1825,7 +1885,15 @@
     "supports_EVD": [],
     "statement": "Claude 3 Opus and human rater 1 appraised 112 pediatric surgery systematic reviews with AMSTAR, beating the rater alone on items where they agreed (Cohen's kappa: 0.92; accuracy: 95%; deferred to a second rater: 30%).",
     "quote": "(4) Human Rater 1 & Claude-3-Opus 0.92 (0.89–0.94)a 798/837 (95%, 94%–97%)a 362/1199 (30%, 28%–33%)a",
-    "page": "7"
+    "page": "7",
+    "link_reasons": {
+     "Q-Q2": "Claude 3 Opus plus a human reaching high accuracy while deferring 30% suggests savings on AMSTAR.",
+     "Q-Q4": "It concerns AMSTAR methodological appraisal, though through human-LLM pairing.",
+     "Q-Q8": "It shows a human-LLM pair reaching high accuracy while deferring a fraction of items to a second rater."
+    },
+    "link_doubts": {
+     "Q-Q4": "The result concerns human-AI pairing, not LLM accuracy alone, so it only partly fits this question."
+    }
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1890,7 +1958,17 @@
     "supports_EVD": [],
     "statement": "GPT 3.5 paired with human rater 2 was the only pairing to significantly beat its human rater alone on PRECIS-2 ratings of 56 randomized trials from PragMeta (1 of 10 human–AI pairs).",
     "quote": "Only the combination of human rater 2 with GPT-3.5 led to signiﬁcantly more accurate responses than human rater 2 alone (1 of 10 possible humaneAI pairs, Table 3, Figure 2, Supplementary Table 2, Supplementary Figures 47-51).",
-    "page": "8"
+    "page": "8",
+    "link_reasons": {
+     "Q-Q2": "Only 1 of 10 human-AI pairs improved on PRECIS-2, so collaboration rarely reduces work on this task.",
+     "Q-Q5": "It concerns PRECIS-2 pragmatism appraisal with LLMs.",
+     "Q-Q6": "It shows pairing gains vanish on the hardest task.",
+     "Q-Q8": "It tests whether human-LLM pairs beat a single human, and mostly they do not for PRECIS-2."
+    },
+    "link_doubts": {
+     "Q-Q5": "It is about pairing effects, not LLM accuracy alone, so it only partly fits.",
+     "Q-Q6": "Difficulty is only implied through a single-task pairing result."
+    }
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1957,7 +2035,18 @@
     ],
     "statement": "Two human raters appraising 112 pediatric surgery systematic reviews and 56 PragMeta trials matched consensus less often on PRECIS-2 than on PRISMA or AMSTAR (accuracy: 75% and 73% vs. 89% and 90% for PRISMA and 89% each for AMSTAR).",
     "quote": "Accuracies of human raters 1 and 2 were 89% and 90% for PRISMA, 89% and 89% for AMSTAR, and 75% and",
-    "page": "5"
+    "page": "5",
+    "link_reasons": {
+     "E-F1": "Human accuracy on PRISMA gives the benchmark behind the LLM-vs-human comparison.",
+     "E-F2": "Human accuracy on AMSTAR gives the benchmark behind the LLM-vs-human comparison.",
+     "E-F3": "Lower human accuracy on PRECIS-2 helps explain why the LLM results there are so poor.",
+     "E-F5": "Human accuracy levels provide the benchmark for judging combined LLM accuracy.",
+     "E-F6": "Human accuracy levels provide the benchmark for judging combined LLM accuracy.",
+     "E-F7": "Lower human accuracy on PRECIS-2 provides the benchmark for judging combined LLM accuracy.",
+     "E-F8": "Human accuracy on PRISMA is the baseline the human-LLM pair improves on.",
+     "E-F9": "Human accuracy on AMSTAR is the baseline the human-LLM pair improves on.",
+     "E-F10": "Human accuracy on PRECIS-2 is the baseline the pairing is compared against."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2019,7 +2108,16 @@
     ],
     "statement": "Human raters appraising 97 systematic reviews and 56 trials agreed less with each other on PRECIS-2 than on AMSTAR or PRISMA (Cohen's kappa: 0.29 weighted vs. 0.77 and 0.84).",
     "quote": "Human inter-rater reliability measured by agreement was 91%, 88%, and 57% and by kappa 0.84, 0.77, nd 0.29 for PRISMA, AMSTAR, and PRECIS-2, respectively.",
-    "page": "8"
+    "page": "8",
+    "link_reasons": {
+     "E-F1": "Human inter-rater reliability on PRISMA gives a human ceiling for interpreting the LLM kappas.",
+     "E-F2": "Human inter-rater reliability on AMSTAR gives a human ceiling for interpreting the LLM kappas.",
+     "E-F3": "Low human agreement on PRECIS-2 shows the task is hard even for humans, which contextualizes poor LLM kappas.",
+     "E-F8": "Human inter-rater agreement on PRISMA contextualizes the human-LLM pairing result.",
+     "E-F9": "Human inter-rater agreement on AMSTAR contextualizes the human-LLM pairing result.",
+     "E-F10": "Low human agreement on PRECIS-2 contextualizes why pairing gives little gain.",
+     "E-F11": "Inter-rater reliability reinforces the finding that PRECIS-2 is the hardest task for humans."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2159,7 +2257,15 @@
     "statement": "Across repeat PRISMA runs on 112 pediatric surgery systematic reviews, GPT 3.5, GPT-4, and Claude 2 agreed about as well as humans, but Claude 3 Opus and Mixtral-8x22B agreed less (Cohen's kappa: 0.90, 0.80, 0.83, 0.68, 0.46 vs. 0.84).",
     "quote": "For PRISMA, intrarater reliability of LLMs was similar to human inter-rater-reliability for Claude-2, GPT-4, and GPT-3.5 but worse for Claude-3-Opus and Mixtral-8x22B.",
     "page": "8",
-    "answers_QUE_via": "all parent EVDs E-F1, E-F5, E-F8"
+    "answers_QUE_via": "all parent EVDs E-F1, E-F5, E-F8",
+    "link_reasons": {
+     "E-F1": "Repeat-run consistency of the LLMs adds a reliability dimension to their PRISMA agreement with consensus.",
+     "E-F5": "Run-to-run consistency of LLM PRISMA ratings relates to the consistency thresholds used for combined ratings.",
+     "E-F8": "LLM repeat-run reliability on PRISMA supports the stability of the Claude 2 pairing result."
+    },
+    "link_doubts": {
+     "E-F8": "Consistency across runs does not directly bear on the accuracy of a human-LLM pair."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2227,7 +2333,12 @@
     "statement": "On repeat AMSTAR runs for 112 pediatric surgery reviews, Claude 2 agreed more than humans, GPT-4 and GPT 3.5 about as much, and Claude 3 Opus and Mixtral-8x22B less (Cohen's kappa: 0.91, 0.79, 0.79, 0.68, 0.44 vs. 0.77).",
     "quote": "For AMSTAR, it was better than humans for Claude-2, similar for GPT-4 and GPT-3.5, but worse for Claude-3-Opus and Mixtral-8x22B.",
     "page": "8",
-    "answers_QUE_via": "all parent EVDs E-F2, E-F6, E-F9"
+    "answers_QUE_via": "all parent EVDs E-F2, E-F6, E-F9",
+    "link_reasons": {
+     "E-F2": "Repeat-run consistency adds a reliability dimension to LLM AMSTAR agreement with consensus.",
+     "E-F6": "Run-to-run consistency relates to the consistency thresholds used for combined AMSTAR ratings.",
+     "E-F9": "Repeat-run reliability supports the stability of the pairing result for AMSTAR."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2296,7 +2407,18 @@
     "statement": "On repeat PRECIS-2 runs for 56 PragMeta trials, GPT 3.5, Claude 2, Claude 3 Opus, and GPT-4 agreed more than humans, and Mixtral-8x22B agreed about as much (weighted Cohen's kappa: 0.62, 0.71, 0.65, 0.68, 0.40 vs. 0.29).",
     "quote": "For PRECIS-2, it was better than humans for Claude-3-Opus, Claude-2, GPT-4, and GPT-3.5, and similar for Mixtral-8x22B (Table 2).",
     "page": "8",
-    "answers_QUE_via": "all parent EVDs E-F3, E-F7, E-F10"
+    "answers_QUE_via": "all parent EVDs E-F3, E-F7, E-F10",
+    "link_reasons": {
+     "E-F3": "Repeat-run consistency shows LLMs are internally consistent on PRECIS-2 even though they are inaccurate against consensus.",
+     "E-F7": "Run-to-run consistency relates to the consistency thresholds used for combined PRECIS-2 ratings.",
+     "E-F10": "Repeat-run reliability provides context for the single significant pairing result on PRECIS-2.",
+     "Q-Q5": "It reports LLM reliability on PRECIS-2 pragmatism ratings.",
+     "Q-Q6": "It shows LLM consistency on the hardest task is better than human agreement, which speaks to difficulty effects."
+    },
+    "link_doubts": {
+     "Q-Q5": "Reliability is not accuracy, so this only partly answers how accurately LLMs judge pragmatism.",
+     "Q-Q6": "The result is about consistency, not accuracy change with difficulty."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2367,7 +2489,26 @@
     ],
     "statement": "GPT-4 cost more than Mixtral-8x22B and took longer than GPT 3.5 to appraise 112 pediatric surgery systematic reviews and 56 PragMeta trials (median API cost: $1.15 vs. $0.012 per report; response time: 2 minutes vs. about 10 seconds).",
     "quote": "Mixtral-8x22B was the most affordable model with a median of $1.20 per 100 papers and GPT-4 the most expensive one with a median of $115.00.",
-    "page": "8"
+    "page": "8",
+    "link_reasons": {
+     "E-F1": "Cost and time per report give practical context for running the LLMs behind these accuracy results.",
+     "E-F2": "Cost and time per report give practical context for running the LLMs behind these accuracy results.",
+     "E-F3": "Cost and time per report give practical context for running the LLMs behind these accuracy results.",
+     "E-F5": "Cost and time per report give practical context for using combined LLM ratings.",
+     "E-F6": "Cost and time per report give practical context for using combined LLM ratings.",
+     "E-F7": "Cost and time per report give practical context for using combined LLM ratings.",
+     "E-F8": "Cost and time per report bear on the efficiency of the human-LLM pair.",
+     "E-F9": "Cost and time per report bear on the efficiency of the human-LLM pair.",
+     "E-F10": "Cost and time per report bear on the efficiency of the human-LLM pair."
+    },
+    "link_doubts": {
+     "E-F1": "Cost does not support an accuracy measurement; the link is only contextual.",
+     "E-F2": "Cost does not support an accuracy measurement; the link is only contextual.",
+     "E-F3": "Cost does not support an accuracy measurement; the link is only contextual.",
+     "E-F5": "Cost does not support an accuracy measurement; the link is only contextual.",
+     "E-F6": "Cost does not support an accuracy measurement; the link is only contextual.",
+     "E-F7": "Cost does not support an accuracy measurement; the link is only contextual."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2438,7 +2579,23 @@
     ],
     "statement": "Claude 2 processed all 112 pediatric surgery reviews and 56 PragMeta trials, but Claude 3 Opus, GPT-4, GPT 3.5, and Mixtral-8x22B had persistent failures (1-3.6% on affected tasks; up to 13% needed repeat prompts for some models).",
     "quote": "Mixtral-8x22B could persistently not process 1/112 publications (1%) for PRISMA and AMSTAR. Claude-3-Opus, GPT-3.5, and Mixtral-8x22B had to be reprompted several times for up to 13% of publications until success.",
-    "page": "8"
+    "page": "8",
+    "link_reasons": {
+     "E-F1": "Processing failures limit how reliably the LLM PRISMA results can be reproduced in practice.",
+     "E-F2": "Processing failures limit how reliably the LLM AMSTAR results can be reproduced in practice.",
+     "E-F3": "Processing failures limit how reliably the LLM PRECIS-2 results can be reproduced in practice.",
+     "E-F5": "Failures and reprompts affect how usable combined LLM ratings are.",
+     "E-F6": "Failures and reprompts affect how usable combined LLM ratings are.",
+     "E-F7": "Failures and reprompts affect how usable combined LLM ratings are.",
+     "E-F8": "Failures and reprompts affect the practical feasibility of the human-LLM pair.",
+     "E-F9": "Failures and reprompts affect the practical feasibility of the human-LLM pair.",
+     "E-F10": "Failures and reprompts affect the practical feasibility of the human-LLM pair."
+    },
+    "link_doubts": {
+     "E-F1": "Technical failure rates are only contextual to accuracy results.",
+     "E-F2": "Technical failure rates are only contextual to accuracy results.",
+     "E-F3": "Technical failure rates are only contextual to accuracy results."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2590,7 +2747,17 @@
     "statement": "LLMs appraising 112 systematic reviews and 56 RCTs quoted text close to the original (99% median similarity; median quotes per report: 14 for PRISMA, 7 for AMSTAR, and 10 for PRECIS-2).",
     "quote": "The median quote similarity with the original full text was 99%, with some quotes slightly shortened (eg, removing references or brackets) or rephrased (Supplementary Table 3).",
     "page": "8",
-    "answers_QUE_via": "all parent EVDs E-F1, E-F2, E-F3"
+    "answers_QUE_via": "all parent EVDs E-F1, E-F2, E-F3",
+    "link_reasons": {
+     "Q-Q1": "Near-verbatim supporting quotes show LLM answers are grounded in the text, which helps interpret their agreement with consensus.",
+     "E-F1": "Accurate quotes show the PRISMA ratings are grounded in the report text.",
+     "E-F2": "Accurate quotes show the AMSTAR ratings are grounded in the report text.",
+     "E-F3": "Accurate quotes show the PRECIS-2 ratings are grounded in the report text."
+    },
+    "link_doubts": {
+     "Q-Q1": "Quote fidelity does not measure agreement with consensus, so it only loosely fits.",
+     "Q-Q6": "Quote similarity says nothing about how accuracy changes with task difficulty."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2737,7 +2904,18 @@
     ],
     "statement": "Across appraisal approaches on 112 pediatric surgery systematic reviews and 56 PragMeta trials, median agreement with human consensus and the share of judgments deferred, calculated by report or item, were similar to pooled results.",
     "quote": "In all cases, median agreements with human consensus and deferring fractions for individual publications and for individual items were very similar to the overall metrics (Supplementary Figures 1-51).",
-    "page": "8"
+    "page": "8",
+    "link_reasons": {
+     "E-F1": "Per-report and per-item medians matching pooled results show the PRISMA finding is not driven by a few reports.",
+     "E-F2": "Per-report and per-item medians matching pooled results show the AMSTAR finding is not driven by a few reports.",
+     "E-F3": "Per-report and per-item medians matching pooled results show the PRECIS-2 finding is robust.",
+     "E-F5": "Similar medians support the robustness of the combined-LLM PRISMA result.",
+     "E-F6": "Similar medians support the robustness of the combined-LLM AMSTAR result.",
+     "E-F7": "Similar medians support the robustness of the combined-LLM PRECIS-2 result.",
+     "E-F8": "Similar medians support the robustness of the PRISMA pairing result.",
+     "E-F9": "Similar medians support the robustness of the AMSTAR pairing result.",
+     "E-F10": "Similar medians support the robustness of the PRECIS-2 pairing result."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2997,7 +3175,13 @@
      "E-F2",
      "E-F3",
      "E-F4"
-    ]
+    ],
+    "link_reasons": {
+     "E-F1": "Different prompts per model mean differences in PRISMA agreement may reflect prompts, not models.",
+     "E-F2": "Different prompts per model mean differences in AMSTAR agreement may reflect prompts, not models.",
+     "E-F3": "Different prompts per model mean differences in PRECIS-2 agreement may reflect prompts, not models.",
+     "E-F4": "Averages across differently prompted models give only a broad overview, not a clean ranking."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -3034,7 +3218,12 @@
      "E-F8",
      "E-F9",
      "E-F10"
-    ]
+    ],
+    "link_reasons": {
+     "E-F8": "Deferral rates may overstate real savings if the second rater must still read the other items.",
+     "E-F9": "Deferral rates may overstate real savings if the second rater must still read the other items.",
+     "E-F10": "Any workload reduction from pairing may be smaller than deferral rates imply."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -3078,7 +3267,19 @@
      "E-F8",
      "E-F9",
      "E-F10"
-    ]
+    ],
+    "link_reasons": {
+     "E-F1": "Public consensus data may have been seen in training, which could inflate LLM agreement.",
+     "E-F2": "Public consensus data may have been seen in training, which could inflate LLM agreement.",
+     "E-F3": "Public consensus data may have been seen in training, which could inflate LLM agreement.",
+     "E-F4": "Possible contamination could inflate the averaged LLM accuracies.",
+     "E-F5": "Possible contamination could inflate the combined-LLM agreement.",
+     "E-F6": "Possible contamination could inflate the combined-LLM agreement.",
+     "E-F7": "Possible contamination could inflate the combined-LLM agreement.",
+     "E-F8": "Possible contamination could inflate the pairing accuracy.",
+     "E-F9": "Possible contamination could inflate the pairing accuracy.",
+     "E-F10": "Possible contamination could inflate the pairing accuracy."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -3115,7 +3316,12 @@
      "E-F3",
      "E-F7",
      "E-F10"
-    ]
+    ],
+    "link_reasons": {
+     "E-F3": "A mostly pragmatic trial sample may favor some models, so the PRECIS-2 comparison may not generalize.",
+     "E-F7": "A skewed trial sample may distort the combined-LLM PRECIS-2 result.",
+     "E-F10": "A skewed trial sample may affect which human-LLM pairs appear to help on PRECIS-2."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -3155,7 +3361,15 @@
      "E-F6",
      "E-F8",
      "E-F9"
-    ]
+    ],
+    "link_reasons": {
+     "E-F1": "The study used the original PRISMA, so results may only partly carry over to PRISMA 2020.",
+     "E-F2": "The study used the original AMSTAR, so results may only partly carry over to AMSTAR-2.",
+     "E-F5": "Combined-LLM PRISMA results may only partly apply to PRISMA 2020.",
+     "E-F6": "Combined-LLM AMSTAR results may only partly apply to AMSTAR-2.",
+     "E-F8": "The PRISMA pairing result may only partly apply to PRISMA 2020.",
+     "E-F9": "The AMSTAR pairing result may only partly apply to AMSTAR-2."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -3199,7 +3413,19 @@
      "E-F8",
      "E-F9",
      "E-F10"
-    ]
+    ],
+    "link_reasons": {
+     "E-F1": "Text-only models could miss PRISMA flowchart information in images.",
+     "E-F2": "Text-only models could miss AMSTAR-relevant information in images.",
+     "E-F3": "Text-only models could miss PRECIS-2-relevant information in images.",
+     "E-F4": "Only Claude 3 Opus saw images, which confounds the model comparison.",
+     "E-F5": "Missed image content could limit combined LLM agreement.",
+     "E-F6": "Missed image content could limit combined LLM agreement.",
+     "E-F7": "Missed image content could limit combined LLM agreement.",
+     "E-F8": "Missed image content could affect the Claude 2 pairing result.",
+     "E-F9": "Missed image content could affect the pairing result.",
+     "E-F10": "Missed image content could affect the pairing result."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -3244,7 +3470,20 @@
      "E-F9",
      "E-F10",
      "E-F11"
-    ]
+    ],
+    "link_reasons": {
+     "E-F1": "Consensus from two experts is an imperfect reference standard for measuring LLM agreement.",
+     "E-F2": "Consensus from two experts is an imperfect reference standard for measuring LLM agreement.",
+     "E-F3": "Consensus from two experts is an imperfect reference standard for measuring LLM agreement.",
+     "E-F4": "All averaged accuracies depend on a two-expert consensus reference.",
+     "E-F5": "Combined-LLM agreement is measured against a two-expert consensus.",
+     "E-F6": "Combined-LLM agreement is measured against a two-expert consensus.",
+     "E-F7": "Combined-LLM agreement is measured against a two-expert consensus.",
+     "E-F8": "Pairing accuracy is measured against a two-expert consensus.",
+     "E-F9": "Pairing accuracy is measured against a two-expert consensus.",
+     "E-F10": "Pairing accuracy is measured against a two-expert consensus.",
+     "E-F11": "Human accuracy is itself measured against a consensus of only two experts, which includes those raters."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -3281,7 +3520,12 @@
      "E-F8",
      "E-F9",
      "E-F10"
-    ]
+    ],
+    "link_reasons": {
+     "E-F8": "Without time-on-task data, deferral rates cannot be converted to actual time savings.",
+     "E-F9": "Without time-on-task data, deferral rates cannot be converted to actual time savings.",
+     "E-F10": "Without time-on-task data, efficiency of pairing cannot be quantified."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -3321,7 +3565,15 @@
      "E-F5",
      "E-F6",
      "E-F7"
-    ]
+    ],
+    "link_reasons": {
+     "E-F1": "The result holds for these prompts and models and may change with other prompts or fine-tuning.",
+     "E-F2": "The result holds for these prompts and models and may change with other prompts or fine-tuning.",
+     "E-F3": "The result holds for these prompts and models and may change with other prompts or fine-tuning.",
+     "E-F5": "Combined-LLM agreement is tied to these particular prompts.",
+     "E-F6": "Combined-LLM agreement is tied to these particular prompts.",
+     "E-F7": "Combined-LLM agreement is tied to these particular prompts."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -3361,7 +3613,13 @@
     "quote": "Individual LLMs performed significantly worse than humans for all three evidence appraisal tools. They generally performed best for reporting assessment with PRISMA, followed by the assessment of systematic review methodological rigor with AMSTAR. For the assessment of clinical trial pragmatism through PRECIS-2, the accuracy was poor and not useful in research practice.",
     "supports": [
      "E-F1"
-    ]
+    ],
+    "link_reasons": {
+     "Q-Q1": "It concludes LLMs alone match human consensus less closely than human raters.",
+     "Q-Q3": "It states LLMs do worst relative to humans even on the easier reporting task.",
+     "Q-Q6": "It notes PRISMA is where LLMs perform best, as part of a gradient across tasks.",
+     "E-F1": "The PRISMA kappas of 0.40-0.51 against 0.81 for the human rater are the basis for this conclusion."
+    }
    },
    "author": "sol (rewritten by Claude Sonnet 5.5 at JP's request)",
    "how": "claim rewrite 2026-11-28, approved by JP; not rechecked by the decision models",
@@ -3390,7 +3648,13 @@
     "quote": "Individual LLMs performed significantly worse than humans for all three evidence appraisal tools. They generally performed best for reporting assessment with PRISMA, followed by the assessment of systematic review methodological rigor with AMSTAR. For the assessment of clinical trial pragmatism through PRECIS-2, the accuracy was poor and not useful in research practice.",
     "supports": [
      "E-F2"
-    ]
+    ],
+    "link_reasons": {
+     "Q-Q1": "It concludes LLMs alone match human consensus less closely than human raters.",
+     "Q-Q4": "It addresses LLM accuracy on assessing review methodological rigor.",
+     "Q-Q6": "It places AMSTAR in the middle of the difficulty gradient.",
+     "E-F2": "The AMSTAR kappas of 0.27-0.56 against 0.80 for the human rater are the basis for this conclusion."
+    }
    },
    "author": "sol (rewritten by Claude Sonnet 5.5 at JP's request)",
    "how": "claim rewrite 2026-11-28, approved by JP; not rechecked by the decision models",
@@ -3420,7 +3684,17 @@
     "supports": [
      "E-F3",
      "E-F12"
-    ]
+    ],
+    "link_reasons": {
+     "Q-Q1": "It concludes LLM accuracy on PRECIS-2 is poor compared with human consensus.",
+     "Q-Q5": "It addresses LLM accuracy on judging trial pragmatism directly.",
+     "Q-Q6": "It shows accuracy is worst on the hardest task.",
+     "E-F3": "Kappas of 0.01-0.12 against 0.57 for the human rater show near-chance LLM agreement.",
+     "E-F12": "Low human agreement on PRECIS-2 shows the task is hard, which contextualizes the LLM failure."
+    },
+    "link_doubts": {
+     "E-F12": "Human inter-rater reliability does not show LLMs are inaccurate, it only gives context on task difficulty."
+    }
    },
    "author": "sol (rewritten by Claude Sonnet 5.5 at JP's request)",
    "how": "claim rewrite 2026-11-28, approved by JP; not rechecked by the decision models",
@@ -3448,7 +3722,12 @@
     "quote": "Pairing a ﬁrst human rater with an LLM as humaneAI collaboration may reduce workload for the second human rater for the assessment of reporting (PRISMA) and methodological rigor (AMSTAR) while maintaining very high accuracy but not for more complex tasks such as assessing pragmatism of clinical trials (PRE- CIS-2).",
     "supports": [
      "E-F8"
-    ]
+    ],
+    "link_reasons": {
+     "Q-Q2": "It names reporting appraisal as a task where human-LLM pairing can cut work.",
+     "Q-Q8": "It says pairing a human with an LLM can lighten the second rater's load.",
+     "E-F8": "A kappa of 0.92 with 35% deferred shows high accuracy with reduced second-rater work."
+    }
    },
    "author": "sol (rewritten by Claude Sonnet 5.5 at JP's request)",
    "how": "claim rewrite 2026-11-28, approved by JP; not rechecked by the decision models",
@@ -3476,7 +3755,12 @@
     "quote": "Pairing a ﬁrst human rater with an LLM as humaneAI collaboration may reduce workload for the second human rater for the assessment of reporting (PRISMA) and methodological rigor (AMSTAR) while maintaining very high accuracy but not for more complex tasks such as assessing pragmatism of clinical trials (PRE- CIS-2).",
     "supports": [
      "E-F9"
-    ]
+    ],
+    "link_reasons": {
+     "Q-Q2": "It names methodological appraisal as a task where human-LLM pairing can cut work.",
+     "Q-Q8": "It says pairing a human with an LLM can lighten the second rater's load.",
+     "E-F9": "A kappa of 0.92 with 30% deferred shows high accuracy with reduced second-rater work."
+    }
    },
    "author": "sol (rewritten by Claude Sonnet 5.5 at JP's request)",
    "how": "claim rewrite 2026-11-28, approved by JP; not rechecked by the decision models",
@@ -3504,7 +3788,12 @@
     "quote": "Pairing a ﬁrst human rater with an LLM as humaneAI collaboration may reduce workload for the second human rater for the assessment of reporting (PRISMA) and methodological rigor (AMSTAR) while maintaining very high accuracy but not for more complex tasks such as assessing pragmatism of clinical trials (PRE- CIS-2).",
     "supports": [
      "E-F10"
-    ]
+    ],
+    "link_reasons": {
+     "Q-Q2": "It names pragmatism appraisal as a task where pairing does not reduce work.",
+     "Q-Q8": "It says pairing fails to help on the hardest task.",
+     "E-F10": "Only 1 of 10 pairs significantly beat its human rater on PRECIS-2, backing the claim of no reliable benefit."
+    }
    },
    "author": "sol (rewritten by Claude Sonnet 5.5 at JP's request)",
    "how": "claim rewrite 2026-11-28, approved by JP; not rechecked by the decision models",
@@ -3534,7 +3823,17 @@
     "quote": "However, the difference in average accuracy between Claude-3- Opus (multimodal, 63%) and Claude-2 (text-only, 59%) was not major, and only a part of this difference is due to multimodality of the input datadthe presumably bigger part is due to LLM-properties.",
     "supports": [
      "E-F4"
-    ]
+    ],
+    "link_reasons": {
+     "Q-Q1": "It qualifies how much of the accuracy gap to consensus comes from image input.",
+     "Q-Q3": "It speaks to the role of multimodality in reporting-guideline accuracy.",
+     "Q-Q4": "It speaks to the role of multimodality in methodological-rigor accuracy.",
+     "Q-Q5": "It speaks to the role of multimodality in trial-pragmatism accuracy.",
+     "E-F4": "The 63% vs. 59% average accuracy gap between Claude 3 Opus and Claude 2 is the basis for the claim."
+    },
+    "link_doubts": {
+     "E-F4": "The comparison does not isolate image input from other model differences, so it cannot show how much of the gap multimodality explains."
+    }
    },
    "author": "sol (rewritten by Claude Sonnet 5.5 at JP's request)",
    "how": "claim rewrite 2026-11-28, approved by JP; not rechecked by the decision models",
@@ -3564,7 +3863,14 @@
     "supports": [
      "E-F3",
      "E-F4"
-    ]
+    ],
+    "link_reasons": {
+     "Q-Q1": "It qualifies which LLMs match consensus best, showing model size or age is not decisive.",
+     "Q-Q5": "On PRECIS-2 smaller models did surprisingly well, which prompts this claim.",
+     "Q-Q6": "It notes model ranking changes with task type.",
+     "E-F3": "The PRECIS-2 results show larger models are not better than smaller ones.",
+     "E-F4": "Averaged results show the newest model ahead by only a small margin, with older and smaller models close behind."
+    }
    },
    "author": "sol (rewritten by Claude Sonnet 5.5 at JP's request)",
    "how": "claim rewrite 2026-11-28, approved by JP; not rechecked by the decision models",
@@ -3595,7 +3901,15 @@
      "E-F5",
      "E-F6",
      "E-F7"
-    ]
+    ],
+    "link_reasons": {
+     "Q-Q1": "It states combined LLMs reach human-level agreement only under strict consistency conditions.",
+     "Q-Q6": "It shows deferral demands grow as tasks get harder.",
+     "Q-Q7": "It addresses whether combining LLMs helps and finds it does only with heavy deferral.",
+     "E-F5": "PRISMA kappa of 0.77 with 74% deferred shows human-level accuracy only on few items.",
+     "E-F6": "AMSTAR kappa of 0.82 with 84% deferred shows the same pattern.",
+     "E-F7": "PRECIS-2 kappa of 0.49 with 88% deferred shows even higher deferral and modest agreement."
+    }
    },
    "author": "sol (rewritten by Claude Sonnet 5.5 at JP's request)",
    "how": "claim rewrite 2026-11-28, approved by JP; not rechecked by the decision models",

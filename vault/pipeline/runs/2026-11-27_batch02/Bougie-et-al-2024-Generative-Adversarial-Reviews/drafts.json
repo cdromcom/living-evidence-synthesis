@@ -1179,7 +1179,10 @@
     "supports_EVD": [],
     "statement": "GAR reviewing 200 OpenReview research reports ranked first ahead of human reviewers and four AI systems in pairwise judgments by GPT-4o, called GPT-4 in Table 1 (Bradley-Terry score: 0.684 vs. 0.523 for humans).",
     "quote": "GAR leads with a score of 0.684, outperforming the human reviewer at 0.523.",
-    "page": "11"
+    "page": "11",
+    "link_reasons": {
+     "Q-Q3": "Pairwise GPT-4o judgments ranking GAR reviews above human reviews directly compare LLM and human review quality."
+    }
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1246,7 +1249,10 @@
     "supports_EVD": [],
     "statement": "GAR reviewing 200 OpenReview research reports beat human reviewers and four AI systems in GPT-4 pairwise judgments (win rates: 0.56 vs. humans; 0.62 vs. AI-Scientist; 0.65 vs. ReviewerGPT; 0.77 vs. AI-Review; 0.80 vs. OpenReviewer).",
     "quote": "Figure 2: Win rates between six types of reviews (five LLM-generated and a human reviewer) based on GPT-4 preferences.",
-    "page": "10"
+    "page": "10",
+    "link_reasons": {
+     "Q-Q3": "Win rates of GAR against human and AI reviews under GPT-4 preference compare LLM and human review quality."
+    }
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1308,7 +1314,10 @@
     "supports_EVD": [],
     "statement": "GAR reviewing 200 OpenReview research reports ranked just ahead of human reviewers and above four AI systems in pairwise judgments by 5 human experts (Bradley-Terry score: 0.143 vs. 0.112 for humans).",
     "quote": "Similarly with LLM preferences, GAR achieves a top score of 0.143, higher than the human reviewers.",
-    "page": "11"
+    "page": "11",
+    "link_reasons": {
+     "Q-Q3": "Human expert pairwise preferences placing GAR slightly above human reviewers compare LLM and human review quality."
+    }
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1370,7 +1379,10 @@
     "supports_EVD": [],
     "statement": "GAR> used a score threshold of 6 to predict acceptance for 1,000 research reports per NeurIPS and ICLR dataset, beating AI-Scientist and a historical human benchmark (mean F1 score: 0.66 vs. 0.54 vs. 0.49).",
     "quote": "Our method outperforms previous state-of-the-art methods, including AI-Scientist (0.54) with an average f1 score of 0.66.",
-    "page": "11"
+    "page": "11",
+    "link_reasons": {
+     "Q-Q4": "F1 of GAR> acceptance predictions against AI-Scientist and a human benchmark measures how accurately LLMs predict acceptance."
+    }
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1432,7 +1444,10 @@
     "supports_EVD": [],
     "statement": "GAR> led GAR and a historical human benchmark in predicting acceptance for 1,000 NeurIPS 2023 research reports, but GAR trailed humans on balanced accuracy (balanced accuracy: 0.68 vs. 0.64 vs. 0.66; F1 score: 0.62 vs. 0.61 vs. 0.49).",
     "quote": "GAR> 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05",
-    "page": "12"
+    "page": "12",
+    "link_reasons": {
+     "Q-Q4": "NeurIPS 2023 balanced accuracy and F1 of GAR variants against humans measure acceptance prediction accuracy."
+    }
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1494,7 +1509,10 @@
     "supports_EVD": [],
     "statement": "GAR> predicting acceptance for 1,000 ICLR 2022 research reports beat GAR and a historical human benchmark (balanced accuracy: 0.71 vs. 0.68 vs. 0.66; F1 score: 0.67 vs. 0.66 vs. 0.49).",
     "quote": "GAR> 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05",
-    "page": "12"
+    "page": "12",
+    "link_reasons": {
+     "Q-Q4": "ICLR 2022 balanced accuracy and F1 of GAR variants against humans measure acceptance prediction accuracy."
+    }
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1551,7 +1569,10 @@
     "supports_EVD": [],
     "statement": "GAR> predicting acceptance for 1,000 ICLR 2023 research reports beat GAR and a historical human benchmark (balanced accuracy: 0.70 vs. 0.66 vs. 0.66; F1 score: 0.69 vs. 0.60 vs. 0.49).",
     "quote": "GAR> 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05",
-    "page": "12"
+    "page": "12",
+    "link_reasons": {
+     "Q-Q4": "ICLR 2023 balanced accuracy and F1 of GAR variants against humans measure acceptance prediction accuracy."
+    }
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1609,7 +1630,14 @@
     "supports_EVD": [],
     "statement": "GAR predicting acceptance for NeurIPS and ICLR research reports got higher balanced accuracy with expert than with other fixed personas, but experts trailed intermediate personas with the threshold on ICLR 22 (F1 score: 0.63 vs. 0.64).",
     "quote": "Table 6: Performance for predicting the acceptance of manuscripts with varying levels of review expertise.",
-    "page": "14"
+    "page": "14",
+    "link_reasons": {
+     "Q-Q2": "Comparing acceptance prediction across reviewer expertise personas shows how reviewer expertise affects LLM review outcomes.",
+     "Q-Q6": "Acceptance prediction by persona says little about how fair human reviews are."
+    },
+    "link_doubts": {
+     "Q-Q6": "The evidence varies LLM reviewer expertise and does not assess fairness of human peer reviews, so the link looks wrong."
+    }
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1666,7 +1694,10 @@
     "supports_EVD": [],
     "statement": "GAR scoring 1,000 ICLR 2023 research reports correlated more closely with human scores than four other AI reviewers did (Pearson correlation: 0.72 for soundness; 0.78 for presentation; 0.62 for contribution).",
     "quote": "Pearson correlation coefficients were calculated to measure the alignment of scores between human and LLM reviewers.",
-    "page": "14"
+    "page": "14",
+    "link_reasons": {
+     "Q-Q3": "Score correlation with human ratings on soundness, presentation and contribution shows how closely LLM reviews align with human reviews."
+    }
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1728,7 +1759,10 @@
     "supports_EVD": [],
     "statement": "GAR reviewing NeurIPS and ICLR research reports scored higher for human-likeness than all four AI baselines in GPT-4o ratings (5-point scale: 3.89 for NeurIPS; 4.02 for ICLR 22; 3.99 for ICLR 23).",
     "quote": "GAR 3.89 ± 0.11* 4.02 ± 0.10* 3.99 ± 0.09*",
-    "page": "15"
+    "page": "15",
+    "link_reasons": {
+     "Q-Q3": "GPT-4o human-likeness ratings of GAR versus AI baselines address how close LLM reviews are to human reviews."
+    }
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1785,7 +1819,10 @@
     "supports_EVD": [],
     "statement": "GAR reviews mentioned research implications and requests for more datasets more often than human reviews, but missing citations and novelty less often (log frequency ratios: 0.3; 0.13; -0.11; -0.33, respectively).",
     "quote": "However, GAR underrepresents aspects such as Missing Citations (-0.11) and Novelty (-0.33), suggesting a more cautious focus on experimental and technical aspects over broad or less measurable categories.",
-    "page": "16"
+    "page": "16",
+    "link_reasons": {
+     "Q-Q3": "Log frequency ratios of topics mentioned in GAR versus human reviews compare the content of LLM and human reviews."
+    }
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1848,7 +1885,14 @@
     "statement": "Bespoke GAR predicted ICLR acceptance better with neural network personas than with historical or random ones under a fixed cutoff, but tied random on ICLR 22 (ICLR 23 F1 score: 0.70 vs. 0.69 vs. 0.65; ICLR 22 F1 score: both 0.69).",
     "quote": "produce the most consistent results, achieving a 0.74 and 0.70 on ICLR 23, respectively.",
     "page": "12",
-    "answers_QUE_via": "all parent EVDs E-F4, E-F5, E-F6, E-F7"
+    "answers_QUE_via": "all parent EVDs E-F4, E-F5, E-F6, E-F7",
+    "link_reasons": {
+     "Q-Q4": "Varying persona type under a fixed cutoff shows how design choices affect ICLR acceptance prediction accuracy.",
+     "E-F4": "Persona ablation gives context for the main GAR> acceptance result.",
+     "E-F5": "Persona ablation gives context for the NeurIPS acceptance result.",
+     "E-F6": "Persona ablation on ICLR relates to the ICLR 2022 acceptance result.",
+     "E-F7": "Persona ablation on ICLR 23 relates to the ICLR 2023 acceptance result."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -1910,7 +1954,14 @@
     "statement": "Bespoke GAR predicted acceptance of 1,000 machine learning research reports per conference less accurately without memory than with it (fixed-cutoff F1 score for NeurIPS, ICLR 22 and ICLR 23: 0.54, 0.58 and 0.54 vs. 0.62, 0.67 and 0.69).",
     "quote": "GAR> (w/o memory) 0.59±0.04 0.54±0.05 0.65±0.04 0.58±0.06 0.64±0.05 0.54±0.05",
     "page": "12",
-    "answers_QUE_via": "all parent EVDs E-F4, E-F5, E-F6, E-F7"
+    "answers_QUE_via": "all parent EVDs E-F4, E-F5, E-F6, E-F7",
+    "link_reasons": {
+     "Q-Q4": "Removing memory lowers F1 for acceptance prediction, showing what drives accuracy.",
+     "E-F4": "The memory ablation explains part of the headline GAR> acceptance performance.",
+     "E-F5": "The memory ablation explains part of the NeurIPS result.",
+     "E-F6": "The memory ablation explains part of the ICLR 2022 result.",
+     "E-F7": "The memory ablation explains part of the ICLR 2023 result."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -1972,7 +2023,14 @@
     "statement": "Bespoke GAR predicted acceptance of NeurIPS, ICLR 22 and ICLR 23 reports best with community descriptors, ahead of graph nodes and edges or raw text (fixed-cutoff F1 score: 0.62, 0.67, 0.69 vs. 0.60, 0.63, 0.57 vs. 0.53, 0.59, 0.64).",
     "quote": "GAR> (♠) 0.63±0.05 0.60±0.06 0.67±0.04 0.63±0.05 0.63±0.05 0.57±0.05",
     "page": "13",
-    "answers_QUE_via": "all parent EVDs E-F4, E-F5, E-F6, E-F7"
+    "answers_QUE_via": "all parent EVDs E-F4, E-F5, E-F6, E-F7",
+    "link_reasons": {
+     "Q-Q4": "Comparing memory representations by acceptance F1 shows what improves prediction accuracy.",
+     "E-F4": "The representation ablation supports the headline GAR> acceptance performance.",
+     "E-F5": "The representation ablation supports the NeurIPS result.",
+     "E-F6": "The representation ablation supports the ICLR 2022 result.",
+     "E-F7": "The representation ablation supports the ICLR 2023 result."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2031,7 +2089,14 @@
     "statement": "Bespoke GAR used the full rating scale when reviewing ICLR 23 research reports, while AI-Scientist clustered near a low score and ReviewerGPT and OpenReviewer skewed higher (GAR: 1-10; AI-Scientist: around 4).",
     "quote": "AI-Scientist exhibits a concentrated distribution around 4, indicating moderate alignment, while GAR showed greater variability.",
     "page": "13",
-    "answers_QUE_via": "all parent EVDs E-F7"
+    "answers_QUE_via": "all parent EVDs E-F7",
+    "link_reasons": {
+     "Q-Q4": "Score distribution spread bears on whether GAR can discriminate between accepted and rejected papers.",
+     "E-F7": "The wider score spread on ICLR 23 helps explain GAR's stronger acceptance prediction there."
+    },
+    "link_doubts": {
+     "Q-Q4": "The evidence is about score distributions, not prediction accuracy, so the link to the question is indirect."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2092,7 +2157,11 @@
     "statement": "OpenReviewer, ReviewerGPT and AI-Review mentioned novelty less than human reviewers in annotated peer reviews, though AI-Review's ablation and soundness results differed in sign between text and plot (novelty log ratios: -0.63, -0.85, -0.79).",
     "quote": "Implications of the Research (0.82) and moderate focus on Add ablations experiments (0.26), while underrepresenting Theoretical Soundness (-0.38) and Novelty (-0.79).",
     "page": "16",
-    "answers_QUE_via": "all parent EVDs E-F15"
+    "answers_QUE_via": "all parent EVDs E-F15",
+    "link_reasons": {
+     "Q-Q3": "Topic frequency of AI baselines versus human reviews compares LLM and human review content.",
+     "E-F15": "Baseline systems' topic coverage contrasts with GAR's profile in the human comparison."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2151,7 +2220,11 @@
     "statement": "GPT-4o rated its own GAR reviews of NeurIPS and ICLR research reports as more human-like than GPT-4o-mini's or any tested open-weight model's (5-point ratings: 3.91-4.11 vs. 3.89-4.02 vs. 3.33-3.73).",
     "quote": "GPT-4o 3.91 ± 0.10 4.08 ± 0.10 4.11 ± 0.10",
     "page": "16",
-    "answers_QUE_via": "all parent EVDs E-F14"
+    "answers_QUE_via": "all parent EVDs E-F14",
+    "link_reasons": {
+     "Q-Q3": "Human-likeness ratings across backend models show how close GAR reviews are to human reviews.",
+     "E-F14": "Ratings across backends extend the human-likeness score for the default model."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2217,7 +2290,14 @@
     "statement": "GPT-4o led all tested GAR models in predicting acceptance at NeurIPS and ICLR, but a fixed cutoff lowered its scores and raised the others' (GPT-4o F1 score without vs. with cutoff: 0.71-0.73 vs. 0.68-0.71).",
     "quote": "While GPT-4o exhibits significantly higher F1-score scores (t-test p < 0.05), GPT-4o-mini achieves similar performance but with a lower inference time.",
     "page": "17",
-    "answers_QUE_via": "all parent EVDs E-F4, E-F5, E-F6, E-F7"
+    "answers_QUE_via": "all parent EVDs E-F4, E-F5, E-F6, E-F7",
+    "link_reasons": {
+     "Q-Q4": "Comparing backend models on acceptance F1 shows how accurately each LLM predicts acceptance.",
+     "E-F4": "Backend comparison supports the headline acceptance F1 result.",
+     "E-F5": "Backend comparison supports the NeurIPS acceptance result.",
+     "E-F6": "Backend comparison supports the ICLR 2022 acceptance result.",
+     "E-F7": "Backend comparison supports the ICLR 2023 acceptance result."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2282,7 +2362,15 @@
     ],
     "statement": "Llama-3.1 running GAR through Ollama on an NVIDIA A100 40 GB GPU took about 20 minutes per run, with no runtime reported for other backends (8b model; results averaged over 20 independent runs).",
     "quote": "Each run on Llama-3.1 (8b) takes approximately 20 minutes, and all results reported are averaged over 20 independent runs to ensure reliability and robustness of the findings.",
-    "page": "9"
+    "page": "9",
+    "link_reasons": {
+     "E-F17": "Runtime for Llama-3.1 adds cost context to the backend human-likeness comparison.",
+     "E-F18": "Runtime for Llama-3.1 adds cost context to the backend accuracy comparison."
+    },
+    "link_doubts": {
+     "E-F17": "Runtime says nothing about review human-likeness, so it supports it only weakly.",
+     "E-F18": "Runtime for one backend does not bear on acceptance accuracy, so support is weak."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2471,7 +2559,13 @@
      "E-F3",
      "E-F13",
      "E-F15"
-    ]
+    ],
+    "link_reasons": {
+     "E-F1": "Weak novelty assessment limits how far the quality ranking against humans can be trusted.",
+     "E-F3": "Weak novelty assessment limits how far the expert preference result can be trusted.",
+     "E-F13": "Weak novelty assessment limits the score correlation with human reviewers on contribution.",
+     "E-F15": "The lower rate of novelty mentions matches this novelty limitation."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2511,7 +2605,15 @@
      "E-F5",
      "E-F6",
      "E-F7"
-    ]
+    ],
+    "link_reasons": {
+     "E-F1": "Training-data bias could skew review quality rankings against some fields or authors.",
+     "E-F3": "Bias could skew expert-rated quality for some fields or authors.",
+     "E-F4": "Bias could affect acceptance predictions for some fields or authors.",
+     "E-F5": "Bias could affect NeurIPS acceptance predictions.",
+     "E-F6": "Bias could affect ICLR 2022 acceptance predictions.",
+     "E-F7": "Bias could affect ICLR 2023 acceptance predictions."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2551,7 +2653,15 @@
      "E-F7",
      "E-F13",
      "E-F18"
-    ]
+    ],
+    "link_reasons": {
+     "E-F4": "Possible training-data contamination could inflate the acceptance prediction scores.",
+     "E-F5": "Possible contamination could inflate NeurIPS acceptance accuracy.",
+     "E-F6": "Possible contamination could inflate ICLR 2022 acceptance accuracy.",
+     "E-F7": "Possible contamination could inflate ICLR 2023 acceptance accuracy.",
+     "E-F13": "Possible contamination could inflate the correlation with human scores.",
+     "E-F18": "Possible contamination could inflate the backend model acceptance scores."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2590,7 +2700,14 @@
      "E-F6",
      "E-F7",
      "E-F9"
-    ]
+    ],
+    "link_reasons": {
+     "E-F4": "A small initial memory may limit reference diversity behind the acceptance results.",
+     "E-F5": "A small initial memory may limit the NeurIPS acceptance results.",
+     "E-F6": "A small initial memory may limit the ICLR 2022 acceptance results.",
+     "E-F7": "A small initial memory may limit the ICLR 2023 acceptance results.",
+     "E-F9": "The memory ablation shows memory matters, so its limited size is a relevant constraint."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2628,7 +2745,16 @@
      "E-F3",
      "E-F8",
      "E-F12"
-    ]
+    ],
+    "link_reasons": {
+     "E-F1": "Superficial historical human reviews weaken the human baseline in the quality comparison.",
+     "E-F3": "Superficial human reviews weaken the baseline in the expert preference comparison.",
+     "E-F8": "Memory built from shallow human reviews could affect persona-based prediction.",
+     "E-F12": "Shallow human reviews limit what expertise personas can learn."
+    },
+    "link_doubts": {
+     "E-F8": "The link is indirect: persona choice is not obviously tied to review superficiality."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2667,7 +2793,14 @@
      "E-F3",
      "E-F4",
      "E-F14"
-    ]
+    ],
+    "link_reasons": {
+     "E-F1": "Even a top ranking against humans does not justify replacing reviewers.",
+     "E-F2": "Win rates over humans do not justify replacing reviewers.",
+     "E-F3": "Expert preference for GAR does not justify replacing reviewers.",
+     "E-F4": "Acceptance prediction accuracy is still imperfect, so human oversight is needed.",
+     "E-F14": "Human-like style ratings do not replace human judgment."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2703,7 +2836,11 @@
     "applies_to": [
      "E-F17",
      "E-F18"
-    ]
+    ],
+    "link_reasons": {
+     "E-F17": "Lower human-likeness ratings for open-weight models match the slightly lower quality noted.",
+     "E-F18": "Lower acceptance F1 for open-weight models matches the slightly lower quality noted."
+    }
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2746,7 +2883,19 @@
      "E-F3",
      "E-F13",
      "E-F14"
-    ]
+    ],
+    "link_reasons": {
+     "Q-Q3": "The claim answers that LLM reviews can be human-like compared with human reviews.",
+     "Q-Q4": "The claim is about human-like feedback, not acceptance prediction.",
+     "E-F1": "GAR ranking first in pairwise judgments backs the human-like feedback claim.",
+     "E-F2": "GAR winning against human reviews backs the human-like feedback claim.",
+     "E-F3": "Expert preferences for GAR over human reviews back the claim.",
+     "E-F13": "High score correlation with human reviewers backs the claim of human-like feedback.",
+     "E-F14": "High human-likeness ratings back the claim directly."
+    },
+    "link_doubts": {
+     "Q-Q4": "This claim concerns the quality of feedback, not acceptance prediction, so the link to Q4 looks misplaced."
+    }
    },
    "author": "sol (rewritten by Claude Sonnet 5.5 at JP's request)",
    "how": "claim rewrite 2026-11-28, approved by JP; not rechecked by the decision models",
@@ -2775,7 +2924,16 @@
     "supports": [
      "E-F4",
      "E-F18"
-    ]
+    ],
+    "link_reasons": {
+     "Q-Q3": "Acceptance prediction is only a loose proxy for review quality versus human reviewers.",
+     "Q-Q4": "The claim states that LLM agents can predict acceptance decisions, answering the question.",
+     "E-F4": "Higher F1 than baselines and a human benchmark supports acceptance prediction ability.",
+     "E-F18": "Strong F1 across backend models supports the acceptance prediction claim."
+    },
+    "link_doubts": {
+     "Q-Q3": "The claim is about predicting acceptance, not about comparing review quality with humans."
+    }
    },
    "author": "sol (rewritten by Claude Sonnet 5.5 at JP's request)",
    "how": "claim rewrite 2026-11-28, approved by JP; not rechecked by the decision models",
@@ -2807,7 +2965,19 @@
      "E-F4",
      "E-F17",
      "E-F18"
-    ]
+    ],
+    "link_reasons": {
+     "Q-Q3": "The claim concludes LLM review quality is close to human quality, answering the comparison.",
+     "Q-Q4": "The claim is about review quality, not acceptance prediction accuracy.",
+     "E-F1": "GAR ranking above human reviewers supports near-human quality.",
+     "E-F3": "Expert preferences ranking GAR above humans support near-human quality.",
+     "E-F4": "Acceptance F1 above a human benchmark supports approaching human standards.",
+     "E-F17": "GPT-4o scoring highest in human-likeness supports the claim that it produced the best results.",
+     "E-F18": "GPT-4o leading on acceptance F1 supports the claim that it was best."
+    },
+    "link_doubts": {
+     "Q-Q4": "The claim is mainly about quality, so the link to the acceptance question looks loose."
+    }
    },
    "author": "sol (rewritten by Claude Sonnet 5.5 at JP's request)",
    "how": "claim rewrite 2026-11-28, approved by JP; not rechecked by the decision models",
@@ -2836,7 +3006,16 @@
      "E-F17",
      "E-F18",
      "E-F19"
-    ]
+    ],
+    "link_reasons": {
+     "Q-Q4": "Open-weight and proprietary models both predicting acceptance bears on the question.",
+     "E-F17": "Open-weight models producing human-like reviews at lower ratings supports model-agnostic use.",
+     "E-F18": "Open-weight models predicting acceptance with similar performance supports model-agnostic use.",
+     "E-F19": "Reported runtime for Llama-3.1 shows an open-weight model can run the framework locally."
+    },
+    "link_doubts": {
+     "Q-Q4": "The claim is about model flexibility rather than the accuracy of acceptance prediction."
+    }
    },
    "author": "sol (rewritten by Claude Sonnet 5.5 at JP's request)",
    "how": "claim rewrite 2026-11-28, approved by JP; not rechecked by the decision models",

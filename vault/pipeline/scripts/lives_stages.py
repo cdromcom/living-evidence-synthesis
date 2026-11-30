@@ -160,7 +160,7 @@ def _dispatch(M, key, reqs, mode, cap_frac=1.0):
     res = {k: L.Res(**v) for k, v in json.loads(f.read_text()).items()}; actual = 0.0
     for r in reqs:
         x = res.get(r.id) or L.Res(r.id, False, err='missing'); c = L.cost(r.model, x.tin, x.tout, batch); actual += c
-        cl.record(M.m['run_id'], key, r.model, st.get('prompt', 'pipeline/prompts/draft-nodes-v5.md'), provider=L.provider_of(r.model), citekey=r.id.split('__')[0], effort=r.effort, tokens_in=x.tin, tokens_out=x.tout, output_text=x.text or None, notes=f'mode={mode}; cost_usd={c:.4f}; finish={x.finish}; err={x.err}')
+        cl.record(M.m['run_id'], key, r.model, st.get('prompt', 'pipeline/prompts/draft-nodes-v6.md'), provider=L.provider_of(r.model), citekey=r.id.split('__')[0], effort=r.effort, tokens_in=x.tin, tokens_out=x.tout, output_text=x.text or None, notes=f'mode={mode}; cost_usd={c:.4f}; finish={x.finish}; err={x.err}')
     with M.lock: M.m['spent_usd'] = round(M.m['spent_usd'] + actual, 4); st.update(status='done', actual_usd=round(actual, 4), ended=now()); M.save()
     M.event(f"stage {key}: done, actual ${actual:.3f} (worst case ${worst:.2f}); total spent ${M.m['spent_usd']:.2f} of ${M.m['cap_usd']:.2f}")
     if M.m['spent_usd'] > M.m['cap_usd']: raise Halt('spend passed the cap')
@@ -205,7 +205,22 @@ def card_text(M, ck, part='all'):
 
 
 # ---------------------------------------------------------------- writing-rules check
-def writing_rules(node, card_nums):
+REQUIRE_LINK_REASONS = False   # set True by stage_draft (prompt draft-nodes-v6): every link of a node needs a one-line reason (JP, 2026-11-30)
+LINK_KEYS = ('answers_QUE', 'supports_EVD', 'supports', 'applies_to')
+
+
+def links_of(node):
+    return [x for k in LINK_KEYS for x in (node.get(k) or [])]
+
+
+def link_reasons_check(node):
+    """{'ok', 'missing': ids with no reason, 'bad': ids whose reason is not one plain sentence of 15 to 160 characters without an em dash}."""
+    lr = node.get('link_reasons') or {}; miss = [x for x in links_of(node) if not str(lr.get(x, '')).strip()]
+    bad = [x for x in links_of(node) if str(lr.get(x, '')).strip() and (not 15 <= len(str(lr[x]).strip()) <= 160 or '\u2014' in str(lr[x]) or str(lr[x]).strip().count('. ') >= 1)]
+    return {'ok': not miss and not bad, 'missing': miss, 'bad': bad}
+
+
+def writing_rules(node, card_nums, need_reasons=None):
     """The writing-rules check (called lint until 2026-11-26): free and deterministic. EVD at most 247 characters, every number in the statement is on the card, parentheses, capitals; no reading-grade limit since JP's decision on 2026-11-26; QUE ends with a question mark; the others have a quote."""
     out = {}; t = node.get('type'); txt = node.get('statement') or node.get('title') or node.get('limitation') or ''
     out['chars'] = len(txt)
@@ -221,8 +236,9 @@ def writing_rules(node, card_nums):
         out['single_focus'] = not re.search(r'\ball (two|three|four|five)\b|\bboth\b|;|,\s+(and|but)\b|\bbut not\b|\band (also )?(predict|detect|identify|reduce|lower|raise|improve)', txt, re.I)
     if t in ('CLM', 'CVT', 'EVD'): out['has_quote'] = bool((node.get('quote') or '').strip())
     if t == 'EVD' and node.get('tier') == 'primary': out['links_to_question'] = bool(node.get('answers_QUE'))
+    if (REQUIRE_LINK_REASONS if need_reasons is None else need_reasons) and links_of(node): out['link_reasons_ok'] = link_reasons_check(node)['ok']
     out['no_emdash'] = '\u2014' not in ' '.join(str(v) for v in node.values() if isinstance(v, str))   # JP's writing rule: no em dashes in written text
-    out['pass'] = all([out['no_emdash'], out.get('length_ok', True), not out.get('numbers_not_on_card'), out.get('parentheses_ok', True), out.get('caps_ok', True), out.get('question_ok', True), out.get('has_quote', True), out.get('links_to_question', True), out.get('no_statistics', True), out.get('single_focus', True)]); return out
+    out['pass'] = all([out['no_emdash'], out.get('length_ok', True), not out.get('numbers_not_on_card'), out.get('parentheses_ok', True), out.get('caps_ok', True), out.get('question_ok', True), out.get('has_quote', True), out.get('links_to_question', True), out.get('link_reasons_ok', True), out.get('no_statistics', True), out.get('single_focus', True)]); return out
 
 
 def card_numbers(M, ck):
@@ -427,20 +443,22 @@ def rework_low_scores(M, data, evd, dm_evd, cn, mode):
 
 
 def stage_draft(M, mode):
+    global REQUIRE_LINK_REASONS
+    REQUIRE_LINK_REASONS = True   # prompt draft-nodes-v6 asks for a one-line reason for every link
     key = 'draft'; st = M.m['stage_log'].setdefault(key, {})
     if st.get('status') == 'done': return
-    papers = [ck for ck, p in M.m['papers'].items() if not p.get('failed') and 'picost' in p.get('stages', {})]; rng = random.Random(M.m['run_id'] + 'draft'); sys0 = prompt('draft-nodes-v5.md'); sys1 = prompt('critique-revise-v5.md'); sys2 = prompt('vote-v2.md'); sys3 = prompt('node-detail-check-v1.md')
+    papers = [ck for ck, p in M.m['papers'].items() if not p.get('failed') and 'picost' in p.get('stages', {})]; rng = random.Random(M.m['run_id'] + 'draft'); sys0 = prompt('draft-nodes-v6.md'); sys1 = prompt('critique-revise-v5.md'); sys2 = prompt('vote-v2.md'); sys3 = prompt('node-detail-check-v1.md')
     cards = {ck: card_text(M, ck, 'primary') for ck in papers}; rest = {ck: card_text(M, ck, 'rest') for ck in papers}; full = {ck: card_text(M, ck, 'all') for ck in papers};   # the claim check reads the whole extraction, not just the primary part
     cn = {ck: card_numbers(M, ck) for ck in papers}; cn_all = cn; data = {ck: {'authors': {}} for ck in papers}
     # round 0: the authors draft in parallel from the same card (one author, or several)
     reqs = [L.Req(f'{ck}__r0-{a}', m, f'Extraction:\n{cards[ck]}\n\nWrite the nodes now.', sys0, None, e, 9000) for ck in papers for a, m, e in AUTHORS]
     reqs += [L.Req(f'{ck}__single', AUTHORS[0][1], f'Extraction:\n{rest[ck]}\n\nWrite the nodes now. Write nodes only for the findings, questions, claims and caveats given here (the primary findings are drafted elsewhere; link to them by their ids, "E-" plus the source id).', sys0, None, AUTHORS[0][2], 20000) for ck in papers]   # everything except the primary EVDs: one model, one draft (JP, 2026-11-25)
-    st['prompt'] = 'pipeline/prompts/draft-nodes-v5.md'; M.m['evd_rules_prompt'] = 'draft-nodes-v5'; r0 = dispatch(M, 'draft_r0', reqs, mode)
+    st['prompt'] = 'pipeline/prompts/draft-nodes-v6.md'; M.m['evd_rules_prompt'] = 'draft-nodes-v6'; r0 = dispatch(M, 'draft_r0', reqs, mode)
     for ck in papers:
         for a, _, _ in AUTHORS:
-            j = safe_json(r0.get(f'{ck}__r0-{a}') or L.Res('', False)); nodes = nodes_of(j); data[ck]['authors'][a] = {'r0': nodes, 'r0_writing_rules': {i: writing_rules(n, cn[ck]) for i, n in nodes.items()}}
+            j = safe_json(r0.get(f'{ck}__r0-{a}') or L.Res('', False)); nodes = nodes_of(j); data[ck]['authors'][a] = {'r0': nodes, 'r0_writing_rules': {i: writing_rules(n, cn[ck]) for i, n in nodes.items()}, 'dropped_links': (j or {}).get('dropped_links', [])}
     for ck in papers:
-        sj = nodes_of(safe_json(r0.get(f'{ck}__single') or L.Res('', False))); data[ck]['single'] = {'author': AUTHORS[0][0], 'nodes': sj, 'writing_rules': {i: writing_rules(n, cn_all[ck]) for i, n in sj.items()}, 'failed': not sj}
+        sj = nodes_of(safe_json(r0.get(f'{ck}__single') or L.Res('', False))); data[ck]['single'] = {'author': AUTHORS[0][0], 'nodes': sj, 'dropped_links': (safe_json(r0.get(f'{ck}__single') or L.Res('', False)) or {}).get('dropped_links', []), 'writing_rules': {i: writing_rules(n, cn_all[ck]) for i, n in sj.items()}, 'failed': not sj}
     if DEBATE:
         # round 1: each critic sees all drafts (anonymous, shuffled) with writing-rules check results and revises; a critic who is not an author adds a version of its own
         reqs = []; order = {}

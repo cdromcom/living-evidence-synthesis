@@ -16,7 +16,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import config as C, call_logger as cl, llm_batch as L, que_scope as QS, citekey_resolver as CR, write_src as WS
 
-STAGE = 'question_tier'; PROMPT_FILE = 'pipeline/prompts/que-tier-v2.md'; ROLE = C.ROLES['question_tier']; MODEL = C.role_model(ROLE); EFFORT = C.role_effort(ROLE, 'medium'); MAX_TOKENS = 4000
+STAGE = 'question_tier'; PROMPT_FILE = 'pipeline/prompts/que-tier-v2.md'; ROLE = C.ROLES['question_tier']; MODEL = C.role_model(ROLE); EFFORT = C.role_effort(ROLE, 'medium'); MAX_TOKENS = 16000
 NAME = {'p': 'primary', 's': 'secondary', 't': 'tertiary'}
 
 

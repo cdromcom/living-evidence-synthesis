@@ -16,7 +16,7 @@ import csv, html, json, subprocess, sys
 from datetime import datetime
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import call_logger as cl, que_scope as QS, node_review as NR
+import re, call_logger as cl, que_scope as QS, node_review as NR, caption_match as CM
 
 FIELD = NR.FIELD
 HEAD = ['paper', 'type', 'id', 'text', 'quote', 'page', 'links', 'checks', 'JP: content accurate? (yes / partly / no)', 'JP: corrected text', 'JP: note']
@@ -40,24 +40,30 @@ def _images(pdir, n):
 
 
 def rows(M):
-    out = []
+    out = []; flagged = {}
     for ck, p in M.m['papers'].items():
         f = M.dir / ck / 'drafts.json'
         if p.get('failed') or not f.exists(): continue
         d = json.loads(f.read_text(encoding='utf-8')); nodes = {i: v['node'] for i, v in d['finals'].items()}; kept = _kept(M, ck, nodes)
+        if ck not in flagged: flagged[ck] = CM.flagged_labels(M.dir / ck)
         for nid, v in sorted(d['finals'].items(), key=lambda kv: ('QUE CLM EVD CVT'.split().index(kv[1]['node']['type']), kv[0])):
             if nid not in kept: continue
             n = v['node']; links = []
-            if n.get('answers_QUE'): links.append('answers ' + '; '.join(f'{q}: {_title(nodes, q)}' for q in n['answers_QUE']))
-            if n.get('supports_EVD'): links.append('supports evidence ' + ', '.join(n['supports_EVD']))
-            if n.get('supports'): links.append('supported by evidence ' + ', '.join(n['supports']))
-            if n.get('applies_to'): links.append('applies to evidence ' + ', '.join(n['applies_to']))
+            lr = n.get('link_reasons') or {}; ld = n.get('link_doubts') or {}; rs_ = lambda x: (f' (why: {lr[x]})' if lr.get(x) else '') + (f' [DOUBT: {ld[x]}]' if ld.get(x) else '')   # the one-line reason of each link (draft-nodes-v6)
+            if n.get('answers_QUE'): links.append('answers ' + '; '.join(f'{q}: {_title(nodes, q)}{rs_(q)}' for q in n['answers_QUE']))
+            if n.get('supports_EVD'): links.append('supports evidence ' + ', '.join(f'{e}{rs_(e)}' for e in n['supports_EVD']))
+            if n.get('supports'): links.append('supported by evidence ' + ', '.join(f'{e}{rs_(e)}' for e in n['supports']))
+            if n.get('applies_to'): links.append('applies to evidence ' + ', '.join(f'{e}{rs_(e)}' for e in n['applies_to']))
+            cited = {f"{'Table' if w.lower().startswith('t') else 'Figure'} {num}" for w, num in re.findall(r'\b(Tables?|Figures?|Fig\.)\s+(\d+)', ' '.join(str(n.get(k, '')) for k in ('statement', 'quote', 'limitation', 'title')))}
+            flag = sorted(cited & flagged.get(ck, set()))
+            if flag: links.append('CAPTION CHECK: ' + ', '.join(flag) + ' flagged (the crop and the caption did not match for a majority of the 3 embedding models; look at the source crop)')
             out.append({'paper': ck, 'type': n['type'], 'id': nid, 'text': n.get(FIELD[n['type']], ''), 'quote': n.get('quote') or n.get('original_wording') or '', 'page': n.get('page') or '', 'links': ' | '.join(links), 'checks': NR.checks_of(v),
                         'images': _images(M.dir / ck, n), 'dec': n.get('jp_content') or {}})
     return out
 
 
 def write(M):
+    CM.run_for_run(M)   # JP, 2026-11-30: the 3-model caption check runs before the page is made, so the flags are shown next to the nodes that cite those tables and figures
     rs = rows(M); tsv = M.dir / 'content_verification.tsv'
     with open(tsv, 'w', newline='', encoding='utf-8') as fh:
         w = csv.writer(fh, delimiter='\t'); w.writerow(HEAD)

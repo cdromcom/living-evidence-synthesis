@@ -49,7 +49,7 @@ check('numbers-list check: 89% in the statement matches 0.89 in the list', R.num
 check('the paper limit is 3 (4 on days JP sets it aside) and the review gate lists unreviewed batches', R.MAX_PAPERS in (3, 4) and isinstance(R.unreviewed_batches(), list))
 check('quality signals: two raters (Neon and Opus 5.5, both medium) with a Sol adjudicator, cascade mode off, the maximum-accuracy mode off, the adjudicator prompt there', len(S.RATERS) == 2 and S.RATERS[0][1:] == ('gemini-4-neon', 'medium') and S.RATERS[1][1:] == ('claude-opus-5-5', 'medium') and S.QS_ADJ['model'] == 'gpt-6.2-sol' and not S.QS_CASCADE and not S.QS_MAX and (V / 'pipeline/prompts/adjudicate-signals-v1.md').exists())
 check('drafting: one author (Sol), no debate (no critique, vote or tiebreak), node check Neon', [x[1] for x in S.AUTHORS] == ['gpt-6.2-sol'] and not S.DEBATE and [x[1] for x in S.NODE_CHECK] == ['gemini-4-neon'])
-for n in ('draft-nodes-v4', 'draft-nodes-v5', 'critique-revise-v4', 'critique-revise-v5', 'evd-rework-v3', 'vote-v1', 'vote-v2', 'node-detail-check-v1', 'rate-signals-v1', 'rate-signals-v2', 'rate-signals-v3', 'vision-check-v3'): check(f'prompt {n}', (V / 'pipeline/prompts' / f'{n}.md').exists())
+for n in ('draft-nodes-v4', 'draft-nodes-v5', 'draft-nodes-v6', 'critique-revise-v4', 'critique-revise-v5', 'evd-rework-v3', 'vote-v1', 'vote-v2', 'node-detail-check-v1', 'rate-signals-v1', 'rate-signals-v2', 'rate-signals-v3', 'vision-check-v3'): check(f'prompt {n}', (V / 'pipeline/prompts' / f'{n}.md').exists())
 check('rate-signals prompt has the signals placeholder', '{SIGNALS}' in (V / 'pipeline/prompts/rate-signals-v1.md').read_text())
 _v3 = (V / 'pipeline/prompts/rate-signals-v3.md').read_text(); _v2 = (V / 'pipeline/prompts/rate-signals-v2.md').read_text()
 check('rate-signals-v3 asks for a confidence (high, medium, low) in the output, has the signals placeholder, and v2 was not overwritten', '"confidence"' in _v3 and '`low`' in _v3 and '{SIGNALS}' in _v3 and 'confidence' not in _v2)
@@ -173,7 +173,7 @@ BAD_CHANGES = False
 def run_draft(authors, critics, voters, node_check, tiebreak, debate=True, dm_scores=None):
     """stage_draft on one finding with canned answers: returns (drafts.json content, requests by stage)."""
     seen = {}; stm = lambda r: r.id.split('__', 1)[1]
-    node = lambda txt: {'id': 'E-F1', 'type': 'EVD', 'tier': 'primary', 'source_id': 'F1', 'answers_QUE': ['Q1'], 'statement': txt, 'quote': 'Model A scored 71.4%'}
+    node = lambda txt: {'id': 'E-F1', 'type': 'EVD', 'tier': 'primary', 'source_id': 'F1', 'link_reasons': {'Q1': 'Reports how Model A scored on the task the question asks about'}, 'answers_QUE': ['Q1'], 'statement': txt, 'quote': 'Model A scored 71.4%'}
     que = {'id': 'Q1', 'type': 'QUE', 'statement': 'How well does Model A do?', 'quote': 'x'}
     def fake(M, key, reqs, mode, cap_frac=1.0):
         seen.setdefault(key, []).extend(reqs); out = {}
@@ -322,6 +322,29 @@ with _tf.TemporaryDirectory() as _d2:
     QS.FILE.write_text(json.dumps({'smithTest2026': {'run': 'R1', 'paper_folder': 'P1', 'confirmed_by': None, 'questions': {'Q-Q1': {'tier': 'primary'}}}}), encoding='utf-8')
     check('question tier review: a proposal nobody confirmed does not count (tiers() is None; tiers_for() too) and the run is not confirmed', QS.tiers('smithTest2026') is None and QS.tiers_for('other', 'R1', 'P1') is None and not QT.all_confirmed(_M)[0])
     QT.WS.load_inputs = _fi; QS.FILE = _real
+_lr_ok = {'id': 'E-F1', 'type': 'EVD', 'tier': 'primary', 'statement': 'Model A scored higher than Model B', 'quote': 'q', 'answers_QUE': ['Q-Q1'], 'link_reasons': {'Q-Q1': 'Compares two models on the accuracy the question asks about'}}
+_lr_no = dict(_lr_ok, link_reasons={}); _lr_long = dict(_lr_ok, link_reasons={'Q-Q1': 'Too short'})
+import lives_stages as _LS
+check('link reasons: a link with a one-line reason passes; a link with no reason, or with a reason that is too short, fails the writing-rules check when reasons are required; old drafts are not held to it', _LS.writing_rules(_lr_ok, set(), True)['pass'] and not _LS.writing_rules(_lr_no, set(), True)['pass'] and not _LS.writing_rules(_lr_long, set(), True)['pass'] and _LS.writing_rules(_lr_no, set(), False)['pass'] and _LS.link_reasons_check(_lr_no)['missing'] == ['Q-Q1'])
+import screen_papers as SP, caption_match as CM, numpy as _np, fitz as _fz
+with _tf.TemporaryDirectory() as _d4:
+    _f = Path(_d4) / 'cands.csv'; _f.write_text('Title,Summary,Published Date,DOI\nA paper on LLM peer review,An LLM writes reviews,2024,10.1/a\nHow to bake bread,Flour and water,2020,10.1/b\n', encoding='utf-8')
+    _tabs = SP.read_tabs(_f); _ps = SP.papers_of(_tabs[_f.stem])
+    check('screening: a csv with Title, Summary and Published Date columns is read as candidates with title, abstract and year', len(_ps) == 2 and _ps[0]['abstract'] == 'An LLM writes reviews' and _ps[0]['year'] == '2024' and _ps[0]['doi'] == '10.1/a')
+    _e0 = SP.embed_missing, SP.vectors
+    SP.embed_missing = lambda t: None
+    _seeds = ['seed one', 'seed two', 'seed three', 'seed four']; _c = ['near', 'far', 'middle']
+    def _vec(texts, a=_np.array([[1, 0], [0.98, 0.2], [0.95, 0.31], [0.9, 0.44]], dtype=float)):
+        rows = {'seed one': a[0], 'seed two': a[1], 'seed three': a[2], 'seed four': a[3], 'near': _np.array([0.99, 0.14]), 'far': _np.array([0.0, 1.0]), 'middle': _np.array([0.6, 0.8])}
+        m = _np.stack([rows[t] / _np.linalg.norm(rows[t]) for t in texts]); return {n: m for n, *_ in SP.MODELS}
+    SP.vectors = _vec; _res, _th, _ = SP.score(_c, _seeds)
+    check('screening: the candidate close to the seeds gets 3 of 3 votes (include), the one far from them 0 (exclude); ranked by margin over the thresholds', _res[0]['decision'] == 'include' and _res[0]['votes'] == 3 and _res[1]['decision'] == 'exclude' and _res[0]['score'] > _res[2]['score'] > _res[1]['score'], str(_res))
+    SP.embed_missing, SP.vectors = _e0
+_doc = _fz.open(); _pg = _doc.new_page(); _pg.insert_text((72, 100), 'Table 1: First table of results'); _pg.insert_text((72, 300), 'Figure 2. A figure of curves'); 
+check('caption matching: the table and figure captions of a PDF are found by their label lines', CM.labels(_doc) == [('table', '1'), ('figure', '2')], str(CM.labels(_doc)))
+with _tf.TemporaryDirectory() as _d5:
+    (Path(_d5) / 'caption_check.json').write_text(json.dumps({'summary': {'flagged': ['Figure 18', 'Table 3']}}), encoding='utf-8')
+    check('caption matching: the flagged labels of a paper are read back (and none when the check was not run)', CM.flagged_labels(_d5) == {'Figure 18', 'Table 3'} and CM.flagged_labels(Path(_d5) / 'nope') == set())
 check('tool grouping: the Tools list is found and numbered; a list of fewer than three lines is left alone', len(_l) == 3 and ST.tool_lines('- **Tools.**\n  - **A.** a\n  - **B.** b\n') == [])
 _g = ST.parse('{"groups":[{"type":"LLMs","items":[3]},{"type":"Datasets","items":[1,2]}]}', 3)
 _r = ST.rebuild(_t, _g)
