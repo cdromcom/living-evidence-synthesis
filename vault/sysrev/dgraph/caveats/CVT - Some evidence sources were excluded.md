@@ -11,7 +11,6 @@ appliesTo:
   - "[[sysrev/dgraph/evidence/EVD - GPT-4 scored higher overall but missed errors|EVD E-F6 · GPT-4 scored higher overall but missed errors]]"
   - "[[sysrev/dgraph/evidence/EVD - The smaller prompted model rarely detected errors|EVD E-F7 · The smaller prompted model rarely detected errors]]"
   - "[[sysrev/dgraph/evidence/EVD - Accurate citations outnumbered errors in the sample|EVD E-F11 · Accurate citations outnumbered errors in the sample]]"
-  - "[[sysrev/dgraph/evidence/EVD - Annotators marked more evidence than context sentences|EVD E-F13 · Annotators marked more evidence than context sentences]]"
 created: 2026-11-29
 updated: 2026-11-29
 nodeID: 01a22514-b6c5-7a86-af42-2829352c82c0
@@ -59,7 +58,6 @@ The study excluded citations whose relevant evidence appeared in tables, figures
 - [[sysrev/dgraph/evidence/EVD - GPT-4 scored higher overall but missed errors|EVD E-F6 · GPT-4 scored higher overall but missed errors]]
 - [[sysrev/dgraph/evidence/EVD - The smaller prompted model rarely detected errors|EVD E-F7 · The smaller prompted model rarely detected errors]]
 - [[sysrev/dgraph/evidence/EVD - Accurate citations outnumbered errors in the sample|EVD E-F11 · Accurate citations outnumbered errors in the sample]]
-- [[sysrev/dgraph/evidence/EVD - Annotators marked more evidence than context sentences|EVD E-F13 · Annotators marked more evidence than context sentences]]
 
 
 > [!info]- AI use: Gemini 4 Neon, GPT-6.2 Sol, Sonnet 5.5 · 2026-11-28 · not yet human-checked

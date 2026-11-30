@@ -8,7 +8,7 @@ An existing non-empty page that this script did not write is never overwritten. 
 import argparse, json, re, shutil, sys
 from datetime import datetime
 from pathlib import Path
-import config as C, node_names as N, src_layout as SL, call_logger as cl, write_src as WS, write_overarching_rq as RQ
+import que_scope as QS, config as C, node_names as N, src_layout as SL, call_logger as cl, write_src as WS, write_overarching_rq as RQ
 
 VAULT = C.VAULT
 DG = VAULT / 'sysrev' / 'dgraph'
@@ -191,7 +191,7 @@ def build(n, nodes, notes, ck, short, pic, pdf, pdir, run_id, nid, today, dry, c
 
 
 def main():
-    ap = argparse.ArgumentParser(description=__doc__.split('\n')[0]); ap.add_argument('run_id'); ap.add_argument('paper'); ap.add_argument('citekey'); ap.add_argument('--dry', action='store_true'); a = ap.parse_args()
+    ap = argparse.ArgumentParser(description=__doc__.split('\n')[0]); ap.add_argument('run_id'); ap.add_argument('paper'); ap.add_argument('citekey'); ap.add_argument('--dry', action='store_true'); ap.add_argument('--all-nodes', action='store_true', help='write every drafted node, not only those that connect to a primary question (que_scope.py)'); a = ap.parse_args()
     inp = WS.load_inputs(a.run_id, a.paper); pdir = inp['paper_dir']; pdf = str(inp['pdf']); dr = json.loads((pdir / 'drafts.json').read_text(encoding='utf-8')); pic = inp['picost']
     calls = [c for c in cl.read_calls(a.run_id) if c.get('citekey') == a.paper and not c['step'].startswith(('qs', 'src_', 'quote_check', 'checks_', 'verify'))]
     aud = SRC / 'src-audits' / f'{a.citekey}.audit.json'
@@ -200,6 +200,10 @@ def main():
     nodes = {}
     for k, v in dr['finals'].items():
         n = dict(v['node']); n['_author'] = v.get('author', ''); n['_detail_check'] = v.get('detail_check'); n['_dm'] = v.get('dm'); n['_rules'] = v.get('writing_rules'); n['_status'] = v.get('status'); n['_paper'] = a.paper; nodes[n['id']] = n
+    if not a.all_nodes:   # JP, 2026-11-30: only nodes that connect to a primary question get a page
+        tm = QS.tiers(a.citekey)
+        if tm is None: sys.exit(f'no question tiers for {a.citekey} in pipeline/config/que_tiers.json: run que_tier.py {a.run_id} {a.paper} {a.citekey} and have a human confirm the tiers, or pass --all-nodes')
+        kept, out_ = QS.scope(nodes, tm); nodes = {i: n for i, n in nodes.items() if i in kept}; print(f'{len(kept)} of {len(kept) + len(out_)} nodes connect to a primary question; left out: {sorted(out_)}')
     p = pic['paper']; short = SL.readable_title(p.get('authors', ''), p.get('year', ''), '').strip(' -') or a.citekey; today = datetime.now().strftime('%Y-%m-%d'); res = {'written': 0, 'replaced_empty': 0, 'kept_ours': 0, 'skipped_foreign': [], 'screenshots': 0}
     for i, n in nodes.items():
         if n['type'] in ('EVD', 'CVT') and (notes.get(i) or {}).get('headline'): n['headline'] = notes[i]['headline']

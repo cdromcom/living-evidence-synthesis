@@ -3,9 +3,9 @@
  "citekey": "bougieGenerativeAdversarialReviews2024a",
  "citekey_resolution": {
   "citekey": "bougieGenerativeAdversarialReviews2024a",
-  "how": "vault-pattern",
-  "doi": "",
-  "evidence": "first author, title words and year match an existing key",
+  "how": "given",
+  "doi": "10.48550/arxiv.2412.10415",
+  "evidence": "passed with --citekey",
   "meta": {
    "doi": "10.48550/arxiv.2412.10415",
    "arxiv_id": "2412.10415",
@@ -29,7 +29,7 @@
  "prompt": {
   "id": "src-write-v3",
   "file": "pipeline/prompts/src-write-v3.md",
-  "sha256": "726a61368cafcb4f1adf5425780b40a528c5ee112e9c57c6ad0d7963847e5992",
+  "sha256": "6326910a3404a00a8d4a86134f9e9d109966698970579d94b2d94cec1289a2c8",
   "saved_answer": true
  },
  "judge": {
@@ -45,13 +45,14 @@
   "tokens_out": 0,
   "usd_batch_price": 0.0,
   "judge_usd_batch_price": 0.0,
+  "tools_usd_batch_price": 0.0,
   "seconds_submit_to_answer": null
  },
- "date_utc": "2026-11-29T09:44:46+00:00",
+ "date_utc": "2026-11-30T07:02:38+00:00",
  "summary": {
-  "flags_for_human_examination": 28,
+  "flags_for_human_examination": 26,
   "numbers": {
-   "found_in_paper": 109,
+   "found_in_paper": 102,
    "found_in_extraction_only": 3
   },
   "quotes": {
@@ -62,7 +63,7 @@
   "nodes_not_linked": [],
   "tables": [
    {
-    "line": 40,
+    "line": 37,
     "status": "checked",
     "matched": 23,
     "cells": 23
@@ -70,17 +71,60 @@
   ],
   "style_flags": 4,
   "cited_numbers": {
-   "uncited": 6,
+   "uncited": 5,
    "ok": 13,
-   "not_on_cited_page": 18
+   "not_on_cited_page": 17
   },
   "copied_tables": 1,
   "summary_words": 109,
   "writing_rules_pass": true,
   "embeds": {
-   "resolved": 13
+   "resolved": 12
   }
  },
+ "scope": {
+  "kept": [
+   "C-C1a",
+   "C-C1b",
+   "C-C2",
+   "C-C3",
+   "E-F1",
+   "E-F10",
+   "E-F11",
+   "E-F13",
+   "E-F14",
+   "E-F15",
+   "E-F16",
+   "E-F17",
+   "E-F18",
+   "E-F19",
+   "E-F2",
+   "E-F3",
+   "E-F4",
+   "E-F5",
+   "E-F6",
+   "E-F7",
+   "E-F8",
+   "E-F9",
+   "Q-Q3",
+   "Q-Q4",
+   "V-V1",
+   "V-V2",
+   "V-V3",
+   "V-V4",
+   "V-V5",
+   "V-V6",
+   "V-V7"
+  ],
+  "left_out": [
+   "E-F12",
+   "E-F20",
+   "Q-Q2",
+   "Q-Q6"
+  ],
+  "rule": "QUE primary; EVD answers a primary QUE or supports a kept EVD; CLM answers a primary QUE or is supported by a kept EVD; CVT applies to a kept EVD"
+ },
+ "tools_grouping": null,
  "flags_for_human_examination": [
   {
    "kind": "number",
@@ -159,11 +203,6 @@
   },
   {
    "kind": "citation",
-   "what": "number(s) ['2022', '0.63'] not printed in ['Table 6, p. 14']",
-   "context": "With the cutoff, expert acceptance F1 on ICLR 2022 was 0.63 versus 0.64 for intermediate personas (Table 6, p. 14)."
-  },
-  {
-   "kind": "citation",
    "what": "number(s) ['0.78', '0.72', '0.62'] not printed in ['Figure 4, p. 15']",
    "context": "GAR’s reported correlations were 0.78 for presentation, 0.72 for soundness, and 0.62 for contribution (Figure 4, p. 15)."
   },
@@ -213,11 +252,6 @@
    "context": "For acceptance prediction, GPT-4o led the tested backends and scored 0.71 to 0.73 F1 without the cutoff, versus 0.68 to 0.71 with it (Table 9, p. 17)."
   },
   {
-   "kind": "citation",
-   "what": "sentence with number(s) ['3,797', '2023', '1,000', '2,797', '5,', '5.3', '12'] has no table, figure or page citation",
-   "context": "Of 3,797 ICLR 2023 reports, 1,000 were held out for testing, while reviews of the other 2,797 initialized GAR’s memory (Section 5, p. 9; Section 5.3, pp. 11–12)."
-  },
-  {
    "kind": "judge",
    "what": "the Neon judge was not run (offline regeneration from a saved answer)"
   }
@@ -237,7 +271,6 @@
     "E-F1",
     "E-F10",
     "E-F11",
-    "E-F12",
     "E-F13",
     "E-F14",
     "E-F15",
@@ -246,7 +279,6 @@
     "E-F18",
     "E-F19",
     "E-F2",
-    "E-F20",
     "E-F3",
     "E-F4",
     "E-F5",
@@ -254,10 +286,8 @@
     "E-F7",
     "E-F8",
     "E-F9",
-    "Q-Q2",
     "Q-Q3",
     "Q-Q4",
-    "Q-Q6",
     "V-V1",
     "V-V2",
     "V-V3",
@@ -900,44 +930,6 @@
      12
     ],
     "context": "- [[E-F7]] **The cutoff raised ICLR acceptance scores.** Primary evidence. For ICLR 2023 acceptance, balanced accuracy was 0.70 with the cutoff and 0.66 without it, match"
-   },
-   {
-    "number": "2022",
-    "status": "found_in_paper",
-    "pdf_pages": [
-     2,
-     7,
-     9,
-     13,
-     15,
-     20,
-     24,
-     25
-    ],
-    "context": "- [[E-F12]] **Expert personas improved balanced accuracy, not every metric.** Primary evidence, not yet confirmed by a human. Expert personas beat novice and intermediate"
-   },
-   {
-    "number": "0.63",
-    "status": "found_in_paper",
-    "pdf_pages": [
-     12,
-     13,
-     14,
-     16,
-     17
-    ],
-    "context": "- [[E-F12]] **Expert personas improved balanced accuracy, not every metric.** Primary evidence, not yet confirmed by a human. Expert personas beat novice and intermediate"
-   },
-   {
-    "number": "0.64",
-    "status": "found_in_paper",
-    "pdf_pages": [
-     12,
-     13,
-     14,
-     17
-    ],
-    "context": "- [[E-F12]] **Expert personas improved balanced accuracy, not every metric.** Primary evidence, not yet confirmed by a human. Expert personas beat novice and intermediate"
    },
    {
     "number": "0.78",
@@ -1652,56 +1644,6 @@
      20
     ],
     "context": "- [[E-F19]] **Only one backend had reported timing.** Secondary evidence, not yet confirmed by a human. A Llama-3.1 (8b) run took about 20 minutes on one NVIDIA A100 40 G"
-   },
-   {
-    "number": "3,797",
-    "status": "found_in_paper",
-    "pdf_pages": [
-     9
-    ],
-    "context": "- [[E-F20]] **The test reports stayed out of memory.** Tertiary evidence. Of 3,797 ICLR 2023 reports, 1,000 were held out for testing, while reviews of the other 2,797 in"
-   },
-   {
-    "number": "2023",
-    "status": "found_in_paper",
-    "pdf_pages": [
-     1,
-     2,
-     3,
-     6,
-     7,
-     9,
-     10,
-     11,
-     14,
-     17,
-     19,
-     20,
-     22,
-     23,
-     24,
-     25
-    ],
-    "context": "- [[E-F20]] **The test reports stayed out of memory.** Tertiary evidence. Of 3,797 ICLR 2023 reports, 1,000 were held out for testing, while reviews of the other 2,797 in"
-   },
-   {
-    "number": "1,000",
-    "status": "found_in_paper",
-    "pdf_pages": [
-     11,
-     12,
-     14,
-     17
-    ],
-    "context": "- [[E-F20]] **The test reports stayed out of memory.** Tertiary evidence. Of 3,797 ICLR 2023 reports, 1,000 were held out for testing, while reviews of the other 2,797 in"
-   },
-   {
-    "number": "2,797",
-    "status": "found_in_paper",
-    "pdf_pages": [
-     11
-    ],
-    "context": "- [[E-F20]] **The test reports stayed out of memory.** Tertiary evidence. Of 3,797 ICLR 2023 reports, 1,000 were held out for testing, while reviews of the other 2,797 in"
    }
   ],
   "quotes": [
@@ -1800,7 +1742,7 @@
   },
   "tables": [
    {
-    "line": 40,
+    "line": 37,
     "status": "checked",
     "table": "8",
     "pdf_page": 16,
@@ -1827,12 +1769,12 @@
    },
    {
     "rule": "sentence_over_25_words",
-    "line": 52,
+    "line": 49,
     "detail": "26 words: For acceptance prediction, mean F1, which balances precision and recall, was 0.6"
    },
    {
     "rule": "sentence_over_25_words",
-    "line": 53,
+    "line": 50,
     "detail": "26 words: For NeurIPS acceptance, balanced accuracy, which weights accepted and rejected c"
    }
   ],
@@ -2089,22 +2031,6 @@
    {
     "status": "not_on_cited_page",
     "numbers": [
-     "2022",
-     "0.63",
-     "0.64"
-    ],
-    "missing": [
-     "2022",
-     "0.63"
-    ],
-    "cited": [
-     "Table 6, p. 14"
-    ],
-    "sentence": "With the cutoff, expert acceptance F1 on ICLR 2022 was 0.63 versus 0.64 for intermediate personas (Table 6, p. 14)."
-   },
-   {
-    "status": "not_on_cited_page",
-    "numbers": [
      "0.78",
      "0.72",
      "0.62"
@@ -2333,19 +2259,6 @@
      "Section 5, p. 9"
     ],
     "sentence": "The authors report averaging results over 20 independent runs but give no timing figures for the other backends (Section 5, p. 9)."
-   },
-   {
-    "status": "uncited",
-    "numbers": [
-     "3,797",
-     "2023",
-     "1,000",
-     "2,797",
-     "5,",
-     "5.3",
-     "12"
-    ],
-    "sentence": "Of 3,797 ICLR 2023 reports, 1,000 were held out for testing, while reviews of the other 2,797 initialized GAR’s memory (Section 5, p. 9; Section 5.3, pp. 11–12)."
    }
   ],
   "table_count": {
@@ -2362,12 +2275,6 @@
  "page_parts": {
   "quality_export": true,
   "node_notes": {
-   "Q-Q2": {
-    "type": "QUE",
-    "target": "sysrev/dgraph/questions/QUE - How does reviewer expertise affect the quality of LLM-generated peer reviews",
-    "label": "QUE Q-Q2 - How does reviewer expertise affect the quality of LLM-generated peer reviews",
-    "prose": "How does simulated reviewer expertise affect the quality of model-generated reviews?"
-   },
    "Q-Q3": {
     "type": "QUE",
     "target": "sysrev/dgraph/questions/QUE - How do LLM-generated peer reviews compare to human-generated peer reviews in quality",
@@ -2379,12 +2286,6 @@
     "target": "sysrev/dgraph/questions/QUE - How accurately can LLMs predict whether conferences will accept research reports",
     "label": "QUE Q-Q4 - How accurately can LLMs predict whether conferences will accept research reports",
     "prose": "How accurately can models predict whether conferences will accept research reports?"
-   },
-   "Q-Q6": {
-    "type": "QUE",
-    "target": "sysrev/dgraph/questions/QUE - How fair are human peer reviews of research reports",
-    "label": "QUE Q-Q6 - How fair are human peer reviews of research reports",
-    "prose": "How fair are human peer reviews of research reports?"
    },
    "E-F1": {
     "type": "EVD",
@@ -2441,14 +2342,6 @@
     "headline": "The cutoff raised ICLR acceptance scores",
     "level": "Primary evidence",
     "result": "For ICLR 2023 acceptance, balanced accuracy was 0.70 with the cutoff and 0.66 without it, matching the historical human benchmark without the cutoff (Table 3, p. 12). Acceptance F1 was 0.69 with the cutoff, 0.60 without it, and 0.49 for that human benchmark (Table 3, p. 12)."
-   },
-   "E-F12": {
-    "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - Expert personas improved balanced accuracy, not every metric",
-    "label": "EVD E-F12 - GAR predicting acceptance for NeurIPS and ICLR research reports got higher balanced accuracy with expert than with other fixed personas, but experts trailed intermediate personas with the threshold on ICLR 22 (F1 score 0.63 vs. 0.64).",
-    "headline": "Expert personas improved balanced accuracy, not every metric",
-    "level": "Primary evidence, not yet confirmed by a human",
-    "result": "Expert personas beat novice and intermediate personas on balanced accuracy for acceptance prediction across datasets (Table 6, p. 14). With the cutoff, expert acceptance F1 on ICLR 2022 was 0.63 versus 0.64 for intermediate personas (Table 6, p. 14). The authors describe expert feedback as more detailed than novice feedback, but do not give a separate quality score for it."
    },
    "E-F13": {
     "type": "EVD",
@@ -2537,14 +2430,6 @@
     "headline": "Only one backend had reported timing",
     "level": "Secondary evidence, not yet confirmed by a human",
     "result": "A Llama-3.1 (8b) run took about 20 minutes on one NVIDIA A100 40 GB GPU (Section 5, p. 9). The authors report averaging results over 20 independent runs but give no timing figures for the other backends (Section 5, p. 9)."
-   },
-   "E-F20": {
-    "type": "EVD",
-    "target": "sysrev/dgraph/evidence/EVD - The test reports stayed out of memory",
-    "label": "EVD E-F20 - Bespoke GAR held out some OpenReview research reports from ICLR 2023 for testing and used reviews of the rest to initialize memory (3,797 reports total; at least 3 human reviewers per report; 1,000 test vs. 2,797 memory).",
-    "headline": "The test reports stayed out of memory",
-    "level": "Tertiary evidence",
-    "result": "Of 3,797 ICLR 2023 reports, 1,000 were held out for testing, while reviews of the other 2,797 initialized GAR’s memory (Section 5, p. 9; Section 5.3, pp. 11–12). That split does not establish whether the underlying language model had seen the reports during training."
    },
    "C-C1a": {
     "type": "CLM",
@@ -2714,23 +2599,6 @@
     ]
    },
    {
-    "cited": "table 6",
-    "file": "bougieGenerativeAdversarialReviews2024a-src-table6-p14.png",
-    "pdf_page": 14,
-    "bbox": [
-     102.0,
-     76.0,
-     510.0,
-     223.6
-    ],
-    "caption": "Table 6: Performance for predicting the acceptance of manuscripts with varying levels of review expertise.",
-    "method": "PyMuPDF table box next to the caption, plus footnote lines",
-    "pixels": [
-     1134,
-     411
-    ]
-   },
-   {
     "cited": "table 7",
     "file": "bougieGenerativeAdversarialReviews2024a-src-table7-p15.png",
     "pdf_page": 15,
@@ -2856,7 +2724,6 @@
    "table 3",
    "table 4",
    "table 5",
-   "table 6",
    "table 7",
    "table 8",
    "table 9",
@@ -2958,10 +2825,6 @@
     "found": true
    },
    {
-    "embed": "bougieGenerativeAdversarialReviews2024a-src-table6-p14.png",
-    "found": true
-   },
-   {
     "embed": "bougieGenerativeAdversarialReviews2024a-src-figure4-p15.png",
     "found": true
    },
@@ -2994,7 +2857,7 @@
  "timing_seconds": {
   "src_write_wait": 0.0,
   "src_judge_wait": 0.0,
-  "src_local": 14.5,
-  "src_paper": 14.5
+  "src_local": 25.9,
+  "src_paper": 25.9
  }
 }

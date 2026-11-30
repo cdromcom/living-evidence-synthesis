@@ -7,7 +7,6 @@ aliases:
 evd_tier: primary
 evd_tier_reason: "Reports the pairwise win rates from GPT-4 Turbo automatic evaluation of reviews."
 answers_QUE:
-  - "[[sysrev/dgraph/questions/QUE - How closely do LLMs agree with human evaluators when ranking peer reviews|QUE Q-Q2 - How closely do LLMs agree with human evaluators when ranking peer reviews]]"
   - "[[sysrev/dgraph/questions/QUE - How well can LLMs review research reports|QUE Q-Q6 - How well can LLMs review research reports]]"
 supports_EVD:
   - "[[sysrev/dgraph/evidence/EVD - The model judge matched the top ranks|EVD E-F3 · The model judge matched the top ranks]]"
@@ -101,7 +100,6 @@ GPT-4 Turbo judging reviews of 150 OpenReview research reports preferred human r
 
 ## Answers Question(s)
 
-- [[sysrev/dgraph/questions/QUE - How closely do LLMs agree with human evaluators when ranking peer reviews|QUE Q-Q2 - How closely do LLMs agree with human evaluators when ranking peer reviews]]
 - [[sysrev/dgraph/questions/QUE - How well can LLMs review research reports|QUE Q-Q6 - How well can LLMs review research reports]]
 
 

@@ -16,13 +16,15 @@ import argparse, collections, hashlib, json, re, sys, time
 from datetime import datetime, timezone
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import page_labels as PL, citekey_resolver as CR, timing as TM, call_logger as cl, config as C, llm_batch as L, pdf_pages as pp, methods_table_check as M, node_names as N, src_crops as K, src_sections as X, src_layout as SL
+import src_tools as ST, que_scope as QS, page_labels as PL, citekey_resolver as CR, timing as TM, call_logger as cl, config as C, llm_batch as L, pdf_pages as pp, methods_table_check as M, node_names as N, src_crops as K, src_sections as X, src_layout as SL
 import fitz
 fitz.TOOLS.mupdf_display_errors(False)
 
 VAULT = cl.VAULT
 STAGE = 'src_write'; PROMPT_FILE = 'pipeline/prompts/src-write-v3.md'; PROMPT_ID = 'src-write-v3'
 JUDGE_STAGE = 'src_judge'; JUDGE_PROMPT_FILE = 'pipeline/prompts/src-judge-v1.md'; JUDGE_PROMPT_ID = 'src-judge-v1'
+TOOLS_STAGE = 'src_tools'; TOOLS_PROMPT_FILE = 'pipeline/prompts/src-tools-v1.md'; TOOLS_PROMPT_ID = 'src-tools-v1'   # groups the Tools list of Methods by type, Sonnet 5.5, batch (JP, 2026-11-30)
+TOOLS_ROLE = C.ROLES['src_tools']; TOOLS_MODEL = C.role_model(TOOLS_ROLE); TOOLS_EFFORT = C.role_effort(TOOLS_ROLE, 'low'); TOOLS_MAX_TOKENS = 2000
 JUDGE_ROLE = C.ROLES['src_judge']; JUDGE_MODEL = C.role_model(JUDGE_ROLE); JUDGE_EFFORT = C.role_effort(JUDGE_ROLE, 'medium'); JUDGE_MAX_TOKENS = 16000
 SRC_ROLE = C.ROLES['src_writer']; SRC_MODEL = C.role_model(SRC_ROLE); SRC_EFFORT = C.role_effort(SRC_ROLE, 'medium')
 MAX_TOKENS = 30000   # Sol's reasoning counts against the output budget
@@ -678,28 +680,36 @@ def summarize(v, flags):
 
 
 def main():
-    ap = argparse.ArgumentParser(description=__doc__.split('\n')[0]); ap.add_argument('run_id'); ap.add_argument('--paper', help='one paper (the run folder name); default: every paper of the run, in one batch')
+    ap = argparse.ArgumentParser(description=__doc__.split('\n')[0]); ap.add_argument('run_id'); ap.add_argument('--paper', help='one paper (the run folder name), or several separated by commas; default: every paper of the run, in one batch')
     ap.add_argument('--mode', default='batch', choices=['batch'], help='batch only (JP, 2026-11-27)')
     ap.add_argument('--out', default=str(OUT_DEFAULT)); ap.add_argument('--attachments', help='folder for the table and figure crops (default: <out>/src-attachments)'); ap.add_argument('--citekey', action='append', default=[], metavar='PAPER=KEY', help='the vault citekey of a paper (the run folder name = the citekey, for example Bougie-et-al-2024-Generative-Adversarial-Reviews=bougieGenerativeAdversarialReviews2024a); needed when the script cannot find it'); ap.add_argument('--no-quality-ok', action='store_true', help='write the page even though the provenance store has no entry for the citekey (the Quality sections are then left out)'); ap.add_argument('--cap-usd', type=float, default=1.0, help='hard cap per stage')
-    ap.add_argument('--parsers', default='mineru,pymupdf'); ap.add_argument('--no-judge', action='store_true')
+    ap.add_argument('--parsers', default='mineru,pymupdf'); ap.add_argument('--no-judge', action='store_true'); ap.add_argument('--no-tools', action='store_true', help='leave the Tools list of Methods ungrouped (no Sonnet call)')
+    ap.add_argument('--all-nodes', action='store_true', help='write every drafted node, not only those that connect to a primary question (que_scope.py; the MVP default is primary only)')
     ap.add_argument('--saved-answer', help='offline: use this saved model answer (a src_write_response.json or a text file) for the one --paper instead of calling the model; no judge runs'); ap.add_argument('--saved-prompt', default='unknown', help='prompt id the saved answer was written with'); a = ap.parse_args()
     C.assert_allowed(SRC_MODEL); C.assert_allowed(JUDGE_MODEL); out = Path(a.out); out.mkdir(parents=True, exist_ok=True); att = Path(a.attachments) if a.attachments else out / 'src-attachments'; aud = out / 'src-audits'; aud.mkdir(parents=True, exist_ok=True)
     for d in (out, att):
         r_ = d.resolve()
         if (VAULT / 'sysrev') in [r_, *r_.parents] and SRC_FOLDER.resolve() not in [r_, *r_.parents]: raise SystemExit('this script writes into sysrev/dgraph/source/ only, never elsewhere in sysrev/')
-    T0 = time.time(); man = json.loads((cl.RUNS / a.run_id / 'manifest.json').read_text(encoding='utf-8')); keys = [a.paper] if a.paper else list(man['papers'])
-    P = {}; unresolved = []; no_entry = []; given = dict(x.split('=', 1) for x in a.citekey)
+    T0 = time.time(); man = json.loads((cl.RUNS / a.run_id / 'manifest.json').read_text(encoding='utf-8')); keys = a.paper.split(',') if a.paper else list(man['papers'])
+    P = {}; unresolved = []; no_entry = []; no_tier = []; given = dict(x.split('=', 1) for x in a.citekey)
     store = json.loads((VAULT / 'pipeline' / 'provenance' / 'provenance-quality-signals.json').read_text(encoding='utf-8')).get('papers', {})
     for k in keys:
         inp = load_inputs(a.run_id, k); ps = inp['picost']
-        rs = {'citekey': given[k], 'how': 'given', 'evidence': 'passed with --citekey'} if k in given else CR.resolve(ps['paper'], k)   # vault source page by DOI or pattern, then OpenAlex and Crossref, then a new key made with the vault convention; a person only if there is no author, title or year (JP, 2026-11-28)
+        rs = ({**CR.resolve(ps['paper'], k), 'citekey': given[k], 'how': 'given', 'evidence': 'passed with --citekey'} if k in given else CR.resolve(ps['paper'], k))   # vault source page by DOI or pattern, then OpenAlex and Crossref, then a new key made with the vault convention; a person only if there is no author, title or year (JP, 2026-11-28)
         if not ps['paper'].get('doi') and (rs.get('meta') or {}).get('doi'): ps['paper']['doi'] = rs['meta']['doi']; ps['paper']['doi_source'] = f"citekey_resolver.py ({rs['how']})"   # a preprint has no DOI in the extraction: use the one found
         ck = rs['citekey'] or k; doc = fitz.open(inp['pdf']); P[k] = {'inp': inp, 'ck': ck, 'doc': doc, 'ck_res': rs}; print(f"{k}: citekey {ck} ({rs['how']}; {rs['evidence']})")
         if rs['citekey'] is None: unresolved.append((k, ps['paper'].get('title'), ps['paper'].get('authors'), ps['paper'].get('year'), rs['evidence']))
         elif ck not in store and not a.no_quality_ok: no_entry.append((k, ck))
-    if unresolved or no_entry:   # stop before any paid call (JP, 2026-11-28): a wrong or missing citekey silently dropped the Quality sections of Bougie and Tyser
+        if rs['citekey'] is not None and not a.all_nodes:   # JP, 2026-11-30: only nodes that connect to a primary question are shown (que_scope.py)
+            tm = QS.tiers(ck)
+            if tm is None: no_tier.append((k, ck))
+            else:
+                kept, out_ = QS.scope(inp['nodes'], tm); P[k]['out'] = out_; P[k]['scope'] = {'kept': sorted(kept), 'left_out': sorted(out_), 'rule': 'QUE primary; EVD answers a primary QUE or supports a kept EVD; CLM answers a primary QUE or is supported by a kept EVD; CVT applies to a kept EVD'}
+                inp['nodes'] = {i: n for i, n in inp['nodes'].items() if i in kept}; print(f"{k}: {len(kept)} of {len(kept) + len(out_)} nodes connect to a primary question; {len(out_)} left out")
+    if unresolved or no_entry or no_tier:   # stop before any paid call (JP, 2026-11-28): a wrong or missing citekey silently dropped the Quality sections of Bougie and Tyser
         msg = []
         for k, t, au, y, ev in unresolved: msg.append(f'no citekey could be found or made for {k} ({ev}; title {t!r}, authors {au!r}, year {y}); a person must give it with --citekey {k}=<vault citekey>')
+        for k, ck in no_tier: msg.append(f'no question tiers for {ck} ({k}) in pipeline/config/que_tiers.json: run que_tier.py {a.run_id} {k} {ck}, have a human confirm the tiers, or pass --all-nodes to write every node')
         for k, ck in no_entry: msg.append(f'the provenance store has no entry for {ck} ({k}); run qs_export for the run (it uses the same citekey resolver), or pass --no-quality-ok to leave the Quality sections out')
         raise SystemExit('stopped before any model call:\n  ' + '\n  '.join(msg))
     dirs = {k: P[k]['inp']['paper_dir'] for k in keys}; prompt_id = PROMPT_ID
@@ -718,10 +728,22 @@ def main():
     for k in keys:
         r = wres[k]; t_local[k] = time.time()
         if not r.ok or not r.text.strip(): print(f'{k}: the model call did not return a page: finish={r.finish} err={r.err}'); continue
-        raw = normalize_body(r.text)
+        raw = QS.filter_body(normalize_body(r.text), P[k].get('out') or set())
         P[k]['raw'] = raw; P[k]['body'], P[k]['v'], P[k]['flags'] = validate(raw, P[k]['inp']['nodes'], P[k]['doc'], P[k]['inp']['pdf'], card_numbers(P[k]['inp']['picost']), parsers)
         P[k]['bullets'] = findings_bullets(raw); local_secs[k] = time.time() - t_local[k]
     ok = [k for k in keys if 'v' in P[k]]
+    tres = {}; tsecs = None   # the Tools list of Methods grouped by type: one Sonnet batch, answers are line numbers only (src_tools.py)
+    if ok and not a.no_tools:
+        tsys = system_prompt(TOOLS_PROMPT_FILE); tl = {k: ST.tool_lines(P[k]['body']) for k in ok}
+        treqs = {k: L.Req(f'{k}__src_tools', TOOLS_MODEL, ST.request_text(tl[k]), system=tsys, effort=TOOLS_EFFORT, max_tokens=TOOLS_MAX_TOKENS) for k in ok if tl[k]}
+        if treqs:
+            tres, _, tsecs = run_stage(a.run_id, TOOLS_STAGE, TOOLS_MODEL, TOOLS_EFFORT, TOOLS_PROMPT_FILE, treqs, dirs, TOOLS_MAX_TOKENS, a.cap_usd)
+            if tsecs: TM.record_paper(a.run_id, None, 'src_tools', tsecs, f'one batch for {len(treqs)} paper(s)')
+        for k in ok:
+            if k not in tres: continue
+            g = ST.parse(tres[k].text, len(tl[k]))
+            if g: P[k]['body'] = ST.rebuild(P[k]['body'], g); P[k]['tools_groups'] = {t: len(v) for t, v in g.items()}
+            else: P[k]['flags'].append({'kind': 'tools', 'what': 'the Tools list of Methods was left ungrouped: the model answer was not a valid grouping of every line'})
     jres = {}; jsecs = None
     if ok and not no_judge:
         jsys = system_prompt(JUDGE_PROMPT_FILE)
@@ -735,6 +757,7 @@ def main():
         d['v']['judge'] = {'model': JUDGE_MODEL, 'prompt': JUDGE_PROMPT_ID, 'verdicts': verd, 'run': k in jres}
         if not no_judge: d['flags'] += judge_flags(verd, d['bullets'])
         elif a.saved_answer: d['flags'].append({'kind': 'judge', 'what': 'the Neon judge was not run (offline regeneration from a saved answer)'})
+        tusd = round(L.cost(TOOLS_MODEL, tres[k].tin, tres[k].tout, batch=True), 4) if k in tres else 0.0
         usd = round(L.cost(SRC_MODEL, wres[k].tin, wres[k].tout, batch=True), 4); jusd = round(L.cost(JUDGE_MODEL, jres[k].tin, jres[k].tout, batch=True), 4) if k in jres else 0.0
         ck = d['ck']; page, extra, info = assemble_page(ck, d['inp'], d['body'], a.run_id, usd, d['doc'], att, out, d['flags'], human, prompt_id); d['flags'] += extra
         (out / f'{ck}.md').write_text(page, encoding='utf-8')
@@ -742,8 +765,8 @@ def main():
         audit = {'status': 'test, not validated', 'citekey': ck, 'citekey_resolution': d['ck_res'], 'run_id': a.run_id, 'paper_folder': k, 'source_pdf': {'file': rel(d['inp']['pdf']), 'sha256': M.sha256(d['inp']['pdf'])},
                  'model': {'id': SRC_MODEL, 'display': C.display(SRC_MODEL), 'effort': SRC_EFFORT, 'mode': 'batch'}, 'prompt': {'id': prompt_id, 'file': PROMPT_FILE if prompt_id == PROMPT_ID else None, 'sha256': cl.prompt_info(PROMPT_FILE)['prompt_sha256'] if prompt_id == PROMPT_ID else None, 'saved_answer': bool(a.saved_answer)},
                  'judge': {'id': JUDGE_MODEL, 'display': C.display(JUDGE_MODEL), 'effort': JUDGE_EFFORT, 'mode': 'batch', 'prompt': JUDGE_PROMPT_ID, 'verdicts': dict(jc)},
-                 'cost': {'tokens_in': wres[k].tin, 'tokens_out': wres[k].tout, 'usd_batch_price': usd, 'judge_usd_batch_price': jusd, 'seconds_submit_to_answer': wsecs}, 'date_utc': datetime.now(timezone.utc).isoformat(timespec='seconds'),
-                 'summary': {**summarize(d['v'], d['flags']), 'embeds': collections.Counter('resolved' if x['found'] else 'missing' for x in info['embeds_resolved'])}, 'flags_for_human_examination': d['flags'], 'validation': d['v'], 'page_parts': info}
+                 'cost': {'tokens_in': wres[k].tin, 'tokens_out': wres[k].tout, 'usd_batch_price': usd, 'judge_usd_batch_price': jusd, 'tools_usd_batch_price': tusd, 'seconds_submit_to_answer': wsecs}, 'date_utc': datetime.now(timezone.utc).isoformat(timespec='seconds'),
+                 'summary': {**summarize(d['v'], d['flags']), 'embeds': collections.Counter('resolved' if x['found'] else 'missing' for x in info['embeds_resolved'])}, 'scope': d.get('scope'), 'tools_grouping': {'model': TOOLS_MODEL, 'prompt': TOOLS_PROMPT_ID, 'groups': d.get('tools_groups')} if d.get('tools_groups') else None, 'flags_for_human_examination': d['flags'], 'validation': d['v'], 'page_parts': info}
         (aud / f'{ck}.audit.json').write_text(json.dumps(audit, indent=1, ensure_ascii=False), encoding='utf-8')
         local_secs[k] = local_secs.get(k, 0) + time.time() - t_asm
         _w = wsecs or 0.0; _j = (jsecs or 0.0) if k in jres else 0.0   # None means the saved answer was used: no wait happened this time, and the earlier real wait stays in timing.jsonl
@@ -753,7 +776,7 @@ def main():
         if wsecs or jsecs: TM.record_paper(a.run_id, k, 'src_paper', _w + _j + local_secs[k], 'write wait + judge wait + local work')
         audit['timing_seconds'] = {'src_write_wait': _w, 'src_judge_wait': _j, 'src_local': round(local_secs[k], 1), 'src_paper': round(_w + _j + local_secs[k], 1)}
         (aud / f'{ck}.audit.json').write_text(json.dumps(audit, indent=1, ensure_ascii=False), encoding='utf-8')
-        s = audit['summary']; print(f"{ck}: wrote the page and the audit; cost ${usd + jusd:.3f}; {s['flags_for_human_examination']} flag(s) for a human; embeds {dict(s['embeds'])}; numbers {s['numbers']}; quotes {s['quotes']}; judge {dict(jc)}")
+        s = audit['summary']; print(f"{ck}: wrote the page and the audit; cost ${usd + jusd + tusd:.3f}; {s['flags_for_human_examination']} flag(s) for a human; embeds {dict(s['embeds'])}; numbers {s['numbers']}; quotes {s['quotes']}; judge {dict(jc)}")
 
     TM.record(a.run_id, 'src_batch' if (wsecs or jsecs) else 'src_regenerate', datetime.fromtimestamp(T0, timezone.utc).isoformat(timespec='seconds'), datetime.now(timezone.utc).isoformat(timespec='seconds'), None, f'whole write_src run for {len(keys)} paper(s)' + ('' if (wsecs or jsecs) else ' (regenerated from saved answers, no model call)'))
     print(TM.report(a.run_id))

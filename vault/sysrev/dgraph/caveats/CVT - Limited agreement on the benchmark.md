@@ -13,7 +13,6 @@ appliesTo:
   - "[[sysrev/dgraph/evidence/EVD - Human-selected evidence improved classification more than context|EVD E-F8 · Human-selected evidence improved classification more than context]]"
   - "[[sysrev/dgraph/evidence/EVD - Annotators agreed more on context than accuracy|EVD E-F10 · Annotators agreed more on context than accuracy]]"
   - "[[sysrev/dgraph/evidence/EVD - Accurate citations outnumbered errors in the sample|EVD E-F11 · Accurate citations outnumbered errors in the sample]]"
-  - "[[sysrev/dgraph/evidence/EVD - Ambiguous citation style was the most common error|EVD E-F12 · Ambiguous citation style was the most common error]]"
 created: 2026-11-29
 updated: 2026-11-29
 nodeID: 01a22514-b553-7582-90fa-ce81d655056c
@@ -63,7 +62,6 @@ Annotators without topic-specific expertise achieved only fair agreement on whic
 - [[sysrev/dgraph/evidence/EVD - Human-selected evidence improved classification more than context|EVD E-F8 · Human-selected evidence improved classification more than context]]
 - [[sysrev/dgraph/evidence/EVD - Annotators agreed more on context than accuracy|EVD E-F10 · Annotators agreed more on context than accuracy]]
 - [[sysrev/dgraph/evidence/EVD - Accurate citations outnumbered errors in the sample|EVD E-F11 · Accurate citations outnumbered errors in the sample]]
-- [[sysrev/dgraph/evidence/EVD - Ambiguous citation style was the most common error|EVD E-F12 · Ambiguous citation style was the most common error]]
 
 
 > [!info]- AI use: Gemini 4 Neon, GPT-6.2 Sol, Sonnet 5.5 · 2026-11-28 · not yet human-checked
