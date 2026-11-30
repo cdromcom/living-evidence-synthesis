@@ -4,6 +4,7 @@ human_reviewed: no
 status: "test, not validated"
 aliases:
   - "QUE - Does combining multiple LLMs improve accuracy in evidence appraisal?"
+overarchingRQ: "[[sysrev/indexes/QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks|Overarching RQ - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?]]"
 created: 2026-11-29
 updated: 2026-11-29
 nodeID: 01a224db-5f7d-7605-a645-6a8d4abeb2ab
@@ -25,6 +26,12 @@ checked_by: "scripts and decision models only; no human has read this page"
 ## Question
 
 Does combining multiple LLMs improve accuracy in evidence appraisal?
+
+### Overarching Question
+
+> [!info] The project-level research question that every question from a paper serves
+
+- [[sysrev/indexes/QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks|Overarching RQ - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?]]
 
 ### Key Papers Asking Question
 

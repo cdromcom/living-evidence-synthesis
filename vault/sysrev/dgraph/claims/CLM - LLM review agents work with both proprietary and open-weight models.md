@@ -55,7 +55,6 @@ LLM review agents work with both proprietary and open-weight models.
 
 ### Answers Question(s)
 
-- [[sysrev/dgraph/questions/QUE - How well can LLMs review research reports|QUE Q-Q1 - How well can LLMs review research reports]]
 - [[sysrev/dgraph/questions/QUE - How accurately can LLMs predict whether conferences will accept research reports|QUE Q-Q4 - How accurately can LLMs predict whether conferences will accept research reports]]
 
 ### Caveats

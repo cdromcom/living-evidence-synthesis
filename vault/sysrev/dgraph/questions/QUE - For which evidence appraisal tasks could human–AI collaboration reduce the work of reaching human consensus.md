@@ -4,6 +4,7 @@ human_reviewed: no
 status: "test, not validated"
 aliases:
   - "QUE - For which evidence appraisal tasks could human–AI collaboration reduce the work of reaching human consensus?"
+overarchingRQ: "[[sysrev/indexes/QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks|Overarching RQ - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?]]"
 created: 2026-11-29
 updated: 2026-11-29
 nodeID: 01a224db-5f7c-75e9-8ba5-414d2beef661
@@ -25,6 +26,12 @@ checked_by: "scripts and decision models only; no human has read this page"
 ## Question
 
 For which evidence appraisal tasks could human–AI collaboration reduce the work of reaching human consensus?
+
+### Overarching Question
+
+> [!info] The project-level research question that every question from a paper serves
+
+- [[sysrev/indexes/QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks|Overarching RQ - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?]]
 
 ### Key Papers Asking Question
 

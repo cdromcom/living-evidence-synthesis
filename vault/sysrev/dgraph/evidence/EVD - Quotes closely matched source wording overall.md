@@ -7,6 +7,8 @@ aliases:
 evd_tier: secondary
 evd_tier_reason: "Evaluates faithfulness and completeness of LLM-extracted supporting quotes that justify appraisal ratings."
 answers_QUE:
+  - "[[sysrev/dgraph/questions/QUE - How closely do LLM appraisals of research reports match human consensus|QUE Q-Q1 - How closely do LLM appraisals of research reports match human consensus]]"
+  - "[[sysrev/dgraph/questions/QUE - How does LLM accuracy change as evidence appraisal tasks get harder|QUE Q-Q6 - How does LLM accuracy change as evidence appraisal tasks get harder]]"
 supports_EVD:
   - "[[sysrev/dgraph/evidence/EVD - Models trailed humans on reporting checks|EVD E-F1 · Models trailed humans on reporting checks]]"
   - "[[sysrev/dgraph/evidence/EVD - Models trailed humans on review methods|EVD E-F2 · Models trailed humans on review methods]]"
@@ -27,7 +29,7 @@ page: "8"
 check_detail_check: "pass (supported, supported; by another model)"
 check_decision_model_score: 0.69
 check_writing_rules: "pass"
-check_review_status: "pass (reworked by gemini-4-neon)"
+check_review_status: "questions linked through its parent evidence"
 drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
 ---
@@ -91,6 +93,11 @@ LLMs appraising 112 systematic reviews and 56 RCTs quoted text close to the orig
 | PRECIS-2 quotes per domain | 1 | quote/domain | 8 |
 | PRECIS-2 domains | 9 | domains | 8 |
 | Median quote similarity with original full text | 99 | % | 8 |
+
+## Answers Question(s)
+
+- [[sysrev/dgraph/questions/QUE - How closely do LLM appraisals of research reports match human consensus|QUE Q-Q1 - How closely do LLM appraisals of research reports match human consensus]]
+- [[sysrev/dgraph/questions/QUE - How does LLM accuracy change as evidence appraisal tasks get harder|QUE Q-Q6 - How does LLM accuracy change as evidence appraisal tasks get harder]]
 
 
 > [!info]- AI use: Gemini 4 Neon, GPT-6.2 Sol, Sonnet 5.5 · 2026-11-28 · not yet human-checked

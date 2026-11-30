@@ -4,6 +4,7 @@ human_reviewed: no
 status: "test, not validated"
 aliases:
   - "QUE - How does reviewer expertise affect the quality of LLM-generated peer reviews?"
+overarchingRQ: "[[sysrev/indexes/QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks|Overarching RQ - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?]]"
 created: 2026-11-29
 updated: 2026-11-29
 nodeID: 01a22515-40f8-755a-a5e7-38805a7197cb
@@ -25,6 +26,12 @@ checked_by: "scripts and decision models only; no human has read this page"
 ## Question
 
 How does reviewer expertise affect the quality of LLM-generated peer reviews?
+
+### Overarching Question
+
+> [!info] The project-level research question that every question from a paper serves
+
+- [[sysrev/indexes/QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks|Overarching RQ - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?]]
 
 ### Key Papers Asking Question
 

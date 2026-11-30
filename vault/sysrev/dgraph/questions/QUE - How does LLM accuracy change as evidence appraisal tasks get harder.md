@@ -4,6 +4,7 @@ human_reviewed: no
 status: "test, not validated"
 aliases:
   - "QUE - How does LLM accuracy change as evidence appraisal tasks get harder?"
+overarchingRQ: "[[sysrev/indexes/QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks|Overarching RQ - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?]]"
 created: 2026-11-29
 updated: 2026-11-29
 nodeID: 01a224db-5f7d-7178-8606-f8ccfd4c4bb8
@@ -25,6 +26,12 @@ checked_by: "scripts and decision models only; no human has read this page"
 ## Question
 
 How does LLM accuracy change as evidence appraisal tasks get harder?
+
+### Overarching Question
+
+> [!info] The project-level research question that every question from a paper serves
+
+- [[sysrev/indexes/QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks|Overarching RQ - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?]]
 
 ### Key Papers Asking Question
 
@@ -67,6 +74,8 @@ How does LLM accuracy change as evidence appraisal tasks get harder?
     - [[sysrev/dgraph/evidence/EVD - Unanimity left few pragmatism ratings to use|EVD E-F7 · Unanimity left few pragmatism ratings to use]]
 
 - [[sysrev/dgraph/evidence/EVD - Most trial pragmatism ratings still needed review|EVD E-F10 · Most trial pragmatism ratings still needed review]]
+- [[sysrev/dgraph/evidence/EVD - Repeatable pragmatism ratings could still miss consensus|EVD E-F15 · Repeatable pragmatism ratings could still miss consensus]]
+- [[sysrev/dgraph/evidence/EVD - Quotes closely matched source wording overall|EVD E-F18 · Quotes closely matched source wording overall]]
 
 ## Refuted By
 

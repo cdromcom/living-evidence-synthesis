@@ -7,6 +7,7 @@ aliases:
 evd_tier: secondary
 evd_tier_reason: "Sensitivity analysis evaluating how GAR's review human-likeness varies across five proprietary and open-weight foundation LLMs."
 answers_QUE:
+  - "[[sysrev/dgraph/questions/QUE - How do LLM-generated peer reviews compare to human-generated peer reviews in quality|QUE Q-Q3 - How do LLM-generated peer reviews compare to human-generated peer reviews in quality]]"
 supports_EVD:
   - "[[sysrev/dgraph/evidence/EVD - GAR sounded more human to the judge|EVD E-F14 · GAR sounded more human to the judge]]"
 created: 2026-11-29
@@ -25,7 +26,7 @@ page: "16"
 check_detail_check: "pass (supported, supported; by another model)"
 check_decision_model_score: 0.84
 check_writing_rules: "numbers not on the extraction card: -3.73, -4.02, -4.11"
-check_review_status: "needs JP review"
+check_review_status: "questions linked through its parent evidence"
 drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
 ---
@@ -109,6 +110,10 @@ GPT-4o rated its own GAR reviews of NeurIPS and ICLR research reports as more hu
 
 - [[sysrev/dgraph/claims/CLM - LLM-generated reviews can approach human review quality|CLM C-C2 - LLM-generated reviews can approach human review quality.]]
 - [[sysrev/dgraph/claims/CLM - LLM review agents work with both proprietary and open-weight models|CLM C-C3 - LLM review agents work with both proprietary and open-weight models.]]
+
+## Answers Question(s)
+
+- [[sysrev/dgraph/questions/QUE - How do LLM-generated peer reviews compare to human-generated peer reviews in quality|QUE Q-Q3 - How do LLM-generated peer reviews compare to human-generated peer reviews in quality]]
 
 
 > [!info]- AI use: Gemini 4 Neon, GPT-6.2 Sol, Sonnet 5.5 · 2026-11-28 · not yet human-checked

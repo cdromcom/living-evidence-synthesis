@@ -7,6 +7,7 @@ aliases:
 evd_tier: secondary
 evd_tier_reason: "Ablation study evaluating how manuscript input representations (community descriptors vs node-edge graphs vs raw text) affect GAR's acceptance prediction."
 answers_QUE:
+  - "[[sysrev/dgraph/questions/QUE - How accurately can LLMs predict whether conferences will accept research reports|QUE Q-Q4 - How accurately can LLMs predict whether conferences will accept research reports]]"
 supports_EVD:
   - "[[sysrev/dgraph/evidence/EVD - A fixed cutoff improved acceptance prediction|EVD E-F4 · A fixed cutoff improved acceptance prediction]]"
   - "[[sysrev/dgraph/evidence/EVD - The NeurIPS result depended on the metric|EVD E-F5 · The NeurIPS result depended on the metric]]"
@@ -28,7 +29,7 @@ page: "13"
 check_detail_check: "pass (supported, supported; by another model)"
 check_decision_model_score: 0.86
 check_writing_rules: "pass"
-check_review_status: "pass"
+check_review_status: "questions linked through its parent evidence"
 drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
 ---
@@ -102,6 +103,10 @@ Bespoke GAR predicted acceptance of NeurIPS, ICLR 22 and ICLR 23 reports best wi
 | GAR> (raw text) ICLR 22 F1 | 0.59±0.04 | F1 score | 13 |
 | GAR> (raw text) ICLR 23 Balanced Acc | 0.61±0.06 | Balanced Accuracy | 13 |
 | GAR> (raw text) ICLR 23 F1 | 0.64±0.06 | F1 score | 13 |
+
+## Answers Question(s)
+
+- [[sysrev/dgraph/questions/QUE - How accurately can LLMs predict whether conferences will accept research reports|QUE Q-Q4 - How accurately can LLMs predict whether conferences will accept research reports]]
 
 
 > [!info]- AI use: Gemini 4 Neon, GPT-6.2 Sol, Sonnet 5.5 · 2026-11-28 · not yet human-checked

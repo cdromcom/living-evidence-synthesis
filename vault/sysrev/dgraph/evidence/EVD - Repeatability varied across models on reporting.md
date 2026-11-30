@@ -7,6 +7,7 @@ aliases:
 evd_tier: secondary
 evd_tier_reason: "Quantifies repeat-run consistency (intrarater reliability) of the five LLMs on PRISMA relative to human inter-rater reliability."
 answers_QUE:
+  - "[[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' alignment with reporting guidelines|QUE Q-Q3 - How accurately can LLMs evaluate research reports' alignment with reporting guidelines]]"
 supports_EVD:
   - "[[sysrev/dgraph/evidence/EVD - Models trailed humans on reporting checks|EVD E-F1 · Models trailed humans on reporting checks]]"
   - "[[sysrev/dgraph/evidence/EVD - Stricter model agreement improved reporting ratings|EVD E-F5 · Stricter model agreement improved reporting ratings]]"
@@ -27,7 +28,7 @@ page: "8"
 check_detail_check: "minor (partly, supported, supported; by another model)"
 check_decision_model_score: 0.85
 check_writing_rules: "numbers not on the extraction card: 3.5"
-check_review_status: "needs JP review"
+check_review_status: "questions linked through its parent evidence"
 drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
 ---
@@ -97,6 +98,10 @@ Across repeat PRISMA runs on 112 pediatric surgery systematic reviews, GPT 3.5, 
 | Mixtral-8x22B PRISMA intrarater agreement | 67 | % | 5 |
 | Mixtral-8x22B PRISMA intrarater kappa | 0.46 | kappa | 5 |
 | API temperature setting | 0 | temperature | 5 |
+
+## Answers Question(s)
+
+- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' alignment with reporting guidelines|QUE Q-Q3 - How accurately can LLMs evaluate research reports' alignment with reporting guidelines]]
 
 
 > [!info]- AI use: Gemini 4 Neon, GPT-6.2 Sol, Sonnet 5.5 · 2026-11-28 · not yet human-checked

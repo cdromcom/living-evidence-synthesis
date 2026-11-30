@@ -8,7 +8,7 @@ An existing non-empty page that this script did not write is never overwritten. 
 import argparse, json, re, shutil, sys
 from datetime import datetime
 from pathlib import Path
-import config as C, node_names as N, src_layout as SL, call_logger as cl, write_src as WS
+import config as C, node_names as N, src_layout as SL, call_logger as cl, write_src as WS, write_overarching_rq as RQ
 
 VAULT = C.VAULT
 DG = VAULT / 'sysrev' / 'dgraph'
@@ -127,6 +127,7 @@ def build(n, nodes, notes, ck, short, pic, pdf, pdir, run_id, nid, today, dry, c
         fm += [f'evd_tier: {n.get("tier", "")}', f'evd_tier_reason: {q((f or {}).get("tier_reason", ""))}', 'answers_QUE:'] + yl(ids(n.get('answers_QUE') or [])) + ['supports_EVD:'] + yl(ids(n.get('supports_EVD') or []))
     if t == 'CVT': fm += ['appliesTo:'] + yl(ids(n.get('applies_to') or []))
     short_title = (n.get('headline') or '').strip() if t in ('EVD', 'CVT') else ''   # an EVD or CVT page is titled (and its file named) with the short headline; the complete statement stays in aliases (JP, 2026-11-29)
+    if t == 'QUE': fm.append(f'overarchingRQ: {q(RQ.rq_link())}')
     fm += [f'created: {today}', f'updated: {today}', f'nodeID: {nid}', f'draftID: {i}', f'title: {q(short_title or title)}']
     if summ: fm.append(f'summary: {q(summ)}')
     fm += [f'source: {q(src)}', f'citekey: {ck}', f'run_id: {run_id}', 'tags:', f'  - "dg/{t.lower()}"', f'  - "paper/{ck}"']
@@ -172,7 +173,7 @@ def build(n, nodes, notes, ck, short, pic, pdf, pdir, run_id, nid, today, dry, c
     else:   # QUE: the title and aliases carry the question; no Summary section
         mem = [i] + [m['id'] for m in also]
         clm = [x for x, v in nodes.items() if v['type'] == 'CLM' and any(k in (v.get('answers_QUE') or []) for k in mem)]; evd = [x for x, v in nodes.items() if v['type'] == 'EVD' and any(k in (v.get('answers_QUE') or []) for k in mem)]
-        out += ['## Question', '', N.node_title(n), '', '### Key Papers Asking Question', '', '> [!info] Papers', '>', f'> {src}', '', '### Snippet: Quote(s) & Screenshots', '', '> [!info] Quotes', '>'] + qline + gl
+        out += ['## Question', '', N.node_title(n), '', '### Overarching Question', '', '> [!info] The project-level research question that every question from a paper serves', '', f'- {RQ.rq_link()}', '', '### Key Papers Asking Question', '', '> [!info] Papers', '>', f'> {src}', '', '### Snippet: Quote(s) & Screenshots', '', '> [!info] Quotes', '>'] + qline + gl
         for m in also:   # the other wordings of the same question in this paper
             mq = m.get('original_wording'); mi = next((x for x in (pic or {}).get('questions', []) if x['id'] == m.get('source_id')), {}); mpg = str(mi.get('printed_page') or mi.get('pdf_page') or ''); msec = mi.get('section') or ''
             mshot = crop(pdf, mq, 'QUE', f'{ck}-que-{m["id"]}-quote.png', dry) if mq else None
@@ -214,6 +215,7 @@ def main():
         if not a.dry: path.write_text(page, encoding='utf-8')
         res['written'] += 1; res['replaced_empty'] += state == 'empty'; res['kept_ours'] += state == 'ours'; res['screenshots'] += bool(shot)
     print(json.dumps(res, indent=1, ensure_ascii=False))
+    if not a.dry: RQ.main()   # keeps the overarching question page and its list of sub-questions current
 
 
 if __name__ == '__main__':

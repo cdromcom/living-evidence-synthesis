@@ -46,7 +46,12 @@ def write_tsv(M):
     out = M.dir / 'node_name_review.tsv'
     with open(out, 'w', newline='', encoding='utf-8') as fh:
         w = csv.writer(fh, delimiter='\t'); w.writerow(HEAD); w.writerows(rows)
-    print(f'{len(rows)} node names written to {out}'); return out
+    print(f'{len(rows)} node names written to {out}')
+    import link_orphans as LO   # BEFORE the link-up (JP, 2026-11-29): evidence and claims with no question go to a sheet with proposals; nothing is linked until JP decides
+    left = LO.proposals(M.dir.name)
+    if left: LO.xlsx(left, M.dir / 'orphans_review.xlsx', f'Run {M.dir.name}')
+    print(f'orphans: {len(left)} node(s) answer no question, {sum(bool(r["proposed_ids"]) for r in left)} with a proposal' + (f' ({M.dir / "orphans_review.xlsx"}); apply JP\'s decisions with link_orphans.py, then JP confirms the list it writes' if left else ''))
+    return out
 
 
 def apply(run, tsv):

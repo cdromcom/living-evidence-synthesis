@@ -42,29 +42,6 @@
    "note": "JP, 2026-11-29: Sarol Q-Q1, Q-Q2 and Q-Q3 are related and merged; Q-Q2 is the canonical wording because it is the question stated in the Introduction"
   },
   {
-   "id": "QM-02",
-   "status": "approved",
-   "basis": "identical wording, EmbeddingGemma 2, minimum 1.004",
-   "members": [
-    {
-     "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
-     "id": "Q-Q1",
-     "title": "How well can LLMs review research reports?"
-    },
-    {
-     "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
-     "id": "Q-Q6",
-     "title": "How well can LLMs review research reports?"
-    }
-   ],
-   "canonical": {
-    "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
-    "id": "Q-Q1"
-   },
-   "canonical_title": "How well can LLMs review research reports?",
-   "similarity_min": 1.004
-  },
-  {
    "id": "QM-03",
    "status": "approved",
    "basis": "identical wording, EmbeddingGemma 2, minimum 1.005",
@@ -330,11 +307,6 @@
   },
   {
    "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
-   "id": "Q-Q1",
-   "title": "How well can LLMs review research reports?"
-  },
-  {
-   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
    "id": "Q-Q2",
    "title": "How does reviewer expertise affect the quality of LLM-generated peer reviews?"
   },
@@ -347,11 +319,6 @@
    "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
    "id": "Q-Q4",
    "title": "How accurately can LLMs predict whether conferences will accept research reports?"
-  },
-  {
-   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
-   "id": "Q-Q5",
-   "title": "How consistent is LLM-generated peer-review feedback compared with feedback from human reviewers?"
   },
   {
    "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
@@ -392,6 +359,20 @@
    "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
    "id": "Q-Q7",
    "title": "How do users rate LLM-generated peer reviews?"
+  }
+ ],
+ "deleted_by_jp": [
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "id": "Q-Q1",
+   "date": "2026-11-29",
+   "why": "the quote is a method sentence, not a question"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "id": "Q-Q5",
+   "date": "2026-11-29",
+   "why": "the quote is a method sentence, not a question"
   }
  ]
 }

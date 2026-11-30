@@ -52,6 +52,12 @@ GPT-4 Turbo judging reviews of 150 OpenReview research reports ranked itself abo
 >
 > ![[tyserAIDrivenReviewSystems2024-src-table1-p5.png]]
 
+
+> [!grounding]- Grounding screenshot: Table 2, p. 5
+> **Caption:** Table 2 of Tyser et al. 2024, the table that the numbers come from.
+>
+> ![[tyserAIDrivenReviewSystems2024-src-table2-p5.png]]
+
 ## Methods Context
 
 > [!info] From the extraction card; the quotes behind these lines are in the extraction sheet, not yet on this page.

@@ -7,6 +7,7 @@ aliases:
 evd_tier: secondary
 evd_tier_reason: "Provides baseline LLM feedback aspect deviations against human reviewers to contextualize GAR's aspect alignment in F15."
 answers_QUE:
+  - "[[sysrev/dgraph/questions/QUE - How do LLM-generated peer reviews compare to human-generated peer reviews in quality|QUE Q-Q3 - How do LLM-generated peer reviews compare to human-generated peer reviews in quality]]"
 supports_EVD:
   - "[[sysrev/dgraph/evidence/EVD - GAR discussed novelty less than humans did|EVD E-F15 · GAR discussed novelty less than humans did]]"
 created: 2026-11-29
@@ -25,7 +26,7 @@ page: "16"
 check_detail_check: "pass (supported, supported; by another model)"
 check_decision_model_score: 0.80
 check_writing_rules: "pass"
-check_review_status: "pass"
+check_review_status: "questions linked through its parent evidence"
 drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
 ---
@@ -95,6 +96,10 @@ OpenReviewer, ReviewerGPT and AI-Review mentioned novelty less than human review
 | AI-Review Add ablations experiments | 0.26 | log frequency ratio | 16 |
 | AI-Review Theoretical Soundness | -0.38 | log frequency ratio | 16 |
 | AI-Review Novelty | -0.79 | log frequency ratio | 16 |
+
+## Answers Question(s)
+
+- [[sysrev/dgraph/questions/QUE - How do LLM-generated peer reviews compare to human-generated peer reviews in quality|QUE Q-Q3 - How do LLM-generated peer reviews compare to human-generated peer reviews in quality]]
 
 
 > [!info]- AI use: Gemini 4 Neon, GPT-6.2 Sol, Sonnet 5.5 · 2026-11-28 · not yet human-checked

@@ -7,6 +7,7 @@ aliases:
 evd_tier: secondary
 evd_tier_reason: "Characterizes score distribution calibration of GAR versus LLM baselines on ICLR 23, contextualizing acceptance prediction performance."
 answers_QUE:
+  - "[[sysrev/dgraph/questions/QUE - How accurately can LLMs predict whether conferences will accept research reports|QUE Q-Q4 - How accurately can LLMs predict whether conferences will accept research reports]]"
 supports_EVD:
   - "[[sysrev/dgraph/evidence/EVD - The cutoff raised ICLR acceptance scores|EVD E-F7 · The cutoff raised ICLR acceptance scores]]"
 created: 2026-11-29
@@ -25,7 +26,7 @@ page: "13"
 check_detail_check: "pass (supported, supported; by another model)"
 check_decision_model_score: 0.80
 check_writing_rules: "numbers not on the extraction card: -10"
-check_review_status: "needs JP review"
+check_review_status: "questions linked through its parent evidence"
 drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
 ---
@@ -86,6 +87,10 @@ Bespoke GAR used the full rating scale when reviewing ICLR 23 research reports, 
 | GAR high-quality accept threshold | >7 | score | 14 |
 | GAR strong reject threshold | ≤3 | score | 14 |
 | AI-Scientist concentrated score | 4 | score | 13 |
+
+## Answers Question(s)
+
+- [[sysrev/dgraph/questions/QUE - How accurately can LLMs predict whether conferences will accept research reports|QUE Q-Q4 - How accurately can LLMs predict whether conferences will accept research reports]]
 
 
 > [!info]- AI use: Gemini 4 Neon, GPT-6.2 Sol, Sonnet 5.5 · 2026-11-28 · not yet human-checked

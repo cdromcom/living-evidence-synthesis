@@ -7,6 +7,7 @@ aliases:
 evd_tier: secondary
 evd_tier_reason: "Quantifies repeat-run consistency (intrarater reliability) of the five LLMs on AMSTAR relative to human inter-rater reliability."
 answers_QUE:
+  - "[[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q4 - How accurately can LLMs evaluate research reports' methodological rigor]]"
 supports_EVD:
   - "[[sysrev/dgraph/evidence/EVD - Models trailed humans on review methods|EVD E-F2 · Models trailed humans on review methods]]"
   - "[[sysrev/dgraph/evidence/EVD - Stricter agreement sent most methods items back|EVD E-F6 · Stricter agreement sent most methods items back]]"
@@ -27,7 +28,7 @@ page: "8"
 check_detail_check: "minor (partly, supported, supported; by another model)"
 check_decision_model_score: 0.85
 check_writing_rules: "numbers not on the extraction card: 3.5"
-check_review_status: "needs JP review"
+check_review_status: "questions linked through its parent evidence"
 drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
 ---
@@ -96,6 +97,10 @@ On repeat AMSTAR runs for 112 pediatric surgery reviews, Claude 2 agreed more th
 | Claude-3-Opus AMSTAR intrarater kappa | 0.68 | kappa | 5 |
 | Mixtral-8x22B AMSTAR intrarater agreement | 64 | % | 5 |
 | Mixtral-8x22B AMSTAR intrarater kappa | 0.44 | kappa | 5 |
+
+## Answers Question(s)
+
+- [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor|QUE Q-Q4 - How accurately can LLMs evaluate research reports' methodological rigor]]
 
 
 > [!info]- AI use: Gemini 4 Neon, GPT-6.2 Sol, Sonnet 5.5 · 2026-11-28 · not yet human-checked

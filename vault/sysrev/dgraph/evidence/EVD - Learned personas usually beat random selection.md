@@ -7,6 +7,7 @@ aliases:
 evd_tier: secondary
 evd_tier_reason: "Ablation study testing sensitivity of GAR's acceptance prediction to different reviewer persona selection strategies."
 answers_QUE:
+  - "[[sysrev/dgraph/questions/QUE - How accurately can LLMs predict whether conferences will accept research reports|QUE Q-Q4 - How accurately can LLMs predict whether conferences will accept research reports]]"
 supports_EVD:
   - "[[sysrev/dgraph/evidence/EVD - A fixed cutoff improved acceptance prediction|EVD E-F4 · A fixed cutoff improved acceptance prediction]]"
   - "[[sysrev/dgraph/evidence/EVD - The NeurIPS result depended on the metric|EVD E-F5 · The NeurIPS result depended on the metric]]"
@@ -28,7 +29,7 @@ page: "12"
 check_detail_check: "pass (supported, supported; by another model)"
 check_decision_model_score: 0.63
 check_writing_rules: "pass"
-check_review_status: "pass"
+check_review_status: "questions linked through its parent evidence"
 drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
 ---
@@ -109,6 +110,10 @@ Bespoke GAR predicted ICLR acceptance better with neural network personas than w
 > [!info] Caveats applying to this evidence
 
 - [[sysrev/dgraph/caveats/CVT - Historical reviews vary in depth|CVT V-V5 - Historical human reviews can be superficial because reviewing is time-intensive and usually unpaid, limiting what GAR can learn from them.]]
+
+## Answers Question(s)
+
+- [[sysrev/dgraph/questions/QUE - How accurately can LLMs predict whether conferences will accept research reports|QUE Q-Q4 - How accurately can LLMs predict whether conferences will accept research reports]]
 
 
 > [!info]- AI use: Gemini 4 Neon, GPT-6.2 Sol, Sonnet 5.5 · 2026-11-28 · not yet human-checked
