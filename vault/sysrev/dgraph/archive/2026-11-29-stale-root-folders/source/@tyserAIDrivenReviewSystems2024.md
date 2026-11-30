@@ -35,28 +35,28 @@ tags:
   - rigor/chance-corrected-metrics/not-addressed
   - rigor/ablation-experiments/addressed
 doi: 10.48550/arXiv.2408.10365
-license: "cc-by"
+license: cc-by
 license_source: "OpenAlex (primary location: arXiv (Cornell University))"
-oa_status: "green"
+oa_status: green
 nameConsistency: consistent
 predatoryPublisherFlag: false
 authorTrackRecord: not-checked
-predatoryPublisherNote: "arXiv preprint — not applicable (not a journal publisher)"
+predatoryPublisherNote: arXiv preprint — not applicable (not a journal publisher)
 critiqueStatus: not-registered
-critiqueNote: "No retraction registry exists for arXiv preprints (checked via DataCite)"
+critiqueNote: No retraction registry exists for arXiv preprints (checked via DataCite)
 authors:
-  - "Tyser, Keith"
-  - "Segev, Ben"
-  - "Longhitano, Gaston"
-  - "Zhang, Xin-Yu"
-  - "Meeks, Zachary"
-  - "Lee, Jason"
-  - "Garg, Uday"
-  - "Belsten, Nicholas"
-  - "Shporer, Avi"
-  - "Udell, Madeleine"
-  - "Te'eni, Dov"
-  - "Drori, Iddo"
+  - Tyser, Keith
+  - Segev, Ben
+  - Longhitano, Gaston
+  - Zhang, Xin-Yu
+  - Meeks, Zachary
+  - Lee, Jason
+  - Garg, Uday
+  - Belsten, Nicholas
+  - Shporer, Avi
+  - Udell, Madeleine
+  - Te'eni, Dov
+  - Drori, Iddo
 pubType: preprint
 selfCitationRate: not-assessable
 doajListed: not-applicable
@@ -64,37 +64,37 @@ pubpeerCommentCount: 0
 crossNodeChecked: 3
 crossNodeCorroborated: 3
 apaTitle: "AI-Driven Review Systems: Evaluating LLMs in Scalable and Bias-Aware Academic Reviews"
-apaContainer: "arXiv"
+apaContainer: arXiv
 apaYear: 2024
-apaLandingUrl: "https://arxiv.org/abs/2408.10365"
+apaLandingUrl: https://arxiv.org/abs/2408.10365
 apaAuthors:
-  - given: "Keith"
-    family: "Tyser"
-  - given: "Ben"
-    family: "Segev"
-  - given: "Gaston"
-    family: "Longhitano"
-  - given: "Xin-Yu"
-    family: "Zhang"
-  - given: "Zachary"
-    family: "Meeks"
-  - given: "Jason"
-    family: "Lee"
-  - given: "Uday"
-    family: "Garg"
-  - given: "Nicholas"
-    family: "Belsten"
-  - given: "Avi"
-    family: "Shporer"
-  - given: "Madeleine"
-    family: "Udell"
-  - given: "Dov"
-    family: "Te'eni"
-  - given: "Iddo"
-    family: "Drori"
+  - given: Keith
+    family: Tyser
+  - given: Ben
+    family: Segev
+  - given: Gaston
+    family: Longhitano
+  - given: Xin-Yu
+    family: Zhang
+  - given: Zachary
+    family: Meeks
+  - given: Jason
+    family: Lee
+  - given: Uday
+    family: Garg
+  - given: Nicholas
+    family: Belsten
+  - given: Avi
+    family: Shporer
+  - given: Madeleine
+    family: Udell
+  - given: Dov
+    family: Te'eni
+  - given: Iddo
+    family: Drori
 peerReviewStatus: not-applicable
-peerReviewNote: "Preprint — not peer reviewed"
-curatedWithModel: "Claude Sonnet 5"
+peerReviewNote: Preprint — not peer reviewed
+curatedWithModel: Claude Sonnet 5
 curatedWithModelDate: 2026-08-25
 citekey: tyserAIDrivenReviewSystems2024
 nodeTypeId: node_WloBZlAOaEodMKQ82S_Dn
