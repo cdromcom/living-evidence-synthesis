@@ -45,10 +45,13 @@ def _quote_pages(doc):
 
 
 def fix_quotes(text, doc):
-    """A quoted passage followed by '(p. unnumbered' or '(p. None': the PDF page where the last seven words of the quote occur, when exactly one page has them (an ambiguous quote is left for the leftover report)."""
+    """A quoted passage followed by '(p. unnumbered' or '(p. None': the PDF page that holds the whole quote, else its last seven words, when exactly one page has them (an ambiguous quote is left for the leftover report)."""
     norm, pages = _quote_pages(doc)
     def sub(m):
-        w = norm(m.group(2)).split(); key = ' '.join(w[-7:]); hit = [i + 1 for i, p in enumerate(pages) if key and key in p]
+        w = norm(m.group(2)).split(); hit = []
+        for key in (' '.join(w), ' '.join(w[-7:])):   # the whole quote first: a sentence repeated in an appendix with one word changed is told apart; then its last seven words
+            hit = [i + 1 for i, p in enumerate(pages) if key and key in p]
+            if len(hit) == 1: break
         return m.group(0).rsplit('p. ', 1)[0] + f'p. {hit[0]}' if len(hit) == 1 else m.group(0)
     return re.sub(r'(\\?")([^"\\]{20,400})\\?"\s*\(p\. (?:unnumbered|None)', sub, text)
 
