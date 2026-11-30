@@ -201,8 +201,8 @@ def main():
     for k, v in dr['finals'].items():
         n = dict(v['node']); n['_author'] = v.get('author', ''); n['_detail_check'] = v.get('detail_check'); n['_dm'] = v.get('dm'); n['_rules'] = v.get('writing_rules'); n['_status'] = v.get('status'); n['_paper'] = a.paper; nodes[n['id']] = n
     if not a.all_nodes:   # JP, 2026-11-30: only nodes that connect to a primary question get a page
-        tm = QS.tiers(a.citekey)
-        if tm is None: sys.exit(f'no question tiers for {a.citekey} in pipeline/config/que_tiers.json: run que_tier.py {a.run_id} {a.paper} {a.citekey} and have a human confirm the tiers, or pass --all-nodes')
+        tm = QS.tiers_for(a.citekey, a.run_id, a.paper)
+        if tm is None: sys.exit(f'no question tiers for {a.citekey} in pipeline/config/que_tiers.json: run que_tier.py propose {a.run_id} and que_tier.py review {a.run_id} (a person confirms the tiers), or pass --all-nodes')
         kept, out_ = QS.scope(nodes, tm); nodes = {i: n for i, n in nodes.items() if i in kept}; print(f'{len(kept)} of {len(kept) + len(out_)} nodes connect to a primary question; left out: {sorted(out_)}')
     p = pic['paper']; short = SL.readable_title(p.get('authors', ''), p.get('year', ''), '').strip(' -') or a.citekey; today = datetime.now().strftime('%Y-%m-%d'); res = {'written': 0, 'replaced_empty': 0, 'kept_ours': 0, 'skipped_foreign': [], 'screenshots': 0}
     for i, n in nodes.items():

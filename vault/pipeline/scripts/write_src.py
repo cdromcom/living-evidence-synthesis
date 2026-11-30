@@ -701,7 +701,7 @@ def main():
         if rs['citekey'] is None: unresolved.append((k, ps['paper'].get('title'), ps['paper'].get('authors'), ps['paper'].get('year'), rs['evidence']))
         elif ck not in store and not a.no_quality_ok: no_entry.append((k, ck))
         if rs['citekey'] is not None and not a.all_nodes:   # JP, 2026-11-30: only nodes that connect to a primary question are shown (que_scope.py)
-            tm = QS.tiers(ck)
+            tm = QS.tiers_for(ck, a.run_id, k)
             if tm is None: no_tier.append((k, ck))
             else:
                 kept, out_ = QS.scope(inp['nodes'], tm); P[k]['out'] = out_; P[k]['scope'] = {'kept': sorted(kept), 'left_out': sorted(out_), 'rule': 'QUE primary; EVD answers a primary QUE or supports a kept EVD; CLM answers a primary QUE or is supported by a kept EVD; CVT applies to a kept EVD'}
@@ -709,7 +709,7 @@ def main():
     if unresolved or no_entry or no_tier:   # stop before any paid call (JP, 2026-11-28): a wrong or missing citekey silently dropped the Quality sections of Bougie and Tyser
         msg = []
         for k, t, au, y, ev in unresolved: msg.append(f'no citekey could be found or made for {k} ({ev}; title {t!r}, authors {au!r}, year {y}); a person must give it with --citekey {k}=<vault citekey>')
-        for k, ck in no_tier: msg.append(f'no question tiers for {ck} ({k}) in pipeline/config/que_tiers.json: run que_tier.py {a.run_id} {k} {ck}, have a human confirm the tiers, or pass --all-nodes to write every node')
+        for k, ck in no_tier: msg.append(f'no question tiers for {ck} ({k}) in pipeline/config/que_tiers.json: run que_tier.py propose {a.run_id} and que_tier.py review {a.run_id} (a person confirms the tiers), or pass --all-nodes to write every node')
         for k, ck in no_entry: msg.append(f'the provenance store has no entry for {ck} ({k}); run qs_export for the run (it uses the same citekey resolver), or pass --no-quality-ok to leave the Quality sections out')
         raise SystemExit('stopped before any model call:\n  ' + '\n  '.join(msg))
     dirs = {k: P[k]['inp']['paper_dir'] for k in keys}; prompt_id = PROMPT_ID

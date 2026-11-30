@@ -296,6 +296,8 @@ for _k, _v in list(TAB.items()):
 TAB[('Decision-model checks (EVD)', f'{VD} reason')] = "The dispute model's explanation of its verdict."
 TAB[(RWT, 'Result')] = 'Outcome of the rework for this statement.'
 TAB[('Rechecks (EVD findings)', f'{AD} reason')] = "The third model's explanation of which reader it judged correct."
+TAB[('Drafts (EVD, QUE, CLM, CVT)', 'Question tier')] = 'For a question (QUE): its own tier, proposed by a model and confirmed by a person (primary, secondary or tertiary). For evidence, a claim or a caveat: the best tier among the questions it connects to (an evidence item through the questions it answers, a claim through its questions or its evidence, a caveat through the evidence it applies to). "none" means it connects to no question; "not tiered yet" means the tiers have not been proposed.'
+TAB[('Drafts (EVD, QUE, CLM, CVT)', 'On LIVES')] = 'Whether the node is written to the vault and shown on LIVES in the MVP: yes only when it is a primary question or connects to one. Otherwise "no" with the reason (for example, connects only to secondary question(s) Q-Q2). "(proposed, not yet confirmed)" means a person has not yet confirmed the question tiers (que_tier.py review). Nodes marked no are still extracted and drafted and stay in this workbook.'
 TAB[('Drafts (EVD, QUE, CLM, CVT)', 'Checked by')] = 'The model that checked the details of the node. "(own draft)" means the checker also wrote the winning text, so the check is not independent.'
 
 
