@@ -15,7 +15,7 @@ updated: 2026-11-29
 nodeID: 01a22515-ed30-740b-9dde-269fbb45f1a8
 draftID: E-F12
 title: "Model scores disagreed more often toward rejection"
-summary: "Model scores disagreed more often toward rejection. Against mean human ratings, the model had 4 false rejections versus 1 false acceptance at thresholds of at most 3 and at least 7 (Appendix E, p. unnumbered). At thresholds of at most 4 and at least 6, it had 22 false rejections versus 8 false acceptances (Appendix E, p. unnumbered)."
+summary: "Model scores disagreed more often toward rejection. Against mean human ratings, the model had 4 false rejections versus 1 false acceptance at thresholds of at most 3 and at least 7 (Appendix E, p. 14). At thresholds of at most 4 and at least 6, it had 22 false rejections versus 8 false acceptances (Appendix E, p. 14)."
 source: "[[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]"
 citekey: tyserAIDrivenReviewSystems2024
 run_id: 2026-11-27_batch04

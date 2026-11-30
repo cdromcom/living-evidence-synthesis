@@ -16,7 +16,7 @@ updated: 2026-11-29
 nodeID: 01a22516-1899-789b-9bc0-bac9c61d4316
 draftID: E-F16
 title: "Review overlap sets had limited similarity"
-summary: "Review overlap sets had limited similarity. Weighted Jaccard similarity, which compares shared points with all points while weighting match strength, averaged 0.214 across pairs of overlap sets (Appendix I, p. unnumbered). These sets came from human-only and human–model comparisons."
+summary: "Review overlap sets had limited similarity. Weighted Jaccard similarity, which compares shared points with all points while weighting match strength, averaged 0.214 across pairs of overlap sets (Appendix I, p. 29). These sets came from human-only and human–model comparisons."
 source: "[[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]"
 citekey: tyserAIDrivenReviewSystems2024
 run_id: 2026-11-27_batch04

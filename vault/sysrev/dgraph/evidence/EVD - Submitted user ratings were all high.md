@@ -14,7 +14,7 @@ updated: 2026-11-29
 nodeID: 01a22516-0728-7a98-b8a8-0e152acab313
 draftID: E-F17
 title: "Submitted user ratings were all high"
-summary: "Submitted user ratings were all high. Users gave model reviews scores of 5 to 7 on a scale of 1 to 7 (Figure 10, p. unnumbered). The survey included no comparison with human-written reviews."
+summary: "Submitted user ratings were all high. Users gave model reviews scores of 5 to 7 on a scale of 1 to 7 (Figure 10, p. 11). The survey included no comparison with human-written reviews."
 source: "[[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]"
 citekey: tyserAIDrivenReviewSystems2024
 run_id: 2026-11-27_batch04

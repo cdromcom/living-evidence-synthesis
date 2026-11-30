@@ -15,7 +15,7 @@ updated: 2026-11-29
 nodeID: 01a22516-188a-787e-b39f-6041b007d3cc
 draftID: E-F14
 title: "The model spotted a flipped inequality"
-summary: "The model spotted a flipped inequality. For one report, the model gave the original 7, the version with changed equations 5, and the version with overclaiming 3 (Appendix G, p. unnumbered). The review flagged the reversed inequality in the changed proof."
+summary: "The model spotted a flipped inequality. For one report, the model gave the original 7, the version with changed equations 5, and the version with overclaiming 3 (Appendix G, p. 15). The review flagged the reversed inequality in the changed proof."
 source: "[[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]"
 citekey: tyserAIDrivenReviewSystems2024
 run_id: 2026-11-27_batch04

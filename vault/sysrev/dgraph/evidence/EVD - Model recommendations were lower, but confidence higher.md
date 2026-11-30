@@ -14,7 +14,7 @@ updated: 2026-11-29
 nodeID: 01a22515-ca77-76c0-9c6b-2f5d280d8150
 draftID: E-F7
 title: "Model recommendations were lower, but confidence higher"
-summary: "Model recommendations were lower, but confidence higher. With all venue documents, the model's mean recommendation was 5.58 versus 5.92 for humans (Figure 31, p. unnumbered). Its mean confidence was 3.85 versus 3.67 for humans (Figure 31, p. unnumbered)."
+summary: "Model recommendations were lower, but confidence higher. With all venue documents, the model's mean recommendation was 5.58 versus 5.92 for humans (Figure 31, p. 36). Its mean confidence was 3.85 versus 3.67 for humans (Figure 31, p. 36)."
 source: "[[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]"
 citekey: tyserAIDrivenReviewSystems2024
 run_id: 2026-11-27_batch04

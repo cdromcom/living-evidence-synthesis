@@ -16,7 +16,7 @@ updated: 2026-11-29
 nodeID: 01a22515-c1b8-7d37-8883-bc486ee19569
 draftID: E-F4
 title: "The model judge also preferred human reviews head-to-head"
-summary: "The model judge also preferred human reviews head-to-head. In direct comparisons, GPT-4 Turbo chose human reviews 60% of the time and its own reviews 40% (Figure 5, p. unnumbered)."
+summary: "The model judge also preferred human reviews head-to-head. In direct comparisons, GPT-4 Turbo chose human reviews 60% of the time and its own reviews 40% (Figure 5, p. 5)."
 source: "[[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]"
 citekey: tyserAIDrivenReviewSystems2024
 run_id: 2026-11-27_batch04

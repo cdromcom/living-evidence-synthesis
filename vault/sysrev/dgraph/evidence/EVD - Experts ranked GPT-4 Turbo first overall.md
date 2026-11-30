@@ -15,7 +15,7 @@ updated: 2026-11-29
 nodeID: 01a22515-b000-75c4-b291-48b9760350fc
 draftID: E-F1
 title: "Experts ranked GPT-4 Turbo first overall"
-summary: "Experts ranked GPT-4 Turbo first overall. Bradley-Terry scores from expert preferences were 0.558 for GPT-4 Turbo, 0.501 for humans, and 0.277 for Command R+ (Table 1, p. unnumbered). Claude 3 Opus was the reference at 0.000, and Gemini Pro scored -0.522 (Table 1, p. unnumbered)."
+summary: "Experts ranked GPT-4 Turbo first overall. Bradley-Terry scores from expert preferences were 0.558 for GPT-4 Turbo, 0.501 for humans, and 0.277 for Command R+ (Table 1, p. 5). Claude 3 Opus was the reference at 0.000, and Gemini Pro scored -0.522 (Table 1, p. 5)."
 source: "[[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]"
 citekey: tyserAIDrivenReviewSystems2024
 run_id: 2026-11-27_batch04

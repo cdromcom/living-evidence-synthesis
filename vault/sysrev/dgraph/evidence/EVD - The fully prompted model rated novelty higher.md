@@ -15,7 +15,7 @@ updated: 2026-11-29
 nodeID: 01a22516-1883-76e4-bdbd-c469e3fc9664
 draftID: E-F8
 title: "The fully prompted model rated novelty higher"
-summary: "The fully prompted model rated novelty higher. Technical novelty and significance averaged 2.83 for the model versus 2.64 for humans, and empirical novelty averaged 2.86 versus 2.67 (Figure 30, p. unnumbered). Correctness went the other way, at 2.81 versus 3.22 (Figure 30, p. unnumbered)."
+summary: "The fully prompted model rated novelty higher. Technical novelty and significance averaged 2.83 for the model versus 2.64 for humans, and empirical novelty averaged 2.86 versus 2.67 (Figure 30, p. 36). Correctness went the other way, at 2.81 versus 3.22 (Figure 30, p. 36)."
 source: "[[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]"
 citekey: tyserAIDrivenReviewSystems2024
 run_id: 2026-11-27_batch04

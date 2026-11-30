@@ -14,7 +14,7 @@ updated: 2026-11-29
 nodeID: 01a22515-c1c8-7468-a950-21d21a6f3029
 draftID: E-F5
 title: "Venue documents moved scores toward human ratings"
-summary: "Venue documents moved scores toward human ratings. The paper and review form yielded a model mean recommendation of 7.21, compared with 5.88 for humans (Figure 14, p. unnumbered). Adding area chair guidelines lowered the model mean to 4.61, and adding prior conference statistics brought it to 5.56 (Figure 14, p. unnumbered)."
+summary: "Venue documents moved scores toward human ratings. The paper and review form yielded a model mean recommendation of 7.21, compared with 5.88 for humans (Figure 14, p. 13). Adding area chair guidelines lowered the model mean to 4.61, and adding prior conference statistics brought it to 5.56 (Figure 14, p. 13)."
 source: "[[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]"
 citekey: tyserAIDrivenReviewSystems2024
 run_id: 2026-11-27_batch04
