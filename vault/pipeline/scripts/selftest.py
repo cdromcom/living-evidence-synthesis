@@ -365,6 +365,18 @@ with _tf.TemporaryDirectory() as _d6:
         try: LRV.decide(_M6, 'P1', 'C-C1', 'Q-Q2', 'change', _tg, 'x')
         except ValueError: _bad6 += 1
     check('link review: a change to an id that is not a node, or to a node of the wrong type, is refused', _bad6 == 2)
+import daily_candidates as DC
+with _tf.TemporaryDirectory() as _d7:
+    _o = (DC.DIR, DC.STATE, DC.seeds, DC.SP.score); DC.DIR = Path(_d7); DC.STATE = DC.DIR / 'state.json'
+    DC.seeds = lambda: [{'title': 'Seed A', 'abstract': ''}, {'title': 'Seed B', 'abstract': ''}, {'title': 'Seed C', 'abstract': ''}]
+    DC.SP.score = lambda texts, seeds_, th=None: ([{'sims': {m[0]: 0.9 for m in DC.SP.MODELS}, 'nearest': {m[0]: 0 for m in DC.SP.MODELS}, 'votes': 3 if 'LLM' in t else 0, 'decision': 'include' if 'LLM' in t else 'exclude', 'score': 0.1} for t in texts], {m[0]: 0.5 for m in DC.SP.MODELS}, None)
+    _res = DC.DIR / 'res.json'; _res.write_text(json.dumps({'papers': [{'title': 'LLM peer review study', 'doi': '10.1/AAA', 'abstract': 'x', 'year': '2026', 'elicitId': 'e1'}, {'title': 'Baking bread', 'doi': '', 'abstract': 'y', 'year': '2020', 'elicitId': 'e2'}, {'title': 'llm  Peer review study!', 'doi': '10.1/aaa', 'abstract': 'dup', 'elicitId': 'e3'}]}), encoding='utf-8')
+    _import = DC.ingest(_res, 1, 'peer-review'); _rf = sorted(DC.DIR.glob('rows_*.json'))[0]; _rows = json.loads(_rf.read_text(encoding='utf-8'))
+    check('daily candidates: a paper seen twice in one result (same DOI, different case and spelling) is one row; the include row goes to the candidates tab and the exclude row to the excluded tab; rows have the 20 columns of the sheet', len(_rows['daily']) == 1 and len(_rows['excluded']) == 1 and len(_rows['daily'][0]) == len(DC.HEAD) == 20 and _rows['summary']['new'] == 2 and len(_rf.read_text(encoding='utf-8').splitlines()) >= 6, str(_rows['summary']))
+    DC.ingest(_res, 1, 'peer-review'); _again = sorted(DC.DIR.glob('rows_*.json'))[-1]; _r2 = json.loads(_again.read_text(encoding='utf-8'))
+    check('daily candidates: a second run with the same result finds nothing new; unsent rows files are listed until they are confirmed', _r2['summary']['new'] == 0 and DC.load_state()['unsent'] and (DC.confirm(_rf.stem[5:]) or True) and _rf.stem[5:] not in DC.load_state()['unsent'])
+    DC.DIR, DC.STATE, DC.seeds, DC.SP.score = _o
+check('daily candidates: the search slot follows the hour (9 to 12 o\'clock = slots 0 to 3, then it repeats)', [DC.queries(hour=h)['slot'] for h in (9, 10, 11, 12, 13)] == [0, 1, 2, 3, 0])
 check('tool grouping: the Tools list is found and numbered; a list of fewer than three lines is left alone', len(_l) == 3 and ST.tool_lines('- **Tools.**\n  - **A.** a\n  - **B.** b\n') == [])
 _g = ST.parse('{"groups":[{"type":"LLMs","items":[3]},{"type":"Datasets","items":[1,2]}]}', 3)
 _r = ST.rebuild(_t, _g)
