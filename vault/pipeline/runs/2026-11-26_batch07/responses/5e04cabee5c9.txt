@@ -1,0 +1,502 @@
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "page": 10,
+      "quote_start": "approximate a ‘‘ground truth’’—a strong term",
+      "quote_end": "cannot be claimed for the presented datasets.",
+      "locator": "Discussion, §4.1, continuation from p. 9",
+      "reason": "Two-rater consensus is a reasonable reference for agreement, but it is not an independent ground truth, and the fraction deferred is not a direct measure of workload."
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "some-concerns",
+      "page": 6,
+      "quote_start": "While differences in the prompts used complicate",
+      "quote_end": "their performance nevertheless gives a broad overview:",
+      "locator": "Results, §3.1.2",
+      "reason": "Differences in prompts and input modalities confound comparisons between models, and the human baseline raters helped form the reference standard."
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "page": 9,
+      "quote_start": "Second, as discussed above, the dataset used",
+      "quote_end": "contains mostly pragmatic trials and few explanatory ones.",
+      "locator": "Discussion, §4.1",
+      "reason": "The pediatric-surgery review sample, skewed trial sample, and specific tool and model versions limit generalization."
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "some-concerns",
+      "page": 7,
+      "quote_start": "The performance of combined LLMs at high-consistency thresholds",
+      "quote_end": "for both accuracy and kappa, Table 3.",
+      "locator": "Results, §3.1.3",
+      "reason": "Publication-level bootstrap intervals are appropriate for clustered ratings, but overlapping intervals do not establish equivalence, particularly when the methods are evaluated on different subsets."
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "low-risk",
+      "page": 5,
+      "quote_start": "Codes and data are openly available on GitHub",
+      "quote_end": "All prompt templates are in the Supplement.",
+      "locator": "Methods, §2.3.3",
+      "reason": "The paper provides a route to the code, data and prompts and identifies exact model versions and API settings, although rerunning historical proprietary snapshots depends on access."
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "addressed",
+      "page": 3,
+      "quote_start": "Human consensus vs individual human raters (2)",
+      "quote_end": "results in a different",
+      "locator": "Methods, §2.3.1, analysis list and Figure 1",
+      "reason": "The benchmark compares individual humans, individual models, model ensembles, and human–AI pairs against a common consensus reference."
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "addressed",
+      "page": 8,
+      "quote_start": "Human inter-rater reliability measured by agreement was",
+      "quote_end": "for PRISMA, AMSTAR, and PRECIS-2, respectively.",
+      "locator": "Results, §3.2; rater qualifications in Methods, §2.1",
+      "reason": "The paper describes the raters, their expertise and consensus procedure, and reports their pre-consensus agreement."
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "none",
+      "locator": "Methods, §§2.1–2.3; Discussion, §4.1",
+      "reason": "Evaluation datasets are identified, but no separation of prompt development from evaluation or verification against model training data is reported."
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "addressed",
+      "page": 7,
+      "quote_start": "By consecutively increasing the consistency threshold from",
+      "quote_end": "accuracies and deferring fractions increased gradually (Fig 3).",
+      "locator": "Results, §3.1.3",
+      "reason": "The paper reports a sensitivity analysis across all five agreement thresholds, showing how both accuracy and deferral change."
+    },
+    {
+      "signal": "prompt-engineering",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "Details on LLM queries, prompt engineering, and the",
+      "quote_end": "can be found the Supplementary Methods.",
+      "locator": "Methods, §2.2; example in Box 1, p. 6",
+      "reason": "The paper shows a worked prompt and points to all templates and supplementary methods, but the supplied PDF does not establish how prompts were iterated or selected."
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "addressed",
+      "page": 3,
+      "quote_start": "Bootstrapping with 1000 resamples on the publication-level",
+      "quote_end": "publication-level was performed to derive 95% CIs.",
+      "locator": "Methods, §2.3.1; Tables 2 and 3",
+      "reason": "The authors explain how they obtained 95% intervals and report them for the main agreement and deferral results."
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "addressed",
+      "page": 3,
+      "quote_start": "For the ordinal PRECIS-2 ratings, responses 1 and",
+      "quote_end": "Cohen’s kappa was used (Supplementary Table 1).",
+      "locator": "Methods, §2.3.1",
+      "reason": "The benchmark reports Cohen’s kappa alongside raw agreement and uses weighted kappa for ordinal PRECIS-2 ratings."
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "none",
+      "locator": "Methods, §2.3.1; Results, §§3.1.3–3.1.4 and Table 3",
+      "reason": "Many model, threshold, and human–AI comparisons are made, but no multiplicity correction or other control is reported."
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "unresolved",
+      "page": 9,
+      "quote_start": "Nevertheless, only prospective replication of these results with",
+      "quote_end": "would eliminate the risk of train/test contamination.",
+      "locator": "Discussion, §4.1",
+      "reason": "The authors explain why memorization may be unlikely but do not verify that benchmark answers were absent from training or prompt development."
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "none",
+      "locator": "Methods, §§2.1 and 2.3",
+      "reason": "No power analysis is reported."
+    },
+    {
+      "signal": "effect-size",
+      "rating": "addressed",
+      "page": 7,
+      "quote_start": "(4) Human Rater 1 & Claude-2",
+      "quote_end": "1054/3024 (35%, 33%–37%)",
+      "locator": "Results, Table 3, PRISMA row for Human Rater 1 and Claude-2",
+      "reason": "The paper reports the magnitude of agreement, kappa, and deferral for each approach, although it does not provide an interval for the paired improvement over baseline."
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "none",
+      "locator": "Results, §3.1 and Tables 2–3",
+      "reason": "The results report point estimates and confidence intervals but no exact p-values."
+    },
+    {
+      "signal": "spin",
+      "rating": "addressed",
+      "page": 10,
+      "quote_start": "This means the efficiency and potential time savings",
+      "quote_end": "potential time savings cannot be quantified.",
+      "locator": "Discussion, §4.1; see also Abstract and Conclusion",
+      "reason": "The abstract and conclusion frame workload reduction as a possibility, and the limitations explicitly distinguish deferred ratings from measured time savings."
+    },
+    {
+      "signal": "sample-size-estimation",
+      "rating": "not-done",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "none",
+      "locator": "Methods, §2.1",
+      "reason": "The sample sizes reflect the selected existing datasets rather than a reported advance calculation or adequacy rule."
+    },
+    {
+      "signal": "study-type",
+      "rating": "exploratory",
+      "page": 10,
+      "quote_start": "To validate the utility of LLMs for assessing",
+      "quote_end": "with a preregistered protocol in a confirmatory fashion.",
+      "locator": "Discussion, §4.2",
+      "reason": "The paper benchmarks existing datasets and proposes a separate prospective, preregistered study for confirmation."
+    },
+    {
+      "signal": "registration",
+      "rating": "not-disclosed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "none",
+      "locator": "Methods, §2; Discussion, §4.2",
+      "reason": "The paper proposes preregistration for future work but gives no registration for this study."
+    },
+    {
+      "signal": "protocol",
+      "rating": "not-disclosed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "none",
+      "locator": "Methods, §2; Discussion, §4.2",
+      "reason": "The paper points to code, data, and prompt templates, but not to a study protocol for this benchmark."
+    },
+    {
+      "signal": "ethical-approval",
+      "rating": "not-disclosed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "none",
+      "locator": "Methods, §2; end matter, p. 10",
+      "reason": "The paper does not state that ethics approval was obtained, waived, or unnecessary."
+    },
+    {
+      "signal": "funding-disclosure",
+      "rating": "disclosed",
+      "page": 1,
+      "quote_start": "The research activities of RC2NB (Research Center for",
+      "quote_end": "including grants from Novartis and Roche.",
+      "locator": "Title-page funding footnote",
+      "reason": "The funding statement names institutional and industry sources of support."
+    },
+    {
+      "signal": "coi-disclosure",
+      "rating": "disclosed",
+      "page": 10,
+      "quote_start": "There are no competing interests for any author.",
+      "quote_end": "There are no competing interests for any author.",
+      "locator": "Declaration of competing interest",
+      "reason": "The paper makes an explicit declaration covering all authors."
+    },
+    {
+      "signal": "code-check",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "Codes and data are openly available on GitHub",
+      "quote_end": "All prompt templates are in the Supplement.",
+      "locator": "Methods, §2.3.3",
+      "reason": "Code sharing is reported, but the paper does not document an independent check or successful rerun of the analysis code."
+    },
+    {
+      "signal": "data-repo-check",
+      "rating": "addressed",
+      "page": 10,
+      "quote_start": "All data are openly available: https://github.com/timwoelfle/Evidence-Appraisal-AI.",
+      "quote_end": "All data are openly available: https://github.com/timwoelfle/Evidence-Appraisal-AI.",
+      "locator": "Data availability",
+      "reason": "The data availability statement identifies a specific public repository for the study data."
+    },
+    {
+      "signal": "tripod-1",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "Benchmarking Human–AI collaboration for common evidence appraisal",
+      "quote_end": "collaboration for common evidence appraisal tools",
+      "locator": "Title",
+      "reason": "The title states the evaluation and task but does not identify the AI systems as large language models."
+    },
+    {
+      "signal": "tripod-3a",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "The assessment of reporting, methodological rigor, and",
+      "quote_end": "However, these evaluations require extensive resources.",
+      "locator": "Introduction, opening paragraph; continuation on p. 2",
+      "reason": "The introduction explains why evidence appraisal matters, why it is resource-intensive, and why LLM assistance is worth evaluating."
+    },
+    {
+      "signal": "tripod-3b",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "Finally, we aimed to combine individual human raters",
+      "quote_end": "traditional consensus process of multiple human raters in efficiency.",
+      "locator": "Introduction, final paragraph",
+      "reason": "The intended users are human evidence-appraisal raters working in a multi-rater consensus process."
+    },
+    {
+      "signal": "tripod-4",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "Our objectives were to quantify the agreement",
+      "quote_end": "degree of pragmatism of clinical trials (PRECIS-2).",
+      "locator": "Introduction, objectives paragraph",
+      "reason": "The introduction states the objectives for individual models, combined ratings, and human–AI collaboration."
+    },
+    {
+      "signal": "tripod-5a",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "For reporting and methodological rigor, we used human",
+      "quote_end": "(data kindly shared by Cullis and colleagues) [14].",
+      "locator": "Methods, §2.1; PragMeta identified in the next paragraph",
+      "reason": "The paper identifies the Cullis and colleagues dataset and the PragMeta database as the two sources of evaluation data."
+    },
+    {
+      "signal": "tripod-5b",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "Confusion matrices for ‘‘agreement’’ (blue) and ‘‘disagreement’’ (red)",
+      "quote_end": "human consensus for the three tools (in rows).",
+      "locator": "Figure 2",
+      "reason": "The figure provides publication and item counts and shows the distribution of reference labels through the confusion matrices."
+    },
+    {
+      "signal": "tripod-5c",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "none",
+      "locator": "Methods, §2.1 and Table 1",
+      "reason": "The model query dates are reported, but they do not establish the time coverage or collection dates of the evaluation datasets."
+    },
+    {
+      "signal": "tripod-5d",
+      "rating": "partial",
+      "page": 2,
+      "quote_start": "To fully take advantage of the multimodality,",
+      "quote_end": "to plain images (one PNG file per page)",
+      "locator": "Methods, §2.2, sentence continuing in the model-input discussion on p. 3",
+      "reason": "The paper describes image conversion and the use of extracted text, but does not document quality checks for the prepared document inputs."
+    },
+    {
+      "signal": "tripod-5e",
+      "rating": "partial",
+      "page": 8,
+      "quote_start": "Claude-3-Opus could persistently not process 3 of 112",
+      "quote_end": "content filtering policy or being too long.",
+      "locator": "Results, §3.3; Table 2 footnotes; Discussion, §4.1",
+      "reason": "Failures, retries, and missing denominators are reported, and trial imbalance is acknowledged, but the impact of exclusions and imbalance is not evaluated systematically."
+    },
+    {
+      "signal": "tripod-6a",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "LLMs used: name, context length, timeframe of queries",
+      "quote_end": "cost and response time per publication.",
+      "locator": "Methods, Table 1",
+      "reason": "The table gives the exact version identifier and query period for each evaluated model."
+    },
+    {
+      "signal": "tripod-6b",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "We used 4 proprietary LLMs (Anthropic’s Claude-3-",
+      "quote_end": "LLM (Mistral AI’s Mixtral-8x22B [22]), Table 1.",
+      "locator": "Methods, §2.2 and Table 1",
+      "reason": "The named released snapshots, API access, and prompting procedure describe off-the-shelf use; fine-tuning is proposed only for future work."
+    },
+    {
+      "signal": "tripod-6c",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "All application programming interface (API) queries were performed",
+      "quote_end": "to allow the highest possible intrarater reliability.",
+      "locator": "Methods, §2.3.2; Box 1, p. 6",
+      "reason": "The paper reports temperature, duplicate runs and the GPT-4 exception, and illustrates the prompting approach."
+    },
+    {
+      "signal": "tripod-6d",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "API querying, extraction of ratings, fixing minor formatting",
+      "quote_end": "using the parasail and rapidfuzz libraries [27,28].",
+      "locator": "Methods, §2.3.3; Box 1 and Results, §3.3",
+      "reason": "The example specifies quotes, rationale, and bracketed ratings, and the paper describes extracting ratings and correcting minor formatting errors."
+    },
+    {
+      "signal": "tripod-6e",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "Inconsistent responses without alignment among 5 to nine",
+      "quote_end": "and thus ‘‘deferred to human raters’’.",
+      "locator": "Methods, §2.3.1, sentence spanning pp. 3–4",
+      "reason": "The paper specifies the ensemble agreement thresholds and the separate human–AI agreement rule for accepting or deferring outputs."
+    },
+    {
+      "signal": "tripod-7a",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "Our main outcome was agreement with human consensus",
+      "quote_end": "between rater and human consensus) and Cohen’s kappa.",
+      "locator": "Methods, §2.3.1",
+      "reason": "The paper defines raw agreement, identifies kappa and its ordinal variant, and specifies how deferral is counted."
+    },
+    {
+      "signal": "tripod-7b",
+      "rating": "fully",
+      "page": 8,
+      "quote_start": "Conversely, this would spare the second human rater",
+      "quote_end": "wrong response for every |20 responses spared.",
+      "locator": "Results, §3.1.4, AMSTAR paragraph",
+      "reason": "The authors explain how agreement and deferral translate into a trade-off between errors and the number of items a second rater would review."
+    },
+    {
+      "signal": "tripod-7c",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "In case human raters 1 and 2 rated",
+      "quote_end": "item and agreed on a consensus on equal terms.",
+      "locator": "Methods, §2.1",
+      "reason": "The reference is defined as the agreed item or domain rating of two initially independent human raters."
+    },
+    {
+      "signal": "tripod-7d",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "In case human raters 1 and 2 rated",
+      "quote_end": "item and agreed on a consensus on equal terms.",
+      "locator": "Methods, §2.1; pre-consensus agreement in Results, §3.2",
+      "reason": "The paper describes who made the subjective judgments, how disagreements were resolved, and how much raters agreed before reconciliation."
+    },
+    {
+      "signal": "tripod-7e",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "We quantified the agreement between human consensus and",
+      "quote_end": "LLMs approach; (4) human–AI collaboration.",
+      "locator": "Abstract, Study Design and Setting",
+      "reason": "All four comparison approaches are named and described in the methods."
+    },
+    {
+      "signal": "tripod-8a",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "PRISMA contains 27 items and AMSTAR 11 items",
+      "quote_end": "rated as no/yes/not applicable (NA) [1,2].",
+      "locator": "Methods, §2.1",
+      "reason": "The paper identifies the published rating tools, describes their response scales, and points to the supplementary items and domains."
+    },
+    {
+      "signal": "tripod-8b",
+      "rating": "fully",
+      "page": 8,
+      "quote_start": "Human inter-rater reliability measured by agreement was",
+      "quote_end": "for PRISMA, AMSTAR, and PRECIS-2, respectively.",
+      "locator": "Results, §3.2; rater count in Methods, §2.1",
+      "reason": "The paper identifies two raters per publication and reports their agreement and kappa for all three tools."
+    },
+    {
+      "signal": "tripod-8c",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "Human rater 2 was either 1 of 2",
+      "quote_end": "clinical epidemiologist and expert in pragmatic trial design.",
+      "locator": "Methods, §2.1",
+      "reason": "The paper describes the pediatric surgeons’ expertise and the trial raters’ relevant experience, training, or qualifications."
+    },
+    {
+      "signal": "tripod-9a",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "All prompt templates are in the Supplement.",
+      "quote_end": "All prompt templates are in the Supplement.",
+      "locator": "Methods, §2.3.3; worked example in Box 1",
+      "reason": "The paper gives a complete example of the prompt format and specifies where all prompt templates are provided."
+    },
+    {
+      "signal": "tripod-9b",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "none",
+      "locator": "Methods, §§2.1–2.3; Box 1",
+      "reason": "The supplied PDF does not identify the data used to develop the prompts or show that those data were held apart from evaluation."
+    },
+    {
+      "signal": "tripod-10",
+      "rating": "not-applicable",
+      "page": 6,
+      "quote_start": "Do not provide a final summary paragraph",
+      "quote_end": "a final summary paragraph in the end.",
+      "locator": "Box 1, user prompt",
+      "reason": "The evaluated task is item-level appraisal with evidence and rationale, not document summarization."
+    },
+    {
+      "signal": "tripod-11",
+      "rating": "not-applicable",
+      "page": 10,
+      "quote_start": "Fine-tuning such open source models toward a single",
+      "quote_end": "evidence appraisal tool may yield the biggest benefits.",
+      "locator": "Discussion, §4.2",
+      "reason": "The study used released models through APIs and discusses instruction tuning or fine-tuning only as a future direction."
+    },
+    {
+      "signal": "tripod-12",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "LLMs used: name, context length, timeframe of queries",
+      "quote_end": "cost and response time per publication.",
+      "locator": "Methods, Table 1",
+      "reason": "For the hosted inference runs, the paper reports the API used and the per-publication response time and cost for every model."
+    },
+    {
+      "signal": "tripod-13",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "none",
+      "locator": "Methods, §2; end matter, p. 10",
+      "reason": "No approval, exemption, or statement that approval was unnecessary appears in the paper."
+    },
+    {
+      "signal": "tripod-14a",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "The research activities of RC

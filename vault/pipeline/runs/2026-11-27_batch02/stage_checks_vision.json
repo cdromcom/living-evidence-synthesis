@@ -1,0 +1,551 @@
+{
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__vis__F1": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__vis__F1",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F1\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"The PRISMA header giving 112 systematic reviews, 27 items, and up to 3024 ratings, and the text reporting 90% agreement for Human Rater 2.\",\n      \"reason\": \"The highlighted rows match the quote and show that all five LLMs had lower agreement and Cohen’s kappa than Human Rater 1.\"\n    }\n  ]\n}",
+  "tin": 1769,
+  "tout": 138,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__vis__F2": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__vis__F2",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F2\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"The AMSTAR heading specifying 112 systematic reviews, 11 items, and up to 1232 ratings, and Human Rater 2's 89% agreement reported in the text.\",\n      \"reason\": \"All six quoted rows are visible, the reported values match, and all five LLMs have lower agreement than Human Rater 1's 89%.\"\n    }\n  ]\n}",
+  "tin": 1749,
+  "tout": 141,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__vis__F3": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__vis__F3",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F3\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"The 56 randomized controlled trials, the 9-domain design and resulting maximum of 504 ratings, and Human Rater 2's 73% agreement are not independently shown in the crop.\",\n      \"reason\": \"The highlighted rows show all quoted agreement and kappa values, and each of the five models has lower agreement and kappa than Human Rater 1.\"\n    }\n  ]\n}",
+  "tin": 1767,
+  "tout": 141,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__vis__F4": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__vis__F4",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F4\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"The crop does not explicitly state that the averages were calculated across PRISMA, AMSTAR, and PRECIS-2.\",\n      \"reason\": \"Both highlighted spans match the supplied quotes, all five accuracy and kappa pairs match, and Claude-3-Opus has the highest reported average accuracy.\"\n    }\n  ]\n}",
+  "tin": 1628,
+  "tout": 127,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__vis__F5": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__vis__F5",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F5\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"Human Rater 1's standalone results are not shown; the visible prose refers to human performance.\",\n      \"reason\": \"The highlighted quotes match, all five PRISMA rows confirm the reported increases in agreement, kappa, and deferral, and the prose reports overlapping confidence intervals with human performance at 9/9.\"\n    }\n  ]\n}",
+  "tin": 2376,
+  "tout": 132,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__vis__F6": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__vis__F6",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F6\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"The AMSTAR label and the statistical comparison with Human Rater 1 are not visible in the crop.\",\n      \"reason\": \"Both highlighted rows match the quoted spans, and all five rows show that agreement, kappa, and deferral increase as the consistency threshold rises.\"\n    }\n  ]\n}",
+  "tin": 1648,
+  "tout": 121,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__vis__F7": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__vis__F7",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F7\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"The table headers identifying PRECIS-2, weighted kappa, agreement with human consensus, and deferral; the statistical comparison with Human Rater 1 at 8/9 and 9/9.\",\n      \"reason\": \"Both highlighted rows match the quoted spans, and all five rows show the reported increases in agreement, kappa, and deferral as the consistency threshold rises.\"\n    }\n  ]\n}",
+  "tin": 1620,
+  "tout": 144,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__vis__F8": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__vis__F8",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F8\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": false,\n      \"direction_right\": true,\n      \"overall\": \"cannot_verify\",\n      \"unseen\": \"The PRISMA rows for GPT-3.5, Mixtral-8x22B, and Claude-3-Opus; the explicit 65% workload reduction; and the beginning of the sentence reporting about one error per 25 spared responses.\",\n      \"reason\": \"The quoted rows and significance statement match, but the crop omits three model rows and cuts off the start of the error-rate sentence, so not all numerical claims can be verified.\"\n    }\n  ]\n}",
+  "tin": 1845,
+  "tout": 227,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__vis__F9": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__vis__F9",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F9\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"The Mixtral-8x22B row and the significance comparisons supporting the claim that 8 of 10 human–AI pairs outperformed either human rater alone, with GPT-4 as the exception.\",\n      \"reason\": \"The quoted spans are complete, the four visible model rows match the reported values, and the highlighted prose confirms that 95% accuracy spared 70% of second-rater responses, with about one error per 20 responses spared.\"\n    }\n  ]\n}",
+  "tin": 1878,
+  "tout": 159,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__vis__F10": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__vis__F10",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F10\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"The agreement, kappa, and deferral values for Claude-3-Opus, Mixtral-8x22B, and Claude-2, and the explicit statement that GPT-3.5 spared 29% of second-rater responses at about one error per seven responses spared.\",\n      \"reason\": \"The highlighted rows match the reported GPT-3.5 and GPT-4 values, and the highlighted text confirms that Human Rater 2 with GPT-3.5 was the only one of ten pairs to significantly outperform the human rater alone.\"\n    }\n  ]\n}",
+  "tin": 1843,
+  "tout": 234,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__vis__F11": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__vis__F11",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F11\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"The human-consensus comparator and rater 1's kappa values (0.81 for PRISMA, 0.80 for AMSTAR, and weighted kappa 0.57 for PRECIS-2) are not shown.\",\n      \"reason\": \"The complete highlighted quote gives the six reported accuracies in the stated rater order and supports the comparisons for all three instruments.\"\n    }\n  ]\n}",
+  "tin": 1536,
+  "tout": 145,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__vis__F12": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__vis__F12",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F12\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"The crop does not establish the task-complexity ordering or specify that the PRECIS-2 kappa was weighted.\",\n      \"reason\": \"Both quoted spans are fully visible, all reported values and the missing-rating count match, and agreement and kappa decrease from PRISMA to AMSTAR to PRECIS-2.\"\n    }\n  ]\n}",
+  "tin": 1422,
+  "tout": 131,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__vis__F13": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__vis__F13",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F13\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"The duplicate temperature-0 run settings, the human inter-rater reliability values, the GPT-4, Claude-2, and Claude-3-Opus reliability values, and the 25% GPT-4 subsample.\",\n      \"reason\": \"The highlighted text supports the stated comparison with human raters for all five models, and the visible GPT-3.5 and Mixtral-8x22B rows match their reported agreement and kappa values.\"\n    }\n  ]\n}",
+  "tin": 1755,
+  "tout": 194,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__vis__F14": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__vis__F14",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F14\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"Human inter-rater reliability (88%, kappa 0.77), Claude-3-Opus intrarater reliability (80%, kappa 0.68), and footnote c specifying that GPT-4 was evaluated on 25% of publications.\",\n      \"reason\": \"All quoted spans are visible and match, the visible reliability values agree with the finding, and the highlighted prose confirms the direction of every comparison with humans.\"\n    }\n  ]\n}",
+  "tin": 1755,
+  "tout": 154,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__vis__F15": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__vis__F15",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F15\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"The human baseline, the numerical results for Claude-2, Claude-3-Opus, and GPT-4, and the 25% publication subset for GPT-4 are not shown.\",\n      \"reason\": \"The complete quoted spans are visible, the GPT-3.5 and Mixtral-8x22B values match, and the highlighted text confirms which models had better or similar reliability compared with humans.\"\n    }\n  ]\n}",
+  "tin": 1684,
+  "tout": 202,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__vis__F16": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__vis__F16",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F16\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"Table 1 rows for Mixtral-8x22B, GPT-3.5, Claude-2, and GPT-4 are not shown, so the GPT-3.5 and Claude-2 costs and the Claude-2 and Mixtral-8x22B response times are not visible; the Mixtral-8x22B and GPT-4 per-publication costs are supported by conversion from the visible per-100-paper costs.\",\n      \"reason\": \"The crop shows all three quoted spans and confirms the lowest and highest costs, the response-time endpoints, and the Claude-3-Opus cost and response time.\"\n    }\n  ]\n}",
+  "tin": 1715,
+  "tout": 195,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__vis__F17": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__vis__F17",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F17\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"The claim that GPT-3.5 and Mixtral-8x22B often had minor, automatically fixable formatting issues.\",\n      \"reason\": \"The crop shows all quoted spans and confirms that Claude-2 processed every publication, while the other models had the stated failures and the three named models required reprompting for up to 13% of publications.\"\n    }\n  ]\n}",
+  "tin": 2029,
+  "tout": 139,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__vis__F18": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__vis__F18",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F18\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"The prompt requested 1–3 quotes per item.\",\n      \"reason\": \"Both highlighted spans are complete and match the supplied quotes, all reported quote counts, rates, and similarity values agree, and the visible text confirms that the three named models sometimes quoted from briefings instead of the full text.\"\n    }\n  ]\n}",
+  "tin": 1961,
+  "tout": 126,
+  "finish": "completed",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__vis__F19": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__vis__F19",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F19\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": \"not applicable\",\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"The specific tools and approaches covered and how the overall metrics were pooled.\",\n      \"reason\": \"The full highlighted quote matches and states that both metrics were very similar to the overall metrics at the individual-publication and individual-item levels.\"\n    }\n  ]\n}",
+  "tin": 858,
+  "tout": 114,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__vis__F1": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__vis__F1",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F1\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"\",\n      \"reason\": \"The full quoted text is visible, and Table 2 confirms that the citance baseline had higher precision and F1 than fine-tuned PubMedBERT, with identical recall.\"\n    }\n  ]\n}",
+  "tin": 2480,
+  "tout": 107,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__vis__F2": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__vis__F2",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F2\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"\",\n      \"reason\": \"The highlighted prose reports a 5-shot GPT-3.5-turbo F1 score of 0.89, which is below the citance baseline F1 score of 0.94 shown in the highlighted row.\"\n    }\n  ]\n}",
+  "tin": 1083,
+  "tout": 116,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__vis__F3": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__vis__F3",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F3\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": false,\n      \"direction_right\": true,\n      \"overall\": \"cannot_verify\",\n      \"unseen\": \"The query-type column headers and the identification of BM25 as the first-stage retriever.\",\n      \"reason\": \"All quoted values match the visible rows, and the rightmost column leads on every metric, but the missing headers prevent verifying which query type each column represents.\"\n    }\n  ]\n}",
+  "tin": 1634,
+  "tout": 228,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__vis__F4": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__vis__F4",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F4\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"Fine-tuning, the use of the citance as context, and the identification of McNemar’s test.\",\n      \"reason\": \"The highlighted prose and table entries match the quoted spans and reported scores, and the crop confirms that the top-20 model had the best overall scores but did not differ significantly from the baseline.\"\n    }\n  ]\n}",
+  "tin": 2056,
+  "tout": 132,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__vis__F5": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__vis__F5",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F5\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"The crop does not identify MultiVerS by name or specify that annotated evidence was used in training.\",\n      \"reason\": \"All three quoted rows are visible and match the reported aggregate and per-class F1 scores.\"\n    }\n  ]\n}",
+  "tin": 1778,
+  "tout": 109,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__vis__F6": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__vis__F6",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F6\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"The number of GPT-4 demonstration examples and the MultiVerS scores needed to verify GPT-4’s advantage on IRRELEVANT citations.\",\n      \"reason\": \"The quoted spans are fully visible, the reported values match, and the prose confirms the ACCURATE advantage, poor NOT_ACCURATE performance, and statistically significant differences from both MultiVerS comparators.\"\n    }\n  ]\n}",
+  "tin": 2247,
+  "tout": 177,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__vis__F7": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__vis__F7",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F7\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"The exact McNemar p-value for the GPT-3.5-turbo comparison is not shown.\",\n      \"reason\": \"The highlighted text matches both quoted spans, the GPT-3.5-turbo rows and footnote confirm all listed scores and the use of five retrieved sentences, and the paragraph reports no statistically significant difference from MultiVerS.\"\n    }\n  ]\n}",
+  "tin": 2247,
+  "tout": 137,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__vis__F8": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__vis__F8",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F8\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"The use of the citance as input and the identity and scores of the top-20 MultiVerS comparator are not shown.\",\n      \"reason\": \"The highlighted rows match all reported oracle F1 scores and show higher scores with gold citation contexts, while the highlighted prose confirms the 14- and 23-percentage-point gains in micro- and macro-F1, respectively.\"\n    }\n  ]\n}",
+  "tin": 1670,
+  "tout": 173,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__vis__F9": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__vis__F9",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F9\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"\",\n      \"reason\": \"The full highlighted quote matches and reports 63% correct when some gold evidence was retrieved versus 51% when none was retrieved.\"\n    }\n  ]\n}",
+  "tin": 1115,
+  "tout": 97,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__vis__F10": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__vis__F10",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F10\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"\",\n      \"reason\": \"The highlighted passage reports 30 reference articles, a citation context κ of 0.96, and second-phase improvements from 0.20 to 0.37 for evidence sentences and from 0.18 to 0.31 for citation accuracy labels.\"\n    }\n  ]\n}",
+  "tin": 1610,
+  "tout": 123,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__vis__F11": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__vis__F11",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F11\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"The table caption and column headers are not visible.\",\n      \"reason\": \"All five highlighted rows match the quoted values and support the breakdown of 3,063 instances into 1,863 accurate citations and 1,200 errors, with the errors split into 552 major and 648 minor.\"\n    }\n  ]\n}",
+  "tin": 1593,
+  "tout": 126,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__vis__F12": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__vis__F12",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F12\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"The corpus total of 3,063 citations and the MAJOR group heading are outside the crop.\",\n      \"reason\": \"All seven quoted category rows are readable, and their counts and percentages match the finding.\"\n    }\n  ]\n}",
+  "tin": 1529,
+  "tout": 108,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__vis__F13": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__vis__F13",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F13\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"\",\n      \"reason\": \"All four quoted spans are visible, and the crop supports the reference-set size, annotation totals, per-citation averages, medians, ranges, and IQRs as stated.\"\n    }\n  ]\n}",
+  "tin": 1670,
+  "tout": 107,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__vis__F14": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__vis__F14",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F14\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"The crop does not explicitly identify the comparator as major citation errors.\",\n      \"reason\": \"The full highlighted quote matches and reports a statistically significant per-paper difference (Student’s t-test, P = .0085).\"\n    }\n  ]\n}",
+  "tin": 874,
+  "tout": 166,
+  "finish": "completed",
+  "err": ""
+ },
+ "Sarol-et-al-2024-Assessing-citation-integrity__vis__F15": {
+  "id": "Sarol-et-al-2024-Assessing-citation-integrity__vis__F15",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F15\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"\",\n      \"reason\": \"The full quote spans both columns and confirms fewer citation errors in review articles (0.37 vs. 0.4), a nonsignificant difference (P = 0.095), and similar mean error-type counts (0.52 vs. 0.54), with both ranging from 0 to 4.\"\n    }\n  ]\n}",
+  "tin": 2815,
+  "tout": 136,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__vis__F1": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__vis__F1",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F1\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"The judge model identity (GPT-4o), the Table 1 caption’s GPT-4 label, and the identification of the scores as Bradley–Terry coefficients.\",\n      \"reason\": \"All quoted spans are visible and match, and the crop shows the 200-paper sample, all six scores, and GAR ahead of the human reviewer and the other systems.\"\n    }\n  ]\n}",
+  "tin": 1659,
+  "tout": 170,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__vis__F2": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__vis__F2",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F2\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": false,\n      \"direction_right\": false,\n      \"overall\": \"cannot_verify\",\n      \"unseen\": \"The Figure 2 win matrix, including the six reported pairwise win rates.\",\n      \"reason\": \"Both quoted spans and the 200-paper sample size are visible, but only the Figure 2 caption is shown, so the pairwise rates and their direction cannot be verified.\"\n    }\n  ]\n}",
+  "tin": 2361,
+  "tout": 123,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__vis__F3": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__vis__F3",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F3\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"The crop does not show the sample size of 200 papers, the count of 5 human expert evaluators, or the GAR and Human rows of Table 2; their scores are visible in the prose.\",\n      \"reason\": \"The quoted prose and visible table rows match all six preference scores and show that GAR ranked first.\"\n    }\n  ]\n}",
+  "tin": 2496,
+  "tout": 216,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__vis__F4": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__vis__F4",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F4\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"The table labels the evaluation dataset only as NeurIPS, without a year, and the text does not specify the full 1–10 score scale.\",\n      \"reason\": \"The highlighted text and tables support the threshold of 6, the average F1 advantage over AI-Scientist and the human benchmark, and both reported significance thresholds.\"\n    }\n  ]\n}",
+  "tin": 2774,
+  "tout": 201,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__vis__F5": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__vis__F5",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F5\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"The caption stating the sample size of 1,000 papers and the column headers identifying the NeurIPS metrics are outside the crop.\",\n      \"reason\": \"All quoted rows and reported scores match the visible cells, and GAR> has the highest point estimate in both reported columns.\"\n    }\n  ]\n}",
+  "tin": 1841,
+  "tout": 122,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__vis__F6": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__vis__F6",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F6\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"\",\n      \"reason\": \"The highlighted caption and rows match the quoted spans, and the ICLR 22 columns confirm all reported values, with GAR> first and vanilla GAR second on both metrics.\"\n    }\n  ]\n}",
+  "tin": 2077,
+  "tout": 105,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__vis__F7": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__vis__F7",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F7\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"The 1,000-paper sample size, the ICLR 23 metric headers, and the Human*, Random Decision, and Always Reject rows.\",\n      \"reason\": \"All four quoted rows are fully visible and match, the visible values agree with the finding, and GAR> leads vanilla GAR and all other visible methods on both reported metrics.\"\n    }\n  ]\n}",
+  "tin": 1778,
+  "tout": 194,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__vis__F9": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__vis__F9",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F9\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"\",\n      \"reason\": \"The quoted rows and the 1,000-paper sample size match the crop, and removing memory lowers both balanced accuracy and F1 for both GAR variants on all three datasets.\"\n    }\n  ]\n}",
+  "tin": 2123,
+  "tout": 106,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__vis__F10": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__vis__F10",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F10\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"The dataset and metric column headers and the legend mapping row symbols to representation types are not shown.\",\n      \"reason\": \"All 18 reported values match the three highlighted GAR> rows, and the first highlighted row has a higher central value than both alternatives in each of the six columns.\"\n    }\n  ]\n}",
+  "tin": 1758,
+  "tout": 187,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__vis__F11": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__vis__F11",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F11\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"The crop does not identify the papers as ICLR 2023 submissions.\",\n      \"reason\": \"All three quoted spans are visible and match: GAR scores range from 1 to 10 with thresholds of >7 and ≤3, AI-Scientist scores cluster around 4, and ReviewerGPT and OpenReviewer skew higher.\"\n    }\n  ]\n}",
+  "tin": 1324,
+  "tout": 132,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__vis__F14": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__vis__F14",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F14\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"The crop does not identify GPT-4o as the rater.\",\n      \"reason\": \"The quoted scale description and table rows match, all reported scores appear in the correct rows and columns, and GAR has the highest score on each dataset.\"\n    }\n  ]\n}",
+  "tin": 2299,
+  "tout": 115,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__vis__F15": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__vis__F15",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F15\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"Full human annotation procedure and Figure 5.\",\n      \"reason\": \"All three quoted spans are visible, and the text confirms the 11 aspects, all four GAR log frequency ratios, and their interpretation relative to human reviewers.\"\n    }\n  ]\n}",
+  "tin": 1491,
+  "tout": 111,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__vis__F17": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__vis__F17",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F17\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"Dataset column headers, the human-likeness metric label, and the models’ open-weight status are not shown.\",\n      \"reason\": \"All 15 quoted scores and uncertainty values match the visible rows and column order, and GPT-4o ranks first and GPT-4o-mini second in each column.\"\n    }\n  ]\n}",
+  "tin": 1855,
+  "tout": 128,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__vis__F19": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__vis__F19",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F19\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"The crop does not name GAR.\",\n      \"reason\": \"The full quote confirms one NVIDIA A100 40G GPU per Llama-3.1 (8b) run, approximately 20 minutes per run, and results averaged over 20 independent runs; the preceding visible text names Ollama.\"\n    }\n  ]\n}",
+  "tin": 1091,
+  "tout": 127,
+  "finish": "completed",
+  "err": ""
+ },
+ "Bougie-et-al-2024-Generative-Adversarial-Reviews__vis__F20": {
+  "id": "Bougie-et-al-2024-Generative-Adversarial-Reviews__vis__F20",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F20\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"The explicit 1,000-paper test holdout, the reviewers’ identification as human, and the memory module’s identification as GAR’s.\",\n      \"reason\": \"All three quoted spans are visible and match, and the crop reports 3,797 papers, at least three reviewers per paper, and 2,797 remaining reviews used to initialize the memory module.\"\n    }\n  ]\n}",
+  "tin": 1159,
+  "tout": 139,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__vis__F1": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__vis__F1",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F1\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"The crop does not identify OpenReview as the paper source or label the scores as Bradley–Terry coefficients.\",\n      \"reason\": \"The full quoted sentence and all five table rows are visible and match, with GPT-4 Turbo ranked first at 0.558 and human reviewers second at 0.501.\"\n    }\n  ]\n}",
+  "tin": 1620,
+  "tout": 129,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__vis__F3": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__vis__F3",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F3\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"The earlier first-place result implied by “again” and the exact Turbo version used as the evaluator; the crop identifies the evaluator as GPT-4.\",\n      \"reason\": \"The highlighted text describes using GPT-4 to choose between reviews, and Table 2 shows all five stated ranks and scores in the reported order.\"\n    }\n  ]\n}",
+  "tin": 1858,
+  "tout": 130,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__vis__F4": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__vis__F4",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F4\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": false,\n      \"direction_right\": false,\n      \"overall\": \"cannot_verify\",\n      \"unseen\": \"The pairwise win rates and which reviewer won each comparison.\",\n      \"reason\": \"The full highlighted caption matches the quote, but Figure 5's data are outside the crop, so neither the win rates nor the comparison directions can be verified.\"\n    }\n  ]\n}",
+  "tin": 1444,
+  "tout": 116,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__vis__F5": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__vis__F5",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F5\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": false,\n      \"direction_right\": true,\n      \"overall\": \"cannot_verify\",\n      \"unseen\": \"The P5 mean of 5.56 and its comparison with the human mean.\",\n      \"reason\": \"All supplied quoted spans are visible and match, and the human and P1–P4 values support the stated comparisons, but the crop cuts off the P5 sentence before it reports the score.\"\n    }\n  ]\n}",
+  "tin": 1734,
+  "tout": 323,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__vis__F8": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__vis__F8",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F8\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"The crop identifies the human review writer as an ICLR 2023 reviewer but does not explicitly identify the sampled papers as ICLR 2023 submissions.\",\n      \"reason\": \"Both quoted spans are fully visible, and the crop confirms the 5% sample, the 0–5 scale, and all four ratings: human evaluators gave similar means, while GPT-4 rated P5 reviews higher than human-written reviews.\"\n    }\n  ]\n}",
+  "tin": 1683,
+  "tout": 152,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__vis__F9": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__vis__F9",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F9\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"The 0–5 scale, the randomized 5% sample of ICLR 2023 papers, and the column headers identifying the evaluators and review writers.\",\n      \"reason\": \"The full row matches the quote and all four reported values, and the means are higher in the second than the first column and in the fourth than the third column.\"\n    }\n  ]\n}",
+  "tin": 1319,
+  "tout": 137,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__vis__F10": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__vis__F10",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F10\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"The caption defining the 0–5 scale and 0 as content-free, the randomized 5% sample of ICLR 2023 papers, and the column headers identifying the evaluators and review authors.\",\n      \"reason\": \"The full highlighted quote and all four mean ± SD pairs match in order, with 4.68 higher than 4.53 and 4.95 lower than 4.97.\"\n    }\n  ]\n}",
+  "tin": 1314,
+  "tout": 151,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__vis__F11": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__vis__F11",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F11\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"The crop refers to the model only as the LLM and does not identify it as GPT-4 (P5).\",\n      \"reason\": \"All four quoted sentences are visible and support the reported false-positive and false-negative counts at both sets of thresholds.\"\n    }\n  ]\n}",
+  "tin": 1493,
+  "tout": 118,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__vis__F13": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__vis__F13",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F13\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"The referenced figures and the proof itself are not shown.\",\n      \"reason\": \"The highlighted text gives the original score of 7, matches all five reduced scores to their respective edits, and states that the LLM detected a flipped inequality in the proof of Theorem 3.\"\n    }\n  ]\n}",
+  "tin": 1367,
+  "tout": 122,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__vis__F14": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__vis__F14",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F14\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"The crop does not show that GPT-4 was used to make the automatic comparisons.\",\n      \"reason\": \"The full highlighted quote matches and reports higher average overlap for human–LLM pairs (3.67, SD 1.58, up to 6 points) than for human–human pairs (3.05, SD 1.56).\"\n    }\n  ]\n}",
+  "tin": 1288,
+  "tout": 139,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__vis__F16": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__vis__F16",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F16\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"The crop does not identify the reviews as automated or name OpenReviewer.\",\n      \"reason\": \"The highlighted text and caption match the quotes, and Figure 10 shows ratings only at 5, 6, and 7, with score 6 the most common and accounting for more than half of responses.\"\n    }\n  ]\n}",
+  "tin": 2651,
+  "tout": 128,
+  "finish": "completed",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__vis__F17": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__vis__F17",
+  "ok": true,
+  "text": "{\n  \"checks\": [\n    {\n      \"id\": \"F17\",\n      \"whole_quote\": true,\n      \"quote_matches\": true,\n      \"numbers_match\": true,\n      \"direction_right\": true,\n      \"overall\": \"pass\",\n      \"unseen\": \"The count of 15 open-access Nature journals, attributed to Table 4, is not shown.\",\n      \"reason\": \"The highlighted text matches the quoted spans and supports all four conference paper counts and both approximate collection rates, including their daily and monthly intervals.\"\n    }\n  ]\n}",
+  "tin": 1598,
+  "tout": 118,
+  "finish": "completed",
+  "err": ""
+ }
+}

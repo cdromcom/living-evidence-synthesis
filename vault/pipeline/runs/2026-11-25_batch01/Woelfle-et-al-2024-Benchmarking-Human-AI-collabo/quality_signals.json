@@ -1,0 +1,1286 @@
+{
+ "raw": [
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "construct-validity",
+   "rater": "opus",
+   "counted": true,
+   "rating": "some-concerns",
+   "quote": "Fifth, the presented datasets contain ratings from only two human experts, whereas a higher number would make the human consensus more robust",
+   "locator": "Discussion 4.1 Limitations, p.9",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "internal-validity",
+   "rater": "opus",
+   "counted": true,
+   "rating": "some-concerns",
+   "quote": "While differences in the prompts used complicate comparisons between individual LLMs",
+   "locator": "Results 3.1.2, p.6",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "external-validity",
+   "rater": "opus",
+   "counted": true,
+   "rating": "some-concerns",
+   "quote": "the dataset used in this study to assess PRECIS-2 contains mostly pragmatic trials and few explanatory ones",
+   "locator": "Discussion 4.1 Limitations, p.9",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "statistical-rigor",
+   "rater": "opus",
+   "counted": true,
+   "rating": "some-concerns",
+   "quote": "was statistically indifferent from human performance, evidenced by overlapping CIs for both accuracy and kappa",
+   "locator": "Results 3.1.3, p.7, Table 3",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "reproducibility",
+   "rater": "opus",
+   "counted": true,
+   "rating": "low-risk",
+   "quote": "Codes and data are openly available on GitHub [29]. All prompt templates are in the Supplement.",
+   "locator": "Methods 2.3.3, p.5",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "baseline-adequacy",
+   "rater": "opus",
+   "counted": true,
+   "rating": "addressed",
+   "quote": "We quantified the agreement between human consensus and (1) individual human raters; (2) individual LLMs; (3) combined LLMs approach;",
+   "locator": "Abstract, p.1",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "human-baseline",
+   "rater": "opus",
+   "counted": true,
+   "rating": "addressed",
+   "quote": "The 2 raters were content experts (British pediatric surgeons).",
+   "locator": "Methods 2.1, p.2",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "train-dev-test",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "Methods 2.2, p.3",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "ablation-experiments",
+   "rater": "opus",
+   "counted": true,
+   "rating": "partial",
+   "quote": "accuracies and deferring fractions increased gradually",
+   "locator": "Results 3.1.3, p.7, Fig 3",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "prompt-engineering",
+   "rater": "opus",
+   "counted": true,
+   "rating": "addressed",
+   "quote": "Details on LLM queries, prompt engineering, and the extraction of ratings and quotes can be found the Supplementary Methods.",
+   "locator": "Methods 2.2, p.3",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "confidence-intervals",
+   "rater": "opus",
+   "counted": true,
+   "rating": "addressed",
+   "quote": "Bootstrapping with 1000 resamples",
+   "locator": "Methods 2.3.1, p.3",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "chance-corrected-metrics",
+   "rater": "opus",
+   "counted": true,
+   "rating": "addressed",
+   "quote": "a weighted version of Cohen’s kappa was used",
+   "locator": "Methods 2.3.1, p.3",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "multiple-comparisons",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "Results 3.1.4, p.8",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "data-leakage",
+   "rater": "opus",
+   "counted": true,
+   "rating": "unresolved",
+   "quote": "only prospective replication of these results with new human consensus datasets would eliminate the risk of train/test contamination",
+   "locator": "Discussion 4.1 Limitations, p.9",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "statistical-power",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "Methods 2.1, p.2",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "effect-size",
+   "rater": "opus",
+   "counted": true,
+   "rating": "partial",
+   "quote": "Individual human rater accuracy was 89% for PRISMA and AMSTAR, and 75% for PRECIS-2.",
+   "locator": "Abstract, p.1",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "exact-p-values",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "Results, p.5-8",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "spin",
+   "rater": "opus",
+   "counted": true,
+   "rating": "partial",
+   "quote": "may reduce workload for the second human rater for the assessment of reporting",
+   "locator": "Conclusion, p.10",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "registration",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-disclosed",
+   "quote": "none",
+   "locator": "Methods, p.2",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "protocol",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-disclosed",
+   "quote": "none",
+   "locator": "Methods, p.2",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "ethical-approval",
+   "rater": "opus",
+   "counted": true,
+   "rating": "not-applicable",
+   "quote": "none",
+   "locator": "Methods, p.2",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "funding-disclosure",
+   "rater": "opus",
+   "counted": true,
+   "rating": "disclosed",
+   "quote": "including grants from Novartis and Roche.",
+   "locator": "Title page footnote, p.1",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "coi-disclosure",
+   "rater": "opus",
+   "counted": true,
+   "rating": "disclosed",
+   "quote": "There are no competing interests for any author.",
+   "locator": "Declaration of competing interest, p.10",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "code-check",
+   "rater": "opus",
+   "counted": true,
+   "rating": "partial",
+   "quote": "Codes and data are openly available on GitHub [29].",
+   "locator": "Methods 2.3.3, p.5",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "data-repo-check",
+   "rater": "opus",
+   "counted": true,
+   "rating": "partial",
+   "quote": "All data are openly available: https://github.com/timwoelfle/Evidence-Appraisal-AI.",
+   "locator": "Data availability, p.10",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "construct-validity",
+   "rater": "sol",
+   "counted": true,
+   "rating": "some-concerns",
+   "quote": "Finally, the presented datasets do not contain information on how long it took the human raters to assess each publication and item individually and how long the consensus process took (“time on task”). This means the efficiency and potential time savings cannot be quantified.",
+   "locator": "4.1. Limitations, p.10",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "internal-validity",
+   "rater": "sol",
+   "counted": true,
+   "rating": "some-concerns",
+   "quote": "While differences in the prompts used complicate comparisons between individual LLMs, averaging their performance nevertheless gives a broad overview:",
+   "locator": "3.1.2. Individual LLMs, p.6",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "external-validity",
+   "rater": "sol",
+   "counted": true,
+   "rating": "some-concerns",
+   "quote": "For reporting and methodological rigor, we used human assessments of PRISMA and AMSTAR for 112 systematic reviews and meta-analyses in the field of pediatric surgery (data kindly shared by Cullis and colleagues) [14].",
+   "locator": "2.1. Selecting datasets and evidence appraisal tools, p.2",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "statistical-rigor",
+   "rater": "sol",
+   "counted": true,
+   "rating": "some-concerns",
+   "quote": "The performance of combined LLMs at high-consistency thresholds (9/9 for PRISMA and AMSTAR and ≥8/9 for PRECIS-2) was statistically indifferent from human performance, evidenced by overlapping CIs for both accuracy and kappa, Table 3.",
+   "locator": "3.1.3. Combined LLMs: consistency approach, p.7",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "reproducibility",
+   "rater": "sol",
+   "counted": true,
+   "rating": "low-risk",
+   "quote": "Codes and data are openly available on GitHub [29]. All prompt templates are in the Supplement.",
+   "locator": "2.3.3. Code and data availability, p.5",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "baseline-adequacy",
+   "rater": "sol",
+   "counted": true,
+   "rating": "addressed",
+   "quote": "(1) Human consensus vs individual human raters (2) Human consensus vs individual LLMs (Claude-3-Opus, Claude-2, GPT-4, GPT-3.5, Mixtral-8x22B)",
+   "locator": "2.3.1. Agreement with human consensus, p.3",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "human-baseline",
+   "rater": "sol",
+   "counted": true,
+   "rating": "addressed",
+   "quote": "We selected datasets for which independent ratings from 2 human raters and their consensus were available.",
+   "locator": "2.1. Selecting datasets and evidence appraisal tools, p.2",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "train-dev-test",
+   "rater": "sol",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "2. Methods, p.2",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "ablation-experiments",
+   "rater": "sol",
+   "counted": true,
+   "rating": "addressed",
+   "quote": "By consecutively increasing the consistency threshold from ≥5/9 to finally 9/9, accuracies and deferring fractions increased gradually (Fig 3).",
+   "locator": "3.1.3. Combined LLMs: consistency approach, p.7",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "prompt-engineering",
+   "rater": "sol",
+   "counted": true,
+   "rating": "addressed",
+   "quote": "Details on LLM queries, prompt engineering, and the extraction of ratings and quotes can be found in the Supplementary Methods.",
+   "locator": "2.2. LLMs, p.3",
+   "quote_found": false
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "confidence-intervals",
+   "rater": "sol",
+   "counted": true,
+   "rating": "addressed",
+   "quote": "Bootstrapping with 1000 resamples on the publication-level was performed to derive 95% CIs.",
+   "locator": "2.3.1. Agreement with human consensus, p.3",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "chance-corrected-metrics",
+   "rater": "sol",
+   "counted": true,
+   "rating": "addressed",
+   "quote": "For the ordinal PRECIS-2 ratings, responses 1 and 2 (“very” and “mostly explanatory”) were pooled to “1/2” and responses 4 and 5 (“very” and “mostly pragmatic”) to “4/5” and a weighted version of Cohen’s kappa was used (Supplementary Table 1).",
+   "locator": "2.3.1. Agreement with human consensus, p.3",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "multiple-comparisons",
+   "rater": "sol",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "2.3.1. Agreement with human consensus, p.3",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "data-leakage",
+   "rater": "sol",
+   "counted": true,
+   "rating": "unresolved",
+   "quote": "Nevertheless, only prospective replication of these results with new human consensus datasets would eliminate the risk of train/test contamination.",
+   "locator": "4.1. Limitations, p.9",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "statistical-power",
+   "rater": "sol",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "2.3. Analyses and outcomes, p.3",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "effect-size",
+   "rater": "sol",
+   "counted": true,
+   "rating": "addressed",
+   "quote": "0.92 (0.90–0.94) 1883/1970 (96%, 94%–97%) 1054/3024 (35%, 33%–37%)",
+   "locator": "3.1.4. Human–AI collaboration, p.7, Table 3",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "exact-p-values",
+   "rater": "sol",
+   "counted": true,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "3.1. Agreement with human consensus, p.7, Table 3",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "spin",
+   "rater": "sol",
+   "counted": true,
+   "rating": "addressed",
+   "quote": "Human–AI collaboration may reduce workload for the second human rater for the assessment of reporting (PRISMA) and methodological rigor (AMSTAR) but not for complex tasks such as PRECIS-2.",
+   "locator": "Abstract, p.1",
+   "quote_found": false
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "registration",
+   "rater": "sol",
+   "counted": true,
+   "rating": "not-disclosed",
+   "quote": "none",
+   "locator": "2. Methods, p.2",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "protocol",
+   "rater": "sol",
+   "counted": true,
+   "rating": "not-disclosed",
+   "quote": "none",
+   "locator": "2. Methods, p.2",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "ethical-approval",
+   "rater": "sol",
+   "counted": true,
+   "rating": "not-disclosed",
+   "quote": "none",
+   "locator": "2. Methods, p.2",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "funding-disclosure",
+   "rater": "sol",
+   "counted": true,
+   "rating": "disclosed",
+   "quote": "The research activities of RC2NB (Research Center for Clinical Neuroimmunology and Neuroscience Basel) are supported by the University Hospital and the University of Basel and the Foundation Clinical Neuroimmunology and Neuroscience Basel, including grants from Novartis and Roche.",
+   "locator": "Funding, p.1",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "coi-disclosure",
+   "rater": "sol",
+   "counted": true,
+   "rating": "disclosed",
+   "quote": "There are no competing interests for any author.",
+   "locator": "Declaration of competing interest, p.10",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "code-check",
+   "rater": "sol",
+   "counted": true,
+   "rating": "partial",
+   "quote": "Codes and data are openly available on GitHub [29].",
+   "locator": "2.3.3. Code and data availability, p.5",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "data-repo-check",
+   "rater": "sol",
+   "counted": true,
+   "rating": "addressed",
+   "quote": "All data are openly available: https://github.com/timwoelfle/Evidence-Appraisal-AI.",
+   "locator": "Data availability, p.10",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "construct-validity",
+   "rater": "neon",
+   "counted": true,
+   "rating": "no answer",
+   "quote": "",
+   "locator": "",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "internal-validity",
+   "rater": "neon",
+   "counted": true,
+   "rating": "no answer",
+   "quote": "",
+   "locator": "",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "external-validity",
+   "rater": "neon",
+   "counted": true,
+   "rating": "no answer",
+   "quote": "",
+   "locator": "",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "statistical-rigor",
+   "rater": "neon",
+   "counted": true,
+   "rating": "no answer",
+   "quote": "",
+   "locator": "",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "reproducibility",
+   "rater": "neon",
+   "counted": true,
+   "rating": "no answer",
+   "quote": "",
+   "locator": "",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "baseline-adequacy",
+   "rater": "neon",
+   "counted": true,
+   "rating": "no answer",
+   "quote": "",
+   "locator": "",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "human-baseline",
+   "rater": "neon",
+   "counted": true,
+   "rating": "no answer",
+   "quote": "",
+   "locator": "",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "train-dev-test",
+   "rater": "neon",
+   "counted": true,
+   "rating": "no answer",
+   "quote": "",
+   "locator": "",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "ablation-experiments",
+   "rater": "neon",
+   "counted": true,
+   "rating": "no answer",
+   "quote": "",
+   "locator": "",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "prompt-engineering",
+   "rater": "neon",
+   "counted": true,
+   "rating": "no answer",
+   "quote": "",
+   "locator": "",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "confidence-intervals",
+   "rater": "neon",
+   "counted": true,
+   "rating": "no answer",
+   "quote": "",
+   "locator": "",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "chance-corrected-metrics",
+   "rater": "neon",
+   "counted": true,
+   "rating": "no answer",
+   "quote": "",
+   "locator": "",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "multiple-comparisons",
+   "rater": "neon",
+   "counted": true,
+   "rating": "no answer",
+   "quote": "",
+   "locator": "",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "data-leakage",
+   "rater": "neon",
+   "counted": true,
+   "rating": "no answer",
+   "quote": "",
+   "locator": "",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "statistical-power",
+   "rater": "neon",
+   "counted": true,
+   "rating": "no answer",
+   "quote": "",
+   "locator": "",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "effect-size",
+   "rater": "neon",
+   "counted": true,
+   "rating": "no answer",
+   "quote": "",
+   "locator": "",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "exact-p-values",
+   "rater": "neon",
+   "counted": true,
+   "rating": "no answer",
+   "quote": "",
+   "locator": "",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "spin",
+   "rater": "neon",
+   "counted": true,
+   "rating": "no answer",
+   "quote": "",
+   "locator": "",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "registration",
+   "rater": "neon",
+   "counted": true,
+   "rating": "no answer",
+   "quote": "",
+   "locator": "",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "protocol",
+   "rater": "neon",
+   "counted": true,
+   "rating": "no answer",
+   "quote": "",
+   "locator": "",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "ethical-approval",
+   "rater": "neon",
+   "counted": true,
+   "rating": "no answer",
+   "quote": "",
+   "locator": "",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "funding-disclosure",
+   "rater": "neon",
+   "counted": true,
+   "rating": "no answer",
+   "quote": "",
+   "locator": "",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "coi-disclosure",
+   "rater": "neon",
+   "counted": true,
+   "rating": "no answer",
+   "quote": "",
+   "locator": "",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "code-check",
+   "rater": "neon",
+   "counted": true,
+   "rating": "no answer",
+   "quote": "",
+   "locator": "",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "data-repo-check",
+   "rater": "neon",
+   "counted": true,
+   "rating": "no answer",
+   "quote": "",
+   "locator": "",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "construct-validity",
+   "rater": "inkling",
+   "counted": false,
+   "rating": "some-concerns",
+   "quote": "Our main outcome was agreement with human consensus measured by accuracy",
+   "locator": "Methods 2.3.1, p.3",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "internal-validity",
+   "rater": "inkling",
+   "counted": false,
+   "rating": "some-concerns",
+   "quote": "there is a general concern about ‘train/test contamination’",
+   "locator": "Discussion 4.1, p.9",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "external-validity",
+   "rater": "inkling",
+   "counted": false,
+   "rating": "high-risk",
+   "quote": "the dataset used in this study to assess PRECIS-2 contains mostly pragmatic trials and few explanatory ones",
+   "locator": "Discussion 4.1, p.10",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "statistical-rigor",
+   "rater": "inkling",
+   "counted": false,
+   "rating": "some-concerns",
+   "quote": "Bootstrapping with 1000 resamples on the publication-level was performed to derive 95% CIs.",
+   "locator": "Methods 2.3.1, p.3",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "reproducibility",
+   "rater": "inkling",
+   "counted": false,
+   "rating": "low-risk",
+   "quote": "Codes and data are openly available on GitHub",
+   "locator": "Methods 2.3.3, p.5",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "baseline-adequacy",
+   "rater": "inkling",
+   "counted": false,
+   "rating": "partial",
+   "quote": "we also included the older, smaller, and cheaper models Claude-2 and GPT-3.5",
+   "locator": "Methods 2.2, p.2",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "human-baseline",
+   "rater": "inkling",
+   "counted": false,
+   "rating": "addressed",
+   "quote": "The 2 raters were content experts (British pediatric surgeons).",
+   "locator": "Methods 2.1, p.2",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "train-dev-test",
+   "rater": "inkling",
+   "counted": false,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "ablation-experiments",
+   "rater": "inkling",
+   "counted": false,
+   "rating": "partial",
+   "quote": "Combining all LLM assessments led to increasing accuracies and deferring fractions with increasing consistency thresholds.",
+   "locator": "Discussion 4, p.9",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "prompt-engineering",
+   "rater": "inkling",
+   "counted": false,
+   "rating": "partial",
+   "quote": "All prompt templates are in the Supplement.",
+   "locator": "Methods 2.3.3, p.5",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "confidence-intervals",
+   "rater": "inkling",
+   "counted": false,
+   "rating": "addressed",
+   "quote": "Bootstrapping with 1000 resamples on the publication-level was performed to derive 95% CIs.",
+   "locator": "Methods 2.3.1, p.3",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "chance-corrected-metrics",
+   "rater": "inkling",
+   "counted": false,
+   "rating": "addressed",
+   "quote": "Cohen’s kappa",
+   "locator": "Methods 2.3.1, p.3",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "multiple-comparisons",
+   "rater": "inkling",
+   "counted": false,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "data-leakage",
+   "rater": "inkling",
+   "counted": false,
+   "rating": "partial",
+   "quote": "only prospective replication of these results with new human consensus datasets would eliminate the risk of train/test contamination.",
+   "locator": "Discussion 4.1, p.9",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "statistical-power",
+   "rater": "inkling",
+   "counted": false,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "effect-size",
+   "rater": "inkling",
+   "counted": false,
+   "rating": "partial",
+   "quote": "accuracies ranging from 89% (GPT-4) to 96% (Claude-2)",
+   "locator": "Results 3.1.4, p.7",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "exact-p-values",
+   "rater": "inkling",
+   "counted": false,
+   "rating": "not-addressed",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "spin",
+   "rater": "inkling",
+   "counted": false,
+   "rating": "partial",
+   "quote": "It is possible that a human has to read and process an article in the same way looking at the whole paper",
+   "locator": "Discussion 4.1, p.10",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "registration",
+   "rater": "inkling",
+   "counted": false,
+   "rating": "not-applicable",
+   "quote": "with a preregistered protocol in a confirmatory fashion",
+   "locator": "Discussion 4.2, p.10",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "protocol",
+   "rater": "inkling",
+   "counted": false,
+   "rating": "not-applicable",
+   "quote": "with a preregistered protocol in a confirmatory fashion",
+   "locator": "Discussion 4.2, p.10",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "ethical-approval",
+   "rater": "inkling",
+   "counted": false,
+   "rating": "not-applicable",
+   "quote": "none",
+   "locator": "none",
+   "quote_found": null
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "funding-disclosure",
+   "rater": "inkling",
+   "counted": false,
+   "rating": "disclosed",
+   "quote": "including grants from Novartis and Roche",
+   "locator": "Funding note, p.1",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "coi-disclosure",
+   "rater": "inkling",
+   "counted": false,
+   "rating": "disclosed",
+   "quote": "There are no competing interests for any author.",
+   "locator": "Declaration of competing interest, p.10",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "code-check",
+   "rater": "inkling",
+   "counted": false,
+   "rating": "partial",
+   "quote": "API querying, extraction of ratings, fixing minor formatting issues, and quantification of quote accuracy were performed in Python 3.11.4",
+   "locator": "Methods 2.3.3, p.5",
+   "quote_found": true
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "data-repo-check",
+   "rater": "inkling",
+   "counted": false,
+   "rating": "addressed",
+   "quote": "Codes and data are openly available on GitHub",
+   "locator": "Methods 2.3.3, p.5",
+   "quote_found": true
+  }
+ ],
+ "aggregate": [
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "construct-validity",
+   "votes": {
+    "some-concerns": 2
+   },
+   "majority": "some-concerns",
+   "agreement": "2 of 2",
+   "inkling_benchmark": "some-concerns",
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "internal-validity",
+   "votes": {
+    "some-concerns": 2
+   },
+   "majority": "some-concerns",
+   "agreement": "2 of 2",
+   "inkling_benchmark": "some-concerns",
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "external-validity",
+   "votes": {
+    "some-concerns": 2
+   },
+   "majority": "some-concerns",
+   "agreement": "2 of 2",
+   "inkling_benchmark": "high-risk",
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "statistical-rigor",
+   "votes": {
+    "some-concerns": 2
+   },
+   "majority": "some-concerns",
+   "agreement": "2 of 2",
+   "inkling_benchmark": "some-concerns",
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "reproducibility",
+   "votes": {
+    "low-risk": 2
+   },
+   "majority": "low-risk",
+   "agreement": "2 of 2",
+   "inkling_benchmark": "low-risk",
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "baseline-adequacy",
+   "votes": {
+    "addressed": 2
+   },
+   "majority": "addressed",
+   "agreement": "2 of 2",
+   "inkling_benchmark": "partial",
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "human-baseline",
+   "votes": {
+    "addressed": 2
+   },
+   "majority": "addressed",
+   "agreement": "2 of 2",
+   "inkling_benchmark": "addressed",
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "train-dev-test",
+   "votes": {
+    "not-addressed": 2
+   },
+   "majority": "not-addressed",
+   "agreement": "2 of 2",
+   "inkling_benchmark": "not-addressed",
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "ablation-experiments",
+   "votes": {
+    "partial": 1,
+    "addressed": 1
+   },
+   "majority": "no majority",
+   "agreement": "1 of 2",
+   "inkling_benchmark": "partial",
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "prompt-engineering",
+   "votes": {
+    "addressed": 2
+   },
+   "majority": "addressed",
+   "agreement": "2 of 2",
+   "inkling_benchmark": "partial",
+   "quotes_not_found": 1
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "confidence-intervals",
+   "votes": {
+    "addressed": 2
+   },
+   "majority": "addressed",
+   "agreement": "2 of 2",
+   "inkling_benchmark": "addressed",
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "chance-corrected-metrics",
+   "votes": {
+    "addressed": 2
+   },
+   "majority": "addressed",
+   "agreement": "2 of 2",
+   "inkling_benchmark": "addressed",
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "multiple-comparisons",
+   "votes": {
+    "not-addressed": 2
+   },
+   "majority": "not-addressed",
+   "agreement": "2 of 2",
+   "inkling_benchmark": "not-addressed",
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "data-leakage",
+   "votes": {
+    "unresolved": 2
+   },
+   "majority": "unresolved",
+   "agreement": "2 of 2",
+   "inkling_benchmark": "partial",
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "statistical-power",
+   "votes": {
+    "not-addressed": 2
+   },
+   "majority": "not-addressed",
+   "agreement": "2 of 2",
+   "inkling_benchmark": "not-addressed",
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "effect-size",
+   "votes": {
+    "partial": 1,
+    "addressed": 1
+   },
+   "majority": "no majority",
+   "agreement": "1 of 2",
+   "inkling_benchmark": "partial",
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "exact-p-values",
+   "votes": {
+    "not-addressed": 2
+   },
+   "majority": "not-addressed",
+   "agreement": "2 of 2",
+   "inkling_benchmark": "not-addressed",
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "spin",
+   "votes": {
+    "partial": 1,
+    "addressed": 1
+   },
+   "majority": "no majority",
+   "agreement": "1 of 2",
+   "inkling_benchmark": "partial",
+   "quotes_not_found": 1
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "registration",
+   "votes": {
+    "not-disclosed": 2
+   },
+   "majority": "not-disclosed",
+   "agreement": "2 of 2",
+   "inkling_benchmark": "not-applicable",
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "protocol",
+   "votes": {
+    "not-disclosed": 2
+   },
+   "majority": "not-disclosed",
+   "agreement": "2 of 2",
+   "inkling_benchmark": "not-applicable",
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "ethical-approval",
+   "votes": {
+    "not-applicable": 1,
+    "not-disclosed": 1
+   },
+   "majority": "no majority",
+   "agreement": "1 of 2",
+   "inkling_benchmark": "not-applicable",
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "funding-disclosure",
+   "votes": {
+    "disclosed": 2
+   },
+   "majority": "disclosed",
+   "agreement": "2 of 2",
+   "inkling_benchmark": "disclosed",
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "coi-disclosure",
+   "votes": {
+    "disclosed": 2
+   },
+   "majority": "disclosed",
+   "agreement": "2 of 2",
+   "inkling_benchmark": "disclosed",
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "code-check",
+   "votes": {
+    "partial": 2
+   },
+   "majority": "partial",
+   "agreement": "2 of 2",
+   "inkling_benchmark": "partial",
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+   "signal": "data-repo-check",
+   "votes": {
+    "partial": 1,
+    "addressed": 1
+   },
+   "majority": "no majority",
+   "agreement": "1 of 2",
+   "inkling_benchmark": "addressed",
+   "quotes_not_found": 0
+  }
+ ]
+}

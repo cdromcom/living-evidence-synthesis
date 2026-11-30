@@ -1,0 +1,14 @@
+{
+  "picks": [
+    {"node":"E-F2","pick":"B","reason":"It preserves each model's agreement and exact kappa alongside the human benchmark."},
+    {"node":"E-F3","pick":"B","reason":"It reports agreement and exact kappa for all five models and the human comparator."},
+    {"node":"E-F4","pick":"B","reason":"It gives the exact weighted kappa for each model and the human comparator, rather than only a range."},
+    {"node":"E-F5","pick":"B","reason":"It retains every model's result and explicitly identifies both agreement and kappa as averages."},
+    {"node":"E-F6","pick":"A","reason":"It correctly describes the 3,024 observations as ratings and distinguishes agreement on retained ratings from overall deferral."},
+    {"node":"E-F7","pick":"B","reason":"It preserves the full threshold trade-off without implying equivalence to the human rater from the same rounded agreement percentage."},
+    {"node":"E-F8","pick":"B","reason":"It attributes the 18% baseline deferral rate to Table 3, which matters because the paper's narrative reports a different figure."},
+    {"node":"E-F9","pick":"A","reason":"It gives agreement and deferral at both endpoints and preserves the finding that 8 of 10 pairs significantly outperformed either human rater alone."},
+    {"node":"E-F10","pick":"A","reason":"It captures the full agreement range reported in Table 3 and retains the significant improvement for 8 of 10 pairs."},
+    {"node":"E-F11","pick":"A","reason":"It reports deferral at both ends of the agreement range and notes that only 1 of 10 pairs significantly outperformed a human rater alone."}
+  ]
+}

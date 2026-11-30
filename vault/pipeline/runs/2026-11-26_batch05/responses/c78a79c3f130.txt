@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F3",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": true,
+      "overall": "cannot_verify",
+      "unseen": "Column headers, table caption, and BM25 with MonoT5 method attribution.",
+      "reason": "All five values match the middle numeric column in the stated rows, but the cropped-out header prevents verifying that this is the Citance column."
+    }
+  ]
+}

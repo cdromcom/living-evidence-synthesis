@@ -1,0 +1,12 @@
+{"picks": [
+{"node": "E-F1", "pick": "B", "reason": "Accurate on all numbers and states the direction against the citance baseline, which the quote supports."},
+{"node": "E-F2", "pick": "B", "reason": "Accurate (0.89 vs 0.94), states the direction and names the PMC-OA corpus."},
+{"node": "E-F3", "pick": "C", "reason": "Accurate and clearest about the task: citance query, human-marked evidence sentences, reference articles, and all recall and MRR values."},
+{"node": "E-F4", "pick": "C", "reason": "Accurate and complete, with micro/macro F1, the three class F1 values and exact class labels."},
+{"node": "E-F5", "pick": "C", "reason": "Gives all three class F1 values plus micro and macro F1 and the non-significance versus baseline; B omits two class F1 values."},
+{"node": "E-F6", "pick": "C", "reason": "Complete and accurate; B omits the ACCURATE and IRRELEVANT class F1 values."},
+{"node": "E-F7", "pick": "A", "reason": "Only version with all class F1 values plus both significance results (GPT-4 P ≤ .05 and non-significance versus baseline)."},
+{"node": "E-F8", "pick": "C", "reason": "A exceeds the 247-character limit and B omits class F1; C is complete and within the limit."},
+{"node": "E-F9", "pick": "C", "reason": "Complete and accurate with all class F1 values and the non-significance versus MultiVerS, slightly shorter than A."},
+{"node": "E-F10", "pick": "A", "reason": "Most complete: all class F1 values, the 0.90 ACCURATE recall, and both significance results."}
+]}

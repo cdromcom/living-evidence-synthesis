@@ -1,0 +1,56 @@
+{
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__rework__E-F12": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__rework__E-F12",
+  "ok": true,
+  "text": "{\"id\": \"E-F12\", \"numbers\": [{\"number\": \"97\", \"found_in\": \"nowhere\", \"where\": \"In finding PICOST (P), not in span, numbers_list, or screenshot\"}, {\"number\": \"56\", \"found_in\": \"nowhere\", \"where\": \"In finding PICOST (P), not in span, numbers_list, or screenshot\"}, {\"number\": \"0.29\", \"found_in\": \"span\", \"where\": \"Section 3.2 span, numbers_list, and screenshot\"}, {\"number\": \"0.77\", \"found_in\": \"span\", \"where\": \"Section 3.2 span, numbers_list, and screenshot\"}, {\"number\": \"0.84\", \"found_in\": \"span\", \"where\": \"Section 3.2 span, numbers_list, and screenshot\"}], \"fidelity_problems\": [\"'pediatric surgery' is not supported by the provided material\", \"'PragMeta' is not supported by the provided material\"], \"verdict\": \"corrected\", \"corrected_statement\": \"Human raters appraising 97 systematic reviews and 56 trials agreed less with each other on PRECIS-2 than on AMSTAR or PRISMA (Cohen's kappa: 0.29 weighted vs. 0.77 and 0.84).\", \"changes\": [{\"old\": \"97 pediatric surgery systematic reviews\", \"new\": \"97 systematic reviews\", \"reason\": \"pediatric surgery is not in the provided material\"}, {\"old\": \"56 PragMeta trials\", \"new\": \"56 trials\", \"reason\": \"PragMeta is not in the provided material\"}], \"note\": \"Removed 'pediatric surgery' and 'PragMeta' because neither appears in the finding, PICOST, quote, spans, or screenshot; 97 and 56 come from finding PICOST (P) rather than the highlighted spans.\"}",
+  "tin": 4376,
+  "tout": 3771,
+  "finish": "STOP",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__rework__E-F17": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__rework__E-F17",
+  "ok": true,
+  "text": "```json\n{\n  \"id\": \"E-F17\",\n  \"numbers\": [\n    {\n      \"number\": \"112\",\n      \"found_in\": \"span\",\n      \"where\": \"Spans 1, 3, 4 and Numbers list (PRISMA/AMSTAR total publications, p. 8)\"\n    },\n    {\n      \"number\": \"56\",\n      \"found_in\": \"span\",\n      \"where\": \"Span 3 and Numbers list (PRECIS-2 total publications, p. 8)\"\n    },\n    {\n      \"number\": \"1\",\n      \"found_in\": \"span\",\n      \"where\": \"Span 4 and Numbers list (Mixtral-8x22B failure rate 1%, p. 8)\"\n    },\n    {\n      \"number\": \"3.6%\",\n      \"found_in\": \"span\",\n      \"where\": \"Span 3 and Numbers list (GPT-3.5 failure rate on PRECIS-2, p. 8)\"\n    },\n    {\n      \"number\": \"13%\",\n      \"found_in\": \"span\",\n      \"where\": \"Span 4 and Numbers list (maximum reprompting rate, p. 8)\"\n    }\n  ],\n  \"fidelity_problems\": [\n    \"Unsupported dataset description: 'pediatric surgery reviews' is not in the provided material\",\n    \"Unsupported dataset description: 'PragMeta trials' is not in the provided material\"\n  ],\n  \"verdict\": \"corrected\",\n  \"corrected_statement\": \"Claude 2 processed all 112 systematic reviews and 56 PRECIS-2 publications, but Claude 3 Opus, GPT-4, GPT 3.5, and Mixtral-8x22B had persistent failures (1-3.6% on affected tasks; up to 13% needed repeat prompts for some models).\",\n  \"changes\": [\n    {\n      \"old\": \"pediatric surgery reviews\",\n      \"new\": \"systematic reviews\",\n      \"reason\": \"'pediatric surgery' is unsupported by the source; finding P specifies systematic reviews\"\n    },\n    {\n      \"old\": \"PragMeta trials\",\n      \"new\": \"PRECIS-2 publications\",\n      \"reason\": \"'PragMeta trials' is unsupported by the source; spans and finding P specify 56 publications for PRECIS-2\"\n    }\n  ],\n  \"note\": \"Replaced the unsupported dataset names 'pediatric surgery reviews' and 'PragMeta trials' with 'systematic reviews' and 'PRECIS-2 publications' from the finding and source spans; all numbers match the source.\"\n}\n```",
+  "tin": 7118,
+  "tout": 3779,
+  "finish": "STOP",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__rework__E-F18": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__rework__E-F18",
+  "ok": true,
+  "text": "{\"id\": \"E-F18\", \"numbers\": [{\"number\": \"112\", \"found_in\": \"nowhere\", \"where\": \"only in finding P, not in span, numbers_list, or screenshot\"}, {\"number\": \"56\", \"found_in\": \"nowhere\", \"where\": \"only in finding P, not in span, numbers_list, or screenshot\"}, {\"number\": \"99%\", \"found_in\": \"span\", \"where\": \"span 2, numbers_list, and screenshot\"}, {\"number\": \"14\", \"found_in\": \"span\", \"where\": \"span 1, numbers_list, and screenshot\"}, {\"number\": \"7\", \"found_in\": \"span\", \"where\": \"span 1, numbers_list, and screenshot\"}, {\"number\": \"10\", \"found_in\": \"span\", \"where\": \"span 1, numbers_list, and screenshot\"}], \"fidelity_problems\": [\"'pediatric surgery' and 'PragMeta' are not supported by the provided finding, spans, or screenshot\"], \"verdict\": \"corrected\", \"corrected_statement\": \"LLMs appraising 112 systematic reviews and 56 RCTs quoted text close to the original (99% median similarity; median quotes per report: 14 for PRISMA, 7 for AMSTAR, and 10 for PRECIS-2).\", \"changes\": [{\"old\": \"pediatric surgery reviews\", \"new\": \"systematic reviews\", \"reason\": \"pediatric surgery is unsupported; finding P specifies systematic reviews\"}, {\"old\": \"PragMeta trials\", \"new\": \"RCTs\", \"reason\": \"PragMeta is unsupported; finding P specifies RCTs\"}], \"note\": \"Removed unsupported dataset labels ('pediatric surgery' and 'PragMeta') and matched finding P ('systematic reviews' and 'RCTs'); note that 112 and 56 appear only in finding P, not in the quoted spans.\"}",
+  "tin": 6171,
+  "tout": 2987,
+  "finish": "STOP",
+  "err": ""
+ },
+ "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__rework__E-F19": {
+  "id": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo__rework__E-F19",
+  "ok": true,
+  "text": "{\"id\": \"E-F19\", \"numbers\": [{\"number\": \"112\", \"found_in\": \"nowhere\", \"where\": \"only in finding P, not in span, numbers_list, or screenshot\"}, {\"number\": \"56\", \"found_in\": \"nowhere\", \"where\": \"only in finding P, not in span, numbers_list, or screenshot\"}], \"fidelity_problems\": [\"'pediatric surgery' is not supported by the material\", \"'PragMeta trials' is not supported by the material; finding P specifies RCTs\", \"numbers 112 and 56 appear only in finding P and not in the quoted span or screenshot\"], \"verdict\": \"corrected\", \"corrected_statement\": \"Across appraisal approaches on 112 systematic reviews and 56 RCTs, median agreement with human consensus and the share of judgments deferred, calculated by report or item, were similar to pooled results.\", \"changes\": [{\"old\": \"pediatric surgery systematic reviews\", \"new\": \"systematic reviews\", \"reason\": \"pediatric surgery is not in the material\"}, {\"old\": \"PragMeta trials\", \"new\": \"RCTs\", \"reason\": \"PragMeta is not in the material; finding P states RCTs\"}], \"note\": \"Removed unsupported 'pediatric surgery' and 'PragMeta' labels; note that 112 and 56 come from finding P rather than the quoted span or screenshot, which likely drove the low numbers_in_source score.\"}",
+  "tin": 3330,
+  "tout": 3140,
+  "finish": "STOP",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__rework__E-F5": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__rework__E-F5",
+  "ok": true,
+  "text": "{\"id\": \"E-F5\", \"numbers\": [{\"number\": \"7.21\", \"found_in\": \"span\", \"where\": \"Span 2, screenshot, and numbers_list (Figure 14, P1)\"}, {\"number\": \"7.58\", \"found_in\": \"span\", \"where\": \"Span 3, screenshot, and numbers_list (Figure 14, P2)\"}, {\"number\": \"7.62\", \"found_in\": \"span\", \"where\": \"Span 4, screenshot, and numbers_list (Figure 14, P3)\"}, {\"number\": \"4.61\", \"found_in\": \"span\", \"where\": \"Span 5, screenshot, and numbers_list (Figure 14, P4)\"}, {\"number\": \"5.56\", \"found_in\": \"numbers_list\", \"where\": \"Figure 14, row P5: S+AC+RG+CE+CC+P+RF, column Recommendation; missing from spans and cut off in screenshot\"}, {\"number\": \"5.88\", \"found_in\": \"span\", \"where\": \"Span 1, screenshot, and numbers_list (Figure 14, Human)\"}], \"fidelity_problems\": [\"P5 sentence supporting 5.56 and convergence near the human mean is missing from spans and cut off in screenshot\", \"Model name GPT-4 appears in the finding but spans and screenshot only say 'the LLM'\"], \"verdict\": \"extraction_problem\", \"corrected_statement\": \"\", \"changes\": [], \"note\": \"Check PDF page 13 to extract the missing P5 sentence (cut off at the bottom of the screenshot) and confirm the 5.56 score in Figure 14 and the GPT-4 model name.\"}",
+  "tin": 7768,
+  "tout": 2794,
+  "finish": "STOP",
+  "err": ""
+ },
+ "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__rework__E-F15": {
+  "id": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua__rework__E-F15",
+  "ok": true,
+  "text": "```json\n{\n  \"id\": \"E-F15\",\n  \"numbers\": [\n    {\n      \"number\": \"0.19\",\n      \"found_in\": \"numbers_list\",\n      \"where\": \"Figure 27, human1-LLM vs. human3-LLM overlap (minimum within human-LLM pairs)\"\n    },\n    {\n      \"number\": \"0.26\",\n      \"found_in\": \"numbers_list\",\n      \"where\": \"Figure 27, human1-LLM vs. human2-LLM overlap (maximum within human-LLM pairs)\"\n    },\n    {\n      \"number\": \"0.18\",\n      \"found_in\": \"numbers_list\",\n      \"where\": \"Figure 27, human1-2 vs. human2-3 overlap (minimum within human-human pairs)\"\n    },\n    {\n      \"number\": \"0.26\",\n      \"found_in\": \"numbers_list\",\n      \"where\": \"Figure 27, human1-2 vs. human1-3 and human1-3 vs. human2-3 overlap (maximum within human-human pairs)\"\n    },\n    {\n      \"number\": \"0.214\",\n      \"found_in\": \"span\",\n      \"where\": \"Appendix I prose accompanying Figure 27 (average across all pairs; also in numbers_list)\"\n    }\n  ],\n  \"fidelity_problems\": [\n    \"awkward repetition in 'similar similarity ranges'\"\n  ],\n  \"verdict\": \"corrected\",\n  \"corrected_statement\": \"GPT-4 matched review points on the same research reports, and sets of shared points showed similar ranges within human-model and human-human groups (weighted Jaccard similarity: 0.19-0.26 vs. 0.18-0.26; overall mean 0.214).\",\n  \"changes\": [\n    {\n      \"old\": \"similar similarity ranges\",\n      \"new\": \"similar ranges\",\n      \"reason\": \"remove awkward repetition\"\n    }\n  ],\n  \"note\": \"All numbers and group ranges match Figure 27 and the Appendix I span; only the awkward phrase 'similar similarity ranges' was tightened.\"\n}\n```",
+  "tin": 2393,
+  "tout": 3548,
+  "finish": "STOP",
+  "err": ""
+ }
+}

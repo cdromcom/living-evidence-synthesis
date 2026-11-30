@@ -1,0 +1,48 @@
+{
+  "nodes": [
+    {
+      "id": "E-F1",
+      "type": "EVD",
+      "source_id": "F1",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q5", "Q-Q6", "Q-Q7"],
+      "supports_EVD": [],
+      "statement": "Across 9 responses per paper, GPT-4 checked 13 constructed computer science research reports for known inserted errors (papers with the error found = 7, papers with the error missed = 6, papers with false alarms = 2).",
+      "quote": "Overall 5✓ 8× 1! 6✓ 7× 1! 7✓ 6× 1! 7✓ 6× 2!",
+      "page": "6"
+    },
+    {
+      "id": "E-F2",
+      "type": "EVD",
+      "source_id": "F2",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q5", "Q-Q6", "Q-Q7"],
+      "supports_EVD": [],
+      "statement": "With direct prompting on 13 constructed computer science research reports, GPT-4 outperformed Bard, Vicuna, Koala, Alpaca, LLaMa, Dolly, OpenAssistant and StableLM at finding inserted errors (papers with errors found = 5 for GPT-4, 0 for each other model).",
+      "quote": "None of these models\nwere able to identify the error in any of the papers.",
+      "page": "5"
+    },
+    {
+      "id": "E-F9",
+      "type": "EVD",
+      "source_id": "F9",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q3", "Q-Q5", "Q-Q6", "Q-Q8", "Q-Q9"],
+      "supports_EVD": [],
+      "statement": "On 119 checklist items authors marked Yes across 15 NeurIPS 2022 research reports, GPT-4 matched manual labels as often as authors did (accuracy = 86.6% for both).",
+      "quote": "compared to the hand-labeled ground truth, GPT-4 achieves 86.6% accuracy across 119 examples.",
+      "page": "28"
+    },
+    {
+      "id": "E-F17",
+      "type": "EVD",
+      "source_id": "F17",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q4", "Q-Q5", "Q-Q6", "Q-Q10", "Q-Q11", "Q-Q12"],
+      "supports_EVD": [],
+      "statement": "GPT-4 compared the scientific contributions in 10 pairs of constructed research abstracts and chose the designated stronger abstract in all 3 responses for 4 pairs (pair-level accuracy = 40%).",
+      "quote": "the LLM makes at least one incorrect choice in 6 of the 10 cases.",
+      "page": "33"
+    }
+  ]
+}

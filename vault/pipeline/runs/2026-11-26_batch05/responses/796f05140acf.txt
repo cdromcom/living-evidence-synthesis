@@ -1,0 +1,14 @@
+{
+  "picks": [
+    {"node":"E-F1","pick":"A","reason":"It names the human reference standard and clearly reports all three metrics for both PubMedBERT and the citing-sentence baseline."},
+    {"node":"E-F2","pick":"A","reason":"It reports the five-example setup and both F1 scores while making clear that they were measured against the same human labels."},
+    {"node":"E-F3","pick":"A","reason":"It preserves all four recall values and specifies that mean reciprocal rank was calculated over the top 20 results."},
+    {"node":"E-F4","pick":"A","reason":"It identifies the citing sentence and the reference title and abstract as inputs, names the human reference standard, and reports all five F1 scores."},
+    {"node":"E-F5","pick":"A","reason":"It reports all five F1 scores and explicitly names the title-and-abstract baseline in the significance comparison."},
+    {"node":"E-F6","pick":"A","reason":"It reports all five F1 scores and clearly states that the comparison with the title-and-abstract baseline was not significant."},
+    {"node":"E-F7","pick":"A","reason":"It retains all five F1 scores and distinguishes the significant GPT-4 comparison from the nonsignificant baseline comparison."},
+    {"node":"E-F8","pick":"B","reason":"It places the human-marked evidence in training and retains all five F1 scores and the baseline comparison within the character limit."},
+    {"node":"E-F9","pick":"A","reason":"It presents the prompt setup, all five F1 scores, and the nonsignificant MultiVerS comparison in short, readable sentences."},
+    {"node":"E-F10","pick":"A","reason":"It includes the accurate-class recall of 0.90 alongside all five F1 scores and both MultiVerS significance thresholds."}
+  ]
+}

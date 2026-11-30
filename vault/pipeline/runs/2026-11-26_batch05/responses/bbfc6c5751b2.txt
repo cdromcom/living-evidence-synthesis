@@ -1,0 +1,542 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "high-risk",
+      "page": 4,
+      "quote_start": "The evaluators were asked which of the two reviews",
+      "quote_end": "human evaluators through a series of one-on-one comparisons.",
+      "locator": "Section 3, Anonymous Human and LLM Evaluation"
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "high-risk",
+      "page": 5,
+      "quote_start": "Inspired by autoevaluation we repeat our evaluation using GPT-4",
+      "quote_end": "Angelopoulos, Duchi, and Zrnic 2023) of the BT coefficients.",
+      "locator": "Section 3, Anonymous Human and LLM Evaluation"
+    },
+    {
+      "signal": "external-validity",
+      "rating": "high-risk",
+      "page": 4,
+      "quote_start": "To evaluate the quality of the LLM-generated reviews, five",
+      "quote_end": "The human reviews were obtained from OpenReview submissions.",
+      "locator": "Section 3, Anonymous Human and LLM Evaluation"
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "high-risk",
+      "page": 13,
+      "quote_start": "P4 context, with the area chair guidelines added,",
+      "quote_end": "the same level of recommendation as the human reviewers.",
+      "locator": "Appendix D"
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "high-risk",
+      "page": 4,
+      "quote_start": "Each paper was randomly assigned two reviewers from the",
+      "quote_end": "Claude 3 Opus, Gemini Pro (Bard), and Command R+.",
+      "locator": "Section 3, Anonymous Human and LLM Evaluation"
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "Each paper was randomly assigned two reviewers from the",
+      "quote_end": "The human reviews were obtained from OpenReview submissions.",
+      "locator": "Section 3, Anonymous Human and LLM Evaluation"
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "To evaluate the quality of the LLM-generated reviews, five",
+      "quote_end": "papers together with two anonymous reviews for each paper.",
+      "locator": "Section 3, Anonymous Human and LLM Evaluation"
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "addressed",
+      "page": 13,
+      "quote_start": "P1, P2, P3, P4, P5 ablate the increasing documents",
+      "quote_end": "full paper text (P) and conference review form (RF).",
+      "locator": "Appendix D, Figure 14"
+    },
+    {
+      "signal": "prompt-engineering",
+      "rating": "partial",
+      "page": 30,
+      "quote_start": "The human editorial process is simulated given corresponding prompts",
+      "quote_end": "process time from human months to machine minutes.",
+      "locator": "Appendix J, Table 9"
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "partial",
+      "page": 13,
+      "quote_start": "Figure 14 shows the average and standard deviation scores",
+      "quote_end": "and significance, overall recommendation score, and confidence.",
+      "locator": "Appendix D, Figure 14"
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "effect-size",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "The Bradley-Terry model provides a parametric approach to",
+      "quote_end": "relative strengths of competitors based on pairwise comparisons.",
+      "locator": "Section 3, Anonymous Human and LLM Evaluation"
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "spin",
+      "rating": "not-addressed",
+      "page": 1,
+      "quote_start": "In addition to evaluating human and LLM preferences",
+      "quote_end": "will prefer in a head-to-head battle between LLMs.",
+      "locator": "Abstract"
+    },
+    {
+      "signal": "sample-size-estimation",
+      "rating": "not-done",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "study-type",
+      "rating": "exploratory",
+      "page": 1,
+      "quote_start": "This work develops proof-of-concept LLM reviewing systems that",
+      "quote_end": "consistent, high-quality reviews and evaluate their quality.",
+      "locator": "Abstract"
+    },
+    {
+      "signal": "registration",
+      "rating": "not-disclosed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "protocol",
+      "rating": "not-disclosed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "ethical-approval",
+      "rating": "not-disclosed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "funding-disclosure",
+      "rating": "not-disclosed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "coi-disclosure",
+      "rating": "not-disclosed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "code-check",
+      "rating": "partial",
+      "page": 40,
+      "quote_start": "P Code of Key Functions in Reviewer Arena",
+      "quote_end": "Listing 1: Compute win rate matrix from preferences.",
+      "locator": "Appendix P, Listing 1"
+    },
+    {
+      "signal": "data-repo-check",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "tripod-1",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "AI-Driven Review Systems: Evaluating LLMs in",
+      "quote_end": "in Scalable and Bias-Aware Academic Reviews",
+      "locator": "Title"
+    },
+    {
+      "signal": "tripod-3a",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "Why do the Artificial Intelligence, Machine Learning, and",
+      "quote_end": "fields, as shown in Figure 9 in Appendix A.",
+      "locator": "Section 1"
+    },
+    {
+      "signal": "tripod-3b",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "The site targets a broad audience,",
+      "quote_end": "into the quality and relevance of research papers.",
+      "locator": "Section 2, Papers with Reviews"
+    },
+    {
+      "signal": "tripod-4",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "We aim to enhance the efficiency and effectiveness",
+      "quote_end": "a secure, personalized, and targeted review of academic papers.",
+      "locator": "Section 2, OpenReviewer"
+    },
+    {
+      "signal": "tripod-5a",
+      "rating": "fully",
+      "page": 10,
+      "quote_start": "Table 3: Number of papers collected by venue, with",
+      "quote_end": "ICLR 2023 4955 NeurIPS 2023 12345 NeurIPS 2022 10411",
+      "locator": "Appendix B, Table 3"
+    },
+    {
+      "signal": "tripod-5b",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "To evaluate the quality of the LLM-generated reviews, five",
+      "quote_end": "papers together with two anonymous reviews for each paper.",
+      "locator": "Section 3, Anonymous Human and LLM Evaluation"
+    },
+    {
+      "signal": "tripod-5c",
+      "rating": "partial",
+      "page": 10,
+      "quote_start": "Table 3: Number of papers collected by venue, with",
+      "quote_end": "ICLR 2023 4955 NeurIPS 2023 12345 NeurIPS 2022 10411",
+      "locator": "Appendix B, Table 3"
+    },
+    {
+      "signal": "tripod-5d",
+      "rating": "partial",
+      "page": 38,
+      "quote_start": "We generate three datasets by data augmentation applied to",
+      "quote_end": "prompts while keeping the associated responses unchanged.",
+      "locator": "Appendix N, Data Augmentation for Fine-Tuning"
+    },
+    {
+      "signal": "tripod-5e",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "tripod-6a",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "Each paper was randomly assigned two reviewers from the",
+      "quote_end": "Claude 3 Opus, Gemini Pro (Bard), and Command R+.",
+      "locator": "Section 3, Anonymous Human and LLM Evaluation"
+    },
+    {
+      "signal": "tripod-6b",
+      "rating": "partial",
+      "page": 38,
+      "quote_start": "We experimented with three open weight LLMs: Gemma-2-9b-it,",
+      "quote_end": "perform data augmentation, hyperparameter tuning, and bias correction.",
+      "locator": "Appendix N, Fine Tuning"
+    },
+    {
+      "signal": "tripod-6c",
+      "rating": "partial",
+      "page": 38,
+      "quote_start": "Inference. We optimize sequence lengths between 512 to 8192,",
+      "quote_end": "for each model to explore the hyperparameter space.",
+      "locator": "Appendix N, Fine Tuning"
+    },
+    {
+      "signal": "tripod-6d",
+      "rating": "partial",
+      "page": 6,
+      "quote_start": "We use GPT-4 function calling to get",
+      "quote_end": "structured responses of points and avoid spurious text.",
+      "locator": "Section 4, Automatic Summary Comparisons"
+    },
+    {
+      "signal": "tripod-6e",
+      "rating": "partial",
+      "page": 14,
+      "quote_start": "One paper that the LLM accepted with a score",
+      "quote_end": "the human reviewers with a score of at least 7.",
+      "locator": "Appendix E"
+    },
+    {
+      "signal": "tripod-7a",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "This work quantifies and ranks reviewers based",
+      "quote_end": "Bradley-Terry (BT) model coefficients, and logistic regression.",
+      "locator": "Section 3, Anonymous Human and LLM Evaluation"
+    },
+    {
+      "signal": "tripod-7b",
+      "rating": "fully",
+      "page": 15,
+      "quote_start": "The LLM usually give itself a high confidence score",
+      "quote_end": "for understanding which parts of the review can be trusted.",
+      "locator": "Appendix G"
+    },
+    {
+      "signal": "tripod-7c",
+      "rating": "partial",
+      "page": 14,
+      "quote_start": "Considering the average human review rating as ground truth,",
+      "quote_end": "rejecting a paper that human reviewers accepted.",
+      "locator": "Appendix E"
+    },
+    {
+      "signal": "tripod-7d",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "A problem with applying the prediction of human preferences",
+      "quote_end": "as personal preferences are driven by human behavioral bias.",
+      "locator": "Section 5"
+    },
+    {
+      "signal": "tripod-7e",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "Each paper was randomly assigned two reviewers from the",
+      "quote_end": "The human reviews were obtained from OpenReview submissions.",
+      "locator": "Section 3, Anonymous Human and LLM Evaluation"
+    },
+    {
+      "signal": "tripod-8a",
+      "rating": "partial",
+      "page": 14,
+      "quote_start": "The evaluation is on a scale of 0-5 (0",
+      "quote_end": "a score of 0 indicates a content-free review.",
+      "locator": "Appendix E, Table 5"
+    },
+    {
+      "signal": "tripod-8b",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "To evaluate the quality of the LLM-generated reviews, five",
+      "quote_end": "papers together with two anonymous reviews for each paper.",
+      "locator": "Section 3, Anonymous Human and LLM Evaluation"
+    },
+    {
+      "signal": "tripod-8c",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "To evaluate the quality of the LLM-generated reviews, five",
+      "quote_end": "papers together with two anonymous reviews for each paper.",
+      "locator": "Section 3, Anonymous Human and LLM Evaluation"
+    },
+    {
+      "signal": "tripod-9a",
+      "rating": "partial",
+      "page": 30,
+      "quote_start": "The human editorial process is simulated given corresponding prompts",
+      "quote_end": "process time from human months to machine minutes.",
+      "locator": "Appendix J, Table 9"
+    },
+    {
+      "signal": "tripod-9b",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "tripod-10",
+      "rating": "not-reported",
+      "page": 6,
+      "quote_start": "While LLMs may hallucinate when generating text,",
+      "quote_end": "summarizing text as points and comparing between them.",
+      "locator": "Section 4, Automatic Summary Comparisons"
+    },
+    {
+      "signal": "tripod-11",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "Our fine-tuned model is adapted to address these",
+      "quote_end": "dataset and incorporating a series of alignment techniques.",
+      "locator": "Section 3, Automatic LLM Prediction of Human Preference"
+    },
+    {
+      "signal": "tripod-12",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "tripod-13",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "tripod-14a",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "tripod-14b",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "tripod-14c",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "tripod-14d",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "tripod-14e",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "We make the reviews of publicly available arXiv and",
+      "quote_end": "revise their research papers and improve their quality.",
+      "locator": "Abstract"
+    },
+    {
+      "signal": "tripod-14f",
+      "rating": "partial",
+      "page": 40,
+      "quote_start": "P Code of Key Functions in Reviewer Arena",
+      "quote_end": "Listing 1: Compute win rate matrix from preferences.",
+      "locator": "Appendix P, Listing 1"
+    },
+    {
+      "signal": "tripod-15",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "User feedback is used to assess the quality",
+      "quote_end": "We collect feedback from users in Papers with Reviews.",
+      "locator": "Section 5"
+    },
+    {
+      "signal": "tripod-16a",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "tripod-16b",
+      "rating": "partial",
+      "page": 36,
+      "quote_start": "Figures 30 and 31 show that GPT-4 P5 score",
+      "quote_end": "compared with the human distributions for confidence.",
+      "locator": "Appendix L, Figures 30 and 31"
+    },
+    {
+      "signal": "tripod-16c",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    },
+    {
+      "signal": "tripod-16d",
+      "rating": "partial",
+      "page": 14,
+      "quote_start": "Table 5 shows the average evaluation results on a",
+      "quote_end": "of 5% of the papers evaluated by human experts.",
+      "locator": "Appendix E, Table 5"
+    },
+    {
+      "signal": "tripod-18",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": ""
+    }
+  ]
+}
+```

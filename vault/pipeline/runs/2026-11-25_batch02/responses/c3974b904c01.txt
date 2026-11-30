@@ -1,0 +1,179 @@
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "quote": "The evaluators were asked which of the two reviews for each paper they preferred.",
+      "locator": "Section 3, Anonymous Human and LLM Evaluation, PDF p. 4",
+      "reason": "Blind preferences measure perceived review quality, and the injected-error tests add evidence, but neither preference nor a score decrease necessarily demonstrates that a review is scientifically correct."
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "some-concerns",
+      "quote": "The process is repeated using GPT-4 as the expert evaluator.",
+      "locator": "Section 2, Figure 3, PDF p. 4",
+      "reason": "Random assignment of reviewer pairs and anonymous human judging strengthen the design, but GPT-4 also judges a comparison that includes its own reviews, so the automated evaluation is not independent."
+    },
+    {
+      "signal": "external-validity",
+      "rating": "high-risk",
+      "quote": "To evaluate the quality of the LLM-generated reviews, five expert evaluators were provided with 150 papers together with two anonymous reviews for each paper.",
+      "locator": "Section 3, Anonymous Human and LLM Evaluation, PDF p. 4",
+      "reason": "The expert comparison uses a limited panel and fixed model versions, and deploying reviews across more venues does not establish that the measured review quality generalizes across disciplines or editorial settings."
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "high-risk",
+      "quote": "Once the BT coefficients ξ are estimated, competitors are ranked from strongest to weakest based on these coefficients.",
+      "locator": "Section 3, Anonymous Human and LLM Evaluation, PDF p. 5",
+      "reason": "Bradley–Terry is a reasonable model for pairwise choices, but the rankings lack uncertainty estimates and Appendix I prints the weighted Jaccard ratio in reverse."
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "some-concerns",
+      "quote": "The supplementary materials consist of 20 Appendices including dataset details, user interface and feedback, prompts, example papers, review questions and scores, evaluation results, and code.",
+      "locator": "Section 1, PDF p. 2",
+      "reason": "The paper identifies model versions and includes example prompts and ranking code, but it does not provide the complete review-generation pipeline and raw evaluation records needed to reproduce all results."
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "partial",
+      "quote": "Human, GPT-4 (Turbo-2024-04-09), Claude 3 Opus, Gemini Pro (Bard), and Command R+.",
+      "locator": "Section 3, Anonymous Human and LLM Evaluation, PDF p. 4",
+      "reason": "The Arena includes several relevant human and model comparators, but it does not establish that archived human reviews and generated reviews were produced under comparable conditions."
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "partial",
+      "quote": "The human reviews were obtained from OpenReview submissions.",
+      "locator": "Section 3, Anonymous Human and LLM Evaluation, PDF p. 4",
+      "reason": "The paper identifies the source of the human reviews and reports five expert evaluators, but it does not give enough detail about their expertise or report inter-evaluator agreement on Arena preferences."
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "not-addressed",
+      "quote": "We generate three datasets by data augmentation applied to the original competition training dataset",
+      "locator": "Appendix N, Data Augmentation for Fine-Tuning, PDF p. 38",
+      "reason": "The paper identifies the source of the augmented training examples but does not describe distinct development and test splits or which split was used for tuning and final evaluation."
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "addressed",
+      "quote": "P1, P2, P3, P4, P5 ablate the increasing documents used in the GPT-4 context prompt.",
+      "locator": "Appendix D, Figure 14, PDF p. 13",
+      "reason": "The paper reports scores under five successive prompt-context configurations and separately tests sensitivity to deliberately introduced manuscript flaws."
+    },
+    {
+      "signal": "prompt-engineering",
+      "rating": "partial",
+      "quote": "Figure 29: Meta prompt for editorial review process.",
+      "locator": "Appendix J, Figure 29, PDF p. 32",
+      "reason": "The paper supplies an editorial meta-prompt, role prompts, and prompt-context ablations, but it does not fully document the final prompts or how they were selected across the main evaluations."
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "partial",
+      "quote": "The human reviewers have an average recommendation score of 5.88, with a standard deviation 1.61.",
+      "locator": "Appendix D, PDF p. 13",
+      "reason": "Standard deviations describe score dispersion, but the paper does not report confidence intervals or comparable inferential uncertainty for key win rates, ranking coefficients, or score contrasts."
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "not-addressed",
+      "quote": "none",
+      "locator": "Section 3, PDF pp. 4–6; Appendix I, PDF p. 29",
+      "reason": "The study reports raw win rates and review-point overlap but does not apply a chance-corrected metric to its own evaluation."
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "not-addressed",
+      "quote": "none",
+      "locator": "Section 3, PDF pp. 4–5; Appendices D–G, PDF pp. 13–16",
+      "reason": "The paper reports multiple reviewer and condition contrasts without describing a multiplicity adjustment or a prespecified comparison hierarchy."
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "not-addressed",
+      "quote": "none",
+      "locator": "Section 3, PDF pp. 4–6; Appendix N, PDF p. 38",
+      "reason": "The paper does not check whether public evaluation papers or reviews appeared in model training data or document safeguards against overlap across preference-model data splits."
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "not-addressed",
+      "quote": "none",
+      "locator": "Section 3, Anonymous Human and LLM Evaluation, PDF pp. 4–5",
+      "reason": "The paper reports the number of papers and evaluators but provides no power analysis or sample-size justification."
+    },
+    {
+      "signal": "effect-size",
+      "rating": "partial",
+      "quote": "Figure 17: Average LLM review score penalty for different types of errors or shortcomings.",
+      "locator": "Appendix G, Figure 17, PDF p. 16",
+      "reason": "Raw score penalties, pairwise win rates, and Bradley–Terry coefficients quantify several effects, but the paper does not systematically report interpretable contrasts across the main evaluations."
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "not-addressed",
+      "quote": "none",
+      "locator": "Section 3, PDF pp. 4–5; Appendices D–I, PDF pp. 13–29",
+      "reason": "The paper does not report exact p-values for its empirical comparisons."
+    },
+    {
+      "signal": "spin",
+      "rating": "partial",
+      "quote": "Our methods offer novel approaches to automating academic reviews, improving upon traditional reviews.",
+      "locator": "Section 6, PDF p. 7",
+      "reason": "The conclusions acknowledge missed errors and describe the systems as proof of concept, but the broad claim of improvement over traditional review goes beyond the preference, score-alignment, and injected-error results."
+    },
+    {
+      "signal": "registration",
+      "rating": "not-disclosed",
+      "quote": "none",
+      "locator": "PDF pp. 1–42",
+      "reason": "No preregistration identifier, link, or statement is reported."
+    },
+    {
+      "signal": "protocol",
+      "rating": "not-disclosed",
+      "quote": "none",
+      "locator": "Sections 3–4, PDF pp. 4–7; Appendices D–P, PDF pp. 13–41",
+      "reason": "The paper describes methods and provides prompts, but it does not identify an available study protocol."
+    },
+    {
+      "signal": "ethical-approval",
+      "rating": "not-disclosed",
+      "quote": "none",
+      "locator": "Section 3, PDF p. 4; Section 5, PDF p. 7; Appendix M, PDF p. 37",
+      "reason": "The study uses expert judgments and collects website user feedback, but it reports no ethics approval or exemption for those activities."
+    },
+    {
+      "signal": "funding-disclosure",
+      "rating": "not-disclosed",
+      "quote": "none",
+      "locator": "PDF pp. 1–42",
+      "reason": "The paper contains neither a funding statement nor a declaration that the study received no funding."
+    },
+    {
+      "signal": "coi-disclosure",
+      "rating": "not-disclosed",
+      "quote": "none",
+      "locator": "PDF pp. 1–42",
+      "reason": "The paper does not disclose competing interests or explicitly state that there are none."
+    },
+    {
+      "signal": "code-check",
+      "rating": "partial",
+      "quote": "Listing 1: Compute win rate matrix from preferences.",
+      "locator": "Appendix P, PDF pp. 40–41",
+      "reason": "Appendix P shares the main win-matrix and ranking functions, but it does not provide a complete runnable analysis or report that the code was checked."
+    },
+    {
+      "signal": "data-repo-check",
+      "rating": "partial",
+      "quote": "We review arXiv papers and make the reviews and scores publicly available online.",
+      "locator": "Section 1, PDF p. 2",
+      "reason": "The public site exposes some papers, reviews, and scores, but the paper does not identify a repository containing the exact evaluation sample, pairwise votes, and associated analysis data."
+    }
+  ]
+}

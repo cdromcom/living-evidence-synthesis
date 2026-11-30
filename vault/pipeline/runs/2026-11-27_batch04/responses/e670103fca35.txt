@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F7",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The sample size, the ICLR 23 column headers, and the other baselines’ scores and rankings.",
+      "reason": "Both quoted rows are fully visible and match, with GAR> scoring higher than vanilla GAR on both reported metrics."
+    }
+  ]
+}

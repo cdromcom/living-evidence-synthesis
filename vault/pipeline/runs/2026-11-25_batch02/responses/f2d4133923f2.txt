@@ -1,0 +1,18 @@
+{
+  "ratings": [
+    {
+      "signal": "baseline-adequacy",
+      "rating": "addressed",
+      "quote": "Using title and abstract as the evidence is considered the baseline.",
+      "locator": "§3.3.3, p. 5; Table 4, p. 6",
+      "reason": "The paper uses a simple citance-only baseline for context identification and benchmarks accuracy classification against a title-and-abstract baseline, GPT models with matched top-five evidence, and gold-evidence oracle runs."
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "partial",
+      "quote": "In experiments using the top 20 sentences along with annotated evidence, annotated sentences are only used in training.",
+      "locator": "§3.3.3, p. 5; see also §2.5.4, pp. 4–5",
+      "reason": "The paper restricts annotated evidence to training in the specified experiment and draws prompt demonstrations from the training set, but does not describe how the splits were constructed or whether citing or reference articles overlap across them."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F14",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": true,
+      "overall": "cannot_verify",
+      "unseen": "The Mixtral-8x22B row in Table 1, which is cited for the $0.012 median cost per publication.",
+      "reason": "The visible quote and rows support the cost and response-time comparisons, and $1.20 per 100 papers converts to $0.012 per paper, but the cited Mixtral-8x22B table entry is outside the crop."
+    }
+  ]
+}

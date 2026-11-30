@@ -1,0 +1,19 @@
+{"picks": [
+{"node":"E-F1","pick":"A","reason":"All numbers are supported, and A covers the micro-F1 win, macro-F1 loss and NOT_ACCURATE collapse against top-20 MultiVerS."},
+{"node":"E-F2","pick":"A","reason":"A reports micro-F1, macro-F1 and NOT_ACCURATE F1, plus the non-significance, all accurately."},
+{"node":"E-F3","pick":"B","reason":"B gives both micro-F1 (0.59 vs 0.56) and macro-F1 (0.52 vs 0.43) with the non-significance and stays under the length limit."},
+{"node":"E-F4","pick":"A","reason":"A adds precision and recall (0.97 vs 1.00; both 0.90), explaining why PubMedBERT is slightly worse."},
+{"node":"E-F5","pick":"B","reason":"B states the key finding that nearly half the evidence was missed and gives the Recall@20 range accurately."},
+{"node":"E-F6","pick":"B","reason":"Both are accurate; B states the direction of the comparison more clearly."},
+{"node":"E-F7","pick":"A","reason":"A correctly keeps the phase 1 to phase 2 progression for the evidence and accuracy kappas."},
+{"node":"E-F8","pick":"A","reason":"A covers both oracle levels (0.75 with gold evidence, 0.78 with gold context), all accurate and matching its quote."},
+{"node":"E-F9","pick":"B","reason":"Both are accurate; B names the BM25 with MonoT5 retriever."},
+{"node":"E-F10","pick":"A","reason":"A includes the major/minor split and the error counts as well as the accurate share."},
+{"node":"E-F11","pick":"A","reason":"Both are accurate; A is clearer on overall versus per-paper results."},
+{"node":"E-F12","pick":"B","reason":"Both are accurate; B is concise and notes non-significance."},
+{"node":"C-C1","pick":"A","reason":"A attributes the unfit-for-practical-use judgment to the authors and specifies fine-tuned MultiVerS."},
+{"node":"C-C2","pick":"A","reason":"A adds the point that these tools should not replace human judgment, which is in the claim."},
+{"node":"C-C3","pick":"B","reason":"B ties the claim to the observation that human-marked evidence and context raised scores."},
+{"node":"C-C4","pick":"A","reason":"A hedges appropriately with 'suggesting', matching the source."},
+{"node":"C-C5","pick":"A","reason":"A correctly describes the NOT_ACCURATE result as tied for best, consistent with Table 4."}
+]}

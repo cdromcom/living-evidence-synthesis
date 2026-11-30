@@ -1,0 +1,848 @@
+[
+ {
+  "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "ntype": "PICOST",
+  "nid": "F6: Intervention",
+  "row": 123,
+  "item": "Fine-tuned MultiVerS with citance and top 10 evidence sentences retrieved by BM25 + MonoT5",
+  "passage": "",
+  "scores": {
+   "sonnet": 1.0,
+   "perplexity": 0.04100812109486072,
+   "liquid": 0.3846728660328656
+  },
+  "sonnet_reason": "The passage does not mention PMC-OA as the source (P) or that the baseline MultiVerS uses title and abstract (C), so neither can be confirmed; the other slots are supported by the passage and the Top-10 row of the screenshot.",
+  "who_is_right": "unclear",
+  "failure_type": "value_outside_shown_passage",
+  "reason": "The passage never mentions 'BM25 + MonoT5' or a 'top 10' MultiVerS variant; it only names 'the best MultiVerS model (top-20)', and Sonnet's pass relies on a 'Top-10 row of the screenshot' that is not in the shown text, so whether the intervention should be top-10 rather than top-20 cannot be settled from the passage.",
+  "fix": "Send the verifier the Methods subsection that describes sentence retrieval and the MultiVerS input variants, plus the accuracy-classification results table, and check whether the intervention should name the top-20 model the paper calls its best."
+ },
+ {
+  "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "ntype": "PICOST",
+  "nid": "F4: Timeframe",
+  "row": 342,
+  "item": "2022-2023 conference submissions",
+  "passage": "",
+  "scores": {
+   "sonnet": 1.0,
+   "perplexity": 0.7804056853167891,
+   "liquid": 0.4185247320898998
+  },
+  "sonnet_reason": "The passage gives the score-6 threshold meta-reviewer but never names GPT-4o-mini (I), and it never states 20 independent runs, only ± values in the tables (S).",
+  "who_is_right": "extraction_correct",
+  "failure_type": "verifier_too_strict",
+  "reason": "The Timeframe slot \"2022-2023 conference submissions\" follows directly from the passage's \"1,000 papers from the NeurIPS 23, ICLR 22, and ICLR 23 submissions\", so the low score (liquid 0.42) most likely came from requiring the full years \"2022\"/\"2023\" to appear verbatim; Sonnet's reason about GPT-4o-mini and 20 runs concerns other slots, not Timeframe.",
+  "fix": "Add a line to the timeframe check instruction saying that conference-year abbreviations such as \"ICLR 22\" or \"NeurIPS 23\" count as stating the year, and tell verifiers to judge only the slot named in WHAT WAS CHECKED."
+ },
+ {
+  "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "ntype": "PICOST",
+  "nid": "F14: Study design",
+  "row": 433,
+  "item": "LLM-as-a-judge comparative evaluation averaged over 20 independent runs",
+  "passage": "",
+  "scores": {
+   "sonnet": 0.5,
+   "perplexity": 0.12681970249321636,
+   "liquid": 0.3519020414082949
+  },
+  "sonnet_reason": "Only the comparators (AI-Scientist, OpenReviewer, ReviewerGPT, AI-Review) and the 5-point Likert human-likeness scale are clearly shown; the passage gives no year for NeurIPS (just \"NeurIPS\"), and does not mention GPT-4o-mini, a GPT-4o judge, or 20 independent runs, so the population, intervention, judge, design and timeframe details cannot be confirmed.",
+  "who_is_right": "unclear",
+  "failure_type": "value_outside_shown_passage",
+  "reason": "The study-design slot says \"LLM-as-a-judge\" with a GPT-4o judge \"averaged over 20 independent runs\", but the shown pages only begin mid-sentence with \"were AI-generated or human-like\" (the judge setup is cut off at the page 14/15 break) and never state \"20\" runs, though the \"±\" values in Table 7 suggest repeated runs; the Methods page 4 excerpt covers the GAR architecture, not the evaluation protocol.",
+  "fix": "Send the verifier the page before page 15 and the experimental-setup section that name the judge model and number of runs, and strike \"20 independent runs\" and \"GPT-4o\" from the slot if those pages do not state them."
+ },
+ {
+  "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "ntype": "PICOST",
+  "nid": "F14: Timeframe",
+  "row": 434,
+  "item": "2022-2023 conference submissions",
+  "passage": "",
+  "scores": {
+   "sonnet": 0.5,
+   "perplexity": 0.40130555764357,
+   "liquid": 0.35190204140829484
+  },
+  "sonnet_reason": "Only the comparators (AI-Scientist, OpenReviewer, ReviewerGPT, AI-Review) and the 5-point Likert human-likeness scale are clearly shown; the passage gives no year for NeurIPS (just \"NeurIPS\"), and does not mention GPT-4o-mini, a GPT-4o judge, or 20 independent runs, so the population, intervention, judge, design and timeframe details cannot be confirmed.",
+  "who_is_right": "unclear",
+  "failure_type": "value_outside_shown_passage",
+  "reason": "Table 7 headers \"ICLR 22\" and \"ICLR 23\" support the \"2022-2023\" timeframe, but the NeurIPS column says only \"NeurIPS\" with no year, so the passage cannot confirm the full range; the verifier also faulted GPT-4o-mini, the GPT-4o judge and the 20 runs, which are outside this Timeframe-only check.",
+  "fix": "Send the dataset/experimental-setup page that names the NeurIPS year to the verifier, and tell it to judge only the Timeframe slot."
+ },
+ {
+  "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+  "ntype": "PICOST",
+  "nid": "F14: Intervention",
+  "row": 633,
+  "item": "GPT-4 paper reviews evaluated via GPT-4 summary-point extraction and matching",
+  "passage": "",
+  "scores": {
+   "sonnet": 0.5,
+   "perplexity": 0.19661702965136363,
+   "liquid": 0.441548381559426
+  },
+  "sonnet_reason": "The passage only says 'the LLM' and never names GPT-4 or describes how summary points were extracted and matched, so the Intervention slot cannot be confirmed; the other slots match the reported human-human (3.05 ± 1.56) and human-LLM (3.67 ± 1.58) overlaps.",
+  "who_is_right": "unclear",
+  "failure_type": "value_outside_shown_passage",
+  "reason": "The Intervention says \"GPT-4 paper reviews evaluated via GPT-4 summary-point extraction and matching,\" but PDF page 29 only says \"the LLM\" and \"consistency of summaries raised in reviews,\" and the page 1 abstract never names GPT-4 or the extraction/matching method, so the model name and method are probably stated in a Methods section the verifier was not shown.",
+  "fix": "Send the Methods page that names the reviewing model and describes how summary points were extracted and matched to the verifier, or rewrite the Intervention to \"LLM paper reviews compared by overlap of review summary points\" if no cited page names GPT-4."
+ },
+ {
+  "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "ntype": "PICOST",
+  "nid": "F5: Timeframe",
+  "row": 119,
+  "item": "Not reported",
+  "passage": "",
+  "scores": {
+   "sonnet": 1.0,
+   "perplexity": 0.43180903066217685,
+   "liquid": 0.7639397737511445
+  },
+  "sonnet_reason": "The passage confirms 100 highly-cited reference articles and the citation instances, but it never mentions PMC-OA or a test split size, so P cannot be checked.",
+  "who_is_right": "extraction_wrong",
+  "failure_type": "wrong_or_invented_value",
+  "reason": "Timeframe is given as \"Not reported\", but page 5 says \"The models were evaluated in February, 2024.\"; Sonnet passed the item with a reason about the Population slot (PMC-OA, test split) that never addresses the Timeframe slot under check.",
+  "fix": "Set Timeframe to \"Models evaluated February 2024 (p. 5)\" and tell the verifier to judge only the slot named in the check."
+ },
+ {
+  "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "ntype": "PICOST",
+  "nid": "F18: Population",
+  "row": 221,
+  "item": "Citations to the first 30 reference articles (10 in phase one, 20 in phase two)",
+  "passage": "",
+  "scores": {
+   "sonnet": 0.5,
+   "perplexity": 0.2351382318055727,
+   "liquid": 0.38467288724109727
+  },
+  "sonnet_reason": "The passage confirms the first 30 reference articles, pairwise Cohen's kappa and a reliability design, but never mentions five annotators or a 10/20 split between phases, so P, I and C are unsure; I also covers only evidence sentences, while the passage also measures agreement on citation context and accuracy labels.",
+  "who_is_right": "unclear",
+  "failure_type": "value_outside_shown_passage",
+  "reason": "Page 5 supports \"first two phases of annotation (30 reference articles)\", but the split \"10 in phase one, 20 in phase two\" is not on page 5 or page 1. The split most likely comes from the Methods annotation-phase description, which the context header promises but does not include. Sonnet's points about five annotators and evidence-only Intervention concern other slots, not Population.",
+  "fix": "Send the Methods page that describes the annotation phases to the verifier, or drop the \"(10 in phase one, 20 in phase two)\" parenthetical from the Population slot."
+ },
+ {
+  "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+  "ntype": "PICOST",
+  "nid": "F7: Population",
+  "row": 577,
+  "item": "Open-review conference papers (sample size not reported)",
+  "passage": "",
+  "scores": {
+   "sonnet": 1.0,
+   "perplexity": 0.2770082372285751,
+   "liquid": 0.4299986755547754
+  },
+  "sonnet_reason": "The Outcome slot is incomplete and misleading: the passage covers score distributions for correctness, technical and empirical novelty, significance, confidence and overall recommendation, not just overall recommendation and confidence, and mean/SD is stated only for overall recommendation.",
+  "who_is_right": "unclear",
+  "failure_type": "value_outside_shown_passage",
+  "reason": "The shown pages mention 'human reviews', 'human conference reviewers' context such as 'area chair guidelines' and 'previous year statistics', and the abstract names 'arXiv and open-access Nature journal papers', but no shown text says 'open-review conference papers' or gives a sample size, so the Population slot is probably sourced from an unshown Methods/dataset section (Sonnet's 1.0 pass also comes with a reason about the Outcome slot, not Population).",
+  "fix": "Send the Methods/dataset page that names the review source (e.g., OpenReview venue and paper count) to the verifiers, and make Sonnet's reason address the slot actually being checked."
+ },
+ {
+  "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+  "ntype": "PICOST",
+  "nid": "F12: Intervention",
+  "row": 616,
+  "item": "GPT-4 / OpenReviewer reviewing modified papers with 10 categories of injected errors (8 via GPT-4 adversarial prompts, ethical concerns manually, citations via pattern matching)",
+  "passage": "",
+  "scores": {
+   "sonnet": 0.5,
+   "perplexity": 0.1843848452908306,
+   "liquid": 0.5700013024843406
+  },
+  "sonnet_reason": "The passage does not give the number of papers (18), the 10 categories, the 8/manual/pattern-matching split, or the GPT-4/OpenReviewer reviewer identity, so P and I cannot be confirmed. It does support the unmodified-original comparator, the score-difference outcome, the error-injection design, and that no timeframe is stated.",
+  "who_is_right": "unclear",
+  "failure_type": "value_outside_shown_passage",
+  "reason": "The passage supports only that errors were introduced 'using GPT-4 by adversarial prompts' into papers reviewed by an unnamed 'LLM'. The specifics in the Intervention slot ('OpenReviewer', '10 categories', '8 via GPT-4', 'ethical concerns manually', 'citations via pattern matching') are not in the shown text, although the passage cites 'Table 6 describes the classification of different types of errors or shortcomings in papers and how these are introduced', which is cut off, so they may be stated there.",
+  "fix": "Send the page containing Table 6, plus any Methods page that names the reviewing model, to the verifier; if those pages do not state these details, cut the Intervention slot back to 'LLM reviewing papers with errors injected via GPT-4 adversarial prompts'."
+ },
+ {
+  "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "ntype": "PICOST",
+  "nid": "F17: Timeframe",
+  "row": 465,
+  "item": "2022-2023 conference submissions",
+  "passage": "",
+  "scores": {
+   "sonnet": null,
+   "perplexity": 0.4629410671440226,
+   "liquid": 0.3103265015325135
+  },
+  "sonnet_reason": "",
+  "who_is_right": "unclear",
+  "failure_type": "value_outside_shown_passage",
+  "reason": "Table 9 header shows 'ICLR 22' and 'ICLR 23', and the text says 'ICLR 2023', which supports 2022-2023 for ICLR, but the NeurIPS column is labeled only 'NeurIPS' with no year, and the page-1 context is cut off before any dataset description, so the passage cannot confirm the NeurIPS year implied by 'NeurIPS 23'.",
+  "fix": "Send the verifier the Methods/dataset page that names the NeurIPS year."
+ },
+ {
+  "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "ntype": "QUE",
+  "nid": "Q6",
+  "row": 74,
+  "item": "Original: We validate the framework through experiments comparing its performance to human reviewers, highlighting its potential to improve both feedback quality and consistency. Reframed: How do LLM-generated peer reviews compare to human-generated peer reviews in quality?",
+  "passage": "We validate the framework through experiments comparing its performance to human reviewers, highlighting its potential to improve both feedback quality and consistency.",
+  "scores": {
+   "sonnet": 1.0,
+   "perplexity": 0.5986628221126068,
+   "liquid": 0.407138202984875
+  },
+  "sonnet_reason": "The reframed question keeps the original topic (the framework's reviews versus human reviewers) and the quality outcome. It drops 'consistency' and adds 'LLM-generated', which the passage does not state, but neither changes what the question is about.",
+  "who_is_right": "extraction_wrong",
+  "failure_type": "detail_dropped",
+  "reason": "The passage names two outcomes, 'feedback quality and consistency', but the reframed question asks only about 'quality', so 'consistency' is lost (and 'LLM-generated' is also not stated in the passage, which only says 'the framework').",
+  "fix": "Rewrite the question to cover both outcomes, for example 'How do the framework's peer reviews compare to human reviewers' in feedback quality and consistency?', or send the passage that says the framework is LLM-based if 'LLM-generated' is kept."
+ },
+ {
+  "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+  "ntype": "QUE",
+  "nid": "Q2",
+  "row": 63,
+  "item": "Original: Gathering human preference may be time-consuming; therefore, we also use an LLM to automatically evaluate reviews to increase sample efficiency while reducing bias. Reframed: How well do LLM-based automatic review evaluations align with human preference evaluations of peer reviews?",
+  "passage": "Gathering human preference may be time-consuming; therefore, we also use an LLM to automatically evaluate reviews to increase sample efficiency while reducing bias.",
+  "scores": {
+   "sonnet": 0.0,
+   "perplexity": 0.33168626280510394,
+   "liquid": 0.407138202984875
+  },
+  "sonnet_reason": "The original wording gives the motivation for using an LLM evaluator (sample efficiency and reduced bias compared with slow human preference gathering). The reframed question asks about alignment between LLM and human evaluations, which is a different outcome that the passage never mentions.",
+  "who_is_right": "extraction_wrong",
+  "failure_type": "scope_added",
+  "reason": "The original wording gives a motivation for using an LLM evaluator ('increase sample efficiency while reducing bias' compared with time-consuming human preference gathering), but the reframed question asks how well LLM evaluations 'align with human preference evaluations', an agreement outcome the passage never names.",
+  "fix": "Rewrite the question to keep the original outcomes, for example 'Can using an LLM to automatically evaluate peer reviews increase sample efficiency and reduce bias compared with gathering human preferences?'"
+ },
+ {
+  "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+  "ntype": "QUE",
+  "nid": "Q1",
+  "row": 64,
+  "item": "Original: We evaluate the alignment of automatic paper reviews with human reviews using an arena of human preferences by pairwise comparisons. Reframed: How do LLM-generated peer reviews compare to human-generated peer reviews in quality?",
+  "passage": "We evaluate the alignment of automatic paper reviews with human reviews using an arena of human preferences by pairwise comparisons.",
+  "scores": {
+   "sonnet": 0.0,
+   "perplexity": 0.40711746289235784,
+   "liquid": 0.3846728448246344
+  },
+  "sonnet_reason": "The original measures alignment of automatic reviews with human reviews, using an arena of human pairwise preference comparisons. The reframed question asks about overall 'quality' and drops both the alignment outcome and the pairwise-preference method.",
+  "who_is_right": "extraction_wrong",
+  "failure_type": "detail_dropped",
+  "reason": "The original's outcome is 'alignment of automatic paper reviews with human reviews' and its method is 'an arena of human preferences by pairwise comparisons', but the reframed question drops the method entirely, replaces 'alignment' with 'quality', and narrows 'automatic' to 'LLM-generated', which the passage does not say.",
+  "fix": "Rewrite the question to keep the outcome and method, e.g. 'How well do automatic paper reviews align with human reviews when judged through pairwise human-preference comparisons in an arena?'"
+ },
+ {
+  "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "ntype": "QUE",
+  "nid": "Q7",
+  "row": 71,
+  "item": "Original: We further explore insightful experiments, such as evaluating the impact of reviewer expertise levels and examining fairness in human reviews. Reframed: How does simulated reviewer expertise affect LLM-generated peer reviews, and how fair are human reviews?",
+  "passage": "We further explore insightful experiments, such as evaluating the impact of reviewer expertise levels and examining fairness in human reviews.",
+  "scores": {
+   "sonnet": 0.0,
+   "perplexity": 0.808160231579974,
+   "liquid": 0.7553635387963225
+  },
+  "sonnet_reason": "The reframed question adds 'simulated' reviewer expertise and 'LLM-generated peer reviews', which the original sentence does not state, so it narrows the scope beyond what the passage supports.",
+  "who_is_right": "unclear",
+  "failure_type": "value_outside_shown_passage",
+  "reason": "The reframed question adds \"simulated\" reviewer expertise and \"LLM-generated peer reviews\", which the passage never states; the passage only says \"impact of reviewer expertise levels\" and \"fairness in human reviews\", though the contrast with \"human reviews\" suggests the paper is about LLM reviewers, so the added framing is probably supported elsewhere in the paper.",
+  "fix": "Send the abstract or title to the verifier so it can see the LLM-reviewer context, or rewrite the question to drop \"simulated\" and \"LLM-generated\" if that context is not shown."
+ },
+ {
+  "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+  "ntype": "QUE",
+  "nid": "Q5",
+  "row": 61,
+  "item": "Original: We mitigate the risks of misuse, inflated review scores, overconfident ratings, and skewed score distributions by augmenting the LLM with multiple documents, including the review form, reviewer guide, code of ethics and conduct, area chair guidelines, and previous year statistics, by finding which errors and shortcomings of the paper may be detected by automated reviews, and evaluating pairwise reviewer preferences. Reframed: How accurately do LLM peer review scores align with human r…",
+  "passage": "We mitigate the risks of misuse, inflated review scores, overconfident ratings, and skewed score distributions by augmenting the LLM with multiple documents, including the review form, reviewer guide, code of ethics and conduct, area chair guidelines, and previous year statistics, by finding which errors and shortcomings of the paper may be detected by automated reviews, and evaluating pairwise re",
+  "scores": {
+   "sonnet": 0.0,
+   "perplexity": 0.2816048630027633,
+   "liquid": 0.15562612999863148
+  },
+  "sonnet_reason": "The original describes mitigating misuse, score inflation, overconfidence and skewed distributions by augmenting the LLM with documents, detecting paper errors and evaluating pairwise preferences, whereas the reframed question asks about the accuracy of alignment between LLM and human scores, which is a different outcome and focus.",
+  "who_is_right": "extraction_wrong",
+  "failure_type": "scope_added",
+  "reason": "The reframed question asks how accurately LLM scores \"align with human review scores\", an outcome the original never names, and it leaves out the original's stated aims of mitigating \"misuse, inflated review scores, overconfident ratings, and skewed score distributions\" as well as its methods of \"finding which errors and shortcomings of the paper may be detected\" and \"evaluating pairwise reviewer preferences\".",
+  "fix": "Rewrite the question to ask whether augmenting the LLM with the review form, reviewer guide, ethics code, AC guidelines and prior-year statistics reduces inflated, overconfident or skewed scores, and what errors automated reviews detect and how reviewers rate them pairwise."
+ },
+ {
+  "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "ntype": "QUE",
+  "nid": "Q1",
+  "row": 73,
+  "item": "Original: In light of this, we introduce Generative Agent Reviewers (GAR), leveraging LLM-empowered agents to simulate faithful peer reviewers. Reframed: How well can LLMs review research reports?",
+  "passage": "In light of this, we introduce Generative Agent Reviewers (GAR), leveraging LLM-empowered agents to simulate faithful peer reviewers.",
+  "scores": {
+   "sonnet": 1.0,
+   "perplexity": 0.5320592575678852,
+   "liquid": 0.4185247102847434
+  },
+  "sonnet_reason": "The reframed question is broader and drops the agent-based GAR framing, but it keeps the same topic (LLMs acting as peer reviewers) and the same outcome (how good or faithful the reviews are).",
+  "who_is_right": "unclear",
+  "failure_type": "ambiguous_instruction",
+  "reason": "The reframed \"How well can LLMs review research reports?\" keeps the topic (LLMs as peer reviewers) and the outcome (review quality/\"faithful\"), but drops the method \"LLM-empowered agents to simulate\" reviewers (GAR). The check question does not say whether a broadened question that loses the agent-simulation method still counts as asking about \"methods\", which explains the split scores (1.0, 0.53, 0.42).",
+  "fix": "State in the check question whether generalizing away a named method (here agent-based simulation) is allowed, or rewrite the reframe as \"How well can LLM-based agents simulate faithful peer reviewers?\""
+ },
+ {
+  "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "ntype": "QUE",
+  "nid": "Q1",
+  "row": 67,
+  "item": "Original: We construct a corpus and propose natural language processing (NLP) methods to identify such errors in biomedical publications. Reframed: How well can NLP models identify citation quotation errors in biomedical publications?",
+  "passage": "We construct a corpus and propose natural language processing (NLP) methods to identify such errors in biomedical publications.",
+  "scores": {
+   "sonnet": 0.5,
+   "perplexity": 0.5071501625635247,
+   "liquid": 0.41852471028474353
+  },
+  "sonnet_reason": "The passage only says 'such errors' without naming them, so it cannot confirm that the reframed question's 'citation quotation errors' matches the original scope, though the NLP methods and biomedical setting do match.",
+  "who_is_right": "unclear",
+  "failure_type": "value_outside_shown_passage",
+  "reason": "The passage refers only to \"such errors\", so the reframed question's \"citation quotation errors\" is probably taken from an earlier sentence the verifier did not see, while \"NLP methods\", \"identify\" and \"biomedical publications\" match the passage directly.",
+  "fix": "Send the preceding abstract sentence that defines \"such errors\" to the verifier along with this passage."
+ },
+ {
+  "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "ntype": "QUE",
+  "nid": "Q4",
+  "row": 66,
+  "item": "Original: (1) providing researchers with early-stage, high-quality feedback across several aspects, such as novelty, significance, technical soundness, and clarity Reframed: How well can LLMs review research reports?",
+  "passage": "(1) providing researchers with early-stage, high-quality feedback across several aspects, such as novelty, significance, technical soundness, and clarity",
+  "scores": {
+   "sonnet": 0.5,
+   "perplexity": 0.5099316883383207,
+   "liquid": 0.31032648235601856
+  },
+  "sonnet_reason": "The reframed question matches the original's topic of reviewing or giving feedback on research, but it adds LLMs, which the passage never mentions, and drops 'early-stage' and the named aspects (novelty, significance, technical soundness, clarity), so the passage cannot confirm the match.",
+  "who_is_right": "unclear",
+  "failure_type": "value_outside_shown_passage",
+  "reason": "The reframed question adds \"LLMs\", which the passage never names; the passage is only a numbered list fragment (\"(1) providing researchers with early-stage, high-quality feedback...\") whose subject is probably an LLM reviewing system described elsewhere in the paper, and the dropped \"early-stage\" and the four aspects (novelty, significance, technical soundness, clarity) are a looser paraphrase that the instruction allows.",
+  "fix": "Send the verifier the sentence or abstract that introduces the numbered list and names the LLM system, so it can check whether \"LLMs\" belongs to the original topic."
+ },
+ {
+  "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+  "ntype": "QUE",
+  "nid": "Q6",
+  "row": 69,
+  "item": "Original: 2. Four evaluation methods: (i) Human evaluation; (ii) Automatic LLM evaluation; (iii) Automatic LLM prediction of human preferences; and (iv) Automatic discovery of LLM review limitations, using synthesis and analysis to map errors and shortcomings in LLM based reviewing. Reframed: How well can LLMs review research reports and identify errors in research reports across human and automated evaluations?",
+  "passage": "2. Four evaluation methods: (i) Human evaluation; (ii) Automatic LLM evaluation; (iii) Automatic LLM prediction of human preferences; and (iv) Automatic discovery of LLM review limitations, using synthesis and analysis to map errors and shortcomings in LLM based reviewing.",
+  "scores": {
+   "sonnet": 0.0,
+   "perplexity": 0.5192687404693123,
+   "liquid": 0.5351738625499749
+  },
+  "sonnet_reason": "The reframed question asks how well LLMs identify errors in research reports, but the original's fourth method maps errors and shortcomings in LLM-based reviewing itself, which reverses the object of the error analysis.",
+  "who_is_right": "extraction_wrong",
+  "failure_type": "scope_added",
+  "reason": "The reframed question asks how well LLMs \"identify errors in research reports\", but method (iv) maps \"errors and shortcomings in LLM based reviewing\", so the errors belong to the LLM reviews, not the research reports.",
+  "fix": "Rewrite the reframed question to match the quote, for example \"How well can LLMs review research reports, and what errors and limitations do LLM reviews show, across human and automated evaluations?\""
+ },
+ {
+  "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "ntype": "QUE",
+  "nid": "Q5",
+  "row": 70,
+  "item": "Original: (2) predicting acceptance likelihood at major conferences. Reframed: How accurately can LLMs predict conference acceptance decisions for research reports?",
+  "passage": "(2) predicting acceptance likelihood at major conferences.",
+  "scores": {
+   "sonnet": 0.0,
+   "perplexity": 0.6823253136781345,
+   "liquid": 0.5351738402608883
+  },
+  "sonnet_reason": "The original only mentions predicting acceptance likelihood at major conferences. The reframed question adds LLMs as the method and accuracy as the outcome, and neither appears in the passage.",
+  "who_is_right": "unclear",
+  "failure_type": "value_outside_shown_passage",
+  "reason": "The passage is only the list fragment '(2) predicting acceptance likelihood at major conferences', so the reframed question's 'LLMs' (and the 'research reports' target) may come from the cut-off lead-in sentence; 'how accurately' is a reasonable restyling of predicting likelihood, and dropping 'major' is minor.",
+  "fix": "Send the verifier the full sentence or paragraph that introduces the numbered list, so it can see whether LLMs and research reports are named there."
+ },
+ {
+  "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "ntype": "CLM",
+  "nid": "C3",
+  "row": 5,
+  "item": "GPT-4 significantly outperformed GPT-3.5-turbo and beat fine-tuned MultiVerS on ACCURATE and IRRELEVANT citations, but its poor performance on NOT_ACCURATE citations renders it unsuitable for practical use.",
+  "passage": "On the other hand, its performance on NOT_ACCURATE class is quite poor, which makes it unsuitable for practical use as this is arguably the most important label.",
+  "scores": {
+   "sonnet": 0.0,
+   "perplexity": 0.14033153237669407,
+   "liquid": 0.4648261374500251
+  },
+  "sonnet_reason": "The passage only says GPT-4's poor NOT_ACCURATE performance makes it unsuitable for practical use; it does not support the claims that GPT-4 significantly beat GPT-3.5-turbo or beat fine-tuned MultiVerS on ACCURATE and IRRELEVANT citations.",
+  "who_is_right": "unclear",
+  "failure_type": "value_outside_shown_passage",
+  "reason": "The passage supports only the second half (poor NOT_ACCURATE performance makes GPT-4 'unsuitable for practical use'); 'On the other hand' points to an earlier sentence the verifier was not shown, which probably holds the comparisons with GPT-3.5-turbo and fine-tuned MultiVerS on ACCURATE and IRRELEVANT, but 'significantly outperformed' can't be checked from this text and may overstate it.",
+  "fix": "Send the preceding sentence(s) with the passage to the verifier, and check that 'significantly' matches the paper's wording or remove it."
+ },
+ {
+  "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "ntype": "CLM",
+  "nid": "C1",
+  "row": 7,
+  "item": "This study presents the first publicly available annotated corpus focusing on citation quotation errors in biomedical literature along with baseline NLP models.",
+  "passage": "We presented the first publicly available corpus that focuses on citation quotation errors and reported NLP models for this task.",
+  "scores": {
+   "sonnet": 0.0,
+   "perplexity": 0.3322792990335636,
+   "liquid": 0.5584516184405741
+  },
+  "sonnet_reason": "The passage says the corpus is the first publicly available one focusing on citation quotation errors and that NLP models were reported, but it does not say the corpus is annotated, that it covers biomedical literature, or that the models are baselines.",
+  "who_is_right": "extraction_wrong",
+  "failure_type": "scope_added",
+  "reason": "The claim restricts the corpus to \"biomedical literature\" and adds \"annotated\" and \"baseline\", but the passage says only \"the first publicly available corpus that focuses on citation quotation errors\" and \"reported NLP models\"; the domain may be stated elsewhere in the paper, but it is not in the passage the verifier saw.",
+  "fix": "Rewrite the claim to match the quote by dropping \"in biomedical literature\" and \"baseline\" (and optionally \"annotated\"), or send the abstract or introduction that states the biomedical domain to the verifier."
+ },
+ {
+  "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "ntype": "CLM",
+  "nid": "C4",
+  "row": 6,
+  "item": "Training better evidence sentence retrievers and span-level citation context classifiers could substantially improve citation accuracy classification.",
+  "passage": "Using gold citation contexts in addition to gold evidence segments did improve citation accuracy classification (Table 4), suggesting that span-level citation context classification could benefit the accuracy classification task.",
+  "scores": {
+   "sonnet": 0.0,
+   "perplexity": 0.2040626339299273,
+   "liquid": 0.4882581397750714
+  },
+  "sonnet_reason": "The passage only says gold citation contexts, added to gold evidence segments, improved accuracy classification and that span-level context classification 'could benefit' the task. It gives no degree of improvement, so 'substantially' is unsupported, and it does not say that better evidence sentence retrievers would help.",
+  "who_is_right": "extraction_wrong",
+  "failure_type": "claim_stronger_than_quote",
+  "reason": "The passage says only that gold citation contexts plus gold evidence segments 'did improve' accuracy classification and that span-level context classification 'could benefit' the task. The claim adds 'substantially' and also credits 'better evidence sentence retrievers', which the passage does not discuss because it compares gold evidence alone with gold evidence plus gold contexts.",
+  "fix": "Rewrite the claim to match the quote, for example 'Span-level citation context classification could benefit citation accuracy classification', dropping 'substantially' and the retriever part unless another passage supports it."
+ },
+ {
+  "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "ntype": "CLM",
+  "nid": "C3",
+  "row": 8,
+  "item": "Generative reviewers achieve human-level feedback and accurately predict acceptance outcomes, and should be used to enhance rather than replace human reviewers.",
+  "passage": "We then demonstrate the potential of generative reviewers to achieve human-level feedback and accurately predict acceptance outcomes. Our vision is not to replace human reviewers but to enhance the review process by supporting them with synthetic reviewers capable of managing the increasing volume of submissions and providing early, constructive feedback.",
+  "scores": {
+   "sonnet": 0.0,
+   "perplexity": 0.7004289662767211,
+   "liquid": 0.637311225902982
+  },
+  "sonnet_reason": "The passage says only that generative reviewers show the 'potential' to achieve human-level feedback and accurately predict acceptance, but the claim states both as established achievements, which overstates the certainty.",
+  "who_is_right": "extraction_wrong",
+  "failure_type": "claim_stronger_than_quote",
+  "reason": "The passage says the authors 'demonstrate the potential of generative reviewers to achieve human-level feedback and accurately predict acceptance outcomes', but the claim drops 'the potential' and states 'achieve human-level feedback and accurately predict acceptance outcomes' as fact; it also turns 'Our vision is not to replace' into a prescriptive 'should be used'.",
+  "fix": "Rewrite the claim to match the quote, e.g. 'The authors show generative reviewers have the potential to achieve human-level feedback and predict acceptance outcomes, and envision them enhancing rather than replacing human reviewers.'"
+ },
+ {
+  "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+  "ntype": "CLM",
+  "nid": "C2",
+  "row": 4,
+  "item": "Providing information about previous editorial decisions and venue documents enables GPT-4 review scores to align well with human reviewers.",
+  "passage": "When supplied with information about previous editorial decisions, the LLM aligns well with human reviewers.",
+  "scores": {
+   "sonnet": 0.0,
+   "perplexity": 0.11528648215101836,
+   "liquid": 0.4185247102847434
+  },
+  "sonnet_reason": "The passage only says an LLM aligns well with human reviewers when given information about previous editorial decisions. The claim adds 'venue documents', names GPT-4, and says 'review scores', and the passage supports none of these.",
+  "who_is_right": "extraction_wrong",
+  "failure_type": "scope_added",
+  "reason": "The passage names only 'information about previous editorial decisions' as the condition and says 'the LLM aligns well with human reviewers', but the claim adds a second condition ('and venue documents'), names the model as 'GPT-4', and narrows the outcome to 'review scores'. The added condition is the change that matters most, and the passage does not support any of the three.",
+  "fix": "Rewrite the claim to match the quote ('When given information about previous editorial decisions, the LLM aligns well with human reviewers'), and if the paper names GPT-4 or venue documents elsewhere, send that sentence to the verifier as well."
+ },
+ {
+  "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "ntype": "CLM",
+  "nid": "C2",
+  "row": 2,
+  "item": "Fine-tuned MultiVerS with BM25 + MonoT5 top-20 evidence retrieval is the best overall model for identifying citation errors, though overall performance on citation errors remains low and below claim verification benchmarks like SciFACT.",
+  "passage": "Our results with MultiVerS are overall lower than the reported performance on claim verification datasets such as SciFACT, which underscores the challenging nature of citation accuracy classification.",
+  "scores": {
+   "sonnet": 0.0,
+   "perplexity": 0.11819690612368608,
+   "liquid": 0.27160442459534734
+  },
+  "sonnet_reason": "The passage only says MultiVerS results are lower than on claim verification datasets such as SciFACT. It does not say that fine-tuned MultiVerS with BM25 + MonoT5 top-20 retrieval is the best overall model, so that part of the claim is unsupported.",
+  "who_is_right": "extraction_wrong",
+  "failure_type": "scope_added",
+  "reason": "The passage only says MultiVerS results are \"overall lower than the reported performance on claim verification datasets such as SciFACT\". It never mentions fine-tuning, \"BM25 + MonoT5 top-20\" retrieval or any model being \"the best overall model\", so the claim adds a configuration and a model comparison the quote does not support.",
+  "fix": "Rewrite the claim to keep only the low-performance-versus-SciFACT point, or attach the results-table quote that names the best configuration."
+ },
+ {
+  "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "ntype": "CLM",
+  "nid": "C1",
+  "row": 3,
+  "item": "GAR demonstrates potential to provide human-like feedback and determine which papers meet publication quality standards at major machine learning conferences in a cost-efficient and scalable manner.",
+  "passage": "As a demonstration, the proposed method has been applied to major machine learning conferences, showcasing its potential to provide human-like feedback and determine which papers meet the quality standards for publication.",
+  "scores": {
+   "sonnet": 0.0,
+   "perplexity": 0.09480317005540509,
+   "liquid": 0.39585058843580684
+  },
+  "sonnet_reason": "The passage supports the potential for human-like feedback and for judging publication quality, but it never says the method is cost-efficient or scalable, so the claim adds unsupported attributes.",
+  "who_is_right": "extraction_wrong",
+  "failure_type": "scope_added",
+  "reason": "The claim adds \"in a cost-efficient and scalable manner\", and the passage never says this; it only says the method showcases \"its potential to provide human-like feedback and determine which papers meet the quality standards for publication.\"",
+  "fix": "Rewrite the claim to match the quote by deleting \"in a cost-efficient and scalable manner\", or attach the paper sentence that states cost-efficiency and scalability if one exists elsewhere."
+ },
+ {
+  "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "ntype": "CVT",
+  "nid": "V6",
+  "row": 15,
+  "item": "Evidence sentence retrieval relied on an untrained pre-trained pipeline (BM25 + MonoT5) rather than a trained dense retriever, missing nearly half of annotated evidence sentences.",
+  "passage": "Based on our preliminary experiments, we decided to use a pre-trained model for sentence retrieval, but further improvements might be possible by training a dense retriever using the annotated evidence sentences.",
+  "scores": {
+   "sonnet": 0.0,
+   "perplexity": 0.03317248970527611,
+   "liquid": 0.11712195658884127
+  },
+  "sonnet_reason": "The passage only says a pre-trained model was used for sentence retrieval and that training a dense retriever might improve it; it does not mention BM25 + MonoT5 or that nearly half of the annotated evidence sentences were missed, so the caveat adds an unsupported number and cause.",
+  "who_is_right": "",
+  "failure_type": "",
+  "reason": "",
+  "fix": ""
+ },
+ {
+  "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "ntype": "CVT",
+  "nid": "V3",
+  "row": 24,
+  "item": "Evaluated papers (such as 2022-2023 conference submissions or widely circulated preprints) may already exist in the LLMs' training corpora, potentially contaminating and skewing evaluations.",
+  "passage": "Furthermore, we must question: Are we certain that these papers are not already part of the LLMs’ training corpus? If such overlap exists, it could inadvertently introduce bias, as the model may demonstrate familiarity with the content, concepts, or style of certain papers, providing an unfair advantage or skewing evaluations.",
+  "scores": {
+   "sonnet": 0.0,
+   "perplexity": 0.732507380088884,
+   "liquid": 0.6795309862326532
+  },
+  "sonnet_reason": "The passage raises the possibility that the papers are in the LLMs' training corpus and could bias evaluation, but it never mentions 2022-2023 conference submissions or widely circulated preprints, so those specifics are unsupported.",
+  "who_is_right": "extraction_wrong",
+  "failure_type": "scope_added",
+  "reason": "The passage says only that 'these papers' may already be in the LLMs' training corpus and could skew evaluations; the parenthetical '(such as 2022-2023 conference submissions or widely circulated preprints)' adds a dataset, a date range and a preprint category that the passage does not name, which the check instruction says should fail.",
+  "fix": "Drop the parenthetical examples from the caveat, or, if the 2022-2023 dataset is described elsewhere in the paper, send that passage to the verifier as well."
+ },
+ {
+  "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "ntype": "CVT",
+  "nid": "V7",
+  "row": 19,
+  "item": "Current model performance on citation errors is too low for practical standalone use, and future NLP tools should only serve as supplementary aids to human judgment.",
+  "passage": "Because underlying NLP models are unlikely to be perfect, such tools should be considered as supplementary aids to human judgment.",
+  "scores": {
+   "sonnet": 0.0,
+   "perplexity": 0.18357175330576528,
+   "liquid": 0.3307840162028235
+  },
+  "sonnet_reason": "The passage only says NLP models are unlikely to be perfect, so such tools should be supplementary aids to human judgment; it does not say current performance on citation errors is too low for standalone use, so the item adds an unsupported claim.",
+  "who_is_right": "extraction_wrong",
+  "failure_type": "claim_stronger_than_quote",
+  "reason": "The passage only says NLP models are \"unlikely to be perfect\" and so \"should be considered as supplementary aids to human judgment\", while the item asserts that \"current model performance on citation errors is too low for practical standalone use\" and that tools \"should only serve\" as aids, which is a stronger and more specific claim about measured performance.",
+  "fix": "Rewrite the caveat to match the quote, e.g. \"Because NLP models are unlikely to be perfect, such tools should be treated as supplementary aids to human judgment\", or send the results passage that reports performance if the paper states it there."
+ },
+ {
+  "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "ntype": "CVT",
+  "nid": "V1",
+  "row": 14,
+  "item": "GAR still struggles to identify genuinely groundbreaking or paradigm-shifting ideas because its novelty module operates only at the paper level rather than community-level graphs or citation trends.",
+  "passage": "One remaining challenge is identifying genuinely groundbreaking or paradigm-shifting ideas. GAR presents a novelty module that leverages external knowledge to detect innovative contributions at the paper-level.",
+  "scores": {
+   "sonnet": 0.0,
+   "perplexity": 0.047340468037347844,
+   "liquid": 0.06153655554199576
+  },
+  "sonnet_reason": "The passage says identifying groundbreaking ideas remains a challenge and that the novelty module works at the paper level. It never says this causes the difficulty, and it never mentions community-level graphs or citation trends, so the item adds an unsupported cause and comparison.",
+  "who_is_right": "extraction_wrong",
+  "failure_type": "scope_added",
+  "reason": "The passage states only that identifying 'genuinely groundbreaking or paradigm-shifting ideas' remains a challenge and that the novelty module works 'at the paper-level'. The item adds the causal 'because' link and the contrast with 'community-level graphs or citation trends', and the passage supports neither, though the following sentence of the paper may mention them.",
+  "fix": "Rewrite the caveat to drop the 'because ... community-level graphs or citation trends' clause, or send the next sentence to the verifier if that is where the paper names community-level graphs or citation trends."
+ },
+ {
+  "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+  "ntype": "CVT",
+  "nid": "V1",
+  "row": 25,
+  "item": "Venue-specific context documents (previous year's statistics, reviewer/AC guidelines, ethics codes, and review forms) require yearly updates to maintain score calibration.",
+  "passage": "These venue-dependent documents result in our review score distributions being similar to human distributions and yielding quality reviews using the full range of scores; however, they require yearly updates.",
+  "scores": {
+   "sonnet": 1.0,
+   "perplexity": 0.6425236061722314,
+   "liquid": 0.441548381559426
+  },
+  "sonnet_reason": "The passage says the venue-dependent documents produce human-like score distributions across the full range but require yearly updates; the item restates this, and its list of document types and the calibration purpose are reasonable paraphrase rather than new facts.",
+  "who_is_right": "unclear",
+  "failure_type": "value_outside_shown_passage",
+  "reason": "The passage supports the core caveat ('they require yearly updates') and the calibration purpose follows from 'score distributions being similar to human distributions', but the list '(previous year's statistics, reviewer/AC guidelines, ethics codes, and review forms)' is not in the passage, which says only 'These venue-dependent documents', so the list probably comes from the preceding text the verifiers were not shown.",
+  "fix": "Include the preceding sentence that defines 'these venue-dependent documents' in the verifier passage, or drop the parenthetical list from the item."
+ },
+ {
+  "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+  "ntype": "CVT",
+  "nid": "V3",
+  "row": 16,
+  "item": "LLM evaluators exhibit position bias, verbosity bias, and self-enhancement bias that can distort their judgments.",
+  "passage": "LLMs exhibit various biases that can affect their judgment. For instance, models may exhibit position bias, favoring the first option presented, or verbosity bias, where longer, more detailed responses are preferred irrespective of quality (Liu et al. 2024); (Saito et al. 2023).",
+  "scores": {
+   "sonnet": 0.0,
+   "perplexity": 0.07468438691013479,
+   "liquid": 0.18904026584539105
+  },
+  "sonnet_reason": "The passage names only position bias and verbosity bias; the item adds self-enhancement bias, which the passage does not mention.",
+  "who_is_right": "extraction_wrong",
+  "failure_type": "scope_added",
+  "reason": "The passage names only \"position bias\" and \"verbosity bias\" (citing Liu et al. 2024 and Saito et al. 2023), but the item adds \"self-enhancement bias\", which the passage does not mention; this is an added fact under the check instruction, though it may appear elsewhere in the paper.",
+  "fix": "Rewrite the caveat to list only position bias and verbosity bias, or, if the paper discusses self-enhancement bias elsewhere, send that passage to the verifier."
+ },
+ {
+  "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "ntype": "CVT",
+  "nid": "V7",
+  "row": 22,
+  "item": "Open-weight models currently yield slightly lower review quality than proprietary models such as GPT-4o.",
+  "passage": "Although open models currently show slightly lower quality, they hold the potential for cost-effective and adaptable AI systems.",
+  "scores": {
+   "sonnet": 0.5,
+   "perplexity": 0.44069208807470595,
+   "liquid": 0.4531616554027129
+  },
+  "sonnet_reason": "The passage says open models currently show slightly lower quality, but it never mentions review quality, proprietary models or GPT-4o, so those specifics can't be confirmed from it.",
+  "who_is_right": "extraction_wrong",
+  "failure_type": "scope_added",
+  "reason": "The passage only says \"open models currently show slightly lower quality\" with no comparator, but the item adds \"proprietary models such as GPT-4o\" and narrows the quality to \"review quality\", and neither appears in the quote.",
+  "fix": "Rewrite the caveat to match the quote (\"open models currently show slightly lower quality\"), or send the verifier the sentence that names GPT-4o as the comparator."
+ },
+ {
+  "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+  "ntype": "CVT",
+  "nid": "V2",
+  "row": 20,
+  "item": "Predicting human preferences over reviews is limited because different people prefer different reviews due to personal behavioral biases.",
+  "passage": "A problem with applying the prediction of human preferences to reviews is that different people may prefer different reviews.",
+  "scores": {
+   "sonnet": 0.0,
+   "perplexity": 0.3596234823019346,
+   "liquid": 0.3626887844523143
+  },
+  "sonnet_reason": "The passage only says different people may prefer different reviews; the item adds a cause, 'personal behavioral biases', that the passage does not state.",
+  "who_is_right": "extraction_wrong",
+  "failure_type": "wrong_or_invented_value",
+  "reason": "The passage only says 'different people may prefer different reviews', but the item adds an unsupported cause, 'due to personal behavioral biases', and hardens 'may prefer' to 'prefer'. The instruction explicitly fails added causes.",
+  "fix": "Rewrite the caveat to match the quote by dropping 'due to personal behavioral biases' and keeping 'may prefer'."
+ },
+ {
+  "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "ntype": "CVT",
+  "nid": "V1",
+  "row": 18,
+  "item": "Inter-annotator agreement for evidence sentence annotation and citation accuracy classification was only fair, partly because hiring topic-specific domain experts was not feasible and distinguishing related error categories involves subjectivity.",
+  "passage": "Our annotation yielded fair inter-annotator agreement for evidence sentence annotation and citation accuracy classification. Hiring annotators with specific expertise in the topic areas of the reference papers could have improved agreement, but was not feasible.",
+  "scores": {
+   "sonnet": 0.0,
+   "perplexity": 0.2551928186273933,
+   "liquid": 0.16837519095538742
+  },
+  "sonnet_reason": "The passage supports fair agreement and the infeasibility of hiring topic experts, but it never says that subjectivity in distinguishing related error categories contributed, so the item adds an unsupported cause.",
+  "who_is_right": "extraction_wrong",
+  "failure_type": "other",
+  "reason": "The passage supports \"fair inter-annotator agreement\" and that hiring topic experts \"was not feasible,\" but nothing in it says that \"distinguishing related error categories involves subjectivity,\" so the item adds an unsupported cause, which the check instruction says should fail (this may appear elsewhere in the paper, but not in the shown passage).",
+  "fix": "Rewrite the caveat to drop the clause \"and distinguishing related error categories involves subjectivity\"; if that cause is stated elsewhere in the paper, send that sentence to the verifier as well."
+ },
+ {
+  "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "ntype": "CVT",
+  "nid": "V5",
+  "row": 13,
+  "item": "Generative LLMs were restricted to the top five retrieved evidence sentences due to computational costs and only slight variations on a manual prompt were explored, so better prompting could improve NOT_ACCURATE detection.",
+  "passage": "However, we only experimented with slight variations on a manual prompt and better prompting strategies, specifically focusing on NOT_ACCURATE, could yield better results.",
+  "scores": {
+   "sonnet": 0.0,
+   "perplexity": 0.012289477284044118,
+   "liquid": 0.03285394495748269
+  },
+  "sonnet_reason": "The passage supports only the slight prompt variations and better prompting possibly improving NOT_ACCURATE results; it says nothing about restricting the LLMs to the top five retrieved evidence sentences or about computational costs as the cause.",
+  "who_is_right": "unclear",
+  "failure_type": "value_outside_shown_passage",
+  "reason": "The passage supports 'only experimented with slight variations on a manual prompt' and 'better prompting strategies, specifically focusing on NOT_ACCURATE, could yield better results', but not 'restricted to the top five retrieved evidence sentences due to computational costs'. That detail is specific enough that it is probably stated elsewhere in the paper rather than invented, but it cannot be confirmed from this passage.",
+  "fix": "Split the item into two caveats, each with its own supporting quote, or add the sentence about the top-five evidence restriction and computational cost to the passage sent to the verifier."
+ },
+ {
+  "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "ntype": "QUALITY",
+  "nid": "ablation-experiments (neon)",
+  "row": 284,
+  "item": "ablation-experiments = addressed (rater neon): In the cases using the BM25 + MonoT5 reranker, we experimented with three query documents as input for sentence retrieval: (i) citance only, (ii) the ground truth citation context sentences (i.e. all sentences annotated by annotators), and (iii) the ground truth citation context sentences along with the intervening sentences.",
+  "passage": "In the cases using the BM25 + MonoT5 reranker, we experimented with three query documents as input for sentence retrieval: (i) citance only, (ii) the ground truth citation context sentences (i.e. all sentences annotated by annotators), and (iii) the ground truth citation context sentences along with the intervening sentences.",
+  "scores": {
+   "sonnet": 1.0,
+   "perplexity": 0.35415686181618966,
+   "liquid": 0.65873568795693
+  },
+  "sonnet_reason": "The passage describes varying the query document input (citance only, ground-truth context sentences, or those plus intervening sentences) for the BM25+MonoT5 reranker, and the preceding text also mentions varying k (5, 10, 20), which are sensitivity/ablation-style comparisons, though results are not shown in this passage.",
+  "who_is_right": "extraction_correct",
+  "failure_type": "verifier_too_strict",
+  "reason": "The quote describes three query inputs for the BM25 + MonoT5 reranker that add context step by step: \"(i) citance only, (ii) the ground truth citation context sentences ... and (iii) ... along with the intervening sentences\". That is an ablation of input context, so \"addressed\" follows from the quote even though no results are shown. Sonnet's mention of varying k (5, 10, 20) is not in the shown passage and was not needed.",
+  "fix": "Add to the check question that a systematic comparison of input or component variants counts as an ablation, even when the quote does not show results."
+ },
+ {
+  "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "ntype": "QUALITY",
+  "nid": "exact-p-values (sol)",
+  "row": 34,
+  "item": "exact-p-values = not-addressed (rater sol): The improvement of GAR over baselines is statistically significant (measured by student’s t-test at p < 0.05).",
+  "passage": "The improvement of GAR over baselines is statistically significant (measured by student’s t-test at p < 0.05).",
+  "scores": {
+   "sonnet": 0.0,
+   "perplexity": 0.3163428657157661,
+   "liquid": 0.65873568795693
+  },
+  "sonnet_reason": "The passage does address p-values: it reports a significance threshold (p < 0.05) from a t-test. It gives no exact p-values, so the signal is reported only as a threshold. 'Not-addressed' implies the topic is absent, which this passage contradicts.",
+  "who_is_right": "unclear",
+  "failure_type": "ambiguous_instruction",
+  "reason": "The passage gives only the threshold 'p < 0.05' from a t-test and no exact p-values, so 'not-addressed' is correct if the signal means exact values are reported, but wrong if it means the topic of p-values is absent, which is how Sonnet read it (0.0 vs liquid 0.66).",
+  "fix": "State in the exact-p-values rating definition whether threshold-only reporting such as 'p < 0.05' counts as not-addressed or as a partial rating, and give that definition to both the extractor and the verifier."
+ },
+ {
+  "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "ntype": "QUALITY",
+  "nid": "construct-validity (sol)",
+  "row": 519,
+  "item": "construct-validity = some-concerns (rater sol): As stated above, the evaluators were asked which of the two reviews for each paper they preferred.",
+  "passage": "As stated above, the evaluators were asked which of the two reviews for each paper they preferred.",
+  "scores": {
+   "sonnet": 0.5,
+   "perplexity": 0.22431254509505857,
+   "liquid": 0.5234707766656265
+  },
+  "sonnet_reason": "The passage only says evaluators were asked which of two reviews they preferred, which does not show whether preference captures review quality, so it neither supports nor refutes a 'some-concerns' rating for construct validity.",
+  "who_is_right": "unclear",
+  "failure_type": "rating_defensible_quote_weak",
+  "reason": "The quote only says evaluators were asked 'which of the two reviews for each paper they preferred.' A single preference question could justify construct-validity 'some-concerns', but the quote names no missing quality criteria or limitation, so the rating's basis is implied rather than shown (Sonnet 0.5, liquid 0.52, perplexity 0.22).",
+  "fix": "Replace the quote with the paper's sentence defining the preference outcome or noting its limits as a quality measure, or add a one-line rationale linking 'single overall preference' to the some-concerns rating."
+ },
+ {
+  "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "ntype": "QUALITY",
+  "nid": "code-check (opus)",
+  "row": 41,
+  "item": "code-check = partial (rater opus): We make the corpus and the best-performing NLP model publicly available at https://github.com/ ScienceNLP-Lab/Citation-Integrity/.",
+  "passage": "We make the corpus and the best-performing NLP model publicly available at https://github.com/ ScienceNLP-Lab/Citation-Integrity/.",
+  "scores": {
+   "sonnet": 1.0,
+   "perplexity": 0.38996026429240477,
+   "liquid": 0.4882581397750713
+  },
+  "sonnet_reason": "The passage says the corpus and best-performing model are public on GitHub, so some code or artifacts are shared. It says nothing about the analysis code being checked or reproduced, so 'partial' fits better than a full rating.",
+  "who_is_right": "extraction_correct",
+  "failure_type": "ambiguous_instruction",
+  "reason": "The quote says only that 'the corpus and the best-performing NLP model' are public on GitHub, which fits 'partial' if code-check means 'code or artifacts shared', but the quote has no evidence for any rating if it means 'code was independently checked or run'; the two decision models' near-0.5 scores (0.39, 0.49) look like this uncertainty, not a clear rejection.",
+  "fix": "Define the code-check levels in the verifier instruction (for example 'full = analysis code released, partial = only data or model released, none = nothing released') so the verifiers judge 'partial' against a stated rule."
+ },
+ {
+  "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+  "ntype": "QUALITY",
+  "nid": "code-check (opus)",
+  "row": 719,
+  "item": "code-check = partial (rater opus): Listing 1: Compute win rate matrix from preferences.",
+  "passage": "Listing 1: Compute win rate matrix from preferences.",
+  "scores": {
+   "sonnet": 0.5,
+   "perplexity": 0.2824574392407554,
+   "liquid": null
+  },
+  "sonnet_reason": "The passage and screenshot only show a code listing in an appendix ('Code of Key Fun...') that computes a win rate matrix, so some code is shared. Nothing indicates whether the analysis code is complete, released in a repository, or checked or verified, so 'partial' can't be confirmed or ruled out.",
+  "who_is_right": "unclear",
+  "failure_type": "rating_defensible_quote_weak",
+  "reason": "The quote 'Listing 1: Compute win rate matrix from preferences.' shows that one key function's code appears in the paper, which fits 'partial', but says nothing about whether full code is released elsewhere, which would make the rating higher, so the passage cannot confirm the rating.",
+  "fix": "Have the extractor quote the paper's code-availability statement (repository link or its absence), or send that section to the verifier along with the listing caption."
+ },
+ {
+  "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+  "ntype": "QUALITY",
+  "nid": "baseline-adequacy (opus)",
+  "row": 47,
+  "item": "baseline-adequacy = partial (rater opus): (*) Human scores are based on the NeurIPS experiment Beygelzimer et al. (2021).",
+  "passage": "(*) Human scores are based on the NeurIPS experiment Beygelzimer et al. (2021).",
+  "scores": {
+   "sonnet": 1.0,
+   "perplexity": 0.49927830746224205,
+   "liquid": 0.5700013024843406
+  },
+  "sonnet_reason": "The passage shows that the human baseline comes only from the NeurIPS experiment (Beygelzimer et al., 2021), so there is no human comparator for ICLR 22 and ICLR 23. That limited human coverage fits a 'partial' rating for baseline adequacy, though the passage does not describe the other baselines.",
+  "who_is_right": "unclear",
+  "failure_type": "rating_defensible_quote_weak",
+  "reason": "The quote only says \"Human scores are based on the NeurIPS experiment Beygelzimer et al. (2021)\": a borrowed human baseline could justify \"partial\", but the passage does not show a gap, and Sonnet's \"no human comparator for ICLR 22 and ICLR 23\" does not appear in the passage.",
+  "fix": "Pair the rating with a quote that states what the baseline lacks, such as the table or caption showing which venues have no human scores, or send that table to the verifier."
+ },
+ {
+  "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "ntype": "QUALITY",
+  "nid": "construct-validity (opus)",
+  "row": 291,
+  "item": "construct-validity = some-concerns (rater opus): Agreement was lower on evidence sentence and accuracy label annotations, although the agreement improved in the second phase to fair agreement levels (evidence sentence: 0.20 in the first phase to 0.37 in the second; accuracy labels: 0.18–0.31).",
+  "passage": "Agreement was lower on evidence sentence and accuracy label annotations, although the agreement improved in the second phase to fair agreement levels (evidence sentence: 0.20 in the first phase to 0.37 in the second; accuracy labels: 0.18–0.31).",
+  "scores": {
+   "sonnet": 1.0,
+   "perplexity": 0.2027522522660886,
+   "liquid": 0.4882581397750714
+  },
+  "sonnet_reason": "The passage reports only fair, low inter-annotator agreement for evidence-sentence (0.20 to 0.37) and accuracy-label (0.18–0.31) annotations, so the annotated constructs may not be measured reliably, which fits a 'some-concerns' rating rather than a clean pass or a fatal flaw.",
+  "who_is_right": "extraction_correct",
+  "failure_type": "verifier_too_strict",
+  "reason": "The quote reports low inter-annotator agreement (evidence sentence 0.20 to 0.37, accuracy labels 0.18–0.31, described only as 'fair'). That shows the labeled constructs are not applied consistently, which reasonably supports 'some-concerns' for construct-validity. The two decision models (0.2, 0.49) likely failed it because agreement is strictly a reliability measure rather than direct validity evidence.",
+  "fix": "Add a line to the verifier instruction saying that low inter-annotator agreement on the target labels counts as construct-validity evidence, or map such quotes to a separate measurement-reliability signal if the schema has one."
+ },
+ {
+  "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+  "ntype": "QUALITY",
+  "nid": "ablation-experiments (neon)",
+  "row": 702,
+  "item": "ablation-experiments = partial (rater neon): P1, P2, P3, P4, P5 ablate the increasing documents used in the GPT-4 context prompt. P1 includes the full paper text (P) and conference review form (RF). P2 adds the reviewer guide (RG). P3 adds the code of ethics (CE) and code of conduct (CC). P4 adds guidelines for the area chair (AC). P5 adds the statistics of the previous year’s conference.",
+  "passage": "P1, P2, P3, P4, P5 ablate the increasing documents used in the GPT-4 context prompt. P1 includes the full paper text (P) and conference review form (RF). P2 adds the reviewer guide (RG). P3 adds the code of ethics (CE) and code of conduct (CC). P4 adds guidelines for the area chair (AC). P5 adds the statistics of the previous year’s conference.",
+  "scores": {
+   "sonnet": 1.0,
+   "perplexity": 0.35596748697660363,
+   "liquid": null
+  },
+  "sonnet_reason": "The passage describes an ablation over five prompt configurations (P1–P5) that progressively add context documents, so ablations are reported. 'Partial' fits because only the prompt context was ablated, and this passage shows no results or other ablations.",
+  "who_is_right": "extraction_correct",
+  "failure_type": "verifier_too_strict",
+  "reason": "The quote shows an ablation over one factor, the GPT-4 context prompt, with cumulative configurations P1–P5 that add RG, CE/CC, AC guidelines and prior-year statistics in turn; that is a real but narrow ablation and supports 'partial', so Perplexity's 0.36 asks for more than the quote needs to show (Sonnet's 1.0 already accepted it).",
+  "fix": "Add the definitions of 'partial' and 'full' for ablation-experiments to the verifier prompt so a single-factor ablation is not judged against an unstated higher bar."
+ },
+ {
+  "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+  "ntype": "QUALITY",
+  "nid": "internal-validity (opus)",
+  "row": 709,
+  "item": "internal-validity = high-risk (rater opus): The process is repeated using GPT-4 as the expert evaluator.",
+  "passage": "The process is repeated using GPT-4 as the expert evaluator.",
+  "scores": {
+   "sonnet": 0.5,
+   "perplexity": 0.0629156266051967,
+   "liquid": null
+  },
+  "sonnet_reason": "The passage only says the Reviewer Arena process is repeated with GPT-4 as the expert evaluator; it describes no flaw, leakage or confound, so it cannot support a 'high-risk' internal-validity rating on its own.",
+  "who_is_right": "extraction_wrong",
+  "failure_type": "rating_not_supported_by_quote",
+  "reason": "The quote 'The process is repeated using GPT-4 as the expert evaluator' names no flaw, leakage or confound, so it cannot support an internal-validity rating of 'high-risk'. Repeating the process with a second evaluator reads more like a robustness check than a risk.",
+  "fix": "Pick a quote that states the specific internal-validity concern (for example LLM-judge bias or overlap between evaluator and evaluated models), or drop the rating if no such quote exists."
+ },
+ {
+  "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+  "ntype": "QUALITY",
+  "nid": "statistical-rigor (opus)",
+  "row": 35,
+  "item": "statistical-rigor = high-risk (rater opus): Table 5 shows the average evaluation results on a randomized sample of 5% of the papers evaluated by human experts.",
+  "passage": "Table 5 shows the average evaluation results on a randomized sample of 5% of the papers evaluated by human experts.",
+  "scores": {
+   "sonnet": 0.5,
+   "perplexity": 0.05750974030128228,
+   "liquid": 0.42999869751565944
+  },
+  "sonnet_reason": "The passage only says Table 5 reports average results on a randomized 5% sample of expert-evaluated papers; it names no statistical methods, tests, confidence intervals or sample size, so it cannot show that the statistical rigor is high-risk (though the small sample and lack of variance reporting hint at a possible weakness).",
+  "who_is_right": "unclear",
+  "failure_type": "rating_defensible_quote_weak",
+  "reason": "The quote says only that Table 5 reports \"average evaluation results on a randomized sample of 5% of the papers,\" which hints at a weakness (averages only, small subsample) but names no tests, variance, confidence intervals or sample size, so it does not show the \"high-risk\" statistical-rigor rating.",
+  "fix": "Attach a quote stating the absolute sample size and the absence of variance or significance reporting (for example from the Table 5 caption or Methods), or drop the rating."
+ }
+]

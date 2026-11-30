@@ -1,0 +1,3 @@
+```json
+{"who_is_right": "extraction_correct", "failure_type": "verifier_too_strict", "reason": "The quote reports only fair agreement on evidence sentences (0.20 to 0.37) and accuracy labels (0.18–0.31), which reasonably shows the labelled constructs were not applied consistently and fits 'some-concerns'; the low scores from the two decision models (0.2, 0.49) likely reflect that this is reliability rather than validity evidence, which is too strict a reading for this signal.", "fix": "State in the check instruction that low inter-annotator agreement on target labels counts as evidence for a construct-validity concern."}
+```

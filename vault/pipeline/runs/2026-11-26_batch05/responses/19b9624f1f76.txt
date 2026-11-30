@@ -1,0 +1,305 @@
+{
+  "findings": [
+    {
+      "id": "F2",
+      "found": true,
+      "P": "Citation instances with human-annotated citation-context sentences.",
+      "I": "Five-shot in-context learning with GPT-3.5-turbo for sentence-level citation-context identification.",
+      "C": "Citance-only baseline: select the sentence containing the target citation marker.",
+      "O": "F1 against human-annotated citation-context sentences.",
+      "S": "Offline model evaluation on an annotated biomedical citation corpus.",
+      "T": "Not reported",
+      "statement": "Five-shot GPT-3.5-turbo achieved an F1 of 0.89 and did not improve on the citance-only baseline, which achieved 0.94.",
+      "numbers": [
+        {"label": "GPT-3.5-turbo F1", "value": "0.89", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Not applicable (Discussion text)", "row": "Not applicable", "column": "Not applicable"},
+        {"label": "Citance-only baseline F1", "value": "0.94", "unit": "F1 score", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Baseline (citance)", "column": "F1 score"}
+      ],
+      "spans": [
+        {"text": "ment of 5-shot in-context learning with GPT-3.5-turbo also\ndid not improve results over baseline (0.89 F1 score).", "pdf_page": 6},
+        {"text": "Baseline (citance)                  1.00            0.90           0.94", "pdf_page": 5}
+      ],
+      "notes": "The 0.89 is for citation-context identification, not citation-accuracy classification."
+    },
+    {
+      "id": "F4",
+      "found": true,
+      "P": "Annotated biomedical citation instances evaluated on the three-class citation-accuracy task.",
+      "I": "Fine-tuned MultiVerS using the citance as context and the reference title and abstract as evidence.",
+      "C": "Not reported",
+      "O": "Per-class, micro-averaged, and macro-averaged F1.",
+      "S": "Offline model evaluation on an annotated biomedical citation corpus.",
+      "T": "Not reported",
+      "statement": "The title-and-abstract MultiVerS baseline achieved F1 scores of 0.69 for ACCURATE, 0.38 for NOT_ACCURATE, and 0.20 for IRRELEVANT; micro-F1 was 0.56 and macro-F1 was 0.43.",
+      "numbers": [
+        {"label": "ACCURATE F1", "value": "0.69", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Title+abstract — ACC", "column": "F1"},
+        {"label": "NOT_ACCURATE F1", "value": "0.38", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Title+abstract — N_ACC", "column": "F1"},
+        {"label": "IRRELEVANT F1", "value": "0.20", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Title+abstract — IRR", "column": "F1"},
+        {"label": "Micro-F1", "value": "0.56", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Title+abstract", "column": "Micro/Macro-F1"},
+        {"label": "Macro-F1", "value": "0.43", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Title+abstract", "column": "Micro/Macro-F1"}
+      ],
+      "spans": [
+        {"text": "Using title and abstract as the evidence is considered the base­\nline.", "pdf_page": 5},
+        {"text": "Titleþabstract                 ACC             0.69\n                               N_ACC           0.38            0.56/0.43\n                               IRR             0.20", "pdf_page": 6}
+      ],
+      "notes": "This configuration serves as the baseline for the reported McNemar comparisons."
+    },
+    {
+      "id": "F5",
+      "found": true,
+      "P": "Annotated biomedical citation instances evaluated on the three-class citation-accuracy task.",
+      "I": "Fine-tuned MultiVerS using the citance and the top five evidence sentences retrieved by BM25 and reranked by MonoT5.",
+      "C": "Title-and-abstract MultiVerS baseline.",
+      "O": "Per-class, micro-averaged, and macro-averaged F1; McNemar significance versus baseline.",
+      "S": "Offline comparative model evaluation on an annotated biomedical citation corpus.",
+      "T": "Not reported",
+      "statement": "Top-five MultiVerS achieved F1 scores of 0.69 for ACCURATE, 0.43 for NOT_ACCURATE, and 0.37 for IRRELEVANT; micro-F1 was 0.58 and macro-F1 was 0.50. The difference from baseline was not statistically significant.",
+      "numbers": [
+        {"label": "ACCURATE F1", "value": "0.69", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 5 sentences — ACC", "column": "F1"},
+        {"label": "NOT_ACCURATE F1", "value": "0.43", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 5 sentences — N_ACC", "column": "F1"},
+        {"label": "IRRELEVANT F1", "value": "0.37", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 5 sentences — IRR", "column": "F1"},
+        {"label": "Micro-F1", "value": "0.58", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 5 sentences", "column": "Micro/Macro-F1"},
+        {"label": "Macro-F1", "value": "0.50", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 5 sentences", "column": "Micro/Macro-F1"},
+        {"label": "McNemar P versus baseline", "value": "Not reported", "unit": "P value", "pdf_page": 5, "table_or_figure": "Not applicable (Results text)", "row": "Not applicable", "column": "Not applicable"}
+      ],
+      "spans": [
+        {"text": "Top 5 sentences                ACC             0.69\n                               N_ACC           0.43            0.58/0.50\n                               IRR             0.37", "pdf_page": 6},
+        {"text": "However, the differences of model performances from the\nbaseline were not statistically significant.", "pdf_page": 5}
+      ],
+      "notes": "The Results report the MultiVerS comparisons with baseline collectively as not significant and give no model-specific P value."
+    },
+    {
+      "id": "F6",
+      "found": true,
+      "P": "Annotated biomedical citation instances evaluated on the three-class citation-accuracy task.",
+      "I": "Fine-tuned MultiVerS using the citance and the top ten evidence sentences retrieved by BM25 and reranked by MonoT5.",
+      "C": "Title-and-abstract MultiVerS baseline.",
+      "O": "Per-class, micro-averaged, and macro-averaged F1; McNemar significance versus baseline.",
+      "S": "Offline comparative model evaluation on an annotated biomedical citation corpus.",
+      "T": "Not reported",
+      "statement": "Top-ten MultiVerS achieved F1 scores of 0.67 for ACCURATE, 0.41 for NOT_ACCURATE, and 0.36 for IRRELEVANT; micro-F1 was 0.56 and macro-F1 was 0.48. The difference from baseline was not statistically significant.",
+      "numbers": [
+        {"label": "ACCURATE F1", "value": "0.67", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 10 sentences — ACC", "column": "F1"},
+        {"label": "NOT_ACCURATE F1", "value": "0.41", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 10 sentences — N_ACC", "column": "F1"},
+        {"label": "IRRELEVANT F1", "value": "0.36", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 10 sentences — IRR", "column": "F1"},
+        {"label": "Micro-F1", "value": "0.56", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 10 sentences", "column": "Micro/Macro-F1"},
+        {"label": "Macro-F1", "value": "0.48", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 10 sentences", "column": "Micro/Macro-F1"},
+        {"label": "McNemar P versus baseline", "value": "Not reported", "unit": "P value", "pdf_page": 5, "table_or_figure": "Not applicable (Results text)", "row": "Not applicable", "column": "Not applicable"}
+      ],
+      "spans": [
+        {"text": "Top 10 sentences               ACC             0.67\n                               N_ACC           0.41            0.56/0.48\n                               IRR             0.36", "pdf_page": 6},
+        {"text": "However, the differences of model performances from the\nbaseline were not statistically significant.", "pdf_page": 5}
+      ],
+      "notes": "The Results report the MultiVerS comparisons with baseline collectively as not significant and give no model-specific P value."
+    },
+    {
+      "id": "F7",
+      "found": true,
+      "P": "Annotated biomedical citation instances evaluated on the three-class citation-accuracy task.",
+      "I": "Fine-tuned MultiVerS using the citance and the top twenty evidence sentences retrieved by BM25 and reranked by MonoT5.",
+      "C": "Title-and-abstract MultiVerS baseline; GPT-4 in the separately reported comparison.",
+      "O": "Per-class, micro-averaged, and macro-averaged F1; McNemar significance.",
+      "S": "Offline comparative model evaluation on an annotated biomedical citation corpus.",
+      "T": "Not reported",
+      "statement": "Top-twenty MultiVerS achieved F1 scores of 0.69 for ACCURATE, 0.43 for NOT_ACCURATE, and 0.42 for IRRELEVANT; micro-F1 was 0.59 and macro-F1 was 0.52. The difference from baseline was not statistically significant. The separate comparison with GPT-4 was significant (P ≤ 0.05).",
+      "numbers": [
+        {"label": "ACCURATE F1", "value": "0.69", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 20 sentences — ACC", "column": "F1"},
+        {"label": "NOT_ACCURATE F1", "value": "0.43", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 20 sentences — N_ACC", "column": "F1"},
+        {"label": "IRRELEVANT F1", "value": "0.42", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 20 sentences — IRR", "column": "F1"},
+        {"label": "Micro-F1", "value": "0.59", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 20 sentences", "column": "Micro/Macro-F1"},
+        {"label": "Macro-F1", "value": "0.52", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 20 sentences", "column": "Micro/Macro-F1"},
+        {"label": "McNemar P versus baseline", "value": "Not reported", "unit": "P value", "pdf_page": 5, "table_or_figure": "Not applicable (Results text)", "row": "Not applicable", "column": "Not applicable"},
+        {"label": "McNemar P versus GPT-4", "value": "≤0.05", "unit": "P value", "pdf_page": 6, "table_or_figure": "Not applicable (Results text)", "row": "Not applicable", "column": "Not applicable"}
+      ],
+      "spans": [
+        {"text": "Top 20 sentences               ACC             0.69\n                               N_ACC           0.43            0.59/0.52\n                               IRR             0.42", "pdf_page": 6},
+        {"text": "However, the differences of model performances from the\nbaseline were not statistically significant.", "pdf_page": 5},
+        {"text": "GPT-4 and the baseline MultiVerS and the best MultiVers\nmodel (top-20) were statistically significant (McNemar’s test:", "pdf_page": 6},
+        {"text": "P ≤ :001 and P ≤ :05, respectively).", "pdf_page": 6}
+      ],
+      "notes": "The paper identifies this configuration as its best model for detecting citation errors. The P-value bound applies to the GPT-4 comparison, not the title-and-abstract baseline comparison."
+    },
+    {
+      "id": "F8",
+      "found": true,
+      "P": "Annotated biomedical citation instances evaluated on the three-class citation-accuracy task.",
+      "I": "Fine-tuned MultiVerS using the citance and top twenty retrieved evidence sentences, with annotated evidence added only during training.",
+      "C": "Title-and-abstract MultiVerS baseline.",
+      "O": "Per-class, micro-averaged, and macro-averaged F1; McNemar significance versus baseline.",
+      "S": "Offline comparative model evaluation on an annotated biomedical citation corpus.",
+      "T": "Not reported",
+      "statement": "Top-twenty MultiVerS with annotated evidence added during training achieved F1 scores of 0.69 for ACCURATE, 0.43 for NOT_ACCURATE, and 0.38 for IRRELEVANT; micro-F1 was 0.58 and macro-F1 was 0.50. The difference from baseline was not statistically significant.",
+      "numbers": [
+        {"label": "ACCURATE F1", "value": "0.69", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 20 sentences + annotated evidence — ACC", "column": "F1"},
+        {"label": "NOT_ACCURATE F1", "value": "0.43", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 20 sentences + annotated evidence — N_ACC", "column": "F1"},
+        {"label": "IRRELEVANT F1", "value": "0.38", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 20 sentences + annotated evidence — IRR", "column": "F1"},
+        {"label": "Micro-F1", "value": "0.58", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 20 sentences + annotated evidence", "column": "Micro/Macro-F1"},
+        {"label": "Macro-F1", "value": "0.50", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 20 sentences + annotated evidence", "column": "Micro/Macro-F1"},
+        {"label": "McNemar P versus baseline", "value": "Not reported", "unit": "P value", "pdf_page": 5, "table_or_figure": "Not applicable (Results text)", "row": "Not applicable", "column": "Not applicable"}
+      ],
+      "spans": [
+        {"text": "Top 20 sentences þ             ACC             0.69\n  annotated evidence           N_ACC           0.43            0.58/0.50\n                               IRR             0.38", "pdf_page": 6},
+        {"text": "notated evidence, annotated sentences are only used in\ntraining.", "pdf_page": 5},
+        {"text": "However, the differences of model performances from the\nbaseline were not statistically significant.", "pdf_page": 5}
+      ],
+      "notes": "Gold evidence was not supplied at test time. The Results give no model-specific P value."
+    },
+    {
+      "id": "F9",
+      "found": true,
+      "P": "Annotated biomedical citation instances evaluated on the three-class citation-accuracy task.",
+      "I": "GPT-3.5-turbo in-context learning with the citance and the top five retrieved evidence sentences.",
+      "C": "MultiVerS models.",
+      "O": "Per-class, micro-averaged, and macro-averaged F1; McNemar significance versus MultiVerS.",
+      "S": "Offline comparative model evaluation on an annotated biomedical citation corpus.",
+      "T": "February 2024 (model evaluation).",
+      "statement": "GPT-3.5-turbo achieved F1 scores of 0.73 for ACCURATE, 0.05 for NOT_ACCURATE, and 0.34 for IRRELEVANT; micro-F1 was 0.57 and macro-F1 was 0.38. Its differences from the MultiVerS models were not statistically significant.",
+      "numbers": [
+        {"label": "ACCURATE F1", "value": "0.73", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Table 4", "row": "GPT-3.5-turbo — ACC", "column": "F1"},
+        {"label": "NOT_ACCURATE F1", "value": "0.05", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Table 4", "row": "GPT-3.5-turbo — N_ACC", "column": "F1"},
+        {"label": "IRRELEVANT F1", "value": "0.34", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Table 4", "row": "GPT-3.5-turbo — IRR", "column": "F1"},
+        {"label": "Micro-F1", "value": "0.57", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Table 4", "row": "GPT-3.5-turbo", "column": "Micro/Macro-F1"},
+        {"label": "Macro-F1", "value": "0.38", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Table 4", "row": "GPT-3.5-turbo", "column": "Micro/Macro-F1"},
+        {"label": "McNemar P versus MultiVerS models", "value": "Not reported", "unit": "P value", "pdf_page": 6, "table_or_figure": "Not applicable (Results text)", "row": "Not applicable", "column": "Not applicable"}
+      ],
+      "spans": [
+        {"text": "GPT-3.5-turbo                  ACC             0.73\n                               N_ACC           0.05            0.57/0.38\n                               IRR             0.34", "pdf_page": 6},
+        {"text": "GPT-3.5-turbo and the MultiverS models were not statisti­\ncally significant.", "pdf_page": 6},
+        {"text": "The models were evaluated in\nFebruary, 2024.", "pdf_page": 5}
+      ],
+      "notes": "The Results give no exact P value for the GPT-3.5-turbo comparisons."
+    },
+    {
+      "id": "F10",
+      "found": true,
+      "P": "Annotated biomedical citation instances evaluated on the three-class citation-accuracy task.",
+      "I": "GPT-4 in-context learning with the citance and the top five retrieved evidence sentences.",
+      "C": "Title-and-abstract MultiVerS baseline and top-twenty MultiVerS.",
+      "O": "Per-class F1, ACCURATE recall, micro-averaged and macro-averaged F1, and McNemar significance.",
+      "S": "Offline comparative model evaluation on an annotated biomedical citation corpus.",
+      "T": "February 2024 (model evaluation).",
+      "statement": "GPT-4 achieved F1 scores of 0.80 for ACCURATE, 0.09 for NOT_ACCURATE, and 0.48 for IRRELEVANT. ACCURATE recall was 0.90, micro-F1 was 0.65, and macro-F1 was 0.45. Differences were significant versus baseline MultiVerS (P ≤ 0.001) and top-twenty MultiVerS (P ≤ 0.05).",
+      "numbers": [
+        {"label": "ACCURATE F1", "value": "0.80", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Table 4", "row": "GPT-4 — ACC", "column": "F1"},
+        {"label": "NOT_ACCURATE F1", "value": "0.09", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Table 4", "row": "GPT-4 — N_ACC", "column": "F1"},
+        {"label": "IRRELEVANT F1", "value": "0.48", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Table 4", "row": "GPT-4 — IRR", "column": "F1"},
+        {"label": "ACCURATE recall", "value": "0.90", "unit": "recall", "pdf_page": 6, "table_or_figure": "Not applicable (Results text)", "row": "Not applicable", "column": "Not applicable"},
+        {"label": "Micro-F1", "value": "0.65", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Table 4", "row": "GPT-4", "column": "Micro/Macro-F1"},
+        {"label": "Macro-F1", "value": "0.45", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Table 4", "row": "GPT-4", "column": "Micro/Macro-F1"},
+        {"label": "McNemar P versus baseline MultiVerS", "value": "≤0.001", "unit": "P value", "pdf_page": 6, "table_or_figure": "Not applicable (Results text)", "row": "Not applicable", "column": "Not applicable"},
+        {"label": "McNemar P versus top-twenty MultiVerS", "value": "≤0.05", "unit": "P value", "pdf_page": 6, "table_or_figure": "Not applicable (Results text)", "row": "Not applicable", "column": "Not applicable"}
+      ],
+      "spans": [
+        {"text": "GPT-4                          ACC             0.80\n                               N_ACC           0.09            0.65/0.45\n                               IRR             0.48", "pdf_page": 6},
+        {"text": "mance with 0.80 F1 score and 0.90 recall.", "pdf_page": 6},
+        {"text": "GPT-4 and the baseline MultiVerS and the best MultiVers\nmodel (top-20) were statistically significant (McNemar’s test:", "pdf_page": 6},
+        {"text": "P ≤ :001 and P ≤ :05, respectively).", "pdf_page": 6},
+        {"text": "The models were evaluated in\nFebruary, 2024.", "pdf_page": 5}
+      ],
+      "notes": "ACCURATE recall and the P-value bounds are reported in the Results prose, not Table 4. The bounds are not exact P values."
+    },
+    {
+      "id": "F11",
+      "found": true,
+      "P": "Reference-article evidence sentences annotated for biomedical citation instances.",
+      "I": "Evidence retrieval using BM25 with MonoT5 reranking.",
+      "C": "Three query variants: ground-truth citation-context sentences, the citance alone, and full context including intervening sentences.",
+      "O": "Recall@1, Recall@5, Recall@10, Recall@20, and mean reciprocal rank.",
+      "S": "Offline retrieval evaluation against human-annotated evidence sentences.",
+      "T": "Not reported",
+      "statement": "In metric order Recall@1, Recall@5, Recall@10, Recall@20, and MRR, the scores were 0.09, 0.29, 0.41, 0.54, and 0.31 for ground-truth context; 0.09, 0.28, 0.40, 0.53, and 0.32 for citance; and 0.10, 0.31, 0.44, 0.55, and 0.33 for full context.",
+      "numbers": [
+        {"label": "Ground-truth context Recall@1", "value": "0.09", "unit": "recall", "pdf_page": 6, "table_or_figure": "Table 3", "row": "Recall@1", "column": "Ground truth context"},
+        {"label": "Citance Recall@1", "value": "0.09", "unit": "recall", "pdf_page": 6, "table_or_figure": "Table 3", "row": "Recall@1", "column": "Citance"},
+        {"label": "Full context Recall@1", "value": "0.10", "unit": "recall", "pdf_page": 6, "table_or_figure": "Table 3", "row": "Recall@1", "column": "Full context"},
+        {"label": "Ground-truth context Recall@5", "value": "0.29", "unit": "recall", "pdf_page": 6, "table_or_figure": "Table 3", "row": "Recall@5", "column": "Ground truth context"},
+        {"label": "Citance Recall@5", "value": "0.28", "unit": "recall", "pdf_page": 6, "table_or_figure": "Table 3", "row": "Recall@5", "column": "Citance"},
+        {"label": "Full context Recall@5", "value": "0.31", "unit": "recall", "pdf_page": 6, "table_or_figure": "Table 3", "row": "Recall@5", "column": "Full context"},
+        {"label": "Ground-truth context Recall@10", "value": "0.41", "unit": "recall", "pdf_page": 6, "table_or_figure": "Table 3", "row": "Recall@10", "column": "Ground truth context"},
+        {"label": "Citance Recall@10", "value": "0.40", "unit": "recall", "pdf_page": 6, "table_or_figure": "Table 3", "row": "Recall@10", "column": "Citance"},
+        {"label": "Full context Recall@10", "value": "0.44", "unit": "recall", "pdf_page": 6, "table_or_figure": "Table 3", "row": "Recall@10", "column": "Full context"},
+        {"label": "Ground-truth context Recall@20", "value": "0.54", "unit": "recall", "pdf_page": 6, "table_or_figure": "Table 3", "row": "Recall@20", "column": "Ground truth context"},
+        {"label": "Citance Recall@20", "value": "0.53", "unit": "recall", "pdf_page": 6, "table_or_figure": "Table 3", "row": "Recall@20", "column": "Citance"},
+        {"label": "Full context Recall@20", "value": "0.55", "unit": "recall", "pdf_page": 6, "table_or_figure": "Table 3", "row": "Recall@20", "column": "Full context"},
+        {"label": "Ground-truth context MRR", "value": "0.31", "unit": "MRR", "pdf_page": 6, "table_or_figure": "Table 3", "row": "MRR", "column": "Ground truth context"},
+        {"label": "Citance MRR", "value": "0.32", "unit": "MRR", "pdf_page": 6, "table_or_figure": "Table 3", "row": "MRR", "column": "Citance"},
+        {"label": "Full context MRR", "value": "0.33", "unit": "MRR", "pdf_page": 6, "table_or_figure": "Table 3", "row": "MRR", "column": "Full context"}
+      ],
+      "spans": [
+        {"text": "Metric            Ground truth context           Citance        Full context", "pdf_page": 6},
+        {"text": "Recall@1                   0.09                     0.09            0.10\nRecall@5                   0.29                     0.28            0.31\nRecall@10                  0.41                     0.40            0.44\nRecall@20                  0.54                     0.53            0.55\nMRR                        0.31                     0.32            0.33", "pdf_page": 6},
+        {"text": "Columns correspond to different queries used for sentence retrieval.", "pdf_page": 6}
+      ],
+      "notes": "MRR was calculated using only the top twenty retrieved sentences, as specified on PDF page 5."
+    },
+    {
+      "id": "F12",
+      "found": true,
+      "P": "Annotated biomedical citation instances evaluated on the three-class citation-accuracy task.",
+      "I": "MultiVerS oracle using the citance and human-annotated gold evidence.",
+      "C": "MultiVerS using the citance and the top twenty automatically retrieved evidence sentences.",
+      "O": "Per-class, micro-averaged, and macro-averaged F1; percentage-point gains in micro- and macro-F1 over top-twenty MultiVerS.",
+      "S": "Offline oracle comparison on an annotated biomedical citation corpus.",
+      "T": "Not reported",
+      "statement": "The gold-evidence oracle achieved F1 scores of 0.79 for ACCURATE, 0.52 for NOT_ACCURATE, and 0.93 for IRRELEVANT. Its micro-F1 of 0.73 and macro-F1 of 0.75 exceeded the top-twenty MultiVerS scores of 0.59 and 0.52 by 14 and 23 percentage points, respectively.",
+      "numbers": [
+        {"label": "Gold-evidence oracle ACCURATE F1", "value": "0.79", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Oracle (gold evidence) — ACC", "column": "F1"},
+        {"label": "Gold-evidence oracle NOT_ACCURATE F1", "value": "0.52", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Oracle (gold evidence) — N_ACC", "column": "F1"},
+        {"label": "Gold-evidence oracle IRRELEVANT F1", "value": "0.93", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Oracle (gold evidence) — IRR", "column": "F1"},
+        {"label": "Gold-evidence oracle micro-F1", "value": "0.73", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Oracle (gold evidence)", "column": "Micro/Macro-F1"},
+        {"label": "Gold-evidence oracle macro-F1", "value": "0.75", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Oracle (gold evidence)", "column": "Micro/Macro-F1"},
+        {"label": "Top-twenty MultiVerS micro-F1", "value": "0.59", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 20 sentences", "column": "Micro/Macro-F1"},
+        {"label": "Top-twenty MultiVerS macro-F1", "value": "0.52", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 20 sentences", "column": "Micro/Macro-F1"},
+        {"label": "Micro-F1 gain", "value": "14", "unit": "percentage points", "pdf_page": 7, "table_or_figure": "Not applicable (Discussion text)", "row": "Not applicable", "column": "Not applicable"},
+        {"label": "Macro-F1 gain", "value": "23", "unit": "percentage points", "pdf_page": 7, "table_or_figure": "Not applicable (Discussion text)", "row": "Not applicable", "column": "Not applicable"}
+      ],
+      "spans": [
+        {"text": "Oracle (gold evidence)         ACC             0.79\n                               N_ACC           0.52            0.73/0.75\n                               IRR             0.93", "pdf_page": 6},
+        {"text": "gold evidence sentences (oracle in Table 4) yields 14% and 23%\npoints higher micro- and macro-F1, respectively.", "pdf_page": 7}
+      ],
+      "notes": "The F1 values appear in Results, and the explicit gains appear in Discussion. These gains apply to the oracle that retains the citance, not the separate oracle that also uses gold citation context."
+    },
+    {
+      "id": "F15",
+      "found": true,
+      "P": "Citations to the selected highly cited biomedical reference articles in PubMed Central's Open Access Subset.",
+      "I": "Manual annotation of citation instances, citation context in citing articles, and evidence in reference articles.",
+      "C": "Not reported",
+      "O": "Counts of annotated citation instances, citation-context sentences, and evidence sentences.",
+      "S": "Descriptive statistics for the annotated corpus.",
+      "T": "Not reported",
+      "statement": "The corpus contained 3,063 annotated citation instances, 3,420 citation-context sentences, and 3,791 evidence sentences.",
+      "numbers": [
+        {"label": "Annotated citation instances", "value": "3063", "unit": "citation instances", "pdf_page": 5, "table_or_figure": "Not applicable (Results text)", "row": "Not applicable", "column": "Not applicable"},
+        {"label": "Annotated citation-context sentences", "value": "3420", "unit": "sentences", "pdf_page": 5, "table_or_figure": "Not applicable (Results text)", "row": "Not applicable", "column": "Not applicable"},
+        {"label": "Annotated evidence sentences", "value": "3791", "unit": "sentences", "pdf_page": 5, "table_or_figure": "Not applicable (Results text)", "row": "Not applicable", "column": "Not applicable"}
+      ],
+      "spans": [
+        {"text": "A total of 3063 citation instances corresponding 3420 cita­\ntion context sentences and 3791 evidence sentences were an­\nnotated", "pdf_page": 5}
+      ],
+      "notes": "All three counts are given together in Results §3.1."
+    },
+    {
+      "id": "F20",
+      "found": true,
+      "P": "Reference articles and their selected citing articles in the annotated biomedical corpus.",
+      "I": "Descriptive counts of annotated citation instances and distinct citing articles per reference article.",
+      "C": "Not reported",
+      "O": "Median, range, and interquartile range for citations and citing articles per reference article.",
+      "S": "Descriptive statistics for the annotated corpus.",
+      "T": "Not reported",
+      "statement": "Per reference article, the median number of citations was 27 (range 11–74; IQR 8.25), and the median number of citing articles was 22 (range 5–29; IQR 6).",
+      "numbers": [
+        {"label": "Median citations per reference article", "value": "27", "unit": "citations per reference article", "pdf_page": 5, "table_or_figure": "Not applicable (Results text)", "row": "Not applicable", "column": "Not applicable"},
+        {"label": "Range of citations per reference article", "value": "11–74", "unit": "citations per reference article", "pdf_page": 5, "table_or_figure": "Not applicable (Results text)", "row": "Not applicable", "column": "Not applicable"},
+        {"label": "IQR of citations per reference article", "value": "8.25", "unit": "citations per reference article", "pdf_page": 5, "table_or_figure": "Not applicable (Results text)", "row": "Not applicable", "column": "Not applicable"},
+        {"label": "Median citing articles per reference article", "value": "22", "unit": "citing articles per reference article", "pdf_page": 5, "table_or_figure": "Not applicable (Results text)", "row": "Not applicable", "column": "Not applicable"},
+        {"label": "Range of citing articles per reference article", "value": "5–29", "unit": "citing articles per reference article", "pdf_page": 5, "table_or_figure": "Not applicable (Results text)", "row": "Not applicable", "column": "Not applicable"},
+        {"label": "IQR of citing articles per reference article", "value": "6", "unit": "citing articles per reference article", "pdf_page": 5, "table_or_figure": "Not applicable (Results text)", "row": "Not applicable", "column": "Not applicable"}
+      ],
+      "spans": [
+        {"text": "The median number of citations per reference arti­\ncle was 27 (range: 11–74, IQR: 8.25). The median number of\nciting articles per reference article was 22 (range: 5–29, IQR:\n6).", "pdf_page": 5}
+      ],
+      "notes": "These are counts within the annotated corpus, not lifetime citation totals for the reference articles."
+    }
+  ]
+}

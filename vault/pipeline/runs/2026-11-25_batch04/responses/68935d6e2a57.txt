@@ -1,0 +1,104 @@
+```json
+{
+  "critiques": [
+    {
+      "draft": "A",
+      "node": "E-F10",
+      "problem": "Cherry-picks only Human Rater 1 paired with GPT-3.5, omits the other four LLMs (80% to 86% agreement, 70% to 76% deferred), omits the human-alone comparator, and omits the main negative finding that only 1 of 10 human-AI pairs (Human Rater 2 with GPT-3.5) beat a human rater alone.",
+      "evidence": "F10.statement and F10.numbers (PRECIS-2 human-AI pairs significantly more accurate than human alone: 1/10; Table 3 rows for all five models).",
+      "severity": "major"
+    },
+    {
+      "draft": "A",
+      "node": "E-F8",
+      "problem": "Cherry-picks only Claude-2, omits the other four LLMs (89% to 96% agreement, 25% to 41% deferred), omits the human-alone comparator, and omits the finding that 8 of 10 human-AI pairs (all except GPT-4) were significantly more accurate than human raters alone.",
+      "evidence": "F8.statement and F8.numbers (PRISMA human-AI pairs significantly more accurate than human alone: 8/10; Table 3 rows for all five models).",
+      "severity": "major"
+    },
+    {
+      "draft": "A",
+      "node": "E-F9",
+      "problem": "Cherry-picks only GPT-3.5, omits the other four LLMs (91% to 96% agreement, 27% to 52% deferred), omits the human-alone comparator, and omits the finding that 8 of 10 human-AI pairs (all except GPT-4) were significantly more accurate than human raters alone.",
+      "evidence": "F9.statement and F9.numbers (AMSTAR human-AI pairs significantly more accurate than human alone: 8/10; Table 3 rows for all five models).",
+      "severity": "major"
+    },
+    {
+      "draft": "A",
+      "node": "E-F5",
+      "problem": "Does not state that 9 LLM runs were combined (making 'Unanimous' and 'at five votes' unclear), omits agreement percentages (75% to 88%), omits the 4% deferral at 5 of 9, and omits the comparison showing 9-of-9 agreement matched Human Rater 1.",
+      "evidence": "F5.statement, F5.I, F5.C, and F5.numbers (Table 3 rows for 5/9 through 9/9).",
+      "severity": "major"
+    },
+    {
+      "draft": "A",
+      "node": "E-F6",
+      "problem": "Does not state that 9 LLM runs were combined (making 'Unanimous' and 'at five votes' unclear), omits agreement percentages (74% to 89%), omits the 6% deferral at 5 of 9, and omits the comparison showing 9-of-9 agreement matched Human Rater 1.",
+      "evidence": "F6.statement, F6.I, F6.C, and F6.numbers (Table 3 rows for 5/9 through 9/9).",
+      "severity": "major"
+    },
+    {
+      "draft": "A",
+      "node": "E-F7",
+      "problem": "Does not state that 9 LLM runs were combined (making 'Unanimous' and 'at five votes' unclear), omits agreement percentages (64% to 79%), omits the 18% deferral at 5 of 9, and omits that 8-of-9 and 9-of-9 thresholds matched Human Rater 1.",
+      "evidence": "F7.statement, F7.I, F7.C, and F7.numbers (Table 3 rows for 5/9 through 9/9).",
+      "severity": "major"
+    },
+    {
+      "draft": "A",
+      "node": "E-F4",
+      "problem": "Omits the comparator models' accuracy range (57% to 59%), omits mean Cohen's kappa (0.40 vs. 0.24 to 0.31), and omits sample sizes (112 systematic reviews and 56 randomized controlled trials).",
+      "evidence": "F4.statement, F4.P, and F4.numbers.",
+      "severity": "minor"
+    },
+    {
+      "draft": "A",
+      "node": "E-F1",
+      "problem": "Omits the sample size of papers (112 systematic reviews, calling them generic 'research reports'), omits LLM agreement percentages (63% to 70%), and omits Human Rater 1's benchmark values (89%, Cohen's kappa 0.81).",
+      "evidence": "F1.statement, F1.P, and F1.numbers.",
+      "severity": "minor"
+    },
+    {
+      "draft": "A",
+      "node": "E-F2",
+      "problem": "Omits the sample size of papers (112 systematic reviews), omits LLM agreement percentages (53% to 74%), and omits Human Rater 1's benchmark values (89%, Cohen's kappa 0.80).",
+      "evidence": "F2.statement, F2.P, and F2.numbers.",
+      "severity": "minor"
+    },
+    {
+      "draft": "A",
+      "node": "E-F3",
+      "problem": "Omits the sample size of trials (56 randomized controlled trials), omits LLM agreement percentages (38% to 55%), and omits Human Rater 1's benchmark values (75%, weighted Cohen's kappa 0.57).",
+      "evidence": "F3.statement, F3.P, and F3.numbers.",
+      "severity": "minor"
+    }
+  ],
+  "revised": {
+    "nodes": [
+      {
+        "id": "E-F1",
+        "type": "EVD",
+        "source_id": "F1",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q5", "Q-Q8"],
+        "supports_EVD": [],
+        "statement": "Five LLMs (Claude-3-Opus, Claude-2, GPT-4, GPT-3.5 and Mixtral-8x22B) rated 112 systematic reviews on PRISMA. They matched expert consensus on 63% to 70% of items (Cohen's kappa 0.40 to 0.51), below Human Rater 1 (89%, kappa 0.81).",
+        "quote": "(2) Claude-3-Opus 0.51 (0.47–0.55)b 2073/2943 (70%, 68%–72%)b 0.68 (0.64-0.71)b 2318/2889 (80%, 78%-82%)b",
+        "page": "5"
+      },
+      {
+        "id": "E-F2",
+        "type": "EVD",
+        "source_id": "F2",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q2", "Q-Q6", "Q-Q8"],
+        "supports_EVD": [],
+        "statement": "Five LLMs (Claude-3-Opus, Claude-2, GPT-4, GPT-3.5 and Mixtral-8x22B) rated 112 systematic reviews on AMSTAR. They matched expert consensus on 53% to 74% of items (Cohen's kappa 0.27 to 0.56), below Human Rater 1 (89%, kappa 0.80).",
+        "quote": "(2) Claude-3-Opus 0.56 (0.52–0.60)b 888/1199 (74%, 72%–76%)b 0.68 (0.63–0.72)b 947/1177 (80%, 78%–83%)b",
+        "page": "5"
+      },
+      {
+        "id": "E-F3",
+        "type": "EVD",
+        "source_id": "F3",
+        "tier": "primary",
+        "answers_

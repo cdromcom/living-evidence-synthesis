@@ -1,0 +1,3 @@
+```json
+{"who_is_right": "extraction_correct", "failure_type": "ambiguous_instruction", "reason": "The quote says only that 'the corpus and the best-performing NLP model' are public on GitHub, which fits 'partial' if code-check means 'code or artifacts shared', but the quote has no evidence for any rating if it means 'code was independently checked or run'; the two decision models' near-0.5 scores (0.39, 0.49) look like this uncertainty, not a clear rejection.", "fix": "Define the code-check levels in the verifier instruction (for example 'full = analysis code released, partial = only data or model released, none = nothing released') so the verifiers judge 'partial' against a stated rule."}
+```

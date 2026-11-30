@@ -1,0 +1,42 @@
+{"checks": [
+{"node": "E-F5", "claims": [
+{"claim": "PRISMA, 112 pediatric surgery reviews", "verdict": "supported", "words": "112 systematic reviews and meta-analyses in pediatric surgery (27 PRISMA items"},
+{"claim": "9/9 versus 5/9 thresholds", "verdict": "supported", "words": "(3) Combined LLMs (consistent in 9/9) ... (consistent in 5/9)"},
+{"claim": "Agreement on retained items rose from 75% to 88%", "verdict": "supported", "words": "2180/2899 (75%, 73%–77%); 679/776 (88%, 85%–90%)"},
+{"claim": "Cohen's kappa rose from 0.59 to 0.77", "verdict": "supported", "words": "0.59 (0.55–0.62); 0.77 (0.72–0.81)"},
+{"claim": "Deferral rose from 4% to 74%", "verdict": "supported", "words": "125/3024 (4%, 3%–5%); 2248/3024 (74%, 72%–77%)"},
+{"claim": "Reference standard is expert consensus", "verdict": "supported", "words": "Human consensus of 2 pediatric surgeons"}
+], "overall": "pass", "fix": ""},
+{"node": "E-F8", "claims": [
+{"claim": "PRISMA, 112 pediatric surgery reviews", "verdict": "supported", "words": "112 systematic reviews in pediatric surgery (27 PRISMA items"},
+{"claim": "Only ratings on which Human Rater 1 and Claude-2 agreed were kept", "verdict": "supported", "words": "only consistent ratings accepted; inconsistent ratings deferred to second human rater"},
+{"claim": "96% agreement with expert consensus", "verdict": "supported", "words": "1883/1970 (96%, 94%–97%)"},
+{"claim": "Cohen's kappa 0.92", "verdict": "supported", "words": "0.92 (0.90–0.94)"},
+{"claim": "35% of ratings deferred", "verdict": "supported", "words": "1054/3024 (35%, 33%–37%)"}
+], "overall": "pass", "fix": ""},
+{"node": "E-F10", "claims": [
+{"claim": "PRECIS-2, 56 PragMeta trials", "verdict": "supported", "words": "56 randomized controlled trials from PragMeta database"},
+{"claim": "Pairings with five LLMs matched consensus on 80% to 86% of retained ratings", "verdict": "supported", "words": "Claude-3-Opus 83%, Claude-2 80%, GPT-4 80%, GPT-3.5 86%, Mixtral-8x22B 83%"},
+{"claim": "Deferral 70% to 76%", "verdict": "supported", "words": "75%, 75%, 76%, 71%, 70% (Table 3 rows)"},
+{"claim": "Human Rater 1 alone matched consensus on 75% of ratings", "verdict": "supported", "words": "Human Rater 1 (75%; κ=0.57); 379/504 (75%, 70%–80%)"}
+], "overall": "pass", "fix": "The quote shows only the GPT-3.5 row. The 80–86% and 70–76% ranges and the 75% baseline come from other Table 2 and Table 3 rows, so consider quoting the range or citing those rows."},
+{"node": "E-F7", "claims": [
+{"claim": "PRECIS-2, 56 trials", "verdict": "supported", "words": "56 randomized controlled trials from PragMeta database"},
+{"claim": "Nine votes versus at least five raised agreement from 64% to 79% on kept items", "verdict": "supported", "words": "266/415 (64%, 58%–69%); 49/62 (79%, 67%–89%)"},
+{"claim": "Weighted kappa 0.11 to 0.49", "verdict": "supported", "words": "0.11 (0.01–0.22); 0.49 (0.20–0.73), weighted Cohen's kappa"},
+{"claim": "Table 3 deferral rose from 18% to 88%", "verdict": "supported", "words": "89/504 (18%, 14%–21%); 442/504 (88%, 84%–91%)"}
+], "overall": "pass", "fix": ""},
+{"node": "E-F6", "claims": [
+{"claim": "AMSTAR, 112 pediatric surgery reviews", "verdict": "supported", "words": "112 systematic reviews in pediatric surgery (11 AMSTAR items"},
+{"claim": "Agreement on retained items rose from 74% to 89%", "verdict": "supported", "words": "863/1164 (74%, 72%–76%); 173/194 (89%, 85%–94%)"},
+{"claim": "Cohen's kappa 0.56 to 0.82", "verdict": "supported", "words": "0.56 (0.52–0.60); 0.82 (0.75–0.89)"},
+{"claim": "Deferral rose from 6% to 84%", "verdict": "supported", "words": "68/1232 (6%, 4%–7%); 1038/1232 (84%, 82%–87%)"}
+], "overall": "pass", "fix": ""},
+{"node": "E-F9", "claims": [
+{"claim": "AMSTAR, 112 pediatric surgery reviews", "verdict": "supported", "words": "112 systematic reviews in pediatric surgery (11 AMSTAR items"},
+{"claim": "96% agreement with expert consensus for Human Rater 1 and GPT-3.5 (Table 3)", "verdict": "supported", "words": "563/587 (96%, 94%–97%)"},
+{"claim": "Cohen's kappa 0.93", "verdict": "supported", "words": "0.93 (0.90–0.96)"},
+{"claim": "52% of ratings deferred", "verdict": "supported", "words": "645/1232 (52%, 49%–56%)"},
+{"claim": "Rule is that both gave the same rating", "verdict": "supported", "words": "only consistent ratings accepted; inconsistent ratings deferred"}
+], "overall": "pass", "fix": ""}
+]}

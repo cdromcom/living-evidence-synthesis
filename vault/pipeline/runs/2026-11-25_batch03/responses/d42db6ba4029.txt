@@ -1,0 +1,13 @@
+{
+  "checks": [
+    {
+      "id": "F21",
+      "whole_quote": true,
+      "quote_matches": true,
+      "table_or_figure_supports": true,
+      "supports_statement": false,
+      "overall": "cannot_verify",
+      "reason": "The visible row shows “- Embedding Filtering” at 10.34%, but the crop omits the column header, the 89.66% baseline, and the context needed to verify the SPECTER-2-only condition, the omitted LLM re-ranker, and the 58-idea set."
+    }
+  ]
+}

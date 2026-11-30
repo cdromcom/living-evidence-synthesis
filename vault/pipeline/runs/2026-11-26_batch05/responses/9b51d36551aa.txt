@@ -1,0 +1,31 @@
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "page": 4,
+      "quote_start": "The evaluators were asked which of the two",
+      "quote_end": "reviews for each paper they preferred.",
+      "locator": "Section 3, Anonymous Human and LLM Evaluation",
+      "reason": "Blind comparisons directly measure expert preference, and separate rubric ratings add evidence about usefulness and specificity, but neither establishes that preferred reviews are more factually accurate or technically sound."
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "addressed",
+      "page": 13,
+      "quote_start": "P1, P2, P3, P4, P5 ablate the increasing",
+      "quote_end": "documents used in the GPT-4 context prompt.",
+      "locator": "Appendix D, Figure 14",
+      "reason": "Figure 14 reports means and standard deviations across five prompt configurations that progressively add venue-specific documents."
+    },
+    {
+      "signal": "data-repo-check",
+      "rating": "partial",
+      "page": 2,
+      "quote_start": "We review arXiv papers and make the",
+      "quote_end": "reviews and scores publicly available online.",
+      "locator": "Section 1, Introduction",
+      "reason": "The paper identifies a public site for generated reviews and scores but does not identify a repository containing the underlying evaluation data, such as the pairwise judgments."
+    }
+  ]
+}

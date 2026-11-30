@@ -1,0 +1,85 @@
+{
+  "ratings": [
+    {
+      "signal": "baseline-adequacy",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "Using title and abstract as the evidence",
+      "quote_end": "as the evidence is considered the baseline.",
+      "locator": "Section 3.3.3, Citation accuracy classification",
+      "reason": "The title-and-abstract comparator and alternative models provide useful comparisons, but the end-to-end evaluation lacks a simple label-prediction baseline such as a majority-class classifier."
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "The prompt consists of a detailed task instruction along",
+      "quote_end": "and IRRELEVANT, and two for NOT_ACCURATE).",
+      "locator": "Section 2.5.4, In-context learning for citation accuracy classification",
+      "reason": "The paper says prompt demonstrations came from the training set and that the non-oracle experiment that added annotated evidence did so only during training, but it does not establish that related articles were kept across separate splits or rule out pretraining exposure."
+    },
+    {
+      "signal": "spin",
+      "rating": "addressed",
+      "page": 1,
+      "quote_start": "Citation quotation errors are often subtle, and",
+      "quote_end": "for NLP models to identify erroneous citations.",
+      "locator": "Abstract, Results",
+      "reason": "The abstract acknowledges weak error detection, and the conclusion explicitly says the models are not ready for practical use and frames them as future aids to human judgment."
+    },
+    {
+      "signal": "tripod-3b",
+      "rating": "fully",
+      "page": 7,
+      "quote_start": "While the performance of the models are not yet",
+      "quote_end": "submitted manuscripts more effectively for citation integrity errors.",
+      "locator": "Section 5, Conclusions",
+      "reason": "The paper identifies authors and journals as intended users and explains how each would use the tool."
+    },
+    {
+      "signal": "tripod-5d",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "Finally, one of the annotators performed a final review",
+      "quote_end": "a final review to ensure consistent annotations.",
+      "locator": "Section 2.3, Corpus annotation; preprocessing in Section 2.1",
+      "reason": "The paper describes citation-marker detection and paragraph extraction, as well as annotation reconciliation, cross-checking, and a final consistency review."
+    },
+    {
+      "signal": "tripod-7b",
+      "rating": "fully",
+      "page": 6,
+      "quote_start": "Our primary focus is to identify citation errors",
+      "quote_end": "we consider this model our best model.",
+      "locator": "Section 3.3.3, Citation accuracy classification",
+      "reason": "The authors explain why class-specific F1 scores for erroneous citations drive model selection: the intended use is to flag citation errors, not primarily to recognize accurate citations."
+    },
+    {
+      "signal": "tripod-11",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "We performed additional experiments (fine-tuning, binary task formulation)",
+      "quote_end": "which showed mixed results (the results in Supplementary Material).",
+      "locator": "Section 4.2, NLP models",
+      "reason": "The main in-context experiments used off-the-shelf LLMs, but the paper also reports a GPT-3.5-turbo fine-tuning experiment without describing its instruction-tuning or alignment procedure."
+    },
+    {
+      "signal": "tripod-14f",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "The prompt template and an example are provided",
+      "quote_end": "example are provided in the Supplementary Material.",
+      "locator": "Section 2.5.4, In-context learning for citation accuracy classification",
+      "reason": "The paper identifies where readers can access the prompt template and a worked example."
+    },
+    {
+      "signal": "tripod-18",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "none",
+      "locator": "none",
+      "reason": "The paper reports the evaluation month and names the models but does not state whether either model changed during the study or how any update or drift was handled."
+    }
+  ]
+}

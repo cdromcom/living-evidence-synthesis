@@ -1,0 +1,227 @@
+```json
+{
+  "critiques": [
+    {
+      "draft": "A",
+      "node": "E-F10",
+      "problem": "Omits the systematic review context and the count of five task types, and fails readability (FK grade 21.3) due to a single 36-word sentence.",
+      "evidence": "F10 statement ('five basic LLM task types in systematic reviews'), F10 numbers (value 5), lint (fk_grade: 21.3, readability_ok: false).",
+      "severity": "major"
+    },
+    {
+      "draft": "B",
+      "node": "E-F10",
+      "problem": "Fails readability (FK grade 20.9) because all five task-metric pairs are packed into one long parenthetical sentence.",
+      "evidence": "Lint for Draft B E-F10 (fk_grade: 20.9, readability_ok: false).",
+      "severity": "major"
+    },
+    {
+      "draft": "A",
+      "node": "E-F9",
+      "problem": "Fails readability (FK grade 16.1) with one long sentence, and renames the framework's four domains as 'steps'.",
+      "evidence": "F9 span ('The framework has four domains...'), lint (fk_grade: 16.1, readability_ok: false).",
+      "severity": "major"
+    },
+    {
+      "draft": "B",
+      "node": "E-F9",
+      "problem": "Fails readability (FK grade 15.4) due to dense phrasing ('prespecified', 'four-part framework', 'execution').",
+      "evidence": "Lint for Draft B E-F9 (fk_grade: 15.4, readability_ok: false).",
+      "severity": "major"
+    },
+    {
+      "draft": "A",
+      "node": "E-F1",
+      "problem": "Calls the sample '307 medical research reports' (also across E-F2 to E-F8), omitting that they are non-randomised studies.",
+      "evidence": "F1-F8 P ('307 unique non-randomised studies of interventions in medicine included in 36 published Cochrane systematic reviews').",
+      "severity": "moderate"
+    },
+    {
+      "draft": "A",
+      "node": "E-F3",
+      "problem": "Omits that Domain 2 had the highest weighted Cohen's kappa (0.28) and highest Kendall's tau (0.54) across all domains, and quotes an unlabelled table row instead of the prose span.",
+      "evidence": "F3 statement and F3 span ('Kendall agreement coefficient was highest for the domains of ‘Participant Selection’...').",
+      "severity": "moderate"
+    },
+    {
+      "draft": "A",
+      "node": "E-F5",
+      "problem": "Omits that Domain 4 had the lowest raw agreement (31%) and lowest weighted Cohen's kappa (0.02) across all domains.",
+      "evidence": "F5 statement ('lowest raw per cent agreement (31%) and lowest weighted Cohen's kappa (0.02, slight) across all domains').",
+      "severity": "moderate"
+    },
+    {
+      "draft": "B",
+      "node": "E-F3",
+      "problem": "Phrasing '(weighted Cohen's kappa = 0.28, Kendall's tau = 0.54, highest of any domain)' is ambiguous about whether 'highest' applies to both metrics or only Kendall's tau.",
+      "evidence": "F3 statement ('0.28 weighted Cohen's kappa (fair, highest kappa across all domains), and 0.54 Kendall's τ coefficient (moderate, highest Kendall's τ across all domains)').",
+      "severity": "minor"
+    },
+    {
+      "draft": "B",
+      "node": "E-F1",
+      "problem": "Paraphrases raw per cent agreement as 'matching Cochrane reviewers 61% of the time' (and similarly in E-F2 to E-F8) instead of naming raw agreement explicitly.",
+      "evidence": "F1-F8 O ('raw per cent agreement, weighted Cohen's kappa, and Kendall's τ').",
+      "severity": "minor"
+    },
+    {
+      "draft": "A",
+      "node": "E-F6",
+      "problem": "Quotes an unlabelled Table 1 row of numbers (and likewise in E-F7) instead of the extraction's prose span naming those domains.",
+      "evidence": "F6 and F7 spans ('Kendall agreement coefficient was highest for the domains of ‘Participant Selection’, ‘Missing Data’ and ‘Measurement of Outcomes’...').",
+      "severity": "minor"
+    },
+    {
+      "draft": "B",
+      "node": "E-F4",
+      "problem": "Writes 'rated intervention classification' (and 'rated intervention deviations' in E-F5) without specifying that GPT-4 rated risk of bias in those domains.",
+      "evidence": "F4 and F5 O ('Inter-rater agreement on ROBINS-I Domain 3' and 'Domain 4').",
+      "severity": "minor"
+    }
+  ],
+  "revised": {
+    "nodes": [
+      {
+        "id": "E-F1",
+        "type": "EVD",
+        "source_id": "F1",
+        "tier": "primary",
+        "answers_QUE": [
+          "Q-Q1",
+          "Q-Q4"
+        ],
+        "supports_EVD": [],
+        "statement": "Zero-shot GPT-4 rated overall ROBINS-I risk of bias in 307 non-randomised medical studies. Against Cochrane reviewers, raw agreement was 61% (weighted Cohen's kappa = 0.13, Kendall's tau = 0.35).",
+        "quote": "Agreement about the overall RoB across domains was fair (61% raw agreement, Kendall coefficient 0.35).",
+        "page": "2"
+      },
+      {
+        "id": "E-F2",
+        "type": "EVD",
+        "source_id": "F2",
+        "tier": "primary",
+        "answers_QUE": [
+          "Q-Q1",
+          "Q-Q4"
+        ],
+        "supports_EVD": [],
+        "statement": "Zero-shot GPT-4 rated ROBINS-I confounding bias in 307 non-randomised medical studies. Against Cochrane reviewers, raw agreement was 47% (weighted Cohen's kappa = 0.07, Kendall's tau = 0.38).",
+        "quote": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%",
+        "page": "2"
+      },
+      {
+        "id": "E-F3",
+        "type": "EVD",
+        "source_id": "F3",
+        "tier": "primary",
+        "answers_QUE": [
+          "Q-Q1",
+          "Q-Q4"
+        ],
+        "supports_EVD": [],
+        "statement": "Zero-shot GPT-4 rated ROBINS-I participant selection bias in 307 non-randomised medical studies. Against Cochrane reviewers, raw agreement was 46% (weighted Cohen's kappa = 0.28, Kendall's tau = 0.54; both highest of all domains).",
+        "quote": "Kendall agreement coefficient was highest for the domains of ‘Participant Selection’, ‘Missing Data’ and ‘Measurement of Outcomes’, suggesting moderate agreement in these domains.",
+        "page": "2"
+      },
+      {
+        "id": "E-F4",
+        "type": "EVD",
+        "source_id": "F4",
+        "tier": "primary",
+        "answers_QUE": [
+          "Q-Q1",
+          "Q-Q4"
+        ],
+        "supports_EVD": [],
+        "statement": "Zero-shot GPT-4 rated ROBINS-I intervention classification bias in 307 non-randomised medical studies. Against Cochrane reviewers, raw agreement was 71% (highest), weighted Cohen's kappa was 0.10, and Kendall's tau was 0.23 (lowest).",
+        "quote": "Raw per cent agreement was the highest for the domain of ‘Classification of Intervention’.",
+        "page": "2"
+      },
+      {
+        "id": "E-F5",
+        "type": "EVD",
+        "source_id": "F5",
+        "tier": "primary",
+        "answers_QUE": [
+          "Q-Q1",
+          "Q-Q4"
+        ],
+        "supports_EVD": [],
+        "statement": "Zero-shot GPT-4 rated ROBINS-I bias from deviations from intended interventions in 307 non-randomised medical studies. Against Cochrane reviewers, raw agreement (31%) and weighted Cohen's kappa (0.02) were lowest; Kendall's tau was 0.43.",
+        "quote": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%",
+        "page": "2"
+      },
+      {
+        "id": "E-F6",
+        "type": "EVD",
+        "source_id": "F6",
+        "tier": "primary",
+        "answers_QUE": [
+          "Q-Q1",
+          "Q-Q4"
+        ],
+        "supports_EVD": [],
+        "statement": "Zero-shot GPT-4 rated ROBINS-I missing data bias in 307 non-randomised medical studies. Against Cochrane reviewers, raw agreement was 37% (weighted Cohen's kappa = 0.14, Kendall's tau = 0.49).",
+        "quote": "Kendall agreement coefficient was highest for the domains of ‘Participant Selection’, ‘Missing Data’ and ‘Measurement of Outcomes’, suggesting moderate agreement in these domains.",
+        "page": "2"
+      },
+      {
+        "id": "E-F7",
+        "type": "EVD",
+        "source_id": "F7",
+        "tier": "primary",
+        "answers_QUE": [
+          "Q-Q1",
+          "Q-Q4"
+        ],
+        "supports_EVD": [],
+        "statement": "Zero-shot GPT-4 rated ROBINS-I outcome measurement bias in 307 non-randomised medical studies. Against Cochrane reviewers, raw agreement was 42% (weighted Cohen's kappa = 0.15, Kendall's tau = 0.46).",
+        "quote": "Kendall agreement coefficient was highest for the domains of ‘Participant Selection’, ‘Missing Data’ and ‘Measurement of Outcomes’, suggesting moderate agreement in these domains.",
+        "page": "2"
+      },
+      {
+        "id": "E-F8",
+        "type": "EVD",
+        "source_id": "F8",
+        "tier": "primary",
+        "answers_QUE": [
+          "Q-Q1",
+          "Q-Q4"
+        ],
+        "supports_EVD": [],
+        "statement": "Zero-shot GPT-4 rated ROBINS-I selective reporting bias in 307 non-randomised medical studies. Against Cochrane reviewers, raw agreement was 36% (weighted Cohen's kappa = 0.03, Kendall's tau = 0.38).",
+        "quote": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%",
+        "page": "2"
+      },
+      {
+        "id": "E-F9",
+        "type": "EVD",
+        "source_id": "F9",
+        "tier": "primary",
+        "answers_QUE": [
+          "Q-Q2",
+          "Q-Q3"
+        ],
+        "supports_EVD": [],
+        "statement": "The authors set out 4 domains for LLM use in systematic reviews: rationale, protocol, execution, and reporting. Teams should plan human checks and log changes. Papers should report the model, interface, and timestamp.",
+        "quote": "The framework has four domains that relate to establishing a rationale, incorporating LLM in the protocol of the systematic review, execution and reporting.",
+        "page": "2"
+      },
+      {
+        "id": "E-F10",
+        "type": "EVD",
+        "source_id": "F10",
+        "tier": "primary",
+        "answers_QUE": [
+          "Q-Q2",
+          "Q-Q3"
+        ],
+        "supports_EVD": [],
+        "statement": "The framework links 5 LLM tasks in systematic reviews to metrics. Selection uses recall and precision, and extraction uses share correct. Judgement uses statistical agreement, analysis compares with human work, and writing uses human review.",
+        "quote": "We identify five basic task types: selection (eg, of included studies), extraction (eg, of study characteristics and outcomes), judgement (eg, RoB assessment), analysis (quantitative and qualitative) and narration/editing (eg, writing a manuscript, abstract or a lay person or executive summary).",
+        "page": "3"
+      }
+    ]
+  }
+}
+```

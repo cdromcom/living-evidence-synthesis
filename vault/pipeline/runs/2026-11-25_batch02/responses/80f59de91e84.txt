@@ -1,0 +1,13 @@
+{
+  "checks": [
+    {
+      "id": "F17",
+      "whole_quote": true,
+      "quote_matches": true,
+      "table_or_figure_supports": "not applicable",
+      "supports_statement": false,
+      "overall": "cannot_verify",
+      "reason": "The crop confirms the model, GPU, runtime, and number of runs, but the sentence mentioning Ollama starts outside the crop, so it does not establish that the deployment refers to GAR."
+    }
+  ]
+}

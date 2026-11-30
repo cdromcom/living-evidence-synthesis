@@ -1,0 +1,10 @@
+```json
+{"picks": [
+{"node": "E-F6", "pick": "C", "reason": "All three versions are accurate on F1, precision and recall, but C is the most readable and states both sets of scores plainly."},
+{"node": "E-F7", "pick": "C", "reason": "All three are accurate, and C reads best while giving both the 0.89 and 0.94 F1 values."},
+{"node": "E-F8", "pick": "B", "reason": "B maps each query type to the correct Recall@20 and MRR value (0.55/0.33 full, 0.54/0.31 ground truth, 0.53/0.32 citance); C omits MRR and A gives only ranges."},
+{"node": "E-F9", "pick": "B", "reason": "B is accurate and the most complete: micro-F1 with both significance levels, plus the lower macro-F1 (0.45 vs. 0.52) and inaccurate-class F1 (0.09 vs. 0.43), within the length limit."},
+{"node": "E-F11", "pick": "C", "reason": "C is accurate with micro-F1, macro-F1, inaccurate-class F1 and the McNemar's no-difference result, and it is slightly more readable than B."},
+{"node": "E-F12", "pick": "B", "reason": "B is accurate and most complete: 0.80 F1 with 0.90 recall, 0.09 inaccurate F1, micro-F1 gain over top-20 with its p-value, and macro-F1 deficit."}
+]}
+```

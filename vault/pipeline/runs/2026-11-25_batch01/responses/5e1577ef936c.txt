@@ -1,0 +1,16 @@
+```json
+{"adjudications": [
+{"id": "F1", "verdict": "A", "fields": [
+{"field": "numbers[GPT-4 ACCURATE recall].table_or_figure", "a": "Text (Section 3.3.3)", "b": "Not reported", "correct": "Text (Section 3.3.3); value 0.90", "printed_page": "6", "pdf_page": 6, "table_or_figure": "Text (Section 3.3.3)", "row": "", "column": "", "span": "mance with 0.80 F1 score and 0.90 recall."},
+{"field": "numbers[McNemar GPT-4 vs baseline MultiVerS].table_or_figure", "a": "Text (Section 3.3.3)", "b": "Not reported", "correct": "Text (Section 3.3.3); value <= .001", "printed_page": "6", "pdf_page": 6, "table_or_figure": "Text (Section 3.3.3)", "row": "", "column": "", "span": "GPT-4 and the baseline MultiVerS and the best MultiVers model (top-20) were statistically significant (McNemar’s test: P≤:001 and P≤:05, respectively)."},
+{"field": "numbers[McNemar GPT-4 vs top-20 MultiVerS].table_or_figure", "a": "Text (Section 3.3.3)", "b": "Not reported", "correct": "Text (Section 3.3.3); value <= .05", "printed_page": "6", "pdf_page": 6, "table_or_figure": "Text (Section 3.3.3)", "row": "", "column": "", "span": "P≤:001 and P≤:05, respectively)."}],
+"reason": "Both readers give the same GPT-4 values: 0.80, 0.90, 0.09, 0.48, 0.65/0.45, P≤.001 and P≤.05. B's extra GPT-3.5-turbo values (0.73, 0.05, 0.34, 0.57/0.38) match Table 4, and B's February 2024 date matches page 5. The recall and P values appear in the Section 3.3.3 text on page 6, so A's locator is correct and B's 'Not reported' locator is not."},
+{"id": "F8", "verdict": "A", "fields": [
+{"field": "numbers[micro-F1 gain 14 pp].table_or_figure", "a": "Text (Section 4.2)", "b": "Not reported", "correct": "Text (Section 4.2); value 14", "printed_page": "7", "pdf_page": 7, "table_or_figure": "Text (Section 4.2)", "row": "", "column": "", "span": "Using gold evidence sentences (oracle in Table 4) yields 14% and 23% points higher micro- and macro-F1, respectively."},
+{"field": "numbers[macro-F1 gain 23 pp].table_or_figure", "a": "Text (Section 4.2)", "b": "Not reported", "correct": "Text (Section 4.2); value 23", "printed_page": "7", "pdf_page": 7, "table_or_figure": "Text (Section 4.2)", "row": "", "column": "", "span": "Using gold evidence sentences (oracle in Table 4) yields 14% and 23% points higher micro- and macro-F1, respectively."}],
+"reason": "All oracle values agree with Table 4 (0.79/0.52/0.93, 0.73/0.75; 0.80/0.57/0.96, 0.75/0.78), and B's top-20 values (0.69/0.43/0.42, 0.59/0.52) are also correct. The 14 and 23 point gains are stated in Section 4.2 text on page 7, so A's locator is right."},
+{"id": "F11", "verdict": "A", "fields": [
+{"field": "numbers[Student's t-test P].table_or_figure", "a": "Text (Section 3.1)", "b": "Not reported", "correct": "Text (Section 3.1); value .0085", "printed_page": "5", "pdf_page": 5, "table_or_figure": "Text (Section 3.1)", "row": "", "column": "", "span": "Per paper, there was a statistically significant difference between the occurrence of minor and errors (Student’s t-test, P ¼ .0085)."}],
+"reason": "Both readers report P = .0085, which appears in the Section 3.1 text on page 5. A's locator is correct. A's span failed verification only because the PDF renders '=' as '¼'. B's Table 1 counts (648, 552) and percentages (21.16, 18.02) are correct but are pooled values, not the per-paper values that were tested."}
+]}
+```

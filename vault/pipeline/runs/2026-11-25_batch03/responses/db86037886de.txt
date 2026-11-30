@@ -1,0 +1,30 @@
+{
+  "picks": [
+    {"node":"E-F1","pick":"A","reason":"It names all three novelty categories and preserves the paper’s interpretation of the agreement."},
+    {"node":"E-F2","pick":"B","reason":"It gives both kappa values and identifies the earlier study as a three-category comparison."},
+    {"node":"E-F6","pick":"B","reason":"It reports all five metrics and identifies expert consensus as the reference standard."},
+    {"node":"E-F7","pick":"B","reason":"It specifies what the examples omitted and reports all four metrics for that configuration."},
+    {"node":"E-F8","pick":"A","reason":"It specifies that the examples retained expert reasoning while omitting papers and gives the OpenReview comparison."},
+    {"node":"E-F9","pick":"B","reason":"It explains the zero-shot setup in plain language and retains precision and recall."},
+    {"node":"E-F10","pick":"B","reason":"It reports all four metrics and makes clear that the revised prompt tied the manual prompt on accuracy but scored lower on F1."},
+    {"node":"E-F11","pick":"B","reason":"It preserves all four DSPy metrics, including the relatively high precision that the accuracy and F1 comparison alone misses."},
+    {"node":"E-F12","pick":"B","reason":"It reports all four metrics for DSPy with reasoning and retains the direct comparison to DSPy without reasoning."},
+    {"node":"E-F13","pick":"B","reason":"It reports all four benchmark metrics and preserves the finding that optimization did not improve the starting prompt."},
+    {"node":"E-F14","pick":"B","reason":"It retains the five-example setup, all four OpenReview metrics, and the comparison with full expert examples."},
+    {"node":"E-F15","pick":"B","reason":"It reports all five metrics and makes clear that the comparison tested only AI Scientist’s novelty prompt on fixed papers."},
+    {"node":"E-F17","pick":"B","reason":"It reports all five metrics and gives the absolute kappa comparison without recasting it as a percentage increase in agreement."},
+    {"node":"E-F18","pick":"B","reason":"It reports all five Claude metrics and identifies GPT-4o using the same prompt as the comparator."},
+    {"node":"E-F19","pick":"B","reason":"It describes the ideas as treated as not novel rather than known to be so, and identifies the facet-based reranking and judging models."},
+    {"node":"E-F20","pick":"B","reason":"It makes clear that reranking changed while o3-mini remained the novelty judge and all cases were treated as not novel."},
+    {"node":"E-F21","pick":"B","reason":"It identifies the component removed and clarifies that o3-mini judged both versions."},
+    {"node":"E-F22","pick":"B","reason":"It identifies o3-mini as the judge and ties the rate to correct labels on the not-novel-only set."},
+    {"node":"E-F23","pick":"B","reason":"It identifies o3-mini as the judge and limits the correct-label comparison to the not-novel-only set."},
+    {"node":"E-F24","pick":"A","reason":"It names the exact RankGPT variant, identifies the ablation set, and defines rank shift for shared papers."},
+    {"node":"E-F25","pick":"B","reason":"It explicitly distinguishes SPECTER-2 filtering without reranking and reports both ranking measures."},
+    {"node":"E-F26","pick":"A","reason":"It ties both ranking measures to the 58-idea ablation set and specifies that rank shift applies to shared papers."},
+    {"node":"E-F27","pick":"A","reason":"It ties both ranking measures to the 58-idea ablation set and specifies that rank shift applies to shared papers."},
+    {"node":"E-F28","pick":"B","reason":"It gives the best displayed revision’s score and clearly separates validation performance from held-out test accuracy."},
+    {"node":"E-F29","pick":"A","reason":"It specifies which instructions the prompts shared and preserves both validation scores and the sample size."},
+    {"node":"Q-review_level_question","pick":"A","reason":"Both versions are identical and preserve the full original question alongside the concise title."}
+  ]
+}

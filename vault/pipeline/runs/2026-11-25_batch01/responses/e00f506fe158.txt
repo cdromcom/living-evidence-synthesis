@@ -1,0 +1,29 @@
+{
+  "picks": [
+    {"node":"E-F1","pick":"A","reason":"It gives the sample and evaluator counts, distinguishes the aggregate ranking from the 73% head-to-head preference, and supplies a valid PDF page for the quote."},
+    {"node":"E-F2","pick":"A","reason":"It preserves the overall ranking and the opposite head-to-head result, identifies the pairs as blind, and gives the PDF page for the quoted table."},
+    {"node":"E-F3","pick":"A","reason":"It identifies the random sample and covers all three human-rated criteria while quantifying GPT-4's different judgment on score explanation."},
+    {"node":"E-F4","pick":"B","reason":"It identifies GPT-4 as the matcher and reports both means and standard deviations without relying on the inconsistently documented Jaccard measure."},
+    {"node":"E-F5","pick":"A","reason":"It captures the relative penalties and the exceptions in the 18-paper heatmap without relying on approximate bar values that do not fully reconcile with it."},
+    {"node":"E-F6","pick":"A","reason":"It captures the rise and fall across prompt variants, the move toward the human recommendation mean, and the remaining confidence gap."},
+    {"node":"E-F7","pick":"A","reason":"It gives the directions and counts at both thresholds without presenting score disagreements as actual acceptance or rejection decisions."},
+    {"node":"E-F8","pick":"A","reason":"It names the feedback site, gives the scale and modal rating, and accurately describes requests for clearer explanations and more targeted comments."},
+    {"node":"E-F9","pick":"A","reason":"It makes clear that the edits were tested separately and cites the passage that explicitly confirms detection of the flipped inequality."},
+    {"node":"E-F10","pick":"A","reason":"It distinguishes the 35,115 conference papers from the 15 listed journals while retaining both reported collection rates."},
+    {"node":"Q-Q1","pick":"A","reason":"All three versions use the same question, which clearly asks about the quality of model-written versus human-written reviews."},
+    {"node":"Q-Q2","pick":"C","reason":"It asks directly whether human and LLM judges agree, without confusing who writes the reviews with who evaluates them."},
+    {"node":"Q-Q3","pick":"A","reason":"All three versions use the same question, which accurately captures the study's error-detection objective."},
+    {"node":"Q-Q4","pick":"A","reason":"It expressly identifies the venue-specific guidance, historical statistics, and human-score comparator."},
+    {"node":"Q-Q5","pick":"A","reason":"It retains the fine-tuning and pairwise comparison details that distinguish this question from general LLM judging."},
+    {"node":"C-C1","pick":"A","reason":"It attributes the conclusion to the authors and avoids turning favorable comparisons into a claim of demonstrated equivalence."},
+    {"node":"C-C2","pick":"A","reason":"It preserves the claim about score distributions and says the documents can improve alignment without implying that every addition does so."},
+    {"node":"C-C3","pick":"B","reason":"It gives overclaiming as a concrete example while using appropriately cautious language about shortcomings the model may miss."},
+    {"node":"C-C4","pick":"A","reason":"It attributes the recommendation to the authors and preserves their preference for human involvement over full automation."},
+    {"node":"V-V1","pick":"A","reason":"It plainly explains what the venue documents are used for and states that they need yearly updates."},
+    {"node":"V-V2","pick":"A","reason":"It clearly links differences in reader preferences to the risk of generalizing from one group to another."},
+    {"node":"V-V3","pick":"B","reason":"It accurately names position, verbosity, and self-preference as possible biases rather than established explanations for the observed rankings."},
+    {"node":"V-V4","pick":"B","reason":"It separates reported confidence from error-detection performance and specifies that reliability varies by paper and error type."},
+    {"node":"V-V5","pick":"C","reason":"It preserves both hallucinations and misinformation, as well as the risks of favoritism toward similar models and bias against some groups."},
+    {"node":"V-V6","pick":"A","reason":"It captures all three requests from users: fewer broad additions, clearer explanations of correctness concerns, and more references to specific passages."}
+  ]
+}

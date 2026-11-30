@@ -1,0 +1,17 @@
+```json
+{"picks": [
+{"node": "E-F1", "pick": "C", "reason": "Gives the 150 papers, 5 experts, both Bradley-Terry scores and the 0.73 head-to-head win rate, all supported by the extraction."},
+{"node": "E-F2", "pick": "C", "reason": "Accurately reports the Bradley-Terry scores, Command R+ last, and the 0.60 head-to-head preference for humans."},
+{"node": "E-F3", "pick": "C", "reason": "Covers human-rater parity on explanation, the guidance gain, and the GPT-4 judges' lower scores for human explanations, with correct numbers."},
+{"node": "E-F4", "pick": "A", "reason": "Accurate 3.67 vs 3.05 overlap and the 0.214 Jaccard, in clear, readable wording."},
+{"node": "E-F5", "pick": "C", "reason": "Includes the approximate -3.4 to -1.7 range and the caveat that some edited papers scored higher."},
+{"node": "E-F6", "pick": "A", "reason": "Most complete: human 5.88, the 7.21 and 7.62 peaks, the 4.61 drop, the 5.56 recovery and the confidence gap, within the length limit."},
+{"node": "E-F7", "pick": "C", "reason": "States the full-context GPT-4 setting and both cutoff pairs (4 vs 1 and 22 vs 8) correctly."},
+{"node": "E-F8", "pick": "C", "reason": "Gives the 5, 6 and 7 rating proportions plus both the praise and the requests for improvement."},
+{"node": "E-F9", "pick": "A", "reason": "All score changes are correct and it reads more clearly."},
+{"node": "E-F10", "pick": "C", "reason": "Keeps the dataset size, Nature journal count and 2022-2024 span as well as the system throughput; B drops the dataset."},
+{"node": "Q-Q1", "pick": "A", "reason": "The three versions are identical."},
+{"node": "Q-Q2", "pick": "C", "reason": "Accurate and much more readable than A."},
+{"node": "Q-Q3", "pick": "A", "reason": "The three versions are identical."},
+{"node": "Q-Q4", "pick": "C", "reason": "Equivalent meaning and far more readable."},
+{"node": "Q-Q

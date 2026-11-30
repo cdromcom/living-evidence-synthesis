@@ -1,0 +1,336 @@
+{"paper": {"title": "Assessing citation integrity in biomedical publications: corpus annotation and NLP models", "authors": "Maria Janina Sarol, Shufan Ming, Shruthan Radhakrishna, Jodi Schneider, Halil Kilicoglu", "year": "2024", "venue": "Bioinformatics", "doi": "10.1093/bioinformatics/btae420", "version": "published"},
+ "questions": [
+   {"id": "Q1", "original_wording": "We construct a corpus and propose natural language processing (NLP) methods to identify such errors in biomedical publications.", "kind": "aim", "section": "Abstract", "pdf_page": 1, "reframed": "How well can NLP models identify citation quotation errors in biomedical publications?"},
+   {"id": "Q2", "original_wording": "In this article, we pose the question of whether natural language processing (NLP) techniques can help address the problem of inaccurate citations in a scalable manner.", "kind": "question", "section": "Introduction", "pdf_page": 2, "reframed": "How well can NLP techniques identify inaccurate citations in biomedical publications?"},
+   {"id": "Q3", "original_wording": "In this study, we aim to address this gap by developing an annotated corpus and NLP models toward automating citation integrity screening.", "kind": "aim", "section": "Introduction", "pdf_page": 2, "reframed": "How accurately can NLP models automate citation integrity screening in biomedical publications?"}
+ ],
+ "findings": [
+   {"id": "F1", "tier": "primary", "tier_reason": "Evaluates NLP model performance on citation context identification, the first step of automated citation integrity screening.", "answers_QUE": ["Q1", "Q2", "Q3"], "supports": [], "section": "Results", "statement": "For citation context classification, fine-tuned PubMedBERT achieved 0.97 precision, 0.90 recall, and 0.93 F1, compared with 1.00 precision, 0.90 recall, and 0.94 F1 for the citance baseline.", "P": "Citation paragraphs from PMC-OA biomedical articles citing 100 highly-cited biomedical reference articles (test split size Not reported)", "I": "Fine-tuned PubMedBERT sentence-level binary classifier", "C": "Simple baseline labeling only the citation sentence (citance) as the citation context", "O": "Precision, recall, and F1 score against human-annotated citation context sentences", "S": "Experimental benchmark evaluation on a manually annotated corpus", "T": "Not reported",
+    "numbers": [
+      {"label": "Fine-tuned PubMedBERT precision", "value": "0.97", "unit": "precision", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Fine-tuned BERT model", "column": "Precision"},
+      {"label": "Fine-tuned PubMedBERT recall", "value": "0.90", "unit": "recall", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Fine-tuned BERT model", "column": "Recall"},
+      {"label": "Fine-tuned PubMedBERT F1", "value": "0.93", "unit": "F1 score", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Fine-tuned BERT model", "column": "F1 score"},
+      {"label": "Baseline (citance) precision", "value": "1.00", "unit": "precision", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Baseline (citance)", "column": "Precision"},
+      {"label": "Baseline (citance) recall", "value": "0.90", "unit": "recall", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Baseline (citance)", "column": "Recall"},
+      {"label": "Baseline (citance) F1", "value": "0.94", "unit": "F1 score", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Baseline (citance)", "column": "F1 score"}
+    ],
+    "spans": [
+      {"text": "Baseline (citance) 1.00 0.90 0.94", "pdf_page": 5},
+      {"text": "Fine-tuned BERT model 0.97 0.90 0.93", "pdf_page": 5},
+      {"text": "Fine-tuned PubMedBERT model was unable to improve on this simple baseline due to lower precision.", "pdf_page": 5}
+    ], "multi_page": false, "confidence": "high", "notes": "Table 2 labels the PubMedBERT model as 'Fine-tuned BERT model'."},
+   {"id": "F2", "tier": "primary", "tier_reason": "Evaluates generative LLM in-context learning on citation context identification against the citance baseline.", "answers_QUE": ["Q1", "Q2", "Q3"], "supports": [], "section": "Discussion", "statement": "For citation context classification, 5-shot in-context learning with GPT-3.5-turbo achieved an F1 score of 0.89, failing to improve over the citance baseline (0.94 F1).", "P": "Citation paragraphs from PMC-OA biomedical articles citing 100 highly-cited biomedical reference articles (test split size Not reported)", "I": "5-shot in-context learning with GPT-3.5-turbo", "C": "Simple baseline using the citance as citation context", "O": "F1 score against human-annotated citation context sentences", "S": "Experimental benchmark evaluation on a manually annotated corpus", "T": "Not reported",
+    "numbers": [
+      {"label": "Number of in-context demonstrations", "value": "5", "unit": "shots", "pdf_page": 6, "table_or_figure": "None", "row": "Not applicable", "column": "Not applicable"},
+      {"label": "GPT-3.5-turbo 5-shot F1", "value": "0.89", "unit": "F1 score", "pdf_page": 6, "table_or_figure": "None", "row": "Not applicable", "column": "Not applicable"},
+      {"label": "Baseline (citance) F1", "value": "0.94", "unit": "F1 score", "pdf_page": 5, "table_or_figure": "Table 2", "row": "Baseline (citance)", "column": "F1 score"}
+    ],
+    "spans": [
+      {"text": "An additional experiment of 5-shot in-context learning with GPT-3.5-turbo also did not improve results over baseline (0.89 F1 score).", "pdf_page": 6},
+      {"text": "Baseline (citance) 1.00 0.90 0.94", "pdf_page": 5}
+    ], "multi_page": true, "confidence": "high", "notes": "Precision and recall for 5-shot GPT-3.5-turbo citation context classification are not reported."},
+   {"id": "F3", "tier": "primary", "tier_reason": "Evaluates evidence sentence retrieval performance using the citance query adopted in the end-to-end citation integrity pipeline.", "answers_QUE": ["Q1", "Q2", "Q3"], "supports": [], "section": "Results", "statement": "Using the citance as the query, BM25 with MonoT5 reranker achieved 0.09 Recall@1, 0.28 Recall@5, 0.40 Recall@10, 0.53 Recall@20, and 0.32 MRR for evidence sentence retrieval.", "P": "Citation-reference article pairs from PMC-OA biomedical publications (test split size Not reported)", "I": "BM25 retrieval (top 60 sentences) followed by MonoT5 reranking with citance as query", "C": "Human-annotated relevant evidence sentences in full-text reference articles", "O": "Recall@1, Recall@5, Recall@10, Recall@20, and MRR (computed on top 20 retrieved sentences)", "S": "Experimental benchmark evaluation on a manually annotated corpus", "T": "Not reported",
+    "numbers": [
+      {"label": "Citance query Recall@1", "value": "0.09", "unit": "recall", "pdf_page": 6, "table_or_figure": "Table 3", "row": "Recall@1", "column": "Citance"},
+      {"label": "Citance query Recall@5", "value": "0.28", "unit": "recall", "pdf_page": 6, "table_or_figure": "Table 3", "row": "Recall@5", "column": "Citance"},
+      {"label": "Citance query Recall@10", "value": "0.40", "unit": "recall", "pdf_page": 6, "table_or_figure": "Table 3", "row": "Recall@10", "column": "Citance"},
+      {"label": "Citance query Recall@20", "value": "0.53", "unit": "recall", "pdf_page": 6, "table_or_figure": "Table 3", "row": "Recall@20", "column": "Citance"},
+      {"label": "Citance query MRR", "value": "0.32", "unit": "MRR", "pdf_page": 6, "table_or_figure": "Table 3", "row": "MRR", "column": "Citance"}
+    ],
+    "spans": [
+      {"text": "Recall@1 0.09 0.09 0.10", "pdf_page": 6},
+      {"text": "Recall@5 0.29 0.28 0.31", "pdf_page": 6},
+      {"text": "Recall@10 0.41 0.40 0.44", "pdf_page": 6},
+      {"text": "Recall@20 0.54 0.53 0.55", "pdf_page": 6},
+      {"text": "MRR 0.31 0.32 0.33", "pdf_page": 6}
+    ], "multi_page": true, "confidence": "high", "notes": "Section 2.6 states 'low MRR are preferred', which contradicts the standard definition of MRR."},
+   {"id": "F4", "tier": "primary", "tier_reason": "Reports baseline fine-tuned MultiVerS performance on three-way citation accuracy classification.", "answers_QUE": ["Q1", "Q2", "Q3"], "supports": [], "section": "Results", "statement": "Using the citance and reference title and abstract as evidence, the baseline fine-tuned MultiVerS model achieved 0.56 micro-F1 and 0.43 macro-F1 (class F1: 0.69 ACCURATE, 0.38 NOT_ACCURATE, and 0.20 IRRELEVANT).", "P": "Biomedical citation instances from PMC-OA citing 100 highly-cited reference articles (test split size Not reported)", "I": "Fine-tuned MultiVerS (initialized from HealthVER) with citance as context and reference title plus abstract as evidence", "C": "Human-annotated three-way citation accuracy labels (ACCURATE, NOT_ACCURATE, IRRELEVANT)", "O": "Per-class F1, micro-averaged F1, and macro-averaged F1", "S": "Experimental benchmark evaluation on a manually annotated corpus", "T": "Not reported",
+    "numbers": [
+      {"label": "Baseline MultiVerS micro-F1", "value": "0.56", "unit": "micro-F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Title+abstract", "column": "Micro/Macro-F1"},
+      {"label": "Baseline MultiVerS macro-F1", "value": "0.43", "unit": "macro-F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Title+abstract", "column": "Micro/Macro-F1"},
+      {"label": "Baseline MultiVerS ACCURATE F1", "value": "0.69", "unit": "F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Title+abstract / ACC", "column": "F1"},
+      {"label": "Baseline MultiVerS NOT_ACCURATE F1", "value": "0.38", "unit": "F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Title+abstract / N_ACC", "column": "F1"},
+      {"label": "Baseline MultiVerS IRRELEVANT F1", "value": "0.20", "unit": "F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Title+abstract / IRR", "column": "F1"}
+    ],
+    "spans": [
+      {"text": "Title+abstract ACC 0.69 N_ACC 0.38 0.56/0.43 IRR 0.20", "pdf_page": 6},
+      {"text": "Using title and abstract as the evidence is considered the baseline.", "pdf_page": 5}
+    ], "multi_page": true, "confidence": "high", "notes": "INDIRECT minor errors were merged into the ACCURATE class during training and evaluation."},
+   {"id": "F5", "tier": "primary", "tier_reason": "Reports fine-tuned MultiVerS citation accuracy classification performance using top-5 retrieved evidence sentences.", "answers_QUE": ["Q1", "Q2", "Q3"], "supports": [], "section": "Results", "statement": "Using the top 5 BM25 + MonoT5 retrieved evidence sentences, fine-tuned MultiVerS achieved 0.58 micro-F1 and 0.50 macro-F1 (class F1: 0.69 ACCURATE, 0.43 NOT_ACCURATE, and 0.37 IRRELEVANT), with no statistically significant difference from the baseline.", "P": "Biomedical citation instances from PMC-OA citing 100 highly-cited reference articles (test split size Not reported)", "I": "Fine-tuned MultiVerS with citance and top 5 evidence sentences retrieved by BM25 + MonoT5", "C": "Baseline fine-tuned MultiVerS using title and abstract (McNemar's test) and human-annotated three-way accuracy labels", "O": "Per-class F1, micro-averaged F1, macro-averaged F1, and statistical significance via McNemar's test", "S": "Experimental benchmark evaluation on a manually annotated corpus", "T": "Not reported",
+    "numbers": [
+      {"label": "Number of retrieved evidence sentences", "value": "5", "unit": "sentences", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 5 sentences", "column": "Evidence input"},
+      {"label": "MultiVerS Top-5 micro-F1", "value": "0.58", "unit": "micro-F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 5 sentences", "column": "Micro/Macro-F1"},
+      {"label": "MultiVerS Top-5 macro-F1", "value": "0.50", "unit": "macro-F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 5 sentences", "column": "Micro/Macro-F1"},
+      {"label": "MultiVerS Top-5 ACCURATE F1", "value": "0.69", "unit": "F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 5 sentences / ACC", "column": "F1"},
+      {"label": "MultiVerS Top-5 NOT_ACCURATE F1", "value": "0.43", "unit": "F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 5 sentences / N_ACC", "column": "F1"},
+      {"label": "MultiVerS Top-5 IRRELEVANT F1", "value": "0.37", "unit": "F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 5 sentences / IRR", "column": "F1"}
+    ],
+    "spans": [
+      {"text": "Top 5 sentences ACC 0.69 N_ACC 0.43 0.58/0.50 IRR 0.37", "pdf_page": 6},
+      {"text": "However, the differences of model performances from the baseline were not statistically significant.", "pdf_page": 5}
+    ], "multi_page": true, "confidence": "high", "notes": "Exact p-value for McNemar's test against baseline is not reported."},
+   {"id": "F6", "tier": "primary", "tier_reason": "Reports fine-tuned MultiVerS citation accuracy classification performance using top-10 retrieved evidence sentences.", "answers_QUE": ["Q1", "Q2", "Q3"], "supports": [], "section": "Results", "statement": "Using the top 10 BM25 + MonoT5 retrieved evidence sentences, fine-tuned MultiVerS achieved 0.56 micro-F1 and 0.48 macro-F1 (class F1: 0.67 ACCURATE, 0.41 NOT_ACCURATE, and 0.36 IRRELEVANT), with no statistically significant difference from the baseline.", "P": "Biomedical citation instances from PMC-OA citing 100 highly-cited reference articles (test split size Not reported)", "I": "Fine-tuned MultiVerS with citance and top 10 evidence sentences retrieved by BM25 + MonoT5", "C": "Baseline fine-tuned MultiVerS using title and abstract (McNemar's test) and human-annotated three-way accuracy labels", "O": "Per-class F1, micro-averaged F1, macro-averaged F1, and statistical significance via McNemar's test", "S": "Experimental benchmark evaluation on a manually annotated corpus", "T": "Not reported",
+    "numbers": [
+      {"label": "Number of retrieved evidence sentences", "value": "10", "unit": "sentences", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 10 sentences", "column": "Evidence input"},
+      {"label": "MultiVerS Top-10 micro-F1", "value": "0.56", "unit": "micro-F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 10 sentences", "column": "Micro/Macro-F1"},
+      {"label": "MultiVerS Top-10 macro-F1", "value": "0.48", "unit": "macro-F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 10 sentences", "column": "Micro/Macro-F1"},
+      {"label": "MultiVerS Top-10 ACCURATE F1", "value": "0.67", "unit": "F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 10 sentences / ACC", "column": "F1"},
+      {"label": "MultiVerS Top-10 NOT_ACCURATE F1", "value": "0.41", "unit": "F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 10 sentences / N_ACC", "column": "F1"},
+      {"label": "MultiVerS Top-10 IRRELEVANT F1", "value": "0.36", "unit": "F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 10 sentences / IRR", "column": "F1"}
+    ],
+    "spans": [
+      {"text": "Top 10 sentences ACC 0.67 N_ACC 0.41 0.56/0.48 IRR 0.36", "pdf_page": 6},
+      {"text": "However, the differences of model performances from the baseline were not statistically significant.", "pdf_page": 5}
+    ], "multi_page": true, "confidence": "high", "notes": "Exact p-value for McNemar's test against baseline is not reported."},
+   {"id": "F7", "tier": "primary", "tier_reason": "Reports performance of the authors' best non-oracle citation integrity model (fine-tuned MultiVerS with top-20 retrieved sentences).", "answers_QUE": ["Q1", "Q2", "Q3"], "supports": [], "section": "Results", "statement": "Using the top 20 BM25 + MonoT5 retrieved evidence sentences, fine-tuned MultiVerS achieved 0.59 micro-F1 and 0.52 macro-F1 (class F1: 0.69 ACCURATE, 0.43 NOT_ACCURATE, and 0.42 IRRELEVANT), yielding the highest macro-F1 and joint-highest NOT_ACCURATE F1 among non-oracle models, though the difference from the baseline was not statistically significant.", "P": "Biomedical citation instances from PMC-OA citing 100 highly-cited reference articles (test split size Not reported)", "I": "Fine-tuned MultiVerS with citance and top 20 evidence sentences retrieved by BM25 + MonoT5", "C": "Baseline MultiVerS (title+abstract), other MultiVerS variants, GPT-3.5-turbo, GPT-4, and human-annotated three-way accuracy labels", "O": "Per-class F1, micro-averaged F1, macro-averaged F1, and statistical significance via McNemar's test", "S": "Experimental benchmark evaluation on a manually annotated corpus", "T": "Not reported",
+    "numbers": [
+      {"label": "Number of retrieved evidence sentences", "value": "20", "unit": "sentences", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 20 sentences", "column": "Evidence input"},
+      {"label": "MultiVerS Top-20 micro-F1", "value": "0.59", "unit": "micro-F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 20 sentences", "column": "Micro/Macro-F1"},
+      {"label": "MultiVerS Top-20 macro-F1", "value": "0.52", "unit": "macro-F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 20 sentences", "column": "Micro/Macro-F1"},
+      {"label": "MultiVerS Top-20 ACCURATE F1", "value": "0.69", "unit": "F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 20 sentences / ACC", "column": "F1"},
+      {"label": "MultiVerS Top-20 NOT_ACCURATE F1", "value": "0.43", "unit": "F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 20 sentences / N_ACC", "column": "F1"},
+      {"label": "MultiVerS Top-20 IRRELEVANT F1", "value": "0.42", "unit": "F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 20 sentences / IRR", "column": "F1"}
+    ],
+    "spans": [
+      {"text": "Top 20 sentences ACC 0.69 N_ACC 0.43 0.59/0.52 IRR 0.42", "pdf_page": 6},
+      {"text": "The best MultiVerS model (top-20) yielded the highest F1 for the NOT_ACCURATE class (0.43) and the second highest F1 for the IRRELEVANT class after GPT-4 (0.42 versus 0.48).", "pdf_page": 6},
+      {"text": "However, the differences of model performances from the baseline were not statistically significant.", "pdf_page": 5}
+    ], "multi_page": true, "confidence": "high", "notes": "Table 4 shows Top 5 sentences and Top 20 sentences + annotated evidence also tied at 0.43 NOT_ACCURATE F1; GPT-4 achieved higher micro-F1 (0.65), ACCURATE F1 (0.80), and IRRELEVANT F1 (0.48)."},
+   {"id": "F8", "tier": "primary", "tier_reason": "Reports fine-tuned MultiVerS citation accuracy classification performance when adding annotated evidence sentences during training.", "answers_QUE": ["Q1", "Q2", "Q3"], "supports": [], "section": "Results", "statement": "Using the top 20 retrieved sentences plus annotated evidence during training, fine-tuned MultiVerS achieved 0.58 micro-F1 and 0.50 macro-F1 (class F1: 0.69 ACCURATE, 0.43 NOT_ACCURATE, and 0.38 IRRELEVANT), with no statistically significant difference from the baseline.", "P": "Biomedical citation instances from PMC-OA citing 100 highly-cited reference articles (test split size Not reported)", "I": "Fine-tuned MultiVerS with citance, top 20 BM25 + MonoT5 retrieved sentences, and annotated evidence sentences in training only", "C": "Baseline fine-tuned MultiVerS using title and abstract (McNemar's test) and human-annotated three-way accuracy labels", "O": "Per-class F1, micro-averaged F1, macro-averaged F1, and statistical significance via McNemar's test", "S": "Experimental benchmark evaluation on a manually annotated corpus", "T": "Not reported",
+    "numbers": [
+      {"label": "Number of retrieved evidence sentences", "value": "20", "unit": "sentences", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 20 sentences + annotated evidence", "column": "Evidence input"},
+      {"label": "MultiVerS Top-20 + annotated micro-F1", "value": "0.58", "unit": "micro-F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 20 sentences + annotated evidence", "column": "Micro/Macro-F1"},
+      {"label": "MultiVerS Top-20 + annotated macro-F1", "value": "0.50", "unit": "macro-F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 20 sentences + annotated evidence", "column": "Micro/Macro-F1"},
+      {"label": "MultiVerS Top-20 + annotated ACCURATE F1", "value": "0.69", "unit": "F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 20 sentences + annotated evidence / ACC", "column": "F1"},
+      {"label": "MultiVerS Top-20 + annotated NOT_ACCURATE F1", "value": "0.43", "unit": "F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 20 sentences + annotated evidence / N_ACC", "column": "F1"},
+      {"label": "MultiVerS Top-20 + annotated IRRELEVANT F1", "value": "0.38", "unit": "F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Top 20 sentences + annotated evidence / IRR", "column": "F1"}
+    ],
+    "spans": [
+      {"text": "Top 20 sentences + annotated evidence ACC 0.69 N_ACC 0.43 0.58/0.50 IRR 0.38", "pdf_page": 6},
+      {"text": "In experiments using the top 20 sentences along with annotated evidence, annotated sentences are only used in training.", "pdf_page": 5}
+    ], "multi_page": true, "confidence": "high", "notes": "Exact p-value for McNemar's test against baseline is not reported."},
+   {"id": "F9", "tier": "primary", "tier_reason": "Evaluates GPT-3.5-turbo few-shot in-context learning on three-way citation accuracy classification against MultiVerS models.", "answers_QUE": ["Q1", "Q2", "Q3"], "supports": [], "section": "Results", "statement": "Using 4-shot in-context learning with the top 5 retrieved sentences, GPT-3.5-turbo achieved 0.57 micro-F1 and 0.38 macro-F1 (class F1: 0.73 ACCURATE, 0.05 NOT_ACCURATE, and 0.34 IRRELEVANT), with no statistically significant difference from the MultiVerS models.", "P": "Biomedical citation instances from PMC-OA citing 100 highly-cited reference articles (test split size Not reported)", "I": "GPT-3.5-turbo-0613 with 4-shot chain-of-thought prompt, citance, and top 5 BM25 + MonoT5 retrieved evidence sentences", "C": "Fine-tuned MultiVerS models (McNemar's test), GPT-4, and human-annotated three-way accuracy labels", "O": "Per-class F1, micro-averaged F1, macro-averaged F1, and statistical significance via McNemar's test", "S": "Experimental benchmark evaluation on a manually annotated corpus", "T": "February 2024",
+    "numbers": [
+      {"label": "Number of in-context demonstrations", "value": "4", "unit": "demonstrations", "pdf_page": 5, "table_or_figure": "None", "row": "Not applicable", "column": "Not applicable"},
+      {"label": "Number of retrieved evidence sentences", "value": "5", "unit": "sentences", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Footnote", "column": "Not applicable"},
+      {"label": "GPT-3.5-turbo micro-F1", "value": "0.57", "unit": "micro-F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "GPT-3.5-turbo", "column": "Micro/Macro-F1"},
+      {"label": "GPT-3.5-turbo macro-F1", "value": "0.38", "unit": "macro-F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "GPT-3.5-turbo", "column": "Micro/Macro-F1"},
+      {"label": "GPT-3.5-turbo ACCURATE F1", "value": "0.73", "unit": "F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "GPT-3.5-turbo / ACC", "column": "F1"},
+      {"label": "GPT-3.5-turbo NOT_ACCURATE F1", "value": "0.05", "unit": "F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "GPT-3.5-turbo / N_ACC", "column": "F1"},
+      {"label": "GPT-3.5-turbo IRRELEVANT F1", "value": "0.34", "unit": "F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "GPT-3.5-turbo / IRR", "column": "F1"}
+    ],
+    "spans": [
+      {"text": "GPT-3.5-turbo ACC 0.73 N_ACC 0.05 0.57/0.38 IRR 0.34", "pdf_page": 6},
+      {"text": "The differences between GPT-3.5-turbo and the MultiverS models were not statistically significant.", "pdf_page": 6}
+    ], "multi_page": true, "confidence": "high", "notes": "Top 5 sentences were used due to computational costs; exact p-values for McNemar's test are not reported."},
+   {"id": "F10", "tier": "primary", "tier_reason": "Evaluates GPT-4 few-shot in-context learning on three-way citation accuracy classification against MultiVerS models.", "answers_QUE": ["Q1", "Q2", "Q3"], "supports": [], "section": "Results", "statement": "Using 4-shot in-context learning with the top 5 retrieved sentences, GPT-4 achieved 0.65 micro-F1 and 0.45 macro-F1 (class F1: 0.80 ACCURATE with 0.90 recall, 0.09 NOT_ACCURATE, and 0.48 IRRELEVANT), differing statistically significantly from both baseline MultiVerS (McNemar's test, P <= .001) and the best MultiVerS model (P <= .05).", "P": "Biomedical citation instances from PMC-OA citing 100 highly-cited reference articles (test split size Not reported)", "I": "GPT-4 with 4-shot chain-of-thought prompt, citance, and top 5 BM25 + MonoT5 retrieved evidence sentences", "C": "Baseline MultiVerS (title+abstract), best MultiVerS model (top-20), GPT-3.5-turbo, and human-annotated three-way accuracy labels", "O": "Per-class F1, ACCURATE recall, micro-averaged F1, macro-averaged F1, and statistical significance via McNemar's test", "S": "Experimental benchmark evaluation on a manually annotated corpus", "T": "February 2024",
+    "numbers": [
+      {"label": "Number of in-context demonstrations", "value": "4", "unit": "demonstrations", "pdf_page": 5, "table_or_figure": "None", "row": "Not applicable", "column": "Not applicable"},
+      {"label": "Number of retrieved evidence sentences", "value": "5", "unit": "sentences", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Footnote", "column": "Not applicable"},
+      {"label": "GPT-4 micro-F1", "value": "0.65", "unit": "micro-F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "GPT-4", "column": "Micro/Macro-F1"},
+      {"label": "GPT-4 macro-F1", "value": "0.45", "unit": "macro-F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "GPT-4", "column": "Micro/Macro-F1"},
+      {"label": "GPT-4 ACCURATE F1", "value": "0.80", "unit": "F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "GPT-4 / ACC", "column": "F1"},
+      {"label": "GPT-4 ACCURATE recall", "value": "0.90", "unit": "recall", "pdf_page": 6, "table_or_figure": "None", "row": "Not applicable", "column": "Not applicable"},
+      {"label": "GPT-4 NOT_ACCURATE F1", "value": "0.09", "unit": "F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "GPT-4 / N_ACC", "column": "F1"},
+      {"label": "GPT-4 IRRELEVANT F1", "value": "0.48", "unit": "F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "GPT-4 / IRR", "column": "F1"},
+      {"label": "McNemar's test P-value vs baseline MultiVerS", "value": "<=.001", "unit": "p-value", "pdf_page": 6, "table_or_figure": "None", "row": "Not applicable", "column": "Not applicable"},
+      {"label": "McNemar's test P-value vs best MultiVerS (top-20)", "value": "<=.05", "unit": "p-value", "pdf_page": 6, "table_or_figure": "None", "row": "Not applicable", "column": "Not applicable"}
+    ],
+    "spans": [
+      {"text": "GPT-4 ACC 0.80 N_ACC 0.09 0.65/0.45 IRR 0.48", "pdf_page": 6},
+      {"text": "GPT-4 has a strong performance with 0.80 F1 score and 0.90 recall.", "pdf_page": 6},
+      {"text": "The performance differences between GPT-4 and the baseline MultiVerS and the best MultiVers model (top-20) were statistically significant (McNemar’s test: P ≤ .001 and P ≤ .05, respectively).", "pdf_page": 6}
+    ], "multi_page": true, "confidence": "high", "notes": "GPT-4 achieved the highest micro-F1, ACCURATE F1, and IRRELEVANT F1 among non-oracle models, but very low NOT_ACCURATE F1 (0.09); specific GPT-4 snapshot version is not reported."},
+   {"id": "F11", "tier": "secondary", "tier_reason": "Sensitivity analysis of evidence sentence retrieval to ground-truth and full-context query formulations.", "answers_QUE": [], "supports": ["F3"], "section": "Results", "statement": "For evidence sentence retrieval with BM25 + MonoT5, querying with ground truth citation context achieved 0.09 Recall@1, 0.29 Recall@5, 0.41 Recall@10, 0.54 Recall@20, and 0.31 MRR, while querying with full context achieved 0.10 Recall@1, 0.31 Recall@5, 0.44 Recall@10, 0.55 Recall@20, and 0.33 MRR.", "P": "Citation-reference article pairs from PMC-OA biomedical publications (test split size Not reported)", "I": "BM25 + MonoT5 reranker queried with ground truth citation context or full context (ground truth context plus intervening sentences)", "C": "BM25 + MonoT5 reranker queried with citance only", "O": "Recall@1, Recall@5, Recall@10, Recall@20, and MRR", "S": "Experimental query-sensitivity ablation on a manually annotated corpus", "T": "Not reported",
+    "numbers": [
+      {"label": "Ground truth context Recall@1", "value": "0.09", "unit": "recall", "pdf_page": 6, "table_or_figure": "Table 3", "row": "Recall@1", "column": "Ground truth context"},
+      {"label": "Ground truth context Recall@5", "value": "0.29", "unit": "recall", "pdf_page": 6, "table_or_figure": "Table 3", "row": "Recall@5", "column": "Ground truth context"},
+      {"label": "Ground truth context Recall@10", "value": "0.41", "unit": "recall", "pdf_page": 6, "table_or_figure": "Table 3", "row": "Recall@10", "column": "Ground truth context"},
+      {"label": "Ground truth context Recall@20", "value": "0.54", "unit": "recall", "pdf_page": 6, "table_or_figure": "Table 3", "row": "Recall@20", "column": "Ground truth context"},
+      {"label": "Ground truth context MRR", "value": "0.31", "unit": "MRR", "pdf_page": 6, "table_or_figure": "Table 3", "row": "MRR", "column": "Ground truth context"},
+      {"label": "Full context Recall@1", "value": "0.10", "unit": "recall", "pdf_page": 6, "table_or_figure": "Table 3", "row": "Recall@1", "column": "Full context"},
+      {"label": "Full context Recall@5", "value": "0.31", "unit": "recall", "pdf_page": 6, "table_or_figure": "Table 3", "row": "Recall@5", "column": "Full context"},
+      {"label": "Full context Recall@10", "value": "0.44", "unit": "recall", "pdf_page": 6, "table_or_figure": "Table 3", "row": "Recall@10", "column": "Full context"},
+      {"label": "Full context Recall@20", "value": "0.55", "unit": "recall", "pdf_page": 6, "table_or_figure": "Table 3", "row": "Recall@20", "column": "Full context"},
+      {"label": "Full context MRR", "value": "0.33", "unit": "MRR", "pdf_page": 6, "table_or_figure": "Table 3", "row": "MRR", "column": "Full context"}
+    ],
+    "spans": [
+      {"text": "Using different queries did not have a significant impact on the retrieval results, although using the full context performs slightly better.", "pdf_page": 5},
+      {"text": "Recall@20 0.54 0.53 0.55", "pdf_page": 6},
+      {"text": "MRR 0.31 0.32 0.33", "pdf_page": 6}
+    ], "multi_page": true, "confidence": "high", "notes": "No formal statistical test is reported for the query comparison in Table 3."},
+   {"id": "F12", "tier": "secondary", "tier_reason": "Oracle upper-bound analysis quantifying how much imperfect evidence sentence retrieval limits MultiVerS classification performance.", "answers_QUE": [], "supports": ["F3", "F4", "F5", "F6", "F7", "F8"], "section": "Results", "statement": "An oracle MultiVerS model using gold evidence sentences with the citance achieved 0.73 micro-F1 and 0.75 macro-F1 (class F1: 0.79 ACCURATE, 0.52 NOT_ACCURATE, and 0.93 IRRELEVANT), 14 and 23 percentage points higher in micro-F1 and macro-F1 than the best non-oracle MultiVerS model.", "P": "Biomedical citation instances from PMC-OA citing 100 highly-cited reference articles (test split size Not reported)", "I": "Fine-tuned MultiVerS using citance and human-annotated gold evidence sentences (oracle)", "C": "Non-oracle MultiVerS models using automatically retrieved evidence sentences", "O": "Per-class F1, micro-averaged F1, macro-averaged F1, and percentage-point gain over top-20 MultiVerS", "S": "Oracle upper-bound benchmark experiment", "T": "Not reported",
+    "numbers": [
+      {"label": "Oracle (gold evidence) micro-F1", "value": "0.73", "unit": "micro-F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Oracle (gold evidence)", "column": "Micro/Macro-F1"},
+      {"label": "Oracle (gold evidence) macro-F1", "value": "0.75", "unit": "macro-F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Oracle (gold evidence)", "column": "Micro/Macro-F1"},
+      {"label": "Oracle (gold evidence) ACCURATE F1", "value": "0.79", "unit": "F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Oracle (gold evidence) / ACC", "column": "F1"},
+      {"label": "Oracle (gold evidence) NOT_ACCURATE F1", "value": "0.52", "unit": "F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Oracle (gold evidence) / N_ACC", "column": "F1"},
+      {"label": "Oracle (gold evidence) IRRELEVANT F1", "value": "0.93", "unit": "F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Oracle (gold evidence) / IRR", "column": "F1"},
+      {"label": "Micro-F1 gain over top-20 MultiVerS", "value": "14", "unit": "percentage points", "pdf_page": 7, "table_or_figure": "None", "row": "Not applicable", "column": "Not applicable"},
+      {"label": "Macro-F1 gain over top-20 MultiVerS", "value": "23", "unit": "percentage points", "pdf_page": 7, "table_or_figure": "None", "row": "Not applicable", "column": "Not applicable"}
+    ],
+    "spans": [
+      {"text": "Oracle (gold evidence) ACC 0.79 N_ACC 0.52 0.73/0.75 IRR 0.93", "pdf_page": 6},
+      {"text": "Using gold evidence sentences (oracle in Table 4) yields 14% and 23% points higher micro- and macro-F1, respectively.", "pdf_page": 7}
+    ], "multi_page": true, "confidence": "high", "notes": "Percentage-point differences compare 0.73 vs 0.59 micro-F1 and 0.75 vs 0.52 macro-F1."},
+   {"id": "F13", "tier": "secondary", "tier_reason": "Oracle upper-bound analysis showing the additional benefit of gold span-level citation context alongside gold evidence sentences.", "answers_QUE": [], "supports": ["F1", "F4", "F5", "F6", "F7", "F8"], "section": "Results", "statement": "An oracle MultiVerS model using both gold citation contexts and gold evidence sentences achieved 0.75 micro-F1 and 0.78 macro-F1 (class F1: 0.80 ACCURATE, 0.57 NOT_ACCURATE, and 0.96 IRRELEVANT).", "P": "Biomedical citation instances from PMC-OA citing 100 highly-cited reference articles (test split size Not reported)", "I": "Fine-tuned MultiVerS using human-annotated gold citation contexts and gold evidence sentences (oracle)", "C": "Oracle MultiVerS with citance plus gold evidence and non-oracle MultiVerS models", "O": "Per-class F1, micro-averaged F1, and macro-averaged F1", "S": "Oracle upper-bound benchmark experiment", "T": "Not reported",
+    "numbers": [
+      {"label": "Oracle (gold citation + gold evidence) micro-F1", "value": "0.75", "unit": "micro-F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Oracle (gold citation + gold evidence)", "column": "Micro/Macro-F1"},
+      {"label": "Oracle (gold citation + gold evidence) macro-F1", "value": "0.78", "unit": "macro-F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Oracle (gold citation + gold evidence)", "column": "Micro/Macro-F1"},
+      {"label": "Oracle (gold citation + gold evidence) ACCURATE F1", "value": "0.80", "unit": "F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Oracle (gold citation + gold evidence) / ACC", "column": "F1"},
+      {"label": "Oracle (gold citation + gold evidence) NOT_ACCURATE F1", "value": "0.57", "unit": "F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Oracle (gold citation + gold evidence) / N_ACC", "column": "F1"},
+      {"label": "Oracle (gold citation + gold evidence) IRRELEVANT F1", "value": "0.96", "unit": "F1", "pdf_page": 6, "table_or_figure": "Table 4", "row": "Oracle (gold citation + gold evidence) / IRR", "column": "F1"}
+    ],
+    "spans": [
+      {"text": "Oracle (gold citation + gold evidence) ACC 0.80 N_ACC 0.57 0.75/0.78 IRR 0.96", "pdf_page": 6},
+      {"text": "while the model that also used gold citation contexts provided further improvement: 0.75 micro-F1 and 0.78 macro-F1.", "pdf_page": 6}
+    ], "multi_page": false, "confidence": "high", "notes": "Gold citation contexts can be spans shorter than a sentence."},
+   {"id": "F14", "tier": "secondary", "tier_reason": "Failure analysis linking downstream citation accuracy prediction correctness to whether the sentence retriever found gold evidence sentences.", "answers_QUE": [], "supports": ["F3", "F7"], "section": "Discussion", "statement": "In error analysis of model predictions, 63% of predictions were correct when at least some gold evidence sentences were retrieved by the sentence retriever, compared with 51% correct when no gold evidence sentence was retrieved.", "P": "Model predictions on citation accuracy test instances (subgroup counts Not reported)", "I": "Cases where BM25 + MonoT5 retrieved at least one gold evidence sentence", "C": "Cases where BM25 + MonoT5 retrieved no gold evidence sentences", "O": "Percentage of correct citation accuracy label predictions", "S": "Post-hoc error analysis of benchmark predictions", "T": "Not reported",
+    "numbers": [
+      {"label": "Accuracy when some gold evidence sentences retrieved", "value": "63", "unit": "%", "pdf_page": 7, "table_or_figure": "None", "row": "Not applicable", "column": "Not applicable"},
+      {"label": "Accuracy when no gold evidence sentence retrieved", "value": "51", "unit": "%", "pdf_page": 7, "table_or_figure": "None", "row": "Not applicable", "column": "Not applicable"}
+    ],
+    "spans": [
+      {"text": "Examining the model predictions, we find that in cases where some gold evidence sentences are retrieved by the sentence retriever, 63% of the predictions are correct. On the other hand, when no gold evidence sentence is retrieved, 51% are correctly predicted, which suggests that a trained sentence retriever could further improve the results.", "pdf_page": 7}
+    ], "multi_page": false, "confidence": "high", "notes": "The paper does not explicitly specify subgroup sample sizes or whether this analysis used the top-20 MultiVerS model specifically, though it follows discussion of top-20 retrieval."},
+   {"id": "F15", "tier": "secondary", "tier_reason": "Describes the size and annotation density of the benchmark corpus underlying all model evaluations.", "answers_QUE": [], "supports": ["F1", "F2", "F3", "F4", "F5", "F6", "F7", "F8", "F9", "F10"], "section": "Results", "statement": "The annotated corpus contains 3063 citation instances across 100 reference articles, corresponding to 3420 citation context sentences (1.12 per citation) and 3791 evidence sentences (1.24 per citation).", "P": "100 highly-cited PMC-OA biomedical reference articles and full-text PMC-OA articles citing them", "I": "Manual multi-phase annotation by five life sciences students using brat", "C": "Not applicable", "O": "Counts of annotated citation instances, citation context sentences, and evidence sentences", "S": "Corpus construction and descriptive analysis", "T": "Not reported",
+    "numbers": [
+      {"label": "Total annotated citation instances", "value": "3063", "unit": "citations", "pdf_page": 5, "table_or_figure": "None", "row": "Not applicable", "column": "Not applicable"},
+      {"label": "Reference articles annotated", "value": "100", "unit": "articles", "pdf_page": 2, "table_or_figure": "None", "row": "Not applicable", "column": "Not applicable"},
+      {"label": "Total citation context sentences", "value": "3420", "unit": "sentences", "pdf_page": 5, "table_or_figure": "None", "row": "Not applicable", "column": "Not applicable"},
+      {"label": "Mean citation context sentences per citation", "value": "1.12", "unit": "sentences/citation", "pdf_page": 5, "table_or_figure": "None", "row": "Not applicable", "column": "Not applicable"},
+      {"label": "Total evidence sentences", "value": "3791", "unit": "sentences", "pdf_page": 5, "table_or_figure": "None", "row": "Not applicable", "column": "Not applicable"},
+      {"label": "Mean evidence sentences per citation", "value": "1.24", "unit": "sentences/citation", "pdf_page": 5, "table_or_figure": "None", "row": "Not applicable", "column": "Not applicable"}
+    ],
+    "spans": [
+      {"text": "A total of 3063 citation instances corresponding 3420 citation context sentences and 3791 evidence sentences were annotated (1.12 context and 1.24 evidence sentences per citation).", "pdf_page": 5},
+      {"text": "We collected 100 highly-cited research articles available in full text from the PubMed Central Open Access Subset (PMC-OA) to form our reference article set.", "pdf_page": 2}
+    ], "multi_page": true, "confidence": "high", "notes": "None."},
+   {"id": "F16", "tier": "secondary", "tier_reason": "Reports class balance and prevalence of fine-grained citation accuracy error categories in the evaluation corpus.", "answers_QUE": [], "supports": ["F4", "F5", "F6", "F7", "F8", "F9", "F10"], "section": "Results", "statement": "Across the 3063 annotated citations, 1863 (60.82%) were ACCURATE and 1200 (39.18%) had errors, comprising 552 (18.02%) MAJOR errors (92 [3.00%] CONTRADICT, 243 [7.93%] NOT_SUBSTANTIATE, 217 [7.08%] IRRELEVANT) and 648 (21.16%) MINOR errors (38 [1.24%] MISQUOTE, 111 [3.62%] OVERSIMPLIFY, 82 [2.68%] INDIRECT, 417 [13.61%] ETIQUETTE).", "P": "3063 annotated biomedical citation instances across 100 PMC-OA reference articles", "I": "Manual fine-grained citation accuracy annotation into eight categories", "C": "Not applicable", "O": "Counts and percentages of accurate citations and major/minor error categories", "S": "Descriptive corpus analysis", "T": "Not reported",
+    "numbers": [
+      {"label": "Total citations", "value": "3063", "unit": "citations", "pdf_page": 5, "table_or_figure": "Table 1", "row": "Total", "column": "Total"},
+      {"label": "ACCURATE count", "value": "1863", "unit": "citations", "pdf_page": 5, "table_or_figure": "Table 1", "row": "ACCURATE", "column": "Total"},
+      {"label": "ACCURATE percentage", "value": "60.82", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 1", "row": "ACCURATE", "column": "Percentage"},
+      {"label": "Total errors count", "value": "1200", "unit": "citations", "pdf_page": 5, "table_or_figure": "Table 1", "row": "Total errors", "column": "Total"},
+      {"label": "Total errors percentage", "value": "39.18", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 1", "row": "Total errors", "column": "Percentage"},
+      {"label": "MAJOR errors count", "value": "552", "unit": "citations", "pdf_page": 5, "table_or_figure": "Table 1", "row": "MAJOR", "column": "Total"},
+      {"label": "MAJOR errors percentage", "value": "18.02", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 1", "row": "MAJOR", "column": "Percentage"},
+      {"label": "CONTRADICT count", "value": "92", "unit": "citations", "pdf_page": 5, "table_or_figure": "Table 1", "row": "CONTRADICT", "column": "Total"},
+      {"label": "CONTRADICT percentage", "value": "3.00", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 1", "row": "CONTRADICT", "column": "Percentage"},
+      {"label": "NOT_SUBSTANTIATE count", "value": "243", "unit": "citations", "pdf_page": 5, "table_or_figure": "Table 1", "row": "NOT_SUBSTANTIATE", "column": "Total"},
+      {"label": "NOT_SUBSTANTIATE percentage", "value": "7.93", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 1", "row": "NOT_SUBSTANTIATE", "column": "Percentage"},
+      {"label": "IRRELEVANT count", "value": "217", "unit": "citations", "pdf_page": 5, "table_or_figure": "Table 1", "row": "IRRELEVANT", "column": "Total"},
+      {"label": "IRRELEVANT percentage", "value": "7.08", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 1", "row": "IRRELEVANT", "column": "Percentage"},
+      {"label": "MINOR errors count", "value": "648", "unit": "citations", "pdf_page": 5, "table_or_figure": "Table 1", "row": "MINOR", "column": "Total"},
+      {"label": "MINOR errors percentage", "value": "21.16", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 1", "row": "MINOR", "column": "Percentage"},
+      {"label": "MISQUOTE count", "value": "38", "unit": "citations", "pdf_page": 5, "table_or_figure": "Table 1", "row": "MISQUOTE", "column": "Total"},
+      {"label": "MISQUOTE percentage", "value": "1.24", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 1", "row": "MISQUOTE", "column": "Percentage"},
+      {"label": "OVERSIMPLIFY count", "value": "111", "unit": "citations", "pdf_page": 5, "table_or_figure": "Table 1", "row": "OVERSIMPLIFY", "column": "Total"},
+      {"label": "OVERSIMPLIFY percentage", "value": "3.62", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 1", "row": "OVERSIMPLIFY", "column": "Percentage"},
+      {"label": "INDIRECT count", "value": "82", "unit": "citations", "pdf_page": 5, "table_or_figure": "Table 1", "row": "INDIRECT", "column": "Total"},
+      {"label": "INDIRECT percentage", "value": "2.68", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 1", "row": "INDIRECT", "column": "Percentage"},
+      {"label": "ETIQUETTE count", "value": "417", "unit": "citations", "pdf_page": 5, "table_or_figure": "Table 1", "row": "ETIQUETTE", "column": "Total"},
+      {"label": "ETIQUETTE percentage", "value": "13.61", "unit": "%", "pdf_page": 5, "table_or_figure": "Table 1", "row": "ETIQUETTE", "column": "Percentage"}
+    ],
+    "spans": [
+      {"text": "ACCURATE 1863 60.82", "pdf_page": 5},
+      {"text": "MAJOR 552 18.02 CONTRADICT 92 3.00 NOT_SUBSTANTIATE 243 7.93 IRRELEVANT 217 7.08", "pdf_page": 5},
+      {"text": "MINOR 648 21.16 MISQUOTE 38 1.24 OVERSIMPLIFY 111 3.62 INDIRECT 82 2.68 ETIQUETTE 417 13.61", "pdf_page": 5},
+      {"text": "Total errors 1200 39.18 Total 3063 100", "pdf_page": 5}
+    ], "multi_page": false, "confidence": "high", "notes": "None."},
+   {"id": "F17", "tier": "secondary", "tier_reason": "Reports human inter-annotator reliability for the citation context identification gold standard.", "answers_QUE": [], "supports": ["F1", "F2"], "section": "Results", "statement": "Across the first 30 reference articles in the first two annotation phases, average pairwise inter-annotator agreement for citation context annotation was high (Cohen's kappa = 0.96).", "P": "Citations to the first 30 reference articles annotated in phases one and two", "I": "Sentence-level citation context annotation by five human annotators", "C": "Pairwise agreement among the five annotators", "O": "Average pairwise Cohen's kappa", "S": "Inter-annotator reliability study", "T": "Not reported",
+    "numbers": [
+      {"label": "Reference articles evaluated for IAA", "value": "30", "unit": "articles", "pdf_page": 5, "table_or_figure": "None", "row": "Not applicable", "column": "Not applicable"},
+      {"label": "Citation context average pairwise Cohen's kappa", "value": "0.96", "unit": "Cohen's kappa", "pdf_page": 5, "table_or_figure": "None", "row": "Not applicable", "column": "Not applicable"}
+    ],
+    "spans": [
+      {"text": "We calculated average pairwise inter-annotator agreement using Cohen’s κ for citation context, evidence sentence, and citation accuracy annotations over the first two phases of annotation (30 reference articles).", "pdf_page": 5},
+      {"text": "We obtained high agreement on citation context annotation (κ = 0.96), as expected, as the agreement was measured at the sentence level and in most cases, citation context sentences are simply the citances.", "pdf_page": 5}
+    ], "multi_page": false, "confidence": "high", "notes": "Phase-by-phase breakdown of citation context kappa is not reported."},
+   {"id": "F18", "tier": "secondary", "tier_reason": "Reports human inter-annotator reliability for evidence sentence annotation, qualifying retrieval and classification benchmarks.", "answers_QUE": [], "supports": ["F3", "F4", "F5", "F6", "F7", "F8", "F9", "F10"], "section": "Results", "statement": "Across the first 30 reference articles, average pairwise Cohen's kappa for evidence sentence annotation improved from 0.20 in the first phase to 0.37 in the second phase.", "P": "Citations to the first 30 reference articles (10 in phase one, 20 in phase two)", "I": "Sentence-level evidence segment annotation by five human annotators", "C": "Pairwise agreement among the five annotators across phases one and two", "O": "Average pairwise Cohen's kappa", "S": "Inter-annotator reliability study", "T": "Not reported",
+    "numbers": [
+      {"label": "Reference articles evaluated for IAA", "value": "30", "unit": "articles", "pdf_page": 5, "table_or_figure": "None", "row": "Not applicable", "column": "Not applicable"},
+      {"label": "Evidence sentence phase 1 Cohen's kappa", "value": "0.20", "unit": "Cohen's kappa", "pdf_page": 5, "table_or_figure": "None", "row": "Not applicable", "column": "Not applicable"},
+      {"label": "Evidence sentence phase 2 Cohen's kappa", "value": "0.37", "unit": "Cohen's kappa", "pdf_page": 5, "table_or_figure": "None", "row": "Not applicable", "column": "Not applicable"}
+    ],
+    "spans": [
+      {"text": "Agreement was lower on evidence sentence and accuracy label annotations, although the agreement improved in the second phase to fair agreement levels (evidence sentence: 0.20 in the first phase to 0.37 in the second; accuracy labels: 0.18–0.31).", "pdf_page": 5}
+    ], "multi_page": false, "confidence": "high", "notes": "Paragraph- or section-level annotations were expanded to all constituent sentences for sentence-level agreement calculation."},
+   {"id": "F19", "tier": "secondary", "tier_reason": "Reports human inter-annotator reliability for citation accuracy labels, qualifying the ground truth used to evaluate NLP models.", "answers_QUE": [], "supports": ["F4", "F5", "F6", "F7", "F8", "F9", "F10"], "section": "Results", "statement": "Across the first 30 reference articles, average pairwise Cohen's kappa for citation accuracy label annotation improved from 0.18 in the first phase to 0.31 in the second phase.", "P": "Citations to the first 30 reference articles (10 in phase one, 20 in phase two)", "I": "Fine-grained citation accuracy label annotation by five human annotators", "C": "Pairwise agreement among the five annotators across phases one and two", "O": "Average pairwise Cohen's kappa", "S": "Inter-annotator reliability study", "T": "Not reported",
+    "numbers": [
+      {"label": "Reference articles evaluated for IAA", "value": "30", "unit": "articles", "pdf_page": 5, "table_or_figure": "None", "row": "Not applicable", "column": "Not applicable"},
+      {"label": "Accuracy label phase 1 Cohen's kappa", "value": "0.18", "unit": "Cohen's kappa", "pdf_page": 5, "table_or_figure": "None", "row": "Not applicable", "column": "Not applicable"},
+      {"label": "Accuracy label phase 2 Cohen's kappa", "value": "0.31", "unit": "Cohen's kappa", "pdf_page": 5, "table_or_figure": "None", "row": "Not applicable", "column": "Not applicable"}
+    ],
+    "spans": [
+      {"text": "Agreement was lower on evidence sentence and accuracy label annotations, although the agreement improved in the second phase to fair agreement levels (evidence sentence: 0.20 in the first phase to 0.37 in the second; accuracy labels: 0.18–0.31).", "pdf_page": 5}
+    ], "multi_page": false, "confidence": "high", "notes": "Agreement for the consolidated three-way label scheme used in NLP modeling is not separately reported."},
+   {"id": "F20", "tier": "tertiary", "tier_reason": "Descriptive statistics of citation and citing-article counts per reference article in the corpus.", "answers_QUE": [], "supports": [], "section": "Results", "statement": "Across the 100 reference articles, the median number of annotated citations per reference article was 27 (range: 11–74, IQR: 8.25) and the median number of citing articles per reference article was 22 (range: 5–29, IQR: 6).", "P": "100 highly-cited PMC-OA biomedical reference articles", "I": "Manual corpus sampling and annotation", "C": "Not applicable", "O": "Median, range, and IQR of citations and citing articles per reference article", "S": "Descriptive corpus analysis", "T": "Not reported",
+    "numbers": [
+      {"label": "Reference articles", "value": "100", "unit": "articles", "pdf_page": 2, "table_or_figure": "None", "row": "Not applicable", "column": "Not applicable"},
+      {"label": "Median citations per reference article", "value": "27", "unit": "citations", "pdf_page": 5, "table_or_figure": "None", "row": "Not applicable", "column": "Not applicable"},
+      {"label": "Minimum citations per reference article", "value": "11", "unit": "citations", "pdf_page": 5, "table_or_figure": "None", "row": "Not applicable", "column": "Not applicable"},
+      {"label": "Maximum citations per reference article", "value": "74", "unit": "citations", "pdf_page": 5, "table_or_figure": "None", "row": "Not applicable", "column": "Not applicable"},
+      {"label": "IQR citations per reference article", "value": "8.25", "unit": "citations", "pdf_page": 5, "table_or_figure": "None", "row": "Not applicable", "column": "Not applicable"},
+      {"label": "Median citing articles per reference article", "value": "22", "unit": "articles", "pdf_page": 5, "table_or_figure": "None", "row": "Not applicable", "column": "Not applicable"},
+      {"label": "Minimum citing articles per reference article", "value": "5", "unit": "articles", "pdf_page": 5, "table_or_figure": "None", "row": "Not applicable", "column": "Not applicable"},
+      {"label": "Maximum citing articles per reference article", "value": "29", "unit": "articles", "pdf_page": 5, "table_or_figure": "None", "row": "Not applicable", "column": "Not applicable"},
+      {"label": "IQR citing articles per reference article", "value": "6", "unit": "articles", "pdf_page": 5, "table_or_figure": "None", "row": "Not applicable", "column": "Not applicable"}
+    ],
+    "spans": [
+      {"text": "The median number of citations per reference article was 27 (range: 11–74, IQR: 8.25). The median number of citing articles per reference article was 22 (range: 5–29, IQR: 6).", "pdf_page": 5}
+    ], "multi_page": true, "confidence": "high", "notes": "None."},
+   {"id": "F21", "tier": "tertiary", "tier_reason": "Exploratory statistical comparison of minor versus major citation error occurrence per paper in the corpus.", "answers_QUE": [], "supports": [], "section": "Results", "statement": "Per reference paper, there was a statistically significant difference between the occurrence of minor errors and major errors (Student's t-test, P = .0085).", "P": "100 highly-cited PMC-OA biomedical reference articles (3063 annotated citations)", "I": "Minor citation error occurrence per paper", "C": "Major citation error occurrence per paper", "O": "Statistical significance of per-paper difference via Student's t-test", "S": "Descriptive statistical comparison on an annotated corpus", "T": "Not reported",
+    "numbers": [
+      {"label": "Student's t-test P-value for minor vs major errors per paper", "value": ".0085", "unit": "p-value", "pdf_page": 5, "table_or_figure": "None", "row": "Not applicable", "column": "Not applicable"}
+    ],
+    "spans": [
+      {"text": "Per paper, there was a statistically significant difference between the occurrence of minor and errors (Student’s t-test, P = .0085).", "pdf_page": 5}
+    ], "multi_page": false, "confidence": "high", "notes": "The original PDF text omits the word 'major' in 'minor and errors'; per-paper means and test statistic t are not reported."},
+   {"id": "F22", "tier": "tertiary", "tier_reason": "Exploratory subgroup comparison of citation error rates between review and original reference articles.", "answers_QUE": [], "supports": [], "section": "Results", "statement": "Review articles had fewer citation errors on average than original articles (0.37 versus 0.4), although the difference was not statistically significant (Student's t-test, P = .095).", "P": "Review articles versus original articles among the 100 reference articles (subgroup sample sizes Not reported)", "I": "Review reference articles", "C": "Original reference articles", "O": "Mean citation error proportion per article and Student's t-test P-value", "S": "Exploratory subgroup comparison on an annotated corpus", "T": "Not reported",
+    "numbers": [
+      {"label": "Mean citation errors in review articles", "value": "0.37", "unit": "proportion", "pdf_page": 5, "table_or_figure": "None", "row": "Not applicable", "column": "Not applicable"},
+      {"label": "Mean citation errors in original articles", "value": "0.4", "unit": "proportion", "pdf_page": 5, "table_or_figure": "None", "row": "Not applicable", "column": "Not applicable"},
+      {"label": "Student's t-test P-value for review vs original error rate", "value": ".095", "unit": "p-value", "pdf_page": 5, "table_or_figure": "None", "row": "Not applicable", "column": "Not applicable"}
+    ],
+    "spans": [
+      {"text": "On average, review articles had fewer citation errors than original articles (0.37 versus 0.4), although the difference was not statistically significant (Student’s t-test, P = .095).", "pdf_page": 5}
+    ], "multi_page": false, "confidence": "high", "notes": "Subgroup counts of review versus original articles are not reported in the main text."},
+   {"id": "F23", "tier": "tertiary", "tier_reason": "Exploratory descriptive statistic of error-type diversity per paper across review and original articles.", "answers_QUE": [], "supports": [], "section": "Results", "statement": "The average number of error types per paper was 0.52 in review articles and 0.54 in original papers, with both ranging from 0 to 4.", "P": "Review articles versus original articles among the 100 reference articles (subgroup sample sizes Not reported)", "I": "Review reference articles", "C": "Original reference articles", "O": "Mean and range of distinct citation error types per paper", "S": "Descriptive subgroup analysis on an annotated corpus", "T": "Not reported",
+    "numbers": [
+      {"label": "Mean error types per review article", "value": "0.52", "unit": "error types/paper", "pdf_page": 5, "table_or_figure": "None", "row": "Not applicable", "column": "Not applicable"},
+      {"label": "Mean error types per original paper", "value": "0.54", "unit": "error types/paper", "pdf_page": 5, "table_or_figure": "None", "row": "Not applicable", "column": "Not applicable"},
+      {"label": "Minimum error types per paper", "value": "0", "unit": "error types/paper", "pdf_page": 5, "table_or_figure": "None", "row": "Not applicable", "column": "Not applicable"},
+      {"label": "Maximum error types per paper", "value": "4", "unit": "error types/paper", "pdf_page": 5, "table_or_figure": "None", "row": "Not applicable", "column": "Not applicable"}
+    ],
+    "spans": [
+      {"text": "The average number of error types per paper was 0.52 in review articles and 0.54 in original papers (both ranging from 0 to 4).", "pdf_page": 5}
+    ], "multi_page": false, "confidence": "high", "notes": "No statistical test is reported for this comparison."}
+ ],
+ "caveats": [
+   {"id": "V1", "section": "Limitations", "text": "Inter-annotator agreement for evidence sentence annotation and citation accuracy classification was only fair, partly because hiring topic-specific domain experts was not feasible and distinguishing related error categories involves subjectivity.", "applies_to": ["F3", "F4", "F5", "F6", "F7", "F8", "F9", "F10", "F18", "F19"], "span": {"text": "Our annotation yielded fair inter-annotator agreement for evidence sentence annotation and citation accuracy classification. Hiring annotators with specific expertise in the topic areas of the reference papers could have improved agreement, but was not feasible.", "pdf_page": 7}},
+   {"id": "V2", "section": "Limitations", "text": "NLP models were trained and evaluated on a simplified three-way classification (merging INDIRECT with ACCURATE) rather than the fine-grained eight-category annotation scheme.", "applies_to": ["F4", "F5", "F6", "F7", "F8", "F9", "F10", "F12", "F13"], "span": {"text": "We focused on a three-way classification, whereas our annotation consists of fine-grained labels.", "pdf_page": 7}},
+   {"id": "V3", "section": "Limitations", "text": "Citations whose relevant evidence appeared in tables, figures, or Supplementary Material were excluded from the corpus despite being fairly common.", "applies_to": ["F3", "F4", "F5", "F6", "F7", "F8", "F9", "F10", "F15", "F16"], "span": {"text": "We excluded cases in which the relevant evidence was in tables/figures or in Supplementary Material, which is fairly common.", "pdf_page": 7}},
+   {"id": "V4", "section": "Limitations", "text": "The study did not distinguish whether a citation was significant or perfunctory to the citing article.", "applies_to": ["F4", "F5", "F6", "F7", "F8", "F9", "F10", "F15", "F16"], "span": {"text": "We did not consider whether or not a citation is significant for the citing article; it may be less important to assess the citation accuracy if a given citation is perfunctory.", "pdf_page": 7}},
+   {"id": "V5", "section": "Discussion", "text": "Generative LLMs were restricted to the top five retrieved evidence sentences due to computational costs and only slight variations on a manual prompt were explored, so better prompting could improve NOT_ACCURATE detection.", "applies_to": ["F9", "F10"], "span": {"text": "However, we only experimented with slight variations on a manual prompt and better prompting strategies, specifically focusing on NOT_ACCURATE, could yield better results.", "pdf_page": 7}},
+   {"id": "V6", "section": "Limitations", "text": "Evidence sentence retrieval relied on an untrained pre-trained pipeline (BM25 + MonoT5) rather than a trained dense retriever, missing nearly half of annotated evidence sentences.", "applies_to": ["F3", "F4", "F5", "F6", "F7", "F8", "F9", "F10", "F14"], "span": {"text": "Based on our preliminary experiments, we decided to use a pre-trained model for sentence retrieval, but further improvements might be possible by training a dense retriever using the annotated evidence sentences.", "pdf_page": 7}},
+   {"id": "V7", "section": "Conclusions", "text": "Current model performance on citation errors is too low for practical standalone use, and future NLP tools should only serve as supplementary aids to human judgment.", "applies_to": ["F4", "F5", "F6", "F7", "F8", "F9", "F10"], "span": {"text": "Because underlying NLP models are unlikely to be perfect, such tools should be considered as supplementary aids to human judgment.", "pdf_page": 7}}
+ ],
+ "claims": [
+   {"id": "C1", "section": "Conclusions", "text": "This study presents the first publicly available annotated corpus focusing on citation quotation errors in biomedical literature along with baseline NLP models.", "answers_QUE": ["Q1", "Q3"], "supports": ["F15", "F16"], "span": {"text": "We presented the first publicly available corpus that focuses on citation quotation errors and reported NLP models for this task.", "pdf_page": 7}},
+   {"id": "C2", "section": "Discussion", "text": "Fine-tuned MultiVerS with BM25 + MonoT5 top-20 evidence retrieval is the best overall model for identifying citation errors, though overall performance on citation errors remains low and below claim verification benchmarks like SciFACT.", "answers_QUE": ["Q1", "Q2", "Q3"], "supports": ["F4", "F5", "F6", "F7", "F8", "F9", "F10"], "span": {"text": "Our results with MultiVerS are overall lower than the reported performance on claim verification datasets such as SciFACT, which underscores the challenging nature of citation accuracy classification.", "pdf_page": 7}},
+   {"id": "C3", "section": "Discussion", "text": "GPT-4 significantly outperformed GPT-3.5-turbo and beat fine-tuned MultiVerS on ACCURATE and IRRELEVANT citations, but its poor performance on NOT_ACCURATE citations renders it unsuitable for practical use.", "answers_QUE": ["Q1", "Q2", "Q3"], "supports": ["F7", "F9", "F10"], "span": {"text": "On the other hand, its performance on NOT_ACCURATE class is quite poor, which makes it unsuitable for practical use as this is arguably the most important label.", "pdf_page": 7}},
+   {"id": "C4", "section": "Discussion", "text": "Training better evidence sentence retrievers and span-level citation context classifiers could substantially improve citation accuracy classification.", "answers_QUE": ["Q1", "Q2", "Q3"], "supports": ["F1", "F3", "F12", "F13", "F14"], "span": {"text": "Using gold citation contexts in addition to gold evidence segments did improve citation accuracy classification (Table 4), suggesting that span-level citation context classification could benefit the accuracy classification task.", "pdf_page": 6}},
+   {"id": "C5", "section": "Conclusions", "text": "With further improvements, citation integrity NLP models could help authors improve citation practices and help journals screen submitted manuscripts for citation errors.", "answers_QUE": ["Q1", "Q2", "Q3"], "supports": ["F7", "F10"], "span": {"text": "While the performance of the models are not yet high for practical use, with further improvements, such models could help authors in improving their citation practices and journals in scrutinizing submitted manuscripts more effectively for citation integrity errors.", "pdf_page": 7}}
+ ],
+ "not_reported": [
+   "Exact sizes of training, validation, and test splits in the main paper",
+   "Exact GPT-4 model snapshot/version identifier",
+   "Precision and recall values for Table 4 classification models (except GPT-4 ACCURATE recall = 0.90) and for 5-shot GPT-3.5-turbo citation context classification",
+   "Exact McNemar's test p-values for non-significant comparisons",
+   "Quantitative runtime, API cost, and compute budget (only noted qualitatively as computational costs for GPT models)",
+   "Publication date range of the 100 reference articles and citing articles, and dates of corpus collection, annotation, and MultiVerS/PubMedBERT experiments",
+   "Counts of review articles versus original research articles among the 100 reference articles",
+   "Quantitative results of preliminary experiments on fine-grained error classification, MultiVerS multi-task rationale selection, and GPT-3.5-turbo fine-tuning/binary task experiments (deferred to Supplementary Material)",
+   "Inter-annotator agreement for the consolidated three-way label scheme and for phase three double-checking"
+ ]}

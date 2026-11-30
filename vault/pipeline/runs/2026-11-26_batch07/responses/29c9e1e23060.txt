@@ -1,0 +1,3 @@
+```json
+{"who_is_right": "extraction_wrong", "failure_type": "rating_not_supported_by_quote", "reason": "The only quote is the hedged 'may reduce workload for the second human rater' for PRISMA and AMSTAR, which shows no claim beyond the results and so gives no basis for a 'partial' spin rating (Sonnet's mention of PRECIS-2 and LLMs underperforming humans is not in the shown passage, though its conclusion holds without it).", "fix": "Change the spin rating to 'no' unless the extractor can supply a quote that actually overstates the results, such as an abstract or conclusion sentence claiming more than the reported agreement figures."}
+```

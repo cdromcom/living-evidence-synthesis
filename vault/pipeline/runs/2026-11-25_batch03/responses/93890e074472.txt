@@ -1,0 +1,115 @@
+{
+  "critiques": [
+    {
+      "draft": "A",
+      "node": "E-F1",
+      "problem": "“Exact human score match” does not say that a match with any one human reviewer counts. It could be read as a match with the mean human score.",
+      "evidence": "F1.O and the page 4 Results span define exact match as matching at least one human reviewer's recommendation.",
+      "severity": "major"
+    },
+    {
+      "draft": "B",
+      "node": "E-F4",
+      "problem": "“Matched human expert reviews” suggests an exact match. GPT-4o instead judged which of two generated reviews aligned more closely with the human reviews.",
+      "evidence": "F4.O defines the outcome as pairwise win, tie, and loss rates based on section-by-section alignment.",
+      "severity": "major"
+    },
+    {
+      "draft": "B",
+      "node": "E-F1",
+      "problem": "The range hides which model scored 11.5% or 23.8% and omits the two intermediate results.",
+      "evidence": "F1.numbers, Table 1, gives a separate exact-match rate for each of the four baselines.",
+      "severity": "minor"
+    },
+    {
+      "draft": "B",
+      "node": "E-F2",
+      "problem": "The statement gives errors in points but omits the scale needed to interpret them.",
+      "evidence": "F2.O specifies a normalized 1–10 recommendation scale.",
+      "severity": "minor"
+    },
+    {
+      "draft": "A",
+      "node": "E-F2",
+      "problem": "The statement omits the units and scale for the mean absolute errors.",
+      "evidence": "F2.O and F2.numbers define the errors in points on a normalized 1–10 scale.",
+      "severity": "minor"
+    },
+    {
+      "draft": "B",
+      "node": "E-F3",
+      "problem": "The page 4 quote does not show the GPT-4o or Claude-3.5-Sonnet means given in the statement.",
+      "evidence": "F3.spans includes the complete Table 2 values on page 5.",
+      "severity": "minor"
+    },
+    {
+      "draft": "A",
+      "node": "E-F3",
+      "problem": "“Scored ... like humans” is broader than the reported result, which is that the overall means were equal. The statement also omits the rating scale.",
+      "evidence": "F3.O and Table 2 report average recommendations on a normalized 1–10 scale.",
+      "severity": "minor"
+    },
+    {
+      "draft": "B",
+      "node": "E-F4",
+      "problem": "The statement singles out the loss rate against GPT-4o but omits its tie rate and the loss rates against the other models. Report win rates consistently across comparators.",
+      "evidence": "F4.numbers, Figure 2, reports wins, ties, and losses for all four comparisons.",
+      "severity": "minor"
+    },
+    {
+      "draft": "A",
+      "node": "E-F1",
+      "problem": "The statement is 248 characters, one over the limit. It also renders the reported 14.0% as 14%.",
+      "evidence": "Draft A lint flags the length and numeric formatting; F1.numbers reports 14.0% in Table 1.",
+      "severity": "minor"
+    }
+  ],
+  "revised": {
+    "nodes": [
+      {
+        "id": "E-F1",
+        "type": "EVD",
+        "source_id": "F1",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3", "Q-Q4"],
+        "supports_EVD": [],
+        "statement": "On 400 NeurIPS and ICLR papers, OpenReviewer exactly matched at least one human reviewer's score on 55.5% of papers, vs. GPT-4o (23.8%), Claude-3.5-Sonnet (15.5%), Llama-3.1-8B-Instruct (14.0%) and Llama-3.1-70B-Instruct (11.5%).",
+        "quote": "Llama-3.1-8B-Instruct 14.0 2.95 ± 1.19\nLlama-3.1-70B-Instruct 11.5 3.03 ± 1.34\nClaude-3.5-Sonnet 15.5 2.77 ± 1.27\nGPT-4o (2024-11-20) 23.8 2.34 ± 1.17\nOpenReviewer 55.5 0.96 ± 0.85",
+        "page": "4"
+      },
+      {
+        "id": "E-F2",
+        "type": "EVD",
+        "source_id": "F2",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3", "Q-Q4"],
+        "supports_EVD": [],
+        "statement": "On 400 papers, mean absolute error from mean human scores (1–10 scale) was 0.96 for OpenReviewer, 2.34 for GPT-4o, 2.77 for Claude-3.5-Sonnet, 2.95 for Llama-3.1-8B-Instruct and 3.03 for Llama-3.1-70B-Instruct.",
+        "quote": "Llama-3.1-8B-Instruct 14.0 2.95 ± 1.19\nLlama-3.1-70B-Instruct 11.5 3.03 ± 1.34\nClaude-3.5-Sonnet 15.5 2.77 ± 1.27\nGPT-4o (2024-11-20) 23.8 2.34 ± 1.17\nOpenReviewer 55.5 0.96 ± 0.85",
+        "page": "4"
+      },
+      {
+        "id": "E-F3",
+        "type": "EVD",
+        "source_id": "F3",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3", "Q-Q4"],
+        "supports_EVD": [],
+        "statement": "On 400 papers, OpenReviewer and human reviewers both averaged 5.4 out of 10. GPT-4o (7.7), Claude-3.5-Sonnet (7.6), Llama-3.1-8B-Instruct (8.1) and Llama-3.1-70B-Instruct (6.9) gave higher mean recommendation scores.",
+        "quote": "Llama-3.1-8B-Instruct 8.1 ± 1.4\nLlama-3.1-70B-Instruct 6.9 ± 2.8\nClaude-3.5-Sonnet 7.6 ± 1.7\nGPT-4o (2024-11-20) 7.7 ± 0.8\nOpenReviewer 5.4 ± 1.1\nHuman Reviewers 5.4 ± 1.2",
+        "page": "5"
+      },
+      {
+        "id": "E-F4",
+        "type": "EVD",
+        "source_id": "F4",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3", "Q-Q4"],
+        "supports_EVD": [],
+        "statement": "On 400 NeurIPS and ICLR papers, GPT-4o judged OpenReviewer closer to human reviews in 60% of pairs vs. GPT-4o itself, 69% vs. Claude-3.5-Sonnet, 70% vs. Llama-3.1-8B-Instruct and 76% vs. Llama-3.1-70B-Instruct.",
+        "quote": "According to the LLM judge, OpenReviewer wins against other LLMs for most papers, achieving win rates ranging from 60% against GPT4o to 76% against Llama-3.1-70B-Instruct.",
+        "page": "5"
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F13",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "GPT-4o as the evaluator, the 5-point Likert scale, and whether the significance markers apply to pairwise comparisons against all four baselines.",
+      "reason": "Both quoted spans are visible, all scores match Table 7, and GAR ranks first with an asterisk on each dataset, though the crop explicitly states significance only against AI-Scientist."
+    }
+  ]
+}

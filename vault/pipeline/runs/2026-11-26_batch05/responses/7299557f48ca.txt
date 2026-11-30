@@ -1,0 +1,3 @@
+```json
+{"who_is_right": "extraction_wrong", "failure_type": "claim_stronger_than_quote", "reason": "The quote says only that adding gold citation contexts 'did improve' accuracy classification and that span-level context classification 'could benefit' the task, so the item's 'substantially improve' is stronger than the quote and its 'better evidence sentence retrievers' is not mentioned at all, though that part may be supported elsewhere in the paper.", "fix": "Rewrite the claim to match the quote, for example 'span-level citation context classification could benefit citation accuracy classification', and either drop the retriever part or send the verifier the passage comparing gold and retrieved evidence."}
+```

@@ -1,0 +1,396 @@
+{
+  "runs": [
+    "2026-11-26_batch05",
+    "2026-11-26_batch07"
+  ],
+  "project_question": "In benchmarking experiments, how accurately, quickly, and cost-effectively can Large Language Models (LLMs), Pretrained Language Models (PLMs), other NLP models, fine-tuned systems, and AI agents evaluate scholarly abstracts, preprints, and full research reports (including journal articles, conference proceedings, scholarly coursework, research proposals and ethics-review materials), across broad tasks such as peer review and narrower tasks such as error and limitation detection, critical appraisal, risk-of-bias assessment, reporting-guideline compliance, claim checking, novelty assessment, replicability prediction, ethics and style compliance, protocol and registration concordance, plagiarism and duplicate-publication detection, and distinguishing human-written from AI-generated scholarly writing? Evidence: empirical comparisons of AI judgments against human experts or another reference standard with quantitative results, plus time and cost where reported.",
+  "model": "claude-sonnet-5-5",
+  "threshold": 0.92,
+  "spent_usd": 0.0337,
+  "groups": [
+    {
+      "group": "G01a",
+      "unified": "How well can LLMs review research reports?",
+      "members": [
+        {
+          "key": "Q001",
+          "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+          "id": "Q1",
+          "wording": "How well can LLMs review research reports?",
+          "original": "In light of this, we introduce Generative Agent Reviewers (GAR), leveraging LLM-empowered agents to simulate faithful peer reviewers.",
+          "section": "Abstract"
+        },
+        {
+          "key": "Q004",
+          "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+          "id": "Q4",
+          "wording": "How well can LLMs review research reports?",
+          "original": "(1) providing researchers with early-stage, high-quality feedback across several aspects, such as novelty, significance, technical soundness, and clarity",
+          "section": "Introduction"
+        }
+      ],
+      "relation": "duplicate",
+      "reason": "Both questions have identical wording and ask about the same capability, reviewing research reports.",
+      "level": "primary",
+      "parent": null,
+      "nest_reason": "It is the broad question about how well LLMs can review research reports, so it anchors the review-and-error-finding cluster.",
+      "fit": "It covers the broad task of peer review by AI, which is the main general task named in the project question."
+    },
+    {
+      "group": "G01b",
+      "unified": "How well can LLMs identify errors in research reports?",
+      "members": [
+        {
+          "key": "Q014",
+          "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+          "id": "Q4",
+          "wording": "How well can LLMs identify errors in research reports?",
+          "original": "We artificially introduce errors into papers and analyze the LLM’s responses to identify limitations, use adaptive review questions, meta prompting, role-playing, integrate visual and textual analysis, use venue-specific reviewing materials, and predict human preferences, improving upon the limitations of the traditional review processes.",
+          "section": "Abstract"
+        }
+      ],
+      "relation": "single",
+      "reason": "It asks only about finding errors, which is narrower than reviewing a whole report.",
+      "level": "secondary",
+      "parent": "G01a",
+      "nest_reason": "Finding errors is a narrower part of reviewing research reports.",
+      "fit": "It covers the narrower task of error and limitation detection in research reports."
+    },
+    {
+      "group": "G01c",
+      "unified": "How well can LLMs review research reports and identify errors in research reports across human and automated evaluations?",
+      "members": [
+        {
+          "key": "Q016",
+          "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+          "id": "Q6",
+          "wording": "How well can LLMs review research reports and identify errors in research reports across human and automated evaluations?",
+          "original": "2. Four evaluation methods: (i) Human evaluation; (ii) Automatic LLM evaluation; (iii) Automatic LLM prediction of human preferences; and (iv) Automatic discovery of LLM review limitations, using synthesis and analysis to map errors and shortcomings in LLM based reviewing.",
+          "section": "Introduction"
+        }
+      ],
+      "relation": "single",
+      "reason": "It combines reviewing and error finding and adds a comparison of human and automated evaluation, so it differs from the others.",
+      "level": "secondary",
+      "parent": "G01a",
+      "nest_reason": "It looks at review and error finding together, judged by both human and automated evaluations, so it is a narrower view of how well LLMs review.",
+      "fit": "It compares AI review and error detection against human and automated standards."
+    },
+    {
+      "group": "G02",
+      "unified": "How do LLM-generated peer reviews compare to human-generated peer reviews in quality?",
+      "members": [
+        {
+          "key": "Q002",
+          "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+          "id": "Q2",
+          "wording": "How do LLM-generated peer reviews compare to human-generated peer reviews in quality?",
+          "original": "Our experiments demonstrate that GAR performs comparably to human reviewers in providing detailed feedback and predicting paper outcomes.",
+          "section": "Abstract"
+        },
+        {
+          "key": "Q006",
+          "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+          "id": "Q6",
+          "wording": "How do LLM-generated peer reviews compare to human-generated peer reviews in quality?",
+          "original": "We validate the framework through experiments comparing its performance to human reviewers, highlighting its potential to improve both feedback quality and consistency.",
+          "section": "Introduction"
+        },
+        {
+          "key": "Q011",
+          "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+          "id": "Q1",
+          "wording": "How do LLM-generated peer reviews compare to human-generated peer reviews in quality?",
+          "original": "We evaluate the alignment of automatic paper reviews with human reviews using an arena of human preferences by pairwise comparisons.",
+          "section": "Abstract"
+        }
+      ],
+      "relation": "duplicate",
+      "reason": "All three questions use identical wording and ask about the same comparison of review quality between LLM and human reviewers.",
+      "level": "primary",
+      "parent": null,
+      "nest_reason": "It compares the quality of LLM reviews with human reviews, which is a distinct broad comparison.",
+      "fit": "It tests AI peer review against human experts as the reference standard."
+    },
+    {
+      "group": "G03a",
+      "unified": "How does simulated reviewer expertise affect LLM-generated peer reviews, and how fair are reviews?",
+      "members": [
+        {
+          "key": "Q003",
+          "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+          "id": "Q3",
+          "wording": "How does simulated reviewer expertise affect LLM-generated peer reviews, and how fair are reviews?",
+          "original": "Beyond mere performance comparison, we conduct insightful experiments, such as evaluating the impact of reviewer expertise and examining fairness in reviews.",
+          "section": "Abstract"
+        }
+      ],
+      "relation": "single",
+      "reason": "It asks about the fairness of reviews in general, while Q007 asks only about human reviews, so the outcome and subject differ.",
+      "level": "secondary",
+      "parent": "G02",
+      "nest_reason": "It asks how simulating reviewer expertise changes LLM reviews and their fairness, a narrower angle on LLM review quality.",
+      "fit": "It examines how reliable and fair AI peer review is under different reviewer profiles."
+    },
+    {
+      "group": "G03b",
+      "unified": "How does simulated reviewer expertise affect LLM-generated peer reviews, and how fair are human reviews?",
+      "members": [
+        {
+          "key": "Q007",
+          "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+          "id": "Q7",
+          "wording": "How does simulated reviewer expertise affect LLM-generated peer reviews, and how fair are human reviews?",
+          "original": "We further explore insightful experiments, such as evaluating the impact of reviewer expertise levels and examining fairness in human reviews.",
+          "section": "Introduction"
+        }
+      ],
+      "relation": "single",
+      "reason": "It asks specifically about the fairness of human reviews, which is a different subject from the general fairness question in Q003.",
+      "level": "secondary",
+      "parent": "G02",
+      "nest_reason": "It is the matching question about fairness in human reviews, so it sits beside G03a as a narrower comparison point.",
+      "fit": "It gives the human side of fairness in peer review, which AI is compared with."
+    },
+    {
+      "group": "G09",
+      "unified": "How accurately do LLM peer review scores align with human review scores when augmented with venue-specific reviewing documents?",
+      "members": [
+        {
+          "key": "Q015",
+          "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+          "id": "Q5",
+          "wording": "How accurately do LLM peer review scores align with human review scores when augmented with venue-specific reviewing documents?",
+          "original": "We mitigate the risks of misuse, inflated review scores, overconfident ratings, and skewed score distributions by augmenting the LLM with multiple documents, including the review form, reviewer guide, code of ethics and conduct, area chair guidelines, and previous year statistics, by finding which errors and shortcomings of the paper may be detected by automated reviews, and evaluating pairwise reviewer preferences.",
+          "section": "Abstract"
+        }
+      ],
+      "relation": "single",
+      "reason": "Only one paper or question like this.",
+      "level": "secondary",
+      "parent": "G02",
+      "nest_reason": "It checks whether giving LLMs venue-specific reviewing documents brings their scores closer to human scores.",
+      "fit": "It measures how closely AI peer review scores match human scores."
+    },
+    {
+      "group": "G10",
+      "unified": "How do users rate the quality and trustworthiness of LLM-generated peer reviews?",
+      "members": [
+        {
+          "key": "Q017",
+          "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+          "id": "Q7",
+          "wording": "How do users rate the quality and trustworthiness of LLM-generated peer reviews?",
+          "original": "4. User feedback: Evaluating quality and trustworthiness.",
+          "section": "Introduction"
+        }
+      ],
+      "relation": "single",
+      "reason": "Only one paper or question like this.",
+      "level": "secondary",
+      "parent": "G02",
+      "nest_reason": "It covers how users rate the quality and trustworthiness of LLM reviews, a narrower view of review quality.",
+      "fit": "It reports human judgments of AI peer review quality."
+    },
+    {
+      "group": "G04a",
+      "unified": "How well can NLP models identify citation quotation errors in biomedical publications?",
+      "members": [
+        {
+          "key": "Q008",
+          "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+          "id": "Q1",
+          "wording": "How well can NLP models identify citation quotation errors in biomedical publications?",
+          "original": "We construct a corpus and propose natural language processing (NLP) methods to identify such errors in biomedical publications.",
+          "section": "Abstract"
+        }
+      ],
+      "relation": "single",
+      "reason": "It focuses on quotation errors, a specific type of citation error, so it is narrower than Q009.",
+      "level": "primary",
+      "parent": null,
+      "nest_reason": "It is about finding citation quotation errors in biomedical papers, a task separate from peer review.",
+      "fit": "It tests whether NLP models can check claims and citations against a reference standard."
+    },
+    {
+      "group": "G04b",
+      "unified": "How well can NLP techniques identify inaccurate citations in biomedical publications?",
+      "members": [
+        {
+          "key": "Q009",
+          "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+          "id": "Q2",
+          "wording": "How well can NLP techniques identify inaccurate citations in biomedical publications?",
+          "original": "In this article, we pose the question of whether natural language processing (NLP) techniques can help address the problem of inaccurate citations in a scalable manner.",
+          "section": "Introduction"
+        }
+      ],
+      "relation": "single",
+      "reason": "It covers inaccurate citations in general, which is broader than quotation errors in Q008.",
+      "level": "secondary",
+      "parent": "G04a",
+      "nest_reason": "It asks about finding inaccurate citations with NLP techniques, a closely related narrower view of the same task.",
+      "fit": "It covers claim and citation checking in biomedical papers."
+    },
+    {
+      "group": "G06",
+      "unified": "How accurately can NLP models automate citation integrity screening in biomedical publications?",
+      "members": [
+        {
+          "key": "Q010",
+          "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+          "id": "Q3",
+          "wording": "How accurately can NLP models automate citation integrity screening in biomedical publications?",
+          "original": "In this study, we aim to address this gap by developing an annotated corpus and NLP models toward automating citation integrity screening.",
+          "section": "Introduction"
+        }
+      ],
+      "relation": "single",
+      "reason": "Only one paper or question like this.",
+      "level": "secondary",
+      "parent": "G04a",
+      "nest_reason": "It asks how well NLP models can automate citation integrity screening, which builds on finding citation errors.",
+      "fit": "It covers how accurate AI is at screening citations, which supports checking research claims."
+    },
+    {
+      "group": "G05",
+      "unified": "How accurately can LLMs predict conference acceptance decisions for research reports?",
+      "members": [
+        {
+          "key": "Q005",
+          "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+          "id": "Q5",
+          "wording": "How accurately can LLMs predict conference acceptance decisions for research reports?",
+          "original": "(2) predicting acceptance likelihood at major conferences.",
+          "section": "Introduction"
+        }
+      ],
+      "relation": "single",
+      "reason": "Only one paper or question like this.",
+      "level": "primary",
+      "parent": null,
+      "nest_reason": "Predicting conference acceptance is a separate task from writing reviews.",
+      "fit": "It tests whether AI can predict publication decisions, compared with the actual outcomes."
+    },
+    {
+      "group": "G07",
+      "unified": "How well do LLM-based automatic review evaluations align with human preference evaluations of peer reviews?",
+      "members": [
+        {
+          "key": "Q012",
+          "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+          "id": "Q2",
+          "wording": "How well do LLM-based automatic review evaluations align with human preference evaluations of peer reviews?",
+          "original": "Gathering human preference may be time-consuming; therefore, we also use an LLM to automatically evaluate reviews to increase sample efficiency while reducing bias.",
+          "section": "Abstract"
+        }
+      ],
+      "relation": "single",
+      "reason": "Only one paper or question like this.",
+      "level": "primary",
+      "parent": null,
+      "nest_reason": "It is about judging the reviews themselves, by checking whether automatic evaluation matches human preference.",
+      "fit": "It tests how well AI can evaluate the quality of scholarly reviews against human preferences."
+    },
+    {
+      "group": "G08",
+      "unified": "How accurately can a fine-tuned LLM predict which review humans prefer in pairwise comparisons between LLMs?",
+      "members": [
+        {
+          "key": "Q013",
+          "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+          "id": "Q3",
+          "wording": "How accurately can a fine-tuned LLM predict which review humans prefer in pairwise comparisons between LLMs?",
+          "original": "In addition to evaluating human and LLM preferences among LLM reviews, we fine-tune an LLM to predict human preferences, predicting which reviews humans will prefer in a head-to-head battle between LLMs.",
+          "section": "Abstract"
+        }
+      ],
+      "relation": "single",
+      "reason": "Only one paper or question like this.",
+      "level": "secondary",
+      "parent": "G07",
+      "nest_reason": "It is a narrower case of review evaluation: a fine-tuned model predicting which review humans prefer in pairwise comparisons.",
+      "fit": "It tests a fine-tuned system against human preferences about review quality."
+    },
+    {
+      "group": "G11",
+      "unified": "How accurately do LLMs agree with human consensus when appraising reporting, methodological rigor, and clinical trial design, and where can human–AI collaboration outperform traditional human consensus in efficiency?",
+      "members": [
+        {
+          "key": "Q018",
+          "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+          "id": "Q1",
+          "wording": "How accurately do LLMs agree with human consensus when appraising reporting, methodological rigor, and clinical trial design, and where can human–AI collaboration outperform traditional human consensus in efficiency?",
+          "original": "The objective was to quantify the agreement of LLMs with human consensus in appraisal of scientific reporting (Preferred Reporting Items for Systematic reviews and Meta-Analyses [PRISMA]) and methodological rigor (A MeaSurement Tool to Assess systematic Reviews [AMSTAR]) of systematic reviews and design of clinical trials (PRagmatic Explanatory Continuum Indicator Summary 2 [PRECIS-2]) and to identify areas where collaboration between humans and artificial intelligence (AI) would outperform the traditional consensus process of human raters in efficiency.",
+          "section": "Abstract"
+        }
+      ],
+      "relation": "single",
+      "reason": "Only one paper or question like this.",
+      "level": "primary",
+      "parent": null,
+      "nest_reason": "It is the broad question on how well LLMs appraise reporting, rigor, and trial design compared with human consensus, plus collaboration gains.",
+      "fit": "It covers critical appraisal and reporting-guideline checks by AI against expert consensus."
+    },
+    {
+      "group": "G12",
+      "unified": "How accurately can individual LLMs evaluate research reports' alignment with reporting guidelines (PRISMA), methodological rigor (AMSTAR), and clinical trial pragmatism (PRECIS-2) compared to human consensus?",
+      "members": [
+        {
+          "key": "Q019",
+          "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+          "id": "Q2",
+          "wording": "How accurately can individual LLMs evaluate research reports' alignment with reporting guidelines (PRISMA), methodological rigor (AMSTAR), and clinical trial pragmatism (PRECIS-2) compared to human consensus?",
+          "original": "Our objectives were to quantify the agreement of 5 individual LLMs with human consensus in the assessment of evidence appraisal tools of different levels of complexity: reporting (PRISMA) and methodological rigor (AMSTAR) of systematic reviews, and degree of pragmatism of clinical trials (PRECIS-2).",
+          "section": "Introduction"
+        }
+      ],
+      "relation": "single",
+      "reason": "Only one paper or question like this.",
+      "level": "secondary",
+      "parent": "G11",
+      "nest_reason": "It focuses on single LLMs rating PRISMA, AMSTAR and PRECIS-2 against human consensus.",
+      "fit": "It measures how accurately individual AI models do appraisal and guideline checking."
+    },
+    {
+      "group": "G13",
+      "unified": "How much appraisal complexity can LLMs handle, and does combining multiple LLM assessments increase agreement with human consensus?",
+      "members": [
+        {
+          "key": "Q020",
+          "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+          "id": "Q3",
+          "wording": "How much appraisal complexity can LLMs handle, and does combining multiple LLM assessments increase agreement with human consensus?",
+          "original": "We aimed to assess how much complexity of assessment can be handled by current LLMs and whether their combination increases accuracy.",
+          "section": "Introduction"
+        }
+      ],
+      "relation": "single",
+      "reason": "Only one paper or question like this.",
+      "level": "secondary",
+      "parent": "G11",
+      "nest_reason": "It asks how much appraisal complexity LLMs can handle and whether combining several LLMs helps.",
+      "fit": "It measures how AI appraisal accuracy changes with task difficulty and with combined models."
+    },
+    {
+      "group": "G14",
+      "unified": "Does human–AI collaboration outperform a traditional consensus process of multiple human raters in accuracy and efficiency?",
+      "members": [
+        {
+          "key": "Q021",
+          "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+          "id": "Q4",
+          "wording": "Does human–AI collaboration outperform a traditional consensus process of multiple human raters in accuracy and efficiency?",
+          "original": "Finally, we aimed to combine individual human raters with LLMs and to evaluate whether such humaneAI collaboration might outperform a traditional consensus process of multi- ple human raters in efﬁciency.",
+          "section": "Introduction"
+        }
+      ],
+      "relation": "single",
+      "reason": "Only one paper or question like this.",
+      "level": "secondary",
+      "parent": "G11",
+      "nest_reason": "It compares human-AI collaboration with a human-only consensus process on accuracy and efficiency.",
+      "fit": "It reports accuracy and time savings when AI works with humans on appraisal."
+    }
+  ]
+}

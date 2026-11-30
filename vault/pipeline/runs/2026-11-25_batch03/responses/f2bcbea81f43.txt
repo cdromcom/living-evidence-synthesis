@@ -1,0 +1,122 @@
+{
+  "findings": [
+    {
+      "id": "F9",
+      "found": true,
+      "P": "Systematic review workflows in which an LLM is being considered for a review task.",
+      "I": "The authors’ proposed framework for integrating LLMs into systematic reviews.",
+      "C": "Not reported",
+      "O": "Workflow domains, task-specific success metrics, and reporting elements beyond PRISMA.",
+      "S": "Methodological framework proposed in the Results and illustrated with the ROBINS-I case study.",
+      "T": "Not reported",
+      "statement": "The framework has four domains: rationale, protocol, execution, and reporting. The rationale explains why an LLM is needed and whether it is likely to perform the task. The protocol defines the task, identifies the model and version and how it is accessed, describes prompt testing and refinement and the data-entry method, and prespecifies human oversight, verification, remediation, and success metrics. Figure 1 pairs five task types with evaluation methods: selection with recall and precision; data extraction with the proportion of correct items; judgement with statistical agreement; analysis with comparison against human analysis; and narration or writing with human review, appraisal, and editing. During execution, reviewers identify unexpected challenges, refine prompts or procedures, and document protocol revisions. Beyond usual PRISMA reporting, the authors recommend describing these elements in the manuscript, explicitly identifying the model and interface and timestamping its use, and informing peer reviewers and editors about the details of LLM use.",
+      "numbers": [
+        {
+          "label": "Framework domains",
+          "value": "4",
+          "unit": "domains",
+          "printed_page": "2",
+          "pdf_page": 2,
+          "table_or_figure": "Not applicable (Results prose; illustrated in Figure 1, page 3)",
+          "row": "Not applicable",
+          "column": "Not applicable"
+        },
+        {
+          "label": "Basic LLM task types",
+          "value": "5",
+          "unit": "task types",
+          "printed_page": "3",
+          "pdf_page": 3,
+          "table_or_figure": "Figure 1; count stated in the accompanying Results prose",
+          "row": "Not applicable (count across task types)",
+          "column": "Task type"
+        }
+      ],
+      "spans": [
+        {
+          "text": "The framework has four domains that relate to establishing a rationale, incorporating LLM in the protocol of the systematic review, execution and reporting.",
+          "pdf_page": 2
+        },
+        {
+          "text": "We identify five basic task types: selection (eg, of included studies), extraction (eg, of study characteristics and outcomes), judgement (eg, RoB assessment), analysis (quantitative and qualitative) and narration/editing (eg, writing a manuscript, abstract or a lay person or executive summary).",
+          "pdf_page": 3
+        },
+        {
+          "text": "Specify human supervision/verification/remediation procedures",
+          "pdf_page": 3
+        },
+        {
+          "text": "Refine prompts/process, report changes in protocol",
+          "pdf_page": 3
+        },
+        {
+          "text": "The items mentioned above, which are beyond the usual reporting requirements from the Preferred Reporting Items for Systematic Reviews and Meta-Analyses statement and its extensions, should all be included in the manuscript.",
+          "pdf_page": 3
+        },
+        {
+          "text": "Importantly, the AI model and interface used need to be explicitly reported along with a timestamp of when AI was used because the output may vary over time for the same input and prompts.",
+          "pdf_page": 3
+        },
+        {
+          "text": "Explicitly inform peer reviewers and Editor of details of LLM use",
+          "pdf_page": 3
+        }
+      ],
+      "notes": "The framework is a methodological proposal. Figure 1 gives example evaluation metrics by task type, not observed performance or numerical success thresholds."
+    },
+    {
+      "id": "F12",
+      "found": true,
+      "P": "Reports of non-randomised intervention studies included in Cochrane systematic reviews that used ROBINS-I.",
+      "I": "Convert study PDFs to Word and copy and paste the Methods and Results sections into GPT-4 via ChatGPT Plus, iteratively refining prompts and data entry.",
+      "C": "Earlier pilot approaches: direct PDF upload via the Code Interpreter tool and pasting the full study text into the prompt.",
+      "O": "Qualitative feasibility of supplying study text and obtaining a sensical ROBINS-I output.",
+      "S": "Iterative, non-prespecified feasibility testing within a methodological case study.",
+      "T": "Pilot-specific timing and duration: Not reported.",
+      "statement": "Direct PDF upload via Code Interpreter was unsuccessful because the tool could not interpret fragmented text. Pasting full study texts was also unsuccessful, which the authors attributed to an estimated prompt limit of 2,500 words. They then converted PDFs to Word and copied and pasted the Methods and Results sections; some text was truncated as needed. Foreign-language studies were supplied in their original language. The authors iterated on data entry and prompt development until the text could be entered and a sensical output was obtained.",
+      "numbers": [
+        {
+          "label": "Estimated GPT-4 prompt limit reported during full-text paste testing",
+          "value": "2500",
+          "unit": "words",
+          "printed_page": "2",
+          "pdf_page": 2,
+          "table_or_figure": "Not applicable (Methods prose: Data entry into ChatGPT)",
+          "row": "Not applicable",
+          "column": "Not applicable"
+        }
+      ],
+      "spans": [
+        {
+          "text": "The initial approach involved directly uploading the study PDFs to GPT-4 via the Code Interpreter tool available to Plus users. However, the tool was unable to interpret the fragmented pieces of text from the PDFs.",
+          "pdf_page": 2
+        },
+        {
+          "text": "We then attempted to paste the full text of individual studies in the prompt, however, this was unsuccessful due to the current estimated 2500-word limit for GPT-4 prompts.",
+          "pdf_page": 2
+        },
+        {
+          "text": "Finally, we converted the PDF to a Word file and extracted only the Methods and Results sections from each study for RoB assessment because these are the sections on which human reviewers focus for RoB assessments.",
+          "pdf_page": 2
+        },
+        {
+          "text": "The processes of data entry and prompt development were done iteratively until data were appropriately uploaded and a sensical output was obtained (ie, these processes were not prespecified).",
+          "pdf_page": 2
+        },
+        {
+          "text": "Foreign-language studies were provided in their original language to GPT-4.",
+          "pdf_page": 2
+        },
+        {
+          "text": "Data entry: copy-paste the Methods and Results sections of the studies.",
+          "pdf_page": 3
+        },
+        {
+          "text": "In some cases, we had to truncate the text as necessary without compromising the ROBINS-I assessment.",
+          "pdf_page": 3
+        }
+      ],
+      "notes": "Table 2 (Protocol and Execution rows) corroborates the copy-and-paste approach and notes occasional truncation. The paper does not report an ingestion success rate or an operational definition of 'sensical'; obtaining a sensical output is not the same as validating the resulting risk-of-bias judgement."
+    }
+  ]
+}

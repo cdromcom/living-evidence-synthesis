@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F16",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "Column headers (NeurIPS, ICLR 22, and ICLR 23), the human-likeness metric label, and the GAR context.",
+      "reason": "All five quoted rows and all 15 reported scores match the crop in the stated order, with GPT-4o highest and GPT-4o-mini second in each column."
+    }
+  ]
+}

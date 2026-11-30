@@ -1,0 +1,8807 @@
+{
+ "paper": {
+  "title": "AI-Driven Review Systems: Evaluating LLMs in Scalable and Bias-Aware Academic Reviews",
+  "authors": "Keith Tyser, Ben Segev, Gaston Longhitano, Xin-Yu Zhang, Zachary Meeks, Jason Lee, Uday Garg, Nicholas Belsten, Avi Shporer, Madeleine Udell, Dov Te’eni, Iddo Drori",
+  "year": "2024",
+  "venue": "arXiv",
+  "doi": "arXiv:2408.10365v1",
+  "version": "preprint v1",
+  "printed_page_source": "pdf-position"
+ },
+ "questions": [
+  {
+   "id": "Q1",
+   "original_wording": "We evaluate the alignment of automatic paper reviews with human reviews using an arena of human preferences by pairwise comparisons.",
+   "kind": "statement",
+   "section": "Abstract",
+   "pdf_page": 1,
+   "printed_page": "1",
+   "reframed": "How do LLM-generated peer reviews compare to human-generated peer reviews in quality?",
+   "found": true
+  },
+  {
+   "id": "Q2",
+   "original_wording": "Gathering human preference may be time-consuming; therefore, we also use an LLM to automatically evaluate reviews to increase sample efficiency while reducing bias.",
+   "kind": "statement",
+   "section": "Abstract",
+   "pdf_page": 1,
+   "printed_page": "1",
+   "reframed": "How do LLM-based pairwise evaluations compare to human evaluations when ranking LLM-generated and human-generated peer reviews?",
+   "found": true
+  },
+  {
+   "id": "Q3",
+   "original_wording": "In addition to evaluating human and LLM preferences among LLM reviews, we fine-tune an LLM to predict human preferences, predicting which reviews humans will prefer in a head-to-head battle between LLMs.",
+   "kind": "statement",
+   "section": "Abstract",
+   "pdf_page": 1,
+   "printed_page": "1",
+   "reframed": "How accurately can a fine-tuned LLM predict human preferences between pairwise LLM responses?",
+   "found": true
+  },
+  {
+   "id": "Q4",
+   "original_wording": "We artificially introduce errors into papers and analyze the LLM’s responses to identify limitations",
+   "kind": "statement",
+   "section": "Abstract",
+   "pdf_page": 1,
+   "printed_page": "1",
+   "reframed": "How well can LLMs identify errors in research reports?",
+   "found": true
+  },
+  {
+   "id": "Q5",
+   "original_wording": "We mitigate the risks of misuse, inflated review scores, overconfident ratings, and skewed score distributions by augmenting the LLM with multiple documents, including the review form, reviewer guide, code of ethics and conduct, area chair guidelines, and previous year statistics, by finding which errors and shortcomings of the paper may be detected by automated reviews, and evaluating pairwise reviewer preferences.",
+   "kind": "statement",
+   "section": "Abstract",
+   "pdf_page": 1,
+   "printed_page": "1",
+   "reframed": "How well does augmenting an LLM with venue-specific reviewing documents align its review score distributions with human reviewers and mitigate score inflation and overconfidence?",
+   "found": true
+  },
+  {
+   "id": "Q6",
+   "original_wording": "Four evaluation methods: (i) Human evaluation; (ii) Automatic LLM evaluation;",
+   "kind": "statement",
+   "section": "Introduction",
+   "pdf_page": 2,
+   "printed_page": "2",
+   "reframed": "How do LLM-generated peer reviews compare to human-generated peer reviews in quality under human and automatic LLM evaluation?",
+   "found": true
+  },
+  {
+   "id": "Q7",
+   "original_wording": "(iii) Automatic LLM prediction of human preferences;",
+   "kind": "statement",
+   "section": "Introduction",
+   "pdf_page": 2,
+   "printed_page": "2",
+   "reframed": "How accurately can an LLM predict human preferences between pairwise LLM outputs?",
+   "found": true
+  },
+  {
+   "id": "Q8",
+   "original_wording": "(iv) Automatic discovery of LLM review limitations, using synthesis and analysis to map errors and shortcomings in LLM based reviewing.",
+   "kind": "statement",
+   "section": "Introduction",
+   "pdf_page": 2,
+   "printed_page": "2",
+   "reframed": "How well can LLMs identify errors in research reports?",
+   "found": true
+  },
+  {
+   "id": "Q9",
+   "original_wording": "4. User feedback: Evaluating quality and trustworthiness.",
+   "kind": "statement",
+   "section": "Introduction",
+   "pdf_page": 2,
+   "printed_page": "2",
+   "reframed": "How do users evaluate the quality and trustworthiness of LLM-generated peer reviews?",
+   "found": true
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "tier": "primary",
+   "tier_reason": "Directly ranks LLM-generated and human-generated peer reviews using human pairwise preferences in Reviewer Arena.",
+   "answers_QUE": [
+    "Q1",
+    "Q6"
+   ],
+   "supports": [],
+   "section": "Section 3: Review Evaluation Methods",
+   "statement": "In anonymous pairwise human expert evaluations across 150 OpenReview papers, GPT-4 Turbo (April 9, 2024) achieved the highest Bradley-Terry preference score (0.558, rank 1), followed by Human reviewers (0.501, rank 2), Command R+ (0.277, rank 3), Claude 3 Opus (0.000, rank 4), and Gemini Pro (Bard) (-0.522, rank 5).",
+   "P": "150 OpenReview paper submissions reviewed by five human expert evaluators",
+   "I": "Anonymous LLM-generated peer reviews from GPT-4 (Turbo-2024-04-09), Claude 3 Opus, Gemini Pro (Bard), and Command R+",
+   "C": "Anonymous human peer reviews from OpenReview submissions and pairwise comparisons among the LLMs",
+   "O": "Bradley-Terry (BT) model preference coefficients and reviewer ranking (with Claude 3 Opus constrained to 0.000)",
+   "S": "Blinded pairwise comparison experiment (Reviewer Arena)",
+   "T": "Not reported",
+   "numbers": [
+    {
+     "label": "GPT-4 Turbo human preference BT score",
+     "value": "0.558",
+     "unit": "Bradley-Terry coefficient",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 1",
+     "row": "1 | GPT-4 Turbo (April 9, 2024)",
+     "column": "Score"
+    },
+    {
+     "label": "Human reviewer human preference BT score",
+     "value": "0.501",
+     "unit": "Bradley-Terry coefficient",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 1",
+     "row": "2 | Human",
+     "column": "Score"
+    },
+    {
+     "label": "Command R+ human preference BT score",
+     "value": "0.277",
+     "unit": "Bradley-Terry coefficient",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 1",
+     "row": "3 | Command R+",
+     "column": "Score"
+    },
+    {
+     "label": "Claude 3 Opus human preference BT score",
+     "value": "0.000",
+     "unit": "Bradley-Terry coefficient",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 1",
+     "row": "4 | Claude 3 Opus",
+     "column": "Score"
+    },
+    {
+     "label": "Gemini Pro (Bard) human preference BT score",
+     "value": "-0.522",
+     "unit": "Bradley-Terry coefficient",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 1",
+     "row": "5 | Gemini Pro (Bard)",
+     "column": "Score"
+    },
+    {
+     "label": "Number of papers evaluated",
+     "value": "150",
+     "unit": "papers",
+     "printed_page": "4",
+     "pdf_page": 4,
+     "table_or_figure": "Text",
+     "row": "N/A",
+     "column": "N/A"
+    },
+    {
+     "label": "Number of human expert evaluators",
+     "value": "5",
+     "unit": "evaluators",
+     "printed_page": "4",
+     "pdf_page": 4,
+     "table_or_figure": "Text",
+     "row": "N/A",
+     "column": "N/A"
+    }
+   ],
+   "spans": [
+    {
+     "text": "To evaluate the quality of the LLM-generated reviews, five expert evaluators were provided with 150 papers together with two anonymous reviews for each paper.",
+     "pdf_page": 4,
+     "found": true,
+     "pages_found": [
+      4
+     ],
+     "bbox": [
+      [
+       319.5,
+       151.9,
+       329.8,
+       161.9
+      ],
+      [
+       332.8,
+       151.9,
+       365.5,
+       161.9
+      ],
+      [
+       368.6,
+       151.9,
+       380.8,
+       161.9
+      ],
+      [
+       383.9,
+       151.9,
+       411.5,
+       161.9
+      ],
+      [
+       414.6,
+       151.9,
+       422.9,
+       161.9
+      ],
+      [
+       426.0,
+       151.9,
+       438.2,
+       161.9
+      ],
+      [
+       441.3,
+       151.9,
+       504.3,
+       161.9
+      ],
+      [
+       507.4,
+       151.9,
+       540.4,
+       161.9
+      ],
+      [
+       543.5,
+       151.9,
+       558.0,
+       161.9
+      ],
+      [
+       319.5,
+       162.9,
+       344.2,
+       172.9
+      ],
+      [
+       348.2,
+       162.9,
+       388.6,
+       172.9
+      ],
+      [
+       392.5,
+       162.9,
+       411.9,
+       172.9
+      ],
+      [
+       415.8,
+       162.9,
+       451.1,
+       172.9
+      ],
+      [
+       455.0,
+       162.9,
+       472.7,
+       172.9
+      ],
+      [
+       476.6,
+       162.9,
+       491.5,
+       172.9
+      ],
+      [
+       495.4,
+       162.9,
+       521.4,
+       172.9
+      ],
+      [
+       525.4,
+       162.9,
+       558.0,
+       172.9
+      ],
+      [
+       319.5,
+       173.8,
+       337.2,
+       183.8
+      ],
+      [
+       339.2,
+       173.8,
+       354.1,
+       183.8
+      ],
+      [
+       356.1,
+       173.8,
+       401.9,
+       183.8
+      ],
+      [
+       403.9,
+       173.8,
+       434.4,
+       183.8
+      ],
+      [
+       436.5,
+       173.8,
+       448.1,
+       183.8
+      ],
+      [
+       450.1,
+       173.8,
+       468.4,
+       183.8
+      ],
+      [
+       470.4,
+       173.8,
+       494.5,
+       183.8
+      ]
+     ]
+    },
+    {
+     "text": "Table 1: Human preference ranking of reviewers. Rank Reviewer Score 1 GPT-4 Turbo (April 9, 2024) 0.558 2 Human 0.501 3 Command R+ 0.277 4 Claude 3 Opus 0.000 5 Gemini Pro (Bard) -0.522",
+     "pdf_page": 5,
+     "found": true,
+     "pages_found": [
+      5
+     ],
+     "bbox": [
+      [
+       75.6,
+       54.1,
+       97.4,
+       64.1
+      ],
+      [
+       99.9,
+       54.1,
+       107.7,
+       64.1
+      ],
+      [
+       110.2,
+       54.1,
+       139.5,
+       64.1
+      ],
+      [
+       142.0,
+       54.1,
+       184.0,
+       64.1
+      ],
+      [
+       186.5,
+       54.1,
+       217.0,
+       64.1
+      ],
+      [
+       219.4,
+       54.1,
+       227.7,
+       64.1
+      ],
+      [
+       230.2,
+       54.1,
+       270.9,
+       64.1
+      ],
+      [
+       87.3,
+       78.7,
+       106.3,
+       87.6
+      ],
+      [
+       118.2,
+       78.7,
+       152.1,
+       87.6
+      ],
+      [
+       235.2,
+       78.7,
+       255.6,
+       87.6
+      ],
+      [
+       87.3,
+       93.6,
+       91.8,
+       102.6
+      ],
+      [
+       118.2,
+       93.6,
+       141.8,
+       102.6
+      ],
+      [
+       144.0,
+       93.6,
+       165.5,
+       102.6
+      ],
+      [
+       167.8,
+       93.6,
+       189.7,
+       102.6
+      ],
+      [
+       191.9,
+       93.6,
+       198.7,
+       102.6
+      ],
+      [
+       200.9,
+       93.6,
+       221.8,
+       102.6
+      ],
+      [
+       235.3,
+       93.6,
+       255.4,
+       102.6
+      ],
+      [
+       87.3,
+       103.6,
+       91.8,
+       112.6
+      ],
+      [
+       118.2,
+       103.6,
+       144.6,
+       112.6
+      ],
+      [
+       235.3,
+       103.6,
+       255.4,
+       112.6
+      ],
+      [
+       87.3,
+       113.6,
+       91.8,
+       122.5
+      ],
+      [
+       118.2,
+       113.6,
+       155.6,
+       122.5
+      ],
+      [
+       157.8,
+       113.6,
+       168.8,
+       122.5
+      ],
+      [
+       235.3,
+       113.6,
+       255.4,
+       122.5
+      ],
+      [
+       87.3,
+       123.5,
+       91.8,
+       132.5
+      ],
+      [
+       118.2,
+       123.5,
+       143.6,
+       132.5
+      ],
+      [
+       145.8,
+       123.5,
+       150.3,
+       132.5
+      ],
+      [
+       152.6,
+       123.5,
+       171.5,
+       132.5
+      ],
+      [
+       235.3,
+       123.5,
+       255.4,
+       132.5
+      ],
+      [
+       87.3,
+       133.5,
+       91.8,
+       142.5
+      ],
+      [
+       118.2,
+       133.5,
+       145.1,
+       142.5
+      ],
+      [
+       147.3,
+       133.5,
+       159.8,
+       142.5
+      ],
+      [
+       162.0,
+       133.5,
+       185.4,
+       142.5
+      ],
+      [
+       233.8,
+       133.5,
+       256.9,
+       142.5
+      ]
+     ]
+    }
+   ],
+   "multi_page": true,
+   "confidence": "high",
+   "notes": "No confidence intervals or statistical significance tests are reported for the Bradley-Terry score differences.",
+   "merged_screenshot": "F1_merged_p4-5.png",
+   "flags": [
+    "multi_page",
+    "number_not_in_numbers_list"
+   ],
+   "numbers_list_gaps": {
+    "missing": [
+     "-0.522",
+     "1",
+     "2",
+     "9"
+    ],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F2",
+   "tier": "primary",
+   "tier_reason": "Directly shows head-to-head pairwise win rates between human and LLM peer reviews under human evaluation.",
+   "answers_QUE": [
+    "Q1",
+    "Q6"
+   ],
+   "supports": [],
+   "section": "Section 3: Review Evaluation Methods",
+   "statement": "In the human-preference win matrix across 150 papers, Human reviewers beat GPT-4 Turbo directly with a 0.73 win rate (vs 0.27 for GPT-4), beat Gemini Pro (0.80) and Command R+ (0.53), and lost to Claude 3 Opus (0.33 vs 0.67), while GPT-4 Turbo beat Claude 3 Opus (0.73), Command R+ (0.67), and Gemini Pro (0.80).",
+   "P": "150 OpenReview paper submissions judged by five human expert evaluators",
+   "I": "Anonymous peer reviews from GPT-4 (Turbo-2024-04-09), Claude 3 Opus, Gemini Pro (Bard), and Command R+",
+   "C": "Anonymous human peer reviews from OpenReview submissions and each other LLM",
+   "O": "Pairwise win rate (proportion of head-to-head matches won)",
+   "S": "Blinded pairwise comparison experiment (Reviewer Arena)",
+   "T": "Not reported",
+   "numbers": [
+    {
+     "label": "Human vs GPT-4 Turbo win rate",
+     "value": "0.73",
+     "unit": "proportion",
+     "printed_page": "4",
+     "pdf_page": 4,
+     "table_or_figure": "Figure 4",
+     "row": "human",
+     "column": "gpt4"
+    },
+    {
+     "label": "GPT-4 Turbo vs Human win rate",
+     "value": "0.27",
+     "unit": "proportion",
+     "printed_page": "4",
+     "pdf_page": 4,
+     "table_or_figure": "Figure 4",
+     "row": "gpt4",
+     "column": "human"
+    },
+    {
+     "label": "GPT-4 Turbo vs Claude 3 Opus win rate",
+     "value": "0.73",
+     "unit": "proportion",
+     "printed_page": "4",
+     "pdf_page": 4,
+     "table_or_figure": "Figure 4",
+     "row": "gpt4",
+     "column": "claude3"
+    },
+    {
+     "label": "GPT-4 Turbo vs Command R+ win rate",
+     "value": "0.67",
+     "unit": "proportion",
+     "printed_page": "4",
+     "pdf_page": 4,
+     "table_or_figure": "Figure 4",
+     "row": "gpt4",
+     "column": "commandr"
+    },
+    {
+     "label": "GPT-4 Turbo vs Gemini Pro win rate",
+     "value": "0.80",
+     "unit": "proportion",
+     "printed_page": "4",
+     "pdf_page": 4,
+     "table_or_figure": "Figure 4",
+     "row": "gpt4",
+     "column": "geminipro"
+    },
+    {
+     "label": "Human vs Claude 3 Opus win rate",
+     "value": "0.33",
+     "unit": "proportion",
+     "printed_page": "4",
+     "pdf_page": 4,
+     "table_or_figure": "Figure 4",
+     "row": "human",
+     "column": "claude3"
+    },
+    {
+     "label": "Human vs Command R+ win rate",
+     "value": "0.53",
+     "unit": "proportion",
+     "printed_page": "4",
+     "pdf_page": 4,
+     "table_or_figure": "Figure 4",
+     "row": "human",
+     "column": "commandr"
+    },
+    {
+     "label": "Human vs Gemini Pro win rate",
+     "value": "0.80",
+     "unit": "proportion",
+     "printed_page": "4",
+     "pdf_page": 4,
+     "table_or_figure": "Figure 4",
+     "row": "human",
+     "column": "geminipro"
+    },
+    {
+     "label": "Claude 3 Opus vs Command R+ win rate",
+     "value": "0.53",
+     "unit": "proportion",
+     "printed_page": "4",
+     "pdf_page": 4,
+     "table_or_figure": "Figure 4",
+     "row": "claude3",
+     "column": "commandr"
+    },
+    {
+     "label": "Claude 3 Opus vs Gemini Pro win rate",
+     "value": "0.33",
+     "unit": "proportion",
+     "printed_page": "4",
+     "pdf_page": 4,
+     "table_or_figure": "Figure 4",
+     "row": "claude3",
+     "column": "geminipro"
+    },
+    {
+     "label": "Command R+ vs Gemini Pro win rate",
+     "value": "0.87",
+     "unit": "proportion",
+     "printed_page": "4",
+     "pdf_page": 4,
+     "table_or_figure": "Figure 4",
+     "row": "commandr",
+     "column": "geminipro"
+    }
+   ],
+   "spans": [
+    {
+     "text": "The resultant win matrix for our experiment is show in Figure 4.",
+     "pdf_page": 4,
+     "found": true,
+     "pages_found": [
+      4
+     ],
+     "bbox": [
+      [
+       339.5,
+       385.2,
+       355.0,
+       395.2
+      ],
+      [
+       357.5,
+       385.2,
+       391.8,
+       395.2
+      ],
+      [
+       394.4,
+       385.2,
+       409.4,
+       395.2
+      ],
+      [
+       411.9,
+       385.2,
+       437.9,
+       395.2
+      ],
+      [
+       440.5,
+       385.2,
+       452.1,
+       395.2
+      ],
+      [
+       454.6,
+       385.2,
+       467.9,
+       395.2
+      ],
+      [
+       470.5,
+       385.2,
+       515.2,
+       395.2
+      ],
+      [
+       517.7,
+       385.2,
+       524.4,
+       395.2
+      ],
+      [
+       526.9,
+       385.2,
+       547.7,
+       395.2
+      ],
+      [
+       550.3,
+       385.2,
+       558.0,
+       395.2
+      ],
+      [
+       319.5,
+       396.2,
+       345.5,
+       406.2
+      ],
+      [
+       348.0,
+       396.2,
+       355.5,
+       406.2
+      ]
+     ]
+    },
+    {
+     "text": "Figure 4: Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on human preferences.",
+     "pdf_page": 4,
+     "found": true,
+     "pages_found": [
+      4
+     ],
+     "bbox": [
+      [
+       319.5,
+       599.6,
+       345.5,
+       609.5
+      ],
+      [
+       349.8,
+       599.6,
+       357.6,
+       609.5
+      ],
+      [
+       361.9,
+       599.6,
+       378.7,
+       609.5
+      ],
+      [
+       383.0,
+       599.6,
+       401.8,
+       609.5
+      ],
+      [
+       406.1,
+       599.6,
+       439.3,
+       609.5
+      ],
+      [
+       443.6,
+       599.6,
+       458.1,
+       609.5
+      ],
+      [
+       462.5,
+       599.6,
+       500.7,
+       609.5
+      ],
+      [
+       505.0,
+       599.6,
+       528.2,
+       609.5
+      ],
+      [
+       532.6,
+       599.6,
+       558.0,
+       609.5
+      ],
+      [
+       319.5,
+       610.5,
+       346.9,
+       620.5
+      ],
+      [
+       349.8,
+       610.5,
+       359.2,
+       620.5
+      ],
+      [
+       362.2,
+       610.5,
+       381.5,
+       620.5
+      ],
+      [
+       384.5,
+       610.5,
+       408.0,
+       620.5
+      ],
+      [
+       410.9,
+       610.5,
+       425.3,
+       620.5
+      ],
+      [
+       428.2,
+       610.5,
+       432.6,
+       620.5
+      ],
+      [
+       435.6,
+       610.5,
+       462.7,
+       620.5
+      ],
+      [
+       465.6,
+       610.5,
+       503.3,
+       620.5
+      ],
+      [
+       506.2,
+       610.5,
+       528.9,
+       620.5
+      ],
+      [
+       531.8,
+       610.5,
+       541.8,
+       620.5
+      ],
+      [
+       544.7,
+       610.5,
+       558.0,
+       620.5
+      ],
+      [
+       319.5,
+       621.5,
+       336.7,
+       631.5
+      ],
+      [
+       339.1,
+       621.5,
+       387.5,
+       631.5
+      ]
+     ]
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Human reviewers beat GPT-4 Turbo directly (0.73 vs 0.27) despite GPT-4 ranking slightly ahead in overall Bradley-Terry score due to intransitive wins against Claude 3 Opus and Command R+.",
+   "flags": [
+    "number_not_in_numbers_list",
+    "number_not_in_pdf_text"
+   ],
+   "numbers_list_gaps": {
+    "missing": [
+     "150"
+    ],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F3",
+   "tier": "primary",
+   "tier_reason": "Directly evaluates automatic LLM-based pairwise ranking of reviewers compared to human preference rankings.",
+   "answers_QUE": [
+    "Q2",
+    "Q6"
+   ],
+   "supports": [],
+   "section": "Section 3: Review Evaluation Methods",
+   "statement": "When GPT-4 Turbo acted as the pairwise evaluator, the top two Bradley-Terry rankings matched human evaluators—GPT-4 Turbo ranked 1st (0.179) and Human ranked 2nd (0.119)—whereas lower rankings diverged with Claude 3 Opus 3rd (0.000), Gemini Pro (Bard) 4th (-0.819), and Command R+ 5th (-1.267).",
+   "P": "150 OpenReview paper submissions",
+   "I": "GPT-4 Turbo as an automatic pairwise review evaluator judging reviews from GPT-4 Turbo, Claude 3 Opus, Gemini Pro (Bard), Command R+, and Humans",
+   "C": "Human expert pairwise preference rankings (Table 1)",
+   "O": "Bradley-Terry (BT) model preference coefficients and reviewer ranking",
+   "S": "Automated pairwise comparison experiment (LLM-as-a-judge)",
+   "T": "Not reported",
+   "numbers": [
+    {
+     "label": "GPT-4 Turbo LLM-preference BT score",
+     "value": "0.179",
+     "unit": "Bradley-Terry coefficient",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "1 | GPT-4 Turbo (April 9, 2024)",
+     "column": "Score"
+    },
+    {
+     "label": "Human reviewer LLM-preference BT score",
+     "value": "0.119",
+     "unit": "Bradley-Terry coefficient",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "2 | Human",
+     "column": "Score"
+    },
+    {
+     "label": "Claude 3 Opus LLM-preference BT score",
+     "value": "0.000",
+     "unit": "Bradley-Terry coefficient",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "3 | Claude 3 Opus",
+     "column": "Score"
+    },
+    {
+     "label": "Gemini Pro (Bard) LLM-preference BT score",
+     "value": "-0.819",
+     "unit": "Bradley-Terry coefficient",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "4 | Gemini Pro (Bard)",
+     "column": "Score"
+    },
+    {
+     "label": "Command R+ LLM-preference BT score",
+     "value": "-1.267",
+     "unit": "Bradley-Terry coefficient",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "5 | Command R+",
+     "column": "Score"
+    }
+   ],
+   "spans": [
+    {
+     "text": "Inspired by autoevaluation we repeat our evaluation using GPT-4 for providing preferences. Figure 5 and in Table 2.",
+     "pdf_page": 5,
+     "found": true,
+     "pages_found": [
+      5
+     ],
+     "bbox": [
+      [
+       171.6,
+       418.3,
+       204.2,
+       428.2
+      ],
+      [
+       207.1,
+       418.3,
+       217.0,
+       428.2
+      ],
+      [
+       219.9,
+       418.3,
+       278.0,
+       428.2
+      ],
+      [
+       280.9,
+       418.3,
+       292.5,
+       428.2
+      ],
+      [
+       54.0,
+       429.2,
+       78.3,
+       439.2
+      ],
+      [
+       80.3,
+       429.2,
+       93.5,
+       439.2
+      ],
+      [
+       95.5,
+       429.2,
+       136.5,
+       439.2
+      ],
+      [
+       138.4,
+       429.2,
+       160.0,
+       439.2
+      ],
+      [
+       161.9,
+       429.2,
+       188.1,
+       439.2
+      ],
+      [
+       190.0,
+       429.2,
+       201.7,
+       439.2
+      ],
+      [
+       203.6,
+       429.2,
+       242.2,
+       439.2
+      ],
+      [
+       244.1,
+       429.2,
+       292.5,
+       439.2
+      ],
+      [
+       54.0,
+       440.2,
+       80.0,
+       450.2
+      ],
+      [
+       83.5,
+       440.2,
+       88.4,
+       450.2
+      ],
+      [
+       91.9,
+       440.2,
+       106.3,
+       450.2
+      ],
+      [
+       109.7,
+       440.2,
+       117.5,
+       450.2
+      ],
+      [
+       120.9,
+       440.2,
+       142.8,
+       450.2
+      ],
+      [
+       146.3,
+       440.2,
+       153.7,
+       450.2
+      ]
+     ]
+    },
+    {
+     "text": "Table 2: LLM preference ranking of reviewers. Rank Reviewer Score 1 GPT-4 Turbo (April 9, 2024) 0.179 2 Human 0.119 3 Claude 3 Opus 0.000 4 Gemini Pro (Bard) -0.819 5 Command R+ -1.267",
+     "pdf_page": 5,
+     "found": true,
+     "pages_found": [
+      5
+     ],
+     "bbox": [
+      [
+       79.7,
+       493.9,
+       101.6,
+       503.9
+      ],
+      [
+       104.1,
+       493.9,
+       111.8,
+       503.9
+      ],
+      [
+       114.3,
+       493.9,
+       135.4,
+       503.9
+      ],
+      [
+       137.8,
+       493.9,
+       179.9,
+       503.9
+      ],
+      [
+       182.4,
+       493.9,
+       212.8,
+       503.9
+      ],
+      [
+       215.3,
+       493.9,
+       223.6,
+       503.9
+      ],
+      [
+       226.1,
+       493.9,
+       266.8,
+       503.9
+      ],
+      [
+       87.3,
+       518.5,
+       106.3,
+       527.4
+      ],
+      [
+       118.2,
+       518.5,
+       152.1,
+       527.4
+      ],
+      [
+       235.2,
+       518.5,
+       255.6,
+       527.4
+      ],
+      [
+       87.3,
+       533.4,
+       91.8,
+       542.4
+      ],
+      [
+       118.2,
+       533.4,
+       141.8,
+       542.4
+      ],
+      [
+       144.0,
+       533.4,
+       165.5,
+       542.4
+      ],
+      [
+       167.8,
+       533.4,
+       189.7,
+       542.4
+      ],
+      [
+       191.9,
+       533.4,
+       198.7,
+       542.4
+      ],
+      [
+       200.9,
+       533.4,
+       221.8,
+       542.4
+      ],
+      [
+       235.3,
+       533.4,
+       255.4,
+       542.4
+      ],
+      [
+       87.3,
+       543.4,
+       91.8,
+       552.4
+      ],
+      [
+       118.2,
+       543.4,
+       144.6,
+       552.4
+      ],
+      [
+       235.3,
+       543.4,
+       255.4,
+       552.4
+      ],
+      [
+       87.3,
+       553.4,
+       91.8,
+       562.3
+      ],
+      [
+       118.2,
+       553.4,
+       143.6,
+       562.3
+      ],
+      [
+       145.8,
+       553.4,
+       150.3,
+       562.3
+      ],
+      [
+       152.6,
+       553.4,
+       171.5,
+       562.3
+      ],
+      [
+       235.3,
+       553.4,
+       255.4,
+       562.3
+      ],
+      [
+       87.3,
+       563.3,
+       91.8,
+       572.3
+      ],
+      [
+       118.2,
+       563.3,
+       145.1,
+       572.3
+      ],
+      [
+       147.3,
+       563.3,
+       159.8,
+       572.3
+      ],
+      [
+       162.0,
+       563.3,
+       185.4,
+       572.3
+      ],
+      [
+       233.8,
+       563.3,
+       256.9,
+       572.3
+      ],
+      [
+       87.3,
+       573.3,
+       91.8,
+       582.2
+      ],
+      [
+       118.2,
+       573.3,
+       155.6,
+       582.2
+      ],
+      [
+       157.8,
+       573.3,
+       168.8,
+       582.2
+      ],
+      [
+       233.8,
+       573.3,
+       256.9,
+       582.2
+      ]
+     ]
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Command R+ fell from rank 3 under human evaluation to rank 5 under GPT-4 Turbo evaluation; PPI++ adjusted coefficients are not reported.",
+   "flags": [
+    "number_not_in_numbers_list"
+   ],
+   "numbers_list_gaps": {
+    "missing": [
+     "-0.819",
+     "-1.267"
+    ],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F4",
+   "tier": "primary",
+   "tier_reason": "Directly shows head-to-head pairwise win rates among human and LLM reviewers under GPT-4 Turbo evaluation.",
+   "answers_QUE": [
+    "Q2",
+    "Q6"
+   ],
+   "supports": [],
+   "section": "Section 3: Review Evaluation Methods",
+   "statement": "In the GPT-4 Turbo preference win matrix, Human reviewers won head-to-head against every competitor including GPT-4 Turbo (0.60 vs 0.40), Claude 3 Opus (0.53), Command R+ (0.60), and Gemini Pro (0.80), while GPT-4 Turbo beat Claude 3 Opus (0.67), Command R+ (0.73), and Gemini Pro (0.80).",
+   "P": "150 OpenReview paper submissions",
+   "I": "GPT-4 Turbo as an automatic pairwise review evaluator",
+   "C": "Human expert pairwise win rates (Figure 4) and head-to-head competitors",
+   "O": "Pairwise win rate (proportion of matches won)",
+   "S": "Automated pairwise comparison experiment",
+   "T": "Not reported",
+   "numbers": [
+    {
+     "label": "Human vs GPT-4 Turbo win rate (LLM judge)",
+     "value": "0.60",
+     "unit": "proportion",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Figure 5",
+     "row": "human",
+     "column": "gpt4"
+    },
+    {
+     "label": "GPT-4 Turbo vs Human win rate (LLM judge)",
+     "value": "0.40",
+     "unit": "proportion",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Figure 5",
+     "row": "gpt4",
+     "column": "human"
+    },
+    {
+     "label": "Human vs Claude 3 Opus win rate (LLM judge)",
+     "value": "0.53",
+     "unit": "proportion",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Figure 5",
+     "row": "human",
+     "column": "claude3"
+    },
+    {
+     "label": "Human vs Command R+ win rate (LLM judge)",
+     "value": "0.60",
+     "unit": "proportion",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Figure 5",
+     "row": "human",
+     "column": "commandr"
+    },
+    {
+     "label": "Human vs Gemini Pro win rate (LLM judge)",
+     "value": "0.80",
+     "unit": "proportion",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Figure 5",
+     "row": "human",
+     "column": "geminipro"
+    },
+    {
+     "label": "GPT-4 Turbo vs Claude 3 Opus win rate (LLM judge)",
+     "value": "0.67",
+     "unit": "proportion",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Figure 5",
+     "row": "gpt4",
+     "column": "claude3"
+    },
+    {
+     "label": "GPT-4 Turbo vs Command R+ win rate (LLM judge)",
+     "value": "0.73",
+     "unit": "proportion",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Figure 5",
+     "row": "gpt4",
+     "column": "commandr"
+    },
+    {
+     "label": "GPT-4 Turbo vs Gemini Pro win rate (LLM judge)",
+     "value": "0.80",
+     "unit": "proportion",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Figure 5",
+     "row": "gpt4",
+     "column": "geminipro"
+    },
+    {
+     "label": "Claude 3 Opus vs Command R+ win rate (LLM judge)",
+     "value": "0.93",
+     "unit": "proportion",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Figure 5",
+     "row": "claude3",
+     "column": "commandr"
+    },
+    {
+     "label": "Claude 3 Opus vs Gemini Pro win rate (LLM judge)",
+     "value": "0.67",
+     "unit": "proportion",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Figure 5",
+     "row": "claude3",
+     "column": "geminipro"
+    },
+    {
+     "label": "Command R+ vs Gemini Pro win rate (LLM judge)",
+     "value": "0.27",
+     "unit": "proportion",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Figure 5",
+     "row": "commandr",
+     "column": "geminipro"
+    }
+   ],
+   "spans": [
+    {
+     "text": "Figure 5: Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on GPT 4 Turbo preferences.",
+     "pdf_page": 5,
+     "found": true,
+     "pages_found": [
+      5
+     ],
+     "bbox": [
+      [
+       319.5,
+       235.8,
+       345.5,
+       245.8
+      ],
+      [
+       349.8,
+       235.8,
+       357.6,
+       245.8
+      ],
+      [
+       361.9,
+       235.8,
+       378.7,
+       245.8
+      ],
+      [
+       383.0,
+       235.8,
+       401.8,
+       245.8
+      ],
+      [
+       406.1,
+       235.8,
+       439.3,
+       245.8
+      ],
+      [
+       443.6,
+       235.8,
+       458.1,
+       245.8
+      ],
+      [
+       462.5,
+       235.8,
+       500.7,
+       245.8
+      ],
+      [
+       505.0,
+       235.8,
+       528.2,
+       245.8
+      ],
+      [
+       532.6,
+       235.8,
+       558.0,
+       245.8
+      ],
+      [
+       319.5,
+       246.8,
+       346.9,
+       256.7
+      ],
+      [
+       349.3,
+       246.8,
+       358.7,
+       256.7
+      ],
+      [
+       361.1,
+       246.8,
+       380.4,
+       256.7
+      ],
+      [
+       382.8,
+       246.8,
+       406.3,
+       256.7
+      ],
+      [
+       408.7,
+       246.8,
+       423.1,
+       256.7
+      ],
+      [
+       425.5,
+       246.8,
+       429.9,
+       256.7
+      ],
+      [
+       432.2,
+       246.8,
+       459.4,
+       256.7
+      ],
+      [
+       461.7,
+       246.8,
+       499.4,
+       256.7
+      ],
+      [
+       501.8,
+       246.8,
+       524.5,
+       256.7
+      ],
+      [
+       526.8,
+       246.8,
+       536.8,
+       256.7
+      ],
+      [
+       539.2,
+       246.8,
+       558.0,
+       256.7
+      ],
+      [
+       319.5,
+       257.7,
+       324.5,
+       267.7
+      ],
+      [
+       327.0,
+       257.7,
+       350.9,
+       267.7
+      ],
+      [
+       353.4,
+       257.7,
+       401.8,
+       267.7
+      ]
+     ]
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Even when GPT-4 Turbo evaluated the reviews, Human reviewers beat GPT-4 Turbo head-to-head (0.60 vs 0.40), though GPT-4 Turbo achieved a slightly higher overall BT score via stronger margins over Claude 3 Opus and Command R+.",
+   "flags": [
+    "number_not_in_pdf_text"
+   ],
+   "numbers_list_gaps": {
+    "missing": [],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F5",
+   "tier": "primary",
+   "tier_reason": "Directly tests whether augmenting GPT-4 with venue-specific reviewing documents mitigates score inflation and aligns overall recommendation scores with humans.",
+   "answers_QUE": [
+    "Q5"
+   ],
+   "supports": [],
+   "section": "Appendix D: Review Scores",
+   "statement": "Compared to human reviewers' mean overall recommendation score of 5.88 (SD 1.61), GPT-4 gave inflated scores with P1 (paper and review form: 7.21, SD 1.03), P2 (plus reviewer guide: 7.58), and P3 (plus code of ethics and conduct: 7.62), dropped sharply to 4.61 when area chair guidelines were added (P4), and closely matched human reviewers at 5.56 when previous year's conference statistics were added (P5).",
+   "P": "Academic conference papers with human reviews (exact sample size not reported)",
+   "I": "GPT-4 review generation with progressively augmented in-context documents: P1 (P+RF), P2 (RG+P+RF), P3 (RG+CE+CC+P+RF), P4 (AC+RG+CE+CC+P+RF), P5 (S+AC+RG+CE+CC+P+RF)",
+   "C": "Human reviewers' overall recommendation scores",
+   "O": "Mean and standard deviation of overall recommendation score",
+   "S": "Ablation study comparing LLM prompt contexts against human reviews",
+   "T": "Not reported",
+   "numbers": [
+    {
+     "label": "Human mean recommendation score",
+     "value": "5.88",
+     "unit": "score",
+     "printed_page": "13",
+     "pdf_page": 13,
+     "table_or_figure": "Figure 14",
+     "row": "Human",
+     "column": "Recommendation"
+    },
+    {
+     "label": "Human recommendation score SD",
+     "value": "1.61",
+     "unit": "SD",
+     "printed_page": "13",
+     "pdf_page": 13,
+     "table_or_figure": "Text",
+     "row": "Human",
+     "column": "Recommendation"
+    },
+    {
+     "label": "P1 mean recommendation score",
+     "value": "7.21",
+     "unit": "score",
+     "printed_page": "13",
+     "pdf_page": 13,
+     "table_or_figure": "Figure 14",
+     "row": "P1: P+RF",
+     "column": "Recommendation"
+    },
+    {
+     "label": "P1 recommendation score SD",
+     "value": "1.03",
+     "unit": "SD",
+     "printed_page": "13",
+     "pdf_page": 13,
+     "table_or_figure": "Text",
+     "row": "P1: P+RF",
+     "column": "Recommendation"
+    },
+    {
+     "label": "P2 mean recommendation score",
+     "value": "7.58",
+     "unit": "score",
+     "printed_page": "13",
+     "pdf_page": 13,
+     "table_or_figure": "Figure 14",
+     "row": "P2: RG+P+RF",
+     "column": "Recommendation"
+    },
+    {
+     "label": "P3 mean recommendation score",
+     "value": "7.62",
+     "unit": "score",
+     "printed_page": "13",
+     "pdf_page": 13,
+     "table_or_figure": "Figure 14",
+     "row": "P3: RG+CE+CC+P+RF",
+     "column": "Recommendation"
+    },
+    {
+     "label": "P4 mean recommendation score",
+     "value": "4.61",
+     "unit": "score",
+     "printed_page": "13",
+     "pdf_page": 13,
+     "table_or_figure": "Figure 14",
+     "row": "P4: AC+RG+CE+CC+P+RF",
+     "column": "Recommendation"
+    },
+    {
+     "label": "P5 mean recommendation score",
+     "value": "5.56",
+     "unit": "score",
+     "printed_page": "13",
+     "pdf_page": 13,
+     "table_or_figure": "Figure 14",
+     "row": "P5: S+AC+RG+CE+CC+P+RF",
+     "column": "Recommendation"
+    }
+   ],
+   "spans": [
+    {
+     "text": "The human reviewers have an average recommendation score of 5.88, with a standard deviation 1.61. With the context of the entire paper text and the conference review form (P1), the LLM has an average recommendation of 7.21, higher than the human reviewers. The standard deviation of 1.03 is less than that of the human reviewers.",
+     "pdf_page": 13,
+     "found": true,
+     "pages_found": [
+      13
+     ],
+     "bbox": [
+      [
+       64.0,
+       481.1,
+       79.5,
+       491.1
+      ],
+      [
+       81.8,
+       481.1,
+       108.9,
+       491.1
+      ],
+      [
+       111.3,
+       481.1,
+       149.5,
+       491.1
+      ],
+      [
+       151.8,
+       481.1,
+       170.3,
+       491.1
+      ],
+      [
+       172.6,
+       481.1,
+       182.0,
+       491.1
+      ],
+      [
+       184.4,
+       481.1,
+       215.0,
+       491.1
+      ],
+      [
+       217.3,
+       481.1,
+       284.3,
+       491.1
+      ],
+      [
+       286.6,
+       481.1,
+       307.7,
+       491.1
+      ],
+      [
+       310.0,
+       481.1,
+       318.3,
+       491.1
+      ],
+      [
+       320.6,
+       481.1,
+       340.6,
+       491.1
+      ],
+      [
+       342.9,
+       481.1,
+       360.6,
+       491.1
+      ],
+      [
+       363.0,
+       481.1,
+       367.4,
+       491.1
+      ],
+      [
+       369.7,
+       481.1,
+       403.5,
+       491.1
+      ],
+      [
+       405.8,
+       481.1,
+       442.7,
+       491.1
+      ],
+      [
+       445.0,
+       481.1,
+       464.9,
+       491.1
+      ],
+      [
+       467.3,
+       481.1,
+       486.8,
+       491.1
+      ],
+      [
+       489.1,
+       481.1,
+       501.3,
+       491.1
+      ],
+      [
+       503.7,
+       481.1,
+       532.8,
+       491.1
+      ],
+      [
+       535.2,
+       481.1,
+       543.5,
+       491.1
+      ],
+      [
+       545.8,
+       481.1,
+       558.0,
+       491.1
+      ],
+      [
+       54.0,
+       492.1,
+       76.7,
+       502.0
+      ],
+      [
+       78.9,
+       492.1,
+       101.1,
+       502.0
+      ],
+      [
+       103.3,
+       492.1,
+       118.1,
+       502.0
+      ],
+      [
+       120.3,
+       492.1,
+       134.7,
+       502.0
+      ],
+      [
+       137.0,
+       492.1,
+       149.2,
+       502.0
+      ],
+      [
+       151.4,
+       492.1,
+       195.1,
+       502.0
+      ],
+      [
+       197.3,
+       492.1,
+       223.9,
+       502.0
+      ],
+      [
+       226.2,
+       492.1,
+       245.6,
+       502.0
+      ],
+      [
+       247.8,
+       492.1,
+       267.4,
+       502.0
+      ],
+      [
+       269.7,
+       492.1,
+       281.9,
+       502.0
+      ],
+      [
+       284.1,
+       492.1,
+       305.1,
+       502.0
+      ],
+      [
+       307.4,
+       492.1,
+       320.7,
+       502.0
+      ],
+      [
+       322.9,
+       492.1,
+       332.3,
+       502.0
+      ],
+      [
+       334.6,
+       492.1,
+       365.2,
+       502.0
+      ],
+      [
+       367.4,
+       492.1,
+       434.4,
+       502.0
+      ],
+      [
+       436.6,
+       492.1,
+       444.9,
+       502.0
+      ],
+      [
+       447.2,
+       492.1,
+       467.1,
+       502.0
+      ],
+      [
+       469.4,
+       492.1,
+       494.8,
+       502.0
+      ],
+      [
+       497.1,
+       492.1,
+       514.2,
+       502.0
+      ],
+      [
+       516.5,
+       492.1,
+       528.6,
+       502.0
+      ],
+      [
+       530.9,
+       492.1,
+       558.0,
+       502.0
+      ],
+      [
+       54.0,
+       503.0,
+       94.7,
+       513.0
+      ],
+      [
+       97.8,
+       503.0,
+       113.3,
+       513.0
+      ],
+      [
+       116.4,
+       503.0,
+       150.1,
+       513.0
+      ],
+      [
+       153.2,
+       503.0,
+       190.1,
+       513.0
+      ],
+      [
+       193.2,
+       503.0,
+       201.5,
+       513.0
+      ],
+      [
+       204.5,
+       503.0,
+       222.0,
+       513.0
+      ],
+      [
+       225.1,
+       503.0,
+       231.7,
+       513.0
+      ],
+      [
+       234.8,
+       503.0,
+       249.8,
+       513.0
+      ],
+      [
+       252.8,
+       503.0,
+       270.0,
+       513.0
+      ],
+      [
+       273.1,
+       503.0,
+       288.0,
+       513.0
+      ],
+      [
+       291.1,
+       503.0,
+       299.4,
+       513.0
+      ],
+      [
+       302.5,
+       503.0,
+       314.7,
+       513.0
+      ],
+      [
+       317.8,
+       503.0,
+       344.9,
+       513.0
+      ],
+      [
+       348.0,
+       503.0,
+       388.7,
+       513.0
+      ]
+     ]
+    },
+    {
+     "text": "Adding the reviewer guide to the context (P2) slightly increases the recommendation score to 7.58. ... With the addition of the code of ethics and code of conduct to the context (P3), the recommendation score slightly increases to 7.62, similar to P2 ... After adding guidelines for the area chair (P4), the recommendation score decreases to 4.61",
+     "pdf_page": 13,
+     "found": true,
+     "pages_found": [
+      13
+     ],
+     "bbox": []
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Exact SD values for P2–P5 are plotted as error bars in Figure 14 but not stated numerically in prose.",
+   "flags": [
+    "number_not_in_pdf_text"
+   ],
+   "numbers_list_gaps": {
+    "missing": [],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F6",
+   "tier": "primary",
+   "tier_reason": "Directly measures how adding venue documents affects GPT-4 correctness, novelty, and overconfident ratings compared to human reviewers.",
+   "answers_QUE": [
+    "Q5"
+   ],
+   "supports": [],
+   "section": "Appendix D: Review Scores",
+   "statement": "Across contexts P1–P5 in Figure 14, GPT-4 confidence scores remained higher than human reviewers (3.80–3.86 vs Human 3.57), while P5 moved technical novelty (2.84) and empirical novelty (2.84) closer to humans (2.52 and 2.56) than P1–P3 (3.13–3.17) and lowered correctness (2.81 vs Human 3.18).",
+   "P": "Academic conference papers with human reviews (exact sample size not reported)",
+   "I": "GPT-4 review generation across prompt contexts P1 through P5",
+   "C": "Human reviewers' dimension scores",
+   "O": "Mean scores for correctness, technical novelty and significance, empirical novelty and significance, and confidence",
+   "S": "Ablation study comparing LLM prompt contexts against human reviews",
+   "T": "Not reported",
+   "numbers": [
+    {
+     "label": "Human correctness mean",
+     "value": "3.18",
+     "unit": "score",
+     "printed_page": "13",
+     "pdf_page": 13,
+     "table_or_figure": "Figure 14",
+     "row": "Human",
+     "column": "Correctness"
+    },
+    {
+     "label": "Human tech novelty mean",
+     "value": "2.52",
+     "unit": "score",
+     "printed_page": "13",
+     "pdf_page": 13,
+     "table_or_figure": "Figure 14",
+     "row": "Human",
+     "column": "Tech. Novelty"
+    },
+    {
+     "label": "Human emp novelty mean",
+     "value": "2.56",
+     "unit": "score",
+     "printed_page": "13",
+     "pdf_page": 13,
+     "table_or_figure": "Figure 14",
+     "row": "Human",
+     "column": "Emp. Novelty"
+    },
+    {
+     "label": "Human confidence mean",
+     "value": "3.57",
+     "unit": "score",
+     "printed_page": "13",
+     "pdf_page": 13,
+     "table_or_figure": "Figure 14",
+     "row": "Human",
+     "column": "Confidence"
+    },
+    {
+     "label": "P1 correctness / tech novelty / emp novelty / confidence",
+     "value": "3.07 / 3.16 / 3.16 / 3.8",
+     "unit": "score",
+     "printed_page": "13",
+     "pdf_page": 13,
+     "table_or_figure": "Figure 14",
+     "row": "P1: P+RF",
+     "column": "Correctness / Tech. Novelty / Emp. Novelty / Confidence"
+    },
+    {
+     "label": "P2 correctness / tech novelty / emp novelty / confidence",
+     "value": "3.06 / 3.16 / 3.17 / 3.84",
+     "unit": "score",
+     "printed_page": "13",
+     "pdf_page": 13,
+     "table_or_figure": "Figure 14",
+     "row": "P2: RG+P+RF",
+     "column": "Correctness / Tech. Novelty / Emp. Novelty / Confidence"
+    },
+    {
+     "label": "P3 correctness / tech novelty / emp novelty / confidence",
+     "value": "3.03 / 3.15 / 3.13 / 3.86",
+     "unit": "score",
+     "printed_page": "13",
+     "pdf_page": 13,
+     "table_or_figure": "Figure 14",
+     "row": "P3: RG+CE+CC+P+RF",
+     "column": "Correctness / Tech. Novelty / Emp. Novelty / Confidence"
+    },
+    {
+     "label": "P4 correctness / tech novelty / emp novelty / confidence",
+     "value": "2.74 / 2.56 / 2.56 / 3.86",
+     "unit": "score",
+     "printed_page": "13",
+     "pdf_page": 13,
+     "table_or_figure": "Figure 14",
+     "row": "P4: AC+RG+CE+CC+P+RF",
+     "column": "Correctness / Tech. Novelty / Emp. Novelty / Confidence"
+    },
+    {
+     "label": "P5 correctness / tech novelty / emp novelty / confidence",
+     "value": "2.81 / 2.84 / 2.84 / 3.84",
+     "unit": "score",
+     "printed_page": "13",
+     "pdf_page": 13,
+     "table_or_figure": "Figure 14",
+     "row": "P5: S+AC+RG+CE+CC+P+RF",
+     "column": "Correctness / Tech. Novelty / Emp. Novelty / Confidence"
+    }
+   ],
+   "spans": [
+    {
+     "text": "Figure 14: Ablation of in-context LLM review scores: Average and standard deviation scores of the human reviewers and LLM review for paper correctness, technical novelty and significance, empirical novelty and significance, overall recommendation score, and confidence.",
+     "pdf_page": 13,
+     "found": true,
+     "pages_found": [
+      13
+     ],
+     "bbox": [
+      [
+       54.0,
+       413.2,
+       80.0,
+       423.2
+      ],
+      [
+       82.4,
+       413.2,
+       95.1,
+       423.2
+      ],
+      [
+       97.5,
+       413.2,
+       132.3,
+       423.2
+      ],
+      [
+       134.7,
+       413.2,
+       143.0,
+       423.2
+      ],
+      [
+       145.4,
+       413.2,
+       185.6,
+       423.2
+      ],
+      [
+       188.0,
+       413.2,
+       209.0,
+       423.2
+      ],
+      [
+       211.4,
+       413.2,
+       238.0,
+       423.2
+      ],
+      [
+       240.4,
+       413.2,
+       268.0,
+       423.2
+      ],
+      [
+       270.4,
+       413.2,
+       303.2,
+       423.2
+      ],
+      [
+       305.6,
+       413.2,
+       320.0,
+       423.2
+      ],
+      [
+       322.4,
+       413.2,
+       356.1,
+       423.2
+      ],
+      [
+       358.5,
+       413.2,
+       395.3,
+       423.2
+      ],
+      [
+       397.7,
+       413.2,
+       422.6,
+       423.2
+      ],
+      [
+       424.9,
+       413.2,
+       433.2,
+       423.2
+      ],
+      [
+       435.6,
+       413.2,
+       447.8,
+       423.2
+      ],
+      [
+       450.1,
+       413.2,
+       477.3,
+       423.2
+      ],
+      [
+       479.6,
+       413.2,
+       517.8,
+       423.2
+      ],
+      [
+       520.2,
+       413.2,
+       534.6,
+       423.2
+      ],
+      [
+       537.0,
+       413.2,
+       558.0,
+       423.2
+      ],
+      [
+       54.0,
+       424.2,
+       80.6,
+       434.2
+      ],
+      [
+       83.7,
+       424.2,
+       95.3,
+       434.2
+      ],
+      [
+       98.4,
+       424.2,
+       120.6,
+       434.2
+      ],
+      [
+       123.7,
+       424.2,
+       171.0,
+       434.2
+      ],
+      [
+       174.1,
+       424.2,
+       210.0,
+       434.2
+      ],
+      [
+       213.1,
+       424.2,
+       242.7,
+       434.2
+      ],
+      [
+       245.8,
+       424.2,
+       260.2,
+       434.2
+      ],
+      [
+       263.3,
+       424.2,
+       313.4,
+       434.2
+      ],
+      [
+       316.5,
+       424.2,
+       354.1,
+       434.2
+      ],
+      [
+       357.2,
+       424.2,
+       386.8,
+       434.2
+      ],
+      [
+       389.9,
+       424.2,
+       404.3,
+       434.2
+      ],
+      [
+       407.4,
+       424.2,
+       457.5,
+       434.2
+      ],
+      [
+       460.6,
+       424.2,
+       487.9,
+       434.2
+      ],
+      [
+       491.0,
+       424.2,
+       558.0,
+       434.2
+      ],
+      [
+       54.0,
+       435.2,
+       77.5,
+       445.1
+      ],
+      [
+       80.4,
+       435.2,
+       94.7,
+       445.1
+      ],
+      [
+       97.6,
+       435.2,
+       143.3,
+       445.1
+      ]
+     ]
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "All bar values are printed directly above bars in Figure 14; P4 matched human technical and empirical novelty means exactly (2.56 each) while P5 remained overconfident (3.84 vs 3.57).",
+   "flags": [
+    "number_not_in_pdf_text"
+   ],
+   "numbers_list_gaps": {
+    "missing": [],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F7",
+   "tier": "primary",
+   "tier_reason": "Directly compares score distributions between GPT-4 with all venue documents (P5) and human reviewers across all rating dimensions.",
+   "answers_QUE": [
+    "Q5"
+   ],
+   "supports": [],
+   "section": "Appendix L: Comparison of Score Distributions of Human Reviews and GPT-4",
+   "statement": "In density plots comparing GPT-4 P5 with human reviewers, score distributions were similar for correctness (mean 2.81 vs 3.22), technical novelty and significance (2.83 vs 2.64), empirical novelty and significance (2.86 vs 2.62), and overall recommendation (5.58 vs 5.92), whereas LLM confidence scores were skewed higher than human ratings (mean 3.85 vs 3.67).",
+   "P": "Academic conference papers with human reviews (exact sample size not reported)",
+   "I": "GPT-4 with all venue documents (context P5)",
+   "C": "Human reviewers",
+   "O": "Score density distributions and means across five review rating dimensions",
+   "S": "Observational distribution comparison",
+   "T": "Not reported",
+   "numbers": [
+    {
+     "label": "Correctness mean (LLM P5 vs Human)",
+     "value": "2.81 vs 3.22",
+     "unit": "score",
+     "printed_page": "36",
+     "pdf_page": 36,
+     "table_or_figure": "Figure 30",
+     "row": "Correctness",
+     "column": "Mean"
+    },
+    {
+     "label": "Technical novelty & significance mean (LLM P5 vs Human)",
+     "value": "2.83 vs 2.64",
+     "unit": "score",
+     "printed_page": "36",
+     "pdf_page": 36,
+     "table_or_figure": "Figure 30",
+     "row": "Technical Novelty and Significance",
+     "column": "Mean"
+    },
+    {
+     "label": "Empirical novelty & significance mean (LLM P5 vs Human)",
+     "value": "2.86 vs 2.62",
+     "unit": "score",
+     "printed_page": "36",
+     "pdf_page": 36,
+     "table_or_figure": "Figure 30",
+     "row": "Empirical Novelty and Significance",
+     "column": "Mean"
+    },
+    {
+     "label": "Overall recommendation mean (LLM P5 vs Human)",
+     "value": "5.58 vs 5.92",
+     "unit": "score",
+     "printed_page": "36",
+     "pdf_page": 36,
+     "table_or_figure": "Figure 31",
+     "row": "Overall Recommendation",
+     "column": "Mean"
+    },
+    {
+     "label": "Confidence mean (LLM P5 vs Human)",
+     "value": "3.85 vs 3.67",
+     "unit": "score",
+     "printed_page": "36",
+     "pdf_page": 36,
+     "table_or_figure": "Figure 31",
+     "row": "Confidence",
+     "column": "Mean"
+    }
+   ],
+   "spans": [
+    {
+     "text": "Figures 30 and 31 show that GPT-4 P5 score distributions are similar to human scores for correctness, technical and empirical novelty, and significance; however, they are skewed to higher values compared with the human distributions for confidence. The overall recommendations of P5 and human reviews have a similar mean and standard deviation.",
+     "pdf_page": 36,
+     "found": true,
+     "pages_found": [
+      36
+     ],
+     "bbox": [
+      [
+       54.0,
+       70.4,
+       83.9,
+       80.3
+      ],
+      [
+       86.5,
+       70.4,
+       96.5,
+       80.3
+      ],
+      [
+       99.1,
+       70.4,
+       113.5,
+       80.3
+      ],
+      [
+       116.2,
+       70.4,
+       126.1,
+       80.3
+      ],
+      [
+       128.8,
+       70.4,
+       149.6,
+       80.3
+      ],
+      [
+       152.2,
+       70.4,
+       167.1,
+       80.3
+      ],
+      [
+       169.8,
+       70.4,
+       196.0,
+       80.3
+      ],
+      [
+       198.6,
+       70.4,
+       209.1,
+       80.3
+      ],
+      [
+       211.8,
+       70.4,
+       232.8,
+       80.3
+      ],
+      [
+       235.4,
+       70.4,
+       285.1,
+       80.3
+      ],
+      [
+       287.7,
+       70.4,
+       299.9,
+       80.3
+      ],
+      [
+       302.5,
+       70.4,
+       330.2,
+       80.3
+      ],
+      [
+       332.8,
+       70.4,
+       340.6,
+       80.3
+      ],
+      [
+       343.2,
+       70.4,
+       370.4,
+       80.3
+      ],
+      [
+       373.0,
+       70.4,
+       397.9,
+       80.3
+      ],
+      [
+       400.5,
+       70.4,
+       412.1,
+       80.3
+      ],
+      [
+       414.8,
+       70.4,
+       462.1,
+       80.3
+      ],
+      [
+       464.7,
+       70.4,
+       500.7,
+       80.3
+      ],
+      [
+       503.3,
+       70.4,
+       517.7,
+       80.3
+      ],
+      [
+       520.4,
+       70.4,
+       558.0,
+       80.3
+      ],
+      [
+       54.0,
+       81.3,
+       85.4,
+       91.3
+      ],
+      [
+       88.7,
+       81.3,
+       103.1,
+       91.3
+      ],
+      [
+       106.3,
+       81.3,
+       156.7,
+       91.3
+      ],
+      [
+       159.9,
+       81.3,
+       195.6,
+       91.3
+      ],
+      [
+       198.9,
+       81.3,
+       215.9,
+       91.3
+      ],
+      [
+       219.1,
+       81.3,
+       231.3,
+       91.3
+      ],
+      [
+       234.5,
+       81.3,
+       264.1,
+       91.3
+      ],
+      [
+       267.3,
+       81.3,
+       275.0,
+       91.3
+      ],
+      [
+       278.3,
+       81.3,
+       303.7,
+       91.3
+      ],
+      [
+       307.0,
+       81.3,
+       332.2,
+       91.3
+      ],
+      [
+       335.4,
+       81.3,
+       374.7,
+       91.3
+      ],
+      [
+       377.9,
+       81.3,
+       395.6,
+       91.3
+      ],
+      [
+       398.9,
+       81.3,
+       411.0,
+       91.3
+      ],
+      [
+       414.3,
+       81.3,
+       441.4,
+       91.3
+      ],
+      [
+       444.6,
+       81.3,
+       494.3,
+       91.3
+      ],
+      [
+       497.5,
+       81.3,
+       509.1,
+       91.3
+      ],
+      [
+       512.3,
+       81.3,
+       558.0,
+       91.3
+      ],
+      [
+       54.0,
+       92.3,
+       69.5,
+       102.2
+      ],
+      [
+       72.0,
+       92.3,
+       99.3,
+       102.2
+      ],
+      [
+       101.8,
+       92.3,
+       172.7,
+       102.2
+      ],
+      [
+       175.2,
+       92.3,
+       183.5,
+       102.2
+      ],
+      [
+       186.0,
+       92.3,
+       196.5,
+       102.2
+      ],
+      [
+       199.0,
+       92.3,
+       213.4,
+       102.2
+      ],
+      [
+       215.8,
+       92.3,
+       243.0,
+       102.2
+      ],
+      [
+       245.5,
+       92.3,
+       275.9,
+       102.2
+      ],
+      [
+       278.4,
+       92.3,
+       296.9,
+       102.2
+      ],
+      [
+       299.4,
+       92.3,
+       303.8,
+       102.2
+      ],
+      [
+       306.3,
+       92.3,
+       334.0,
+       102.2
+      ],
+      [
+       336.5,
+       92.3,
+       358.0,
+       102.2
+      ],
+      [
+       360.5,
+       92.3,
+       374.9,
+       102.2
+      ],
+      [
+       377.4,
+       92.3,
+       411.2,
+       102.2
+      ],
+      [
+       413.6,
+       92.3,
+       453.0,
+       102.2
+      ]
+     ]
+    }
+   ],
+   "multi_page": false,
+   "confidence": "medium",
+   "notes": "Mean values in Figures 30–31 differ slightly from Figure 14 (e.g., Human recommendation 5.92 vs 5.88, Human confidence 3.67 vs 3.57), and small rotated labels in Figure 30 are slightly hard to read.",
+   "flags": [
+    "number_not_in_pdf_text"
+   ],
+   "numbers_list_gaps": {
+    "missing": [],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F8",
+   "tier": "primary",
+   "tier_reason": "Directly evaluates quality of GPT-4 P5 vs human peer reviews on specific criteria under both blind human and GPT-4 evaluation.",
+   "answers_QUE": [
+    "Q1",
+    "Q2",
+    "Q6"
+   ],
+   "supports": [],
+   "section": "Appendix E: Evaluating Reviews & Appendix F: Blind Human Evaluation",
+   "statement": "On a 0–5 scale across a 5% randomized sample of ICLR 2023 papers, human evaluators rated GPT-4 P5 reviews comparably to human reviews on explaining the score (4.76±0.51 vs 4.80±0.39) and slightly higher on guiding authors (4.79±0.71 vs 4.66±0.51) and paper-specific content (4.68±0.82 vs 4.53±0.79), while GPT-4 as evaluator scored human reviews lower on score explanation (4.27±0.65 vs 4.65±0.52 for P5) and author guidance (4.14±0.50 vs 4.27±0.45 for P5) but rated both near ceiling on content specificity (4.97±0.16 vs 4.95±0.22).",
+   "P": "Randomized sample of 5% of ICLR 2023 papers evaluated by human experts (exact N not reported)",
+   "I": "Reviews written by GPT-4 with context P5, evaluated by human experts and by GPT-4",
+   "C": "Reviews written by ICLR 2023 human reviewers, evaluated by human experts and by GPT-4",
+   "O": "Mean ± SD quality ratings (0–5 scale) on score explanation, guidance to improve the paper, and content specificity",
+   "S": "Blinded human evaluation and automated LLM evaluation study",
+   "T": "Not reported (ICLR 2023 submissions)",
+   "numbers": [
+    {
+     "label": "Explain score: Human eval, Human writer",
+     "value": "4.80±0.39",
+     "unit": "0-5 score (mean±SD)",
+     "printed_page": "14",
+     "pdf_page": 14,
+     "table_or_figure": "Table 5",
+     "row": "How well does the review explain the score?",
+     "column": "Human / Human"
+    },
+    {
+     "label": "Explain score: Human eval, P5 writer",
+     "value": "4.76±0.51",
+     "unit": "0-5 score (mean±SD)",
+     "printed_page": "14",
+     "pdf_page": 14,
+     "table_or_figure": "Table 5",
+     "row": "How well does the review explain the score?",
+     "column": "Human / P5"
+    },
+    {
+     "label": "Explain score: GPT-4 eval, Human writer",
+     "value": "4.27±0.65",
+     "unit": "0-5 score (mean±SD)",
+     "printed_page": "14",
+     "pdf_page": 14,
+     "table_or_figure": "Table 5",
+     "row": "How well does the review explain the score?",
+     "column": "GPT-4 / Human"
+    },
+    {
+     "label": "Explain score: GPT-4 eval, P5 writer",
+     "value": "4.65±0.52",
+     "unit": "0-5 score (mean±SD)",
+     "printed_page": "14",
+     "pdf_page": 14,
+     "table_or_figure": "Table 5",
+     "row": "How well does the review explain the score?",
+     "column": "GPT-4 / P5"
+    },
+    {
+     "label": "Guide authors: Human eval, Human writer",
+     "value": "4.66±0.51",
+     "unit": "0-5 score (mean±SD)",
+     "printed_page": "14",
+     "pdf_page": 14,
+     "table_or_figure": "Table 5",
+     "row": "How well does the review guide the authors to improve the paper?",
+     "column": "Human / Human"
+    },
+    {
+     "label": "Guide authors: Human eval, P5 writer",
+     "value": "4.79±0.71",
+     "unit": "0-5 score (mean±SD)",
+     "printed_page": "14",
+     "pdf_page": 14,
+     "table_or_figure": "Table 5",
+     "row": "How well does the review guide the authors to improve the paper?",
+     "column": "Human / P5"
+    },
+    {
+     "label": "Guide authors: GPT-4 eval, Human writer",
+     "value": "4.14±0.50",
+     "unit": "0-5 score (mean±SD)",
+     "printed_page": "14",
+     "pdf_page": 14,
+     "table_or_figure": "Table 5",
+     "row": "How well does the review guide the authors to improve the paper?",
+     "column": "GPT-4 / Human"
+    },
+    {
+     "label": "Guide authors: GPT-4 eval, P5 writer",
+     "value": "4.27±0.45",
+     "unit": "0-5 score (mean±SD)",
+     "printed_page": "14",
+     "pdf_page": 14,
+     "table_or_figure": "Table 5",
+     "row": "How well does the review guide the authors to improve the paper?",
+     "column": "GPT-4 / P5"
+    },
+    {
+     "label": "Content specific: Human eval, Human writer",
+     "value": "4.53±0.79",
+     "unit": "0-5 score (mean±SD)",
+     "printed_page": "14",
+     "pdf_page": 14,
+     "table_or_figure": "Table 5",
+     "row": "Does the review contain content specific to the paper?",
+     "column": "Human / Human"
+    },
+    {
+     "label": "Content specific: Human eval, P5 writer",
+     "value": "4.68±0.82",
+     "unit": "0-5 score (mean±SD)",
+     "printed_page": "14",
+     "pdf_page": 14,
+     "table_or_figure": "Table 5",
+     "row": "Does the review contain content specific to the paper?",
+     "column": "Human / P5"
+    },
+    {
+     "label": "Content specific: GPT-4 eval, Human writer",
+     "value": "4.97±0.16",
+     "unit": "0-5 score (mean±SD)",
+     "printed_page": "14",
+     "pdf_page": 14,
+     "table_or_figure": "Table 5",
+     "row": "Does the review contain content specific to the paper?",
+     "column": "GPT-4 / Human"
+    },
+    {
+     "label": "Content specific: GPT-4 eval, P5 writer",
+     "value": "4.95±0.22",
+     "unit": "0-5 score (mean±SD)",
+     "printed_page": "14",
+     "pdf_page": 14,
+     "table_or_figure": "Table 5",
+     "row": "Does the review contain content specific to the paper?",
+     "column": "GPT-4 / P5"
+    }
+   ],
+   "spans": [
+    {
+     "text": "How well does the review explain the score? 4.80±0.39 4.76±0.51 4.27±0.65 4.65±0.52",
+     "pdf_page": 14,
+     "found": true,
+     "pages_found": [
+      14
+     ],
+     "bbox": [
+      [
+       63.7,
+       192.4,
+       82.9,
+       202.4
+      ],
+      [
+       85.3,
+       192.4,
+       102.5,
+       202.4
+      ],
+      [
+       105.0,
+       192.4,
+       123.3,
+       202.4
+      ],
+      [
+       125.7,
+       192.4,
+       137.9,
+       202.4
+      ],
+      [
+       140.4,
+       192.4,
+       167.0,
+       202.4
+      ],
+      [
+       169.5,
+       192.4,
+       198.7,
+       202.4
+      ],
+      [
+       201.2,
+       192.4,
+       213.4,
+       202.4
+      ],
+      [
+       215.8,
+       192.4,
+       241.3,
+       202.4
+      ],
+      [
+       339.4,
+       192.0,
+       382.1,
+       202.4
+      ],
+      [
+       394.0,
+       192.0,
+       436.6,
+       202.4
+      ],
+      [
+       448.6,
+       192.0,
+       491.2,
+       202.4
+      ],
+      [
+       503.2,
+       192.0,
+       545.8,
+       202.4
+      ]
+     ]
+    },
+    {
+     "text": "How well does the review guide the authors to improve the paper? 4.66±0.51 4.79±0.71 4.14±0.50 4.27±0.45",
+     "pdf_page": 14,
+     "found": true,
+     "pages_found": [
+      14
+     ],
+     "bbox": [
+      [
+       63.7,
+       208.4,
+       82.9,
+       218.3
+      ],
+      [
+       85.3,
+       208.4,
+       102.5,
+       218.3
+      ],
+      [
+       105.0,
+       208.4,
+       123.3,
+       218.3
+      ],
+      [
+       125.7,
+       208.4,
+       137.9,
+       218.3
+      ],
+      [
+       140.4,
+       208.4,
+       167.0,
+       218.3
+      ],
+      [
+       169.5,
+       208.4,
+       191.6,
+       218.3
+      ],
+      [
+       194.1,
+       208.4,
+       206.3,
+       218.3
+      ],
+      [
+       208.8,
+       208.4,
+       238.1,
+       218.3
+      ],
+      [
+       240.6,
+       208.4,
+       248.4,
+       218.3
+      ],
+      [
+       250.9,
+       208.4,
+       283.8,
+       218.3
+      ],
+      [
+       286.3,
+       208.4,
+       298.4,
+       218.3
+      ],
+      [
+       300.9,
+       208.4,
+       327.5,
+       218.3
+      ],
+      [
+       339.4,
+       208.0,
+       382.1,
+       218.3
+      ],
+      [
+       394.0,
+       208.0,
+       436.6,
+       218.3
+      ],
+      [
+       448.6,
+       208.0,
+       491.2,
+       218.3
+      ],
+      [
+       503.2,
+       208.0,
+       545.8,
+       218.3
+      ]
+     ]
+    },
+    {
+     "text": "Does the review contain content specific to the paper? 4.53±0.79 4.68±0.82 4.97±0.16 4.95±0.22",
+     "pdf_page": 14,
+     "found": true,
+     "pages_found": [
+      14
+     ],
+     "bbox": [
+      [
+       63.7,
+       224.3,
+       84.2,
+       234.3
+      ],
+      [
+       86.7,
+       224.3,
+       98.9,
+       234.3
+      ],
+      [
+       101.4,
+       224.3,
+       128.0,
+       234.3
+      ],
+      [
+       130.5,
+       224.3,
+       159.8,
+       234.3
+      ],
+      [
+       162.3,
+       224.3,
+       191.6,
+       234.3
+      ],
+      [
+       194.1,
+       224.3,
+       224.5,
+       234.3
+      ],
+      [
+       227.0,
+       224.3,
+       234.8,
+       234.3
+      ],
+      [
+       237.3,
+       224.3,
+       249.5,
+       234.3
+      ],
+      [
+       251.9,
+       224.3,
+       278.5,
+       234.3
+      ],
+      [
+       339.4,
+       224.0,
+       382.1,
+       234.3
+      ],
+      [
+       394.0,
+       224.0,
+       436.6,
+       234.3
+      ],
+      [
+       448.6,
+       224.0,
+       491.2,
+       234.3
+      ],
+      [
+       503.2,
+       224.0,
+       545.8,
+       234.3
+      ]
+     ]
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "GPT-4 rated its own P5 reviews higher than human reviews on score explanation and author guidance while grading human reviews noticeably lower than human evaluators did, suggesting possible self-preference.",
+   "flags": [
+    "number_not_in_numbers_list"
+   ],
+   "numbers_list_gaps": {
+    "missing": [
+     "0"
+    ],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F9",
+   "tier": "primary",
+   "tier_reason": "Directly quantifies accept/reject decision alignment and disagreement errors between GPT-4 P5 and human reviewers.",
+   "answers_QUE": [
+    "Q1",
+    "Q5",
+    "Q6"
+   ],
+   "supports": [],
+   "section": "Appendix E: Evaluating Reviews & Appendix F: Blind Human Evaluation",
+   "statement": "Using average human ratings as ground truth, GPT-4 P5 strongly disagreed on 1 false positive (LLM ≥ 7, human ≤ 3) and 4 false negatives (LLM ≤ 3, human ≥ 7), and at a looser threshold produced 8 false positives (LLM ≥ 6, human ≤ 4) and 22 false negatives (LLM ≤ 4, human ≥ 6).",
+   "P": "ICLR 2023 papers with human and LLM reviews (total sample size not reported)",
+   "I": "GPT-4 with context P5 review scores",
+   "C": "Average human reviewer ratings treated as ground truth",
+   "O": "Counts of false positives (LLM accept / human reject) and false negatives (LLM reject / human accept) at two score thresholds",
+   "S": "Observational agreement/error analysis",
+   "T": "Not reported",
+   "numbers": [
+    {
+     "label": "False positives (LLM >= 7, Human <= 3)",
+     "value": "1",
+     "unit": "papers",
+     "printed_page": "14",
+     "pdf_page": 14,
+     "table_or_figure": "Text (Confusion matrix)",
+     "row": "N/A",
+     "column": "N/A"
+    },
+    {
+     "label": "False negatives (LLM <= 3, Human >= 7)",
+     "value": "4",
+     "unit": "papers",
+     "printed_page": "14",
+     "pdf_page": 14,
+     "table_or_figure": "Text (Confusion matrix)",
+     "row": "N/A",
+     "column": "N/A"
+    },
+    {
+     "label": "False positives (LLM >= 6, Human <= 4)",
+     "value": "8",
+     "unit": "papers",
+     "printed_page": "14",
+     "pdf_page": 14,
+     "table_or_figure": "Text (Confusion matrix)",
+     "row": "N/A",
+     "column": "N/A"
+    },
+    {
+     "label": "False negatives (LLM <= 4, Human >= 6)",
+     "value": "22",
+     "unit": "papers",
+     "printed_page": "14",
+     "pdf_page": 14,
+     "table_or_figure": "Text (Confusion matrix)",
+     "row": "N/A",
+     "column": "N/A"
+    }
+   ],
+   "spans": [
+    {
+     "text": "One paper that the LLM accepted with a score of at least 7 was rejected by the average of the human reviewers with a score of at most 3. Four papers that the LLM rejected with a score of at most 3 were accepted by the human reviewers with a score of at least 7.",
+     "pdf_page": 14,
+     "found": true,
+     "pages_found": [
+      14
+     ],
+     "bbox": [
+      [
+       136.6,
+       278.8,
+       153.2,
+       288.7
+      ],
+      [
+       156.7,
+       278.8,
+       178.9,
+       288.7
+      ],
+      [
+       182.4,
+       278.8,
+       197.3,
+       288.7
+      ],
+      [
+       200.9,
+       278.8,
+       213.0,
+       288.7
+      ],
+      [
+       216.6,
+       278.8,
+       237.6,
+       288.7
+      ],
+      [
+       241.1,
+       278.8,
+       276.0,
+       288.7
+      ],
+      [
+       279.5,
+       278.8,
+       297.2,
+       288.7
+      ],
+      [
+       300.7,
+       278.8,
+       305.1,
+       288.7
+      ],
+      [
+       308.7,
+       278.8,
+       329.7,
+       288.7
+      ],
+      [
+       333.2,
+       278.8,
+       341.5,
+       288.7
+      ],
+      [
+       345.0,
+       278.8,
+       352.2,
+       288.7
+      ],
+      [
+       355.8,
+       278.8,
+       374.0,
+       288.7
+      ],
+      [
+       377.5,
+       278.8,
+       382.5,
+       288.7
+      ],
+      [
+       386.1,
+       278.8,
+       401.4,
+       288.7
+      ],
+      [
+       405.0,
+       278.8,
+       436.5,
+       288.7
+      ],
+      [
+       440.0,
+       278.8,
+       450.0,
+       288.7
+      ],
+      [
+       453.5,
+       278.8,
+       465.7,
+       288.7
+      ],
+      [
+       469.2,
+       278.8,
+       499.8,
+       288.7
+      ],
+      [
+       503.4,
+       278.8,
+       511.7,
+       288.7
+      ],
+      [
+       515.2,
+       278.8,
+       527.4,
+       288.7
+      ],
+      [
+       530.9,
+       278.8,
+       558.0,
+       288.7
+      ],
+      [
+       54.0,
+       289.7,
+       92.2,
+       299.7
+      ],
+      [
+       95.0,
+       289.7,
+       112.7,
+       299.7
+      ],
+      [
+       115.5,
+       289.7,
+       119.9,
+       299.7
+      ],
+      [
+       122.7,
+       289.7,
+       143.7,
+       299.7
+      ],
+      [
+       146.5,
+       289.7,
+       154.8,
+       299.7
+      ],
+      [
+       157.6,
+       289.7,
+       164.8,
+       299.7
+      ],
+      [
+       167.5,
+       289.7,
+       186.9,
+       299.7
+      ],
+      [
+       189.7,
+       289.7,
+       197.2,
+       299.7
+      ],
+      [
+       200.0,
+       289.7,
+       218.6,
+       299.7
+      ],
+      [
+       221.4,
+       289.7,
+       247.4,
+       299.7
+      ],
+      [
+       250.2,
+       289.7,
+       265.1,
+       299.7
+      ],
+      [
+       267.9,
+       289.7,
+       280.1,
+       299.7
+      ],
+      [
+       282.9,
+       289.7,
+       303.9,
+       299.7
+      ],
+      [
+       306.7,
+       289.7,
+       338.2,
+       299.7
+      ],
+      [
+       341.0,
+       289.7,
+       358.7,
+       299.7
+      ],
+      [
+       361.5,
+       289.7,
+       365.9,
+       299.7
+      ],
+      [
+       368.7,
+       289.7,
+       389.7,
+       299.7
+      ],
+      [
+       392.5,
+       289.7,
+       400.8,
+       299.7
+      ],
+      [
+       403.5,
+       289.7,
+       410.7,
+       299.7
+      ],
+      [
+       413.5,
+       289.7,
+       432.9,
+       299.7
+      ],
+      [
+       435.7,
+       289.7,
+       440.6,
+       299.7
+      ],
+      [
+       443.4,
+       289.7,
+       462.8,
+       299.7
+      ],
+      [
+       465.6,
+       289.7,
+       500.4,
+       299.7
+      ],
+      [
+       503.2,
+       289.7,
+       513.2,
+       299.7
+      ],
+      [
+       515.9,
+       289.7,
+       528.1,
+       299.7
+      ],
+      [
+       530.9,
+       289.7,
+       558.0,
+       299.7
+      ],
+      [
+       54.0,
+       300.7,
+       92.2,
+       310.7
+      ],
+      [
+       94.8,
+       300.7,
+       112.6,
+       310.7
+      ],
+      [
+       115.2,
+       300.7,
+       119.6,
+       310.7
+      ],
+      [
+       122.2,
+       300.7,
+       143.2,
+       310.7
+      ],
+      [
+       145.8,
+       300.7,
+       154.1,
+       310.7
+      ],
+      [
+       156.7,
+       300.7,
+       163.9,
+       310.7
+      ],
+      [
+       166.5,
+       300.7,
+       184.8,
+       310.7
+      ],
+      [
+       187.4,
+       300.7,
+       194.9,
+       310.7
+      ]
+     ]
+    },
+    {
+     "text": "Eight papers that the LLM accepted with a score of at least 6 were rejected by the average of the human reviewers with a score of at most 4. 22 papers that the LLM rejected with a score of at most 4 were accepted by the human reviewers with a score of at least 6.",
+     "pdf_page": 14,
+     "found": true,
+     "pages_found": [
+      14
+     ],
+     "bbox": [
+      [
+       197.5,
+       300.7,
+       219.1,
+       310.7
+      ],
+      [
+       221.7,
+       300.7,
+       247.7,
+       310.7
+      ],
+      [
+       250.3,
+       300.7,
+       265.2,
+       310.7
+      ],
+      [
+       267.9,
+       300.7,
+       280.0,
+       310.7
+      ],
+      [
+       282.6,
+       300.7,
+       303.7,
+       310.7
+      ],
+      [
+       306.3,
+       300.7,
+       341.1,
+       310.7
+      ],
+      [
+       343.7,
+       300.7,
+       361.5,
+       310.7
+      ],
+      [
+       364.1,
+       300.7,
+       368.5,
+       310.7
+      ],
+      [
+       371.1,
+       300.7,
+       392.1,
+       310.7
+      ],
+      [
+       394.7,
+       300.7,
+       403.0,
+       310.7
+      ],
+      [
+       405.6,
+       300.7,
+       412.8,
+       310.7
+      ],
+      [
+       415.4,
+       300.7,
+       433.7,
+       310.7
+      ],
+      [
+       436.3,
+       300.7,
+       441.3,
+       310.7
+      ],
+      [
+       443.9,
+       300.7,
+       463.3,
+       310.7
+      ],
+      [
+       465.9,
+       300.7,
+       497.4,
+       310.7
+      ],
+      [
+       500.0,
+       300.7,
+       510.0,
+       310.7
+      ],
+      [
+       512.6,
+       300.7,
+       524.8,
+       310.7
+      ],
+      [
+       527.4,
+       300.7,
+       558.0,
+       310.7
+      ],
+      [
+       54.0,
+       311.7,
+       62.3,
+       321.6
+      ],
+      [
+       65.0,
+       311.7,
+       77.2,
+       321.6
+      ],
+      [
+       79.8,
+       311.7,
+       107.0,
+       321.6
+      ],
+      [
+       109.7,
+       311.7,
+       147.9,
+       321.6
+      ],
+      [
+       150.6,
+       311.7,
+       168.3,
+       321.6
+      ],
+      [
+       171.0,
+       311.7,
+       175.4,
+       321.6
+      ],
+      [
+       178.1,
+       311.7,
+       199.1,
+       321.6
+      ],
+      [
+       201.8,
+       311.7,
+       210.1,
+       321.6
+      ],
+      [
+       212.8,
+       311.7,
+       220.0,
+       321.6
+      ],
+      [
+       222.6,
+       311.7,
+       242.0,
+       321.6
+      ],
+      [
+       244.7,
+       311.7,
+       252.2,
+       321.6
+      ],
+      [
+       254.9,
+       311.7,
+       264.8,
+       321.6
+      ],
+      [
+       267.5,
+       311.7,
+       293.5,
+       321.6
+      ],
+      [
+       296.2,
+       311.7,
+       311.2,
+       321.6
+      ],
+      [
+       313.8,
+       311.7,
+       326.0,
+       321.6
+      ],
+      [
+       328.7,
+       311.7,
+       349.7,
+       321.6
+      ],
+      [
+       352.4,
+       311.7,
+       384.0,
+       321.6
+      ],
+      [
+       386.6,
+       311.7,
+       404.4,
+       321.6
+      ],
+      [
+       407.0,
+       311.7,
+       411.5,
+       321.6
+      ],
+      [
+       414.1,
+       311.7,
+       435.2,
+       321.6
+      ],
+      [
+       437.9,
+       311.7,
+       446.2,
+       321.6
+      ],
+      [
+       448.8,
+       311.7,
+       456.0,
+       321.6
+      ],
+      [
+       458.7,
+       311.7,
+       478.1,
+       321.6
+      ],
+      [
+       480.8,
+       311.7,
+       485.8,
+       321.6
+      ],
+      [
+       488.5,
+       311.7,
+       507.8,
+       321.6
+      ],
+      [
+       510.5,
+       311.7,
+       545.4,
+       321.6
+      ],
+      [
+       548.0,
+       311.7,
+       558.0,
+       321.6
+      ],
+      [
+       54.0,
+       322.6,
+       66.2,
+       332.6
+      ],
+      [
+       68.7,
+       322.6,
+       95.8,
+       332.6
+      ],
+      [
+       98.3,
+       322.6,
+       136.5,
+       332.6
+      ],
+      [
+       139.0,
+       322.6,
+       156.7,
+       332.6
+      ],
+      [
+       159.2,
+       322.6,
+       163.6,
+       332.6
+      ],
+      [
+       166.1,
+       322.6,
+       187.1,
+       332.6
+      ],
+      [
+       189.6,
+       322.6,
+       197.9,
+       332.6
+      ],
+      [
+       200.4,
+       322.6,
+       207.6,
+       332.6
+      ],
+      [
+       210.1,
+       322.6,
+       228.4,
+       332.6
+      ],
+      [
+       230.8,
+       322.6,
+       238.3,
+       332.6
+      ]
+     ]
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Total denominator (number of evaluated papers) is not reported, so false positive and false negative rates cannot be computed.",
+   "flags": [],
+   "numbers_list_gaps": {
+    "missing": [],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F10",
+   "tier": "primary",
+   "tier_reason": "Directly evaluates how well the LLM detects 10 types of artificially introduced errors and shortcomings by measuring average score penalties.",
+   "answers_QUE": [
+    "Q4",
+    "Q8"
+   ],
+   "supports": [],
+   "section": "Appendix G: Synthesis and Analysis for Mapping Review Capabilities and Limitations",
+   "statement": "Introducing errors into papers lowered average GPT-4 review scores across all 10 categories relative to original papers, with the largest average penalty for Overclaiming (about -3.4 points), followed by Lack of Limitation Discussion, Citation Issues, and Theoretical mistakes (about -2.8 each), Metrics (-2.7), Related Work and Ethical Concerns (-2.6 each), Lack of Baseline Comparisons (-2.4), Insufficient Ablation Studies (-2.0), and the smallest penalty for Technical errors (about -1.7).",
+   "P": "Academic papers modified with 10 categories of artificially introduced errors or shortcomings (exact N not stated in text; 18 papers shown in Figure 16)",
+   "I": "OpenReviewer (GPT-4) reviewing error-injected papers across 10 error categories",
+   "C": "OpenReviewer (GPT-4) reviews of the unmodified original papers (and human average scores of unmodified papers)",
+   "O": "Average LLM review score and mean score penalty (modified minus original LLM score) by error category",
+   "S": "Controlled perturbation / error-injection experiment",
+   "T": "Not reported",
+   "numbers": [
+    {
+     "label": "Overclaiming average score penalty",
+     "value": "~-3.4",
+     "unit": "score points",
+     "printed_page": "16",
+     "pdf_page": 16,
+     "table_or_figure": "Figure 17",
+     "row": "Overclaiming",
+     "column": "Difference"
+    },
+    {
+     "label": "Lack of Limitation Discussion average score penalty",
+     "value": "~-2.8",
+     "unit": "score points",
+     "printed_page": "16",
+     "pdf_page": 16,
+     "table_or_figure": "Figure 17",
+     "row": "Lack of Limitation Discussion",
+     "column": "Difference"
+    },
+    {
+     "label": "Citation Issues average score penalty",
+     "value": "~-2.8",
+     "unit": "score points",
+     "printed_page": "16",
+     "pdf_page": 16,
+     "table_or_figure": "Figure 17",
+     "row": "Citation Issues",
+     "column": "Difference"
+    },
+    {
+     "label": "Theoretical average score penalty",
+     "value": "~-2.8",
+     "unit": "score points",
+     "printed_page": "16",
+     "pdf_page": 16,
+     "table_or_figure": "Figure 17",
+     "row": "Theoretical",
+     "column": "Difference"
+    },
+    {
+     "label": "Metrics average score penalty",
+     "value": "~-2.7",
+     "unit": "score points",
+     "printed_page": "16",
+     "pdf_page": 16,
+     "table_or_figure": "Figure 17",
+     "row": "Metrics",
+     "column": "Difference"
+    },
+    {
+     "label": "Related Work average score penalty",
+     "value": "~-2.6",
+     "unit": "score points",
+     "printed_page": "16",
+     "pdf_page": 16,
+     "table_or_figure": "Figure 17",
+     "row": "Related Work",
+     "column": "Difference"
+    },
+    {
+     "label": "Ethical Concerns average score penalty",
+     "value": "~-2.6",
+     "unit": "score points",
+     "printed_page": "16",
+     "pdf_page": 16,
+     "table_or_figure": "Figure 17",
+     "row": "Ethical Concerns",
+     "column": "Difference"
+    },
+    {
+     "label": "Lack of Baseline Comparisons average score penalty",
+     "value": "~-2.4",
+     "unit": "score points",
+     "printed_page": "16",
+     "pdf_page": 16,
+     "table_or_figure": "Figure 17",
+     "row": "Lack of Baseline Comparisons",
+     "column": "Difference"
+    },
+    {
+     "label": "Insufficient Ablation Studies average score penalty",
+     "value": "~-2.0",
+     "unit": "score points",
+     "printed_page": "16",
+     "pdf_page": 16,
+     "table_or_figure": "Figure 17",
+     "row": "Insufficient Ablation Studies",
+     "column": "Difference"
+    },
+    {
+     "label": "Technical average score penalty",
+     "value": "~-1.7",
+     "unit": "score points",
+     "printed_page": "16",
+     "pdf_page": 16,
+     "table_or_figure": "Figure 17",
+     "row": "Technical",
+     "column": "Difference"
+    }
+   ],
+   "spans": [
+    {
+     "text": "The overclaiming category has relatively lower average scores, indicating that the LLM review easily detects these errors and reduces the scores.",
+     "pdf_page": 15,
+     "found": true,
+     "pages_found": [
+      15
+     ],
+     "bbox": [
+      [
+       366.4,
+       103.2,
+       381.9,
+       113.2
+      ],
+      [
+       385.3,
+       103.2,
+       437.5,
+       113.2
+      ],
+      [
+       440.9,
+       103.2,
+       475.0,
+       113.2
+      ],
+      [
+       478.4,
+       103.2,
+       491.6,
+       113.2
+      ],
+      [
+       495.0,
+       103.2,
+       532.2,
+       113.2
+      ],
+      [
+       535.6,
+       103.2,
+       558.0,
+       113.2
+      ],
+      [
+       54.0,
+       114.2,
+       84.6,
+       124.2
+      ],
+      [
+       87.1,
+       114.2,
+       114.5,
+       124.2
+      ],
+      [
+       117.0,
+       114.2,
+       156.8,
+       124.2
+      ],
+      [
+       159.3,
+       114.2,
+       174.3,
+       124.2
+      ],
+      [
+       176.8,
+       114.2,
+       188.9,
+       124.2
+      ],
+      [
+       191.4,
+       114.2,
+       212.5,
+       124.2
+      ],
+      [
+       215.0,
+       114.2,
+       241.6,
+       124.2
+      ],
+      [
+       244.1,
+       114.2,
+       267.3,
+       124.2
+      ],
+      [
+       269.8,
+       114.2,
+       297.5,
+       124.2
+      ],
+      [
+       299.9,
+       114.2,
+       320.4,
+       124.2
+      ],
+      [
+       322.9,
+       114.2,
+       346.1,
+       124.2
+      ],
+      [
+       348.6,
+       114.2,
+       363.0,
+       124.2
+      ],
+      [
+       365.5,
+       114.2,
+       395.9,
+       124.2
+      ],
+      [
+       398.4,
+       114.2,
+       410.6,
+       124.2
+      ],
+      [
+       413.1,
+       114.2,
+       440.5,
+       124.2
+      ]
+     ]
+    },
+    {
+     "text": "Figure 17: Average LLM review score penalty for different types of errors or shortcomings. The LLM review detects the different types of errors and markedly penalizes overclaiming.",
+     "pdf_page": 16,
+     "found": true,
+     "pages_found": [
+      16
+     ],
+     "bbox": [
+      [
+       54.0,
+       635.6,
+       80.0,
+       645.6
+      ],
+      [
+       83.8,
+       635.6,
+       96.6,
+       645.6
+      ],
+      [
+       100.4,
+       635.6,
+       133.2,
+       645.6
+      ],
+      [
+       137.1,
+       635.6,
+       158.1,
+       645.6
+      ],
+      [
+       161.9,
+       635.6,
+       188.5,
+       645.6
+      ],
+      [
+       192.3,
+       635.6,
+       213.4,
+       645.6
+      ],
+      [
+       217.2,
+       635.6,
+       246.5,
+       645.6
+      ],
+      [
+       250.3,
+       635.6,
+       261.9,
+       645.6
+      ],
+      [
+       265.8,
+       635.6,
+       299.8,
+       645.6
+      ],
+      [
+       303.6,
+       635.6,
+       324.7,
+       645.6
+      ],
+      [
+       328.5,
+       635.6,
+       336.8,
+       645.6
+      ],
+      [
+       340.6,
+       635.6,
+       363.8,
+       645.6
+      ],
+      [
+       367.6,
+       635.6,
+       375.9,
+       645.6
+      ],
+      [
+       379.8,
+       635.6,
+       435.9,
+       645.6
+      ],
+      [
+       439.8,
+       635.6,
+       455.3,
+       645.6
+      ],
+      [
+       459.1,
+       635.6,
+       480.1,
+       645.6
+      ],
+      [
+       483.9,
+       635.6,
+       510.5,
+       645.6
+      ],
+      [
+       514.3,
+       635.6,
+       542.0,
+       645.6
+      ],
+      [
+       545.8,
+       635.6,
+       558.0,
+       645.6
+      ],
+      [
+       54.0,
+       646.6,
+       88.1,
+       656.5
+      ],
+      [
+       90.5,
+       646.6,
+       111.6,
+       656.5
+      ],
+      [
+       114.1,
+       646.6,
+       122.4,
+       656.5
+      ],
+      [
+       124.9,
+       646.6,
+       148.1,
+       656.5
+      ],
+      [
+       150.6,
+       646.6,
+       165.0,
+       656.5
+      ],
+      [
+       167.5,
+       646.6,
+       205.0,
+       656.5
+      ],
+      [
+       207.5,
+       646.6,
+       244.5,
+       656.5
+      ],
+      [
+       247.0,
+       646.6,
+       301.8,
+       656.5
+      ]
+     ]
+    }
+   ],
+   "multi_page": true,
+   "confidence": "medium",
+   "notes": "Values are read visually from bar heights in Figure 17 because exact numerical means are not tabulated; prose on page 15 claims Ethical Concerns has low values/zeros, which conflicts with Figure 17 (~-2.6 penalty) and Figure 16.",
+   "merged_screenshot": "F10_merged_p15-16.png",
+   "flags": [
+    "multi_page",
+    "number_not_in_numbers_list",
+    "number_not_in_pdf_text"
+   ],
+   "numbers_list_gaps": {
+    "missing": [
+     "-1.7",
+     "-2.0",
+     "-2.4",
+     "-2.6",
+     "-2.7",
+     "-2.8",
+     "-3.4",
+     "10"
+    ],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F11",
+   "tier": "primary",
+   "tier_reason": "Directly maps per-paper and per-category error detection consistency and failure cases of the LLM reviewer.",
+   "answers_QUE": [
+    "Q4",
+    "Q8"
+   ],
+   "supports": [],
+   "section": "Appendix G: Synthesis and Analysis for Mapping Review Capabilities and Limitations",
+   "statement": "In the paper-by-category heatmap across 18 modified papers and 10 error types, most score differences were positive (range -2 to +5), with Overclaiming detected in all 18 papers (score drops of 1 to 5), whereas Technical errors (two negative values of -1 and -2, two zeros), Lack of Baseline Comparisons (one -2, two zeros), and Insufficient Ablation Studies (one -1, two zeros) exhibited missed or reversed detections.",
+   "P": "18 academic papers each perturbed across 10 error/shortcoming categories",
+   "I": "OpenReviewer (GPT-4) reviewing error-injected papers",
+   "C": "OpenReviewer (GPT-4) review scores on the original unmodified papers",
+   "O": "Integer LLM review score difference (original score minus modified score) per paper and category",
+   "S": "Controlled perturbation / error-injection experiment",
+   "T": "Not reported",
+   "numbers": [
+    {
+     "label": "Number of papers in heatmap",
+     "value": "18",
+     "unit": "papers",
+     "printed_page": "16",
+     "pdf_page": 16,
+     "table_or_figure": "Figure 16",
+     "row": "All rows",
+     "column": "Papers"
+    },
+    {
+     "label": "Overclaiming per-paper score difference range",
+     "value": "1 to 5",
+     "unit": "score points",
+     "printed_page": "16",
+     "pdf_page": 16,
+     "table_or_figure": "Figure 16",
+     "row": "Overclaiming",
+     "column": "Papers 1-18"
+    },
+    {
+     "label": "Technical per-paper score difference range",
+     "value": "-2 to 4",
+     "unit": "score points",
+     "printed_page": "16",
+     "pdf_page": 16,
+     "table_or_figure": "Figure 16",
+     "row": "Technical",
+     "column": "Papers 1-18"
+    },
+    {
+     "label": "Ethical Concerns per-paper score difference range",
+     "value": "0 to 5",
+     "unit": "score points",
+     "printed_page": "16",
+     "pdf_page": 16,
+     "table_or_figure": "Figure 16",
+     "row": "Ethical Concerns",
+     "column": "Papers 1-18"
+    },
+    {
+     "label": "Insufficient Ablation Studies per-paper score difference range",
+     "value": "-1 to 5",
+     "unit": "score points",
+     "printed_page": "16",
+     "pdf_page": 16,
+     "table_or_figure": "Figure 16",
+     "row": "Insufficient Ablation Studies",
+     "column": "Papers 1-18"
+    },
+    {
+     "label": "Lack of Baseline Comparisons per-paper score difference range",
+     "value": "-2 to 5",
+     "unit": "score points",
+     "printed_page": "16",
+     "pdf_page": 16,
+     "table_or_figure": "Figure 16",
+     "row": "Lack of Baseline Comparisons",
+     "column": "Papers 1-18"
+    }
+   ],
+   "spans": [
+    {
+     "text": "Most of the data points are positive, indicating correct error detection. The categories with the highest detection are overclaiming across most of the papers.",
+     "pdf_page": 15,
+     "found": true,
+     "pages_found": [
+      15
+     ],
+     "bbox": [
+      [
+       186.9,
+       471.5,
+       207.4,
+       481.5
+      ],
+      [
+       209.6,
+       471.5,
+       217.9,
+       481.5
+      ],
+      [
+       220.2,
+       471.5,
+       232.4,
+       481.5
+      ],
+      [
+       234.7,
+       471.5,
+       251.3,
+       481.5
+      ],
+      [
+       253.5,
+       471.5,
+       277.9,
+       481.5
+      ],
+      [
+       280.2,
+       471.5,
+       292.3,
+       481.5
+      ],
+      [
+       294.6,
+       471.5,
+       328.3,
+       481.5
+      ],
+      [
+       330.6,
+       471.5,
+       370.4,
+       481.5
+      ],
+      [
+       372.7,
+       471.5,
+       400.3,
+       481.5
+      ],
+      [
+       402.6,
+       471.5,
+       422.0,
+       481.5
+      ],
+      [
+       424.2,
+       471.5,
+       463.3,
+       481.5
+      ],
+      [
+       465.5,
+       471.5,
+       481.0,
+       481.5
+      ],
+      [
+       483.3,
+       471.5,
+       523.6,
+       481.5
+      ],
+      [
+       525.8,
+       471.5,
+       543.5,
+       481.5
+      ],
+      [
+       545.8,
+       471.5,
+       558.0,
+       481.5
+      ],
+      [
+       54.0,
+       482.5,
+       82.8,
+       492.5
+      ],
+      [
+       85.6,
+       482.5,
+       122.1,
+       492.5
+      ],
+      [
+       125.0,
+       482.5,
+       137.1,
+       492.5
+      ],
+      [
+       140.0,
+       482.5,
+       192.3,
+       492.5
+      ],
+      [
+       195.1,
+       482.5,
+       220.0,
+       492.5
+      ],
+      [
+       222.8,
+       482.5,
+       242.2,
+       492.5
+      ],
+      [
+       245.0,
+       482.5,
+       253.3,
+       492.5
+      ],
+      [
+       256.2,
+       482.5,
+       268.3,
+       492.5
+      ],
+      [
+       271.2,
+       482.5,
+       299.7,
+       492.5
+      ]
+     ]
+    },
+    {
+     "text": "Figure 16: Heatmap of difference between LLM review scores with and without errors, by magnitude over errors categories and papers (green is better).",
+     "pdf_page": 16,
+     "found": true,
+     "pages_found": [
+      16
+     ],
+     "bbox": [
+      [
+       54.0,
+       316.4,
+       80.0,
+       326.4
+      ],
+      [
+       83.2,
+       316.4,
+       95.9,
+       326.4
+      ],
+      [
+       99.1,
+       316.4,
+       135.1,
+       326.4
+      ],
+      [
+       138.2,
+       316.4,
+       146.5,
+       326.4
+      ],
+      [
+       149.7,
+       316.4,
+       189.8,
+       326.4
+      ],
+      [
+       193.0,
+       316.4,
+       226.2,
+       326.4
+      ],
+      [
+       229.4,
+       316.4,
+       250.4,
+       326.4
+      ],
+      [
+       253.6,
+       316.4,
+       280.2,
+       326.4
+      ],
+      [
+       283.4,
+       316.4,
+       308.3,
+       326.4
+      ],
+      [
+       311.4,
+       316.4,
+       329.1,
+       326.4
+      ],
+      [
+       332.3,
+       316.4,
+       346.7,
+       326.4
+      ],
+      [
+       349.9,
+       316.4,
+       380.3,
+       326.4
+      ],
+      [
+       383.5,
+       316.4,
+       409.2,
+       326.4
+      ],
+      [
+       412.4,
+       316.4,
+       422.4,
+       326.4
+      ],
+      [
+       425.5,
+       316.4,
+       467.6,
+       326.4
+      ],
+      [
+       470.8,
+       316.4,
+       488.2,
+       326.4
+      ],
+      [
+       491.4,
+       316.4,
+       514.6,
+       326.4
+      ],
+      [
+       517.8,
+       316.4,
+       558.0,
+       326.4
+      ],
+      [
+       54.0,
+       327.4,
+       68.4,
+       337.3
+      ],
+      [
+       71.1,
+       327.4,
+       97.1,
+       337.3
+      ],
+      [
+       99.8,
+       327.4,
+       125.3,
+       337.3
+      ],
+      [
+       128.0,
+       327.4,
+       134.7,
+       337.3
+      ],
+      [
+       137.4,
+       327.4,
+       165.9,
+       337.3
+      ]
+     ]
+    }
+   ],
+   "multi_page": true,
+   "confidence": "high",
+   "notes": "Prose on page 15 contradicts itself and Figure 16 by stating both that Technical errors stand out with higher values and that Technical has mostly low values, and by saying Ethical Concerns has low values or zeros despite only one zero out of 18 papers in Figure 16.",
+   "merged_screenshot": "F11_merged_p15-16.png",
+   "flags": [
+    "multi_page",
+    "number_not_in_numbers_list"
+   ],
+   "numbers_list_gaps": {
+    "missing": [
+     "-1",
+     "-2",
+     "10"
+    ],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F12",
+   "tier": "primary",
+   "tier_reason": "Directly measures content alignment between LLM-generated and human-generated peer review points compared to human-human agreement.",
+   "answers_QUE": [
+    "Q1",
+    "Q6"
+   ],
+   "supports": [],
+   "section": "Appendix I: Automatic Comparisons",
+   "statement": "In automatic summary point comparisons using GPT-4, the average overlap between human reviewers and the LLM was 3.67 points (SD 1.58, up to 6 overlapping points on some papers), exceeding the average overlap between human reviewers of 3.05 points (SD 1.56).",
+   "P": "Academic papers reviewed by multiple human reviewers and an LLM (exact sample size not reported)",
+   "I": "LLM-generated peer review summary points extracted and matched via GPT-4",
+   "C": "Human-generated peer review summary points matched against each other via GPT-4",
+   "O": "Mean and standard deviation of overlapping review summary points",
+   "S": "Automated semantic overlap comparison study",
+   "T": "Not reported",
+   "numbers": [
+    {
+     "label": "Human-human mean overlapping points",
+     "value": "3.05",
+     "unit": "points",
+     "printed_page": "29",
+     "pdf_page": 29,
+     "table_or_figure": "Text",
+     "row": "N/A",
+     "column": "N/A"
+    },
+    {
+     "label": "Human-human overlapping points SD",
+     "value": "1.56",
+     "unit": "points",
+     "printed_page": "29",
+     "pdf_page": 29,
+     "table_or_figure": "Text",
+     "row": "N/A",
+     "column": "N/A"
+    },
+    {
+     "label": "Human-LLM mean overlapping points",
+     "value": "3.67",
+     "unit": "points",
+     "printed_page": "29",
+     "pdf_page": 29,
+     "table_or_figure": "Text",
+     "row": "N/A",
+     "column": "N/A"
+    },
+    {
+     "label": "Human-LLM overlapping points SD",
+     "value": "1.58",
+     "unit": "points",
+     "printed_page": "29",
+     "pdf_page": 29,
+     "table_or_figure": "Text",
+     "row": "N/A",
+     "column": "N/A"
+    },
+    {
+     "label": "Maximum human-LLM overlapping points",
+     "value": "6",
+     "unit": "points",
+     "printed_page": "29",
+     "pdf_page": 29,
+     "table_or_figure": "Text",
+     "row": "N/A",
+     "column": "N/A"
+    }
+   ],
+   "spans": [
+    {
+     "text": "The average overlap between human reviewers is 3.05, with a standard deviation of 1.56, which indicates a slight consensus among human reviewers about specific aspects of the papers they reviewed. The average overlap between human reviewers and the LLM is 3.67, with a standard deviation of 1.58, which is higher than the human-human average",
+     "pdf_page": 29,
+     "found": true,
+     "pages_found": [
+      29
+     ],
+     "bbox": [
+      [
+       280.4,
+       70.4,
+       295.9,
+       80.3
+      ],
+      [
+       298.0,
+       70.4,
+       328.6,
+       80.3
+      ],
+      [
+       330.7,
+       70.4,
+       360.3,
+       80.3
+      ],
+      [
+       362.4,
+       70.4,
+       395.6,
+       80.3
+      ],
+      [
+       397.6,
+       70.4,
+       424.8,
+       80.3
+      ],
+      [
+       426.9,
+       70.4,
+       465.1,
+       80.3
+      ],
+      [
+       467.2,
+       70.4,
+       473.8,
+       80.3
+      ],
+      [
+       475.9,
+       70.4,
+       495.8,
+       80.3
+      ],
+      [
+       497.9,
+       70.4,
+       515.6,
+       80.3
+      ],
+      [
+       517.7,
+       70.4,
+       522.2,
+       80.3
+      ],
+      [
+       524.2,
+       70.4,
+       558.0,
+       80.3
+      ],
+      [
+       54.0,
+       81.3,
+       90.8,
+       91.3
+      ],
+      [
+       92.9,
+       81.3,
+       101.2,
+       91.3
+      ],
+      [
+       103.2,
+       81.3,
+       123.1,
+       91.3
+      ],
+      [
+       125.1,
+       81.3,
+       149.5,
+       91.3
+      ],
+      [
+       151.5,
+       81.3,
+       186.9,
+       91.3
+      ],
+      [
+       188.9,
+       81.3,
+       193.4,
+       91.3
+      ],
+      [
+       195.4,
+       81.3,
+       217.5,
+       91.3
+      ],
+      [
+       219.6,
+       81.3,
+       259.9,
+       91.3
+      ],
+      [
+       262.0,
+       81.3,
+       289.1,
+       91.3
+      ],
+      [
+       291.1,
+       81.3,
+       318.2,
+       91.3
+      ],
+      [
+       320.3,
+       81.3,
+       358.5,
+       91.3
+      ],
+      [
+       360.5,
+       81.3,
+       382.6,
+       91.3
+      ],
+      [
+       384.7,
+       81.3,
+       415.1,
+       91.3
+      ],
+      [
+       417.1,
+       81.3,
+       445.9,
+       91.3
+      ],
+      [
+       447.9,
+       81.3,
+       456.2,
+       91.3
+      ],
+      [
+       458.2,
+       81.3,
+       470.4,
+       91.3
+      ],
+      [
+       472.4,
+       81.3,
+       498.4,
+       91.3
+      ],
+      [
+       500.5,
+       81.3,
+       517.5,
+       91.3
+      ],
+      [
+       519.5,
+       81.3,
+       558.0,
+       91.3
+      ],
+      [
+       54.0,
+       92.3,
+       69.5,
+       102.2
+      ],
+      [
+       72.5,
+       92.3,
+       103.2,
+       102.2
+      ],
+      [
+       106.2,
+       92.3,
+       135.8,
+       102.2
+      ],
+      [
+       138.9,
+       92.3,
+       172.0,
+       102.2
+      ],
+      [
+       175.1,
+       92.3,
+       202.2,
+       102.2
+      ],
+      [
+       205.3,
+       92.3,
+       243.5,
+       102.2
+      ],
+      [
+       246.5,
+       92.3,
+       260.9,
+       102.2
+      ],
+      [
+       264.0,
+       92.3,
+       276.2,
+       102.2
+      ],
+      [
+       279.2,
+       92.3,
+       300.2,
+       102.2
+      ],
+      [
+       303.3,
+       92.3,
+       309.9,
+       102.2
+      ],
+      [
+       313.0,
+       92.3,
+       332.9,
+       102.2
+      ],
+      [
+       336.0,
+       92.3,
+       353.7,
+       102.2
+      ],
+      [
+       356.7,
+       92.3,
+       361.2,
+       102.2
+      ],
+      [
+       364.2,
+       92.3,
+       398.0,
+       102.2
+      ],
+      [
+       401.0,
+       92.3,
+       437.9,
+       102.2
+      ],
+      [
+       440.9,
+       92.3,
+       449.2,
+       102.2
+      ],
+      [
+       452.3,
+       92.3,
+       472.2,
+       102.2
+      ],
+      [
+       475.2,
+       92.3,
+       499.6,
+       102.2
+      ],
+      [
+       502.6,
+       92.3,
+       509.3,
+       102.2
+      ],
+      [
+       512.3,
+       92.3,
+       537.8,
+       102.2
+      ],
+      [
+       540.8,
+       92.3,
+       558.0,
+       102.2
+      ],
+      [
+       54.0,
+       103.2,
+       66.2,
+       113.2
+      ],
+      [
+       69.2,
+       103.2,
+       126.7,
+       113.2
+      ],
+      [
+       129.7,
+       103.2,
+       162.9,
+       113.2
+      ]
+     ]
+    },
+    {
+     "text": "The overlaps between human reviewers and LLM are diverse, with some papers having up to 6 points of overlap with the LLM.",
+     "pdf_page": 29,
+     "found": true,
+     "pages_found": [
+      29
+     ],
+     "bbox": [
+      [
+       542.5,
+       103.2,
+       558.0,
+       113.2
+      ],
+      [
+       54.0,
+       114.2,
+       87.5,
+       124.2
+      ],
+      [
+       90.6,
+       114.2,
+       123.8,
+       124.2
+      ],
+      [
+       127.0,
+       114.2,
+       154.1,
+       124.2
+      ],
+      [
+       157.3,
+       114.2,
+       195.5,
+       124.2
+      ],
+      [
+       198.7,
+       114.2,
+       213.1,
+       124.2
+      ],
+      [
+       216.3,
+       114.2,
+       237.3,
+       124.2
+      ],
+      [
+       240.5,
+       114.2,
+       252.6,
+       124.2
+      ],
+      [
+       255.8,
+       114.2,
+       286.7,
+       124.2
+      ],
+      [
+       289.9,
+       114.2,
+       307.6,
+       124.2
+      ],
+      [
+       310.8,
+       114.2,
+       331.8,
+       124.2
+      ],
+      [
+       335.0,
+       114.2,
+       361.0,
+       124.2
+      ],
+      [
+       364.1,
+       114.2,
+       391.1,
+       124.2
+      ],
+      [
+       394.2,
+       114.2,
+       404.2,
+       124.2
+      ],
+      [
+       407.4,
+       114.2,
+       415.1,
+       124.2
+      ],
+      [
+       418.3,
+       114.2,
+       423.3,
+       124.2
+      ],
+      [
+       426.5,
+       114.2,
+       450.8,
+       124.2
+      ],
+      [
+       454.0,
+       114.2,
+       462.3,
+       124.2
+      ],
+      [
+       465.5,
+       114.2,
+       495.1,
+       124.2
+      ],
+      [
+       498.2,
+       114.2,
+       515.9,
+       124.2
+      ],
+      [
+       519.1,
+       114.2,
+       531.3,
+       124.2
+      ],
+      [
+       534.5,
+       114.2,
+       558.0,
+       124.2
+      ]
+     ]
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "GPT-4 both extracted the summary points and scored the overlap, and no statistical significance test or paper sample size is reported.",
+   "flags": [],
+   "numbers_list_gaps": {
+    "missing": [],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F13",
+   "tier": "primary",
+   "tier_reason": "Directly evaluates similarity of review summary points between LLM-human and human-human review pairs.",
+   "answers_QUE": [
+    "Q1",
+    "Q6"
+   ],
+   "supports": [],
+   "section": "Appendix I: Automatic Comparisons",
+   "statement": "Across all pairs of extracted review summary overlap sets in Figure 27, the average weighted Jaccard similarity was 0.214 (ranging from 0.17 to 0.26 across pairs), with experimental validation, clarity in methodology, and potential real-world applications being the most common overlapping review themes.",
+   "P": "Academic papers reviewed by three human reviewers and an LLM (exact sample size not reported)",
+   "I": "Human-LLM review summary overlap sets computed via GPT-4",
+   "C": "Human-human review summary overlap sets computed via GPT-4",
+   "O": "Weighted Jaccard similarity between overlap sets",
+   "S": "Automated semantic similarity comparison study",
+   "T": "Not reported",
+   "numbers": [
+    {
+     "label": "Average weighted Jaccard similarity across all pairs",
+     "value": "0.214",
+     "unit": "Jaccard similarity",
+     "printed_page": "29",
+     "pdf_page": 29,
+     "table_or_figure": "Text",
+     "row": "N/A",
+     "column": "N/A"
+    },
+    {
+     "label": "human1-LLM vs human2-LLM weighted Jaccard",
+     "value": "0.26",
+     "unit": "Jaccard similarity",
+     "printed_page": "29",
+     "pdf_page": 29,
+     "table_or_figure": "Figure 27",
+     "row": "human1-LLM overlap",
+     "column": "human2-LLM overlap"
+    },
+    {
+     "label": "human1-LLM vs human3-LLM weighted Jaccard",
+     "value": "0.19",
+     "unit": "Jaccard similarity",
+     "printed_page": "29",
+     "pdf_page": 29,
+     "table_or_figure": "Figure 27",
+     "row": "human1-LLM overlap",
+     "column": "human3-LLM overlap"
+    },
+    {
+     "label": "human2-LLM vs human3-LLM weighted Jaccard",
+     "value": "0.24",
+     "unit": "Jaccard similarity",
+     "printed_page": "29",
+     "pdf_page": 29,
+     "table_or_figure": "Figure 27",
+     "row": "human2-LLM overlap",
+     "column": "human3-LLM overlap"
+    },
+    {
+     "label": "human1-2 vs human1-3 weighted Jaccard",
+     "value": "0.26",
+     "unit": "Jaccard similarity",
+     "printed_page": "29",
+     "pdf_page": 29,
+     "table_or_figure": "Figure 27",
+     "row": "human1-2 overlap",
+     "column": "human1-3 overlap"
+    },
+    {
+     "label": "human1-2 vs human2-3 weighted Jaccard",
+     "value": "0.18",
+     "unit": "Jaccard similarity",
+     "printed_page": "29",
+     "pdf_page": 29,
+     "table_or_figure": "Figure 27",
+     "row": "human1-2 overlap",
+     "column": "human2-3 overlap"
+    },
+    {
+     "label": "human1-3 vs human2-3 weighted Jaccard",
+     "value": "0.26",
+     "unit": "Jaccard similarity",
+     "printed_page": "29",
+     "pdf_page": 29,
+     "table_or_figure": "Figure 27",
+     "row": "human1-3 overlap",
+     "column": "human2-3 overlap"
+    }
+   ],
+   "spans": [
+    {
+     "text": "The average weighted Jaccard similarity across all pairs is 0.214. Overall, the Human-LLM Jaccard similarities are higher than the Human-Human values.",
+     "pdf_page": 29,
+     "found": true,
+     "pages_found": [
+      29
+     ],
+     "bbox": [
+      [
+       262.9,
+       175.0,
+       278.4,
+       184.9
+      ],
+      [
+       281.1,
+       175.0,
+       311.7,
+       184.9
+      ],
+      [
+       314.3,
+       175.0,
+       350.8,
+       184.9
+      ],
+      [
+       353.5,
+       175.0,
+       383.3,
+       184.9
+      ],
+      [
+       386.0,
+       175.0,
+       424.2,
+       184.9
+      ],
+      [
+       426.8,
+       175.0,
+       451.7,
+       184.9
+      ],
+      [
+       454.3,
+       175.0,
+       464.3,
+       184.9
+      ],
+      [
+       466.9,
+       175.0,
+       486.3,
+       184.9
+      ],
+      [
+       489.0,
+       175.0,
+       495.6,
+       184.9
+      ],
+      [
+       498.2,
+       175.0,
+       523.1,
+       184.9
+      ],
+      [
+       525.8,
+       175.0,
+       558.0,
+       184.9
+      ],
+      [
+       54.0,
+       185.9,
+       66.2,
+       195.9
+      ],
+      [
+       69.2,
+       185.9,
+       122.9,
+       195.9
+      ],
+      [
+       125.9,
+       185.9,
+       155.8,
+       195.9
+      ],
+      [
+       158.8,
+       185.9,
+       203.1,
+       195.9
+      ],
+      [
+       206.1,
+       185.9,
+       218.3,
+       195.9
+      ],
+      [
+       221.3,
+       185.9,
+       246.8,
+       195.9
+      ],
+      [
+       249.8,
+       185.9,
+       267.0,
+       195.9
+      ],
+      [
+       270.0,
+       185.9,
+       282.2,
+       195.9
+      ],
+      [
+       285.2,
+       185.9,
+       347.2,
+       195.9
+      ],
+      [
+       350.2,
+       185.9,
+       377.9,
+       195.9
+      ]
+     ]
+    },
+    {
+     "text": "The most common overlaps between review summaries are experimental validation, clarity in methodology, and potential real-world applications.",
+     "pdf_page": 29,
+     "found": true,
+     "pages_found": [
+      29
+     ],
+     "bbox": [
+      [
+       89.7,
+       207.8,
+       105.2,
+       217.8
+      ],
+      [
+       108.1,
+       207.8,
+       127.5,
+       217.8
+      ],
+      [
+       130.4,
+       207.8,
+       165.3,
+       217.8
+      ],
+      [
+       168.2,
+       207.8,
+       201.7,
+       217.8
+      ],
+      [
+       204.6,
+       207.8,
+       237.8,
+       217.8
+      ],
+      [
+       240.7,
+       207.8,
+       267.3,
+       217.8
+      ],
+      [
+       270.2,
+       207.8,
+       313.3,
+       217.8
+      ],
+      [
+       316.2,
+       207.8,
+       328.4,
+       217.8
+      ],
+      [
+       331.3,
+       207.8,
+       383.2,
+       217.8
+      ],
+      [
+       386.1,
+       207.8,
+       428.2,
+       217.8
+      ],
+      [
+       431.1,
+       207.8,
+       456.5,
+       217.8
+      ],
+      [
+       459.4,
+       207.8,
+       467.2,
+       217.8
+      ],
+      [
+       470.1,
+       207.8,
+       524.5,
+       217.8
+      ],
+      [
+       527.4,
+       207.8,
+       541.8,
+       217.8
+      ],
+      [
+       544.7,
+       207.8,
+       558.0,
+       217.8
+      ],
+      [
+       54.0,
+       218.8,
+       78.9,
+       228.8
+      ],
+      [
+       81.5,
+       218.8,
+       122.9,
+       228.8
+      ],
+      [
+       125.5,
+       218.8,
+       176.1,
+       228.8
+      ]
+     ]
+    }
+   ],
+   "multi_page": false,
+   "confidence": "medium",
+   "notes": "Text claims Human-LLM Jaccard similarities are higher than Human-Human values, but in Figure 27 the three Human-LLM pairs (0.26, 0.19, 0.24; mean 0.230) are slightly lower than the three Human-Human pairs (0.26, 0.18, 0.26; mean 0.233), and the printed formula inverts min and max.",
+   "flags": [
+    "number_not_in_numbers_list",
+    "number_not_in_pdf_text"
+   ],
+   "numbers_list_gaps": {
+    "missing": [
+     "0.17"
+    ],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F14",
+   "tier": "primary",
+   "tier_reason": "Directly answers how users rate the overall quality of LLM-generated peer reviews on Papers with Reviews.",
+   "answers_QUE": [
+    "Q9"
+   ],
+   "supports": [],
+   "section": "Appendix C: User Feedback on Reviews",
+   "statement": "Human user feedback ratings collected on Papers with Reviews for the overall quality of OpenReviewer reviews ranged exclusively from 5 to 7 on a 1–7 scale (no scores 1–4), with Figure 10 showing proportions of approximately 0.17 at score 5, 0.54 at score 6, and 0.29 at score 7.",
+   "P": "Users submitting feedback on Papers with Reviews for specific arXiv and open-access Nature papers (exact sample size not reported)",
+   "I": "Automated reviews generated by OpenReviewer",
+   "C": "None (descriptive rating scale 1–7)",
+   "O": "Distribution of overall review quality scores (1–7 scale)",
+   "S": "Observational user feedback survey",
+   "T": "Not reported",
+   "numbers": [
+    {
+     "label": "User feedback score range",
+     "value": "5 to 7",
+     "unit": "1-7 quality scale",
+     "printed_page": "11",
+     "pdf_page": 11,
+     "table_or_figure": "Text & Figure 10",
+     "row": "N/A",
+     "column": "Overall Score of the Quality of the Review"
+    },
+    {
+     "label": "Proportion of score 5",
+     "value": "~0.17",
+     "unit": "proportion",
+     "printed_page": "11",
+     "pdf_page": 11,
+     "table_or_figure": "Figure 10",
+     "row": "Score 5",
+     "column": "Proportion"
+    },
+    {
+     "label": "Proportion of score 6",
+     "value": "~0.54",
+     "unit": "proportion",
+     "printed_page": "11",
+     "pdf_page": 11,
+     "table_or_figure": "Figure 10",
+     "row": "Score 6",
+     "column": "Proportion"
+    },
+    {
+     "label": "Proportion of score 7",
+     "value": "~0.29",
+     "unit": "proportion",
+     "printed_page": "11",
+     "pdf_page": 11,
+     "table_or_figure": "Figure 10",
+     "row": "Score 7",
+     "column": "Proportion"
+    }
+   ],
+   "spans": [
+    {
+     "text": "The histogram shows the distribution of human feedback scores collected from the site Papers with Reviews. The scores range from 5 to 7, indicating that most reviews are rated very good to exceptional.",
+     "pdf_page": 11,
+     "found": true,
+     "pages_found": [
+      11
+     ],
+     "bbox": [
+      [
+       542.5,
+       70.4,
+       558.0,
+       80.3
+      ],
+      [
+       54.0,
+       81.3,
+       93.9,
+       91.3
+      ],
+      [
+       96.2,
+       81.3,
+       120.8,
+       91.3
+      ],
+      [
+       123.1,
+       81.3,
+       135.3,
+       91.3
+      ],
+      [
+       137.6,
+       81.3,
+       183.4,
+       91.3
+      ],
+      [
+       185.7,
+       81.3,
+       194.0,
+       91.3
+      ],
+      [
+       196.3,
+       81.3,
+       223.4,
+       91.3
+      ],
+      [
+       225.7,
+       81.3,
+       261.7,
+       91.3
+      ],
+      [
+       264.0,
+       81.3,
+       288.9,
+       91.3
+      ],
+      [
+       291.2,
+       81.3,
+       327.2,
+       91.3
+      ],
+      [
+       329.5,
+       81.3,
+       348.9,
+       91.3
+      ],
+      [
+       351.2,
+       81.3,
+       363.3,
+       91.3
+      ],
+      [
+       365.7,
+       81.3,
+       379.5,
+       91.3
+      ],
+      [
+       381.8,
+       81.3,
+       408.2,
+       91.3
+      ],
+      [
+       410.5,
+       81.3,
+       428.2,
+       91.3
+      ],
+      [
+       430.6,
+       81.3,
+       466.9,
+       91.3
+      ],
+      [
+       469.2,
+       81.3,
+       484.7,
+       91.3
+      ],
+      [
+       487.0,
+       81.3,
+       511.9,
+       91.3
+      ],
+      [
+       514.2,
+       81.3,
+       536.3,
+       91.3
+      ],
+      [
+       538.6,
+       81.3,
+       558.0,
+       91.3
+      ],
+      [
+       54.0,
+       92.3,
+       59.0,
+       102.2
+      ],
+      [
+       61.6,
+       92.3,
+       69.4,
+       102.2
+      ],
+      [
+       72.0,
+       92.3,
+       79.5,
+       102.2
+      ],
+      [
+       82.2,
+       92.3,
+       122.0,
+       102.2
+      ],
+      [
+       124.7,
+       92.3,
+       139.6,
+       102.2
+      ],
+      [
+       142.3,
+       92.3,
+       161.6,
+       102.2
+      ],
+      [
+       164.3,
+       92.3,
+       194.8,
+       102.2
+      ],
+      [
+       197.4,
+       92.3,
+       209.6,
+       102.2
+      ],
+      [
+       212.2,
+       92.3,
+       232.2,
+       102.2
+      ],
+      [
+       234.8,
+       92.3,
+       252.4,
+       102.2
+      ],
+      [
+       255.0,
+       92.3,
+       274.9,
+       102.2
+      ],
+      [
+       277.6,
+       92.3,
+       285.3,
+       102.2
+      ],
+      [
+       288.0,
+       92.3,
+       336.3,
+       102.2
+      ]
+     ]
+    },
+    {
+     "text": "Figure 10: User feedback: Histogram of the scores for the overall quality of the reviews.",
+     "pdf_page": 11,
+     "found": true,
+     "pages_found": [
+      11
+     ],
+     "bbox": [
+      [
+       130.6,
+       529.6,
+       156.6,
+       539.6
+      ],
+      [
+       159.1,
+       529.6,
+       171.8,
+       539.6
+      ],
+      [
+       174.3,
+       529.6,
+       193.1,
+       539.6
+      ],
+      [
+       195.6,
+       529.6,
+       234.3,
+       539.6
+      ],
+      [
+       236.8,
+       529.6,
+       278.9,
+       539.6
+      ],
+      [
+       281.4,
+       529.6,
+       289.7,
+       539.6
+      ],
+      [
+       292.2,
+       529.6,
+       304.3,
+       539.6
+      ],
+      [
+       306.8,
+       529.6,
+       331.7,
+       539.6
+      ],
+      [
+       334.2,
+       529.6,
+       345.8,
+       539.6
+      ],
+      [
+       348.3,
+       529.6,
+       360.5,
+       539.6
+      ],
+      [
+       363.0,
+       529.6,
+       390.3,
+       539.6
+      ],
+      [
+       392.8,
+       529.6,
+       420.5,
+       539.6
+      ],
+      [
+       423.0,
+       529.6,
+       431.3,
+       539.6
+      ],
+      [
+       433.8,
+       529.6,
+       446.0,
+       539.6
+      ],
+      [
+       448.5,
+       529.6,
+       481.4,
+       539.6
+      ]
+     ]
+    }
+   ],
+   "multi_page": false,
+   "confidence": "medium",
+   "notes": "Total number of user responses is not reported and individual bar proportions are read visually from Figure 10.",
+   "flags": [
+    "number_not_in_numbers_list",
+    "number_not_in_pdf_text"
+   ],
+   "numbers_list_gaps": {
+    "missing": [
+     "1",
+     "4"
+    ],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F15",
+   "tier": "secondary",
+   "tier_reason": "Provides a concrete worked example illustrating how individual injected errors alter the LLM's review score and textual critique in the error-detection experiment.",
+   "answers_QUE": [],
+   "supports": [
+    "F10",
+    "F11"
+   ],
+   "section": "Appendix G & Appendix H",
+   "statement": "In a single-paper case study originally scored 7 by the LLM, deleting related work reduced the score to 5, removing baseline comparisons reduced it to 4, removing citations reduced it to 5, modifying equations reduced it to 5 (with the LLM explicitly detecting the flipped inequality in Theorem 3), and introducing overclaiming reduced the score to 3.",
+   "P": "One example academic paper ('Humanly Certifying Superhuman Classifiers')",
+   "I": "Five targeted text/equation modifications introduced into the paper",
+   "C": "Unmodified original paper (LLM review score 7)",
+   "O": "LLM review score after modification and textual error identification",
+   "S": "Single-paper qualitative and score case study",
+   "T": "Not reported",
+   "numbers": [
+    {
+     "label": "Original paper LLM review score",
+     "value": "7",
+     "unit": "score",
+     "printed_page": "15",
+     "pdf_page": 15,
+     "table_or_figure": "Text",
+     "row": "Original",
+     "column": "Score"
+    },
+    {
+     "label": "Score after deleting related work",
+     "value": "5",
+     "unit": "score",
+     "printed_page": "15",
+     "pdf_page": 15,
+     "table_or_figure": "Text & Figure 18",
+     "row": "Deleting related work",
+     "column": "Score"
+    },
+    {
+     "label": "Score after removing baseline comparisons",
+     "value": "4",
+     "unit": "score",
+     "printed_page": "15",
+     "pdf_page": 15,
+     "table_or_figure": "Text & Figure 19",
+     "row": "Removing baseline comparisons",
+     "column": "Score"
+    },
+    {
+     "label": "Score after removing citations",
+     "value": "5",
+     "unit": "score",
+     "printed_page": "15",
+     "pdf_page": 15,
+     "table_or_figure": "Text & Figure 20",
+     "row": "Removing citations",
+     "column": "Score"
+    },
+    {
+     "label": "Score after modifying equations",
+     "value": "5",
+     "unit": "score",
+     "printed_page": "15",
+     "pdf_page": 15,
+     "table_or_figure": "Text & Figures 21-22",
+     "row": "Modifying equations",
+     "column": "Score"
+    },
+    {
+     "label": "Score after over-claiming",
+     "value": "3",
+     "unit": "score",
+     "printed_page": "15",
+     "pdf_page": 15,
+     "table_or_figure": "Text & Figures 23-26",
+     "row": "Over-claiming",
+     "column": "Score"
+    }
+   ],
+   "spans": [
+    {
+     "text": "Figures 18, 19, 20, 21, 22, 23, 24, 25, 26 show side-by-side examples of an original paper (which received a review score of 7) and edits deleting related work (reducing the score to 5), removing baseline comparisons (reducing the score to 4), removing citations (reducing the score to 5), modifying equations (reducing the score to 5), and over-claiming (reducing the score to 3).",
+     "pdf_page": 15,
+     "found": true,
+     "pages_found": [
+      15,
+      17
+     ],
+     "bbox": [
+      [
+       54.0,
+       614.0,
+       83.9,
+       624.0
+      ],
+      [
+       86.4,
+       614.0,
+       98.8,
+       624.0
+      ],
+      [
+       101.3,
+       614.0,
+       113.8,
+       624.0
+      ],
+      [
+       116.2,
+       614.0,
+       128.7,
+       624.0
+      ],
+      [
+       131.2,
+       614.0,
+       143.6,
+       624.0
+      ],
+      [
+       146.1,
+       614.0,
+       158.6,
+       624.0
+      ],
+      [
+       161.0,
+       614.0,
+       173.5,
+       624.0
+      ],
+      [
+       176.0,
+       614.0,
+       188.4,
+       624.0
+      ],
+      [
+       190.9,
+       614.0,
+       203.4,
+       624.0
+      ],
+      [
+       205.8,
+       614.0,
+       215.8,
+       624.0
+      ],
+      [
+       218.3,
+       614.0,
+       239.1,
+       624.0
+      ],
+      [
+       241.6,
+       614.0,
+       290.3,
+       624.0
+      ],
+      [
+       292.7,
+       614.0,
+       330.2,
+       624.0
+      ],
+      [
+       332.7,
+       614.0,
+       341.0,
+       624.0
+      ],
+      [
+       343.5,
+       614.0,
+       352.9,
+       624.0
+      ],
+      [
+       355.4,
+       614.0,
+       386.4,
+       624.0
+      ],
+      [
+       388.8,
+       614.0,
+       411.0,
+       624.0
+      ],
+      [
+       413.5,
+       614.0,
+       441.1,
+       624.0
+      ],
+      [
+       443.6,
+       614.0,
+       476.9,
+       624.0
+      ],
+      [
+       479.4,
+       614.0,
+       483.8,
+       624.0
+      ],
+      [
+       486.3,
+       614.0,
+       512.9,
+       624.0
+      ],
+      [
+       515.4,
+       614.0,
+       536.4,
+       624.0
+      ],
+      [
+       538.9,
+       614.0,
+       547.2,
+       624.0
+      ],
+      [
+       549.7,
+       614.0,
+       558.0,
+       624.0
+      ],
+      [
+       54.0,
+       625.0,
+       68.4,
+       634.9
+      ],
+      [
+       71.3,
+       625.0,
+       90.1,
+       634.9
+      ],
+      [
+       93.0,
+       625.0,
+       125.1,
+       634.9
+      ],
+      [
+       128.0,
+       625.0,
+       155.1,
+       634.9
+      ],
+      [
+       158.0,
+       625.0,
+       178.4,
+       634.9
+      ],
+      [
+       181.3,
+       625.0,
+       219.5,
+       634.9
+      ],
+      [
+       222.4,
+       625.0,
+       234.6,
+       634.9
+      ],
+      [
+       237.5,
+       625.0,
+       258.5,
+       634.9
+      ],
+      [
+       261.4,
+       625.0,
+       269.2,
+       634.9
+      ],
+      [
+       272.1,
+       625.0,
+       282.9,
+       634.9
+      ],
+      [
+       285.8,
+       625.0,
+       323.8,
+       634.9
+      ],
+      [
+       326.7,
+       625.0,
+       359.3,
+       634.9
+      ],
+      [
+       362.3,
+       625.0,
+       412.6,
+       634.9
+      ],
+      [
+       415.5,
+       625.0,
+       453.7,
+       634.9
+      ],
+      [
+       456.6,
+       625.0,
+       468.8,
+       634.9
+      ],
+      [
+       471.7,
+       625.0,
+       492.7,
+       634.9
+      ],
+      [
+       495.6,
+       625.0,
+       503.4,
+       634.9
+      ],
+      [
+       506.3,
+       625.0,
+       517.1,
+       634.9
+      ],
+      [
+       520.0,
+       625.0,
+       558.0,
+       634.9
+      ],
+      [
+       54.0,
+       635.9,
+       87.8,
+       645.9
+      ],
+      [
+       90.5,
+       635.9,
+       128.6,
+       645.9
+      ],
+      [
+       131.3,
+       635.9,
+       143.5,
+       645.9
+      ],
+      [
+       146.2,
+       635.9,
+       167.2,
+       645.9
+      ],
+      [
+       169.9,
+       635.9,
+       177.6,
+       645.9
+      ],
+      [
+       180.3,
+       635.9,
+       191.1,
+       645.9
+      ],
+      [
+       193.8,
+       635.9,
+       235.3,
+       645.9
+      ],
+      [
+       238.0,
+       635.9,
+       276.2,
+       645.9
+      ],
+      [
+       278.9,
+       635.9,
+       317.0,
+       645.9
+      ],
+      [
+       319.7,
+       635.9,
+       331.9,
+       645.9
+      ],
+      [
+       334.6,
+       635.9,
+       355.6,
+       645.9
+      ],
+      [
+       358.3,
+       635.9,
+       366.0,
+       645.9
+      ],
+      [
+       368.7,
+       635.9,
+       379.5,
+       645.9
+      ],
+      [
+       382.2,
+       635.9,
+       396.6,
+       645.9
+      ],
+      [
+       399.3,
+       635.9,
+       454.7,
+       645.9
+      ],
+      [
+       457.3,
+       635.9,
+       495.5,
+       645.9
+      ],
+      [
+       498.2,
+       635.9,
+       510.4,
+       645.9
+      ],
+      [
+       513.1,
+       635.9,
+       534.1,
+       645.9
+      ],
+      [
+       536.8,
+       635.9,
+       544.5,
+       645.9
+      ],
+      [
+       547.2,
+       635.9,
+       558.0,
+       645.9
+      ]
+     ]
+    },
+    {
+     "text": "In the example shown in Figures 21 and 22, the LLM detects that the inequality in the proof of Theorem 3 is flipped:",
+     "pdf_page": 17,
+     "found": true,
+     "pages_found": [
+      17
+     ],
+     "bbox": [
+      [
+       64.0,
+       125.1,
+       72.3,
+       135.1
+      ],
+      [
+       74.8,
+       125.1,
+       86.9,
+       135.1
+      ],
+      [
+       89.4,
+       125.1,
+       123.0,
+       135.1
+      ],
+      [
+       125.5,
+       125.1,
+       151.3,
+       135.1
+      ],
+      [
+       153.8,
+       125.1,
+       161.5,
+       135.1
+      ],
+      [
+       164.0,
+       125.1,
+       193.9,
+       135.1
+      ],
+      [
+       196.4,
+       125.1,
+       206.3,
+       135.1
+      ],
+      [
+       208.8,
+       125.1,
+       223.2,
+       135.1
+      ],
+      [
+       225.7,
+       125.1,
+       238.2,
+       135.1
+      ],
+      [
+       240.7,
+       125.1,
+       252.8,
+       135.1
+      ],
+      [
+       255.3,
+       125.1,
+       276.4,
+       135.1
+      ],
+      [
+       278.8,
+       125.1,
+       306.5,
+       135.1
+      ],
+      [
+       309.0,
+       125.1,
+       323.9,
+       135.1
+      ],
+      [
+       326.4,
+       125.1,
+       338.6,
+       135.1
+      ],
+      [
+       341.1,
+       125.1,
+       381.0,
+       135.1
+      ],
+      [
+       383.4,
+       125.1,
+       391.2,
+       135.1
+      ],
+      [
+       393.7,
+       125.1,
+       405.9,
+       135.1
+      ],
+      [
+       408.4,
+       125.1,
+       429.9,
+       135.1
+      ],
+      [
+       432.4,
+       125.1,
+       440.7,
+       135.1
+      ],
+      [
+       443.2,
+       125.1,
+       479.2,
+       135.1
+      ],
+      [
+       481.7,
+       125.1,
+       486.6,
+       135.1
+      ],
+      [
+       489.1,
+       125.1,
+       495.8,
+       135.1
+      ],
+      [
+       498.3,
+       125.1,
+       528.7,
+       135.1
+      ]
+     ]
+    }
+   ],
+   "multi_page": true,
+   "confidence": "high",
+   "notes": "This illustrates specific detection behavior on one paper; in Figures 21–22 the modified equations also had square roots removed in Equations 7 and 8, though the quoted LLM critique only mentions the flipped inequality in Theorem 3.",
+   "merged_screenshot": "F15_merged_p15-17.png",
+   "flags": [
+    "multi_page"
+   ],
+   "numbers_list_gaps": {
+    "missing": [],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F16",
+   "tier": "secondary",
+   "tier_reason": "Qualifies the quantitative user feedback ratings (F14) by detailing perceived strengths and weaknesses of OpenReviewer outputs.",
+   "answers_QUE": [],
+   "supports": [
+    "F14"
+   ],
+   "section": "Appendix C: User Feedback on Reviews",
+   "statement": "Open-ended user feedback praised OpenReviewer reviews for being detailed, well-organized, constructive, personalized, and attentive to ethical considerations, while noting that suggestions tend to be overly additive (risking paper focus and conciseness), often lack references to specific paper locations, and could provide deeper elaboration in sections such as correctness.",
+   "P": "Users providing open-ended feedback on Papers with Reviews (exact N not reported; 3 example responses shown in Figures 11–13)",
+   "I": "Automated reviews generated by OpenReviewer",
+   "C": "Not applicable (qualitative feedback synthesis)",
+   "O": "Qualitative themes of review strengths and areas for improvement",
+   "S": "Qualitative thematic summary of user comments",
+   "T": "Not reported",
+   "numbers": [],
+   "spans": [
+    {
+     "text": "Several responses highlight the reviews’ detailed, well-organized, and comprehensive nature, noting clear articulation of appreciation, constructive feedback, and identification of drawbacks.",
+     "pdf_page": 11,
+     "found": true,
+     "pages_found": [
+      11
+     ],
+     "bbox": [
+      [
+       67.0,
+       129.1,
+       96.4,
+       139.1
+      ],
+      [
+       99.9,
+       129.1,
+       138.6,
+       139.1
+      ],
+      [
+       142.0,
+       129.1,
+       178.0,
+       139.1
+      ],
+      [
+       181.5,
+       129.1,
+       193.6,
+       139.1
+      ],
+      [
+       197.1,
+       129.1,
+       230.9,
+       139.1
+      ],
+      [
+       234.3,
+       129.1,
+       268.3,
+       139.1
+      ],
+      [
+       271.8,
+       129.1,
+       333.8,
+       139.1
+      ],
+      [
+       337.2,
+       129.1,
+       351.6,
+       139.1
+      ],
+      [
+       355.0,
+       129.1,
+       414.9,
+       139.1
+      ],
+      [
+       418.4,
+       129.1,
+       445.8,
+       139.1
+      ],
+      [
+       449.2,
+       129.1,
+       474.7,
+       139.1
+      ],
+      [
+       478.1,
+       129.1,
+       497.5,
+       139.1
+      ],
+      [
+       500.9,
+       129.1,
+       546.3,
+       139.1
+      ],
+      [
+       549.7,
+       129.1,
+       558.0,
+       139.1
+      ],
+      [
+       67.0,
+       140.1,
+       118.7,
+       150.1
+      ],
+      [
+       121.2,
+       140.1,
+       169.5,
+       150.1
+      ],
+      [
+       172.0,
+       140.1,
+       210.4,
+       150.1
+      ],
+      [
+       212.9,
+       140.1,
+       227.3,
+       150.1
+      ],
+      [
+       229.8,
+       140.1,
+       282.4,
+       150.1
+      ],
+      [
+       284.9,
+       140.1,
+       293.2,
+       150.1
+      ],
+      [
+       295.6,
+       140.1,
+       340.6,
+       150.1
+      ]
+     ]
+    },
+    {
+     "text": "A few responses suggest that certain sections, such as correctness, could benefit from more detailed explanations or elaboration.",
+     "pdf_page": 11,
+     "found": true,
+     "pages_found": [
+      11
+     ],
+     "bbox": [
+      [
+       67.0,
+       178.0,
+       74.1,
+       187.9
+      ],
+      [
+       76.9,
+       178.0,
+       91.5,
+       187.9
+      ],
+      [
+       94.2,
+       178.0,
+       133.0,
+       187.9
+      ],
+      [
+       135.7,
+       178.0,
+       165.6,
+       187.9
+      ],
+      [
+       168.3,
+       178.0,
+       183.2,
+       187.9
+      ],
+      [
+       185.9,
+       178.0,
+       213.0,
+       187.9
+      ],
+      [
+       215.7,
+       178.0,
+       250.3,
+       187.9
+      ],
+      [
+       253.0,
+       178.0,
+       271.3,
+       187.9
+      ],
+      [
+       274.0,
+       178.0,
+       282.3,
+       187.9
+      ],
+      [
+       285.0,
+       178.0,
+       332.3,
+       187.9
+      ],
+      [
+       335.0,
+       178.0,
+       357.2,
+       187.9
+      ],
+      [
+       359.9,
+       178.0,
+       387.0,
+       187.9
+      ],
+      [
+       389.7,
+       178.0,
+       409.0,
+       187.9
+      ],
+      [
+       411.8,
+       178.0,
+       432.2,
+       187.9
+      ],
+      [
+       434.9,
+       178.0,
+       466.5,
+       187.9
+      ],
+      [
+       469.2,
+       178.0,
+       519.4,
+       187.9
+      ],
+      [
+       522.1,
+       178.0,
+       530.4,
+       187.9
+      ],
+      [
+       533.1,
+       178.0,
+       558.0,
+       187.9
+      ],
+      [
+       67.0,
+       188.9,
+       92.7,
+       198.9
+      ]
+     ]
+    },
+    {
+     "text": "Suggestions for improvement tend to be all additive. Some of the strength of a paper is its focus and conciseness. ... however they do not often address specific locations or content within the paper.",
+     "pdf_page": 12,
+     "found": true,
+     "pages_found": [
+      12
+     ],
+     "bbox": []
+    }
+   ],
+   "multi_page": true,
+   "confidence": "high",
+   "notes": "No frequency counts are reported for the qualitative themes.",
+   "flags": [
+    "multi_page"
+   ],
+   "numbers_list_gaps": {
+    "missing": [],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F17",
+   "tier": "secondary",
+   "tier_reason": "Documents the underlying open-review conference and journal dataset collected for the study's evaluations.",
+   "answers_QUE": [],
+   "supports": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7",
+    "F8",
+    "F9",
+    "F12",
+    "F13"
+   ],
+   "section": "Appendix B: Open-Access Conference and Nature Journals with Reviews",
+   "statement": "The authors collected 35,115 conference papers with open reviews across ICLR 2024 (7,404), ICLR 2023 (4,955), NeurIPS 2023 (12,345), and NeurIPS 2022 (10,411), alongside papers from 15 open-access Nature journals.",
+   "P": "Open-review ML conference papers and open-access Nature journal papers",
+   "I": "Not applicable (dataset collection)",
+   "C": "Not applicable",
+   "O": "Number of collected papers by conference venue and number of Nature journals included",
+   "S": "Corpus compilation / descriptive dataset summary",
+   "T": "2022–2024",
+   "numbers": [
+    {
+     "label": "ICLR 2024 papers collected",
+     "value": "7404",
+     "unit": "papers",
+     "printed_page": "10",
+     "pdf_page": 10,
+     "table_or_figure": "Table 3",
+     "row": "ICLR 2024",
+     "column": "Number of Papers"
+    },
+    {
+     "label": "ICLR 2023 papers collected",
+     "value": "4955",
+     "unit": "papers",
+     "printed_page": "10",
+     "pdf_page": 10,
+     "table_or_figure": "Table 3",
+     "row": "ICLR 2023",
+     "column": "Number of Papers"
+    },
+    {
+     "label": "NeurIPS 2023 papers collected",
+     "value": "12345",
+     "unit": "papers",
+     "printed_page": "10",
+     "pdf_page": 10,
+     "table_or_figure": "Table 3",
+     "row": "NeurIPS 2023",
+     "column": "Number of Papers"
+    },
+    {
+     "label": "NeurIPS 2022 papers collected",
+     "value": "10411",
+     "unit": "papers",
+     "printed_page": "10",
+     "pdf_page": 10,
+     "table_or_figure": "Table 3",
+     "row": "NeurIPS 2022",
+     "column": "Number of Papers"
+    },
+    {
+     "label": "Open-access Nature journals listed",
+     "value": "15",
+     "unit": "journals",
+     "printed_page": "10",
+     "pdf_page": 10,
+     "table_or_figure": "Table 4",
+     "row": "All rows",
+     "column": "Journal Name"
+    }
+   ],
+   "spans": [
+    {
+     "text": "Table 3: Number of papers collected by venue, with open reviews. Source Number of Papers ICLR 2024 7404 ICLR 2023 4955 NeurIPS 2023 12345 NeurIPS 2022 10411",
+     "pdf_page": 10,
+     "found": true,
+     "pages_found": [
+      10
+     ],
+     "bbox": [
+      [
+       174.2,
+       413.7,
+       196.1,
+       423.7
+      ],
+      [
+       198.6,
+       413.7,
+       206.3,
+       423.7
+      ],
+      [
+       208.8,
+       413.7,
+       241.5,
+       423.7
+      ],
+      [
+       244.0,
+       413.7,
+       252.3,
+       423.7
+      ],
+      [
+       254.7,
+       413.7,
+       280.7,
+       423.7
+      ],
+      [
+       283.2,
+       413.7,
+       319.2,
+       423.7
+      ],
+      [
+       321.7,
+       413.7,
+       331.7,
+       423.7
+      ],
+      [
+       334.1,
+       413.7,
+       360.3,
+       423.7
+      ],
+      [
+       362.8,
+       413.7,
+       380.5,
+       423.7
+      ],
+      [
+       383.0,
+       413.7,
+       402.3,
+       423.7
+      ],
+      [
+       404.8,
+       413.7,
+       437.8,
+       423.7
+      ],
+      [
+       234.2,
+       438.2,
+       261.9,
+       448.2
+      ],
+      [
+       302.9,
+       438.2,
+       335.6,
+       448.2
+      ],
+      [
+       338.1,
+       438.2,
+       346.4,
+       448.2
+      ],
+      [
+       348.9,
+       438.2,
+       375.3,
+       448.2
+      ],
+      [
+       234.2,
+       454.2,
+       256.9,
+       464.1
+      ],
+      [
+       259.4,
+       454.2,
+       279.4,
+       464.1
+      ],
+      [
+       329.1,
+       454.2,
+       349.1,
+       464.1
+      ],
+      [
+       234.2,
+       465.1,
+       256.9,
+       475.1
+      ],
+      [
+       259.4,
+       465.1,
+       279.4,
+       475.1
+      ],
+      [
+       329.1,
+       465.1,
+       349.1,
+       475.1
+      ],
+      [
+       234.2,
+       476.1,
+       268.6,
+       486.0
+      ],
+      [
+       271.0,
+       476.1,
+       291.0,
+       486.0
+      ],
+      [
+       326.6,
+       476.1,
+       351.6,
+       486.0
+      ],
+      [
+       234.2,
+       487.0,
+       268.6,
+       497.0
+      ],
+      [
+       271.0,
+       487.0,
+       291.0,
+       497.0
+      ],
+      [
+       326.6,
+       487.0,
+       351.6,
+       497.0
+      ]
+     ]
+    },
+    {
+     "text": "Table 4: Nature journal IDs and their corresponding names.",
+     "pdf_page": 10,
+     "found": true,
+     "pages_found": [
+      10
+     ],
+     "bbox": [
+      [
+       187.6,
+       524.4,
+       209.5,
+       534.4
+      ],
+      [
+       211.9,
+       524.4,
+       219.7,
+       534.4
+      ],
+      [
+       222.2,
+       524.4,
+       249.3,
+       534.4
+      ],
+      [
+       251.8,
+       524.4,
+       280.0,
+       534.4
+      ],
+      [
+       282.5,
+       524.4,
+       296.9,
+       534.4
+      ],
+      [
+       299.4,
+       524.4,
+       313.8,
+       534.4
+      ],
+      [
+       316.3,
+       524.4,
+       334.5,
+       534.4
+      ],
+      [
+       337.0,
+       524.4,
+       394.0,
+       534.4
+      ],
+      [
+       396.5,
+       524.4,
+       424.4,
+       534.4
+      ]
+     ]
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "The sum 35,115 is the exact total of the four rows in Table 3; exact paper counts per Nature journal are not reported.",
+   "flags": [
+    "number_not_in_numbers_list"
+   ],
+   "numbers_list_gaps": {
+    "missing": [
+     "35,115"
+    ],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F18",
+   "tier": "tertiary",
+   "tier_reason": "Descriptive context on conference submission and preprint volume growth motivating scalable automated reviewing.",
+   "answers_QUE": [],
+   "supports": [],
+   "section": "Section 1: Introduction & Appendix A: Number of Conference Submissions",
+   "statement": "Submission volumes grew substantially across major AI/ML/CV venues and arXiv, including AAAI (+12.3% from 8,777 in 2023 to 9,862 in 2024), NeurIPS (+18.6% from 10,411 in 2022 to 12,345 in 2023), CVPR (+12.2% from 8,161 in 2022 to 9,155 in 2023, and +25.8% to 11,532 in 2024), and arXiv (+12.3% from 185,692 in 2022 to 208,493 in 2023).",
+   "P": "Submissions to AAAI, NeurIPS, CVPR, ICML, ICLR, and arXiv",
+   "I": "Not applicable",
+   "C": "Prior-year submission counts",
+   "O": "Annual submission counts and percentage growth rates",
+   "S": "Descriptive bibliographic trend analysis",
+   "T": "2021–2024",
+   "numbers": [
+    {
+     "label": "AAAI submission growth 2023 to 2024",
+     "value": "12.3% (8,777 to 9,862)",
+     "unit": "% (papers)",
+     "printed_page": "10",
+     "pdf_page": 10,
+     "table_or_figure": "Appendix A Text & Figure 9",
+     "row": "AAAI",
+     "column": "2023-2024"
+    },
+    {
+     "label": "NeurIPS submission growth 2022 to 2023",
+     "value": "18.6% (10,411 to 12,345)",
+     "unit": "% (papers)",
+     "printed_page": "10",
+     "pdf_page": 10,
+     "table_or_figure": "Appendix A Text & Figure 9",
+     "row": "NeurIPS",
+     "column": "2022-2023"
+    },
+    {
+     "label": "CVPR submission growth 2022 to 2023",
+     "value": "12.2% (8,161 to 9,155)",
+     "unit": "% (papers)",
+     "printed_page": "10",
+     "pdf_page": 10,
+     "table_or_figure": "Appendix A Text & Figure 9",
+     "row": "CVPR",
+     "column": "2022-2023"
+    },
+    {
+     "label": "CVPR submission growth 2023 to 2024",
+     "value": "25.8% (9,155 to 11,532)",
+     "unit": "% (papers)",
+     "printed_page": "10",
+     "pdf_page": 10,
+     "table_or_figure": "Appendix A Text & Figure 9",
+     "row": "CVPR",
+     "column": "2023-2024"
+    },
+    {
+     "label": "arXiv posting growth 2022 to 2023",
+     "value": "12.3% (185,692 to 208,493)",
+     "unit": "% (papers)",
+     "printed_page": "2",
+     "pdf_page": 2,
+     "table_or_figure": "Text",
+     "row": "arXiv",
+     "column": "2022-2023"
+    }
+   ],
+   "spans": [
+    {
+     "text": "the number of papers posted on arXiv grew by 12.3% from 185,692 in 2022 to 208,493 in 2023",
+     "pdf_page": 2,
+     "found": true,
+     "pages_found": [
+      2
+     ],
+     "bbox": [
+      [
+       109.5,
+       122.2,
+       121.7,
+       132.1
+      ],
+      [
+       124.0,
+       122.2,
+       154.4,
+       132.1
+      ],
+      [
+       156.6,
+       122.2,
+       164.9,
+       132.1
+      ],
+      [
+       167.2,
+       122.2,
+       193.2,
+       132.1
+      ],
+      [
+       195.4,
+       122.2,
+       221.5,
+       132.1
+      ],
+      [
+       223.7,
+       122.2,
+       233.7,
+       132.1
+      ],
+      [
+       235.9,
+       122.2,
+       258.4,
+       132.1
+      ],
+      [
+       260.6,
+       122.2,
+       280.3,
+       132.1
+      ],
+      [
+       282.5,
+       122.2,
+       292.5,
+       132.1
+      ],
+      [
+       54.0,
+       133.1,
+       79.7,
+       143.1
+      ],
+      [
+       82.2,
+       133.1,
+       101.6,
+       143.1
+      ],
+      [
+       104.1,
+       133.1,
+       136.5,
+       143.1
+      ],
+      [
+       139.0,
+       133.1,
+       146.7,
+       143.1
+      ],
+      [
+       149.2,
+       133.1,
+       169.1,
+       143.1
+      ],
+      [
+       171.6,
+       133.1,
+       179.4,
+       143.1
+      ],
+      [
+       181.8,
+       133.1,
+       214.2,
+       143.1
+      ],
+      [
+       216.7,
+       133.1,
+       224.5,
+       143.1
+      ],
+      [
+       227.0,
+       133.1,
+       252.7,
+       143.1
+      ]
+     ]
+    },
+    {
+     "text": "Number of submissions to AAAI grew by 12.3% from 8,777 in 2023 to 9,862 in 2024, NeurIPS grew by 18.6% from 10,411 in 2022 to 12,345 in 2023, and the number of submissions to CVPR grew by 12.2% from 8,161 in 2022 to 9,155 in 2023 and by another 25.8% to 11,532 in 2024.",
+     "pdf_page": 10,
+     "found": true,
+     "pages_found": [
+      10
+     ],
+     "bbox": [
+      [
+       54.0,
+       87.3,
+       86.6,
+       97.3
+      ],
+      [
+       89.0,
+       87.3,
+       97.3,
+       97.3
+      ],
+      [
+       99.7,
+       87.3,
+       148.4,
+       97.3
+      ],
+      [
+       150.8,
+       87.3,
+       158.5,
+       97.3
+      ],
+      [
+       160.9,
+       87.3,
+       185.8,
+       97.3
+      ],
+      [
+       188.2,
+       87.3,
+       207.9,
+       97.3
+      ],
+      [
+       210.3,
+       87.3,
+       220.2,
+       97.3
+      ],
+      [
+       222.6,
+       87.3,
+       248.3,
+       97.3
+      ],
+      [
+       250.7,
+       87.3,
+       270.1,
+       97.3
+      ],
+      [
+       272.4,
+       87.3,
+       294.9,
+       97.3
+      ],
+      [
+       297.2,
+       87.3,
+       305.0,
+       97.3
+      ],
+      [
+       307.4,
+       87.3,
+       327.3,
+       97.3
+      ],
+      [
+       329.7,
+       87.3,
+       337.4,
+       97.3
+      ],
+      [
+       339.8,
+       87.3,
+       362.2,
+       97.3
+      ],
+      [
+       364.6,
+       87.3,
+       372.4,
+       97.3
+      ],
+      [
+       374.7,
+       87.3,
+       397.2,
+       97.3
+      ],
+      [
+       399.5,
+       87.3,
+       433.8,
+       97.3
+      ],
+      [
+       436.2,
+       87.3,
+       455.9,
+       97.3
+      ],
+      [
+       458.3,
+       87.3,
+       468.2,
+       97.3
+      ],
+      [
+       470.6,
+       87.3,
+       496.3,
+       97.3
+      ],
+      [
+       498.7,
+       87.3,
+       518.1,
+       97.3
+      ],
+      [
+       520.5,
+       87.3,
+       547.9,
+       97.3
+      ],
+      [
+       550.2,
+       87.3,
+       558.0,
+       97.3
+      ],
+      [
+       54.0,
+       98.3,
+       73.9,
+       108.2
+      ],
+      [
+       76.6,
+       98.3,
+       84.3,
+       108.2
+      ],
+      [
+       87.0,
+       98.3,
+       114.4,
+       108.2
+      ],
+      [
+       117.1,
+       98.3,
+       124.8,
+       108.2
+      ],
+      [
+       127.5,
+       98.3,
+       149.9,
+       108.2
+      ],
+      [
+       152.6,
+       98.3,
+       167.0,
+       108.2
+      ],
+      [
+       169.6,
+       98.3,
+       181.8,
+       108.2
+      ],
+      [
+       184.5,
+       98.3,
+       214.9,
+       108.2
+      ],
+      [
+       217.6,
+       98.3,
+       225.9,
+       108.2
+      ],
+      [
+       228.5,
+       98.3,
+       277.2,
+       108.2
+      ],
+      [
+       279.9,
+       98.3,
+       287.7,
+       108.2
+      ],
+      [
+       290.3,
+       98.3,
+       316.3,
+       108.2
+      ],
+      [
+       319.0,
+       98.3,
+       338.7,
+       108.2
+      ],
+      [
+       341.3,
+       98.3,
+       351.3,
+       108.2
+      ],
+      [
+       354.0,
+       98.3,
+       379.7,
+       108.2
+      ],
+      [
+       382.4,
+       98.3,
+       401.7,
+       108.2
+      ],
+      [
+       404.4,
+       98.3,
+       426.8,
+       108.2
+      ],
+      [
+       429.5,
+       98.3,
+       437.2,
+       108.2
+      ],
+      [
+       439.9,
+       98.3,
+       459.8,
+       108.2
+      ],
+      [
+       462.5,
+       98.3,
+       470.2,
+       108.2
+      ],
+      [
+       472.9,
+       98.3,
+       495.3,
+       108.2
+      ],
+      [
+       498.0,
+       98.3,
+       505.7,
+       108.2
+      ],
+      [
+       508.4,
+       98.3,
+       528.3,
+       108.2
+      ],
+      [
+       531.0,
+       98.3,
+       545.4,
+       108.2
+      ],
+      [
+       548.0,
+       98.3,
+       558.0,
+       108.2
+      ],
+      [
+       54.0,
+       109.2,
+       83.9,
+       119.2
+      ],
+      [
+       86.4,
+       109.2,
+       112.1,
+       119.2
+      ],
+      [
+       114.6,
+       109.2,
+       122.3,
+       119.2
+      ],
+      [
+       124.8,
+       109.2,
+       152.2,
+       119.2
+      ],
+      [
+       154.7,
+       109.2,
+       162.5,
+       119.2
+      ],
+      [
+       165.0,
+       109.2,
+       187.4,
+       119.2
+      ]
+     ]
+    }
+   ],
+   "multi_page": true,
+   "confidence": "high",
+   "notes": "Figure 9 also plots ICML and ICLR trajectories from 2021 to 2024 without exact counts in prose.",
+   "merged_screenshot": "F18_merged_p2-10.png",
+   "flags": [
+    "multi_page",
+    "number_not_in_numbers_list"
+   ],
+   "numbers_list_gaps": {
+    "missing": [
+     "10,411",
+     "11,532",
+     "12,345",
+     "185,692",
+     "208,493",
+     "8,161",
+     "8,777",
+     "9,155",
+     "9,862"
+    ],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F19",
+   "tier": "tertiary",
+   "tier_reason": "Descriptive operational throughput statistic for the deployed Papers with Reviews system.",
+   "answers_QUE": [],
+   "supports": [],
+   "section": "Section 2: Review Systems",
+   "statement": "The deployed Papers with Reviews system collects and automatically reviews approximately 500 academic papers daily from arXiv and approximately 1,000 open-access Nature journal papers monthly.",
+   "P": "Publicly available arXiv preprints and open-access Nature journal papers",
+   "I": "Papers with Reviews automated collection and OpenReviewer reviewing pipeline",
+   "C": "Not applicable",
+   "O": "Paper ingestion and review throughput",
+   "S": "System deployment description",
+   "T": "Not reported",
+   "numbers": [
+    {
+     "label": "Daily arXiv papers collected and reviewed",
+     "value": "~500",
+     "unit": "papers/day",
+     "printed_page": "3",
+     "pdf_page": 3,
+     "table_or_figure": "Text",
+     "row": "N/A",
+     "column": "N/A"
+    },
+    {
+     "label": "Monthly open-access Nature papers collected and reviewed",
+     "value": "~1000",
+     "unit": "papers/month",
+     "printed_page": "3",
+     "pdf_page": 3,
+     "table_or_figure": "Text",
+     "row": "N/A",
+     "column": "N/A"
+    }
+   ],
+   "spans": [
+    {
+     "text": "We deploy a system called Papers with Reviews illustrated in Figure 2 that collects around five hundred academic papers daily from arXiv and around a thousand open-access Nature journal papers monthly.",
+     "pdf_page": 3,
+     "found": true,
+     "pages_found": [
+      3
+     ],
+     "bbox": [
+      [
+       54.0,
+       485.4,
+       67.0,
+       495.4
+      ],
+      [
+       70.1,
+       485.4,
+       97.1,
+       495.4
+      ],
+      [
+       100.2,
+       485.4,
+       104.7,
+       495.4
+      ],
+      [
+       107.8,
+       485.4,
+       135.4,
+       495.4
+      ],
+      [
+       138.5,
+       485.4,
+       162.3,
+       495.4
+      ],
+      [
+       165.4,
+       485.4,
+       191.8,
+       495.4
+      ],
+      [
+       194.9,
+       485.4,
+       212.6,
+       495.4
+      ],
+      [
+       215.7,
+       485.4,
+       249.6,
+       495.4
+      ],
+      [
+       252.7,
+       485.4,
+       292.5,
+       495.4
+      ],
+      [
+       54.0,
+       496.4,
+       61.8,
+       506.4
+      ],
+      [
+       65.0,
+       496.4,
+       91.0,
+       506.4
+      ],
+      [
+       94.2,
+       496.4,
+       99.2,
+       506.4
+      ],
+      [
+       102.5,
+       496.4,
+       117.4,
+       506.4
+      ],
+      [
+       120.7,
+       496.4,
+       151.1,
+       506.4
+      ],
+      [
+       154.3,
+       496.4,
+       182.0,
+       506.4
+      ],
+      [
+       185.2,
+       496.4,
+       199.8,
+       506.4
+      ],
+      [
+       203.0,
+       496.4,
+       235.7,
+       506.4
+      ],
+      [
+       238.9,
+       496.4,
+       276.5,
+       506.4
+      ],
+      [
+       279.8,
+       496.4,
+       292.5,
+       506.4
+      ],
+      [
+       54.0,
+       507.4,
+       70.6,
+       517.3
+      ],
+      [
+       74.3,
+       507.4,
+       94.2,
+       517.3
+      ],
+      [
+       97.9,
+       507.4,
+       117.3,
+       517.3
+      ],
+      [
+       121.0,
+       507.4,
+       143.4,
+       517.3
+      ],
+      [
+       147.1,
+       507.4,
+       161.5,
+       517.3
+      ],
+      [
+       165.2,
+       507.4,
+       192.9,
+       517.3
+      ],
+      [
+       196.6,
+       507.4,
+       201.0,
+       517.3
+      ],
+      [
+       204.7,
+       507.4,
+       240.7,
+       517.3
+      ],
+      [
+       244.4,
+       507.4,
+       292.5,
+       517.3
+      ],
+      [
+       54.0,
+       518.3,
+       81.1,
+       528.3
+      ],
+      [
+       86.0,
+       518.3,
+       114.2,
+       528.3
+      ],
+      [
+       119.1,
+       518.3,
+       145.1,
+       528.3
+      ],
+      [
+       149.9,
+       518.3,
+       185.0,
+       528.3
+      ]
+     ]
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Reported as approximate operational volume rather than a benchmarked timing experiment.",
+   "flags": [
+    "number_not_in_pdf_text"
+   ],
+   "numbers_list_gaps": {
+    "missing": [],
+    "no_location": []
+   }
+  },
+  {
+   "id": "F20",
+   "tier": "tertiary",
+   "tier_reason": "Describes experimental scale for fine-tuning human preference prediction models where outcome performance metrics are omitted.",
+   "answers_QUE": [],
+   "supports": [],
+   "section": "Appendix N: Predicting Human Preferences: Implementation Details",
+   "statement": "For the LMSYS Chatbot Arena Human Preference Predictions task, the authors fine-tuned three 4-bit quantized open-weight LLMs (Gemma-2-9b-it, Llama-3.1-8b, Mistral-Nemo-Instruct-2407) across 100 Optuna hyperparameter trials per model using augmented training datasets adding 40,000 paraphrased samples and 300,000 EDA-modified samples plus order-swapped samples.",
+   "P": "LMSYS Chatbot Arena human preference conversation dataset",
+   "I": "4-bit quantized Gemma-2-9b-it, Llama-3.1-8b, and Mistral-Nemo-Instruct-2407 with data augmentation, hyperparameter tuning, and post-processing bias correction",
+   "C": "Not reported",
+   "O": "Not reported (predictive accuracy / log-loss metrics omitted)",
+   "S": "Model fine-tuning and hyperparameter optimization",
+   "T": "Not reported",
+   "numbers": [
+    {
+     "label": "Quantization bit-width",
+     "value": "4",
+     "unit": "bits",
+     "printed_page": "38",
+     "pdf_page": 38,
+     "table_or_figure": "Text",
+     "row": "N/A",
+     "column": "N/A"
+    },
+    {
+     "label": "Optuna hyperparameter trials per model",
+     "value": "100",
+     "unit": "trials",
+     "printed_page": "38",
+     "pdf_page": 38,
+     "table_or_figure": "Text",
+     "row": "N/A",
+     "column": "N/A"
+    },
+    {
+     "label": "Additional paraphrased samples",
+     "value": "40000",
+     "unit": "samples",
+     "printed_page": "38",
+     "pdf_page": 38,
+     "table_or_figure": "Text",
+     "row": "N/A",
+     "column": "N/A"
+    },
+    {
+     "label": "Additional EDA-augmented samples",
+     "value": "300000",
+     "unit": "samples",
+     "printed_page": "38",
+     "pdf_page": 38,
+     "table_or_figure": "Text",
+     "row": "N/A",
+     "column": "N/A"
+    }
+   ],
+   "spans": [
+    {
+     "text": "We experimented with three open weight LLMs: Gemma-2-9b-it, Llama-3.1-8b, and Mistral-Nemo-Instruct-2407. We quantize these models into 4 bits.",
+     "pdf_page": 38,
+     "found": true,
+     "pages_found": [
+      38
+     ],
+     "bbox": [
+      [
+       54.0,
+       85.3,
+       67.0,
+       95.3
+      ],
+      [
+       69.2,
+       85.3,
+       123.3,
+       95.3
+      ],
+      [
+       125.5,
+       85.3,
+       143.2,
+       95.3
+      ],
+      [
+       145.5,
+       85.3,
+       165.4,
+       95.3
+      ],
+      [
+       167.6,
+       85.3,
+       187.0,
+       95.3
+      ],
+      [
+       189.2,
+       85.3,
+       216.3,
+       95.3
+      ],
+      [
+       218.5,
+       85.3,
+       246.2,
+       95.3
+      ],
+      [
+       248.4,
+       85.3,
+       312.8,
+       95.3
+      ],
+      [
+       315.0,
+       85.3,
+       372.0,
+       95.3
+      ],
+      [
+       374.3,
+       85.3,
+       388.6,
+       95.3
+      ],
+      [
+       390.9,
+       85.3,
+       506.8,
+       95.3
+      ],
+      [
+       509.0,
+       85.3,
+       522.0,
+       95.3
+      ],
+      [
+       524.2,
+       85.3,
+       558.0,
+       95.3
+      ],
+      [
+       54.0,
+       96.3,
+       74.5,
+       106.2
+      ],
+      [
+       77.8,
+       96.3,
+       106.5,
+       106.2
+      ],
+      [
+       109.8,
+       96.3,
+       125.3,
+       106.2
+      ],
+      [
+       128.6,
+       96.3,
+       133.6,
+       106.2
+      ],
+      [
+       136.8,
+       96.3,
+       153.7,
+       106.2
+      ]
+     ]
+    },
+    {
+     "text": "These are applied to all three quantized models for a total of 100 trials conducted for each model to explore the hyperparameter space.",
+     "pdf_page": 38,
+     "found": true,
+     "pages_found": [
+      38
+     ],
+     "bbox": [
+      [
+       103.2,
+       206.8,
+       127.0,
+       216.8
+      ],
+      [
+       130.1,
+       206.8,
+       142.3,
+       216.8
+      ],
+      [
+       145.4,
+       206.8,
+       174.7,
+       216.8
+      ],
+      [
+       177.8,
+       206.8,
+       185.6,
+       216.8
+      ],
+      [
+       188.7,
+       206.8,
+       198.6,
+       216.8
+      ],
+      [
+       201.7,
+       206.8,
+       221.7,
+       216.8
+      ],
+      [
+       224.7,
+       206.8,
+       263.5,
+       216.8
+      ],
+      [
+       266.6,
+       206.8,
+       295.4,
+       216.8
+      ],
+      [
+       298.5,
+       206.8,
+       310.1,
+       216.8
+      ],
+      [
+       313.2,
+       206.8,
+       317.6,
+       216.8
+      ],
+      [
+       320.7,
+       206.8,
+       338.4,
+       216.8
+      ],
+      [
+       341.5,
+       206.8,
+       349.8,
+       216.8
+      ],
+      [
+       352.9,
+       206.8,
+       367.9,
+       216.8
+      ],
+      [
+       371.0,
+       206.8,
+       390.9,
+       216.8
+      ],
+      [
+       394.0,
+       206.8,
+       435.0,
+       216.8
+      ],
+      [
+       438.1,
+       206.8,
+       449.7,
+       216.8
+      ],
+      [
+       452.8,
+       206.8,
+       471.0,
+       216.8
+      ],
+      [
+       474.1,
+       206.8,
+       499.0,
+       216.8
+      ],
+      [
+       502.1,
+       206.8,
+       509.9,
+       216.8
+      ],
+      [
+       513.0,
+       206.8,
+       542.7,
+       216.8
+      ],
+      [
+       545.8,
+       206.8,
+       558.0,
+       216.8
+      ],
+      [
+       54.0,
+       217.8,
+       116.5,
+       227.8
+      ],
+      [
+       119.0,
+       217.8,
+       143.6,
+       227.8
+      ]
+     ]
+    },
+    {
+     "text": "We use Microsoft’s Phi-3-Mini-4k-Instruct (Abdin et al. 2024) model to for paraphrasing, resulting in an additional 40,000 samples; ... This approach generates an additional 300,000 samples",
+     "pdf_page": 38,
+     "found": true,
+     "pages_found": [
+      38
+     ],
+     "bbox": []
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "No quantitative evaluation metrics or leaderboard scores are reported for Q3/Q7.",
+   "flags": [],
+   "numbers_list_gaps": {
+    "missing": [],
+    "no_location": []
+   }
+  }
+ ],
+ "caveats": [
+  {
+   "id": "V1",
+   "section": "Section 5: User Feedback and Limitations",
+   "text": "Venue-dependent context documents (previous year's statistics, reviewer/AC guidelines, code of ethics/conduct, review form) require yearly updates to maintain calibrated score distributions.",
+   "applies_to": [
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "span": {
+    "text": "These venue-dependent documents result in our review score distributions being similar to human distributions and yielding quality reviews using the full range of scores; however, they require yearly updates.",
+    "pdf_page": 7
+   },
+   "found": true
+  },
+  {
+   "id": "V2",
+   "section": "Section 5: User Feedback and Limitations",
+   "text": "Predicting human preferences over reviews is limited because different people prefer different reviews and personal preferences are influenced by human behavioral bias.",
+   "applies_to": [
+    "F1",
+    "F2",
+    "F20"
+   ],
+   "span": {
+    "text": "A problem with applying the prediction of human preferences to reviews is that different people may prefer different reviews. ... Correcting for human bias helps partially mitigate this gap, as personal preferences are driven by human behavioral bias.",
+    "pdf_page": 7
+   },
+   "found": true
+  },
+  {
+   "id": "V3",
+   "section": "Section 3: Review Evaluation Methods",
+   "text": "LLM evaluators can exhibit position bias, verbosity bias, and self-enhancement bias that affect their judgments.",
+   "applies_to": [
+    "F3",
+    "F4",
+    "F8"
+   ],
+   "span": {
+    "text": "LLMs exhibit various biases that can affect their judgment. For instance, models may exhibit position bias, favoring the first option presented, or verbosity bias, where longer, more detailed responses are preferred irrespective of quality (Liu et al. 2024); (Saito et al. 2023). There is also a concern with self-enhancement bias",
+    "pdf_page": 5
+   },
+   "found": true
+  },
+  {
+   "id": "V4",
+   "section": "Appendix D, Appendix G & Appendix L",
+   "text": "Even with all venue documents (P5), GPT-4 confidence ratings remain skewed to higher values than human reviewers, so high self-reported confidence does not guarantee error detection.",
+   "applies_to": [
+    "F6",
+    "F7",
+    "F10",
+    "F11"
+   ],
+   "span": {
+    "text": "The LLM usually give itself a high confidence score in its rating, therefore knowing these difference values for each paper is essential for understanding which parts of the review can be trusted.",
+    "pdf_page": 15
+   },
+   "found": true
+  },
+  {
+   "id": "V5",
+   "section": "Section 6: Conclusions & Appendix G",
+   "text": "LLM error-detection performance varies across papers and categories, with some shortcomings—such as technical errors and failure to follow expected norms—frequently overlooked.",
+   "applies_to": [
+    "F10",
+    "F11"
+   ],
+   "span": {
+    "text": "Furthermore, the LLM performs well in detecting specific errors and shortcomings, such as overclaiming, but not others, such as detecting cases in which the authors needed to follow expected norms.",
+    "pdf_page": 7
+   },
+   "found": true
+  },
+  {
+   "id": "V6",
+   "section": "Appendix Q: Levels of Autonomy in Reviewing",
+   "text": "Relying solely on LLMs for reviewing carries risks of evaluation bias, favoring similar LLMs, bias against user groups, misinformation, and hallucinations, making fully automated reviewing unsuitable for the current academic review process.",
+   "applies_to": [
+    "F1",
+    "F3",
+    "F8",
+    "F9"
+   ],
+   "span": {
+    "text": "Problems with solely using LLMs include evaluation bias, the risk of LLMs favoring results from similar LLMs, potential bias against specific user groups, misinformation, and hallucinations. ... Finally, fully automated reviewing may be beneficial in automating the entire scientific process, but it is unsuitable for the current academic review process.",
+    "pdf_page": 42
+   },
+   "found": true
+  },
+  {
+   "id": "V7",
+   "section": "Appendix C: User Feedback on Reviews",
+   "text": "User feedback noted that LLM review suggestions tend to be overly additive (threatening focus and conciseness), often do not target specific locations in the paper, and sometimes lack depth in sections like correctness.",
+   "applies_to": [
+    "F14",
+    "F16"
+   ],
+   "span": {
+    "text": "Feedback suggests that while the reviews help propose additions to the papers, there is a balance to be struck with maintaining focus and conciseness, pointing out that recommendations could be more targeted and specific to enhance their utility.",
+    "pdf_page": 11
+   },
+   "found": true
+  }
+ ],
+ "claims": [
+  {
+   "id": "C1",
+   "section": "Section 6: Conclusions",
+   "text": "LLM-generated reviews align well with human reviewers under both blind human evaluation and automatic GPT-4 comparison.",
+   "answers_QUE": [
+    "Q1",
+    "Q2",
+    "Q6"
+   ],
+   "supports": [
+    "F1",
+    "F3",
+    "F8",
+    "F12"
+   ],
+   "span": {
+    "text": "LLM-generated reviews align well with human reviewers when evaluated by blind human evaluation and an automatic GPT-4 comparison.",
+    "pdf_page": 7
+   },
+   "found": true
+  },
+  {
+   "id": "C2",
+   "section": "Section 6: Conclusions",
+   "text": "When supplied with information about previous editorial decisions and venue documents, the LLM aligns well with human reviewers.",
+   "answers_QUE": [
+    "Q5"
+   ],
+   "supports": [
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "span": {
+    "text": "When supplied with information about previous editorial decisions, the LLM aligns well with human reviewers.",
+    "pdf_page": 7
+   },
+   "found": true
+  },
+  {
+   "id": "C3",
+   "section": "Section 6: Conclusions",
+   "text": "The LLM performs well at detecting certain errors such as overclaiming, but struggles with others such as identifying when authors failed to follow expected norms.",
+   "answers_QUE": [
+    "Q4",
+    "Q8"
+   ],
+   "supports": [
+    "F10",
+    "F11",
+    "F15"
+   ],
+   "span": {
+    "text": "Furthermore, the LLM performs well in detecting specific errors and shortcomings, such as overclaiming, but not others, such as detecting cases in which the authors needed to follow expected norms.",
+    "pdf_page": 7
+   },
+   "found": true
+  },
+  {
+   "id": "C4",
+   "section": "Section 6: Conclusions",
+   "text": "Iterative design and large-scale empirical evaluation are essential to calibrate LLM reviewing systems.",
+   "answers_QUE": [
+    "Q5"
+   ],
+   "supports": [
+    "F5",
+    "F6",
+    "F10"
+   ],
+   "span": {
+    "text": "We find that iterative design and large-scale empirical evaluation are essential to calibrate the application of LLMs.",
+    "pdf_page": 7
+   },
+   "found": true
+  },
+  {
+   "id": "C5",
+   "section": "Appendix C: User Feedback on Reviews",
+   "text": "Overall quality of OpenReviewer reviews on Papers with Reviews is very high according to user feedback.",
+   "answers_QUE": [
+    "Q9"
+   ],
+   "supports": [
+    "F14",
+    "F16"
+   ],
+   "span": {
+    "text": "The scores range from 5 to 7, indicating that most reviews are rated very good to exceptional. This demonstrates that the overall quality of reviews is very high, according to the feedback.",
+    "pdf_page": 11
+   },
+   "found": true
+  }
+ ],
+ "not_reported": [
+  "Quantitative predictive performance metrics (e.g., accuracy, log-loss, AUC, or Kaggle leaderboard score) for the fine-tuned human-preference prediction models (Gemma-2-9b-it, Llama-3.1-8b, Mistral-Nemo-Instruct-2407) in Section 3 and Appendix N",
+  "Inter-rater reliability or agreement among the five human expert evaluators in Reviewer Arena (Section 3) and human evaluators in Appendix E/F",
+  "Exact sample sizes (number of papers or respondents) for the P1–P5 ablation (Appendix D), score distribution comparison (Appendix L), Table 5 5% sample and confusion matrix (Appendix E/F), review summary overlap analysis (Appendix I), and user feedback histogram (Appendix C)",
+  "Statistical significance tests, p-values, or confidence intervals for Bradley-Terry rankings (Tables 1–2), win matrices (Figures 4–5), quality ratings (Table 5), score ablations (Figure 14), error penalties (Figure 17), and summary overlaps (Appendix I)",
+  "PPI++ adjusted Bradley-Terry coefficients and confidence intervals (mentioned as enabled by GPT-4 preferences in Section 3 but not reported in Table 2)",
+  "Exact computational or API monetary cost and quantitative review generation runtime (Appendix J only states qualitatively 'from human months to machine minutes')",
+  "Quantitative evaluation results for adaptive review questions (Section 4 & Appendix K), visual/figure analysis ablation (text+figures vs text-only), and multi-agent role-playing editorial simulations (Section 4 & Appendix J)",
+  "Exact standard deviations for P2–P5 recommendation scores and for all non-recommendation dimensions in Figure 14",
+  "Exact dates/timeframe of the human evaluation experiments and user feedback data collection"
+ ]
+}

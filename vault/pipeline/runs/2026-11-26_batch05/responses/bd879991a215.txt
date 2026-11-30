@@ -1,0 +1,8 @@
+```json
+{
+  "who_is_right": "unclear",
+  "failure_type": "value_outside_shown_passage",
+  "reason": "Table 8 shows columns 'NeurIPS', 'ICLR 22' and 'ICLR 23', but its NeurIPS column has no year, so the '23' in 'NeurIPS 23' is not in the shown page and is probably defined in the dataset/Methods section; the verifier's other objections (Likert scale, GPT-4o judge, 20 runs) concern the Outcome and Study design slots, not the Population slot being checked.",
+  "fix": "Send the dataset/Methods page that names the NeurIPS year to the verifier and tell it to judge only the slot being checked."
+}
+```

@@ -1,0 +1,18 @@
+{
+  "ratings": [
+    {
+      "signal": "reproducibility",
+      "rating": "some-concerns",
+      "quote": "In some cases, we had to truncate the text as necessary without compromising the ROBINS-I assessment.",
+      "locator": "Table 2, Execution, p. 3",
+      "reason": "The paper identifies the model, interface, and dates of use and points to an appendix with prompts and study lists, but it does not specify exactly what text was truncated, does not report sharing analysis code, and makes the analysed datasheet available only on request."
+    },
+    {
+      "signal": "prompt-engineering",
+      "rating": "partial",
+      "quote": "Prompts used to instruct ChatGPT are presented in the appendix. The processes of data entry and prompt development were done iteratively until data were appropriately uploaded and a sensical output was obtained (ie, these processes were not prespecified).",
+      "locator": "Methods, Data entry into ChatGPT, p. 2",
+      "reason": "The paper points to the prompts in the appendix and describes iterative refinement, but does not detail how the prompts changed or define a clear criterion for accepting the output."
+    }
+  ]
+}

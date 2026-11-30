@@ -1,0 +1,641 @@
+[
+ {
+  "ck": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "id": "F1",
+  "tier": "tertiary",
+  "statement": "The annotated corpus comprises 100 highly-cited PMC-OA reference articles with 3063 citation instances, 3420 citation context sentences (mean 1.12 per citation), and 3791 evidence sentences (mean 1.24 per citation), with a median of 27 citations (range 11-74, IQR 8.25) and 22 citing articles (range 5-29, IQR 6) per reference article.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.04709967933214621,
+    "fidelity": 0.9612285263422187,
+    "numbers_in_source": 0.9781368507706032,
+    "table_cell_matches": 0.6640256271704922,
+    "_tokens": 1008
+   },
+   "liquid": {
+    "relevancy": 0.2431681531083896,
+    "fidelity": 0.8832890747753159,
+    "numbers_in_source": 0.9379093635434281,
+    "table_cell_matches": 0.7993459246998871,
+    "_tokens": 924
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.145,
+    "fidelity": 0.922,
+    "numbers_in_source": 0.958,
+    "table_cell_matches": 0.732
+   },
+   "score": 0.145,
+   "spread": 0.196
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch02/Sarol-et-al-2024-Assessing-citation-integrity/crops/F1.png",
+  "sol": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The corpus comprised 100 highly cited PMC-OA reference articles.",
+   "reason": "The full highlighted quote matches the supplied quote and supports all reported counts, means, medians, ranges, and IQRs attributed to the crop."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "That the corpus is 100 highly-cited PMC-OA reference articles",
+   "reason": "The highlighted text shows the whole quote, and every count, mean, median, range and IQR in the finding matches the crop."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "id": "F2",
+  "tier": "secondary",
+  "statement": "Of the 3063 annotated citations, 1863 (60.82%) were ACCURATE and 1200 (39.18%) contained accuracy errors, comprising 552 (18.02%) MAJOR errors (CONTRADICT 92 [3.00%], NOT_SUBSTANTIATE 243 [7.93%], IRRELEVANT 217 [7.08%]) and 648 (21.16%) MINOR errors (MISQUOTE 38 [1.24%], OVERSIMPLIFY 111 [3.62%], INDIRECT 82 [2.68%], ETIQUETTE 417 [13.61%]).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.46489136990690877,
+    "fidelity": 0.9738382837837276,
+    "numbers_in_source": 0.96982121688712,
+    "table_cell_matches": 0.9833123859902546,
+    "_tokens": 1495
+   },
+   "liquid": {
+    "relevancy": 0.20065407907556776,
+    "fidelity": 0.8882825658863465,
+    "numbers_in_source": 0.9407227407910925,
+    "table_cell_matches": 0.918254963300386,
+    "_tokens": 1382
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.333,
+    "fidelity": 0.931,
+    "numbers_in_source": 0.955,
+    "table_cell_matches": 0.951
+   },
+   "score": 0.333,
+   "spread": 0.264
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch02/Sarol-et-al-2024-Assessing-citation-integrity/crops/F2.png",
+  "sol": {
+   "id": "F2",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The highlighted text and Table 1 match the quoted spans and all reported counts and percentages, showing that most citations were accurate and that minor errors were more common than major errors."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F2",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The highlighted sentence and every row of Table 1 (ACCURATE 1863/60.82 through Total 3063/100) are fully visible and match all counts and percentages in the statement, and the subcategories sum correctly (92+243+217=552; 38+111+82+417=648; 552+648=1200; 1863+1200=3063)."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "id": "F3",
+  "tier": "tertiary",
+  "statement": "The paper reports a statistically significant per-paper difference in error occurrence (Student's t-test, P = .0085). The preceding comparison is between minor and major errors, which made up 21.16% and 18.02% of all annotated citation instances, respectively.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.2555270325379625,
+    "fidelity": 0.9086024546986101,
+    "numbers_in_source": 0.985096632886673,
+    "table_cell_matches": 0.6675192351964521,
+    "_tokens": 702
+   },
+   "liquid": {
+    "relevancy": 0.13865651366581624,
+    "fidelity": 0.8291577898598435,
+    "numbers_in_source": 0.9319051011431061,
+    "table_cell_matches": 0.8291577881926389,
+    "_tokens": 646
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.197,
+    "fidelity": 0.869,
+    "numbers_in_source": 0.959,
+    "table_cell_matches": 0.748
+   },
+   "score": 0.197,
+   "spread": 0.162
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: span_not_found"
+  ],
+  "sampled": false,
+  "crop": null,
+  "sol": {
+   "overall": "cannot_verify",
+   "reason": "no crop could be made: the quoted span was not located in the PDF text, so there is nothing to look at"
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "id": "F4",
+  "tier": "tertiary",
+  "statement": "Review articles had fewer citation errors on average than original articles (0.37 versus 0.4), though the difference was not statistically significant (Student's t-test, P = .095), and the average number of error types per paper was 0.52 in review articles versus 0.54 in original papers (both ranging from 0 to 4).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.19345997566166287,
+    "fidelity": 0.987919240975861,
+    "numbers_in_source": 0.9971790093870365,
+    "_tokens": 774
+   },
+   "liquid": {
+    "relevancy": 0.1708421934681112,
+    "fidelity": 0.9144721694497866,
+    "numbers_in_source": 0.9663267759571094,
+    "_tokens": 717
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.182,
+    "fidelity": 0.951,
+    "numbers_in_source": 0.982
+   },
+   "score": 0.182,
+   "spread": 0.073
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": null,
+  "sol": {
+   "overall": "cannot_verify",
+   "reason": "no crop could be made: the quoted span was not located in the PDF text, so there is nothing to look at"
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "id": "F5",
+  "tier": "secondary",
+  "statement": "Across the first two annotation phases (30 reference articles), average pairwise Cohen's κ was 0.96 for citation context identification, increased from 0.20 in phase 1 to 0.37 in phase 2 for evidence sentence identification, and increased from 0.18 in phase 1 to 0.31 in phase 2 for citation accuracy labels.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.3048589677903038,
+    "fidelity": 0.8987880363001016,
+    "numbers_in_source": 0.9641264627715895,
+    "_tokens": 833
+   },
+   "liquid": {
+    "relevancy": 0.32290130157465846,
+    "fidelity": 0.8291577865254344,
+    "numbers_in_source": 0.9379093652569258,
+    "_tokens": 778
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.314,
+    "fidelity": 0.864,
+    "numbers_in_source": 0.951
+   },
+   "score": 0.314,
+   "spread": 0.07
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: span_not_found"
+  ],
+  "sampled": false,
+  "crop": null,
+  "sol": {
+   "overall": "cannot_verify",
+   "reason": "no crop could be made: the quoted span was not located in the PDF text, so there is nothing to look at"
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "id": "F6",
+  "tier": "primary",
+  "statement": "For sentence-level citation context identification, the simple citance baseline achieved 1.00 precision, 0.90 recall, and 0.94 F1, whereas fine-tuned PubMedBERT achieved 0.97 precision, 0.90 recall, and 0.93 F1.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8629162388950321,
+    "fidelity": 0.9810180389502567,
+    "numbers_in_source": 0.9989342162442493,
+    "table_cell_matches": 0.9739789344850347,
+    "_tokens": 765
+   },
+   "liquid": {
+    "relevancy": 0.7913111224201902,
+    "fidelity": 0.93497168553893,
+    "numbers_in_source": 0.9592751817852319,
+    "table_cell_matches": 0.9530796135272188,
+    "_tokens": 705
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.827,
+    "fidelity": 0.958,
+    "numbers_in_source": 0.979,
+    "table_cell_matches": 0.964
+   },
+   "score": 0.827,
+   "spread": 0.072
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch02/Sarol-et-al-2024-Assessing-citation-integrity/crops/F6.png",
+  "sol": {
+   "id": "F6",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The highlighted prose and Table 2 show that the citance baseline had higher precision and F1 than fine-tuned PubMedBERT, with the same recall."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "id": "F7",
+  "tier": "primary",
+  "statement": "In an additional experiment for citation context identification, 5-shot in-context learning with GPT-3.5-turbo achieved 0.89 F1, failing to improve over the citance baseline (0.94 F1).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.7663390705122758,
+    "fidelity": 0.33940968147462175,
+    "numbers_in_source": 0.16446351209058863,
+    "_tokens": 473
+   },
+   "liquid": {
+    "relevancy": 0.7285530854165625,
+    "fidelity": 0.774538396275708,
+    "numbers_in_source": 0.5855387309336098,
+    "_tokens": 425
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.747,
+    "fidelity": 0.557,
+    "numbers_in_source": 0.375
+   },
+   "score": 0.375,
+   "spread": 0.435
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch02/Sarol-et-al-2024-Assessing-citation-integrity/crops/F7.png",
+  "sol": {
+   "id": "F7",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The citation context identification task and the baseline's identification as the citance baseline with an F1 score of 0.94.",
+   "reason": "The full highlighted quote reports 0.89 F1 for 5-shot in-context learning with GPT-3.5-turbo and explicitly states that it did not improve over the baseline."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F7",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The baseline value of 0.94 F1 and the explicit framing of the task as citation context identification (only the nearby phrase 'notated as citation context' is visible) are not shown in the crop.",
+   "reason": "The full highlighted quote reports 0.89 F1 for 5-shot in-context learning with GPT-3.5-turbo and says it did not improve over the baseline, which matches the statement's number and direction."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "id": "F8",
+  "tier": "primary",
+  "statement": "Evidence sentence retrieval with BM25 (top 60) plus MonoT5 reranker achieved Recall@20 of 0.54 (ground truth context query), 0.53 (citance query), and 0.55 (full context query), with corresponding MRR of 0.31, 0.32, and 0.33, missing nearly half of annotated evidence sentences even at top 20.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8449847471868748,
+    "fidelity": 0.9181976749458979,
+    "numbers_in_source": 0.9850084638929075,
+    "table_cell_matches": 0.9755979424416891,
+    "_tokens": 1138
+   },
+   "liquid": {
+    "relevancy": 0.8930882581019677,
+    "fidelity": 0.9253664282624825,
+    "numbers_in_source": 0.9592751762677595,
+    "table_cell_matches": 0.9287049388161848,
+    "_tokens": 1075
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.869,
+    "fidelity": 0.922,
+    "numbers_in_source": 0.972,
+    "table_cell_matches": 0.952
+   },
+   "score": 0.869,
+   "spread": 0.048
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch02/Sarol-et-al-2024-Assessing-citation-integrity/crops/F8.png",
+  "sol": {
+   "id": "F8",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "Table 3 query-column headers and the BM25 top-60 candidate setting.",
+   "reason": "The highlighted quote and numeric values match and support the conclusion that nearly half of the relevant sentences were missed, but the cropped-out column headers prevent verification of which query produced each value."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "id": "F9",
+  "tier": "primary",
+  "statement": "MultiVerS with the top 20 retrieved sentences scored 0.69, 0.43, and 0.42 for ACCURATE, NOT_ACCURATE, and IRRELEVANT, with 0.59 micro-F1 and 0.52 macro-F1. GPT-4 scored 0.80, 0.09, and 0.48 for those classes, with 0.65 micro-F1 and 0.45 macro-F1. GPT-4 differed significantly from baseline MultiVerS (P ≤ .001) and top-20 MultiVerS (P ≤ .05). GPT-3.5-turbo comparisons with MultiVerS and alternative automatic MultiVerS comparisons with the MultiVerS baseline were not significant.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9941909229055819,
+    "fidelity": 0.9272362529494141,
+    "numbers_in_source": 0.9828040091233612,
+    "table_cell_matches": 0.9279491579165018,
+    "_tokens": 2545
+   },
+   "liquid": {
+    "relevancy": 0.9407227450570806,
+    "fidelity": 0.7830419120902063,
+    "numbers_in_source": 0.9407227440726219,
+    "table_cell_matches": 0.9287049329715817,
+    "_tokens": 2434
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.967,
+    "fidelity": 0.855,
+    "numbers_in_source": 0.962,
+    "table_cell_matches": 0.928
+   },
+   "score": 0.855,
+   "spread": 0.144
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": null,
+  "sol": {
+   "overall": "cannot_verify",
+   "reason": "no crop could be made: the quoted span was not located in the PDF text, so there is nothing to look at"
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "id": "F10",
+  "tier": "secondary",
+  "statement": "With gold evidence and the citance, per-class F1 was 0.79 for ACCURATE, 0.52 for NOT_ACCURATE, and 0.93 for IRRELEVANT; micro-F1 was 0.73 and macro-F1 was 0.75. These were reported gains of 14 and 23 percentage points, respectively, over top-20 automatic retrieval. With both gold citation context and gold evidence, per-class F1 was 0.80, 0.57, and 0.96, with 0.75 micro-F1 and 0.78 macro-F1.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8904255857919381,
+    "fidelity": 0.9680579125464579,
+    "numbers_in_source": 0.990738661258408,
+    "table_cell_matches": 0.9427259056382268,
+    "_tokens": 1458
+   },
+   "liquid": {
+    "relevancy": 0.7186811769637065,
+    "fidelity": 0.9021558351556336,
+    "numbers_in_source": 0.9530796190535459,
+    "table_cell_matches": 0.9319051033837047,
+    "_tokens": 1388
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.805,
+    "fidelity": 0.935,
+    "numbers_in_source": 0.972,
+    "table_cell_matches": 0.937
+   },
+   "score": 0.805,
+   "spread": 0.172
+  },
+  "why_vision": [
+   "flagged: multi_page,span_not_found"
+  ],
+  "sampled": false,
+  "crop": null,
+  "sol": {
+   "overall": "cannot_verify",
+   "reason": "no crop could be made: the quoted span was not located in the PDF text, so there is nothing to look at"
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "id": "F11",
+  "tier": "primary",
+  "statement": "Four-shot in-context learning with GPT-3.5-turbo-0613 using top-5 retrieved evidence sentences achieved 0.57 micro-F1 and 0.38 macro-F1 (0.73 ACCURATE, 0.05 NOT_ACCURATE, 0.34 IRRELEVANT), and differences from the MultiVerS models were not statistically significant.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9922651900831242,
+    "fidelity": 0.9557504997040353,
+    "numbers_in_source": 0.9823011528544774,
+    "table_cell_matches": 0.9254454084686612,
+    "_tokens": 869
+   },
+   "liquid": {
+    "relevancy": 0.9182549624169375,
+    "fidelity": 0.8832890796285461,
+    "numbers_in_source": 0.9693955821982135,
+    "table_cell_matches": 0.8832890699220856,
+    "_tokens": 811
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.955,
+    "fidelity": 0.92,
+    "numbers_in_source": 0.976,
+    "table_cell_matches": 0.904
+   },
+   "score": 0.904,
+   "spread": 0.074
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch02/Sarol-et-al-2024-Assessing-citation-integrity/crops/F11.png",
+  "sol": {
+   "id": "F11",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The four-shot setting and the -0613 model-version suffix are not shown.",
+   "reason": "Both highlighted spans are fully visible, all five F1 values match the GPT-3.5-turbo rows, and the text confirms that the differences from MultiVerS were not statistically significant."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "id": "F12",
+  "tier": "primary",
+  "statement": "Four-shot in-context learning with GPT-4 using top-5 retrieved sentences achieved the highest non-oracle micro-F1 (0.65), ACCURATE F1 (0.80, 0.90 recall), and IRRELEVANT F1 (0.48), but lagged on NOT_ACCURATE (0.09 F1) and macro-F1 (0.45), with statistically significant differences versus baseline MultiVerS (P <= .001) and top-20 MultiVerS (P <= .05, McNemar's test).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9897426639172454,
+    "fidelity": 0.864645974017973,
+    "numbers_in_source": 0.9541458484400556,
+    "table_cell_matches": 0.8507236152845733,
+    "_tokens": 1073
+   },
+   "liquid": {
+    "relevancy": 0.9319051078649017,
+    "fidelity": 0.8071467619137316,
+    "numbers_in_source": 0.9530796161588032,
+    "table_cell_matches": 0.8671346863776744,
+    "_tokens": 1005
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.961,
+    "fidelity": 0.836,
+    "numbers_in_source": 0.954,
+    "table_cell_matches": 0.859
+   },
+   "score": 0.836,
+   "spread": 0.058
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch02/Sarol-et-al-2024-Assessing-citation-integrity/crops/F12.png",
+  "sol": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The four-shot setting and the individual scores for the other non-oracle models.",
+   "reason": "The highlighted table and prose match the quoted evidence, the bolded scores identify the best results for micro-F1, ACCURATE F1, and IRRELEVANT F1, and the prose confirms both McNemar significance thresholds."
+  },
+  "dispute": false,
+  "opus": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The four-shot setting, the 'non-oracle' qualifier on 'highest', and the table column headers that label 0.65/0.45 as micro-F1/macro-F1 and the per-class values as F1 are not shown in the crop (the top of the table is cut just above the GPT-4 row).",
+   "reason": "The highlighted prose matches the quote (0.80 F1, 0.90 recall, poor NOT_ACCURATE, McNemar P<=.001 vs baseline and P<=.05 vs top-20 MultiVerS), and the highlighted GPT-4 rows show ACC 0.80, N_ACC 0.09, 0.65/0.45 and IRR 0.48. The caption confirms top-five retrieved sentences and that bold marks the best results, with 0.80, 0.65 and 0.48 bolded and 0.09 and 0.45 not bolded, which supports the stated direction."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Sarol-et-al-2024-Assessing-citation-integrity",
+  "id": "F13",
+  "tier": "secondary",
+  "statement": "In error analysis of model predictions, 63% of citation accuracy predictions were correct when at least some gold evidence sentences were retrieved by the sentence retriever, compared with 51% when no gold evidence sentence was retrieved.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.7452531976225845,
+    "fidelity": 0.9027096527408364,
+    "numbers_in_source": 0.996698070561969,
+    "_tokens": 626
+   },
+   "liquid": {
+    "relevancy": 0.7568318685518178,
+    "fidelity": 0.8882825623824611,
+    "numbers_in_source": 0.972192760027104,
+    "_tokens": 579
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.751,
+    "fidelity": 0.895,
+    "numbers_in_source": 0.984
+   },
+   "score": 0.751,
+   "spread": 0.025
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-25_batch02/Sarol-et-al-2024-Assessing-citation-integrity/crops/F13.png",
+  "sol": {
+   "id": "F13",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not explicitly identify the prediction task as citation accuracy.",
+   "reason": "The full highlighted quote matches and reports 63% correct when some gold evidence was retrieved versus 51% when none was retrieved."
+  },
+  "dispute": false,
+  "final": "pass"
+ }
+]

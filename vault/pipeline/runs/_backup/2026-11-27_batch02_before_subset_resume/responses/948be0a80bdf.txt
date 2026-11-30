@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F1",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The PRISMA header giving 112 systematic reviews, 27 items, and up to 3024 ratings, and the text reporting 90% agreement for Human Rater 2.",
+      "reason": "The highlighted rows match the quote and show that all five LLMs had lower agreement and Cohen’s kappa than Human Rater 1."
+    }
+  ]
+}

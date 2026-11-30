@@ -1,0 +1,92 @@
+{
+  "nodes": [
+    {
+      "id": "E-F1",
+      "type": "EVD",
+      "source_id": "F1",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q3", "Q-Q5"],
+      "supports_EVD": [],
+      "statement": "On 200 research reports, GPT-4o preferred reviews from bespoke GAR to OpenReview human reviews (win rate = 0.56) and to reviews from AI-Review, ReviewerGPT, OpenReviewer and AI-Scientist (win rates = 0.62 to 0.80).",
+      "quote": "Figure 2: Win rates between six types of reviews (five LLM-generated and a human reviewer) based\non GPT-4 preferences.",
+      "page": "10"
+    },
+    {
+      "id": "E-F2",
+      "type": "EVD",
+      "source_id": "F2",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q3", "Q-Q5"],
+      "supports_EVD": [],
+      "statement": "GPT-4o ranked reviews of OpenReview research reports from bespoke GAR (GPT-4o-mini) above human reviews (Bradley-Terry preference scores = 0.684 and 0.523, respectively).",
+      "quote": "GAR leads with a score of 0.684, outperforming the human reviewer at 0.523. AI-Scientist and ReviewerGPT achieve scores of 0.242 and 0.000, respectively, while OpenReviewer records the lowest score of -0.632.",
+      "page": "11"
+    },
+    {
+      "id": "E-F3",
+      "type": "EVD",
+      "source_id": "F3",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q3", "Q-Q5"],
+      "supports_EVD": [],
+      "statement": "Human experts ranked reviews of research reports from bespoke GAR (GPT-4o-mini) slightly above OpenReview human reviews (Bradley-Terry preference scores = 0.143 and 0.112, respectively).",
+      "quote": "Similarly with LLM preferences, GAR achieves a top score of 0.143, higher than the human reviewers. On the other hand, baseline methods underperformed (<= 0) compared to human reviewers (0.112).",
+      "page": "11"
+    },
+    {
+      "id": "E-F4",
+      "type": "EVD",
+      "source_id": "F4",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q4", "Q-Q5"],
+      "supports_EVD": [],
+      "statement": "Bespoke GAR> (GPT-4o-mini) best predicted acceptance of NeurIPS and ICLR research reports (balanced accuracy = 0.68 to 0.71, F1 score = 0.62 to 0.69). On NeurIPS, standard GAR trailed the human benchmark (balanced accuracy = 0.64 vs. 0.66).",
+      "quote": "(*) Human scores are based on the NeurIPS experiment Beygelzimer\net al. (2021).",
+      "page": "12"
+    },
+    {
+      "id": "E-F10",
+      "type": "EVD",
+      "source_id": "F10",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q2", "Q-Q6"],
+      "supports_EVD": [],
+      "statement": "Bespoke GAR> predicted acceptance of NeurIPS and ICLR research reports better with OpenReview confidence scores than with fixed expert personas (balanced accuracy = 0.68 to 0.71 vs. 0.66 to 0.68).",
+      "quote": "The results, summarized in Table 6, reveal that reviewers with higher expertise levels consistently outperformed those with lower expertise. That is, expert reviewers achieve the highest accuracy and consistency, approaching the level expected of human experts.",
+      "page": "14"
+    },
+    {
+      "id": "E-F12",
+      "type": "EVD",
+      "source_id": "F12",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q3", "Q-Q5"],
+      "supports_EVD": [],
+      "statement": "Bespoke GAR (GPT-4o-mini) scored 1,000 ICLR 2023 research reports more in line with human ratings than all four model baselines (Pearson correlation: presentation = 0.78, soundness = 0.72, contribution = 0.62).",
+      "quote": "A subset of 1,000 papers from ICLR 2023 was selected, with both human and LLM-based reviewers providing scores for each criterion on a scale from 1 (Poor) to 4 (Excellent). Pearson correlation coefficients were calculated to measure the alignment of scores between human and LLM reviewers.",
+      "page": "14"
+    },
+    {
+      "id": "E-F13",
+      "type": "EVD",
+      "source_id": "F13",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q3", "Q-Q5"],
+      "supports_EVD": [],
+      "statement": "GPT-4o rated reviews of NeurIPS and ICLR research reports from bespoke GAR (GPT-4o-mini) as more human-like than those from AI-Scientist, OpenReviewer, ReviewerGPT and AI-Review (5-point human-likeness scores = 3.89, 4.02 and 3.99).",
+      "quote": "As shown in Table 7, our method significantly outperforms AI-Scientist in generating reviews that align closely with human feedback.",
+      "page": "15"
+    },
+    {
+      "id": "E-F14",
+      "type": "EVD",
+      "source_id": "F14",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q3", "Q-Q5"],
+      "supports_EVD": [],
+      "statement": "Bespoke GAR mentioned missing citations and novelty less often than human reviewers of research reports (log frequency ratios = -0.11 and -0.33, respectively), but mentioned novelty more often than ReviewerGPT (-0.85).",
+      "quote": "Notably, GAR emphasizes Implications of the Research with a log frequency ratio of 0.3, indicating a slightly higher likelihood compared to human reviewers, and maintains moderate alignment for Add experiments on more datasets (0.13). However, GAR underrepresents aspects such as Missing Citations (-0.11) and Novelty (-0.33)",
+      "page": "16"
+    }
+  ]
+}

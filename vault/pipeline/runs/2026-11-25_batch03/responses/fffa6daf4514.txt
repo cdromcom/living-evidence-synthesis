@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F21",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The 89.66% baseline, the 58-idea sample size, the use of SPECTER-2, the omission of the LLM re-ranker, and the definition of the accuracy metric.",
+      "reason": "The full quoted row is visible and reports 10.34%, consistent with the lower accuracy stated for the ablation."
+    }
+  ]
+}

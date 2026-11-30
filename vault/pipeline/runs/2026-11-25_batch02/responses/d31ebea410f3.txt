@@ -1,0 +1,10 @@
+{"picks": [
+{"node": "E-F1", "pick": "A", "reason": "Both are accurate: GAR beat humans at 0.56 and the four AI reviewers at 0.62 to 0.80. A keeps the card's decimal values and passes the numbers lint, while B's percentages fail it."},
+{"node": "E-F2", "pick": "A", "reason": "Both are accurate, but A reports all six Bradley-Terry scores within the length limit, while B gives only GAR and human."},
+{"node": "E-F3", "pick": "A", "reason": "Both are accurate, but A gives every score including the baselines, while B reports only GAR and human values."},
+{"node": "E-F4", "pick": "A", "reason": "A gives GAR> balanced accuracy against the 0.66 human reference and notes that vanilla GAR fell below humans on NeurIPS, which matches the card."},
+{"node": "E-F10", "pick": "B", "reason": "Both are accurate, but A fails the readability lint (FK grade 14.2); B is clearer and scopes the figures to NeurIPS."},
+{"node": "E-F12", "pick": "B", "reason": "Both contain the same accurate correlations; B is more readable and clearly states the stronger correlation than the baselines."},
+{"node": "E-F13", "pick": "A", "reason": "A gives the second-best baseline scores for each dataset (3.34, 3.42, 3.38), which match the card. B omits all comparator numbers."},
+{"node": "E-F14", "pick": "A", "reason": "A includes the baseline novelty ratios (-0.63 to -0.85) that support the claim that GAR aligned more closely with humans, while B omits the baseline comparison."}
+]}

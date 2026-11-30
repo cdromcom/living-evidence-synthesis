@@ -1,0 +1,3870 @@
+{
+ "authors": {
+  "sonnet": {
+   "r0": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4 (zero-shot) rated overall risk of bias (ROBINS-I) in 307 medical non-randomised study reports, matching Cochrane reviewers 61% of the time (weighted Cohen's kappa = 0.13, Kendall's tau = 0.35).",
+     "quote": "Agreement about the overall RoB across domains was fair (61% raw agreement, Kendall coefficient 0.35).",
+     "page": "2"
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4 (zero-shot) rated confounding bias (ROBINS-I) in 307 medical non-randomised study reports, matching Cochrane reviewers 47% of the time (weighted Cohen's kappa = 0.07, Kendall's tau = 0.38).",
+     "quote": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%",
+     "page": "2"
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4 (zero-shot) rated participant selection bias (ROBINS-I) in 307 medical non-randomised study reports, matching Cochrane reviewers 46% of the time (weighted Cohen's kappa = 0.28, Kendall's tau = 0.54, highest of any domain).",
+     "quote": "Kendall agreement coefficient was highest for the domains of ‘Participant Selection’, ‘Missing Data’ and ‘Measurement of Outcomes’, suggesting moderate agreement in these domains.",
+     "page": "2"
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4 (zero-shot) rated intervention classification (ROBINS-I) in 307 medical non-randomised study reports, matching Cochrane reviewers 71% of the time, highest of any domain (weighted Cohen's kappa = 0.10, Kendall's tau = 0.23, lowest).",
+     "quote": "Raw per cent agreement was the highest for the domain of ‘Classification of Intervention’.",
+     "page": "2"
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "type": "EVD",
+     "source_id": "F5",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4 (zero-shot) rated intervention deviations (ROBINS-I) in 307 medical non-randomised study reports, matching Cochrane reviewers 31% of the time, lowest of any domain (weighted Cohen's kappa = 0.02, lowest; Kendall's tau = 0.43).",
+     "quote": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%",
+     "page": "2"
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "type": "EVD",
+     "source_id": "F6",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4 (zero-shot) rated missing data bias (ROBINS-I) in 307 medical non-randomised study reports, matching Cochrane reviewers 37% of the time (weighted Cohen's kappa = 0.14, Kendall's tau = 0.49).",
+     "quote": "Kendall agreement coefficient was highest for the domains of ‘Participant Selection’, ‘Missing Data’ and ‘Measurement of Outcomes’, suggesting moderate agreement in these domains.",
+     "page": "2"
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "type": "EVD",
+     "source_id": "F7",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4 (zero-shot) rated outcome measurement bias (ROBINS-I) in 307 medical non-randomised study reports, matching Cochrane reviewers 42% of the time (weighted Cohen's kappa = 0.15, Kendall's tau = 0.46).",
+     "quote": "Kendall agreement coefficient was highest for the domains of ‘Participant Selection’, ‘Missing Data’ and ‘Measurement of Outcomes’, suggesting moderate agreement in these domains.",
+     "page": "2"
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "type": "EVD",
+     "source_id": "F8",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4 (zero-shot) rated selective reporting bias (ROBINS-I) in 307 medical non-randomised study reports, matching Cochrane reviewers 36% of the time (weighted Cohen's kappa = 0.03, Kendall's tau = 0.38).",
+     "quote": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%",
+     "page": "2"
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "The authors propose a four-part framework for using LLMs in systematic reviews: rationale, protocol, execution and reporting. It requires prespecified human oversight and reporting of the model, interface and timestamp.",
+     "quote": "The framework has four domains that relate to establishing a rationale, incorporating LLM in the protocol of the systematic review, execution and reporting.",
+     "page": "2"
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "type": "EVD",
+     "source_id": "F10",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "The framework lists five LLM task types in systematic reviews, each with a metric: selection (recall, precision), extraction (share correct), judgement (agreement), analysis (comparison with human analysis), writing (human review).",
+     "quote": "We identify five basic task types: selection (eg, of included studies), extraction (eg, of study characteristics and outcomes), judgement (eg, RoB assessment), analysis (quantitative and qualitative) and narration/editing (eg, writing a manuscript, abstract or a lay person or executive summary).",
+     "page": "3"
+    }
+   },
+   "r0_writing_rules": {
+    "E-F1": {
+     "chars": 199,
+     "fk_grade": 10.6,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F2": {
+     "chars": 195,
+     "fk_grade": 11.4,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F3": {
+     "chars": 228,
+     "fk_grade": 12.4,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F4": {
+     "chars": 237,
+     "fk_grade": 13.7,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F5": {
+     "chars": 232,
+     "fk_grade": 12.8,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F6": {
+     "chars": 196,
+     "fk_grade": 11.0,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F7": {
+     "chars": 203,
+     "fk_grade": 12.0,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F8": {
+     "chars": 203,
+     "fk_grade": 12.0,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F9": {
+     "chars": 219,
+     "fk_grade": 15.4,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": false,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F10": {
+     "chars": 231,
+     "fk_grade": 20.9,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": false,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": false
+    }
+   },
+   "critiques": [
+    {
+     "draft": "B",
+     "node": "E-F9",
+     "problem": "Calls the framework 'four steps' and rewords the domains as 'explain why, plan the task and human checks, document changes, report'. The paper names four domains (rationale, protocol, execution, reporting), not steps. The paraphrase also blurs execution (refine prompts, document protocol revisions) into a generic 'document changes'. Readability fails (FK 16.1).",
+     "evidence": "F9 span: 'The framework has four domains that relate to establishing a rationale, incorporating LLM in the protocol of the systematic review, execution and reporting.'",
+     "severity": "major"
+    },
+    {
+     "draft": "B",
+     "node": "E-F10",
+     "problem": "Never says there are five task types and never says these are metrics for judging LLM performance. It only lists metrics, so the reader cannot tell what they apply to. FK 21.3 fails readability. The 'judgments' spelling differs from the paper's 'judgement'.",
+     "evidence": "F10 span: 'We identify five basic task types: selection ... judgement ... analysis ... narration/editing'; O: 'Task-specific success metrics for evaluating LLM performance in systematic reviews'",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F10",
+     "problem": "Fails readability (FK 20.9) with a dense semicolon-and-parenthesis list. Cuts the writing metric to 'human review', dropping appraisal and editing. 'Share correct' is vague (the extraction says 'proportion of correct items').",
+     "evidence": "F10 statement: 'narration/writing (human review, appraisal, editing)'; 'data extraction (proportion of correct items)'",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F9",
+     "problem": "Fails readability (FK 15.4). Says the framework 'requires' human oversight, but the authors recommend it. Omits execution as a domain activity.",
+     "evidence": "F9 statement: 'prespecifies human oversight, verification, remediation'; 'the authors recommend describing these elements'",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F3",
+     "problem": "'highest of any domain' sits after the Kendall's tau value only, so it is unclear whether it covers kappa. Raw agreement (46%) is not the highest. The paper's kappa of 0.28 is also the highest in Table 1, which the draft does not state. The quote names the domain but does not show a single highest value.",
+     "evidence": "F3 notes: 'D2 kappa (0.28) ... is the highest kappa in Table 1'; Table 1 Kendall row: 0.54 is the maximum",
+     "severity": "minor"
+    },
+    {
+     "draft": "A",
+     "node": "E-F4",
+     "problem": "'(weighted Cohen's kappa = 0.10, Kendall's tau = 0.23, lowest)' leaves it unclear what 'lowest' refers to. Equals signs inside the statement read as notation, not plain prose.",
+     "evidence": "F4 notes: 'D3 has the lowest Kendall's τ (0.23) of any domain in Table 1'",
+     "severity": "minor"
+    },
+    {
+     "draft": "B",
+     "node": "E-F1",
+     "problem": "'307 medical research reports' drops the study design. The extraction says non-randomised studies of interventions, which matters for ROBINS-I. 'vs' is an abbreviation where plain words are better.",
+     "evidence": "F1 P: '307 unique non-randomised studies of interventions in medicine'",
+     "severity": "minor"
+    },
+    {
+     "draft": "B",
+     "node": "E-F5",
+     "problem": "Gives the values but omits that 31% raw agreement and kappa 0.02 are the lowest of any domain. This is the main finding for D4, so the node is incomplete.",
+     "evidence": "F5 statement: 'lowest raw per cent agreement (31%) and lowest weighted Cohen's kappa (0.02, slight) across all domains'",
+     "severity": "minor"
+    },
+    {
+     "draft": "B",
+     "node": "E-F3",
+     "problem": "Omits that kappa 0.28 and Kendall's tau 0.54 are the highest of all domains. The Kappas-row quote does not name the domain.",
+     "evidence": "F3 notes: 'D2 kappa ... is the highest kappa in Table 1'; statement: 'highest Kendall's τ across all domains'",
+     "severity": "minor"
+    },
+    {
+     "draft": "A",
+     "node": "E-F2",
+     "problem": "Quote is a bare table row (raw agreement only) with no domain label, so it supports only one of the three metrics reported.",
+     "evidence": "F2 spans: 'Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%'",
+     "severity": "minor"
+    },
+    {
+     "draft": "A",
+     "node": "E-F5",
+     "problem": "Quote is the per cent agreement row, which supports 31% but not the kappa or Kendall values in the statement. Also 'rated intervention deviations' is loose wording for 'deviations from intended interventions'.",
+     "evidence": "F5 O: 'ROBINS-I Domain 4 (deviations from intended interventions)'",
+     "severity": "minor"
+    },
+    {
+     "draft": "A",
+     "node": "E-F1",
+     "problem": "'matching ... 61% of the time' hides that this is raw per cent agreement, and the prompting detail (zero-shot, ChatGPT Plus) is thin. Does not say the comparator is paired independent reviewers.",
+     "evidence": "F1 C: 'judgements made by pairs of independent human Cochrane review authors'; I: 'GPT-4 accessed via ChatGPT Plus'",
+     "severity": "minor"
+    },
+    {
+     "draft": "B",
+     "node": "E-F2",
+     "problem": "Quote is the Kappas row. It gives no domain label and no raw agreement or Kendall value, so it supports only one of three reported metrics.",
+     "evidence": "F2 spans: 'Kappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13'",
+     "severity": "minor"
+    }
+   ],
+   "r1": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "Zero-shot GPT-4 rated overall ROBINS-I risk of bias in 307 non-randomised medical studies. Against Cochrane reviewers: 61% raw agreement, weighted Cohen's kappa 0.13, Kendall's tau 0.35.",
+     "quote": "Agreement about the overall RoB across domains was fair (61% raw agreement, Kendall coefficient 0.35).",
+     "page": "2"
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "Zero-shot GPT-4 rated ROBINS-I confounding bias in 307 non-randomised medical studies. Against Cochrane reviewers: 47% raw agreement, weighted Cohen's kappa 0.07, Kendall's tau 0.38.",
+     "quote": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%",
+     "page": "2"
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "Zero-shot GPT-4 rated ROBINS-I participant selection bias in 307 non-randomised studies. Against Cochrane reviewers: 46% raw agreement, weighted Cohen's kappa 0.28, Kendall's tau 0.54 (both highest of seven domains).",
+     "quote": "Kendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35",
+     "page": "2"
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "Zero-shot GPT-4 rated ROBINS-I bias from classification of interventions in 307 non-randomised studies. Against Cochrane reviewers: 71% raw agreement (highest domain), weighted Cohen's kappa 0.10, Kendall's tau 0.23 (lowest domain).",
+     "quote": "Raw per cent agreement was the highest for the domain of ‘Classification of Intervention’.",
+     "page": "2"
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "type": "EVD",
+     "source_id": "F5",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "Zero-shot GPT-4 rated ROBINS-I bias from deviations from intended interventions in 307 non-randomised studies. Against Cochrane reviewers: 31% raw agreement and weighted Cohen's kappa 0.02 (both lowest), Kendall's tau 0.43.",
+     "quote": "Kappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13",
+     "page": "2"
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "type": "EVD",
+     "source_id": "F6",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "Zero-shot GPT-4 rated ROBINS-I bias from missing data in 307 non-randomised medical studies. Against Cochrane reviewers: 37% raw agreement, weighted Cohen's kappa 0.14, Kendall's tau 0.49.",
+     "quote": "Kendall agreement coefficient was highest for the domains of ‘Participant Selection’, ‘Missing Data’ and ‘Measurement of Outcomes’, suggesting moderate agreement in these domains.",
+     "page": "2"
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "type": "EVD",
+     "source_id": "F7",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "Zero-shot GPT-4 rated ROBINS-I bias in measurement of outcomes in 307 non-randomised medical studies. Against Cochrane reviewers: 42% raw agreement, weighted Cohen's kappa 0.15, Kendall's tau 0.46.",
+     "quote": "Kendall agreement coefficient was highest for the domains of ‘Participant Selection’, ‘Missing Data’ and ‘Measurement of Outcomes’, suggesting moderate agreement in these domains.",
+     "page": "2"
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "type": "EVD",
+     "source_id": "F8",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "Zero-shot GPT-4 rated ROBINS-I bias from selective reporting in 307 non-randomised medical studies. Against Cochrane reviewers: 36% raw agreement, weighted Cohen's kappa 0.03, Kendall's tau 0.38.",
+     "quote": "Kendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35",
+     "page": "2"
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "The authors propose a framework for using LLMs in systematic reviews with four domains: rationale, protocol, execution, and reporting. Reviewers plan human checks up front and report the model, interface, and timestamp.",
+     "quote": "The framework has four domains that relate to establishing a rationale, incorporating LLM in the protocol of the systematic review, execution and reporting.",
+     "page": "2"
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "type": "EVD",
+     "source_id": "F10",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "Proposed metrics for five LLM tasks in systematic reviews: selection, recall and precision; extraction, share correct; judgement, agreement statistics; analysis, comparison with human analysis; writing, human review and editing.",
+     "quote": "We identify five basic task types: selection (eg, of included studies), extraction (eg, of study characteristics and outcomes), judgement (eg, RoB assessment), analysis (quantitative and qualitative) and narration/editing (eg, writing a manuscript, abstract or a lay person or executive summary).",
+     "page": "3"
+    }
+   },
+   "r1_writing_rules": {
+    "E-F1": {
+     "chars": 186,
+     "fk_grade": 11.2,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F2": {
+     "chars": 182,
+     "fk_grade": 12.3,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F3": {
+     "chars": 216,
+     "fk_grade": 11.9,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F4": {
+     "chars": 232,
+     "fk_grade": 12.8,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F5": {
+     "chars": 223,
+     "fk_grade": 11.5,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F6": {
+     "chars": 188,
+     "fk_grade": 11.2,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F7": {
+     "chars": 197,
+     "fk_grade": 12.3,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F8": {
+     "chars": 195,
+     "fk_grade": 12.3,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F9": {
+     "chars": 219,
+     "fk_grade": 12.8,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F10": {
+     "chars": 228,
+     "fk_grade": 22.2,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": false,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": false
+    }
+   }
+  },
+  "sol": {
+   "r0": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "Zero-shot GPT-4 rated overall ROBINS-I risk of bias in 307 medical research reports from Cochrane reviews (vs Cochrane reviewers: raw agreement = 61%, weighted Cohen's kappa = 0.13, Kendall's tau = 0.35).",
+     "quote": "Agreement about the overall RoB across domains was fair (61% raw agreement, Kendall coefficient 0.35).",
+     "page": "2"
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "Zero-shot GPT-4 rated ROBINS-I bias from confounding in 307 medical research reports from Cochrane reviews (vs Cochrane reviewers: raw agreement = 47%, weighted Cohen's kappa = 0.07, Kendall's tau = 0.38).",
+     "quote": "Kappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13",
+     "page": "2"
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "Zero-shot GPT-4 rated ROBINS-I bias in participant selection in 307 medical research reports from Cochrane reviews (vs Cochrane reviewers: raw agreement = 46%, weighted Cohen's kappa = 0.28, Kendall's tau = 0.54).",
+     "quote": "Kappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13",
+     "page": "2"
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "Zero-shot GPT-4 rated ROBINS-I bias in classifying interventions in 307 medical research reports from Cochrane reviews (vs Cochrane reviewers: highest raw agreement = 71%, weighted Cohen's kappa = 0.10, lowest Kendall's tau = 0.23).",
+     "quote": "Raw per cent agreement was the highest for the domain of ‘Classification of Intervention’.",
+     "page": "2"
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "type": "EVD",
+     "source_id": "F5",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "Zero-shot GPT-4 rated ROBINS-I bias from deviations from intended interventions in 307 medical research reports from Cochrane reviews (vs Cochrane reviewers: raw agreement = 31%, weighted Cohen's kappa = 0.02, Kendall's tau = 0.43).",
+     "quote": "Kappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13",
+     "page": "2"
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "type": "EVD",
+     "source_id": "F6",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "Zero-shot GPT-4 rated ROBINS-I bias from missing data in 307 medical research reports from Cochrane reviews (vs Cochrane reviewers: raw agreement = 37%, weighted Cohen's kappa = 0.14, Kendall's tau = 0.49).",
+     "quote": "Kendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35",
+     "page": "2"
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "type": "EVD",
+     "source_id": "F7",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "Zero-shot GPT-4 rated ROBINS-I bias in outcome measurement in 307 medical research reports from Cochrane reviews (vs Cochrane reviewers: raw agreement = 42%, weighted Cohen's kappa = 0.15, Kendall's tau = 0.46).",
+     "quote": "Kendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35",
+     "page": "2"
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "type": "EVD",
+     "source_id": "F8",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "Zero-shot GPT-4 rated ROBINS-I bias from selective reporting in 307 medical research reports from Cochrane reviews (vs Cochrane reviewers: raw agreement = 36%, weighted Cohen's kappa = 0.03, Kendall's tau = 0.38).",
+     "quote": "Kappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13",
+     "page": "2"
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "The authors propose four steps for using LLMs in systematic reviews: explain why, plan the task and human checks, document changes during the review, and report the model, interface, and when they were used.",
+     "quote": "The framework has four domains that relate to establishing a rationale, incorporating LLM in the protocol of the systematic review, execution and reporting.",
+     "page": "2"
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "type": "EVD",
+     "source_id": "F10",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "The authors propose recall and precision for study selection, the share of correct items for data extraction, statistical agreement for judgments, comparison with human analysis for analysis, and human review and editing for writing.",
+     "quote": "We identify five basic task types: selection (eg, of included studies), extraction (eg, of study characteristics and outcomes), judgement (eg, RoB assessment), analysis (quantitative and qualitative) and narration/editing (eg, writing a manuscript, abstract or a lay person or executive summary).",
+     "page": "3"
+    }
+   },
+   "r0_writing_rules": {
+    "E-F1": {
+     "chars": 204,
+     "fk_grade": 9.8,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F2": {
+     "chars": 205,
+     "fk_grade": 10.1,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F3": {
+     "chars": 213,
+     "fk_grade": 11.3,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F4": {
+     "chars": 232,
+     "fk_grade": 11.5,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F5": {
+     "chars": 232,
+     "fk_grade": 11.5,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F6": {
+     "chars": 206,
+     "fk_grade": 9.8,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F7": {
+     "chars": 211,
+     "fk_grade": 10.8,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F8": {
+     "chars": 213,
+     "fk_grade": 10.8,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F9": {
+     "chars": 207,
+     "fk_grade": 16.1,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": false,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F10": {
+     "chars": 233,
+     "fk_grade": 21.3,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": false,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": false
+    }
+   },
+   "critiques": [
+    {
+     "draft": "B",
+     "node": "E-F9",
+     "problem": "Saying the framework 'requires' these steps turns the authors’ recommendations into requirements.",
+     "evidence": "F9.I identifies it as a proposed framework, and F9.statement describes the reporting elements as recommendations.",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F1",
+     "problem": "The sample description drops the non-randomised intervention design and makes it sound as though GPT-4 assessed whole reports.",
+     "evidence": "F1.P identifies 307 non-randomised studies of interventions, and F1.I specifies extracted Methods and Results text as the model input.",
+     "severity": "major"
+    },
+    {
+     "draft": "B",
+     "node": "E-F1",
+     "problem": "The statement identifies the study design but does not say that GPT-4 received only Methods and Results text.",
+     "evidence": "F1.I specifies Methods and Results text extracted from the study PDFs.",
+     "severity": "minor"
+    },
+    {
+     "draft": "B",
+     "node": "E-F4",
+     "problem": "Saying GPT-4 'rated intervention classification' blurs the distinction between classifying interventions and rating bias in how they were classified.",
+     "evidence": "F4.O identifies the outcome as agreement on the ROBINS-I Domain 3 risk-of-bias judgement.",
+     "severity": "minor"
+    },
+    {
+     "draft": "B",
+     "node": "E-F5",
+     "problem": "'Intervention deviations' omits what the deviations were from.",
+     "evidence": "F5.O and the Table 1 column name specify deviations from intended interventions.",
+     "severity": "minor"
+    },
+    {
+     "draft": "B",
+     "node": "E-F9",
+     "problem": "The statement names execution as a framework domain but gives no indication of what reviewers do during it.",
+     "evidence": "F9.statement and the Figure 1 span tell reviewers to refine prompts or procedures and document protocol changes.",
+     "severity": "minor"
+    },
+    {
+     "draft": "B",
+     "node": "E-F10",
+     "problem": "The proposed check for writing is reduced to human review, leaving out appraisal and editing.",
+     "evidence": "F10.statement lists human review, appraisal, and editing for narration or writing.",
+     "severity": "minor"
+    },
+    {
+     "draft": "A",
+     "node": "E-F1",
+     "problem": "The quote does not show the weighted Cohen's kappa reported in the statement.",
+     "evidence": "F1.numbers and the Table 1 'Kappas' span give the overall value of 0.13.",
+     "severity": "minor"
+    },
+    {
+     "draft": "A",
+     "node": "E-F2",
+     "problem": "The quote gives only the kappa row, leaving the other two reported metrics unsupported by the quote.",
+     "evidence": "F2.spans also contains the Table 1 percentage agreement and Kendall coefficient rows.",
+     "severity": "minor"
+    },
+    {
+     "draft": "B",
+     "node": "E-F3",
+     "problem": "The quote groups three domains and does not establish the exact values or that participant selection had the highest Kendall's tau.",
+     "evidence": "F3.numbers and the Table 1 spans identify 0.54 for participant selection, compared with 0.49 for missing data and 0.46 for outcome measurement.",
+     "severity": "minor"
+    },
+    {
+     "draft": "A",
+     "node": "E-F9",
+     "problem": "One sentence compresses the four domains into a long list of actions.",
+     "evidence": "F9.statement separates the rationale, protocol, execution, and reporting actions, which can be stated in short sentences.",
+     "severity": "minor"
+    },
+    {
+     "draft": "A",
+     "node": "E-F10",
+     "problem": "A single sentence stacks all five task-to-metric pairs, making it hard to see where each pair starts and ends.",
+     "evidence": "F10.statement and Figure 1 pair each task separately with its proposed check.",
+     "severity": "minor"
+    }
+   ],
+   "r1": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "Zero-shot GPT-4 rated overall ROBINS-I risk of bias using Methods and Results text from 307 non-randomised medical studies. Against Cochrane reviewers: 61% raw agreement, weighted Cohen's kappa 0.13, Kendall's tau 0.35.",
+     "quote": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%\nKappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13\nKendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35",
+     "page": "2"
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "Zero-shot GPT-4 rated ROBINS-I bias from confounding in 307 non-randomised medical studies. Against Cochrane reviewers: 47% raw agreement, weighted Cohen's kappa 0.07, Kendall's tau 0.38.",
+     "quote": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%\nKappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13\nKendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35",
+     "page": "2"
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "Zero-shot GPT-4 rated ROBINS-I bias in participant selection in 307 non-randomised medical studies. Against Cochrane reviewers: 46% raw agreement, weighted Cohen's kappa 0.28, Kendall's tau 0.54. Both coefficients were highest across domains.",
+     "quote": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%\nKappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13\nKendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35",
+     "page": "2"
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "Zero-shot GPT-4 rated ROBINS-I bias in classifying interventions in 307 non-randomised medical studies. Against Cochrane reviewers: 71% raw agreement (highest), weighted Cohen's kappa 0.10, Kendall's tau 0.23 (lowest).",
+     "quote": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%\nKappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13\nKendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35",
+     "page": "2"
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "type": "EVD",
+     "source_id": "F5",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "Zero-shot GPT-4 rated ROBINS-I bias from deviations from intended interventions in 307 non-randomised medical studies. Against Cochrane reviewers: 31% raw agreement (lowest), weighted Cohen's kappa 0.02 (lowest), Kendall's tau 0.43.",
+     "quote": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%\nKappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13\nKendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35",
+     "page": "2"
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "type": "EVD",
+     "source_id": "F6",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "Zero-shot GPT-4 rated ROBINS-I bias from missing data in 307 non-randomised medical studies. Against Cochrane reviewers: 37% raw agreement, weighted Cohen's kappa 0.14, Kendall's tau 0.49.",
+     "quote": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%\nKappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13\nKendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35",
+     "page": "2"
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "type": "EVD",
+     "source_id": "F7",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "Zero-shot GPT-4 rated ROBINS-I bias in outcome measurement in 307 non-randomised medical studies. Against Cochrane reviewers: 42% raw agreement, weighted Cohen's kappa 0.15, Kendall's tau 0.46.",
+     "quote": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%\nKappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13\nKendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35",
+     "page": "2"
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "type": "EVD",
+     "source_id": "F8",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "Zero-shot GPT-4 rated ROBINS-I bias from selective reporting in 307 non-randomised medical studies. Against Cochrane reviewers: 36% raw agreement, weighted Cohen's kappa 0.03, Kendall's tau 0.38.",
+     "quote": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%\nKappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13\nKendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35",
+     "page": "2"
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "The authors propose four steps for LLM use in systematic reviews. Explain why it is needed. Plan the task and human checks. Log changes as you work. Report the model, how you accessed it, and when you used it.",
+     "quote": "The framework has four domains that relate to establishing a rationale, incorporating LLM in the protocol of the systematic review, execution and reporting.",
+     "page": "2"
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "type": "EVD",
+     "source_id": "F10",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "The framework proposes recall and precision for study selection. Score extraction by the share of correct items. Measure agreement on judgments. Compare analyses with human work. Have people review, appraise, and edit the writing.",
+     "quote": "We identify five basic task types: selection (eg, of included studies), extraction (eg, of study characteristics and outcomes), judgement (eg, RoB assessment), analysis (quantitative and qualitative) and narration/editing (eg, writing a manuscript, abstract or a lay person or executive summary).",
+     "page": "3"
+    }
+   },
+   "r1_writing_rules": {
+    "E-F1": {
+     "chars": 219,
+     "fk_grade": 10.6,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F2": {
+     "chars": 187,
+     "fk_grade": 11.7,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F3": {
+     "chars": 242,
+     "fk_grade": 11.9,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F4": {
+     "chars": 218,
+     "fk_grade": 12.8,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F5": {
+     "chars": 232,
+     "fk_grade": 12.8,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F6": {
+     "chars": 188,
+     "fk_grade": 11.2,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F7": {
+     "chars": 193,
+     "fk_grade": 12.3,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F8": {
+     "chars": 195,
+     "fk_grade": 12.3,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F9": {
+     "chars": 209,
+     "fk_grade": 3.8,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F10": {
+     "chars": 230,
+     "fk_grade": 8.2,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    }
+   }
+  },
+  "neon": {
+   "r0": {},
+   "r0_writing_rules": {},
+   "critiques": [
+    {
+     "draft": "A",
+     "node": "E-F10",
+     "problem": "Omits the systematic review context and the count of five task types, and fails readability (FK grade 21.3) due to a single 36-word sentence.",
+     "evidence": "F10 statement ('five basic LLM task types in systematic reviews'), F10 numbers (value 5), lint (fk_grade: 21.3, readability_ok: false).",
+     "severity": "major"
+    },
+    {
+     "draft": "B",
+     "node": "E-F10",
+     "problem": "Fails readability (FK grade 20.9) because all five task-metric pairs are packed into one long parenthetical sentence.",
+     "evidence": "Lint for Draft B E-F10 (fk_grade: 20.9, readability_ok: false).",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F9",
+     "problem": "Fails readability (FK grade 16.1) with one long sentence, and renames the framework's four domains as 'steps'.",
+     "evidence": "F9 span ('The framework has four domains...'), lint (fk_grade: 16.1, readability_ok: false).",
+     "severity": "major"
+    },
+    {
+     "draft": "B",
+     "node": "E-F9",
+     "problem": "Fails readability (FK grade 15.4) due to dense phrasing ('prespecified', 'four-part framework', 'execution').",
+     "evidence": "Lint for Draft B E-F9 (fk_grade: 15.4, readability_ok: false).",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F1",
+     "problem": "Calls the sample '307 medical research reports' (also across E-F2 to E-F8), omitting that they are non-randomised studies.",
+     "evidence": "F1-F8 P ('307 unique non-randomised studies of interventions in medicine included in 36 published Cochrane systematic reviews').",
+     "severity": "moderate"
+    },
+    {
+     "draft": "A",
+     "node": "E-F3",
+     "problem": "Omits that Domain 2 had the highest weighted Cohen's kappa (0.28) and highest Kendall's tau (0.54) across all domains, and quotes an unlabelled table row instead of the prose span.",
+     "evidence": "F3 statement and F3 span ('Kendall agreement coefficient was highest for the domains of ‘Participant Selection’...').",
+     "severity": "moderate"
+    },
+    {
+     "draft": "A",
+     "node": "E-F5",
+     "problem": "Omits that Domain 4 had the lowest raw agreement (31%) and lowest weighted Cohen's kappa (0.02) across all domains.",
+     "evidence": "F5 statement ('lowest raw per cent agreement (31%) and lowest weighted Cohen's kappa (0.02, slight) across all domains').",
+     "severity": "moderate"
+    },
+    {
+     "draft": "B",
+     "node": "E-F3",
+     "problem": "Phrasing '(weighted Cohen's kappa = 0.28, Kendall's tau = 0.54, highest of any domain)' is ambiguous about whether 'highest' applies to both metrics or only Kendall's tau.",
+     "evidence": "F3 statement ('0.28 weighted Cohen's kappa (fair, highest kappa across all domains), and 0.54 Kendall's τ coefficient (moderate, highest Kendall's τ across all domains)').",
+     "severity": "minor"
+    },
+    {
+     "draft": "B",
+     "node": "E-F1",
+     "problem": "Paraphrases raw per cent agreement as 'matching Cochrane reviewers 61% of the time' (and similarly in E-F2 to E-F8) instead of naming raw agreement explicitly.",
+     "evidence": "F1-F8 O ('raw per cent agreement, weighted Cohen's kappa, and Kendall's τ').",
+     "severity": "minor"
+    },
+    {
+     "draft": "A",
+     "node": "E-F6",
+     "problem": "Quotes an unlabelled Table 1 row of numbers (and likewise in E-F7) instead of the extraction's prose span naming those domains.",
+     "evidence": "F6 and F7 spans ('Kendall agreement coefficient was highest for the domains of ‘Participant Selection’, ‘Missing Data’ and ‘Measurement of Outcomes’...').",
+     "severity": "minor"
+    },
+    {
+     "draft": "B",
+     "node": "E-F4",
+     "problem": "Writes 'rated intervention classification' (and 'rated intervention deviations' in E-F5) without specifying that GPT-4 rated risk of bias in those domains.",
+     "evidence": "F4 and F5 O ('Inter-rater agreement on ROBINS-I Domain 3' and 'Domain 4').",
+     "severity": "minor"
+    }
+   ],
+   "r1": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "Zero-shot GPT-4 rated overall ROBINS-I risk of bias in 307 non-randomised medical studies. Against Cochrane reviewers, raw agreement was 61% (weighted Cohen's kappa = 0.13, Kendall's tau = 0.35).",
+     "quote": "Agreement about the overall RoB across domains was fair (61% raw agreement, Kendall coefficient 0.35).",
+     "page": "2"
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "Zero-shot GPT-4 rated ROBINS-I confounding bias in 307 non-randomised medical studies. Against Cochrane reviewers, raw agreement was 47% (weighted Cohen's kappa = 0.07, Kendall's tau = 0.38).",
+     "quote": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%",
+     "page": "2"
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "Zero-shot GPT-4 rated ROBINS-I participant selection bias in 307 non-randomised medical studies. Against Cochrane reviewers, raw agreement was 46% (weighted Cohen's kappa = 0.28, Kendall's tau = 0.54; both highest of all domains).",
+     "quote": "Kendall agreement coefficient was highest for the domains of ‘Participant Selection’, ‘Missing Data’ and ‘Measurement of Outcomes’, suggesting moderate agreement in these domains.",
+     "page": "2"
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "Zero-shot GPT-4 rated ROBINS-I intervention classification bias in 307 non-randomised medical studies. Against Cochrane reviewers, raw agreement was 71% (highest), weighted Cohen's kappa was 0.10, and Kendall's tau was 0.23 (lowest).",
+     "quote": "Raw per cent agreement was the highest for the domain of ‘Classification of Intervention’.",
+     "page": "2"
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "type": "EVD",
+     "source_id": "F5",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "Zero-shot GPT-4 rated ROBINS-I bias from deviations from intended interventions in 307 non-randomised medical studies. Against Cochrane reviewers, raw agreement (31%) and weighted Cohen's kappa (0.02) were lowest; Kendall's tau was 0.43.",
+     "quote": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%",
+     "page": "2"
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "type": "EVD",
+     "source_id": "F6",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "Zero-shot GPT-4 rated ROBINS-I missing data bias in 307 non-randomised medical studies. Against Cochrane reviewers, raw agreement was 37% (weighted Cohen's kappa = 0.14, Kendall's tau = 0.49).",
+     "quote": "Kendall agreement coefficient was highest for the domains of ‘Participant Selection’, ‘Missing Data’ and ‘Measurement of Outcomes’, suggesting moderate agreement in these domains.",
+     "page": "2"
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "type": "EVD",
+     "source_id": "F7",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "Zero-shot GPT-4 rated ROBINS-I outcome measurement bias in 307 non-randomised medical studies. Against Cochrane reviewers, raw agreement was 42% (weighted Cohen's kappa = 0.15, Kendall's tau = 0.46).",
+     "quote": "Kendall agreement coefficient was highest for the domains of ‘Participant Selection’, ‘Missing Data’ and ‘Measurement of Outcomes’, suggesting moderate agreement in these domains.",
+     "page": "2"
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "type": "EVD",
+     "source_id": "F8",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4"
+     ],
+     "supports_EVD": [],
+     "statement": "Zero-shot GPT-4 rated ROBINS-I selective reporting bias in 307 non-randomised medical studies. Against Cochrane reviewers, raw agreement was 36% (weighted Cohen's kappa = 0.03, Kendall's tau = 0.38).",
+     "quote": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%",
+     "page": "2"
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "The authors set out 4 domains for LLM use in systematic reviews: rationale, protocol, execution, and reporting. Teams should plan human checks and log changes. Papers should report the model, interface, and timestamp.",
+     "quote": "The framework has four domains that relate to establishing a rationale, incorporating LLM in the protocol of the systematic review, execution and reporting.",
+     "page": "2"
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "type": "EVD",
+     "source_id": "F10",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q2",
+      "Q-Q3"
+     ],
+     "supports_EVD": [],
+     "statement": "The framework links 5 LLM tasks in systematic reviews to metrics. Selection uses recall and precision, and extraction uses share correct. Judgement uses statistical agreement, analysis compares with human work, and writing uses human review.",
+     "quote": "We identify five basic task types: selection (eg, of included studies), extraction (eg, of study characteristics and outcomes), judgement (eg, RoB assessment), analysis (quantitative and qualitative) and narration/editing (eg, writing a manuscript, abstract or a lay person or executive summary).",
+     "page": "3"
+    }
+   },
+   "r1_writing_rules": {
+    "E-F1": {
+     "chars": 195,
+     "fk_grade": 10.8,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F2": {
+     "chars": 191,
+     "fk_grade": 11.7,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F3": {
+     "chars": 230,
+     "fk_grade": 11.5,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F4": {
+     "chars": 233,
+     "fk_grade": 12.4,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F5": {
+     "chars": 237,
+     "fk_grade": 11.6,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F6": {
+     "chars": 192,
+     "fk_grade": 11.2,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F7": {
+     "chars": 199,
+     "fk_grade": 12.3,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F8": {
+     "chars": 199,
+     "fk_grade": 12.3,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F9": {
+     "chars": 217,
+     "fk_grade": 9.2,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F10": {
+     "chars": 241,
+     "fk_grade": 12.8,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    }
+   }
+  }
+ },
+ "single": {
+  "author": "sonnet",
+  "nodes": {
+   "E-F11": {
+    "id": "E-F11",
+    "type": "EVD",
+    "source_id": "F11",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8"
+    ],
+    "statement": "A Scopus search found 98 Cochrane systematic reviews that cited ROBINS-I. 36 gave full ROBINS-I assessments, leaving 307 unique non-randomised studies after duplicates were removed.",
+    "quote": "The initial search yielded 98 SRs, from which 36 provided full ROBINS-I assessment. After deduplicating studies that appeared in multiple SRs, we finalised our sample with 307 unique individual studies (online supplemental figure; box 1 and box 2).",
+    "page": "2"
+   },
+   "E-F12": {
+    "id": "E-F12",
+    "type": "EVD",
+    "source_id": "F12",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8"
+    ],
+    "statement": "In pilot testing, GPT-4 could not read study PDFs uploaded through Code Interpreter or full texts pasted into the prompt (estimated 2500-word limit), so the team pasted Methods and Results sections from Word files.",
+    "quote": "We then attempted to paste the full text of individual studies in the prompt, however, this was unsuccessful due to the current estimated 2500-word limit for GPT-4 prompts.",
+    "page": "2"
+   },
+   "E-F13": {
+    "id": "E-F13",
+    "type": "EVD",
+    "source_id": "F13",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9"
+    ],
+    "statement": "The team accessed GPT-4 through ChatGPT Plus and ran the ROBINS-I case study between 14 August 2023 and 21 August 2023. They reported the model, interface and timestamp of use.",
+    "quote": "Time stamp of AI use: between 14 August 2023 and 21 August 2023.",
+    "page": "3"
+   },
+   "Q-Q1": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?",
+    "original_wording": "This study evaluates GPT-4 agreement with human reviewers in assessing the risk of bias using the Risk Of Bias In Non-randomised Studies of Interventions (ROBINS-I) tool and proposes a framework for integrating LLMs into systematic reviews."
+   },
+   "Q-Q2": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "How can LLMs be integrated into systematic review workflows?",
+    "original_wording": "This study evaluates GPT-4 agreement with human reviewers in assessing the risk of bias using the Risk Of Bias In Non-randomised Studies of Interventions (ROBINS-I) tool and proposes a framework for integrating LLMs into systematic reviews."
+   },
+   "Q-Q3": {
+    "id": "Q-Q3",
+    "type": "QUE",
+    "source_id": "Q3",
+    "title": "How can LLMs be integrated into systematic review workflows?",
+    "original_wording": "In this exposition, we propose a framework for incorporating LLMs into systematic reviews and employ GPT-4 for RoB assessment in a case study using the Cochrane Collaboration’s Risk Of Bias In Non-randomised Studies of Interventions (ROBINS-I) tool."
+   },
+   "Q-Q4": {
+    "id": "Q-Q4",
+    "type": "QUE",
+    "source_id": "Q4",
+    "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?",
+    "original_wording": "In this exposition, we propose a framework for incorporating LLMs into systematic reviews and employ GPT-4 for RoB assessment in a case study using the Cochrane Collaboration’s Risk Of Bias In Non-randomised Studies of Interventions (ROBINS-I) tool."
+   },
+   "Q-Q5": {
+    "id": "Q-Q5",
+    "type": "QUE",
+    "source_id": "Q5",
+    "title": "Can LLMs make risk of bias assessment faster and more consistent?",
+    "original_wording": "We chose the ROBINS-I tool for this case study because it is a modern tool that is quite detailed, relatively complicated, and requires a long time to apply, which makes it an ideal candidate to explore whether models such as GPT-4 can improve its consistency and time requirements."
+   },
+   "C-C1": {
+    "id": "C-C1",
+    "type": "CLM",
+    "source_id": "C1",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q4"
+    ],
+    "statement": "In this case study, ChatGPT-4 and Cochrane reviewers showed fair overall agreement when applying ROBINS-I to non-randomised studies.",
+    "quote": "The current case study suggests an overall fair agreement between Cochrane reviewers and ChatGPT-4 in using ROBINS-I for assessing RoB in non-randomised studies of intervention.",
+    "supports": [
+     "E-F1"
+    ]
+   },
+   "C-C2": {
+    "id": "C-C2",
+    "type": "CLM",
+    "source_id": "C2",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q4"
+    ],
+    "statement": "The zero-shot results give a reason to train models built specifically for risk of bias assessment in systematic reviews.",
+    "quote": "Nonetheless, our study provides an assessment of zero-shot performance and a rationale for training RoB-specific systematic review models.",
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8"
+    ]
+   },
+   "C-C3": {
+    "id": "C-C3",
+    "type": "CLM",
+    "source_id": "C3",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "statement": "The proposed framework for using LLMs in systematic reviews is only a starting point, because the field changes fast.",
+    "quote": "The proposed framework is just a starting point since this field is very dynamic.",
+    "supports": [
+     "E-F9",
+     "E-F10"
+    ]
+   },
+   "C-C4": {
+    "id": "C-C4",
+    "type": "CLM",
+    "source_id": "C4",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q4"
+    ],
+    "statement": "Reporting more than one agreement measure helps show how robust the results are for ordinal risk of bias ratings.",
+    "quote": "Thus, using more than one measure is helpful to assess the robustness of results.",
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8"
+    ]
+   },
+   "C-C5": {
+    "id": "C-C5",
+    "type": "CLM",
+    "source_id": "C5",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q4",
+     "Q-Q5"
+    ],
+    "statement": "Given the level of agreement with human reviewers, an independent human reviewer is still needed alongside the AI at present.",
+    "quote": "Considering the agreement level with a human reviewer in the case study, pairing AI with an independent human reviewer remains required at present.",
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8"
+    ]
+   },
+   "C-C6": {
+    "id": "C-C6",
+    "type": "CLM",
+    "source_id": "C6",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q4",
+     "Q-Q5"
+    ],
+    "statement": "With human supervision, GPT-4 looks like a promising helper tool for risk of bias assessment in systematic reviews, despite its limitations.",
+    "quote": "While GPT-4 is not without its limitations, its ability to assist in complex tasks under human supervision makes it a promising tool for assessing RoB in systematic reviews.",
+    "supports": [
+     "E-F1",
+     "E-F3",
+     "E-F4",
+     "E-F6",
+     "E-F7"
+    ]
+   },
+   "V-V1": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "General-purpose LLMs are hard to use in practice because of file types, word token limits and the quality of prompt engineering.",
+    "quote": "This work identifies several challenges for using general utility LLM models, such as handling file types, word token limits and the quality of prompt engineering.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F12"
+    ]
+   },
+   "V-V2": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "Low weighted Cohen's kappa values in every domain probably reflect skewed risk of bias ratings, since kappa corrects for chance agreement while Kendall's tau measures rank association.",
+    "quote": "the skewed distribution of the ratings. Kappa accounts for agreement occurring by chance, while Kendall’s τ measures the strength and direction of the association between two ranked variables.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8"
+    ]
+   },
+   "V-V3": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "The Cochrane reviewers' ROBINS-I judgements are not a true reference standard and can be unreliable for some domains, such as confounding.",
+    "quote": "While their RoB assessment is certainly not a reference standard and can be quite poor for some domains such as confounding, the rigorous and multidomain evaluation conducted by pairs of independent reviewers in these reviews makes them a reasonable comparison for novel LLM application.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8"
+    ]
+   },
+   "V-V4": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "Cochrane reviews that used ROBINS-I without citing its original paper were missed by the search and left out of the sample.",
+    "quote": "It is possible also that some systematic reviews used ROBINS-I but did not cite its original paper and were not included in our sample.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F11"
+    ]
+   },
+   "V-V5": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "Translating some non-English studies with ChatGPT, cutting long texts and converting file formats may have changed GPT-4's risk of bias judgements (the Methods and Discussion differ on whether foreign-language studies were translated).",
+    "quote": "We also had to use ChatGPT to translate a few studies published in languages other than English, truncate text when it was too lengthy and convert files format, all may have affected RoB judgements.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F12"
+    ]
+   },
+   "V-V6": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "LLMs can give different outputs for the same input, tend to give favourable answers and can hallucinate, which is a major risk in medicine.",
+    "quote": "LLMs have displayed trends of inconsistency in performance—different output for the same input. LLMs have the propensity to generate favourable answers and to hallucinate. Hallucination is a major threat to the use of LLMs in research.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9"
+    ]
+   },
+   "V-V7": {
+    "id": "V-V7",
+    "type": "CVT",
+    "source_id": "V7",
+    "limitation": "LLM outputs can change over time for the same input and prompts, so results are hard to reproduce unless the model, interface and timestamp are reported.",
+    "quote": "Importantly, the AI model and interface used need to be explicitly reported along with a timestamp of when AI was used because the output may vary over time for the same input and prompts.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F13"
+    ]
+   }
+  },
+  "writing_rules": {
+   "E-F11": {
+    "chars": 181,
+    "fk_grade": 14.4,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F12": {
+    "chars": 214,
+    "fk_grade": 16.1,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F13": {
+    "chars": 176,
+    "fk_grade": 8.1,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q1": {
+    "chars": 103,
+    "fk_grade": 18.5,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q2": {
+    "chars": 60,
+    "fk_grade": 11.5,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q3": {
+    "chars": 60,
+    "fk_grade": 11.5,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q4": {
+    "chars": 103,
+    "fk_grade": 18.5,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q5": {
+    "chars": 65,
+    "fk_grade": 5.9,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C1": {
+    "chars": 132,
+    "fk_grade": 14.4,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C2": {
+    "chars": 121,
+    "fk_grade": 12.9,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C3": {
+    "chars": 117,
+    "fk_grade": 11.7,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C4": {
+    "chars": 113,
+    "fk_grade": 9.8,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C5": {
+    "chars": 125,
+    "fk_grade": 14.0,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C6": {
+    "chars": 140,
+    "fk_grade": 14.0,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V1": {
+    "chars": 128,
+    "fk_grade": 12.3,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V2": {
+    "chars": 184,
+    "fk_grade": 16.4,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V3": {
+    "chars": 138,
+    "fk_grade": 12.8,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V4": {
+    "chars": 123,
+    "fk_grade": 11.1,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V5": {
+    "chars": 235,
+    "fk_grade": 17.3,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V6": {
+    "chars": 139,
+    "fk_grade": 12.0,
+    "has_quote": true,
+    "no_emdash": false,
+    "pass": false
+   },
+   "V-V7": {
+    "chars": 153,
+    "fk_grade": 12.7,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   }
+  },
+  "failed": false
+ },
+ "votes": {
+  "sol": {
+   "E-F1": {
+    "author": "sol",
+    "reason": "It identifies the Methods and Results text as the model input and quotes all three reported agreement metrics."
+   },
+   "E-F2": {
+    "author": "sol",
+    "reason": "It accurately reports all three confounding metrics and quotes the table rows supporting each one."
+   },
+   "E-F3": {
+    "author": "sol",
+    "reason": "It makes clear that kappa and Kendall’s tau, not raw agreement, were highest across domains and quotes the rows that verify the rankings."
+   },
+   "E-F4": {
+    "author": "sol",
+    "reason": "It clearly distinguishes the highest raw agreement from the lowest Kendall’s tau and quotes the table rows supporting both rankings."
+   },
+   "E-F5": {
+    "author": "sol",
+    "reason": "It attaches each lowest ranking to the correct metric and provides the table rows needed to verify both."
+   },
+   "E-F6": {
+    "author": "sol",
+    "reason": "It accurately reports the three missing-data metrics and quotes the numerical results rather than a qualitative summary."
+   },
+   "E-F7": {
+    "author": "sol",
+    "reason": "It accurately reports the outcome-measurement results and quotes the table rows containing all three metrics."
+   },
+   "E-F8": {
+    "author": "sol",
+    "reason": "It accurately reports all three selective-reporting metrics and supplies numerical support for each."
+   },
+   "E-F9": {
+    "author": "neon",
+    "reason": "It names all four framework domains and retains the recommendations to plan human checks, log changes, and report the model, interface, and timestamp."
+   },
+   "E-F10": {
+    "author": "sol",
+    "reason": "It preserves all five task-to-metric mappings, including human review, appraisal, and editing for writing, in clear sentences."
+   }
+  },
+  "sonnet": {
+   "E-F1": {
+    "author": "sol",
+    "reason": "Same numbers as A and B, and it adds the Methods and Results input text; its quote includes the kappa row, which A and B's quote omits."
+   },
+   "E-F2": {
+    "author": "sol",
+    "reason": "The numbers are accurate in all three versions, but only C's quote covers raw agreement, kappa and tau."
+   },
+   "E-F3": {
+    "author": "sol",
+    "reason": "The 'highest' claim for both coefficients is correct, and C's table quote supports all three values, while A's prose quote is only about Kendall."
+   },
+   "E-F4": {
+    "author": "sol",
+    "reason": "All versions are accurate on 71% highest and tau 0.23 lowest; C's quote supports every number."
+   },
+   "E-F5": {
+    "author": "sol",
+    "reason": "It correctly labels 31% and 0.02 as lowest and gives tau 0.43; its quote covers all three metrics."
+   },
+   "E-F6": {
+    "author": "sol",
+    "reason": "The statements are equivalent and accurate; C's quote covers all three values."
+   },
+   "E-F7": {
+    "author": "sol",
+    "reason": "The statements are equivalent and accurate; C's quote supports all numbers."
+   },
+   "E-F8": {
+    "author": "sol",
+    "reason": "The statements are equivalent and accurate; C's quote supports all numbers."
+   },
+   "E-F9": {
+    "author": "neon",
+    "reason": "It names the four domains correctly and keeps human checks, change logging and model/interface/timestamp reporting; C wrongly calls the domains 'steps'."
+   },
+   "E-F10": {
+    "author": "neon",
+    "reason": "It states the count of five tasks and maps each to its metric accurately; B fails the readability lint and C omits the count."
+   }
+  }
+ },
+ "finals": {
+  "E-F7": {
+   "node": {
+    "id": "E-F7",
+    "type": "EVD",
+    "source_id": "F7",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q4"
+    ],
+    "supports_EVD": [],
+    "statement": "Zero-shot GPT-4 rated ROBINS-I bias in outcome measurement in 307 non-randomised medical studies. Against Cochrane reviewers: 42% raw agreement, weighted Cohen's kappa 0.15, Kendall's tau 0.46.",
+    "quote": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%\nKappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13\nKendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35",
+    "page": "2"
+   },
+   "author": "sol",
+   "how": "Sol and Sonnet agree",
+   "writing_rules": {
+    "chars": 193,
+    "fk_grade": 12.3,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.857,
+     "numbers_in_source": 0.895
+    },
+    "score": 0.857,
+    "spread": 0.056
+   },
+   "detail_check": {
+    "checker": "sonnet",
+    "node": "E-F7",
+    "claims": [
+     {
+      "claim": "Zero-shot GPT-4 rated ROBINS-I Domain 6 (measurement of outcomes) in 307 studies, compared with Cochrane reviewers",
+      "verdict": "supported",
+      "words": "extraction P, I and C fields"
+     },
+     {
+      "claim": "42% raw agreement",
+      "verdict": "supported",
+      "words": "... 37% 42% 36% ... (sixth column)"
+     },
+     {
+      "claim": "Weighted Cohen's kappa 0.15",
+      "verdict": "supported",
+      "words": "0.14 0.15 0.03 (sixth column)"
+     },
+     {
+      "claim": "Kendall's tau 0.46",
+      "verdict": "supported",
+      "words": "0.49 0.46 0.38 (sixth column)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F2": {
+   "node": {
+    "id": "E-F2",
+    "type": "EVD",
+    "source_id": "F2",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q4"
+    ],
+    "supports_EVD": [],
+    "statement": "Zero-shot GPT-4 rated ROBINS-I bias from confounding in 307 non-randomised medical studies. Against Cochrane reviewers: 47% raw agreement, weighted Cohen's kappa 0.07, Kendall's tau 0.38.",
+    "quote": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%\nKappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13\nKendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35",
+    "page": "2"
+   },
+   "author": "sol",
+   "how": "Sol and Sonnet agree",
+   "writing_rules": {
+    "chars": 187,
+    "fk_grade": 11.7,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.849,
+     "numbers_in_source": 0.945
+    },
+    "score": 0.849,
+    "spread": 0.242
+   },
+   "detail_check": {
+    "checker": "sonnet",
+    "node": "E-F2",
+    "claims": [
+     {
+      "claim": "Zero-shot GPT-4 rated ROBINS-I Domain 1 (confounding) in 307 studies, compared with Cochrane reviewers",
+      "verdict": "supported",
+      "words": "extraction P, I and C fields"
+     },
+     {
+      "claim": "47% raw agreement",
+      "verdict": "supported",
+      "words": "Per cent agreements 47% ... (first column)"
+     },
+     {
+      "claim": "Weighted Cohen's kappa 0.07",
+      "verdict": "supported",
+      "words": "Kappas 0.07 ..."
+     },
+     {
+      "claim": "Kendall's tau 0.38",
+      "verdict": "supported",
+      "words": "Kendall coefficient 0.38 ..."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F8": {
+   "node": {
+    "id": "E-F8",
+    "type": "EVD",
+    "source_id": "F8",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q4"
+    ],
+    "supports_EVD": [],
+    "statement": "Zero-shot GPT-4 rated ROBINS-I bias from selective reporting in 307 non-randomised medical studies. Against Cochrane reviewers: 36% raw agreement, weighted Cohen's kappa 0.03, Kendall's tau 0.38.",
+    "quote": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%\nKappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13\nKendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35",
+    "page": "2"
+   },
+   "author": "sol",
+   "how": "Sol and Sonnet agree",
+   "writing_rules": {
+    "chars": 195,
+    "fk_grade": 12.3,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.878,
+     "numbers_in_source": 0.91
+    },
+    "score": 0.878,
+    "spread": 0.097
+   },
+   "detail_check": {
+    "checker": "sonnet",
+    "node": "E-F8",
+    "claims": [
+     {
+      "claim": "Zero-shot GPT-4 rated ROBINS-I Domain 7 (selective reporting) in 307 studies, compared with Cochrane reviewers",
+      "verdict": "supported",
+      "words": "extraction P, I and C fields"
+     },
+     {
+      "claim": "36% raw agreement",
+      "verdict": "supported",
+      "words": "... 42% 36% 61% (seventh column)"
+     },
+     {
+      "claim": "Weighted Cohen's kappa 0.03",
+      "verdict": "supported",
+      "words": "0.15 0.03 0.13 (seventh column)"
+     },
+     {
+      "claim": "Kendall's tau 0.38",
+      "verdict": "supported",
+      "words": "0.46 0.38 0.35 (seventh column)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F9": {
+   "node": {
+    "id": "E-F9",
+    "type": "EVD",
+    "source_id": "F9",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "supports_EVD": [],
+    "statement": "The authors set out 4 domains for LLM use in systematic reviews: rationale, protocol, execution, and reporting. Teams should plan human checks and log changes. Papers should report the model, interface, and timestamp.",
+    "quote": "The framework has four domains that relate to establishing a rationale, incorporating LLM in the protocol of the systematic review, execution and reporting.",
+    "page": "2"
+   },
+   "author": "neon",
+   "how": "Sol and Sonnet agree",
+   "writing_rules": {
+    "chars": 217,
+    "fk_grade": 9.2,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.721,
+     "numbers_in_source": 0.956
+    },
+    "score": 0.721,
+    "spread": 0.244
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F9",
+    "claims": [
+     {
+      "claim": "The framework has four domains: rationale, protocol, execution, and reporting.",
+      "verdict": "supported",
+      "words": "The framework has four domains that relate to establishing a rationale, incorporating LLM in the protocol of the systematic review, execution and reporting."
+     },
+     {
+      "claim": "Teams should plan human checks.",
+      "verdict": "supported",
+      "words": "Specify human supervision/verification/remediation procedures"
+     },
+     {
+      "claim": "Teams should document changes.",
+      "verdict": "supported",
+      "words": "Refine prompts/process, report changes in protocol"
+     },
+     {
+      "claim": "Papers should report the model, interface, and timestamp.",
+      "verdict": "supported",
+      "words": "the AI model and interface used need to be explicitly reported along with a timestamp of when AI was used"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F4": {
+   "node": {
+    "id": "E-F4",
+    "type": "EVD",
+    "source_id": "F4",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q4"
+    ],
+    "supports_EVD": [],
+    "statement": "Zero-shot GPT-4 rated ROBINS-I bias in classifying interventions in 307 non-randomised medical studies. Against Cochrane reviewers: 71% raw agreement (highest), weighted Cohen's kappa 0.10, Kendall's tau 0.23 (lowest).",
+    "quote": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%\nKappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13\nKendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35",
+    "page": "2"
+   },
+   "author": "sol",
+   "how": "Sol and Sonnet agree",
+   "writing_rules": {
+    "chars": 218,
+    "fk_grade": 12.8,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.539,
+     "numbers_in_source": 0.84
+    },
+    "score": 0.539,
+    "spread": 0.211
+   },
+   "rework": {
+    "model": "claude-opus-5-5",
+    "original": "Zero-shot GPT-4 rated ROBINS-I bias in classifying interventions in 307 non-randomised medical studies. Against Cochrane reviewers: 71% raw agreement (highest), weighted Cohen's kappa 0.10, Kendall's tau 0.23 (lowest).",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.539,
+      "numbers_in_source": 0.84
+     },
+     "score": 0.539,
+     "spread": 0.211
+    },
+    "numbers": [
+     {
+      "number": "307",
+      "found_in": "nowhere",
+      "where": "Appears only in the finding's PICOST population field. It is not in the spans, the Numbers list or the screenshot."
+     },
+     {
+      "number": "71%",
+      "found_in": "span",
+      "where": "Table 1, Per cent agreements row, D3 column. The prose span confirms it is the highest domain."
+     },
+     {
+      "number": "0.10",
+      "found_in": "span",
+      "where": "Table 1, Kappas row, D3 column. Also in the Numbers list as weighted Cohen's kappa."
+     },
+     {
+      "number": "0.23",
+      "found_in": "span",
+      "where": "Table 1, Kendall coefficient row, D3 column. It is the lowest value in that row."
+     }
+    ],
+    "fidelity_problems": [
+     "study count 307 is not in the spans, Numbers list or screenshot",
+     "'zero-shot' is not stated in the source text; the screenshot says prompts were developed iteratively",
+     "'Kendall's tau' does not match the source label 'Kendall coefficient'"
+    ],
+    "verdict": "rewrite",
+    "proposal": "GPT-4 rated ROBINS-I classification-of-interventions bias in non-randomised medical studies, against Cochrane reviewers (per cent agreement = 71%, highest domain; weighted Cohen's kappa = 0.10; Kendall coefficient = 0.23, lowest domain).",
+    "note": "Before restoring N = 307 in the statement, check it in the paper and add it to the Numbers list with its location, and check whether the paper itself calls the prompting zero-shot.",
+    "accepted": false,
+    "writing_rules_after": {
+     "chars": 237,
+     "fk_grade": 16.5,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": false,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "dm_after": {
+     "means": {
+      "fidelity": 0.673,
+      "numbers_in_source": 0.944
+     },
+     "score": 0.673,
+     "spread": 0.091
+    }
+   },
+   "detail_check": {
+    "checker": "sonnet",
+    "node": "E-F4",
+    "claims": [
+     {
+      "claim": "Zero-shot GPT-4 rated ROBINS-I Domain 3 (classification of interventions) in 307 studies, compared with Cochrane reviewers",
+      "verdict": "supported",
+      "words": "extraction P, I and C fields"
+     },
+     {
+      "claim": "71% raw agreement, the highest across domains",
+      "verdict": "supported",
+      "words": "Per cent agreements 47% 46% 71% ...; also 'Raw per cent agreement was the highest for the domain of ‘Classification of Intervention’.'"
+     },
+     {
+      "claim": "Weighted Cohen's kappa 0.10",
+      "verdict": "supported",
+      "words": "Kappas 0.07 0.28 0.10 ... (third column)"
+     },
+     {
+      "claim": "Kendall's tau 0.23, the lowest across domains",
+      "verdict": "supported",
+      "words": "Kendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35 (0.23 is the minimum)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "needs JP review"
+  },
+  "E-F5": {
+   "node": {
+    "id": "E-F5",
+    "type": "EVD",
+    "source_id": "F5",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q4"
+    ],
+    "supports_EVD": [],
+    "statement": "Zero-shot GPT-4 rated ROBINS-I bias from deviations from intended interventions in 307 non-randomised medical studies. Against Cochrane reviewers: 31% raw agreement (lowest), weighted Cohen's kappa 0.02 (lowest), Kendall's tau 0.43.",
+    "quote": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%\nKappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13\nKendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35",
+    "page": "2"
+   },
+   "author": "sol",
+   "how": "Sol and Sonnet agree",
+   "writing_rules": {
+    "chars": 232,
+    "fk_grade": 12.8,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.654,
+     "numbers_in_source": 0.874
+    },
+    "score": 0.654,
+    "spread": 0.129
+   },
+   "detail_check": {
+    "checker": "sonnet",
+    "node": "E-F5",
+    "claims": [
+     {
+      "claim": "Zero-shot GPT-4 rated ROBINS-I Domain 4 (deviations from intended interventions) in 307 non-randomised medical studies, compared with Cochrane reviewers",
+      "verdict": "supported",
+      "words": "extraction P, I and C fields: 307 studies, zero-shot GPT-4, Cochrane reviewers' judgements"
+     },
+     {
+      "claim": "31% raw agreement, the lowest across domains",
+      "verdict": "supported",
+      "words": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61% (31% is the minimum, fourth column)"
+     },
+     {
+      "claim": "Weighted Cohen's kappa 0.02, the lowest across domains",
+      "verdict": "supported",
+      "words": "Kappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13 (0.02 is the minimum, fourth column)"
+     },
+     {
+      "claim": "Kendall's tau 0.43",
+      "verdict": "supported",
+      "words": "Kendall coefficient 0.38 0.54 0.23 0.43 ... (fourth column)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F1": {
+   "node": {
+    "id": "E-F1",
+    "type": "EVD",
+    "source_id": "F1",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q4"
+    ],
+    "supports_EVD": [],
+    "statement": "Zero-shot GPT-4 rated overall ROBINS-I risk of bias using Methods and Results text from 307 non-randomised medical studies. Against Cochrane reviewers: 61% raw agreement, weighted Cohen's kappa 0.13, Kendall's tau 0.35.",
+    "quote": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%\nKappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13\nKendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35",
+    "page": "2"
+   },
+   "author": "sol",
+   "how": "Sol and Sonnet agree",
+   "writing_rules": {
+    "chars": 219,
+    "fk_grade": 10.6,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.885,
+     "numbers_in_source": 0.922
+    },
+    "score": 0.885,
+    "spread": 0.125
+   },
+   "detail_check": {
+    "checker": "sonnet",
+    "node": "E-F1",
+    "claims": [
+     {
+      "claim": "Zero-shot GPT-4 rated overall ROBINS-I risk of bias using Methods and Results text from 307 studies, compared with Cochrane reviewers",
+      "verdict": "supported",
+      "words": "extraction I field: zero-shot prompts on Methods and Results text; 307 studies; Cochrane reviewers"
+     },
+     {
+      "claim": "61% raw agreement",
+      "verdict": "supported",
+      "words": "Agreement about the overall RoB across domains was fair (61% raw agreement, Kendall coefficient 0.35)."
+     },
+     {
+      "claim": "Weighted Cohen's kappa 0.13",
+      "verdict": "supported",
+      "words": "Kappas ... 0.03 0.13 (last column)"
+     },
+     {
+      "claim": "Kendall's tau 0.35",
+      "verdict": "supported",
+      "words": "Kendall coefficient ... 0.38 0.35 (last column)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F10": {
+   "node": {
+    "id": "E-F10",
+    "type": "EVD",
+    "source_id": "F10",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "supports_EVD": [],
+    "statement": "The framework links 5 LLM tasks in systematic reviews to metrics. Selection uses recall and precision, and extraction uses share correct. Judgement uses statistical agreement, analysis compares with human work, and writing uses human review.",
+    "quote": "We identify five basic task types: selection (eg, of included studies), extraction (eg, of study characteristics and outcomes), judgement (eg, RoB assessment), analysis (quantitative and qualitative) and narration/editing (eg, writing a manuscript, abstract or a lay person or executive summary).",
+    "page": "3"
+   },
+   "author": "neon",
+   "how": "Neon tie-break",
+   "writing_rules": {
+    "chars": 241,
+    "fk_grade": 12.8,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.45,
+     "numbers_in_source": 0.909
+    },
+    "score": 0.45,
+    "spread": 0.271
+   },
+   "rework": {
+    "model": "claude-opus-5-5",
+    "original": "The framework links 5 LLM tasks in systematic reviews to metrics. Selection uses recall and precision, and extraction uses share correct. Judgement uses statistical agreement, analysis compares with human work, and writing uses human review.",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.45,
+      "numbers_in_source": 0.909
+     },
+     "score": 0.45,
+     "spread": 0.271
+    },
+    "numbers": [
+     {
+      "number": "5",
+      "found_in": "span",
+      "where": "Span and screenshot say 'We identify five basic task types'. The Numbers list also has 5 (Figure 1, row Task type)."
+     }
+    ],
+    "fidelity_problems": [
+     "metric pairings (recall and precision, share correct, statistical agreement, comparison with human analysis, human review) are not in the quoted span or the screenshot, only in the finding statement and the Figure 1 reference",
+     "statement omits that the framework is for systematic reviews in healthcare and medical research"
+    ],
+    "verdict": "extraction_problem",
+    "proposal": "",
+    "note": "The statement matches the finding, but the quoted span covers only the five task types. Check Figure 1 on page 3 to confirm each task-to-metric pairing, then add that text as a span. Otherwise the metric claims cannot be verified and should be cut.",
+    "accepted": false
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F10",
+    "claims": [
+     {
+      "claim": "The proposed framework identifies five LLM task types for systematic reviews.",
+      "verdict": "supported",
+      "words": "We identify five basic task types: selection (eg, of included studies), extraction (eg, of study characteristics and outcomes), judgement (eg, RoB assessment), analysis (quantitative and qualitative) and narration/editing"
+     },
+     {
+      "claim": "Selection uses recall and precision.",
+      "verdict": "supported",
+      "words": ""
+     },
+     {
+      "claim": "Extraction uses the proportion of correct items.",
+      "verdict": "supported",
+      "words": ""
+     },
+     {
+      "claim": "Judgement uses statistical agreement.",
+      "verdict": "supported",
+      "words": ""
+     },
+     {
+      "claim": "Analysis is compared with human analysis.",
+      "verdict": "supported",
+      "words": ""
+     },
+     {
+      "claim": "Writing uses human review.",
+      "verdict": "supported",
+      "words": ""
+     }
+    ],
+    "overall": "pass",
+    "fix": "No factual change. Figure 1 is the source for the metric mappings; the supplied verbatim span lists the task types but does not quote the mappings."
+   },
+   "status": "needs JP review: extraction problem"
+  },
+  "E-F6": {
+   "node": {
+    "id": "E-F6",
+    "type": "EVD",
+    "source_id": "F6",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q4"
+    ],
+    "supports_EVD": [],
+    "statement": "Zero-shot GPT-4 rated ROBINS-I bias from missing data in 307 non-randomised medical studies. Against Cochrane reviewers: 37% raw agreement, weighted Cohen's kappa 0.14, Kendall's tau 0.49.",
+    "quote": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%\nKappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13\nKendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35",
+    "page": "2"
+   },
+   "author": "sol",
+   "how": "Sol and Sonnet agree",
+   "writing_rules": {
+    "chars": 188,
+    "fk_grade": 11.2,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.84,
+     "numbers_in_source": 0.904
+    },
+    "score": 0.84,
+    "spread": 0.022
+   },
+   "detail_check": {
+    "checker": "sonnet",
+    "node": "E-F6",
+    "claims": [
+     {
+      "claim": "Zero-shot GPT-4 rated ROBINS-I Domain 5 (missing data) in 307 studies, compared with Cochrane reviewers",
+      "verdict": "supported",
+      "words": "extraction P, I and C fields"
+     },
+     {
+      "claim": "37% raw agreement",
+      "verdict": "supported",
+      "words": "... 31% 37% 42% ... (fifth column)"
+     },
+     {
+      "claim": "Weighted Cohen's kappa 0.14",
+      "verdict": "supported",
+      "words": "0.02 0.14 0.15 (fifth column)"
+     },
+     {
+      "claim": "Kendall's tau 0.49",
+      "verdict": "supported",
+      "words": "0.43 0.49 0.46 (fifth column)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F3": {
+   "node": {
+    "id": "E-F3",
+    "type": "EVD",
+    "source_id": "F3",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q4"
+    ],
+    "supports_EVD": [],
+    "statement": "Zero-shot GPT-4 rated ROBINS-I bias in participant selection in 307 non-randomised medical studies. Against Cochrane reviewers: 46% raw agreement, weighted Cohen's kappa 0.28, Kendall's tau 0.54. Both coefficients were highest across domains.",
+    "quote": "Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61%\nKappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13\nKendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35",
+    "page": "2"
+   },
+   "author": "sol",
+   "how": "Sol and Sonnet agree",
+   "writing_rules": {
+    "chars": 242,
+    "fk_grade": 11.9,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.466,
+     "numbers_in_source": 0.843
+    },
+    "score": 0.466,
+    "spread": 0.015
+   },
+   "rework": {
+    "model": "claude-opus-5-5",
+    "original": "Zero-shot GPT-4 rated ROBINS-I bias in participant selection in 307 non-randomised medical studies. Against Cochrane reviewers: 46% raw agreement, weighted Cohen's kappa 0.28, Kendall's tau 0.54. Both coefficients were highest across domains.",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.466,
+      "numbers_in_source": 0.843
+     },
+     "score": 0.466,
+     "spread": 0.015
+    },
+    "numbers": [
+     {
+      "number": "307",
+      "found_in": "nowhere",
+      "where": "Only in the PICOST P field; not in either span, the Numbers list or the screenshot"
+     },
+     {
+      "number": "46%",
+      "found_in": "span",
+      "where": "Table 1 row 'Per cent agreements', second data column (D2), also in the Numbers list"
+     },
+     {
+      "number": "0.28",
+      "found_in": "span",
+      "where": "Table 1 row 'Kappas', second data column (D2), also in the Numbers list"
+     },
+     {
+      "number": "0.54",
+      "found_in": "span",
+      "where": "Table 1 row 'Kendall coefficient', second data column (D2), also in the Numbers list"
+     }
+    ],
+    "fidelity_problems": [
+     "N of 307 studies not traceable to span, Numbers list or screenshot",
+     "text span says Kendall's tau was highest jointly for three domains, but the table shows 0.54 alone as highest",
+     "data source not phrased as research reports"
+    ],
+    "verdict": "rewrite",
+    "proposal": "Zero-shot GPT-4 rated ROBINS-I participant selection bias in non-randomised medical research reports against Cochrane reviewers (raw agreement = 46%, weighted Cohen's kappa = 0.28, Kendall's tau = 0.54; both coefficients highest of any domain).",
+    "note": "The N of 307 was dropped because it appears only in PICOST; a reviewer should confirm it in the source and restore it. The reviewer should also confirm that the second Table 1 column is D2, because the screenshot does not show the column headers.",
+    "accepted": false,
+    "writing_rules_after": {
+     "chars": 244,
+     "fk_grade": 13.8,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "dm_after": {
+     "means": {
+      "fidelity": 0.42,
+      "numbers_in_source": 0.901
+     },
+     "score": 0.42,
+     "spread": 0.11
+    }
+   },
+   "detail_check": {
+    "checker": "sonnet",
+    "node": "E-F3",
+    "claims": [
+     {
+      "claim": "Zero-shot GPT-4 rated ROBINS-I Domain 2 (participant selection) in 307 studies, compared with Cochrane reviewers",
+      "verdict": "supported",
+      "words": "extraction P, I and C fields"
+     },
+     {
+      "claim": "46% raw agreement",
+      "verdict": "supported",
+      "words": "47% 46% 71% (second column)"
+     },
+     {
+      "claim": "Weighted Cohen's kappa 0.28 and Kendall's tau 0.54",
+      "verdict": "supported",
+      "words": "Kappas 0.07 0.28 ...; Kendall coefficient 0.38 0.54 ..."
+     },
+     {
+      "claim": "Both coefficients (kappa and tau) were the highest across domains",
+      "verdict": "supported",
+      "words": "0.28 is the maximum of the kappa row; 0.54 is the maximum of the Kendall row"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "needs JP review"
+  },
+  "E-F11": {
+   "node": {
+    "id": "E-F11",
+    "type": "EVD",
+    "source_id": "F11",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8"
+    ],
+    "statement": "A Scopus search found 98 Cochrane systematic reviews that cited ROBINS-I. 36 gave full ROBINS-I assessments, leaving 307 unique non-randomised studies after duplicates were removed.",
+    "quote": "The initial search yielded 98 SRs, from which 36 provided full ROBINS-I assessment. After deduplicating studies that appeared in multiple SRs, we finalised our sample with 307 unique individual studies (online supplemental figure; box 1 and box 2).",
+    "page": "2"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 181,
+    "fk_grade": 14.4,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.925,
+     "numbers_in_source": 0.968
+    },
+    "score": 0.925,
+    "spread": 0.084
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F11",
+    "claims": [
+     {
+      "claim": "The Scopus search identified 98 Cochrane systematic reviews citing the original ROBINS-I paper.",
+      "verdict": "supported",
+      "words": "The initial search yielded 98 SRs"
+     },
+     {
+      "claim": "Thirty-six reviews provided full ROBINS-I assessments.",
+      "verdict": "supported",
+      "words": "from which 36 provided full ROBINS-I assessment"
+     },
+     {
+      "claim": "Deduplication yielded 307 unique non-randomised studies.",
+      "verdict": "supported",
+      "words": "After deduplicating studies that appeared in multiple SRs, we finalised our sample with 307 unique individual studies"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "needs JP review"
+  },
+  "E-F12": {
+   "node": {
+    "id": "E-F12",
+    "type": "EVD",
+    "source_id": "F12",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8"
+    ],
+    "statement": "In pilot testing, GPT-4 could not read study PDFs uploaded through Code Interpreter or full texts pasted into the prompt (estimated 2500-word limit), so the team pasted Methods and Results sections from Word files.",
+    "quote": "We then attempted to paste the full text of individual studies in the prompt, however, this was unsuccessful due to the current estimated 2500-word limit for GPT-4 prompts.",
+    "page": "2"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 214,
+    "fk_grade": 16.1,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.856,
+     "numbers_in_source": 0.974
+    },
+    "score": 0.856,
+    "spread": 0.054
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F12",
+    "claims": [
+     {
+      "claim": "Direct study PDF uploads via Code Interpreter did not work in pilot testing.",
+      "verdict": "supported",
+      "words": "directly uploading the study PDFs to GPT-4 via the Code Interpreter tool available to Plus users. However, the tool was unable to interpret the fragmented pieces of text from the PDFs."
+     },
+     {
+      "claim": "GPT-4 could not read pasted full texts because of an estimated 2,500-word prompt limit.",
+      "verdict": "partly",
+      "words": "We then attempted to paste the full text of individual studies in the prompt, however, this was unsuccessful due to the current estimated 2500-word limit for GPT-4 prompts."
+     },
+     {
+      "claim": "The team instead pasted Methods and Results sections from Word-converted PDFs.",
+      "verdict": "supported",
+      "words": ""
+     }
+    ],
+    "overall": "minor",
+    "fix": "Distinguish the two failures: Code Interpreter could not interpret fragmented PDF text, whereas pasting full texts was unsuccessful because of the estimated prompt limit."
+   },
+   "status": "needs JP review"
+  },
+  "E-F13": {
+   "node": {
+    "id": "E-F13",
+    "type": "EVD",
+    "source_id": "F13",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9"
+    ],
+    "statement": "The team accessed GPT-4 through ChatGPT Plus and ran the ROBINS-I case study between 14 August 2023 and 21 August 2023. They reported the model, interface and timestamp of use.",
+    "quote": "Time stamp of AI use: between 14 August 2023 and 21 August 2023.",
+    "page": "3"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 176,
+    "fk_grade": 8.1,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.857,
+     "numbers_in_source": 0.919
+    },
+    "score": 0.857,
+    "spread": 0.072
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F13",
+    "claims": [
+     {
+      "claim": "The team accessed GPT-4 through ChatGPT Plus.",
+      "verdict": "supported",
+      "words": "GPT-4 model accessed via the ChatGPT plus version."
+     },
+     {
+      "claim": "The team ran the ROBINS-I case study between 14 and 21 August 2023.",
+      "verdict": "partly",
+      "words": "Time stamp of AI use: between 14 August 2023 and 21 August 2023."
+     },
+     {
+      "claim": "The team reported the model, interface, and timestamp of AI use.",
+      "verdict": "supported",
+      "words": "GPT-4 model accessed via the ChatGPT plus version. Time stamp of AI use: between 14 August 2023 and 21 August 2023."
+     }
+    ],
+    "overall": "minor",
+    "fix": "Say the GPT-4 assessments were conducted between 14 and 21 August 2023. The dates do not establish the duration of the full study or the time spent per assessment."
+   },
+   "status": "pass with notes"
+  },
+  "Q-Q1": {
+   "node": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?",
+    "original_wording": "This study evaluates GPT-4 agreement with human reviewers in assessing the risk of bias using the Risk Of Bias In Non-randomised Studies of Interventions (ROBINS-I) tool and proposes a framework for integrating LLMs into systematic reviews."
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 103,
+    "fk_grade": 18.5,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q2": {
+   "node": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "How can LLMs be integrated into systematic review workflows?",
+    "original_wording": "This study evaluates GPT-4 agreement with human reviewers in assessing the risk of bias using the Risk Of Bias In Non-randomised Studies of Interventions (ROBINS-I) tool and proposes a framework for integrating LLMs into systematic reviews."
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 60,
+    "fk_grade": 11.5,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q3": {
+   "node": {
+    "id": "Q-Q3",
+    "type": "QUE",
+    "source_id": "Q3",
+    "title": "How can LLMs be integrated into systematic review workflows?",
+    "original_wording": "In this exposition, we propose a framework for incorporating LLMs into systematic reviews and employ GPT-4 for RoB assessment in a case study using the Cochrane Collaboration’s Risk Of Bias In Non-randomised Studies of Interventions (ROBINS-I) tool."
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 60,
+    "fk_grade": 11.5,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q4": {
+   "node": {
+    "id": "Q-Q4",
+    "type": "QUE",
+    "source_id": "Q4",
+    "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?",
+    "original_wording": "In this exposition, we propose a framework for incorporating LLMs into systematic reviews and employ GPT-4 for RoB assessment in a case study using the Cochrane Collaboration’s Risk Of Bias In Non-randomised Studies of Interventions (ROBINS-I) tool."
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 103,
+    "fk_grade": 18.5,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q5": {
+   "node": {
+    "id": "Q-Q5",
+    "type": "QUE",
+    "source_id": "Q5",
+    "title": "Can LLMs make risk of bias assessment faster and more consistent?",
+    "original_wording": "We chose the ROBINS-I tool for this case study because it is a modern tool that is quite detailed, relatively complicated, and requires a long time to apply, which makes it an ideal candidate to explore whether models such as GPT-4 can improve its consistency and time requirements."
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 65,
+    "fk_grade": 5.9,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "C-C1": {
+   "node": {
+    "id": "C-C1",
+    "type": "CLM",
+    "source_id": "C1",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q4"
+    ],
+    "statement": "In this case study, ChatGPT-4 and Cochrane reviewers showed fair overall agreement when applying ROBINS-I to non-randomised studies.",
+    "quote": "The current case study suggests an overall fair agreement between Cochrane reviewers and ChatGPT-4 in using ROBINS-I for assessing RoB in non-randomised studies of intervention.",
+    "supports": [
+     "E-F1"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 132,
+    "fk_grade": 14.4,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "C-C1",
+    "claims": [
+     {
+      "claim": "The authors describe overall agreement between ChatGPT-4 and Cochrane reviewers as fair when applying ROBINS-I to non-randomised intervention studies.",
+      "verdict": "supported",
+      "words": "The current case study suggests an overall fair agreement between Cochrane reviewers and ChatGPT-4 in using ROBINS-I for assessing RoB in non-randomised studies of intervention."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "C-C2": {
+   "node": {
+    "id": "C-C2",
+    "type": "CLM",
+    "source_id": "C2",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q4"
+    ],
+    "statement": "The zero-shot results give a reason to train models built specifically for risk of bias assessment in systematic reviews.",
+    "quote": "Nonetheless, our study provides an assessment of zero-shot performance and a rationale for training RoB-specific systematic review models.",
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 121,
+    "fk_grade": 12.9,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "C-C2",
+    "claims": [
+     {
+      "claim": "The zero-shot results provide a rationale for training systematic-review models specific to risk-of-bias assessment.",
+      "verdict": "supported",
+      "words": "our study provides an assessment of zero-shot performance and a rationale for training RoB-specific systematic review models."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "C-C3": {
+   "node": {
+    "id": "C-C3",
+    "type": "CLM",
+    "source_id": "C3",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "statement": "The proposed framework for using LLMs in systematic reviews is only a starting point, because the field changes fast.",
+    "quote": "The proposed framework is just a starting point since this field is very dynamic.",
+    "supports": [
+     "E-F9",
+     "E-F10"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 117,
+    "fk_grade": 11.7,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "C-C3",
+    "claims": [
+     {
+      "claim": "The proposed framework is a starting point.",
+      "verdict": "supported",
+      "words": "The proposed framework is just a starting point"
+     },
+     {
+      "claim": "The reason given is that the field changes rapidly.",
+      "verdict": "supported",
+      "words": "since this field is very dynamic."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "C-C4": {
+   "node": {
+    "id": "C-C4",
+    "type": "CLM",
+    "source_id": "C4",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q4"
+    ],
+    "statement": "Reporting more than one agreement measure helps show how robust the results are for ordinal risk of bias ratings.",
+    "quote": "Thus, using more than one measure is helpful to assess the robustness of results.",
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 113,
+    "fk_grade": 9.8,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "C-C4",
+    "claims": [
+     {
+      "claim": "Using more than one agreement measure helps assess the robustness of results for ordinal risk-of-bias ratings.",
+      "verdict": "supported",
+      "words": "Thus, using more than one measure is helpful to assess the robustness of results."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "C-C5": {
+   "node": {
+    "id": "C-C5",
+    "type": "CLM",
+    "source_id": "C5",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q4",
+     "Q-Q5"
+    ],
+    "statement": "Given the level of agreement with human reviewers, an independent human reviewer is still needed alongside the AI at present.",
+    "quote": "Considering the agreement level with a human reviewer in the case study, pairing AI with an independent human reviewer remains required at present.",
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 125,
+    "fk_grade": 14.0,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "C-C5",
+    "claims": [
+     {
+      "claim": "The recommendation is based on the observed agreement with human reviewers.",
+      "verdict": "supported",
+      "words": "Considering the agreement level with a human reviewer in the case study"
+     },
+     {
+      "claim": "An independent human reviewer is still needed alongside the AI.",
+      "verdict": "supported",
+      "words": "pairing AI with an independent human reviewer remains required at present."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "C-C6": {
+   "node": {
+    "id": "C-C6",
+    "type": "CLM",
+    "source_id": "C6",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q4",
+     "Q-Q5"
+    ],
+    "statement": "With human supervision, GPT-4 looks like a promising helper tool for risk of bias assessment in systematic reviews, despite its limitations.",
+    "quote": "While GPT-4 is not without its limitations, its ability to assist in complex tasks under human supervision makes it a promising tool for assessing RoB in systematic reviews.",
+    "supports": [
+     "E-F1",
+     "E-F3",
+     "E-F4",
+     "E-F6",
+     "E-F7"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 140,
+    "fk_grade": 14.0,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "C-C6",
+    "claims": [
+     {
+      "claim": "GPT-4 has limitations but is a promising tool for assisting with risk-of-bias assessment under human supervision.",
+      "verdict": "supported",
+      "words": "While GPT-4 is not without its limitations, its ability to assist in complex tasks under human supervision makes it a promising tool for assessing RoB in systematic reviews."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V1": {
+   "node": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "General-purpose LLMs are hard to use in practice because of file types, word token limits and the quality of prompt engineering.",
+    "quote": "This work identifies several challenges for using general utility LLM models, such as handling file types, word token limits and the quality of prompt engineering.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F12"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 128,
+    "fk_grade": 12.3,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V1",
+    "claims": [
+     {
+      "claim": "File handling, input limits, and prompt engineering pose practical challenges for general-purpose LLMs.",
+      "verdict": "supported",
+      "words": "This work identifies several challenges for using general utility LLM models, such as handling file types, word token limits and the quality of prompt engineering."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V2": {
+   "node": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "Low weighted Cohen's kappa values in every domain probably reflect skewed risk of bias ratings, since kappa corrects for chance agreement while Kendall's tau measures rank association.",
+    "quote": "the skewed distribution of the ratings. Kappa accounts for agreement occurring by chance, while Kendall’s τ measures the strength and direction of the association between two ranked variables.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 184,
+    "fk_grade": 16.4,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V2",
+    "claims": [
+     {
+      "claim": "The authors suggest that low weighted kappa values across domains likely reflect skewed risk-of-bias ratings.",
+      "verdict": "supported",
+      "words": "the skewed distribution of the ratings."
+     },
+     {
+      "claim": "Kappa accounts for chance agreement.",
+      "verdict": "supported",
+      "words": "Kappa accounts for agreement occurring by chance"
+     },
+     {
+      "claim": "Kendall’s tau measures rank association.",
+      "verdict": "supported",
+      "words": "Kendall’s τ measures the strength and direction of the association between two ranked variables."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V3": {
+   "node": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "The Cochrane reviewers' ROBINS-I judgements are not a true reference standard and can be unreliable for some domains, such as confounding.",
+    "quote": "While their RoB assessment is certainly not a reference standard and can be quite poor for some domains such as confounding, the rigorous and multidomain evaluation conducted by pairs of independent reviewers in these reviews makes them a reasonable comparison for novel LLM application.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 138,
+    "fk_grade": 12.8,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V3",
+    "claims": [
+     {
+      "claim": "The Cochrane reviewers’ ROBINS-I judgements are not a true reference standard.",
+      "verdict": "supported",
+      "words": "their RoB assessment is certainly not a reference standard"
+     },
+     {
+      "claim": "Those judgements can be unreliable in some domains, such as confounding.",
+      "verdict": "supported",
+      "words": "can be quite poor for some domains such as confounding"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V4": {
+   "node": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "Cochrane reviews that used ROBINS-I without citing its original paper were missed by the search and left out of the sample.",
+    "quote": "It is possible also that some systematic reviews used ROBINS-I but did not cite its original paper and were not included in our sample.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F11"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 123,
+    "fk_grade": 11.1,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V4",
+    "claims": [
+     {
+      "claim": "The citation-based search would miss reviews that used ROBINS-I without citing its original paper.",
+      "verdict": "supported",
+      "words": "It is possible also that some systematic reviews used ROBINS-I but did not cite its original paper and were not included in our sample."
+     },
+     {
+      "claim": "Such reviews were in fact missed and excluded.",
+      "verdict": "unsupported",
+      "words": "It is possible also that some systematic reviews used ROBINS-I but did not cite its original paper and were not included in our sample."
+     }
+    ],
+    "overall": "fail",
+    "fix": "Replace the confirmed omission with a possible one: “The citation-based search may have missed Cochrane reviews that used ROBINS-I without citing the original paper.”"
+   },
+   "status": "needs JP review"
+  },
+  "V-V5": {
+   "node": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "Translating some non-English studies with ChatGPT, cutting long texts and converting file formats may have changed GPT-4's risk of bias judgements (the Methods and Discussion differ on whether foreign-language studies were translated).",
+    "quote": "We also had to use ChatGPT to translate a few studies published in languages other than English, truncate text when it was too lengthy and convert files format, all may have affected RoB judgements.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F12"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 235,
+    "fk_grade": 17.3,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V5",
+    "claims": [
+     {
+      "claim": "The Discussion reports using ChatGPT to translate a few non-English studies.",
+      "verdict": "supported",
+      "words": "We also had to use ChatGPT to translate a few studies published in languages other than English"
+     },
+     {
+      "claim": "Long text was truncated and file formats were converted.",
+      "verdict": "supported",
+      "words": "truncate text when it was too lengthy and convert files format"
+     },
+     {
+      "claim": "These processing steps may have affected GPT-4’s risk-of-bias judgements.",
+      "verdict": "supported",
+      "words": "all may have affected RoB judgements."
+     },
+     {
+      "claim": "The Methods and Discussion differ in their accounts of how non-English studies were handled.",
+      "verdict": "supported",
+      "words": "We also had to use ChatGPT to translate a few studies published in languages other than English"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V6": {
+   "node": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "LLMs can give different outputs for the same input, tend to give favourable answers and can hallucinate, which is a major risk in medicine.",
+    "quote": "LLMs have displayed trends of inconsistency in performance—different output for the same input. LLMs have the propensity to generate favourable answers and to hallucinate. Hallucination is a major threat to the use of LLMs in research.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 139,
+    "fk_grade": 12.0,
+    "has_quote": true,
+    "no_emdash": false,
+    "pass": false
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V6",
+    "claims": [
+     {
+      "claim": "LLMs can give different outputs for the same input.",
+      "verdict": "supported",
+      "words": "LLMs have displayed trends of inconsistency in performance—different output for the same input."
+     },
+     {
+      "claim": "LLMs have a propensity to give favourable answers.",
+      "verdict": "supported",
+      "words": "LLMs have the propensity to generate favourable answers"
+     },
+     {
+      "claim": "LLMs can hallucinate.",
+      "verdict": "supported",
+      "words": "and to hallucinate."
+     },
+     {
+      "claim": "Hallucination is a major risk in medical research.",
+      "verdict": "supported",
+      "words": "Hallucination is a major threat to the use of LLMs in research."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "needs JP review"
+  },
+  "V-V7": {
+   "node": {
+    "id": "V-V7",
+    "type": "CVT",
+    "source_id": "V7",
+    "limitation": "LLM outputs can change over time for the same input and prompts, so results are hard to reproduce unless the model, interface and timestamp are reported.",
+    "quote": "Importantly, the AI model and interface used need to be explicitly reported along with a timestamp of when AI was used because the output may vary over time for the same input and prompts.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F13"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 153,
+    "fk_grade": 12.7,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V7",
+    "claims": [
+     {
+      "claim": "LLM outputs may vary over time for identical inputs and prompts.",
+      "verdict": "supported",
+      "words": "the output may vary over time for the same input and prompts."
+     },
+     {
+      "claim": "The model, interface, and timestamp should be reported because outputs can change over time.",
+      "verdict": "supported",
+      "words": "the AI model and interface used need to be explicitly reported along with a timestamp of when AI was used because the output may vary over time for the same input and prompts."
+     },
+     {
+      "claim": "Results are hard to reproduce unless those details are reported.",
+      "verdict": "partly",
+      "words": "the output may vary over time for the same input and prompts."
+     }
+    ],
+    "overall": "minor",
+    "fix": "Avoid implying that reporting these details resolves the reproducibility problem. Say: “Outputs may change over time even for identical inputs and prompts, so the authors recommend reporting the model, interface, and timestamp.”"
+   },
+   "status": "pass with notes"
+  }
+ }
+}

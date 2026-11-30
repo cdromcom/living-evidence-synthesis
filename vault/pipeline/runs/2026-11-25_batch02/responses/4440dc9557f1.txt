@@ -1,0 +1,18 @@
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "quote": "The evaluators were asked which of the two reviews for each paper they preferred.",
+      "locator": "Section 3, PDF p. 4; Appendix E, Table 5, PDF p. 14",
+      "reason": "Blind expert preferences and rubric ratings capture perceived usefulness and specificity, but they do not directly establish factual accuracy or fairness."
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "addressed",
+      "quote": "P1, P2, P3, P4, P5 ablate the increasing documents used in the GPT-4 context prompt.",
+      "locator": "Appendix D, Figure 14, PDF p. 13",
+      "reason": "The paper reports review-score means and standard deviations across five nested prompt configurations, providing a sensitivity analysis even though not every document's independent effect is isolated."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{"checks": [
+{"node": "E-F7", "claims": [
+{"claim": "Correctness mean 2.81 for GPT-4 P5 vs 3.22 for humans, so lower", "verdict": "supported", "words": "Correctness mean (LLM P5 vs Human): 2.81 vs 3.22"},
+{"claim": "Overall recommendation mean 5.58 vs 5.92, so lower", "verdict": "supported", "words": "Overall recommendation mean (LLM P5 vs Human): 5.58 vs 5.92"},
+{"claim": "Confidence mean 3.85 vs 3.67, so higher", "verdict": "supported", "words": "Confidence mean (LLM P5 vs Human): 3.85 vs 3.67; \"skewed to higher values ... for confidence\""},
+{"claim": "The comparison is GPT-4 with all venue documents (P5)", "verdict": "supported", "words": "I: GPT-4 with all venue documents (context P5)"}
+], "overall": "pass", "fix": ""},
+{"node": "E-F9", "claims": [
+{"claim": "1 false positive and 4 false negatives at cutoffs ≤3 and ≥7", "verdict": "supported", "words": "One paper that the LLM accepted with a score of at least 7 was rejected ... score of at most 3. Four papers that the LLM rejected with a score of at most 3 were accepted ... at least 7."},
+{"claim": "8 false positives and 22 false negatives at ≤4 and ≥6", "verdict": "supported", "words": "Eight papers that the LLM accepted with a score of at least 6 ... at most 4. 22 papers that the LLM rejected with a score of at most 4 ... at least 6."},
+{"claim": "Human reference is the mean of human scores", "verdict": "supported", "words": "rejected by the average of the human reviewers"},
+{"claim": "No denominator was reported", "verdict": "supported", "words": "Total denominator (number of evaluated papers) is not reported"}
+], "overall": "pass", "fix": ""},
+{"node": "E-F1", "claims": [
+{"claim": "With human judges, GPT-4 Turbo ranked 1st and Human 2nd", "verdict": "supported", "words": "Table 1: GPT-4 Turbo rank 1, Human rank 2"},
+{"claim": "With GPT-4 Turbo as judge, GPT-4 Turbo ranked 1st and Human 2nd", "verdict": "supported", "words": "Table 2: GPT-4 Turbo rank 1, Human rank 2"},
+{"claim": "BT scores 0.558 vs 0.501 with human judges", "verdict": "supported", "words": "0.558 (GPT-4 Turbo), 0.501 (Human)"},
+{"claim": "BT scores 0.179 vs 0.119 with GPT-4 Turbo as judge", "verdict": "supported", "words": "0.179 (GPT-4 Turbo), 0.119 (Human)"}
+], "overall": "pass", "fix": ""},
+{"node": "E-F13", "claims": [
+{"claim": "The comparison is of overlap sets (shared points) from human-LLM and human-human review pairings", "verdict": "supported", "words": "Overlap sets from human–LLM and human–human review pairings; heatmap compares overlap sets with one another"},
+{"claim": "Mean weighted Jaccard similarity was 0.214 across pairs", "verdict": "supported", "words": "The average weighted Jaccard similarity across all pairs is 0.214."},
+{"claim": "The similarity is between sets, not between individual reviews", "verdict": "supported", "words": "rather than reporting a direct similarity between individual reviews"}
+], "overall": "pass", "fix": ""},
+{"node": "E-F6", "claims": [
+{"claim": "GPT-4 mean confidence exceeded the human mean in every prompt, 3.80 to 3.86 vs 3.57", "verdict": "supported", "words": "Confidence: P1 3.8, P2 3.84, P3 3.86, P4 3.86, P5 3.84; Human 3.57"},
+{"claim": "With all venue documents (P5), technical and empirical novelty were both 2.84", "verdict": "supported", "words": "P5 ... 2.81 / 2.84 / 2.84 / 3.84"},
+{"claim": "Human novelty means were 2.52 (technical) and 2.56 (empirical)", "verdict": "supported", "words": "Human tech novelty 2.52; Human emp novelty 2.56"},
+{"claim": "Mean correctness was 2.81 (P5) vs 3.18 (human)", "verdict": "supported", "words": "P5 correctness 2.81; Human correctness mean 3.18"}
+], "overall": "pass", "fix": ""},
+{"node": "E-F5", "claims": [
+{"claim": "First three prompts had mean recommendation scores of 7.21, 7.58 and 7.62", "verdict": "supported", "words": "P1 7.21, P2 7.58, P3 7.62"},
+{"claim": "Human mean recommendation was 5.88", "verdict": "supported", "words": "The human reviewers have an average recommendation score of 5.88"},
+{"claim": "Adding area-chair guidelines lowered the mean to 4.61", "verdict": "supported", "words": "P4 Recommendation mean 4.61"},
+{"claim": "Adding prior-year statistics brought the mean closer to the human mean, at 5.56", "verdict": "supported", "words": "P5 5.56; \"improves and is near the human reviewer's score\""}
+], "overall": "pass", "fix": ""}
+]}

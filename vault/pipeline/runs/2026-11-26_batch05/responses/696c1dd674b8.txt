@@ -1,0 +1,103 @@
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "page": 4,
+      "quote_start": "The evaluators were asked which of the two reviews",
+      "quote_end": "through a series of one-on-one comparisons.",
+      "locator": "Section 3, Anonymous Human and LLM Evaluation",
+      "reason": "Blinded comparisons directly measure expert preference, and the rubric adds measures of usefulness and specificity, but neither establishes that preferred reviews are more scientifically accurate."
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "page": 4,
+      "quote_start": "To evaluate the quality of the LLM-generated reviews, five",
+      "quote_end": "two anonymous reviews for each paper.",
+      "locator": "Section 3, Anonymous Human and LLM Evaluation",
+      "reason": "The comparison spans several models and 150 papers, but five expert judges and human reviews drawn from OpenReview provide limited evidence that the findings generalize to other venues, disciplines, or model versions."
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "some-concerns",
+      "page": 2,
+      "quote_start": "The supplementary materials consist of 20 Appendices",
+      "quote_end": "review questions and scores, evaluation results, and code.",
+      "locator": "Section 1, Introduction",
+      "reason": "The appendices provide example prompts and ranking code, but they do not supply the exact evaluation papers, review pairings, and judgments needed to rerun the main comparison."
+    },
+    {
+      "signal": "data-repo-check",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "Papers with Reviews complements OpenReviewer by making",
+      "quote_end": "reviews of publicly available academic papers accessible online.",
+      "locator": "Section 2, Papers with Reviews",
+      "reason": "The paper identifies a public site for browsing generated reviews and scores, but not a repository containing the study’s evaluation samples and judgments."
+    },
+    {
+      "signal": "tripod-4",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "We evaluate the alignment of automatic paper reviews",
+      "quote_end": "using an arena of human preferences by pairwise comparisons.",
+      "locator": "Abstract",
+      "reason": "The abstract explicitly states the objective of evaluating how well automated reviews align with human reviews."
+    },
+    {
+      "signal": "tripod-5a",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "The human reviews were obtained from",
+      "quote_end": "reviews were obtained from OpenReview submissions.",
+      "locator": "Section 3, Anonymous Human and LLM Evaluation",
+      "reason": "The paper names OpenReview as the source of human reviews, Chatbot Arena as the source of preference-training data, and arXiv and open-access Nature journals as sources of papers."
+    },
+    {
+      "signal": "tripod-5d",
+      "rating": "partial",
+      "page": 38,
+      "quote_start": "We apply four operations: synonym replacement, random insertion,",
+      "quote_end": "random deletion for generating the second dataset.",
+      "locator": "Appendix N, Data Augmentation for Fine-Tuning",
+      "reason": "The paper describes several preprocessing and augmentation operations, but does not report systematic quality checks on the resulting data."
+    },
+    {
+      "signal": "tripod-7a",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "This work quantifies and ranks reviewers based on",
+      "quote_end": "(BT) model coefficients, and logistic regression.",
+      "locator": "Section 3, Anonymous Human and LLM Evaluation",
+      "reason": "The paper defines pairwise win rates and the Bradley–Terry ranking procedure and separately gives the review-quality questions and their scoring scale."
+    },
+    {
+      "signal": "tripod-7b",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "Our work introduces a live, dynamic source of review",
+      "quote_end": "real-world academic review evaluation more accurately.",
+      "locator": "Section 2, Reviewer Arena",
+      "reason": "The paper links expert preferences to perceived review usefulness, but gives limited justification for using those measures to support downstream tasks such as paper ranking or editorial triage."
+    },
+    {
+      "signal": "tripod-8a",
+      "rating": "partial",
+      "page": 14,
+      "quote_start": "The evaluation is on a scale of",
+      "quote_end": "a score of 0 indicates a content-free review.",
+      "locator": "Appendix E, Table 5 caption",
+      "reason": "The paper reports a preference instruction and some rubric questions and scale anchors, but does not give detailed instructions for weighing competing review qualities in the pairwise task."
+    },
+    {
+      "signal": "tripod-16a",
+      "rating": "partial",
+      "page": 14,
+      "quote_start": "Table 5 shows the average evaluation results",
+      "quote_end": "5% of the papers evaluated by human experts.",
+      "locator": "Appendix E, Evaluating Reviews",
+      "reason": "The paper reports counts or sampling fractions for individual experiments, but does not trace the data from source pools through selection, exclusions, and final analysis for each experiment."
+    }
+  ]
+}

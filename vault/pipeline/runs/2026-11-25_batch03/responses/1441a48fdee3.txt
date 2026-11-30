@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F4",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop does not identify the reviewers in the comparison or specify the kappa weighting, the Kendall coefficient variant, or the thresholds for the labels “slight” and “fair.”",
+      "reason": "The highlighted sentence matches the quote, and Table 1 confirms that D3 had the highest raw agreement (71%), a kappa of 0.10, and the lowest Kendall coefficient (0.23) across domains."
+    }
+  ]
+}

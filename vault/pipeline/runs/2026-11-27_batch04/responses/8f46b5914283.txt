@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F3",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The 5 expert evaluators and 200 papers are not shown; the GAR and Human rows of Table 2 are outside the crop, but their scores appear in the highlighted text.",
+      "reason": "The highlighted text reports GAR ahead of human reviewers (0.143 vs. 0.112), and the four visible baseline rows match the quoted scores and are all at or below zero."
+    }
+  ]
+}

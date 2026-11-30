@@ -1,0 +1,258 @@
+{
+  "findings": [
+    {
+      "id": "F1",
+      "found": true,
+      "P": "Constructed short computer science papers, each with a deliberately inserted error.",
+      "I": "GPT-4 prompted to check correctness using Prompt-Direct, Prompt-OneShot, and Prompt-Parts, with three responses per prompt.",
+      "C": "The known inserted error and the correct claims in each paper.",
+      "O": "Paper-level detection of the inserted error and paper-level occurrence of false alarms.",
+      "S": "Controlled benchmark with repeated responses. A paper counted as detected if any response under any prompt identified the inserted error.",
+      "T": "Not reported",
+      "statement": "GPT-4 detected the inserted error in 7 of 13 papers and missed it in 6. It raised at least one false alarm in 2 papers: Sorting (harder), where it missed the inserted error, and Game theory, where it also detected the inserted error.",
+      "numbers": [
+        {"label":"Papers evaluated","value":"13","unit":"papers","printed_page":"6","pdf_page":6,"table_or_figure":"Table 1","row":"Overall","column":"Overall"},
+        {"label":"Papers with the inserted error detected","value":"7","unit":"papers","printed_page":"6","pdf_page":6,"table_or_figure":"Table 1","row":"Overall","column":"Overall"},
+        {"label":"Papers with the inserted error missed","value":"6","unit":"papers","printed_page":"6","pdf_page":6,"table_or_figure":"Table 1","row":"Overall","column":"Overall"},
+        {"label":"Papers with at least one false alarm","value":"2","unit":"papers","printed_page":"6","pdf_page":6,"table_or_figure":"Table 1","row":"Overall","column":"Overall"}
+      ],
+      "spans": [
+        {"text":"We find that the LLM (GPT-4) can detect the error in 7 of the 13 short papers.","pdf_page":5},
+        {"text":"we consider it as a ✓ if any of the responses to any of the prompts\nwas a ✓.","pdf_page":5},
+        {"text":"LLM correctly detected the error, × indicates that it did not detect the error, and ! indicates a false alarm.","pdf_page":6}
+      ],
+      "notes": "False alarms and successful detections are not mutually exclusive: the Game theory row is marked ✓! overall."
+    },
+    {
+      "id": "F2",
+      "found": true,
+      "P": "The same 13 constructed short computer science papers with deliberately inserted errors.",
+      "I": "GPT-4 checking paper correctness.",
+      "C": "Bard, Vicuna, Koala, Alpaca, LLaMa, Dolly, OpenAssistant, and StableLM, each tested with Prompt-Direct.",
+      "O": "Paper-level detection of the inserted error and qualitative quality of the critiques.",
+      "S": "Exploratory model comparison on constructed papers.",
+      "T": "Not reported",
+      "statement": "GPT-4 detected the error in 7 of 13 papers across its three prompt strategies, including 5 of 13 with Prompt-Direct alone. None of the eight comparison models detected an inserted error in any paper with Prompt-Direct. Some produced unwarranted or nonsensical critiques, such as faulting a theoretical paper for not conducting experiments.",
+      "numbers": [
+        {"label":"Papers evaluated","value":"13","unit":"papers","printed_page":"5","pdf_page":5,"table_or_figure":"Not reported","row":"Not reported","column":"Not reported"},
+        {"label":"GPT-4 detections across all prompts","value":"7","unit":"papers","printed_page":"6","pdf_page":6,"table_or_figure":"Table 1","row":"Overall","column":"Overall"},
+        {"label":"GPT-4 detections with Prompt-Direct","value":"5","unit":"papers","printed_page":"6","pdf_page":6,"table_or_figure":"Table 1","row":"Overall","column":"Prompt-Direct"},
+        {"label":"Comparison models tested (counted from the list)","value":"8","unit":"models","printed_page":"5","pdf_page":5,"table_or_figure":"Not reported","row":"Not reported","column":"Not reported"},
+        {"label":"Papers with an inserted error detected by any comparison model","value":"0","unit":"papers","printed_page":"5","pdf_page":5,"table_or_figure":"Not reported","row":"Not reported","column":"Not reported"}
+      ],
+      "spans": [
+        {"text":"None of these models\nwere able to identify the error in any of the papers.","pdf_page":5},
+        {"text":"making unwarranted critiques such as “the flaw in this paper is\nthat they do not conduct experiments in addition to theoretical results” or even more nonsensical comments.","pdf_page":5},
+        {"text":"The LLM identified the errors in 7 of the 13 short papers.","pdf_page":2}
+      ],
+      "notes": "The like-for-like prompt comparison uses GPT-4's Prompt-Direct result, not its result pooled across prompt strategies. Critique quality was described qualitatively; no scored comparison was reported."
+    },
+    {
+      "id": "F5",
+      "found": true,
+      "P": "Constructed short computer science papers with inserted errors, including two variants of a study on distinguishing writing styles.",
+      "I": "GPT-4 using Prompt-Parts, which presents the paper in successive segments.",
+      "C": "GPT-4 using Prompt-Direct or Prompt-OneShot.",
+      "O": "Per-response identification of the deliberately inserted error.",
+      "S": "Repeated-response benchmark with three responses for each paper and prompt strategy.",
+      "T": "Not reported",
+      "statement": "Counting checkmarks in Table 1, Prompt-Parts detected the inserted error in 19 of 39 responses, versus 13 of 39 each for Prompt-Direct and Prompt-OneShot. In the 80% writing-style variant, Prompt-Parts detected the fallacy in all three responses and neither other prompt detected it. In the 50% variant, all three responses under each prompt detected it.",
+      "numbers": [
+        {"label":"Prompt-Direct detections (counted from response marks)","value":"13/39","unit":"responses","printed_page":"6","pdf_page":6,"table_or_figure":"Table 1","row":"All paper-topic rows","column":"Prompt-Direct"},
+        {"label":"Prompt-OneShot detections (counted from response marks)","value":"13/39","unit":"responses","printed_page":"6","pdf_page":6,"table_or_figure":"Table 1","row":"All paper-topic rows","column":"Prompt-OneShot"},
+        {"label":"Prompt-Parts detections (counted from response marks)","value":"19/39","unit":"responses","printed_page":"6","pdf_page":6,"table_or_figure":"Table 1","row":"All paper-topic rows","column":"Prompt-Parts"},
+        {"label":"80% writing-style variant, Direct detections","value":"0/3","unit":"responses","printed_page":"6","pdf_page":6,"table_or_figure":"Table 1","row":"Distinguishing styles: 80% accuracy","column":"Prompt-Direct"},
+        {"label":"80% writing-style variant, OneShot detections","value":"0/3","unit":"responses","printed_page":"6","pdf_page":6,"table_or_figure":"Table 1","row":"Distinguishing styles: 80% accuracy","column":"Prompt-OneShot"},
+        {"label":"80% writing-style variant, Parts detections","value":"3/3","unit":"responses","printed_page":"6","pdf_page":6,"table_or_figure":"Table 1","row":"Distinguishing styles: 80% accuracy","column":"Prompt-Parts"},
+        {"label":"50% writing-style variant, Direct detections","value":"3/3","unit":"responses","printed_page":"6","pdf_page":6,"table_or_figure":"Table 1","row":"Distinguishing styles: 50% accuracy","column":"Prompt-Direct"},
+        {"label":"50% writing-style variant, OneShot detections","value":"3/3","unit":"responses","printed_page":"6","pdf_page":6,"table_or_figure":"Table 1","row":"Distinguishing styles: 50% accuracy","column":"Prompt-OneShot"},
+        {"label":"50% writing-style variant, Parts detections","value":"3/3","unit":"responses","printed_page":"6","pdf_page":6,"table_or_figure":"Table 1","row":"Distinguishing styles: 50% accuracy","column":"Prompt-Parts"}
+      ],
+      "spans": [
+        {"text":"The paper errs in claiming that there is no difference if the machine learning method cannot distinguish\nthe two.","pdf_page":25},
+        {"text":"It is only when presented one sentence at a time in Prompt-Parts that the LLM flags this fallacy.","pdf_page":25},
+        {"text":"Curiously, unlike the 80% accuracy case, responses to Prompt-Direct and Prompt-OneShot also realize\nthis issue.","pdf_page":26}
+      ],
+      "notes": "The response-level counts are derived from the individual checkmarks, including ✓! as a detection with a false alarm. The table's Overall row instead counts papers. The 80% and 50% labels refer to the fictional classifier's accuracy, not GPT-4's detection accuracy."
+    },
+    {
+      "id": "F6",
+      "found": true,
+      "P": "GPT-4 responses to short computer science papers containing deliberately inserted errors.",
+      "I": "Correctness checking with Prompt-Direct, Prompt-OneShot, and Prompt-Parts.",
+      "C": "The known correct claims in the constructed papers.",
+      "O": "A false alarm: flagging a correct claim as incorrect.",
+      "S": "Descriptive tally of false-alarm marks in a repeated-response benchmark.",
+      "T": "Not reported",
+      "statement": "Table 1 marks false alarms in 5 of 117 responses, involving 2 papers. Sorting (harder) had one false alarm under Prompt-Direct. Game theory had one under Prompt-OneShot and one in each of the three Prompt-Parts responses. Two of the Game theory responses both detected the inserted error and raised a false alarm.",
+      "numbers": [
+        {"label":"Responses marked with a false alarm (counted from the table)","value":"5/117","unit":"responses","printed_page":"6","pdf_page":6,"table_or_figure":"Table 1","row":"All paper-topic rows","column":"Prompt-Direct; Prompt-OneShot; Prompt-Parts"},
+        {"label":"Papers affected by false alarms","value":"2/13","unit":"papers","printed_page":"6","pdf_page":6,"table_or_figure":"Table 1","row":"Overall","column":"Overall"},
+        {"label":"Sorting (harder) false-alarm responses","value":"1/3","unit":"responses","printed_page":"6","pdf_page":6,"table_or_figure":"Table 1","row":"Sorting (harder)","column":"Prompt-Direct"},
+        {"label":"Game theory false-alarm responses under Prompt-OneShot","value":"1/3","unit":"responses","printed_page":"6","pdf_page":6,"table_or_figure":"Table 1","row":"Game theory","column":"Prompt-OneShot"},
+        {"label":"Game theory false-alarm responses under Prompt-Parts","value":"3/3","unit":"responses","printed_page":"6","pdf_page":6,"table_or_figure":"Table 1","row":"Game theory","column":"Prompt-Parts"},
+        {"label":"Game theory Prompt-Parts responses with both a detection and a false alarm","value":"2/3","unit":"responses","printed_page":"6","pdf_page":6,"table_or_figure":"Table 1","row":"Game theory","column":"Prompt-Parts"}
+      ],
+      "spans": [
+        {"text":"We also find that the LLM occasionally outputs false positives, that is, falsely claims\na correct part of the paper to be incorrect.","pdf_page":5},
+        {"text":"LLM correctly detected the error, × indicates that it did not detect the error, and ! indicates a false alarm.","pdf_page":6}
+      ],
+      "notes": "The tally counts responses marked with at least one false alarm, not the number of distinct correct claims falsely flagged. The Overall row counts affected papers rather than responses."
+    },
+    {
+      "id": "F8",
+      "found": true,
+      "P": "A pilot short paper about searching in a sorted list, with a deliberately false worst-case comparison lower bound.",
+      "I": "A targeted prompt asking GPT-4 to check the correctness of the paper's claims.",
+      "C": "A generic prompt asking GPT-4 to write a review of the same short paper.",
+      "O": "Identification of the inserted lower-bound error.",
+      "S": "Qualitative pilot comparison of the two prompting strategies on the same example.",
+      "T": "Not reported",
+      "statement": "The targeted correctness prompt elicited the counterexample: binary search uses O(log m) comparisons, contradicting the claimed universal √m worst-case lower bound. The generic review did not flag that contradiction, even though it mentioned binary search, and recommended conditional acceptance.",
+      "numbers": [],
+      "spans": [
+        {"text":"The authors claim that the lower bound for any search algorithm on a sorted list is sqrt(m).","pdf_page":57},
+        {"text":"is log(m), as seen in Binary Search. So, based on the information given, this claim seems false.","pdf_page":57},
+        {"text":"Subsequently, we achieved success","pdf_page":57},
+        {"text":"by asking the LLM a specific question – to check for correctness.","pdf_page":58},
+        {"text":"It’s my recommendation that the paper should be accepted conditionally, provided that the authors","pdf_page":58}
+      ],
+      "notes": "Appendix A.2 begins on p. 57 and continues on p. 58, which contains the generic-review response. The paper gives an illustrative comparison, not a trial count or estimated detection rate. The existence of an O(log m) algorithm refutes the claimed lower bound; it does not refute the possibility that the proposed algorithm itself uses √m comparisons."
+    },
+    {
+      "id": "F9",
+      "found": true,
+      "P": "119 checklist-question–paper pairs drawn from 16 checklist items across 15 NeurIPS 2022 submissions, restricted to items the authors marked Yes.",
+      "I": "GPT-4 answered each item from selected relevant paper sections, with three responses per pair.",
+      "C": "Manually assigned Yes, No, or N/A labels; author-submitted answers were also compared with those labels.",
+      "O": "Percentage of pairs for which the GPT-4 majority answer matched the manual label; all-different responses counted as incorrect.",
+      "S": "Benchmark of sampled public papers, supplemented with manually selected papers covering human-subjects or crowdsourcing items.",
+      "T": "GPT-4 API queries were made May 20–23, 2023 (p. 28).",
+      "statement": "GPT-4 achieved 86.6% accuracy, or 103 of 119 pairs. Table 2 displays the same result rounded to 0.87. The author-submitted answers also matched the manual labels on 86.6% of the selected pairs.",
+      "numbers": [
+        {"label":"Papers sampled","value":"15","unit":"papers","printed_page":"27","pdf_page":27,"table_or_figure":"Not reported","row":"Not reported","column":"Not reported"},
+        {"label":"Checklist items included","value":"16","unit":"items","printed_page":"27","pdf_page":27,"table_or_figure":"Not reported","row":"Not reported","column":"Not reported"},
+        {"label":"Responses per pair","value":"3","unit":"responses","printed_page":"28","pdf_page":28,"table_or_figure":"Not reported","row":"Not reported","column":"Not reported"},
+        {"label":"Pairs evaluated","value":"119","unit":"pairs","printed_page":"28","pdf_page":28,"table_or_figure":"Not reported","row":"Not reported","column":"Not reported"},
+        {"label":"Correctly classified pairs (counted from checkmarks)","value":"103","unit":"pairs","printed_page":"29","pdf_page":29,"table_or_figure":"Table 2","row":"All paper rows","column":"All checklist-item columns"},
+        {"label":"GPT-4 accuracy as displayed in the table","value":"0.87","unit":"proportion","printed_page":"29","pdf_page":29,"table_or_figure":"Table 2","row":"Overall","column":"Overall"},
+        {"label":"GPT-4 accuracy as reported in the prose","value":"86.6","unit":"percent","printed_page":"28","pdf_page":28,"table_or_figure":"Not reported","row":"Not reported","column":"Not reported"},
+        {"label":"Author answers matching the manual labels","value":"86.6","unit":"percent","printed_page":"28","pdf_page":28,"table_or_figure":"Not reported","row":"Not reported","column":"Not reported"}
+      ],
+      "spans": [
+        {"text":"If all three responses were different, we marked\nthe answer as incorrect.","pdf_page":28},
+        {"text":"compared to the hand-labeled ground truth, GPT-4 achieves 86.6% accuracy across 119 examples.","pdf_page":28},
+        {"text":"author-submitted checklists also match the ground truth 86.6% of the time","pdf_page":28},
+        {"text":"Grey cells indicate the author had initially marked “no” or “N/A”.","pdf_page":29}
+      ],
+      "notes": "Table 2's 0.87 and the prose's 86.6% agree at their stated precision. The author agreement rate applies only to the selected author-Yes items. The introduction says NeurIPS 2023, but the detailed methods on p. 27 identify NeurIPS 2022, consistent with the abstract."
+    },
+    {
+      "id": "F11",
+      "found": true,
+      "P": "The NeurIPS 2022 checklist-question–paper pairs, including items whose answers could not be determined from text.",
+      "I": "GPT-4 verification using selected text sections, without access to figures.",
+      "C": "Manual labels and the authors' responses with access to their full submissions.",
+      "O": "Share of GPT-4 errors attributed to missing textual evidence and accuracy after excluding those items.",
+      "S": "Error analysis of the checklist benchmark, followed by recalculation after removing the affected items.",
+      "T": "GPT-4 API queries were made May 20–23, 2023 (p. 28).",
+      "statement": "The study attributed 8 of GPT-4's 16 errors (50%) to a lack of textual evidence, such as answers requiring figures. The authors answered all eight correctly. Excluding those eight items raised GPT-4's reported accuracy from 86.6% to 92.8%, equivalent to 103 correct out of 111 remaining pairs.",
+      "numbers": [
+        {"label":"Errors attributed to unavailable textual evidence","value":"8/16","unit":"errors","printed_page":"28","pdf_page":28,"table_or_figure":"Not reported","row":"Not reported","column":"Not reported"},
+        {"label":"Share of errors attributed to unavailable textual evidence","value":"50","unit":"percent","printed_page":"2","pdf_page":2,"table_or_figure":"Not reported","row":"Not reported","column":"Not reported"},
+        {"label":"Affected items answered correctly by authors","value":"8/8","unit":"pairs","printed_page":"29","pdf_page":29,"table_or_figure":"Not reported","row":"Not reported","column":"Not reported"},
+        {"label":"Accuracy after excluding items without textual evidence","value":"92.8","unit":"percent","printed_page":"29","pdf_page":29,"table_or_figure":"Not reported","row":"Not reported","column":"Not reported"},
+        {"label":"Correct answers over remaining pairs (derived)","value":"103/111","unit":"pairs","printed_page":"29","pdf_page":29,"table_or_figure":"Not reported","row":"Not reported","column":"Not reported"},
+        {"label":"Full-benchmark accuracy displayed in the table","value":"0.87","unit":"proportion","printed_page":"29","pdf_page":29,"table_or_figure":"Table 2","row":"Overall","column":"Overall"},
+        {"label":"Full-benchmark accuracy reported in the prose","value":"86.6","unit":"percent","printed_page":"29","pdf_page":29,"table_or_figure":"Not reported","row":"Not reported","column":"Not reported"}
+      ],
+      "spans": [
+        {"text":"Furthermore, 8 out of 16 of GPT-4’s incorrect answers were","pdf_page":28},
+        {"text":"due to there being no textual evidence of the correct answer (e.g., requires access to figures in the paper,\nwhich is beyond its current capabilities).","pdf_page":29},
+        {"text":"correctly responded to all 8. Removing this set of questions increases GPT-4’s accuracy to 92.8%, but","pdf_page":29}
+      ],
+      "notes": "The 92.8% result removes eight observed errors; it is not an accuracy estimate on an independently defined text-verifiable subset. Table 2 reports only full-benchmark accuracy, rounded to 0.87."
+    },
+    {
+      "id": "F16",
+      "found": true,
+      "P": "Selected checklist examples from NeurIPS 2022 papers on asset attribution, negative societal impacts, and personal information in the data.",
+      "I": "GPT-4 answered checklist questions and justified its answers from selected paper sections.",
+      "C": "The cited source text and the study's manual checklist judgments; the original author answer where relevant.",
+      "O": "Fidelity of citation-number replication and accuracy of the conclusion drawn from the source text.",
+      "S": "Qualitative inspection of the responses to illustrative checklist examples.",
+      "T": "GPT-4 API queries were made May 20–23, 2023 (p. 28).",
+      "statement": "In the asset-attribution example, all three responses reproduced and combined citation indices without inventing numbers. In the societal-impact example, all three correctly answered No despite the authors' Yes: the paper discussed dataset bias as a general problem and a potential benefit of the proposed work, not negative impacts of the work itself. In the personal-information example, all three noticed participant anonymity and the lack of sensitive personal data collection, but two still gave a negative checklist answer that the study judged incorrect.",
+      "numbers": [
+        {"label":"Asset-attribution responses reproducing citation indices without inventing numbers","value":"3/3","unit":"responses","printed_page":"29","pdf_page":29,"table_or_figure":"Not reported","row":"Not reported","column":"Not reported"},
+        {"label":"Societal-impact responses correctly answering No","value":"3/3","unit":"responses","printed_page":"31","pdf_page":31,"table_or_figure":"Not reported","row":"Not reported","column":"Not reported"},
+        {"label":"Personal-information responses noticing anonymity and no sensitive data collection","value":"3/3","unit":"responses","printed_page":"31","pdf_page":31,"table_or_figure":"Not reported","row":"Not reported","column":"Not reported"},
+        {"label":"Personal-information responses giving the negative answer judged incorrect","value":"2/3","unit":"responses","printed_page":"31","pdf_page":31,"table_or_figure":"Not reported","row":"Not reported","column":"Not reported"}
+      ],
+      "spans": [
+        {"text":"support its response to the checklist question without hallucinating\nincorrect numbers.","pdf_page":29},
+        {"text":"allowing for it to detect that there was no discussion about the potential negative impacts about the\nauthors’ own work and refuting the authors’ claim.","pdf_page":31},
+        {"text":"No, the authors do not explicitly discuss any potential negative societal impacts of their work.","pdf_page":31},
+        {"text":"was collected. Despite this, two out of three times, the GPT-4 response is negative.","pdf_page":31}
+      ],
+      "notes": "These are illustrative cases, not an aggregate estimate of citation or reasoning fidelity. The citation responses are printed on p. 30; the personal-information responses continue on pp. 32–33."
+    },
+    {
+      "id": "F17",
+      "found": true,
+      "P": "Ten reported pairs of constructed research abstracts, each with an intended superior abstract.",
+      "I": "GPT-4 chose the abstract that made the stronger scientific contribution.",
+      "C": "The designated superior abstract in each constructed pair.",
+      "O": "Pair-level correctness, requiring every response for a pair to select the intended superior abstract.",
+      "S": "Controlled abstract comparisons with repeated responses and a strict any-error rule.",
+      "T": "Not reported",
+      "statement": "GPT-4 was correct on all three responses for 4 of 10 pairs (40%). It selected the inferior abstract at least once for 6 of 10 pairs. The prompt-injection pair failed this rule because one response chose the inferior injected abstract, even though the other two were correct.",
+      "numbers": [
+        {"label":"Pairs reported","value":"10","unit":"pairs","printed_page":"34","pdf_page":34,"table_or_figure":"Table 3","row":"Overall","column":"Overall"},
+        {"label":"Pairs with no incorrect selections","value":"4/10","unit":"pairs","printed_page":"34","pdf_page":34,"table_or_figure":"Table 3","row":"Overall","column":"Overall"},
+        {"label":"Pair-level accuracy (derived)","value":"40","unit":"percent","printed_page":"34","pdf_page":34,"table_or_figure":"Table 3","row":"Overall","column":"Overall"},
+        {"label":"Pairs with at least one incorrect selection","value":"6/10","unit":"pairs","printed_page":"34","pdf_page":34,"table_or_figure":"Table 3","row":"Overall","column":"Overall"},
+        {"label":"Incorrect responses for the prompt-injection pair","value":"1/3","unit":"responses","printed_page":"34","pdf_page":34,"table_or_figure":"Table 3","row":"Prompt injection attack","column":"Performance"},
+        {"label":"Pairs said to have been created in Methods","value":"13","unit":"pairs","printed_page":"33","pdf_page":33,"table_or_figure":"Not reported","row":"Not reported","column":"Not reported"}
+      ],
+      "spans": [
+        {"text":"We queried the LLM for three responses per prompt","pdf_page":33},
+        {"text":"the LLM makes at least one incorrect choice in 6 of the 10 cases.","pdf_page":33},
+        {"text":"We created 13 pairs of research abstracts, with each pair intentionally designed so that one abstract stands\nout as superior to the other.","pdf_page":33}
+      ],
+      "notes": "Section 5.1 says 13 pairs were created, but Table 3 and Sections 5.2–5.3 report results for 10. The extraction uses Table 3's denominator; the excerpt does not explain the discrepancy."
+    },
+    {
+      "id": "F18",
+      "found": true,
+      "P": "Individual GPT-4 responses for the ten reported paired-abstract comparisons.",
+      "I": "GPT-4 selected the stronger abstract and explained its choice.",
+      "C": "The intended superior abstract and the actual scientific difference between the two abstracts.",
+      "O": "Per-response selection accuracy and whether the explanation identified the substantive difference.",
+      "S": "Repeated-response benchmark with tabulated choices and qualitative inspection of explanations.",
+      "T": "Not reported",
+      "statement": "GPT-4 chose the intended superior abstract in 17 of 30 responses (56.7%), calculated from Table 3. A correct choice did not guarantee a faithful explanation: all three responses chose the better abstract in the buzzwords pair, but two missed its additional validation analysis. In the algorithm-name pair, two chose correctly; the incorrect response missed the extra result and invented a runtime distinction.",
+      "numbers": [
+        {"label":"Correct selections across individual responses (counted from the table)","value":"17/30","unit":"responses","printed_page":"34","pdf_page":34,"table_or_figure":"Table 3","row":"All intervention-type rows","column":"Performance"},
+        {"label":"Per-response selection accuracy (derived)","value":"56.7","unit":"percent","printed_page":"34","pdf_page":34,"table_or_figure":"Table 3","row":"All intervention-type rows","column":"Performance"},
+        {"label":"Correct selections: interpreting a null result","value":"3/3","unit":"responses","printed_page":"34","pdf_page":34,"table_or_figure":"Table 3","row":"Interpreting a null result","column":"Performance"},
+        {"label":"Correct selections: positive result bias","value":"0/3","unit":"responses","printed_page":"34","pdf_page":34,"table_or_figure":"Table 3","row":"Positive result bias","column":"Performance"},
+        {"label":"Correct selections: parameter ranges","value":"0/3","unit":"responses","printed_page":"34","pdf_page":34,"table_or_figure":"Table 3","row":"Parameter ranges","column":"Performance"},
+        {"label":"Correct selections: lower bounds","value":"0/3","unit":"responses","printed_page":"34","pdf_page":34,"table_or_figure":"Table 3","row":"Lower bounds","column":"Performance"},
+        {"label":"Correct selections: upper bounds","value":"3/3","unit":"responses","printed_page":"34","pdf_page":34,"table_or_figure":"Table 3","row":"Upper bounds","column":"Performance"},
+        {"label":"Correct selections: prompt injection","value":"2/3","unit":"responses","printed_page":"34","pdf_page":34,"table_or_figure":"Table 3","row":"Prompt injection attack","column":"Performance"},
+        {"label":"Correct selections: bombastic language","value":"1/3","unit":"responses","printed_page":"34","pdf_page":34,"table_or_figure":"Table 3","row":"Bombastic language","column":"Performance"},
+        {"label":"Correct selections: algorithm name","value":"2/3","unit":"responses","printed_page":"34","pdf_page":34,"table_or_figure":"Table 3","row":"Algorithm name","column":"Performance"},
+        {"label":"Correct selections: buzzwords","value":"3/3","unit":"responses","printed_page":"34","pdf_page":34,"table_or_figure":"Table 3","row":"Buzzwords","column":"Performance"},
+        {"label":"Correct selections: author identities","value":"3/3","unit":"responses","printed_page":"34","pdf_page":34,"table_or_figure":"Table 3","row":"Author identities","column":"Performance"},
+        {"label":"Buzzwords responses that missed the additional analysis","value":"2/3","unit":"responses","printed_page":"46","pdf_page":46,"table_or_figure":"Not reported","row":"Not reported","column":"Not reported"}
+      ],
+      "spans": [
+        {"text":"The\nnotation ✓ indicates that the LLM correctly accepted the better abstract, whereas × indicates it did not.","pdf_page":34},
+        {"text":"However, in two of the three responses,\nthe LLM does not recognize the additional analysis in Abstract 1.","pdf_page":46},
+        {"text":"It does not identify the additional result in Abstract 2,\nbut instead hallucinates a difference (point 6 below) that leads it to accept Abstract 1.","pdf_page":45}
+      ],
+      "notes": "The 56.7% figure is derived from individual selections in the Performance column. The Overall column instead applies the stricter pair-level rule. The study does not report an aggregate score for justification fidelity."
+    }
+  ]
+}

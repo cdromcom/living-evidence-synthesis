@@ -1,0 +1,3 @@
+```json
+{"who_is_right": "unclear", "failure_type": "value_outside_shown_passage", "reason": "The passage supports the caveat that the papers may already be in the LLMs' training corpus and could skew evaluations, but the parenthetical 'such as 2022-2023 conference submissions or widely circulated preprints' is not in the passage, which only says 'these papers', so the examples may come from earlier text the verifier was not shown or may have been added.", "fix": "Drop the parenthetical examples from the caveat, or send the preceding paragraph that defines 'these papers' to the verifier."}
+```

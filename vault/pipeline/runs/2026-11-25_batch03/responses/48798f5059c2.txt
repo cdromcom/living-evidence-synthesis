@@ -1,0 +1,60 @@
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "high-risk",
+      "quote": "This approach assumes that similarity to human reviews equals quality, which may not always be accurate as the quality control for human-written reviews is limited.",
+      "locator": "Section 4, p. 4",
+      "reason": "Agreement with human reviews measures alignment, but the study does not independently assess whether the generated critiques are technically correct or useful to authors."
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "some-concerns",
+      "quote": "Given a set of human “expert” reviews and two reviews, A and B, we ask GPT-4o (2024-11-20) to determine whether review A or B aligns better with the given expert reviews.",
+      "locator": "Section 4.2, p. 5",
+      "reason": "The arena uses one judge that is also a competing model, without reporting order controls or independent validation, but this concern does not explain the separately computed recommendation errors."
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "quote": "Regarding data, our dataset is restricted to papers from 2022 onwards from only ICLR and NeurIPS conferences within the machine learning and AI domain.",
+      "locator": "Limitations, p. 7",
+      "reason": "The held-out papers are relevant to the intended ML conference use case, but transfer to other venues, review formats, or disciplines was not tested."
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "some-concerns",
+      "quote": "OpenReviewer matches at least one human reviewer for 55.5% of its generated reviews and has an average recommendation error of 0.96.",
+      "locator": "Section 4.1, p. 4",
+      "reason": "The descriptive metrics support comparison on the 400 test papers, but the paper does not report paired uncertainty intervals for model differences or uncertainty intervals for arena win rates."
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "partial",
+      "quote": "The partial use of non-anonymized papers may also introduce information leakage concerns.",
+      "locator": "Limitations, p. 7",
+      "reason": "The paper reports a held-out test set, but it does not document cross-version deduplication or checks for prior exposure to the public papers and reviews."
+    },
+    {
+      "signal": "effect-size",
+      "rating": "partial",
+      "quote": "In contrast, GPT4o matches at least one reviewer only in 23.8% of reviews with a higher average recommendation error of 2.34.",
+      "locator": "Section 4.1, p. 4",
+      "reason": "The per-model metrics and pairwise win rates convey the magnitude of the observed differences, but paired effect estimates with uncertainty are not reported."
+    },
+    {
+      "signal": "registration",
+      "rating": "not-disclosed",
+      "quote": "none",
+      "locator": "none",
+      "reason": "The paper does not report a preregistration, registration identifier, or registry link."
+    },
+    {
+      "signal": "protocol",
+      "rating": "not-disclosed",
+      "quote": "none",
+      "locator": "none",
+      "reason": "The paper describes the methods and provides prompts and hyperparameters, but does not identify an available study protocol."
+    }
+  ]
+}

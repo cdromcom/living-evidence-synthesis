@@ -1,0 +1,40 @@
+```json
+{"checks": [
+  {"node": "E-F12", "claims": [
+    {"claim": "The comparison was run on 1,000 ICLR 2023 papers", "verdict": "supported", "words": "A subset of 1,000 papers from ICLR 2023 was selected"},
+    {"claim": "GAR scores correlated with human scores more strongly than those of four AI baselines", "verdict": "supported", "words": "Extraction note: \"all baseline polygons lie strictly inside GAR's polygon\". This is a visual reading of Figure 4. The baseline values are unreadable and are not extracted, and the node's quote says nothing about baselines."},
+    {"claim": "Pearson r = 0.78 for presentation", "verdict": "supported", "words": "GAR Presentation Pearson r, 0.78 (Figure 4)"},
+    {"claim": "Pearson r = 0.72 for soundness", "verdict": "supported", "words": "GAR Soundness Pearson r, 0.72 (Figure 4)"},
+    {"claim": "Pearson r = 0.62 for contribution", "verdict": "supported", "words": "GAR Contribution Pearson r, 0.62 (Figure 4)"}
+  ], "overall": "pass", "fix": "Optional: the quote shows only that GAR's correlations are high, not that they exceed the baselines. If the node keeps the baseline comparison, mention that it rests on a visual reading of the Figure 4 radar plot."},
+
+  {"node": "E-F10", "claims": [
+    {"claim": "The results are for NeurIPS 2023 with GAR> predicting acceptance", "verdict": "supported", "words": "Table 6 rows \"Novice Reviewers>\", \"Intermediate Reviewers>\", \"Expert Reviewers>\", column NeurIPS"},
+    {"claim": "Balanced accuracy 0.59 with novice personas", "verdict": "supported", "words": "Novice Reviewers> NeurIPS Bal Acc / F1: 0.59±0.05 / 0.56±0.05"},
+    {"claim": "Balanced accuracy 0.62 with intermediate personas", "verdict": "supported", "words": "Intermediate Reviewers> NeurIPS: 0.62±0.05 / 0.59±0.05"},
+    {"claim": "Balanced accuracy 0.66 with expert personas", "verdict": "supported", "words": "Expert Reviewers> NeurIPS: 0.66±0.05 / 0.61±0.03"},
+    {"claim": "Using OpenReview confidence scores raised balanced accuracy to 0.68", "verdict": "supported", "words": "GAR> (genuine expertise) NeurIPS Bal Acc 0.68±0.05. The extraction comparator is \"genuine OpenReview confidence/expertise scores\"."}
+  ], "overall": "pass", "fix": ""},
+
+  {"node": "E-F1", "claims": [
+    {"claim": "The benchmark used 200 papers", "verdict": "supported", "words": "Pairwise preference experiment sample, 200 papers"},
+    {"claim": "A GPT judge made the preference judgments", "verdict": "supported", "words": "\"based on GPT-4 preferences\" (Figure 2 caption); \"we use GPT-4o to evaluate the generated reviews\""},
+    {"claim": "GAR was preferred to human OpenReview reviews in 56% of head-to-head comparisons", "verdict": "supported", "words": "Win rate, row GAR, column Human: 0.56. Win rate is defined as the fraction of direct comparisons in which the row source was preferred."},
+    {"claim": "GAR won 62% to 80% of its comparisons with each of four AI reviewers", "verdict": "supported", "words": "GAR vs AI-Scientist 0.62, ReviewerGPT 0.65, AI-Review 0.77, OpenReviewer 0.80"}
+  ], "overall": "pass", "fix": ""},
+
+  {"node": "E-F4", "claims": [
+    {"claim": "Evaluation was against recorded acceptance decisions for NeurIPS 2023, ICLR 2022 and ICLR 2023", "verdict": "supported", "words": "P: held-out submissions from NeurIPS 2023, ICLR 2022 and ICLR 2023, evaluated against recorded conference decisions"},
+    {"claim": "GAR> led the listed models", "verdict": "supported", "words": "Extraction statement: \"GAR> had the highest balanced accuracy and F1 in Table 3 for all three datasets\". Compared with Table 3 rows (Human* 0.66 and 0.49; vanilla GAR 0.64, 0.68, 0.66), GAR> is highest on both metrics."},
+    {"claim": "GAR> balanced accuracy of 0.68, 0.71 and 0.70", "verdict": "supported", "words": "GAR> Table 3: 0.68±0.05, 0.71±0.04, 0.70±0.05"},
+    {"claim": "GAR> F1 of 0.62, 0.67 and 0.69", "verdict": "supported", "words": "GAR> Table 3: 0.62±0.05, 0.67±0.06, 0.69±0.05"}
+  ], "overall": "pass", "fix": "Optional: add that these are GPT-4o-mini results and that vanilla GAR scored below Human* on NeurIPS balanced accuracy (0.64 vs 0.66). \"Led the listed models\" is true for GAR> only."},
+
+  {"node": "E-F2", "claims": [
+    {"claim": "The evaluation used 200 papers", "verdict": "supported", "words": "P: 200 research papers with two anonymous reviews per paper from OpenReview"},
+    {"claim": "A GPT judge ranked the sources", "verdict": "supported", "words": "Table 1: \"Preference ranking of reviewers based on GPT-4 evaluators\""},
+    {"claim": "GAR ranked first out of six sources, ahead of human OpenReview reviews", "verdict": "supported", "words": "\"GAR leads with a score of 0.684, outperforming the human reviewer at 0.523\"; the table lists six rows"},
+    {"claim": "Bradley-Terry scores were 0.684 for GAR and 0.523 for human reviews", "verdict": "supported", "words": "GAR 0.684; Human 0.523 (Table 1)"}
+  ], "overall": "pass", "fix": ""}
+]}
+```

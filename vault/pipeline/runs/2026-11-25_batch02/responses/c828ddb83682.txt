@@ -1,0 +1,29 @@
+```json
+{"ratings": [
+{"signal": "construct-validity", "rating": "high-risk", "quote": "The evaluators were asked which of the two reviews for each paper they preferred.", "locator": "3 Review Evaluation Methods, PDF p. 4"},
+{"signal": "internal-validity", "rating": "high-risk", "quote": "The process is repeated using GPT-4 as the expert evaluator.", "locator": "2 Review Systems, PDF p. 4, Fig 3"},
+{"signal": "external-validity", "rating": "high-risk", "quote": "five expert evaluators were provided with 150 papers together with two anonymous reviews for each paper.", "locator": "3 Review Evaluation Methods, PDF p. 4"},
+{"signal": "statistical-rigor", "rating": "high-risk", "quote": "Each paper was randomly assigned two reviewers from the list of five potential reviewers", "locator": "3 Review Evaluation Methods, PDF p. 4, Table 1"},
+{"signal": "reproducibility", "rating": "high-risk", "quote": "The supplementary materials consist of 20 Appendices including dataset details, user interface and feedback, prompts, example papers, review questions and scores, evaluation results, and code.", "locator": "1 Introduction, PDF p. 2"},
+{"signal": "baseline-adequacy", "rating": "partial", "quote": "Human, GPT-4 (Turbo-2024-04-09), Claude 3 Opus, Gemini Pro (Bard), and Command R+.", "locator": "3 Review Evaluation Methods, PDF p. 4"},
+{"signal": "human-baseline", "rating": "partial", "quote": "The human reviews were obtained from OpenReview submissions.", "locator": "3 Review Evaluation Methods, PDF p. 4"},
+{"signal": "train-dev-test", "rating": "not-addressed", "quote": "We generate three datasets by data augmentation applied to the original competition training dataset", "locator": "Appendix N, PDF p. 38"},
+{"signal": "ablation-experiments", "rating": "addressed", "quote": "P1, P2, P3, P4, P5 ablate the increasing documents used in the GPT-4 context prompt.", "locator": "Appendix D, PDF p. 13, Fig 14"},
+{"signal": "prompt-engineering", "rating": "partial", "quote": "Theoretical and technical mistakes, metrics, related work, over-claiming, insufficient ablations, lack of comparisons and limitations, are added by prompting the LLM as shown in Table 6 (Appendix H).", "locator": "3 Review Evaluation Methods, PDF p. 6"},
+{"signal": "confidence-intervals", "rating": "partial", "quote": "Average and standard deviation scores of the human reviewers and LLM review", "locator": "Appendix D, PDF p. 13, Fig 14"},
+{"signal": "chance-corrected-metrics", "rating": "not-addressed", "quote": "none", "locator": "PDF p. 4"},
+{"signal": "multiple-comparisons", "rating": "not-addressed", "quote": "none", "locator": "PDF p. 4"},
+{"signal": "data-leakage", "rating": "not-addressed", "quote": "none", "locator": "PDF p. 4"},
+{"signal": "statistical-power", "rating": "not-addressed", "quote": "none", "locator": "PDF p. 4"},
+{"signal": "effect-size", "rating": "partial", "quote": "With the context of the entire paper text and the conference review form (P1), the LLM has an average recommendation of 7.21, higher than the human reviewers.", "locator": "Appendix D, PDF p. 13"},
+{"signal": "exact-p-values", "rating": "not-addressed", "quote": "none", "locator": "PDF p. 5"},
+{"signal": "spin", "rating": "not-addressed", "quote": "Our methods offer novel approaches to automating academic reviews, improving upon traditional reviews.", "locator": "6 Conclusions, PDF p. 7"},
+{"signal": "registration", "rating": "not-disclosed", "quote": "none", "locator": "PDF p. 1"},
+{"signal": "protocol", "rating": "not-disclosed", "quote": "none", "locator": "PDF p. 1"},
+{"signal": "ethical-approval", "rating": "not-disclosed", "quote": "none", "locator": "PDF p. 4"},
+{"signal": "funding-disclosure", "rating": "not-disclosed", "quote": "none", "locator": "PDF p. 7"},
+{"signal": "coi-disclosure", "rating": "not-disclosed", "quote": "none", "locator": "PDF p. 7"},
+{"signal": "code-check", "rating": "partial", "quote": "Listing 1: Compute win rate matrix from preferences.", "locator": "Appendix P, PDF p. 40"},
+{"signal": "data-repo-check", "rating": "partial", "quote": "We review arXiv papers and make the reviews and scores publicly available online.", "locator": "1 Introduction, PDF p. 2"}
+]}
+```

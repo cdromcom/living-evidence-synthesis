@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F14",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop does not identify temperature=1.0 and top_p=1.0 as GPT-4 defaults or show the page number.",
+      "reason": "The full highlighted quote matches, shows both tested ranges and selected values, and states that the selected settings marginally outperformed the other tested choices."
+    }
+  ]
+}

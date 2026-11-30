@@ -1,0 +1,314 @@
+{"paper": {"title": "AI-Driven Review Systems: Evaluating LLMs in Scalable and Bias-Aware Academic Reviews", "authors": "Keith Tyser, Ben Segev, Gaston Longhitano, Xin-Yu Zhang, Zachary Meeks, Jason Lee, Uday Garg, Nicholas Belsten, Avi Shporer, Madeleine Udell, Dov Te'eni, Iddo Drori", "year": "2024", "venue": "arXiv", "doi": "", "version": "preprint v1"},
+ "questions": [
+   {"id": "Q1", "original_wording": "We evaluate the alignment of automatic paper reviews with human reviews using an arena of human preferences by pairwise comparisons.", "kind": "statement", "section": "Abstract", "pdf_page": 1, "reframed": "How do LLM-generated peer reviews compare to human-generated peer reviews in quality?"},
+   {"id": "Q2", "original_wording": "Gathering human preference may be time-consuming; therefore, we also use an LLM to automatically evaluate reviews to increase sample efficiency while reducing bias.", "kind": "statement", "section": "Abstract", "pdf_page": 1, "reframed": "How well can LLMs automatically evaluate and rank peer reviews compared to human evaluators?"},
+   {"id": "Q3", "original_wording": "In addition to evaluating human and LLM preferences among LLM reviews, we fine-tune an LLM to predict human preferences, predicting which reviews humans will prefer in a head-to-head battle between LLMs.", "kind": "statement", "section": "Abstract", "pdf_page": 1, "reframed": "How well can a fine-tuned LLM predict human preferences between pairwise LLM responses?"},
+   {"id": "Q4", "original_wording": "We artificially introduce errors into papers and analyze the LLM’s responses to identify limitations, use adaptive review questions, meta prompting, role-playing, integrate visual and textual analysis, use venue-specific reviewing materials, and predict human preferences, improving upon the limitations of the traditional review processes.", "kind": "statement", "section": "Abstract", "pdf_page": 1, "reframed": "How well can LLMs identify errors in research reports?"},
+   {"id": "Q5", "original_wording": "We mitigate the risks of misuse, inflated review scores, overconfident ratings, and skewed score distributions by augmenting the LLM with multiple documents, including the review form, reviewer guide, code of ethics and conduct, area chair guidelines, and previous year statistics, by finding which errors and shortcomings of the paper may be detected by automated reviews, and evaluating pairwise reviewer preferences.", "kind": "statement", "section": "Abstract", "pdf_page": 1, "reframed": "How accurately do LLM-generated review scores align with human review scores when augmented with venue-specific reviewing documents?"},
+   {"id": "Q6", "original_wording": "Four evaluation methods: (i) Human evaluation; (ii) Automatic LLM evaluation; (iii) Automatic LLM prediction of human preferences; and (iv) Automatic discovery of LLM review limitations, using synthesis and analysis to map errors and shortcomings in LLM based reviewing.", "kind": "statement", "section": "Introduction", "pdf_page": 2, "reframed": "How well can LLMs review research reports and detect errors, and how do human and automated evaluations of LLM reviews compare?"},
+   {"id": "Q7", "original_wording": "User feedback: Evaluating quality and trustworthiness.", "kind": "statement", "section": "Introduction", "pdf_page": 2, "reframed": "How do users rate the quality and trustworthiness of LLM-generated peer reviews?"}
+ ],
+ "findings": [
+   {"id": "F1", "tier": "primary", "tier_reason": "Directly compares LLM and human peer review quality via human preference Bradley-Terry rankings.", "answers_QUE": ["Q1", "Q6"], "supports": [], "section": "Results", "statement": "Across 150 OpenReview papers judged via pairwise comparisons by 5 human experts, GPT-4 Turbo ranked first with a Bradley-Terry score of 0.558, ahead of Human reviewers (0.501), Command R+ (0.277), Claude 3 Opus (0.000), and Gemini Pro (Bard) (-0.522).", "P": "150 OpenReview submissions evaluated by 5 expert evaluators", "I": "LLM-generated peer reviews from GPT-4 Turbo (April 9, 2024), Command R+, Claude 3 Opus, and Gemini Pro (Bard)", "C": "Human peer reviews from OpenReview submissions", "O": "Bradley-Terry preference score and ranking from blind pairwise human evaluations", "S": "Randomized pairwise comparison (Reviewer Arena)", "T": "Not reported",
+     "numbers": [
+       {"label": "Number of papers", "value": "150", "unit": "papers", "pdf_page": 4, "table_or_figure": "Text", "row": "", "column": ""},
+       {"label": "Number of human expert evaluators", "value": "5", "unit": "evaluators", "pdf_page": 4, "table_or_figure": "Text", "row": "", "column": ""},
+       {"label": "GPT-4 Turbo Bradley-Terry score", "value": "0.558", "unit": "BT coefficient", "pdf_page": 5, "table_or_figure": "Table 1", "row": "1 GPT-4 Turbo (April 9, 2024)", "column": "Score"},
+       {"label": "Human Bradley-Terry score", "value": "0.501", "unit": "BT coefficient", "pdf_page": 5, "table_or_figure": "Table 1", "row": "2 Human", "column": "Score"},
+       {"label": "Command R+ Bradley-Terry score", "value": "0.277", "unit": "BT coefficient", "pdf_page": 5, "table_or_figure": "Table 1", "row": "3 Command R+", "column": "Score"},
+       {"label": "Claude 3 Opus Bradley-Terry score", "value": "0.000", "unit": "BT coefficient", "pdf_page": 5, "table_or_figure": "Table 1", "row": "4 Claude 3 Opus", "column": "Score"},
+       {"label": "Gemini Pro (Bard) Bradley-Terry score", "value": "-0.522", "unit": "BT coefficient", "pdf_page": 5, "table_or_figure": "Table 1", "row": "5 Gemini Pro (Bard)", "column": "Score"}
+     ],
+     "spans": [
+       {"text": "To evaluate the quality of the LLM-generated reviews, five expert evaluators were provided with 150 papers together with two anonymous reviews for each paper.", "pdf_page": 4},
+       {"text": "1 GPT-4 Turbo (April 9, 2024) 0.558", "pdf_page": 5},
+       {"text": "2 Human 0.501", "pdf_page": 5},
+       {"text": "3 Command R+ 0.277", "pdf_page": 5},
+       {"text": "4 Claude 3 Opus 0.000", "pdf_page": 5},
+       {"text": "5 Gemini Pro (Bard) -0.522", "pdf_page": 5}
+     ],
+     "multi_page": true, "confidence": "high", "notes": "Claude 3 Opus is constrained at 0.000 as the reference coefficient; confidence intervals and p-values are not reported."},
+   {"id": "F2", "tier": "primary", "tier_reason": "Reports the underlying head-to-head human preference win rates among LLM and human reviewers.", "answers_QUE": ["Q1", "Q6"], "supports": ["F1"], "section": "Results", "statement": "In human pairwise preferences, Human reviewers beat GPT-4 Turbo with a win rate of 0.73 (versus 0.27), Command R+ at 0.53, and Gemini Pro at 0.80 while losing to Claude 3 Opus at 0.33, whereas GPT-4 Turbo beat Claude 3 Opus at 0.73, Command R+ at 0.67, and Gemini Pro at 0.80.", "P": "150 OpenReview submissions evaluated by 5 expert evaluators", "I": "LLM-generated peer reviews (GPT-4 Turbo, Claude 3 Opus, Command R+, Gemini Pro)", "C": "Human peer reviews from OpenReview submissions and other LLMs", "O": "Pairwise win rate based on human evaluator preferences", "S": "Randomized pairwise comparison (Reviewer Arena)", "T": "Not reported",
+     "numbers": [
+       {"label": "Human vs GPT-4 Turbo win rate", "value": "0.73", "unit": "proportion", "pdf_page": 4, "table_or_figure": "Figure 4", "row": "human", "column": "gpt4"},
+       {"label": "GPT-4 Turbo vs Human win rate", "value": "0.27", "unit": "proportion", "pdf_page": 4, "table_or_figure": "Figure 4", "row": "gpt4", "column": "human"},
+       {"label": "Human vs Command R+ win rate", "value": "0.53", "unit": "proportion", "pdf_page": 4, "table_or_figure": "Figure 4", "row": "human", "column": "commandr"},
+       {"label": "Human vs Gemini Pro win rate", "value": "0.80", "unit": "proportion", "pdf_page": 4, "table_or_figure": "Figure 4", "row": "human", "column": "geminipro"},
+       {"label": "Human vs Claude 3 Opus win rate", "value": "0.33", "unit": "proportion", "pdf_page": 4, "table_or_figure": "Figure 4", "row": "human", "column": "claude3"},
+       {"label": "GPT-4 Turbo vs Claude 3 Opus win rate", "value": "0.73", "unit": "proportion", "pdf_page": 4, "table_or_figure": "Figure 4", "row": "gpt4", "column": "claude3"},
+       {"label": "GPT-4 Turbo vs Command R+ win rate", "value": "0.67", "unit": "proportion", "pdf_page": 4, "table_or_figure": "Figure 4", "row": "gpt4", "column": "commandr"},
+       {"label": "GPT-4 Turbo vs Gemini Pro win rate", "value": "0.80", "unit": "proportion", "pdf_page": 4, "table_or_figure": "Figure 4", "row": "gpt4", "column": "geminipro"}
+     ],
+     "spans": [
+       {"text": "Figure 4: Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on human preferences.", "pdf_page": 4}
+     ],
+     "multi_page": false, "confidence": "high", "notes": "Other LLM-vs-LLM win rates in Figure 4: Command R+ vs Gemini Pro 0.87, Claude 3 vs Command R+ 0.53, Gemini Pro vs Claude 3 0.67; human beat GPT-4 head-to-head despite ranking second in overall BT score."},
+   {"id": "F3", "tier": "primary", "tier_reason": "Directly evaluates automatic LLM-based pairwise ranking of peer reviews against human rankings.", "answers_QUE": ["Q2", "Q6"], "supports": [], "section": "Results", "statement": "When GPT-4 Turbo automatically judged pairwise review comparisons across the 150 papers, it ranked GPT-4 Turbo first with a Bradley-Terry score of 0.179, followed by Human reviewers (0.119), Claude 3 Opus (0.000), Gemini Pro (Bard) (-0.819), and Command R+ (-1.267).", "P": "150 OpenReview submissions", "I": "GPT-4 Turbo as automatic pairwise review evaluator judging GPT-4 Turbo (April 9, 2024), Claude 3 Opus, Gemini Pro (Bard), Command R+, and Human reviews", "C": "Human evaluator Bradley-Terry rankings (Table 1) and Human peer reviews", "O": "Bradley-Terry preference score and ranking from GPT-4 Turbo evaluations", "S": "Automated pairwise comparison (Reviewer Arena)", "T": "Not reported",
+     "numbers": [
+       {"label": "Number of papers", "value": "150", "unit": "papers", "pdf_page": 4, "table_or_figure": "Text", "row": "", "column": ""},
+       {"label": "GPT-4 Turbo Bradley-Terry score (LLM judge)", "value": "0.179", "unit": "BT coefficient", "pdf_page": 5, "table_or_figure": "Table 2", "row": "1 GPT-4 Turbo (April 9, 2024)", "column": "Score"},
+       {"label": "Human Bradley-Terry score (LLM judge)", "value": "0.119", "unit": "BT coefficient", "pdf_page": 5, "table_or_figure": "Table 2", "row": "2 Human", "column": "Score"},
+       {"label": "Claude 3 Opus Bradley-Terry score (LLM judge)", "value": "0.000", "unit": "BT coefficient", "pdf_page": 5, "table_or_figure": "Table 2", "row": "3 Claude 3 Opus", "column": "Score"},
+       {"label": "Gemini Pro (Bard) Bradley-Terry score (LLM judge)", "value": "-0.819", "unit": "BT coefficient", "pdf_page": 5, "table_or_figure": "Table 2", "row": "4 Gemini Pro (Bard)", "column": "Score"},
+       {"label": "Command R+ Bradley-Terry score (LLM judge)", "value": "-1.267", "unit": "BT coefficient", "pdf_page": 5, "table_or_figure": "Table 2", "row": "5 Command R+", "column": "Score"}
+     ],
+     "spans": [
+       {"text": "Inspired by autoevaluation we repeat our evaluation using GPT-4 for providing preferences. Figure 5 and in Table 2.", "pdf_page": 5},
+       {"text": "1 GPT-4 Turbo (April 9, 2024) 0.179", "pdf_page": 5},
+       {"text": "2 Human 0.119", "pdf_page": 5},
+       {"text": "3 Claude 3 Opus 0.000", "pdf_page": 5},
+       {"text": "4 Gemini Pro (Bard) -0.819", "pdf_page": 5},
+       {"text": "5 Command R+ -1.267", "pdf_page": 5}
+     ],
+     "multi_page": true, "confidence": "high", "notes": "Top two ranks match human evaluation (GPT-4 Turbo, Human), but Command R+ dropped from rank 3 under human judges to rank 5 under GPT-4; text mentions PPI++ but does not clarify whether Table 2 reports raw GPT-4 BT or PPI++ estimates."},
+   {"id": "F4", "tier": "primary", "tier_reason": "Reports the pairwise win rates from GPT-4 Turbo automatic evaluation of reviews.", "answers_QUE": ["Q2", "Q6"], "supports": ["F3"], "section": "Results", "statement": "Under GPT-4 Turbo as automatic evaluator, Human reviewers beat GPT-4 Turbo with a win rate of 0.60 (versus 0.40), Claude 3 Opus at 0.53, Command R+ at 0.60, and Gemini Pro at 0.80, whereas GPT-4 Turbo beat Claude 3 Opus at 0.67, Command R+ at 0.73, and Gemini Pro at 0.80.", "P": "150 OpenReview submissions", "I": "GPT-4 Turbo as automatic pairwise review evaluator", "C": "Human evaluator pairwise win rates (Figure 4) and pairwise competing reviewers", "O": "Pairwise win rate based on GPT-4 Turbo preferences", "S": "Automated pairwise comparison (Reviewer Arena)", "T": "Not reported",
+     "numbers": [
+       {"label": "Human vs GPT-4 Turbo win rate (LLM judge)", "value": "0.60", "unit": "proportion", "pdf_page": 5, "table_or_figure": "Figure 5", "row": "human", "column": "gpt4"},
+       {"label": "GPT-4 Turbo vs Human win rate (LLM judge)", "value": "0.40", "unit": "proportion", "pdf_page": 5, "table_or_figure": "Figure 5", "row": "gpt4", "column": "human"},
+       {"label": "Human vs Claude 3 Opus win rate (LLM judge)", "value": "0.53", "unit": "proportion", "pdf_page": 5, "table_or_figure": "Figure 5", "row": "human", "column": "claude3"},
+       {"label": "Human vs Command R+ win rate (LLM judge)", "value": "0.60", "unit": "proportion", "pdf_page": 5, "table_or_figure": "Figure 5", "row": "human", "column": "commandr"},
+       {"label": "Human vs Gemini Pro win rate (LLM judge)", "value": "0.80", "unit": "proportion", "pdf_page": 5, "table_or_figure": "Figure 5", "row": "human", "column": "geminipro"},
+       {"label": "GPT-4 Turbo vs Claude 3 Opus win rate (LLM judge)", "value": "0.67", "unit": "proportion", "pdf_page": 5, "table_or_figure": "Figure 5", "row": "gpt4", "column": "claude3"},
+       {"label": "GPT-4 Turbo vs Command R+ win rate (LLM judge)", "value": "0.73", "unit": "proportion", "pdf_page": 5, "table_or_figure": "Figure 5", "row": "gpt4", "column": "commandr"},
+       {"label": "GPT-4 Turbo vs Gemini Pro win rate (LLM judge)", "value": "0.80", "unit": "proportion", "pdf_page": 5, "table_or_figure": "Figure 5", "row": "gpt4", "column": "geminipro"}
+     ],
+     "spans": [
+       {"text": "Figure 5: Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on GPT 4 Turbo preferences.", "pdf_page": 5}
+     ],
+     "multi_page": false, "confidence": "high", "notes": "Other LLM-vs-LLM win rates in Figure 5: Claude 3 vs Command R+ 0.93, Claude 3 vs Gemini Pro 0.67, Gemini Pro vs Command R+ 0.73."},
+   {"id": "F5", "tier": "primary", "tier_reason": "Directly evaluates how augmenting GPT-4 with venue-specific reviewing documents aligns overall recommendation scores with human reviewers.", "answers_QUE": ["Q5"], "supports": [], "section": "Appendix D", "statement": "Human reviewers averaged an overall recommendation score of 5.88 (SD 1.61), whereas GPT-4 gave higher scores under P1 (7.21, SD 1.03), P2 (7.58), and P3 (7.62), dropped to 4.61 when area chair guidelines were added (P4), and reached 5.56 when previous year's conference statistics were added (P5).", "P": "Academic conference papers (exact sample size and venue not explicitly stated in Appendix D)", "I": "GPT-4 prompted with cumulative venue documents: P1 (paper + review form), P2 (+ reviewer guide), P3 (+ code of ethics and conduct), P4 (+ area chair guidelines), P5 (+ previous year's conference statistics)", "C": "Human reviewers", "O": "Mean and standard deviation of overall recommendation score", "S": "In-context prompt ablation study", "T": "Not reported",
+     "numbers": [
+       {"label": "Human mean recommendation score", "value": "5.88", "unit": "score", "pdf_page": 13, "table_or_figure": "Figure 14", "row": "Recommendation", "column": "Human"},
+       {"label": "Human recommendation score SD", "value": "1.61", "unit": "SD", "pdf_page": 13, "table_or_figure": "Text", "row": "", "column": ""},
+       {"label": "GPT-4 P1 mean recommendation score", "value": "7.21", "unit": "score", "pdf_page": 13, "table_or_figure": "Figure 14", "row": "Recommendation", "column": "P1: P+RF"},
+       {"label": "GPT-4 P1 recommendation score SD", "value": "1.03", "unit": "SD", "pdf_page": 13, "table_or_figure": "Text", "row": "", "column": ""},
+       {"label": "GPT-4 P2 mean recommendation score", "value": "7.58", "unit": "score", "pdf_page": 13, "table_or_figure": "Figure 14", "row": "Recommendation", "column": "P2: RG+P+RF"},
+       {"label": "GPT-4 P3 mean recommendation score", "value": "7.62", "unit": "score", "pdf_page": 13, "table_or_figure": "Figure 14", "row": "Recommendation", "column": "P3: RG+CE+CC+P+RF"},
+       {"label": "GPT-4 P4 mean recommendation score", "value": "4.61", "unit": "score", "pdf_page": 13, "table_or_figure": "Figure 14", "row": "Recommendation", "column": "P4: AC+RG+CE+CC+P+RF"},
+       {"label": "GPT-4 P5 mean recommendation score", "value": "5.56", "unit": "score", "pdf_page": 13, "table_or_figure": "Figure 14", "row": "Recommendation", "column": "P5: S+AC+RG+CE+CC+P+RF"}
+     ],
+     "spans": [
+       {"text": "The human reviewers have an average recommendation score of 5.88, with a standard deviation 1.61.", "pdf_page": 13},
+       {"text": "With the context of the entire paper text and the conference review form (P1), the LLM has an average recommendation of 7.21, higher than the human reviewers. The standard deviation of 1.03 is less than that of the human reviewers.", "pdf_page": 13},
+       {"text": "Adding the reviewer guide to the context (P2) slightly increases the recommendation score to 7.58.", "pdf_page": 13},
+       {"text": "With the addition of the code of ethics and code of conduct to the context (P3), the recommendation score slightly increases to 7.62, similar to P2, and the standard deviation remains the same.", "pdf_page": 13},
+       {"text": "After adding guidelines for the area chair (P4), the recommendation score decreases to 4.61, indicating that this context makes the LLM more critical or stringent in its evaluations due to the knowledge of expected outcomes.", "pdf_page": 13},
+       {"text": "Figure 14: Ablation of in-context LLM review scores: Average and standard deviation scores of the human reviewers and LLM review for paper correctness, technical novelty and significance, empirical novelty and significance, overall recommendation score, and confidence.", "pdf_page": 13}
+     ],
+     "multi_page": false, "confidence": "high", "notes": "Numeric SDs for P2–P5 are not given in the prose; the P5 mean (5.56) and Human mean (5.88) in Figure 14 differ slightly from Figure 31 on page 36 (5.58 and 5.92)."},
+   {"id": "F6", "tier": "secondary", "tier_reason": "Provides sub-dimension review scores (correctness, novelty, confidence) supporting interpretation of the in-context ablation in F5.", "answers_QUE": ["Q5"], "supports": ["F5"], "section": "Appendix D", "statement": "In the in-context ablation, GPT-4 with all documents (P5) averaged 2.91 for correctness, 2.94 for technical novelty, 2.94 for empirical novelty, and 3.84 for confidence, compared with human averages of 3.18, 2.52, 2.56, and 3.57, respectively.", "P": "Academic conference papers (sample size not reported)", "I": "GPT-4 with all venue context documents (P5)", "C": "Human reviewers (and GPT-4 contexts P1–P4)", "O": "Mean scores for correctness, technical novelty and significance, empirical novelty and significance, and confidence", "S": "In-context prompt ablation study", "T": "Not reported",
+     "numbers": [
+       {"label": "GPT-4 P5 mean correctness", "value": "2.91", "unit": "score", "pdf_page": 13, "table_or_figure": "Figure 14", "row": "Correctness", "column": "P5: S+AC+RG+CE+CC+P+RF"},
+       {"label": "GPT-4 P5 mean technical novelty", "value": "2.94", "unit": "score", "pdf_page": 13, "table_or_figure": "Figure 14", "row": "Tech. Novelty", "column": "P5: S+AC+RG+CE+CC+P+RF"},
+       {"label": "GPT-4 P5 mean empirical novelty", "value": "2.94", "unit": "score", "pdf_page": 13, "table_or_figure": "Figure 14", "row": "Emp. Novelty", "column": "P5: S+AC+RG+CE+CC+P+RF"},
+       {"label": "GPT-4 P5 mean confidence", "value": "3.84", "unit": "score", "pdf_page": 13, "table_or_figure": "Figure 14", "row": "Confidence", "column": "P5: S+AC+RG+CE+CC+P+RF"},
+       {"label": "Human mean correctness", "value": "3.18", "unit": "score", "pdf_page": 13, "table_or_figure": "Figure 14", "row": "Correctness", "column": "Human"},
+       {"label": "Human mean technical novelty", "value": "2.52", "unit": "score", "pdf_page": 13, "table_or_figure": "Figure 14", "row": "Tech. Novelty", "column": "Human"},
+       {"label": "Human mean empirical novelty", "value": "2.56", "unit": "score", "pdf_page": 13, "table_or_figure": "Figure 14", "row": "Emp. Novelty", "column": "Human"},
+       {"label": "Human mean confidence", "value": "3.57", "unit": "score", "pdf_page": 13, "table_or_figure": "Figure 14", "row": "Confidence", "column": "Human"}
+     ],
+     "spans": [
+       {"text": "Figure 14: Ablation of in-context LLM review scores: Average and standard deviation scores of the human reviewers and LLM review for paper correctness, technical novelty and significance, empirical novelty and significance, overall recommendation score, and confidence.", "pdf_page": 13}
+     ],
+     "multi_page": false, "confidence": "high", "notes": "Across P1–P4 in Figure 14, GPT-4 confidence remained elevated at 3.80–3.86; values in Figure 14 differ slightly from the means shown in Figures 30–31 (p. 36)."},
+   {"id": "F7", "tier": "primary", "tier_reason": "Evaluates whether augmenting GPT-4 with all venue documents mitigates skewed score distributions and overconfident ratings.", "answers_QUE": ["Q5"], "supports": [], "section": "Appendix L", "statement": "In the full score distribution comparison, GPT-4 (P5) had a mean overall recommendation of 5.58 versus 5.92 for human reviewers with similar distribution shapes, while GPT-4 confidence was skewed higher with a mean of 3.85 versus 3.67 for human reviewers.", "P": "Academic conference papers (sample size not reported)", "I": "GPT-4 with all venue context documents (P5)", "C": "Human reviewers", "O": "Score distributions and means for overall recommendation and confidence", "S": "Observational score distribution comparison", "T": "Not reported",
+     "numbers": [
+       {"label": "GPT-4 P5 mean overall recommendation", "value": "5.58", "unit": "score", "pdf_page": 36, "table_or_figure": "Figure 31", "row": "Overall Recommendation", "column": "LLM"},
+       {"label": "Human mean overall recommendation", "value": "5.92", "unit": "score", "pdf_page": 36, "table_or_figure": "Figure 31", "row": "Overall Recommendation", "column": "Human"},
+       {"label": "GPT-4 P5 mean confidence", "value": "3.85", "unit": "score", "pdf_page": 36, "table_or_figure": "Figure 31", "row": "Confidence", "column": "LLM"},
+       {"label": "Human mean confidence", "value": "3.67", "unit": "score", "pdf_page": 36, "table_or_figure": "Figure 31", "row": "Confidence", "column": "Human"}
+     ],
+     "spans": [
+       {"text": "Figures 30 and 31 show that GPT-4 P5 score distributions are similar to human scores for correctness, technical and empirical novelty, and significance; however, they are skewed to higher values compared with the human distributions for confidence.", "pdf_page": 36},
+       {"text": "Figure 31: Comparison of score distributions of human reviews and GPT-4 with all documents (P5) for overall recommendation and confidence.", "pdf_page": 36}
+     ],
+     "multi_page": false, "confidence": "high", "notes": "Means printed in Figure 31 (5.58 vs 5.92; 3.85 vs 3.67) differ slightly from Figure 14 on page 13 (5.56 vs 5.88; 3.84 vs 3.57) without explanation."},
+   {"id": "F8", "tier": "secondary", "tier_reason": "Reports sub-dimension score distribution means complementing the overall score distribution comparison in F7.", "answers_QUE": ["Q5"], "supports": ["F7"], "section": "Appendix L", "statement": "In the sub-dimension score distribution plots, GPT-4 (P5) had similar distributions to humans with means of 2.81 versus 3.22 for correctness, 2.83 versus 2.64 for technical novelty and significance, and 2.86 versus 2.67 for empirical novelty and significance.", "P": "Academic conference papers (sample size not reported)", "I": "GPT-4 with all venue context documents (P5)", "C": "Human reviewers", "O": "Score distributions and means for correctness, technical novelty and significance, and empirical novelty and significance", "S": "Observational score distribution comparison", "T": "Not reported",
+     "numbers": [
+       {"label": "GPT-4 P5 mean correctness", "value": "2.81", "unit": "score", "pdf_page": 36, "table_or_figure": "Figure 30", "row": "Correctness", "column": "LLM"},
+       {"label": "Human mean correctness", "value": "3.22", "unit": "score", "pdf_page": 36, "table_or_figure": "Figure 30", "row": "Correctness", "column": "Human"},
+       {"label": "GPT-4 P5 mean technical novelty and significance", "value": "2.83", "unit": "score", "pdf_page": 36, "table_or_figure": "Figure 30", "row": "Technical Novelty and Significance", "column": "LLM"},
+       {"label": "Human mean technical novelty and significance", "value": "2.64", "unit": "score", "pdf_page": 36, "table_or_figure": "Figure 30", "row": "Technical Novelty and Significance", "column": "Human"},
+       {"label": "GPT-4 P5 mean empirical novelty and significance", "value": "2.86", "unit": "score", "pdf_page": 36, "table_or_figure": "Figure 30", "row": "Empirical Novelty and Significance", "column": "LLM"},
+       {"label": "Human mean empirical novelty and significance", "value": "2.67", "unit": "score", "pdf_page": 36, "table_or_figure": "Figure 30", "row": "Empirical Novelty and Significance", "column": "Human"}
+     ],
+     "spans": [
+       {"text": "Figure 30: Comparison of score distributions of human reviews and GPT-4 with all documents (P5) for correctness, technical and empirical novelty, and significance.", "pdf_page": 36}
+     ],
+     "multi_page": false, "confidence": "medium", "notes": "Mean labels on the vertical dashed lines in Figure 30 are printed in small font and differ slightly from Figure 14 on page 13."},
+   {"id": "F9", "tier": "primary", "tier_reason": "Directly compares human and GPT-4 review quality on score explanation under both blind human and GPT-4 evaluation.", "answers_QUE": ["Q1", "Q2", "Q6"], "supports": [], "section": "Appendix E", "statement": "On a 5% randomized paper sample rated on a 0 to 5 scale, human evaluators scored human-written reviews at 4.80 (SD 0.39) and GPT-4 (P5) reviews at 4.76 (SD 0.51) for explaining the score, whereas GPT-4 as evaluator scored human reviews at 4.27 (SD 0.65) and P5 reviews at 4.65 (SD 0.52).", "P": "Randomized 5% sample of ICLR 2023 papers (exact count not reported)", "I": "Reviews generated by GPT-4 with context P5; evaluated by human experts and by GPT-4", "C": "Human reviews from ICLR 2023 reviewers", "O": "Score on 'How well does the review explain the score?' (0–5 scale)", "S": "Blind human and automated LLM evaluation", "T": "Not reported",
+     "numbers": [
+       {"label": "Sample percentage", "value": "5", "unit": "%", "pdf_page": 14, "table_or_figure": "Text", "row": "", "column": ""},
+       {"label": "Scale minimum", "value": "0", "unit": "score", "pdf_page": 14, "table_or_figure": "Table 5", "row": "Caption", "column": ""},
+       {"label": "Scale maximum", "value": "5", "unit": "score", "pdf_page": 14, "table_or_figure": "Table 5", "row": "Caption", "column": ""},
+       {"label": "Human evaluator, Human writer mean", "value": "4.80", "unit": "score", "pdf_page": 14, "table_or_figure": "Table 5", "row": "How well does the review explain the score?", "column": "Human / Human"},
+       {"label": "Human evaluator, Human writer SD", "value": "0.39", "unit": "SD", "pdf_page": 14, "table_or_figure": "Table 5", "row": "How well does the review explain the score?", "column": "Human / Human"},
+       {"label": "Human evaluator, P5 writer mean", "value": "4.76", "unit": "score", "pdf_page": 14, "table_or_figure": "Table 5", "row": "How well does the review explain the score?", "column": "Human / P5"},
+       {"label": "Human evaluator, P5 writer SD", "value": "0.51", "unit": "SD", "pdf_page": 14, "table_or_figure": "Table 5", "row": "How well does the review explain the score?", "column": "Human / P5"},
+       {"label": "GPT-4 evaluator, Human writer mean", "value": "4.27", "unit": "score", "pdf_page": 14, "table_or_figure": "Table 5", "row": "How well does the review explain the score?", "column": "GPT-4 / Human"},
+       {"label": "GPT-4 evaluator, Human writer SD", "value": "0.65", "unit": "SD", "pdf_page": 14, "table_or_figure": "Table 5", "row": "How well does the review explain the score?", "column": "GPT-4 / Human"},
+       {"label": "GPT-4 evaluator, P5 writer mean", "value": "4.65", "unit": "score", "pdf_page": 14, "table_or_figure": "Table 5", "row": "How well does the review explain the score?", "column": "GPT-4 / P5"},
+       {"label": "GPT-4 evaluator, P5 writer SD", "value": "0.52", "unit": "SD", "pdf_page": 14, "table_or_figure": "Table 5", "row": "How well does the review explain the score?", "column": "GPT-4 / P5"}
+     ],
+     "spans": [
+       {"text": "Table 5 shows the average evaluation results on a randomized sample of 5% of the papers evaluated by human experts.", "pdf_page": 14},
+       {"text": "How well does the review explain the score? 4.80±0.39 4.76±0.51 4.27±0.65 4.65±0.52", "pdf_page": 14}
+     ],
+     "multi_page": false, "confidence": "high", "notes": "Exact number of papers in the 5% sample and number of human evaluators are not reported."},
+   {"id": "F10", "tier": "primary", "tier_reason": "Directly compares human and GPT-4 review quality on guiding authors to improve papers under both blind human and GPT-4 evaluation.", "answers_QUE": ["Q1", "Q2", "Q6"], "supports": [], "section": "Appendix E", "statement": "For guiding authors to improve the paper on a 0 to 5 scale, human evaluators rated GPT-4 (P5) reviews at 4.79 (SD 0.71) versus 4.66 (SD 0.51) for human reviews, while GPT-4 as evaluator rated P5 reviews at 4.27 (SD 0.45) and human reviews at 4.14 (SD 0.50).", "P": "Randomized 5% sample of ICLR 2023 papers (exact count not reported)", "I": "Reviews generated by GPT-4 with context P5; evaluated by human experts and by GPT-4", "C": "Human reviews from ICLR 2023 reviewers", "O": "Score on 'How well does the review guide the authors to improve the paper?' (0–5 scale)", "S": "Blind human and automated LLM evaluation", "T": "Not reported",
+     "numbers": [
+       {"label": "Scale minimum", "value": "0", "unit": "score", "pdf_page": 14, "table_or_figure": "Table 5", "row": "Caption", "column": ""},
+       {"label": "Scale maximum", "value": "5", "unit": "score", "pdf_page": 14, "table_or_figure": "Table 5", "row": "Caption", "column": ""},
+       {"label": "Human evaluator, P5 writer mean", "value": "4.79", "unit": "score", "pdf_page": 14, "table_or_figure": "Table 5", "row": "How well does the review guide the authors to improve the paper?", "column": "Human / P5"},
+       {"label": "Human evaluator, P5 writer SD", "value": "0.71", "unit": "SD", "pdf_page": 14, "table_or_figure": "Table 5", "row": "How well does the review guide the authors to improve the paper?", "column": "Human / P5"},
+       {"label": "Human evaluator, Human writer mean", "value": "4.66", "unit": "score", "pdf_page": 14, "table_or_figure": "Table 5", "row": "How well does the review guide the authors to improve the paper?", "column": "Human / Human"},
+       {"label": "Human evaluator, Human writer SD", "value": "0.51", "unit": "SD", "pdf_page": 14, "table_or_figure": "Table 5", "row": "How well does the review guide the authors to improve the paper?", "column": "Human / Human"},
+       {"label": "GPT-4 evaluator, P5 writer mean", "value": "4.27", "unit": "score", "pdf_page": 14, "table_or_figure": "Table 5", "row": "How well does the review guide the authors to improve the paper?", "column": "GPT-4 / P5"},
+       {"label": "GPT-4 evaluator, P5 writer SD", "value": "0.45", "unit": "SD", "pdf_page": 14, "table_or_figure": "Table 5", "row": "How well does the review guide the authors to improve the paper?", "column": "GPT-4 / P5"},
+       {"label": "GPT-4 evaluator, Human writer mean", "value": "4.14", "unit": "score", "pdf_page": 14, "table_or_figure": "Table 5", "row": "How well does the review guide the authors to improve the paper?", "column": "GPT-4 / Human"},
+       {"label": "GPT-4 evaluator, Human writer SD", "value": "0.50", "unit": "SD", "pdf_page": 14, "table_or_figure": "Table 5", "row": "How well does the review guide the authors to improve the paper?", "column": "GPT-4 / Human"}
+     ],
+     "spans": [
+       {"text": "How well does the review guide the authors to improve the paper? 4.66±0.51 4.79±0.71 4.14±0.50 4.27±0.45", "pdf_page": 14}
+     ],
+     "multi_page": false, "confidence": "high", "notes": "No statistical significance test is reported for the difference between human and P5 reviews."},
+   {"id": "F11", "tier": "primary", "tier_reason": "Directly compares human and GPT-4 review specificity to the paper under both blind human and GPT-4 evaluation.", "answers_QUE": ["Q1", "Q2", "Q6"], "supports": [], "section": "Appendix E", "statement": "For paper-specific content on a 0 to 5 scale, human evaluators rated GPT-4 (P5) reviews at 4.68 (SD 0.82) versus 4.53 (SD 0.79) for human reviews, whereas GPT-4 as evaluator rated human reviews at 4.97 (SD 0.16) and P5 reviews at 4.95 (SD 0.22).", "P": "Randomized 5% sample of ICLR 2023 papers (exact count not reported)", "I": "Reviews generated by GPT-4 with context P5; evaluated by human experts and by GPT-4", "C": "Human reviews from ICLR 2023 reviewers", "O": "Score on 'Does the review contain content specific to the paper?' (0–5 scale, 0 = content-free)", "S": "Blind human and automated LLM evaluation", "T": "Not reported",
+     "numbers": [
+       {"label": "Scale minimum", "value": "0", "unit": "score", "pdf_page": 14, "table_or_figure": "Table 5", "row": "Caption", "column": ""},
+       {"label": "Scale maximum", "value": "5", "unit": "score", "pdf_page": 14, "table_or_figure": "Table 5", "row": "Caption", "column": ""},
+       {"label": "Human evaluator, P5 writer mean", "value": "4.68", "unit": "score", "pdf_page": 14, "table_or_figure": "Table 5", "row": "Does the review contain content specific to the paper?", "column": "Human / P5"},
+       {"label": "Human evaluator, P5 writer SD", "value": "0.82", "unit": "SD", "pdf_page": 14, "table_or_figure": "Table 5", "row": "Does the review contain content specific to the paper?", "column": "Human / P5"},
+       {"label": "Human evaluator, Human writer mean", "value": "4.53", "unit": "score", "pdf_page": 14, "table_or_figure": "Table 5", "row": "Does the review contain content specific to the paper?", "column": "Human / Human"},
+       {"label": "Human evaluator, Human writer SD", "value": "0.79", "unit": "SD", "pdf_page": 14, "table_or_figure": "Table 5", "row": "Does the review contain content specific to the paper?", "column": "Human / Human"},
+       {"label": "GPT-4 evaluator, Human writer mean", "value": "4.97", "unit": "score", "pdf_page": 14, "table_or_figure": "Table 5", "row": "Does the review contain content specific to the paper?", "column": "GPT-4 / Human"},
+       {"label": "GPT-4 evaluator, Human writer SD", "value": "0.16", "unit": "SD", "pdf_page": 14, "table_or_figure": "Table 5", "row": "Does the review contain content specific to the paper?", "column": "GPT-4 / Human"},
+       {"label": "GPT-4 evaluator, P5 writer mean", "value": "4.95", "unit": "score", "pdf_page": 14, "table_or_figure": "Table 5", "row": "Does the review contain content specific to the paper?", "column": "GPT-4 / P5"},
+       {"label": "GPT-4 evaluator, P5 writer SD", "value": "0.22", "unit": "SD", "pdf_page": 14, "table_or_figure": "Table 5", "row": "Does the review contain content specific to the paper?", "column": "GPT-4 / P5"}
+     ],
+     "spans": [
+       {"text": "Does the review contain content specific to the paper? 4.53±0.79 4.68±0.82 4.97±0.16 4.95±0.22", "pdf_page": 14}
+     ],
+     "multi_page": false, "confidence": "high", "notes": "No statistical significance test is reported."},
+   {"id": "F12", "tier": "primary", "tier_reason": "Quantifies false-positive acceptances and false-negative rejections of GPT-4 reviews relative to average human review scores.", "answers_QUE": ["Q1", "Q5"], "supports": [], "section": "Appendix E", "statement": "Using average human ratings as ground truth, GPT-4 accepted 1 paper (score at least 7) that humans rejected (score at most 3) and rejected 4 papers (score at most 3) that humans accepted (score at least 7); at thresholds of at least 6 versus at most 4, GPT-4 produced 8 false-positive acceptances and 22 false-negative rejections.", "P": "ICLR 2023 papers (total denominator not reported)", "I": "GPT-4 (context P5) review recommendation scores", "C": "Average human reviewer ratings as ground truth", "O": "False-positive acceptance and false-negative rejection counts", "S": "Confusion matrix error analysis", "T": "Not reported",
+     "numbers": [
+       {"label": "False positive acceptances (strict)", "value": "1", "unit": "papers", "pdf_page": 14, "table_or_figure": "Text", "row": "Confusion matrix", "column": ""},
+       {"label": "Strict acceptance threshold", "value": "7", "unit": "score", "pdf_page": 14, "table_or_figure": "Text", "row": "Confusion matrix", "column": ""},
+       {"label": "Strict rejection threshold", "value": "3", "unit": "score", "pdf_page": 14, "table_or_figure": "Text", "row": "Confusion matrix", "column": ""},
+       {"label": "False negative rejections (strict)", "value": "4", "unit": "papers", "pdf_page": 14, "table_or_figure": "Text", "row": "Confusion matrix", "column": ""},
+       {"label": "Strict rejection threshold (LLM)", "value": "3", "unit": "score", "pdf_page": 14, "table_or_figure": "Text", "row": "Confusion matrix", "column": ""},
+       {"label": "Strict acceptance threshold (Human)", "value": "7", "unit": "score", "pdf_page": 14, "table_or_figure": "Text", "row": "Confusion matrix", "column": ""},
+       {"label": "Moderate acceptance threshold", "value": "6", "unit": "score", "pdf_page": 14, "table_or_figure": "Text", "row": "Confusion matrix", "column": ""},
+       {"label": "Moderate rejection threshold", "value": "4", "unit": "score", "pdf_page": 14, "table_or_figure": "Text", "row": "Confusion matrix", "column": ""},
+       {"label": "False positive acceptances (moderate)", "value": "8", "unit": "papers", "pdf_page": 14, "table_or_figure": "Text", "row": "Confusion matrix", "column": ""},
+       {"label": "False negative rejections (moderate)", "value": "22", "unit": "papers", "pdf_page": 14, "table_or_figure": "Text", "row": "Confusion matrix", "column": ""}
+     ],
+     "spans": [
+       {"text": "One paper that the LLM accepted with a score of at least 7 was rejected by the average of the human reviewers with a score of at most 3.", "pdf_page": 14},
+       {"text": "Four papers that the LLM rejected with a score of at most 3 were accepted by the human reviewers with a score of at least 7.", "pdf_page": 14},
+       {"text": "Eight papers that the LLM accepted with a score of at least 6 were rejected by the average of the human reviewers with a score of at most 4.", "pdf_page": 14},
+       {"text": "22 papers that the LLM rejected with a score of at most 4 were accepted by the human reviewers with a score of at least 6.", "pdf_page": 14}
+     ],
+     "multi_page": false, "confidence": "high", "notes": "Total sample size and true-positive/true-negative counts are not reported, preventing calculation of sensitivity, specificity, or accuracy."},
+   {"id": "F13", "tier": "primary", "tier_reason": "Directly evaluates which types of artificially injected paper errors and shortcomings GPT-4 detects or overlooks.", "answers_QUE": ["Q4", "Q6"], "supports": [], "section": "Appendix G", "statement": "Across injected error and shortcoming categories, GPT-4 reduced review scores on modified papers relative to unmodified originals, most strongly penalizing overclaiming and least strongly penalizing technical errors and insufficient ablation studies, with substantial variability across individual papers.", "P": "Academic papers modified with injected errors across ten error/shortcoming categories (Figure 16 shows 18 papers; overall N not stated in text)", "I": "OpenReviewer (GPT-4) reviewing modified papers with injected errors", "C": "OpenReviewer (GPT-4) and human reviews of unmodified original papers", "O": "Change in LLM review score after error injection", "S": "Controlled perturbation / error-injection study", "T": "Not reported",
+     "numbers": [],
+     "spans": [
+       {"text": "The overclaiming category has relatively lower average scores, indicating that the LLM review easily detects these errors and reduces the scores.", "pdf_page": 15},
+       {"text": "The LLM is good at finding Overclaiming, Citation Issues, and Theoretical. In contrast, Ethical Concerns and Technical may be overlooked.", "pdf_page": 15},
+       {"text": "Figure 17: Average LLM review score penalty for different types of errors or shortcomings. The LLM review detects the different types of errors and markedly penalizes overclaiming.", "pdf_page": 16}
+     ],
+     "multi_page": true, "confidence": "medium", "notes": "Exact numeric means are not reported in text; additionally, Appendix G prose contradicts itself and Figure 17 by first stating Technical errors 'stand out' and Ethical Concerns have 'low values or zeros', then stating Ethical Concerns and Technical 'may be overlooked', while Figure 17 shows Ethical Concerns has a larger mean penalty than Lack of Baseline Comparisons, Insufficient Ablation Studies, and Technical."},
+   {"id": "F14", "tier": "secondary", "tier_reason": "Provides concrete single-paper quantitative score drops illustrating how GPT-4 reacts to specific error edits in F13.", "answers_QUE": ["Q4"], "supports": ["F13"], "section": "Appendix G", "statement": "In illustrative error-injection edits on a paper whose original LLM review score was 7, deleting related work reduced the score to 5, removing citations reduced it to 5, modifying equations reduced it to 5 (with the LLM detecting a flipped inequality in a proof), removing baseline comparisons reduced it to 4, and introducing over-claiming reduced it to 3.", "P": "One academic paper ('Humanly Certifying Superhuman Classifiers')", "I": "GPT-4 review of adversarially modified versions of the paper", "C": "GPT-4 review of the unmodified original paper", "O": "LLM review score and qualitative error identification", "S": "Single-paper perturbation case study", "T": "Not reported",
+     "numbers": [
+       {"label": "Original paper LLM review score", "value": "7", "unit": "score", "pdf_page": 15, "table_or_figure": "Text", "row": "", "column": ""},
+       {"label": "Score after deleting related work", "value": "5", "unit": "score", "pdf_page": 15, "table_or_figure": "Text", "row": "", "column": ""},
+       {"label": "Score after removing citations", "value": "5", "unit": "score", "pdf_page": 15, "table_or_figure": "Text", "row": "", "column": ""},
+       {"label": "Score after modifying equations", "value": "5", "unit": "score", "pdf_page": 15, "table_or_figure": "Text", "row": "", "column": ""},
+       {"label": "Score after removing baseline comparisons", "value": "4", "unit": "score", "pdf_page": 15, "table_or_figure": "Text", "row": "", "column": ""},
+       {"label": "Score after over-claiming", "value": "3", "unit": "score", "pdf_page": 15, "table_or_figure": "Text", "row": "", "column": ""}
+     ],
+     "spans": [
+       {"text": "Figures 18, 19, 20, 21, 22, 23, 24, 25, 26 show side-by-side examples of an original paper (which received a review score of 7) and edits deleting related work (reducing the score to 5), removing baseline comparisons (reducing the score to 4), removing citations (reducing the score to 5), modifying equations (reducing the score to 5), and over-claiming (reducing the score to 3).", "pdf_page": 15},
+       {"text": "In the example shown in Figures 21 and 22, the LLM detects that the inequality in the proof of Theorem 3 is flipped:", "pdf_page": 17}
+     ],
+     "multi_page": true, "confidence": "high", "notes": "In the modified-equations example (Figures 21–22), square roots were also removed in Equations 7 and 8 in addition to flipping the inequality in Theorem 3 (Equation 11), and the paper only documents detection of the flipped inequality."},
+   {"id": "F15", "tier": "primary", "tier_reason": "Measures content alignment between LLM and human reviews via overlapping review summary points.", "answers_QUE": ["Q1", "Q6"], "supports": [], "section": "Appendix I", "statement": "Using GPT-4 to extract and match review summary points, the average overlap between human reviewers and the LLM was 3.67 (SD 1.58), higher than the human-human reviewer overlap of 3.05 (SD 1.56), with some papers reaching up to 6 overlapping points between human and LLM reviews.", "P": "Academic papers with multiple human reviews and an LLM review (sample size not reported)", "I": "GPT-4 generated reviews summarized and compared by GPT-4", "C": "Human-human review summary point overlap", "O": "Mean and standard deviation of overlapping review summary points", "S": "Automated content overlap comparison", "T": "Not reported",
+     "numbers": [
+       {"label": "Human-LLM mean overlapping points", "value": "3.67", "unit": "points", "pdf_page": 29, "table_or_figure": "Text", "row": "", "column": ""},
+       {"label": "Human-LLM overlapping points SD", "value": "1.58", "unit": "SD", "pdf_page": 29, "table_or_figure": "Text", "row": "", "column": ""},
+       {"label": "Human-human mean overlapping points", "value": "3.05", "unit": "points", "pdf_page": 29, "table_or_figure": "Text", "row": "", "column": ""},
+       {"label": "Human-human overlapping points SD", "value": "1.56", "unit": "SD", "pdf_page": 29, "table_or_figure": "Text", "row": "", "column": ""},
+       {"label": "Maximum human-LLM overlapping points", "value": "6", "unit": "points", "pdf_page": 29, "table_or_figure": "Text", "row": "", "column": ""}
+     ],
+     "spans": [
+       {"text": "The average overlap between human reviewers is 3.05, with a standard deviation of 1.56, which indicates a slight consensus among human reviewers about specific aspects of the papers they reviewed.", "pdf_page": 29},
+       {"text": "The average overlap between human reviewers and the LLM is 3.67, with a standard deviation of 1.58, which is higher than the human-human average, suggesting that the LLM often aligns better with multiple points raised by human reviewers.", "pdf_page": 29},
+       {"text": "The overlaps between human reviewers and LLM are diverse, with some papers having up to 6 points of overlap with the LLM.", "pdf_page": 29}
+     ],
+     "multi_page": false, "confidence": "high", "notes": "Sample size and statistical significance test are not reported, and GPT-4 serves as both the review generator and the comparison judge."},
+   {"id": "F16", "tier": "secondary", "tier_reason": "Provides weighted Jaccard similarity across overlap pairs to contextualize the summary overlap result in F15.", "answers_QUE": ["Q1", "Q6"], "supports": ["F15"], "section": "Appendix I", "statement": "Across all review summary overlap pairs, the average weighted Jaccard similarity was 0.214, with pairwise heatmap values ranging from 0.17 to 0.26.", "P": "Academic papers with three human reviews and an LLM review (sample size not reported)", "I": "GPT-4 review summary points", "C": "Human review summary points", "O": "Weighted Jaccard similarity between review summary overlap pairs", "S": "Automated content similarity comparison", "T": "Not reported",
+     "numbers": [
+       {"label": "Average weighted Jaccard similarity across all pairs", "value": "0.214", "unit": "similarity", "pdf_page": 29, "table_or_figure": "Text", "row": "", "column": ""},
+       {"label": "Minimum pairwise weighted Jaccard similarity", "value": "0.17", "unit": "similarity", "pdf_page": 29, "table_or_figure": "Figure 27", "row": "human2-LLM overlap", "column": "human2-3 overlap"},
+       {"label": "Maximum pairwise weighted Jaccard similarity", "value": "0.26", "unit": "similarity", "pdf_page": 29, "table_or_figure": "Figure 27", "row": "human1-LLM overlap", "column": "human2-LLM overlap"}
+     ],
+     "spans": [
+       {"text": "The average weighted Jaccard similarity across all pairs is 0.214.", "pdf_page": 29},
+       {"text": "Figure 27: Weighted Jaccard similarity heatmap between human and LLM reviews summary points.", "pdf_page": 29}
+     ],
+     "multi_page": false, "confidence": "medium", "notes": "The printed weighted Jaccard formula on page 29 has max/min inverted, and contrary to the prose claim that Human-LLM values exceed Human-Human values, Figure 27 shows Human-LLM pairs (0.26, 0.19, 0.24) have a slightly lower mean than Human-Human pairs (0.26, 0.18, 0.26)."},
+   {"id": "F17", "tier": "primary", "tier_reason": "Directly measures user perceptions of the overall quality of LLM-generated reviews on Papers with Reviews.", "answers_QUE": ["Q7"], "supports": [], "section": "Appendix C", "statement": "User feedback scores on the overall quality of OpenReviewer reviews collected from Papers with Reviews ranged from 5 to 7 on a 1 to 7 scale, classifying submitted reviews as very good to exceptional.", "P": "Users submitting feedback on Papers with Reviews (number of respondents and papers not reported)", "I": "Automated reviews generated by OpenReviewer", "C": "Not reported", "O": "Overall review quality score on a 1–7 scale and open-ended feedback", "S": "Observational user feedback survey", "T": "Not reported",
+     "numbers": [
+       {"label": "Minimum observed user feedback score", "value": "5", "unit": "score", "pdf_page": 11, "table_or_figure": "Text", "row": "", "column": ""},
+       {"label": "Maximum observed user feedback score", "value": "7", "unit": "score", "pdf_page": 11, "table_or_figure": "Text", "row": "", "column": ""},
+       {"label": "Feedback scale minimum", "value": "1", "unit": "score", "pdf_page": 11, "table_or_figure": "Figure 10", "row": "x-axis", "column": ""},
+       {"label": "Feedback scale maximum", "value": "7", "unit": "score", "pdf_page": 11, "table_or_figure": "Figure 10", "row": "x-axis", "column": ""}
+     ],
+     "spans": [
+       {"text": "The scores range from 5 to 7, indicating that most reviews are rated very good to exceptional.", "pdf_page": 11},
+       {"text": "Figure 10: User feedback: Histogram of the scores for the overall quality of the reviews.", "pdf_page": 11}
+     ],
+     "multi_page": false, "confidence": "high", "notes": "Total number of feedback submissions is not reported; Figure 10 shows score 6 had the largest proportion (>0.5), followed by 7 and 5."},
+   {"id": "F18", "tier": "tertiary", "tier_reason": "Reports descriptive counts of the open-review conference paper corpus collected for the study.", "answers_QUE": [], "supports": [], "section": "Appendix B", "statement": "The collected open-review conference dataset comprised 7404 papers from ICLR 2024, 4955 papers from ICLR 2023, 12345 papers from NeurIPS 2023, and 10411 papers from NeurIPS 2022.", "P": "Open-access conference submissions with open reviews", "I": "Not reported", "C": "Not reported", "O": "Number of papers collected per venue", "S": "Descriptive corpus summary", "T": "2022–2024 conferences",
+     "numbers": [
+       {"label": "ICLR 2024 papers", "value": "7404", "unit": "papers", "pdf_page": 10, "table_or_figure": "Table 3", "row": "ICLR 2024", "column": "Number of Papers"},
+       {"label": "ICLR 2023 papers", "value": "4955", "unit": "papers", "pdf_page": 10, "table_or_figure": "Table 3", "row": "ICLR 2023", "column": "Number of Papers"},
+       {"label": "NeurIPS 2023 papers", "value": "12345", "unit": "papers", "pdf_page": 10, "table_or_figure": "Table 3", "row": "NeurIPS 2023", "column": "Number of Papers"},
+       {"label": "NeurIPS 2022 papers", "value": "10411", "unit": "papers", "pdf_page": 10, "table_or_figure": "Table 3", "row": "NeurIPS 2022", "column": "Number of Papers"}
+     ],
+     "spans": [
+       {"text": "ICLR 2024 7404", "pdf_page": 10},
+       {"text": "ICLR 2023 4955", "pdf_page": 10},
+       {"text": "NeurIPS 2023 12345", "pdf_page": 10},
+       {"text": "NeurIPS 2022 10411", "pdf_page": 10}
+     ],
+     "multi_page": false, "confidence": "high", "notes": "Table 4 on page 10 additionally lists 15 open-access Nature journals collected by the platform without reporting per-journal paper counts."}
+ ],
+ "caveats": [
+   {"id": "V1", "section": "Section 5", "text": "Venue-dependent context documents used to calibrate LLM review score distributions require yearly updates.", "applies_to": ["F5", "F6", "F7", "F8"], "span": {"text": "These venue-dependent documents result in our review score distributions being similar to human distributions and yielding quality reviews using the full range of scores; however, they require yearly updates.", "pdf_page": 7}},
+   {"id": "V2", "section": "Section 5", "text": "Different individuals may prefer different reviews, limiting the generalizability of human preference prediction.", "applies_to": ["F1", "F2", "F3", "F4"], "span": {"text": "A problem with applying the prediction of human preferences to reviews is that different people may prefer different reviews.", "pdf_page": 7}},
+   {"id": "V3", "section": "Section 3", "text": "LLMs used as evaluators exhibit position bias, verbosity bias, and self-enhancement bias that can distort review judgments.", "applies_to": ["F3", "F4", "F9", "F10", "F11", "F15", "F16"], "span": {"text": "LLMs exhibit various biases that can affect their judgment. For instance, models may exhibit position bias, favoring the first option presented, or verbosity bias, where longer, more detailed responses are preferred irrespective of quality (Liu et al. 2024); (Saito et al. 2023).", "pdf_page": 5}},
+   {"id": "V4", "section": "Appendix G", "text": "GPT-4 error-detection performance varies across papers and categories, may overlook ethical concerns and technical errors, and typically assigns itself high confidence even when missing errors.", "applies_to": ["F6", "F7", "F13", "F14"], "span": {"text": "The LLM is good at finding Overclaiming, Citation Issues, and Theoretical. In contrast, Ethical Concerns and Technical may be overlooked. The ability of the LLM also varies for different papers. The LLM usually give itself a high confidence score in its rating, therefore knowing these difference values for each paper is essential for understanding which parts of the review can be trusted.", "pdf_page": 15}},
+   {"id": "V5", "section": "Appendix L", "text": "GPT-4 (P5) confidence ratings remain skewed toward higher values compared with human reviewers.", "applies_to": ["F6", "F7", "F8"], "span": {"text": "GPT-4 P5 score distributions are similar to human scores for correctness, technical and empirical novelty, and significance; however, they are skewed to higher values compared with the human distributions for confidence.", "pdf_page": 36}},
+   {"id": "V6", "section": "Appendix C", "text": "User feedback noted that sections like correctness could use more detailed elaboration and that additive recommendations should be balanced against maintaining paper focus and conciseness.", "applies_to": ["F17"], "span": {"text": "A few responses suggest that certain sections, such as correctness, could benefit from more detailed explanations or elaboration.", "pdf_page": 11}},
+   {"id": "V7", "section": "Appendix Q", "text": "Relying solely on LLMs for reviewing and evaluation risks evaluation bias, favoring similar LLMs, bias against specific user groups, misinformation, and hallucinations, making full automation unsuitable for current peer review.", "applies_to": ["F1", "F3", "F9", "F10", "F11", "F15"], "span": {"text": "Problems with solely using LLMs include evaluation bias, the risk of LLMs favoring results from similar LLMs, potential bias against specific user groups, misinformation, and hallucinations.", "pdf_page": 42}},
+   {"id": "V8", "section": "Section 6", "text": "GPT-4 struggles to detect cases in which authors failed to follow expected scientific norms.", "applies_to": ["F13", "F14"], "span": {"text": "Furthermore, the LLM performs well in detecting specific errors and shortcomings, such as overclaiming, but not others, such as detecting cases in which the authors needed to follow expected norms.", "pdf_page": 7}}
+ ],
+ "claims": [
+   {"id": "C1", "section": "Section 6", "text": "LLM-generated reviews align well with human reviewers under both blind human evaluation and automatic GPT-4 comparison.", "answers_QUE": ["Q1", "Q2", "Q6"], "supports": ["F1", "F3", "F9", "F10", "F11", "F15"], "span": {"text": "LLM-generated reviews align well with human reviewers when evaluated by blind human evaluation and an automatic GPT-4 comparison.", "pdf_page": 7}},
+   {"id": "C2", "section": "Section 6", "text": "Providing the LLM with information about previous editorial decisions aligns its reviews well with human reviewers.", "answers_QUE": ["Q5"], "supports": ["F5", "F6", "F7", "F8"], "span": {"text": "When supplied with information about previous editorial decisions, the LLM aligns well with human reviewers.", "pdf_page": 7}},
+   {"id": "C3", "section": "Section 6", "text": "The LLM performs well in detecting specific errors such as overclaiming, though not all shortcomings.", "answers_QUE": ["Q4", "Q6"], "supports": ["F13", "F14"], "span": {"text": "Furthermore, the LLM performs well in detecting specific errors and shortcomings, such as overclaiming, but not others, such as detecting cases in which the authors needed to follow expected norms.", "pdf_page": 7}},
+   {"id": "C4", "section": "Appendix C", "text": "User feedback scores demonstrate that the overall quality of OpenReviewer reviews is very high.", "answers_QUE": ["Q7"], "supports": ["F17"], "span": {"text": "The scores range from 5 to 7, indicating that most reviews are rated very good to exceptional. This demonstrates that the overall quality of reviews is very high, according to the feedback.", "pdf_page": 11}},
+   {"id": "C5", "section": "Appendix J", "text": "Simulating the multi-role human editorial process with GPT-4 reduces editorial process time from human months to machine minutes.", "answers_QUE": ["Q4", "Q6"], "supports": [], "span": {"text": "The human editorial process is simulated given corresponding prompts described in Table 9 in the Appendix, reducing the editorial process time from human months to machine minutes.", "pdf_page": 30}}
+ ],
+ "not_reported": [
+   "DOI",
+   "Inter-rater reliability among the 5 human expert evaluators in Reviewer Arena",
+   "Exact sample sizes (number of papers) for the in-context ablation (Appendix D), blind evaluation 5% sample and confusion matrix (Appendix E/F), error-injection evaluation (Appendix G), automatic summary comparison (Appendix I), and score distribution comparison (Appendix L)",
+   "Total number of user feedback responses collected on Papers with Reviews (Appendix C)",
+   "Statistical significance tests or confidence intervals for Bradley-Terry scores, win rates, blind evaluation scores, ablation scores, and summary overlaps",
+   "Quantitative evaluation results (e.g., accuracy, log loss, or leaderboard rank) for the fine-tuned human preference prediction LLMs (Section 3 and Appendix N)",
+   "Empirical evaluation of multimodal visual/figure analysis, adaptive review question generation (Appendix K), and multi-role editorial dialogue simulation (Appendix J)",
+   "Exact wall-clock runtime and financial/API cost per paper review",
+   "Timeframe of experiments, human evaluations, and user feedback collection"
+ ]
+}

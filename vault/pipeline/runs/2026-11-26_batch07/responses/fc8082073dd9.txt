@@ -1,0 +1,301 @@
+{
+  "findings": [
+    {
+      "id": "F1",
+      "found": true,
+      "P": "Pediatric surgery systematic reviews and meta-analyses appraised with PRISMA and AMSTAR, and randomized controlled trials from PragMeta appraised with PRECIS-2.",
+      "I": "Independent ratings by individual human raters.",
+      "C": "Consensus reached by the two human raters after independent assessment.",
+      "O": "Percentage agreement and Cohen’s kappa with human consensus; kappa was weighted for PRECIS-2.",
+      "S": "Retrospective benchmark using existing independent ratings and consensus ratings.",
+      "T": "Time on task was not reported.",
+      "statement": "Human Rater 1 agreed with consensus on 89% of PRISMA ratings, 89% of AMSTAR ratings, and 75% of PRECIS-2 ratings, with kappas of 0.81, 0.80, and 0.57, respectively. Human rater 2 agreed with consensus on 90%, 89%, and 73%, respectively.",
+      "numbers": [
+        {"label":"PRISMA agreement, Human Rater 1","value":"89","unit":"%","pdf_page":5,"table_or_figure":"Table 2","row":"PRISMA — (1) Human Rater 1","column":"Agreement with human consensus — Agreement (%, 95% CI)"},
+        {"label":"PRISMA kappa, Human Rater 1","value":"0.81","unit":"kappa","pdf_page":5,"table_or_figure":"Table 2","row":"PRISMA — (1) Human Rater 1","column":"Agreement with human consensus — Cohen’s kappa (95% CI)"},
+        {"label":"AMSTAR agreement, Human Rater 1","value":"89","unit":"%","pdf_page":5,"table_or_figure":"Table 2","row":"AMSTAR — (1) Human Rater 1","column":"Agreement with human consensus — Agreement (%, 95% CI)"},
+        {"label":"AMSTAR kappa, Human Rater 1","value":"0.80","unit":"kappa","pdf_page":5,"table_or_figure":"Table 2","row":"AMSTAR — (1) Human Rater 1","column":"Agreement with human consensus — Cohen’s kappa (95% CI)"},
+        {"label":"PRECIS-2 agreement, Human Rater 1","value":"75","unit":"%","pdf_page":5,"table_or_figure":"Table 2","row":"PRECIS-2 — (1) Human Rater 1","column":"Agreement with human consensus — Agreement (%, 95% CI)"},
+        {"label":"PRECIS-2 weighted kappa, Human Rater 1","value":"0.57","unit":"weighted kappa","pdf_page":5,"table_or_figure":"Table 2","row":"PRECIS-2 — (1) Human Rater 1","column":"Agreement with human consensus — Cohen’s kappa (95% CI)"},
+        {"label":"PRISMA agreement, human rater 2","value":"90","unit":"%","pdf_page":5,"table_or_figure":"Results §3.1.1 (prose)","row":"Not applicable","column":"Not applicable"},
+        {"label":"AMSTAR agreement, human rater 2","value":"89","unit":"%","pdf_page":5,"table_or_figure":"Results §3.1.1 (prose)","row":"Not applicable","column":"Not applicable"},
+        {"label":"PRECIS-2 agreement, human rater 2","value":"73","unit":"%","pdf_page":6,"table_or_figure":"Results §3.1.1 (prose continued from PDF page 5)","row":"Not applicable","column":"Not applicable"}
+      ],
+      "spans": [
+        {"text":"Accuracies of human raters 1 and 2 were 89% and 90% for PRISMA, 89% and 89% for AMSTAR, and 75% and","pdf_page":5},
+        {"text":"73% for PRECIS-2, respectively","pdf_page":6},
+        {"text":"0.81 (0.78–0.83)","pdf_page":5},
+        {"text":"0.80 (0.76–0.83)","pdf_page":5},
+        {"text":"0.57 (0.48–0.65)","pdf_page":5}
+      ],
+      "notes": "Human rater 2’s kappas with consensus: Not reported on these PDF pages. Table 2’s separate Reliability columns report agreement between human raters, not each rater’s agreement with consensus."
+    },
+    {
+      "id": "F5",
+      "found": true,
+      "P": "Pediatric surgery systematic reviews and meta-analyses and randomized controlled trials from PragMeta.",
+      "I": "Individual evidence appraisal by Claude-3-Opus, Claude-2, GPT-4, GPT-3.5, and Mixtral-8x22B.",
+      "C": "Human consensus ratings for PRISMA, AMSTAR, and PRECIS-2.",
+      "O": "Average percentage agreement and average Cohen’s kappa across the three tools for each model.",
+      "S": "Retrospective benchmark of individual model ratings against existing human consensus.",
+      "T": "Agreement was assessed at appraisal; no follow-up.",
+      "statement": "Claude-3-Opus had the highest average accuracy and kappa across the three tools: 63% and 0.40. The other model results were Claude-2, 59% and 0.30; GPT-4, 59% and 0.31; Mixtral-8x22B, 57% and 0.27; and GPT-3.5, 57% and 0.24.",
+      "numbers": [
+        {"label":"Claude-3-Opus average accuracy","value":"63","unit":"%","pdf_page":6,"table_or_figure":"Results §3.1.2 (prose)","row":"Not applicable","column":"Not applicable"},
+        {"label":"Claude-3-Opus average kappa","value":"0.40","unit":"kappa","pdf_page":7,"table_or_figure":"Results §3.1.2 (prose continued from PDF page 6)","row":"Not applicable","column":"Not applicable"},
+        {"label":"Claude-2 average accuracy","value":"59","unit":"%","pdf_page":6,"table_or_figure":"Results §3.1.2 (prose)","row":"Not applicable","column":"Not applicable"},
+        {"label":"Claude-2 average kappa","value":"0.30","unit":"kappa","pdf_page":7,"table_or_figure":"Results §3.1.2 (prose continued from PDF page 6)","row":"Not applicable","column":"Not applicable"},
+        {"label":"GPT-4 average accuracy","value":"59","unit":"%","pdf_page":6,"table_or_figure":"Results §3.1.2 (prose)","row":"Not applicable","column":"Not applicable"},
+        {"label":"GPT-4 average kappa","value":"0.31","unit":"kappa","pdf_page":7,"table_or_figure":"Results §3.1.2 (prose continued from PDF page 6)","row":"Not applicable","column":"Not applicable"},
+        {"label":"Mixtral-8x22B average accuracy","value":"57","unit":"%","pdf_page":6,"table_or_figure":"Results §3.1.2 (prose)","row":"Not applicable","column":"Not applicable"},
+        {"label":"Mixtral-8x22B average kappa","value":"0.27","unit":"kappa","pdf_page":7,"table_or_figure":"Results §3.1.2 (prose continued from PDF page 6)","row":"Not applicable","column":"Not applicable"},
+        {"label":"GPT-3.5 average accuracy","value":"57","unit":"%","pdf_page":6,"table_or_figure":"Results §3.1.2 (prose)","row":"Not applicable","column":"Not applicable"},
+        {"label":"GPT-3.5 average kappa","value":"0.24","unit":"kappa","pdf_page":7,"table_or_figure":"Results §3.1.2 (prose continued from PDF page 6)","row":"Not applicable","column":"Not applicable"}
+      ],
+      "spans": [
+        {"text":"The best average accuracy was achieved by Claude-3-Opus (63%), followed by Claude-2 (59%), GPT-4 (59%), Mixtral-8x22B (57%), and GPT-3.5 (57%).","pdf_page":6},
+        {"text":"reflected by their average kappas: 0.40, 0.30, 0.31, 0.27, and 0.24, respectively.","pdf_page":7}
+      ],
+      "notes": "The model ordering for the kappa values on PDF page 7 comes from the preceding sentence on PDF page 6. These averages are stated in the prose; Table 2 reports the tool-specific values."
+    },
+    {
+      "id": "F6",
+      "found": true,
+      "P": "PRISMA reporting checklist items for pediatric surgery systematic reviews and meta-analyses.",
+      "I": "Combined LLM ratings using progressively stricter consistency thresholds; items below the threshold were deferred.",
+      "C": "Human consensus PRISMA ratings.",
+      "O": "Agreement and Cohen’s kappa among nondeferred ratings, and the fraction of all ratings deferred.",
+      "S": "Retrospective benchmark of combined LLM ratings.",
+      "T": "Agreement and deferral were assessed at appraisal; no follow-up.",
+      "statement": "For PRISMA, raising the consistency threshold from 5 of 9 to 9 of 9 increased agreement from 75% to 88% and kappa from 0.59 to 0.77, while increasing the deferred fraction from 4% to 74%.",
+      "numbers": [
+        {"label":"Agreement","value":"88","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (3) Combined LLMs (consistent in 9/9)","column":"Agreement (%, 95% CI)"},
+        {"label":"Cohen’s kappa","value":"0.77","unit":"kappa","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (3) Combined LLMs (consistent in 9/9)","column":"Cohen’s kappa (95% CI)"},
+        {"label":"Deferring fraction","value":"74","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (3) Combined LLMs (consistent in 9/9)","column":"Deferring fraction (%, 95% CI)"},
+        {"label":"Agreement","value":"86","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (3) Combined LLMs (consistent in 8/9)","column":"Agreement (%, 95% CI)"},
+        {"label":"Cohen’s kappa","value":"0.76","unit":"kappa","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (3) Combined LLMs (consistent in 8/9)","column":"Cohen’s kappa (95% CI)"},
+        {"label":"Deferring fraction","value":"53","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (3) Combined LLMs (consistent in 8/9)","column":"Deferring fraction (%, 95% CI)"},
+        {"label":"Agreement","value":"83","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (3) Combined LLMs (consistent in 7/9)","column":"Agreement (%, 95% CI)"},
+        {"label":"Cohen’s kappa","value":"0.71","unit":"kappa","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (3) Combined LLMs (consistent in 7/9)","column":"Cohen’s kappa (95% CI)"},
+        {"label":"Deferring fraction","value":"35","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (3) Combined LLMs (consistent in 7/9)","column":"Deferring fraction (%, 95% CI)"},
+        {"label":"Agreement","value":"79","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (3) Combined LLMs (consistent in 6/9)","column":"Agreement (%, 95% CI)"},
+        {"label":"Cohen’s kappa","value":"0.65","unit":"kappa","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (3) Combined LLMs (consistent in 6/9)","column":"Cohen’s kappa (95% CI)"},
+        {"label":"Deferring fraction","value":"19","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (3) Combined LLMs (consistent in 6/9)","column":"Deferring fraction (%, 95% CI)"},
+        {"label":"Agreement","value":"75","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (3) Combined LLMs (consistent in 5/9)","column":"Agreement (%, 95% CI)"},
+        {"label":"Cohen’s kappa","value":"0.59","unit":"kappa","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (3) Combined LLMs (consistent in 5/9)","column":"Cohen’s kappa (95% CI)"},
+        {"label":"Deferring fraction","value":"4","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (3) Combined LLMs (consistent in 5/9)","column":"Deferring fraction (%, 95% CI)"}
+      ],
+      "spans": [
+        {"text":"75% to 88% for PRISMA (while deferring 4%-74% of ratings)","pdf_page":7},
+        {"text":"679/776 (88%, 85%–90%)","pdf_page":7},
+        {"text":"2248/3024 (74%, 72%–77%)","pdf_page":7}
+      ],
+      "notes": "Agreement and kappa are conditional on the rating not being deferred."
+    },
+    {
+      "id": "F7",
+      "found": true,
+      "P": "AMSTAR methodological appraisal items for pediatric surgery systematic reviews and meta-analyses.",
+      "I": "Combined LLM ratings using progressively stricter consistency thresholds; items below the threshold were deferred.",
+      "C": "Human consensus AMSTAR ratings.",
+      "O": "Agreement and Cohen’s kappa among nondeferred ratings, and the fraction of all ratings deferred.",
+      "S": "Retrospective benchmark of combined LLM ratings.",
+      "T": "Agreement and deferral were assessed at appraisal; no follow-up.",
+      "statement": "For AMSTAR, raising the consistency threshold from 5 of 9 to 9 of 9 increased agreement from 74% to 89% and kappa from 0.56 to 0.82, while increasing the deferred fraction from 6% to 84%.",
+      "numbers": [
+        {"label":"Agreement","value":"89","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (3) Combined LLMs (consistent in 9/9)","column":"Agreement (%, 95% CI)"},
+        {"label":"Cohen’s kappa","value":"0.82","unit":"kappa","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (3) Combined LLMs (consistent in 9/9)","column":"Cohen’s kappa (95% CI)"},
+        {"label":"Deferring fraction","value":"84","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (3) Combined LLMs (consistent in 9/9)","column":"Deferring fraction (%, 95% CI)"},
+        {"label":"Agreement","value":"83","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (3) Combined LLMs (consistent in 8/9)","column":"Agreement (%, 95% CI)"},
+        {"label":"Cohen’s kappa","value":"0.73","unit":"kappa","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (3) Combined LLMs (consistent in 8/9)","column":"Cohen’s kappa (95% CI)"},
+        {"label":"Deferring fraction","value":"67","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (3) Combined LLMs (consistent in 8/9)","column":"Deferring fraction (%, 95% CI)"},
+        {"label":"Agreement","value":"81","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (3) Combined LLMs (consistent in 7/9)","column":"Agreement (%, 95% CI)"},
+        {"label":"Cohen’s kappa","value":"0.68","unit":"kappa","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (3) Combined LLMs (consistent in 7/9)","column":"Cohen’s kappa (95% CI)"},
+        {"label":"Deferring fraction","value":"47","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (3) Combined LLMs (consistent in 7/9)","column":"Deferring fraction (%, 95% CI)"},
+        {"label":"Agreement","value":"77","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (3) Combined LLMs (consistent in 6/9)","column":"Agreement (%, 95% CI)"},
+        {"label":"Cohen’s kappa","value":"0.62","unit":"kappa","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (3) Combined LLMs (consistent in 6/9)","column":"Cohen’s kappa (95% CI)"},
+        {"label":"Deferring fraction","value":"25","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (3) Combined LLMs (consistent in 6/9)","column":"Deferring fraction (%, 95% CI)"},
+        {"label":"Agreement","value":"74","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (3) Combined LLMs (consistent in 5/9)","column":"Agreement (%, 95% CI)"},
+        {"label":"Cohen’s kappa","value":"0.56","unit":"kappa","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (3) Combined LLMs (consistent in 5/9)","column":"Cohen’s kappa (95% CI)"},
+        {"label":"Deferring fraction","value":"6","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (3) Combined LLMs (consistent in 5/9)","column":"Deferring fraction (%, 95% CI)"}
+      ],
+      "spans": [
+        {"text":"74% to 89% for AMSTAR (while deferring 6%-84% of ratings)","pdf_page":7},
+        {"text":"173/194 (89%, 85%–94%)","pdf_page":7},
+        {"text":"1038/1232 (84%, 82%–87%)","pdf_page":7}
+      ],
+      "notes": "Agreement and kappa are conditional on the rating not being deferred."
+    },
+    {
+      "id": "F8",
+      "found": true,
+      "P": "PRECIS-2 trial pragmatism domains for randomized controlled trials from PragMeta.",
+      "I": "Combined LLM ratings using progressively stricter consistency thresholds; items below the threshold were deferred.",
+      "C": "Human consensus PRECIS-2 ratings.",
+      "O": "Agreement and weighted Cohen’s kappa among nondeferred ratings, and the fraction of all ratings deferred.",
+      "S": "Retrospective benchmark of combined LLM ratings.",
+      "T": "Agreement and deferral were assessed at appraisal; no follow-up.",
+      "statement": "For PRECIS-2, Table 3 shows that raising the consistency threshold from 5 of 9 to 9 of 9 increased agreement from 64% to 79% and weighted kappa from 0.11 to 0.49, while increasing the deferred fraction from 18% to 88%.",
+      "numbers": [
+        {"label":"Agreement","value":"79","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (3) Combined LLMs (consistent in 9/9)","column":"Agreement (%, 95% CI)"},
+        {"label":"Weighted Cohen’s kappa","value":"0.49","unit":"weighted kappa","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (3) Combined LLMs (consistent in 9/9)","column":"Cohen’s kappa (95% CI)"},
+        {"label":"Deferring fraction","value":"88","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (3) Combined LLMs (consistent in 9/9)","column":"Deferring fraction (%, 95% CI)"},
+        {"label":"Agreement","value":"75","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (3) Combined LLMs (consistent in 8/9)","column":"Agreement (%, 95% CI)"},
+        {"label":"Weighted Cohen’s kappa","value":"0.32","unit":"weighted kappa","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (3) Combined LLMs (consistent in 8/9)","column":"Cohen’s kappa (95% CI)"},
+        {"label":"Deferring fraction","value":"79","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (3) Combined LLMs (consistent in 8/9)","column":"Deferring fraction (%, 95% CI)"},
+        {"label":"Agreement","value":"71","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (3) Combined LLMs (consistent in 7/9)","column":"Agreement (%, 95% CI)"},
+        {"label":"Weighted Cohen’s kappa","value":"0.22","unit":"weighted kappa","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (3) Combined LLMs (consistent in 7/9)","column":"Cohen’s kappa (95% CI)"},
+        {"label":"Deferring fraction","value":"68","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (3) Combined LLMs (consistent in 7/9)","column":"Deferring fraction (%, 95% CI)"},
+        {"label":"Agreement","value":"69","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (3) Combined LLMs (consistent in 6/9)","column":"Agreement (%, 95% CI)"},
+        {"label":"Weighted Cohen’s kappa","value":"0.17","unit":"weighted kappa","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (3) Combined LLMs (consistent in 6/9)","column":"Cohen’s kappa (95% CI)"},
+        {"label":"Deferring fraction","value":"53","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (3) Combined LLMs (consistent in 6/9)","column":"Deferring fraction (%, 95% CI)"},
+        {"label":"Agreement","value":"64","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (3) Combined LLMs (consistent in 5/9)","column":"Agreement (%, 95% CI)"},
+        {"label":"Weighted Cohen’s kappa","value":"0.11","unit":"weighted kappa","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (3) Combined LLMs (consistent in 5/9)","column":"Cohen’s kappa (95% CI)"},
+        {"label":"Deferring fraction","value":"18","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (3) Combined LLMs (consistent in 5/9)","column":"Deferring fraction (%, 95% CI)"}
+      ],
+      "spans": [
+        {"text":"266/415 (64%, 58%–69%)","pdf_page":7},
+        {"text":"89/504 (18%, 14%–21%)","pdf_page":7},
+        {"text":"fractions from 29% to 88%","pdf_page":7},
+        {"text":"442/504 (88%, 84%–91%)","pdf_page":7}
+      ],
+      "notes": "The Results prose on PDF page 7 and the abstract on PDF page 1 give 29% as the low end of the deferring range. Table 3, PRECIS-2 combined LLMs (consistent in 5/9), gives 89/504 (18%), which is the value extracted."
+    },
+    {
+      "id": "F9",
+      "found": true,
+      "P": "PRISMA reporting checklist items for pediatric surgery systematic reviews and meta-analyses.",
+      "I": "Human Rater 1 paired with each individual LLM; only matching ratings were retained, and disagreements would be sent to a second human rater.",
+      "C": "Human consensus PRISMA ratings.",
+      "O": "Agreement and Cohen’s kappa among nondeferred items, and the fraction deferred to a second human rater.",
+      "S": "Retrospective benchmark of a proposed human–AI triage workflow.",
+      "T": "Deferral was assessed at appraisal; actual time savings were not measured.",
+      "statement": "For PRISMA, Human Rater 1 paired with Claude-2 achieved the highest agreement with consensus among nondeferred items: 96%, with kappa 0.92 and 35% deferred. The GPT-4 pairing deferred the fewest items, 25%, with 89% agreement and kappa 0.81.",
+      "numbers": [
+        {"label":"Agreement","value":"94","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (4) Human Rater 1 & Claude-3-Opus","column":"Agreement (%, 95% CI)"},
+        {"label":"Cohen’s kappa","value":"0.90","unit":"kappa","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (4) Human Rater 1 & Claude-3-Opus","column":"Cohen’s kappa (95% CI)"},
+        {"label":"Deferring fraction","value":"32","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (4) Human Rater 1 & Claude-3-Opus","column":"Deferring fraction (%, 95% CI)"},
+        {"label":"Agreement","value":"96","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (4) Human Rater 1 & Claude-2","column":"Agreement (%, 95% CI)"},
+        {"label":"Cohen’s kappa","value":"0.92","unit":"kappa","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (4) Human Rater 1 & Claude-2","column":"Cohen’s kappa (95% CI)"},
+        {"label":"Deferring fraction","value":"35","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (4) Human Rater 1 & Claude-2","column":"Deferring fraction (%, 95% CI)"},
+        {"label":"Agreement","value":"89","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (4) Human Rater 1 & GPT-4","column":"Agreement (%, 95% CI)"},
+        {"label":"Cohen’s kappa","value":"0.81","unit":"kappa","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (4) Human Rater 1 & GPT-4","column":"Cohen’s kappa (95% CI)"},
+        {"label":"Deferring fraction","value":"25","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (4) Human Rater 1 & GPT-4","column":"Deferring fraction (%, 95% CI)"},
+        {"label":"Agreement","value":"95","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (4) Human Rater 1 & GPT-3.5","column":"Agreement (%, 95% CI)"},
+        {"label":"Cohen’s kappa","value":"0.91","unit":"kappa","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (4) Human Rater 1 & GPT-3.5","column":"Cohen’s kappa (95% CI)"},
+        {"label":"Deferring fraction","value":"41","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (4) Human Rater 1 & GPT-3.5","column":"Deferring fraction (%, 95% CI)"},
+        {"label":"Agreement","value":"95","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (4) Human Rater 1 & Mixtral-8x22B","column":"Agreement (%, 95% CI)"},
+        {"label":"Cohen’s kappa","value":"0.92","unit":"kappa","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (4) Human Rater 1 & Mixtral-8x22B","column":"Cohen’s kappa (95% CI)"},
+        {"label":"Deferring fraction","value":"40","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (4) Human Rater 1 & Mixtral-8x22B","column":"Deferring fraction (%, 95% CI)"}
+      ],
+      "spans": [
+        {"text":"1883/1970 (96%, 94%–97%)","pdf_page":7},
+        {"text":"1054/3024 (35%, 33%–37%)","pdf_page":7},
+        {"text":"of responses when accepting 96% accuracy","pdf_page":8}
+      ],
+      "notes": "The prose gives the deferring fractions for the lowest- and highest-agreement pairings, not the full range across models. Table 3 includes all Human Rater 1 pairings."
+    },
+    {
+      "id": "F10",
+      "found": true,
+      "P": "AMSTAR methodological appraisal items for pediatric surgery systematic reviews and meta-analyses.",
+      "I": "Human Rater 1 paired with each individual LLM; only matching ratings were retained, and disagreements would be sent to a second human rater.",
+      "C": "Human consensus AMSTAR ratings.",
+      "O": "Agreement and Cohen’s kappa among nondeferred items, and the fraction deferred to a second human rater.",
+      "S": "Retrospective benchmark of a proposed human–AI triage workflow.",
+      "T": "Deferral was assessed at appraisal; actual time savings were not measured.",
+      "statement": "For AMSTAR, Table 3 shows that GPT-3.5 paired with Human Rater 1 reached the highest agreement, 96%, with kappa 0.93 and 52% deferred. Claude-3-Opus reached 95% agreement with kappa 0.92 and 30% deferred. GPT-4 had the lowest deferring fraction, 27%, with 91% agreement and kappa 0.83.",
+      "numbers": [
+        {"label":"Agreement","value":"95","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (4) Human Rater 1 & Claude-3-Opus","column":"Agreement (%, 95% CI)"},
+        {"label":"Cohen’s kappa","value":"0.92","unit":"kappa","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (4) Human Rater 1 & Claude-3-Opus","column":"Cohen’s kappa (95% CI)"},
+        {"label":"Deferring fraction","value":"30","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (4) Human Rater 1 & Claude-3-Opus","column":"Deferring fraction (%, 95% CI)"},
+        {"label":"Agreement","value":"93","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (4) Human Rater 1 & Claude-2","column":"Agreement (%, 95% CI)"},
+        {"label":"Cohen’s kappa","value":"0.88","unit":"kappa","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (4) Human Rater 1 & Claude-2","column":"Cohen’s kappa (95% CI)"},
+        {"label":"Deferring fraction","value":"39","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (4) Human Rater 1 & Claude-2","column":"Deferring fraction (%, 95% CI)"},
+        {"label":"Agreement","value":"91","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (4) Human Rater 1 & GPT-4","column":"Agreement (%, 95% CI)"},
+        {"label":"Cohen’s kappa","value":"0.83","unit":"kappa","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (4) Human Rater 1 & GPT-4","column":"Cohen’s kappa (95% CI)"},
+        {"label":"Deferring fraction","value":"27","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (4) Human Rater 1 & GPT-4","column":"Deferring fraction (%, 95% CI)"},
+        {"label":"Agreement","value":"96","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (4) Human Rater 1 & GPT-3.5","column":"Agreement (%, 95% CI)"},
+        {"label":"Cohen’s kappa","value":"0.93","unit":"kappa","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (4) Human Rater 1 & GPT-3.5","column":"Cohen’s kappa (95% CI)"},
+        {"label":"Deferring fraction","value":"52","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (4) Human Rater 1 & GPT-3.5","column":"Deferring fraction (%, 95% CI)"},
+        {"label":"Agreement","value":"95","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (4) Human Rater 1 & Mixtral-8x22B","column":"Agreement (%, 95% CI)"},
+        {"label":"Cohen’s kappa","value":"0.91","unit":"kappa","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (4) Human Rater 1 & Mixtral-8x22B","column":"Cohen’s kappa (95% CI)"},
+        {"label":"Deferring fraction","value":"44","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (4) Human Rater 1 & Mixtral-8x22B","column":"Deferring fraction (%, 95% CI)"}
+      ],
+      "spans": [
+        {"text":"563/587 (96%, 94%–97%)","pdf_page":7},
+        {"text":"645/1232 (52%, 49%–56%)","pdf_page":7},
+        {"text":"to accuracies ranging from 91% (GPT-4) to 95%","pdf_page":8},
+        {"text":"3-Opus) while deferring 27% and 30% of responses, respectively.","pdf_page":8}
+      ],
+      "notes": "The Results prose on PDF page 8 gives 95% with Claude-3-Opus as the upper accuracy endpoint. Table 3 reports 96% for GPT-3.5, with more items deferred. The table values are extracted."
+    },
+    {
+      "id": "F11",
+      "found": true,
+      "P": "PRECIS-2 trial pragmatism domains for randomized controlled trials from PragMeta.",
+      "I": "Human Rater 1 paired with each individual LLM; only matching ratings were retained, and disagreements would be sent to a second human rater.",
+      "C": "Human consensus PRECIS-2 ratings.",
+      "O": "Agreement and weighted Cohen’s kappa among nondeferred items, and the fraction deferred to a second human rater.",
+      "S": "Retrospective benchmark of a proposed human–AI triage workflow.",
+      "T": "Deferral was assessed at appraisal; actual time savings were not measured.",
+      "statement": "For PRECIS-2, GPT-3.5 paired with Human Rater 1 had the highest agreement, 86%, with weighted kappa 0.68 and 71% deferred. Claude-3-Opus had the highest weighted kappa, 0.73, with 83% agreement and 75% deferred. Every pairing deferred at least 70% of items.",
+      "numbers": [
+        {"label":"Agreement","value":"83","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (4) Human Rater 1 & Claude-3-Opus","column":"Agreement (%, 95% CI)"},
+        {"label":"Weighted Cohen’s kappa","value":"0.73","unit":"weighted kappa","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (4) Human Rater 1 & Claude-3-Opus","column":"Cohen’s kappa (95% CI)"},
+        {"label":"Deferring fraction","value":"75","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (4) Human Rater 1 & Claude-3-Opus","column":"Deferring fraction (%, 95% CI)"},
+        {"label":"Agreement","value":"80","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (4) Human Rater 1 & Claude-2","column":"Agreement (%, 95% CI)"},
+        {"label":"Weighted Cohen’s kappa","value":"0.56","unit":"weighted kappa","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (4) Human Rater 1 & Claude-2","column":"Cohen’s kappa (95% CI)"},
+        {"label":"Deferring fraction","value":"75","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (4) Human Rater 1 & Claude-2","column":"Deferring fraction (%, 95% CI)"},
+        {"label":"Agreement","value":"80","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (4) Human Rater 1 & GPT-4","column":"Agreement (%, 95% CI)"},
+        {"label":"Weighted Cohen’s kappa","value":"0.63","unit":"weighted kappa","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (4) Human Rater 1 & GPT-4","column":"Cohen’s kappa (95% CI)"},
+        {"label":"Deferring fraction","value":"76","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (4) Human Rater 1 & GPT-4","column":"Deferring fraction (%, 95% CI)"},
+        {"label":"Agreement","value":"86","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (4) Human Rater 1 & GPT-3.5","column":"Agreement (%, 95% CI)"},
+        {"label":"Weighted Cohen’s kappa","value":"0.68","unit":"weighted kappa","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (4) Human Rater 1 & GPT-3.5","column":"Cohen’s kappa (95% CI)"},
+        {"label":"Deferring fraction","value":"71","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (4) Human Rater 1 & GPT-3.5","column":"Deferring fraction (%, 95% CI)"},
+        {"label":"Agreement","value":"83","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (4) Human Rater 1 & Mixtral-8x22B","column":"Agreement (%, 95% CI)"},
+        {"label":"Weighted Cohen’s kappa","value":"0.61","unit":"weighted kappa","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (4) Human Rater 1 & Mixtral-8x22B","column":"Cohen’s kappa (95% CI)"},
+        {"label":"Deferring fraction","value":"70","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (4) Human Rater 1 & Mixtral-8x22B","column":"Deferring fraction (%, 95% CI)"}
+      ],
+      "spans": [
+        {"text":"119/139 (86%, 79%–91%)","pdf_page":7},
+        {"text":"347/486 (71%, 68%–75%)","pdf_page":7},
+        {"text":"355/504 (70%, 66%–75%)","pdf_page":7},
+        {"text":"to 86% (GPT-3.5) while deferring 76% and 71% of responses, respectively.","pdf_page":8}
+      ],
+      "notes": "The Results prose gives deferring fractions for the GPT-4 and GPT-3.5 agreement endpoints. Table 3 also gives a lower deferring fraction for Mixtral-8x22B. The main table gives pair-specific values for Human Rater 1."
+    },
+    {
+      "id": "F14",
+      "found": true,
+      "P": "Publications submitted for model appraisal: pediatric surgery systematic reviews and meta-analyses, and randomized controlled trials from PragMeta.",
+      "I": "API queries to the five tested LLMs.",
+      "C": "Other tested LLMs; no human time-on-task comparator was measured.",
+      "O": "Median API cost in USD and approximate response time per publication.",
+      "S": "Operational resource measurements from the evidence-appraisal benchmark.",
+      "T": "Per publication at the time of the benchmark API queries.",
+      "statement": "Mixtral-8x22B had the lowest median cost per publication ($0.012), GPT-4 had the highest ($1.15), and GPT-3.5 had the shortest approximate response time (10 seconds per publication).",
+      "numbers": [
+        {"label":"Claude-3-Opus median cost","value":"0.40","unit":"USD/publication","pdf_page":3,"table_or_figure":"Table 1","row":"Anthropic: Claude-3-Opus (claude-3-opus-20240229)","column":"Median cost (IQR) and response time per publication"},
+        {"label":"Claude-3-Opus approximate response time","value":"1–2","unit":"minutes/publication","pdf_page":3,"table_or_figure":"Table 1","row":"Anthropic: Claude-3-Opus (claude-3-opus-20240229)","column":"Median cost (IQR) and response time per publication"},
+        {"label":"Claude-2 median cost","value":"0.19","unit":"USD/publication","pdf_page":3,"table_or_figure":"Table 1","row":"Anthropic: Claude-2 (claude-2.0)","column":"Median cost (IQR) and response time per publication"},
+        {"label":"Claude-2 approximate response time","value":"1","unit":"minute/publication","pdf_page":3,"table_or_figure":"Table 1","row":"Anthropic: Claude-2 (claude-2.0)","column":"Median cost (IQR) and response time per publication"},
+        {"label":"GPT-4 median cost","value":"1.15","unit":"USD/publication","pdf_page":3,"table_or_figure":"Table 1","row":"OpenAI: GPT-4 (gpt-4-32k-0613)","column":"Median cost (IQR) and response time per publication"},
+        {"label":"GPT-4 approximate response time","value":"2","unit":"minutes/publication","pdf_page":3,"table_or_figure":"Table 1","row":"OpenAI: GPT-4 (gpt-4-32k-0613)","column":"Median cost (IQR) and response time per publication"},
+        {"label":"GPT-3.5 median cost","value":"0.06","unit":"USD/publication","pdf_page":3,"table_or_figure":"Table 1","row":"OpenAI: GPT-3.5 (gpt-3.5-turbo-16k-0613)","column":"Median cost (IQR) and response time per publication"},
+        {"label":"GPT-3.5 approximate response time","value":"10","unit":"seconds/publication","pdf_page":3,"table_or_figure":"Table 1","row":"OpenAI: GPT-3.5 (gpt-3.5-turbo-16k-0613)","column":"Median cost (IQR) and response time per publication"},
+        {"label":"Mixtral-8x22B median cost","value":"0.012","unit":"USD/publication","pdf_page":3,"table_or_figure":"Table 1","row":"Mistral AI: Mixtral-8x22B (Mixtral-8x22b-instruct-v0.1)","column":"Median cost (IQR) and response time per publication"},
+        {"label":"Mixtral-8x22B approximate response time","value":"1–2","unit":"minutes/publication","pdf_page":3,"table_or_figure":"Table 1","row":"Mistral AI: Mixtral-8x22B (Mixtral-8x22b-instruct-v0.1)","column":"Median cost (IQR) and response time per publication"}
+      ],
+      "spans": [
+        {"text":"$ 0.40 (0.14-0.78) ~1-2 mins","pdf_page":3},
+        {"text":"$ 0.19 (0.09-0.81) ~1 minute","pdf_page":3},
+        {"text":"$ 1.15 (0.65-1.98) ~2 mins","pdf_page":3},
+        {"text":"$ 0.06 (0.03-0.10) ~10 s","pdf_page":3},
+        {"text":"$ 0.012 (0.010-0.017) ~ 1-2 mins","pdf_page":3},
+        {"text":"median of $1.20 per 100 papers and GPT-4 the most expensive one with a median of $115.00.","pdf_page":8}
+      ],
+      "notes": "Table 1 supplies the requested per-publication values. The Results prose on PDF page 8 reports the two cost endpoints per 100 papers, not per publication. Response times are approximate."
+    }
+  ]
+}

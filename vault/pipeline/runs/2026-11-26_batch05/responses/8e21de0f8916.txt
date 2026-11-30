@@ -1,0 +1,56 @@
+{"checks": [
+{"node":"E-F3","details":[
+{"detail":"Citing sentence (citance) used as query, BM25 then MonoT5 reranking","verdict":"supported","words":"BM25 retrieval (top 60 sentences) followed by MonoT5 reranking with citance as query"},
+{"detail":"Evidence ranked in full-text biomedical papers, scored against human labels","verdict":"supported","words":"Human-annotated relevant evidence sentences in full-text reference articles"},
+{"detail":"Recall at ranks 1, 5, 10, 20 = 0.09, 0.28, 0.40, 0.53","verdict":"supported","words":"Recall@1 0.09 0.09 0.10 / Recall@5 0.29 0.28 0.31 / Recall@10 0.41 0.40 0.44 / Recall@20 0.54 0.53 0.55 (Citance column)"},
+{"detail":"MRR over top 20 = 0.32","verdict":"supported","words":"MRR 0.31 0.32 0.33 (Citance column); computed on top 20 retrieved sentences"}],
+"overall":"pass","fix":""},
+{"node":"E-F6","details":[
+{"detail":"MultiVerS using the top 10 retrieved sentences","verdict":"supported","words":"top ten evidence sentences retrieved by BM25 and reranked by MonoT5"},
+{"detail":"Micro-F1 0.56, macro-F1 0.48","verdict":"supported","words":"0.56/0.48"},
+{"detail":"Class F1: accurate 0.67, inaccurate 0.41, irrelevant 0.36","verdict":"supported","words":"ACC 0.67, N_ACC 0.41, IRR 0.36"},
+{"detail":"No significant difference from title-and-abstract baseline","verdict":"supported","words":"the differences of model performances from the baseline were not statistically significant"}],
+"overall":"pass","fix":""},
+{"node":"E-F10","details":[
+{"detail":"GPT-4 with 4 examples and top 5 retrieved sentences","verdict":"supported","words":"4-shot chain-of-thought prompt, citance, and top 5 BM25 + MonoT5 retrieved evidence sentences"},
+{"detail":"Micro-F1 0.65, macro-F1 0.45","verdict":"supported","words":"0.65/0.45"},
+{"detail":"Class F1: accurate 0.80 (recall 0.90), inaccurate 0.09, irrelevant 0.48","verdict":"supported","words":"GPT-4 has a strong performance with 0.80 F1 score and 0.90 recall; N_ACC 0.09; IRR 0.48"},
+{"detail":"Versus MultiVerS baseline P ≤ .001, top 20 P ≤ .05","verdict":"supported","words":"statistically significant (McNemar's test: P ≤ .001 and P ≤ .05, respectively)"}],
+"overall":"pass","fix":""},
+{"node":"E-F1","details":[
+{"detail":"Fine-tuned PubMedBERT: precision 0.97, F1 0.93","verdict":"supported","words":"Fine-tuned BERT model 0.97 0.90 0.93"},
+{"detail":"Citance-only baseline: precision 1.00, F1 0.94","verdict":"supported","words":"Baseline (citance) 1.00 0.90 0.94"},
+{"detail":"Both had recall 0.90","verdict":"supported","words":"0.90 in both rows"},
+{"detail":"Compared against human labels on citation context in biomedical papers","verdict":"supported","words":"against human-annotated citation context sentences"}],
+"overall":"pass","fix":""},
+{"node":"E-F7","details":[
+{"detail":"MultiVerS using the top 20 retrieved sentences","verdict":"supported","words":"top twenty evidence sentences retrieved by BM25 and reranked by MonoT5"},
+{"detail":"Micro-F1 0.59, macro-F1 0.52","verdict":"supported","words":"0.59/0.52"},
+{"detail":"Class F1: accurate 0.69, inaccurate 0.43, irrelevant 0.42","verdict":"supported","words":"ACC 0.69, N_ACC 0.43, IRR 0.42"},
+{"detail":"Differed from GPT-4 (P ≤ .05)","verdict":"supported","words":"best MultiVers model (top-20) were statistically significant (… P ≤ .05)"},
+{"detail":"Not significantly different from baseline","verdict":"supported","words":"the differences of model performances from the baseline were not statistically significant"}],
+"overall":"pass","fix":""},
+{"node":"E-F5","details":[
+{"detail":"MultiVerS using the top 5 retrieved sentences","verdict":"supported","words":"top five evidence sentences retrieved by BM25 and reranked by MonoT5"},
+{"detail":"Micro-F1 0.58, macro-F1 0.50","verdict":"supported","words":"0.58/0.50"},
+{"detail":"Class F1: accurate 0.69, inaccurate 0.43, irrelevant 0.37","verdict":"supported","words":"ACC 0.69, N_ACC 0.43, IRR 0.37"},
+{"detail":"No significant difference from title-and-abstract baseline","verdict":"supported","words":"the differences of model performances from the baseline were not statistically significant"}],
+"overall":"pass","fix":""},
+{"node":"E-F2","details":[
+{"detail":"GPT-3.5-turbo with 5 prompt examples","verdict":"supported","words":"5-shot in-context learning with GPT-3.5-turbo"},
+{"detail":"F1 0.89 for finding citation context","verdict":"supported","words":"(0.89 F1 score)"},
+{"detail":"Citing-sentence-only baseline scored 0.94 F1 on the same human labels","verdict":"supported","words":"Baseline (citance) 1.00 0.90 0.94"}],
+"overall":"pass","fix":""},
+{"node":"E-F9","details":[
+{"detail":"GPT-3.5-turbo with 4 prompt examples and top 5 retrieved sentences","verdict":"supported","words":"4-shot chain-of-thought prompt, citance, and top 5 BM25 + MonoT5 retrieved evidence sentences"},
+{"detail":"Micro-F1 0.57, macro-F1 0.38","verdict":"supported","words":"0.57/0.38"},
+{"detail":"Class F1: accurate 0.73, inaccurate 0.05, irrelevant 0.34","verdict":"supported","words":"ACC 0.73, N_ACC 0.05, IRR 0.34"},
+{"detail":"No significant difference from MultiVerS","verdict":"supported","words":"The differences between GPT-3.5-turbo and the MultiverS models were not statistically significant."}],
+"overall":"pass","fix":""},
+{"node":"E-F4","details":[
+{"detail":"Fine-tuned MultiVerS, citing sentence checked against reference title and abstract","verdict":"supported","words":"citance as context and reference title plus abstract as evidence; Using title and abstract as the evidence is considered the baseline."},
+{"detail":"Micro-F1 0.56, macro-F1 0.43","verdict":"supported","words":"0.56/0.43"},
+{"detail":"Class F1: accurate 0.69, inaccurate 0.38, irrelevant 0.20","verdict":"supported","words":"ACC 0.69, N_ACC 0.38, IRR 0.20"},
+{"detail":"Scored against human labels","verdict":"supported","words":"Human-annotated three-way citation accuracy labels"}],
+"overall":"pass","fix":""}
+]}

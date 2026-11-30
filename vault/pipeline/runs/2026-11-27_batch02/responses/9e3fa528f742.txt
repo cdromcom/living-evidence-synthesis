@@ -1,0 +1,461 @@
+```json
+{
+  "checks": [
+    {
+      "node": "E-F1",
+      "details": [
+        {
+          "detail": "Fine-tuned PubMedBERT identified citation contexts in PMC-OA biomedical research reports",
+          "verdict": "supported",
+          "words": "Fine-tuned PubMedBERT model was unable to improve on this simple baseline due to lower precision."
+        },
+        {
+          "detail": "scored slightly below the baseline that selected only the citation sentence",
+          "verdict": "supported",
+          "words": "Fine-tuned PubMedBERT model was unable to improve on this simple baseline due to lower precision."
+        },
+        {
+          "detail": "F1 score: 0.93 vs. 0.94",
+          "verdict": "supported",
+          "words": "Fine-tuned BERT model 0.97 0.90 0.93; Baseline (citance) 1.00 0.90 0.94"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F2",
+      "details": [
+        {
+          "detail": "GPT-3.5-turbo used 5-shot prompting to identify citation contexts in PMC-OA biomedical research reports",
+          "verdict": "supported",
+          "words": "An additional experiment of 5-shot in-context learning with GPT-3.5-turbo"
+        },
+        {
+          "detail": "scored below the baseline that selected only the citation sentence (F1 score: 0.89 vs. 0.94)",
+          "verdict": "supported",
+          "words": "also did not improve results over baseline (0.89 F1 score).; Baseline (citance) 1.00 0.90 0.94"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F3",
+      "details": [
+        {
+          "detail": "BM25 with MonoT5 retrieved evidence in PMC-OA biomedical research reports",
+          "verdict": "supported",
+          "words": "BM25 retrieval (top 60 sentences) followed by MonoT5 reranker; Annotated citation instances and full-text biomedical reference articles from the PMC-OA corpus"
+        },
+        {
+          "detail": "full-context queries ahead of annotated context and citance alone",
+          "verdict": "supported",
+          "words": "Recall@20 0.54 0.53 0.55; MRR 0.31 0.32 0.33"
+        },
+        {
+          "detail": "recall at 20: 0.55 vs. 0.54 vs. 0.53",
+          "verdict": "supported",
+          "words": "Recall@20 0.54 0.53 0.55"
+        },
+        {
+          "detail": "mean reciprocal rank: 0.33 vs. 0.31 vs. 0.32",
+          "verdict": "supported",
+          "words": "MRR 0.31 0.32 0.33"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F4",
+      "details": [
+        {
+          "detail": "MultiVerS checked biomedical citations from a corpus of 3063",
+          "verdict": "supported",
+          "words": "For MultiVerS models; Test-set citation instances from the 3063-instance biomedical citation corpus"
+        },
+        {
+          "detail": "20 retrieved sentences did not significantly beat title and abstract",
+          "verdict": "supported",
+          "words": "However, the differences of model performances from the baseline were not statistically significant.; Top 20 sentences; Title+abstract"
+        },
+        {
+          "detail": "F1 score: 0.59 vs. 0.56",
+          "verdict": "partly",
+          "words": "Top 20 sentences ACC 0.69 N_ACC 0.43 0.59/0.52 IRR 0.42; Title+abstract ACC 0.69 N_ACC 0.38 0.56/0.43 IRR 0.20 (0.59 and 0.56 are micro-F1 scores; macro-F1 was 0.52 vs. 0.43)"
+        },
+        {
+          "detail": "accurate 0.69 vs. 0.69; not accurate 0.43 vs. 0.38; irrelevant 0.42 vs. 0.20",
+          "verdict": "supported",
+          "words": "Top 20 sentences ACC 0.69 N_ACC 0.43 0.59/0.52 IRR 0.42; Title+abstract ACC 0.69 N_ACC 0.38 0.56/0.43 IRR 0.20"
+        }
+      ],
+      "overall": "minor",
+      "fix": "Specify that 0.59 vs. 0.56 is micro-F1 (and optionally note macro-F1: 0.52 vs. 0.43)."
+    },
+    {
+      "node": "E-F5",
+      "details": [
+        {
+          "detail": "MultiVerS checked biomedical citations against human labels with top 5, top 10 or top 20 plus training annotations",
+          "verdict": "supported",
+          "words": "Top 5 sentences; Top 10 sentences; Top 20 sentences + annotated evidence"
+        },
+        {
+          "detail": "F1 score overall: 0.58, 0.56, 0.58",
+          "verdict": "partly",
+          "words": "Top 5 sentences ... 0.58/0.50; Top 10 sentences ... 0.56/0.48; Top 20 sentences + annotated evidence ... 0.58/0.50 (these are micro-F1 scores; macro-F1 was 0.50, 0.48, and 0.50)"
+        },
+        {
+          "detail": "accurate, not accurate, irrelevant: 0.69, 0.43, 0.37; 0.67, 0.41, 0.36; 0.69, 0.43, 0.38",
+          "verdict": "supported",
+          "words": "Top 5 sentences ACC 0.69 N_ACC 0.43 0.58/0.50 IRR 0.37; Top 10 sentences ACC 0.67 N_ACC 0.41 0.56/0.48 IRR 0.36; Top 20 sentences + annotated evidence ACC 0.69 N_ACC 0.43 0.58/0.50 IRR 0.38"
+        }
+      ],
+      "overall": "minor",
+      "fix": "Label 0.58, 0.56, and 0.58 as micro-F1 rather than 'overall'."
+    },
+    {
+      "node": "E-F6",
+      "details": [
+        {
+          "detail": "GPT-4 used 4-shot prompting to check biomedical citations from a corpus of 3063 with 5 retrieved sentences",
+          "verdict": "supported",
+          "words": "4-shot in-context learning with GPT-4 (with reasoning prompt) using citance and top 5 BM25 + MonoT5 retrieved evidence sentences"
+        },
+        {
+          "detail": "scoring higher overall than MultiVerS (F1 score: 0.65 overall)",
+          "verdict": "partly",
+          "words": "GPT-4 ACC 0.80 N_ACC 0.09 0.65/0.45 IRR 0.48 (0.65 is micro-F1, which beat MultiVerS's 0.56–0.59, but GPT-4's macro-F1 was 0.45, lower than top-20 MultiVerS's 0.52)"
+        },
+        {
+          "detail": "0.80 accurate; 0.09 not accurate; 0.48 irrelevant",
+          "verdict": "supported",
+          "words": "GPT-4 ACC 0.80 N_ACC 0.09 0.65/0.45 IRR 0.48"
+        }
+      ],
+      "overall": "minor",
+      "fix": "Clarify that GPT-4 scored higher than MultiVerS on micro-F1 (0.65) while scoring lower on macro-F1 (0.45 vs. 0.52 for top-20 MultiVerS)."
+    },
+    {
+      "node": "E-F7",
+      "details": [
+        {
+          "detail": "GPT-3.5-turbo-0613 used 4-shot prompting to check biomedical citations from a corpus of 3063",
+          "verdict": "supported",
+          "words": "4-shot in-context learning with GPT-3.5-turbo-0613; Test-set citation instances from the 3063-instance biomedical citation corpus"
+        },
+        {
+          "detail": "did not differ significantly from MultiVerS",
+          "verdict": "supported",
+          "words": "The differences between GPT-3.5-turbo and the MultiverS models were not statistically significant."
+        },
+        {
+          "detail": "F1 score: 0.57 overall",
+          "verdict": "partly",
+          "words": "GPT-3.5-turbo ACC 0.73 N_ACC 0.05 0.57/0.38 IRR 0.34 (0.57 is micro-F1; macro-F1 was 0.38)"
+        },
+        {
+          "detail": "0.73 accurate; 0.05 not accurate; 0.34 irrelevant",
+          "verdict": "supported",
+          "words": "GPT-3.5-turbo ACC 0.73 N_ACC 0.05 0.57/0.38 IRR 0.34"
+        }
+      ],
+      "overall": "minor",
+      "fix": "Label 0.57 as micro-F1 (and optionally note macro-F1: 0.38)."
+    },
+    {
+      "node": "E-F8",
+      "details": [
+        {
+          "detail": "MultiVerS checked biomedical citations better with gold evidence than top-20 retrieval",
+          "verdict": "supported",
+          "words": "Using gold evidence sentences (oracle in Table 4) yields 14% and 23% points higher micro- and macro-F1, respectively."
+        },
+        {
+          "detail": "improved with added gold context",
+          "verdict": "supported",
+          "words": "Oracle (gold evidence) ACC 0.79 N_ACC 0.52 0.73/0.75 IRR 0.93; Oracle (gold citation + gold evidence) ACC 0.80 N_ACC 0.57 0.75/0.78 IRR 0.96"
+        },
+        {
+          "detail": "F1 score, overall: 0.75 to 0.78",
+          "verdict": "partly",
+          "words": "Oracle (gold evidence) ... 0.73/0.75; Oracle (gold citation + gold evidence) ... 0.75/0.78 (0.75 to 0.78 is macro-F1, whereas micro-F1 was 0.73 to 0.75)"
+        },
+        {
+          "detail": "accurate: 0.79 to 0.80; not accurate: 0.52 to 0.57; irrelevant: 0.93 to 0.96",
+          "verdict": "supported",
+          "words": "Oracle (gold evidence) ACC 0.79 N_ACC 0.52 0.73/0.75 IRR 0.93; Oracle (gold citation + gold evidence) ACC 0.80 N_ACC 0.57 0.75/0.78 IRR 0.96"
+        }
+      ],
+      "overall": "minor",
+      "fix": "Specify that 0.75 to 0.78 is macro-F1 (or report micro-F1: 0.73 to 0.75 alongside it)."
+    },
+    {
+      "node": "E-F9",
+      "details": [
+        {
+          "detail": "MultiVerS checked biomedical citations more accurately when its top-20 retriever found at least one human-annotated evidence sentence than when it found none",
+          "verdict": "supported",
+          "words": "Examining the model predictions, we find that in cases where some gold evidence sentences are retrieved by the sentence retriever, 63% of the predictions are correct. On the other hand, when no gold evidence sentence is retrieved, 51% are correctly predicted"
+        },
+        {
+          "detail": "accuracy: 63% vs. 51%",
+          "verdict": "supported",
+          "words": "63% of the predictions are correct; 51% are correctly predicted"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F10",
+      "details": [
+        {
+          "detail": "Human raters agreed more on citation context than on evidence or accuracy for 30 biomedical research reports",
+          "verdict": "supported",
+          "words": "over the first two phases of annotation (30 reference articles). We obtained high agreement on citation context annotation (κ = 0.96)... Agreement was lower on evidence sentence and accuracy label annotations"
+        },
+        {
+          "detail": "Cohen's kappa: context 0.96; evidence 0.20 to 0.37; accuracy 0.18 to 0.31 from phase one to two",
+          "verdict": "supported",
+          "words": "Cohen's κ; (κ = 0.96); (evidence sentence: 0.20 in the first phase to 0.37 in the second; accuracy labels: 0.18–0.31)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F11",
+      "details": [
+        {
+          "detail": "Human raters found fewer errors than accurate citations among 3063 biomedical citations in PubMed Central Open Access",
+          "verdict": "supported",
+          "words": "Total 3063 100; Total errors 1200 39.18; ACCURATE 1863 60.82"
+        },
+        {
+          "detail": "1200 errors, 39.18% vs. 1863 accurate, 60.82%; 552 major, 18.02%; 648 minor, 21.16%",
+          "verdict": "supported",
+          "words": "Total errors 1200 39.18; ACCURATE 1863 60.82; MAJOR 552 18.02; MINOR 648 21.16"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F12",
+      "details": [
+        {
+          "detail": "Human raters classified major and minor errors across 3063 PubMed Central Open Access biomedical citations",
+          "verdict": "supported",
+          "words": "3063 citation instances to 100 highly-cited biomedical reference articles from PMC-OA; Manual fine-grained citation error categorization"
+        },
+        {
+          "detail": "major: 92 contradict, 243 not substantiate, 217 irrelevant",
+          "verdict": "supported",
+          "words": "CONTRADICT 92 3.00; NOT_SUBSTANTIATE 243 7.93; IRRELEVANT 217 7.08"
+        },
+        {
+          "detail": "minor: 38 misquote, 111 oversimplify, 82 indirect, 417 etiquette",
+          "verdict": "supported",
+          "words": "MISQUOTE 38 1.24; OVERSIMPLIFY 111 3.62; INDIRECT 82 2.68; ETIQUETTE 417 13.61"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F13",
+      "details": [
+        {
+          "detail": "Raters counted more evidence than context sentences for 3063 citations to 100 biomedical research reports in PubMed Central Open Access (3791 vs. 3420; 1.24 vs. 1.12 per citation)",
+          "verdict": "supported",
+          "words": "We collected 100 highly-cited research articles available in full text from the PubMed Central Open Access Subset (PMC-OA); A total of 3063 citation instances corresponding 3420 citation context sentences and 3791 evidence sentences were annotated (1.12 context and 1.24 evidence sentences per citation)."
+        },
+        {
+          "detail": "medians per report: 27 citations and 22 citing reports",
+          "verdict": "supported",
+          "words": "The median number of citations per reference article was 27; The median number of citing articles per reference article was 22"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F14",
+      "details": [
+        {
+          "detail": "In citations to 100 biomedical research reports in PubMed Central Open Access",
+          "verdict": "supported",
+          "words": "100 biomedical reference articles and their annotated citations"
+        },
+        {
+          "detail": "minor and major citation errors differed significantly in frequency per report (Student's t-test, p = 0.0085)",
+          "verdict": "supported",
+          "words": "Per paper, there was a statistically significant difference between the occurrence of minor and errors (Student's t-test, P = .0085)."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F15",
+      "details": [
+        {
+          "detail": "Biomedical reviews in PubMed Central Open Access had a slightly lower citation error rate than original research reports, but not significantly so (mean error rate: 0.37 vs. 0.4, p = 0.095)",
+          "verdict": "supported",
+          "words": "On average, review articles had fewer citation errors than original articles (0.37 versus 0.4), although the difference was not statistically significant (Student's t-test, P = .095)."
+        },
+        {
+          "detail": "mean error types: 0.52 vs. 0.54, both 0-4",
+          "verdict": "supported",
+          "words": "The average number of error types per paper was 0.52 in review articles and 0.54 in original papers (both ranging from 0 to 4)."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C1",
+      "details": [
+        {
+          "detail": "The authors favored fine-tuned MultiVerS with the top 20 retrieved sentences",
+          "verdict": "supported",
+          "words": "The best MultiVerS model (top-20)... Therefore, we consider this model our best model."
+        },
+        {
+          "detail": "because it performed best on the not accurate class and second best on the irrelevant class",
+          "verdict": "supported",
+          "words": "yielded the highest F1 for the NOT_ACCURATE class (0.43) and the second highest F1 for the IRRELEVANT class after GPT-4 (0.42 versus 0.48)."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C2",
+      "details": [
+        {
+          "detail": "GPT-4 performed too poorly on the not accurate class for practical citation screening in the tested setup",
+          "verdict": "supported",
+          "words": "On the other hand, its performance on NOT_ACCURATE class is quite poor, which makes it unsuitable for practical use as this is arguably the most important label."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C3",
+      "details": [
+        {
+          "detail": "MultiVerS classified citation accuracy better when it received human-annotated citation context as well as human-annotated evidence",
+          "verdict": "supported",
+          "words": "Using gold citation contexts in addition to gold evidence segments did improve citation accuracy classification (Table 4)"
+        },
+        {
+          "detail": "suggesting that more precise context selection could help",
+          "verdict": "supported",
+          "words": "suggesting that span-level citation context classification could benefit the accuracy classification task."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C4",
+      "details": [
+        {
+          "detail": "The tested NLP models were not yet accurate enough for routine citation screening",
+          "verdict": "supported",
+          "words": "While the performance of the models are not yet high for practical use"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V1",
+      "details": [
+        {
+          "detail": "Annotators without topic-specific expertise achieved only fair agreement on which sentences counted as evidence and whether citations were accurate",
+          "verdict": "supported",
+          "words": "Our annotation yielded fair inter-annotator agreement for evidence sentence annotation and citation accuracy classification. Hiring annotators with specific expertise in the topic areas of the reference papers could have improved agreement, but was not feasible."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V2",
+      "details": [
+        {
+          "detail": "The study did not distinguish citations that mattered to the citing report from those included in passing",
+          "verdict": "supported",
+          "words": "We did not consider whether or not a citation is significant for the citing article; it may be less important to assess the citation accuracy if a given citation is perfunctory."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V3",
+      "details": [
+        {
+          "detail": "The study excluded citations whose relevant evidence appeared in tables, figures, or supplementary material",
+          "verdict": "supported",
+          "words": "We excluded cases in which the relevant evidence was in tables/figures or in Supplementary Material, which is fairly common."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V4",
+      "details": [
+        {
+          "detail": "The model evaluation used only three broad classes rather than testing whether models could distinguish specific citation errors",
+          "verdict": "supported",
+          "words": "We focused on a three-way classification, whereas our annotation consists of fine-grained labels."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V5",
+      "details": [
+        {
+          "detail": "GPT-3.5-turbo and GPT-4 were tested with only the top five retrieved sentences",
+          "verdict": "supported",
+          "words": "GPT-3.5-turbo and GPT-4 were given only the top 5 retrieved evidence sentences due to computational cost"
+        },
+        {
+          "detail": "and slight variations on one hand-written prompt",
+          "verdict": "supported",
+          "words": "However, we only experimented with slight variations on a manual prompt"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V6",
+      "details": [
+        {
+          "detail": "The sentence retriever was not trained on the annotated evidence",
+          "verdict": "supported",
+          "words": "we decided to use a pre-trained model for sentence retrieval, but further improvements might be possible by training a dense retriever using the annotated evidence sentences."
+        },
+        {
+          "detail": "missed nearly half of those sentences even when returning its top 20 results",
+          "verdict": "supported",
+          "words": "The results show that even with top-20 sentence retrieval, almost half of the sentences annotated as relevant were missed."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    }
+  ]
+}
+```

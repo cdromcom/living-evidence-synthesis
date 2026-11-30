@@ -1,0 +1,25 @@
+{
+  "ratings": [
+    {
+      "signal": "prompt-engineering",
+      "rating": "partial",
+      "quote": "All prompt templates are in the Supplement.",
+      "locator": "Section 2.3.3, p. 5",
+      "reason": "The paper points to the full prompt templates and provides a worked example in Box 1, but refers readers to the Supplementary Methods rather than describing how the prompts were developed or refined in the supplied text."
+    },
+    {
+      "signal": "spin",
+      "rating": "addressed",
+      "quote": "Human–AI collaboration may reduce workload for the second human rater for the assessment of reporting (PRISMA) and methodological rigor (AMSTAR) but not for complex tasks such as PRECIS-2.",
+      "locator": "Abstract, p. 1",
+      "reason": "The abstract and conclusion frame workload reduction as a possibility for PRISMA and AMSTAR, and the limitations explicitly state that actual time savings were not measured."
+    },
+    {
+      "signal": "code-check",
+      "rating": "partial",
+      "quote": "Codes and data are openly available on GitHub [29].",
+      "locator": "Section 2.3.3, p. 5",
+      "reason": "The paper reports sharing the analysis code but does not describe how the code itself was checked."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "checks": [
+    {
+      "id": "F14",
+      "whole_quote": true,
+      "quote_matches": false,
+      "table_or_figure_supports": false,
+      "supports_statement": false,
+      "overall": "cannot_verify",
+      "reason": "The full row and all four values are visible, but the trailing dash is outside the highlight, and the crop omits the metric headers, model, example count, test-set size, and expert-labeled scores needed to verify the finding."
+    }
+  ]
+}

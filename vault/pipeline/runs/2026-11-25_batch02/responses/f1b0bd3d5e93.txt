@@ -1,0 +1,10 @@
+{
+  "picks": [
+    {"node": "E-F6", "pick": "C", "reason": "It reports all three metrics for PubMedBERT and the baseline, and clearly explains what the baseline selects."},
+    {"node": "E-F7", "pick": "C", "reason": "It states both F1 scores and explains five-shot prompting and the baseline in plain language."},
+    {"node": "E-F8", "pick": "B", "reason": "It preserves the exact Recall@20 and mean reciprocal rank values for all three query types."},
+    {"node": "E-F9", "pick": "B", "reason": "It reports both MultiVerS comparisons and their p-values while showing that GPT-4's micro-F1 advantage did not extend to macro-F1 or inaccurate-citation F1."},
+    {"node": "E-F11", "pick": "C", "reason": "It gives the prompt and evidence counts, reports the key F1 scores, and names the test used for the comparison."},
+    {"node": "E-F12", "pick": "B", "reason": "It reports GPT-4's accurate- and inaccurate-citation results alongside the micro-F1 and macro-F1 trade-off against top-20 MultiVerS."}
+  ]
+}

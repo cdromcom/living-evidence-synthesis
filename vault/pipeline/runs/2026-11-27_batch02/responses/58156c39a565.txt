@@ -1,0 +1,51 @@
+```json
+{
+  "id": "E-F17",
+  "numbers": [
+    {
+      "number": "112",
+      "found_in": "span",
+      "where": "Spans 1, 3, 4 and Numbers list (PRISMA/AMSTAR total publications, p. 8)"
+    },
+    {
+      "number": "56",
+      "found_in": "span",
+      "where": "Span 3 and Numbers list (PRECIS-2 total publications, p. 8)"
+    },
+    {
+      "number": "1",
+      "found_in": "span",
+      "where": "Span 4 and Numbers list (Mixtral-8x22B failure rate 1%, p. 8)"
+    },
+    {
+      "number": "3.6%",
+      "found_in": "span",
+      "where": "Span 3 and Numbers list (GPT-3.5 failure rate on PRECIS-2, p. 8)"
+    },
+    {
+      "number": "13%",
+      "found_in": "span",
+      "where": "Span 4 and Numbers list (maximum reprompting rate, p. 8)"
+    }
+  ],
+  "fidelity_problems": [
+    "Unsupported dataset description: 'pediatric surgery reviews' is not in the provided material",
+    "Unsupported dataset description: 'PragMeta trials' is not in the provided material"
+  ],
+  "verdict": "corrected",
+  "corrected_statement": "Claude 2 processed all 112 systematic reviews and 56 PRECIS-2 publications, but Claude 3 Opus, GPT-4, GPT 3.5, and Mixtral-8x22B had persistent failures (1-3.6% on affected tasks; up to 13% needed repeat prompts for some models).",
+  "changes": [
+    {
+      "old": "pediatric surgery reviews",
+      "new": "systematic reviews",
+      "reason": "'pediatric surgery' is unsupported by the source; finding P specifies systematic reviews"
+    },
+    {
+      "old": "PragMeta trials",
+      "new": "PRECIS-2 publications",
+      "reason": "'PragMeta trials' is unsupported by the source; spans and finding P specify 56 publications for PRECIS-2"
+    }
+  ],
+  "note": "Replaced the unsupported dataset names 'pediatric surgery reviews' and 'PragMeta trials' with 'systematic reviews' and 'PRECIS-2 publications' from the finding and source spans; all numbers match the source."
+}
+```

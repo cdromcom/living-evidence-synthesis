@@ -1,0 +1,23 @@
+```json
+{"bullets": [
+  {"id": "E-F1", "verdict": "supported", "reason": "The report count (200), GPT-4o judge, and GAR win rates against humans (0.56) and automated comparators (0.62 to 0.80) match the numbers list and spans."},
+  {"id": "E-F2", "verdict": "supported", "reason": "The Bradley-Terry scores for GAR (0.684), human reviews (0.523), and AI-Scientist (0.242) match Table 1 and the spans."},
+  {"id": "E-F3", "verdict": "supported", "reason": "The evaluator count (5), report count (200), Bradley-Terry scores (0.143, 0.112, and 0.000), and note about unreported statistical significance match the material."},
+  {"id": "E-F4", "verdict": "supported", "reason": "The mean F1 scores for threshold GAR (0.66), AI-Scientist (0.54), and the human benchmark (0.49), along with the score threshold of 6, match the numbers list, spans, and notes."},
+  {"id": "E-F5", "verdict": "supported", "reason": "The NeurIPS F1 scores (0.62, 0.61, and 0.49) and balanced accuracies (0.68, 0.64, and 0.66) for threshold GAR, meta-reviewer GAR, and the human benchmark match Table 3."},
+  {"id": "E-F6", "verdict": "supported", "reason": "The ICLR 2022 F1 scores (0.67 and 0.66) and balanced accuracies (0.71 and 0.68) for threshold GAR and meta-reviewer GAR match Table 3."},
+  {"id": "E-F7", "verdict": "supported", "reason": "The ICLR 2023 F1 scores (0.69, 0.60, and 0.55) and balanced accuracies (0.70, 0.66, and 0.63) for threshold GAR, meta-reviewer GAR, and AI-Scientist match Table 3."},
+  {"id": "E-F12", "verdict": "partly", "reason": "The ICLR 2022 numbers match Table 6, but the bullet refers to \"actual OpenReview confidence scores\" whereas the material only describes them as \"genuine OpenReview expertise scores\"."},
+  {"id": "E-F13", "verdict": "supported", "reason": "The Pearson correlations between GAR and human scores for presentation (0.78), soundness (0.72), and contribution (0.62) match the numbers list and node."},
+  {"id": "E-F14", "verdict": "supported", "reason": "The GPT-4o five-point scale ratings for GAR (3.89, 4.02, and 3.99) and the strongest automated comparator at each venue (3.34, 3.42, and 3.38) match Table 7 and the spans."},
+  {"id": "E-F15", "verdict": "supported", "reason": "The novelty log frequency ratios for GAR (-0.33), OpenReviewer (-0.63), ReviewerGPT (-0.85), and AI-Review (-0.79) match the numbers list and spans."},
+  {"id": "E-F8", "verdict": "supported", "reason": "The ICLR 2022 balanced accuracies for learned (0.74), historical (0.71), and random (0.63) profiles and the F1 tie at 0.69 match Table 4."},
+  {"id": "E-F9", "verdict": "supported", "reason": "The acceptance F1 ranges for threshold GAR without memory (0.54 to 0.58) and with memory (0.62 to 0.69) match Table 4 and the reviewer notes."},
+  {"id": "E-F10", "verdict": "partly", "reason": "The ICLR 2023 F1 numbers match Table 5, but the bullet says grouped summaries \"beat\" raw text even though the reported intervals overlap (\"0.69±0.05\" vs \"0.64±0.06\" on ICLR 23 and \"0.67±0.06\" vs \"0.59±0.04\" on ICLR 22) and Table 5 shows no significance markers."},
+  {"id": "E-F11", "verdict": "supported", "reason": "The ICLR 2023 rating spread for GAR (1 to 10), AI-Scientist's clustering around 4, and higher skew for ReviewerGPT and OpenReviewer match the numbers list and spans."},
+  {"id": "E-F16", "verdict": "supported", "reason": "The ICLR 2023 human-likeness scores for GPT-4o (4.11), GPT-4o-mini (3.99), and Llama-3.1 (70b) (3.73), as well as the self-preference caveat, match Table 8 and the notes."},
+  {"id": "E-F17", "verdict": "supported", "reason": "The GPT-4o F1 ranges for meta-reviewer GAR (0.71 to 0.73) and fixed-threshold GAR (0.68 to 0.71), and the reversal for all other tested models, match Table 9 and the notes."},
+  {"id": "E-F18", "verdict": "supported", "reason": "The Llama-3.1 (8b) runtime (about 20 minutes), hardware (one NVIDIA A100 40 GB GPU), and absence of timings for other models match the spans and notes."},
+  {"id": "E-F19", "verdict": "supported", "reason": "The ICLR 2023 dataset size (3,797), minimum reviewer count (3), test split (1,000), and memory initialization split (2,797) match the numbers list and spans."}
+]}
+```

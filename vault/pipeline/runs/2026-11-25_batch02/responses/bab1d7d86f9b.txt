@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F14",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The count of 11 human-annotated aspects and the full cross-aspect comparison establishing GAR's overall alignment relative to all baselines.",
+      "reason": "Both quoted spans are visible, and the reported ratios support GAR's slight overemphasis on implications and additional datasets and its smaller underrepresentation of novelty than OpenReviewer and ReviewerGPT."
+    }
+  ]
+}

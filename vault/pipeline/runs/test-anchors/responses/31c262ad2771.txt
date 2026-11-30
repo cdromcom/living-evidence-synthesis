@@ -1,0 +1,29 @@
+```json
+{"ratings": [
+{"signal": "construct-validity", "rating": "some-concerns", "page": 5, "quote_start": "Agreement was lower on evidence sentence and accuracy", "quote_end": "the second; accuracy labels: 0.18–0.31).", "locator": "Results, 3.2 Inter-annotator agreement"},
+{"signal": "internal-validity", "rating": "some-concerns", "page": 5, "quote_start": "GPT models use the top five sentences only,", "quote_end": "due to computational costs of longer evidence segments.", "locator": "Results, 3.3.3 Citation accuracy classification"},
+{"signal": "external-validity", "rating": "some-concerns", "page": 7, "quote_start": "We excluded cases in which the relevant evidence", "quote_end": "Supplementary Material, which is fairly common.", "locator": "Discussion, 4.3 Limitations"},
+{"signal": "statistical-rigor", "rating": "some-concerns", "page": 5, "quote_start": "We assess whether the performance differences between the", "quote_end": "statistically significant using McNemar’s test.", "locator": "Methods, 2.6 Model evaluation"},
+{"signal": "reproducibility", "rating": "some-concerns", "page": 1, "quote_start": "We make the corpus and the best-performing NLP model", "quote_end": "best-performing NLP model publicly available at", "locator": "Abstract, Availability and implementation"},
+{"signal": "baseline-adequacy", "rating": "addressed", "page": 5, "quote_start": "Using title and abstract as the evidence is", "quote_end": "evidence is considered the baseline.", "locator": "Results, 3.3.3 Citation accuracy classification, Table 4"},
+{"signal": "human-baseline", "rating": "partial", "page": 3, "quote_start": "Annotation was performed in three phases, and five", "quote_end": "experience in reading life sciences papers.", "locator": "Methods, 2.3 Corpus annotation"},
+{"signal": "train-dev-test", "rating": "partial", "page": 4, "quote_start": "For our baseline experiments, we used our training set", "quote_end": "trained on HealthVER (Sarrouti et al. 2021).", "locator": "Methods, 2.5.3 Citation accuracy classification using MultiVerS"},
+{"signal": "ablation-experiments", "rating": "addressed", "page": 4, "quote_start": "Finally, we use the top-k sentences as the", "quote_end": "different k values (5, 10, and 20).", "locator": "Methods, 2.5.2 Evidence sentence retrieval"},
+{"signal": "prompt-engineering", "rating": "partial", "page": 7, "quote_start": "However, we only experimented with slight variations on", "quote_end": "NOT_ACCURATE, could yield better results.", "locator": "Discussion, 4.2 NLP models"},
+{"signal": "confidence-intervals", "rating": "not-addressed", "page": null, "quote_start": "none", "quote_end": "", "locator": "Results, Tables 2-4"},
+{"signal": "chance-corrected-metrics", "rating": "partial", "page": 4, "quote_start": "Cohen’s kappa (κ) was used for all tasks", "quote_end": "between annotators was calculated.", "locator": "Methods, 2.4 Inter-annotator agreement calculation"},
+{"signal": "multiple-comparisons", "rating": "not-addressed", "page": null, "quote_start": "none", "quote_end": "", "locator": "Methods, 2.6 Model evaluation"},
+{"signal": "data-leakage", "rating": "not-addressed", "page": null, "quote_start": "none", "quote_end": "", "locator": "Methods, 2.5 NLP models"},
+{"signal": "statistical-power", "rating": "not-addressed", "page": null, "quote_start": "none", "quote_end": "", "locator": "Methods"},
+{"signal": "effect-size", "rating": "partial", "page": 7, "quote_start": "Using gold evidence sentences (oracle in Table 4)", "quote_end": "micro- and macro-F1, respectively.", "locator": "Discussion, 4.2 NLP models, Table 4"},
+{"signal": "exact-p-values", "rating": "partial", "page": 5, "quote_start": "However, the differences of model performances from the", "quote_end": "baseline were not statistically significant.", "locator": "Results, 3.3.3 Citation accuracy classification"},
+{"signal": "spin", "rating": "addressed", "page": 1, "quote_start": "Citation quotation errors are often subtle, and it", "quote_end": "NLP models to identify erroneous citations.", "locator": "Abstract, Results"},
+{"signal": "registration", "rating": "not-disclosed", "page": null, "quote_start": "none", "quote_end": "", "locator": "Methods"},
+{"signal": "protocol", "rating": "not-disclosed", "page": null, "quote_start": "none", "quote_end": "", "locator": "Methods"},
+{"signal": "ethical-approval", "rating": "not-applicable", "page": null, "quote_start": "none", "quote_end": "", "locator": "Methods"},
+{"signal": "funding-disclosure", "rating": "disclosed", "page": 8, "quote_start": "This study was supported by the Office of Research", "quote_end": "(HHS) (grant number: ORIIR220073).", "locator": "Funding"},
+{"signal": "coi-disclosure", "rating": "disclosed", "page": 7, "quote_start": "No competing interest is declared.", "quote_end": "No competing interest is declared.", "locator": "Conflict of interest"},
+{"signal": "code-check", "rating": "partial", "page": 1, "quote_start": "We make the corpus and the best-performing NLP model", "quote_end": "best-performing NLP model publicly available at", "locator": "Abstract, Availability and implementation"},
+{"signal": "data-repo-check", "rating": "addressed", "page": 1, "quote_start": "We make the corpus and the best-performing NLP model", "quote_end": "best-performing NLP model publicly available at", "locator": "Abstract, Availability and implementation"}
+]}
+```

@@ -1,0 +1,267 @@
+{
+  "checks": [
+    {
+      "node": "E-F4",
+      "claims": [
+        {"claim": "GPT-4 Turbo judged the pairwise comparisons.", "verdict": "supported", "words": "based on GPT 4 Turbo preferences"},
+        {"claim": "In the direct comparison, the human review won 0.60 and the GPT-4 Turbo review won 0.40.", "verdict": "supported", "words": "Win rates between five reviewers"},
+        {"claim": "Human judges favored the same reviewer in the direct comparison, 0.73 to 0.27.", "verdict": "supported", "words": "based on human preferences"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F3",
+      "claims": [
+        {"claim": "GPT-4 Turbo was the automatic judge.", "verdict": "supported", "words": "we repeat our evaluation using GPT-4 for providing preferences"},
+        {"claim": "GPT-4 Turbo ranked first with a Bradley–Terry coefficient of 0.179.", "verdict": "supported", "words": "1 GPT-4 Turbo (April 9, 2024) 0.179"},
+        {"claim": "The human reviewer ranked second with a coefficient of 0.119.", "verdict": "supported", "words": "2 Human 0.119"},
+        {"claim": "Human judges gave the same first and second ranks.", "verdict": "supported", "words": "Table 1: Human preference ranking of reviewers."},
+        {"claim": "Command R+ ranked last at −1.267 under GPT-4 Turbo and third under human judges.", "verdict": "supported", "words": "5 Command R+ -1.267"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F11",
+      "claims": [
+        {"claim": "All displayed papers scored lower after overclaiming was introduced.", "verdict": "supported", "words": "difference between the LLM review score of the original and modified papers"},
+        {"claim": "The overclaiming drops ranged from 1 to 5 points.", "verdict": "supported", "words": "Heatmap of difference between LLM review scores with and without errors"},
+        {"claim": "Some technical-error and missing-baseline modifications left scores unchanged or raised them by up to 2 points.", "verdict": "supported", "words": "by magnitude over errors categories and papers"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F14",
+      "claims": [
+        {"claim": "The ratings were from Papers with Reviews users and concerned overall review quality.", "verdict": "supported", "words": "human feedback scores collected from the site Papers with Reviews"},
+        {"claim": "Only scores of 5, 6 and 7 occurred on the 1–7 scale.", "verdict": "supported", "words": "The scores range from 5 to 7"},
+        {"claim": "The approximate proportions were 0.54 for 6, 0.29 for 7 and 0.17 for 5, making 6 the most frequent rating.", "verdict": "supported", "words": "Figure 10: User feedback: Histogram of the scores for the overall quality of the reviews."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F12",
+      "claims": [
+        {"claim": "GPT-4 was used for automatic matching of review points.", "verdict": "supported", "words": "The average overlap between human reviewers and the LLM"},
+        {"claim": "Human–LLM overlap averaged 3.67 points (SD 1.58).", "verdict": "supported", "words": "The average overlap between human reviewers and the LLM is 3.67, with a standard deviation of 1.58"},
+        {"claim": "Human–human overlap averaged 3.05 points (SD 1.56), less than human–LLM overlap.", "verdict": "supported", "words": "The average overlap between human reviewers is 3.05, with a standard deviation of 1.56"},
+        {"claim": "Some papers had up to 6 overlapping points.", "verdict": "supported", "words": "some papers having up to 6 points of overlap with the LLM"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F10",
+      "claims": [
+        {"claim": "The original papers averaged about 7.6 under LLM review.", "verdict": "supported", "words": "Average human and LLM review scores of the original papers"},
+        {"claim": "Planted overclaiming yielded the lowest modified-paper mean, about 4.2, and the largest mean drop, about 3.4 points.", "verdict": "supported", "words": "markedly penalizes overclaiming"},
+        {"claim": "Technical errors had the smallest plotted mean drop, about 1.7 points.", "verdict": "supported", "words": "Average LLM review score penalty for different types of errors or shortcomings"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F8",
+      "claims": [
+        {"claim": "The human evaluation used a 5% sample of ICLR 2023 papers.", "verdict": "supported", "words": ""},
+        {"claim": "Human raters gave GPT-4 and human reviews similar scores.", "verdict": "partly", "words": "4.80±0.39 4.76±0.51"},
+        {"claim": "Human raters gave GPT-4 and human reviews mean score-explanation ratings of 4.76 and 4.80, respectively.", "verdict": "supported", "words": "How well does the review explain the score? 4.80±0.39 4.76±0.51"},
+        {"claim": "Human raters gave GPT-4 and human reviews mean author-guidance ratings of 4.79 and 4.66, respectively.", "verdict": "supported", "words": "How well does the review guide the authors to improve the paper? 4.66±0.51 4.79±0.71"},
+        {"claim": "GPT-4 as rater gave human reviews a lower mean score-explanation rating than its own reviews, 4.27 versus 4.65.", "verdict": "supported", "words": "4.27±0.65 4.65±0.52"}
+      ],
+      "overall": "minor",
+      "fix": "Specify GPT-4 P5 and say the human raters gave the two review sources similar mean ratings on these items, rather than saying they scored them alike."
+    },
+    {
+      "node": "E-F2",
+      "claims": [
+        {"claim": "Human judges preferred the human review to GPT-4 Turbo in 0.73 of direct matches, versus 0.27 for GPT-4 Turbo.", "verdict": "supported", "words": "Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on human preferences."},
+        {"claim": "GPT-4 Turbo beat Claude 3 Opus in 0.73 of their matches under human judging.", "verdict": "supported", "words": "based on human preferences"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F15",
+      "claims": [
+        {"claim": "The example paper originally received an LLM review score of 7.", "verdict": "supported", "words": "an original paper (which received a review score of 7)"},
+        {"claim": "Deleting related work lowered the score to 5.", "verdict": "supported", "words": "deleting related work (reducing the score to 5)"},
+        {"claim": "Removing baseline comparisons lowered the score to 4.", "verdict": "supported", "words": "removing baseline comparisons (reducing the score to 4)"},
+        {"claim": "Removing citations lowered the score to 5.", "verdict": "supported", "words": "removing citations (reducing the score to 5)"},
+        {"claim": "Altering equations lowered the score to 5.", "verdict": "supported", "words": "modifying equations (reducing the score to 5)"},
+        {"claim": "Adding overclaiming lowered the score to 3.", "verdict": "supported", "words": "over-claiming (reducing the score to 3)"},
+        {"claim": "The LLM flagged a flipped inequality in the proof of Theorem 3.", "verdict": "supported", "words": "the LLM detects that the inequality in the proof of Theorem 3 is flipped"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F16",
+      "claims": [
+        {"claim": "Users praised OpenReviewer reviews as detailed, well organized and constructive.", "verdict": "supported", "words": "detailed, well-organized, and comprehensive nature, noting clear articulation of appreciation, constructive feedback"},
+        {"claim": "Users noted that suggestions tended to be overly additive.", "verdict": "supported", "words": "Suggestions for improvement tend to be all additive."},
+        {"claim": "Suggestions rarely named specific paper locations.", "verdict": "partly", "words": "they do not often address specific locations or content within the paper"},
+        {"claim": "Some users wanted more depth in sections such as correctness.", "verdict": "supported", "words": "A few responses suggest that certain sections, such as correctness, could benefit from more detailed explanations or elaboration."}
+      ],
+      "overall": "minor",
+      "fix": "Say that some feedback noted suggestions often did not address specific locations, rather than saying they rarely named locations."
+    },
+    {
+      "node": "E-F17",
+      "claims": [
+        {"claim": "The four conference counts are 7,404 for ICLR 2024, 4,955 for ICLR 2023, 12,345 for NeurIPS 2023 and 10,411 for NeurIPS 2022.", "verdict": "supported", "words": "ICLR 2024 7404 ICLR 2023 4955 NeurIPS 2023 12345 NeurIPS 2022 10411"},
+        {"claim": "These counts sum to 35,115 collected conference papers with open reviews.", "verdict": "supported", "words": "Number of papers collected by venue, with open reviews."},
+        {"claim": "The authors also listed 15 open-access Nature journals.", "verdict": "supported", "words": "Table 4: Nature journal IDs and their corresponding names."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F18",
+      "claims": [
+        {"claim": "CVPR submissions grew 25.8%, from 9,155 in 2023 to 11,532 in 2024.", "verdict": "supported", "words": "from 8,161 in 2022 to 9,155 in 2023 and by another 25.8% to 11,532 in 2024"},
+        {"claim": "CVPR's 25.8% rise was the largest stated increase.", "verdict": "supported", "words": "by another 25.8% to 11,532 in 2024"},
+        {"claim": "NeurIPS submissions grew 18.6% from 2022 to 2023.", "verdict": "supported", "words": "NeurIPS grew by 18.6% from 10,411 in 2022 to 12,345 in 2023"},
+        {"claim": "AAAI submissions grew by a reported 12.3% from 2023 to 2024.", "verdict": "supported", "words": "Number of submissions to AAAI grew by 12.3% from 8,777 in 2023 to 9,862 in 2024"},
+        {"claim": "arXiv postings grew 12.3% from 2022 to 2023.", "verdict": "supported", "words": "the number of papers posted on arXiv grew by 12.3% from 185,692 in 2022 to 208,493 in 2023"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F19",
+      "claims": [
+        {"claim": "Papers with Reviews is a deployed collection and automated-review system.", "verdict": "supported", "words": "We deploy a system called Papers with Reviews"},
+        {"claim": "Its reported volume is about 500 arXiv papers per day and 1,000 open-access Nature journal papers per month.", "verdict": "supported", "words": "collects around five hundred academic papers daily from arXiv and around a thousand open-access Nature journal papers monthly"},
+        {"claim": "These are deployment volumes, not benchmarked review times.", "verdict": "supported", "words": "We deploy a system called Papers with Reviews illustrated in Figure 2"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F20",
+      "claims": [
+        {"claim": "The fine-tuning task was LMSYS Chatbot Arena human preference prediction.", "verdict": "supported", "words": ""},
+        {"claim": "Three open-weight models were used: Gemma-2-9b-it, Llama-3.1-8b and Mistral-Nemo-Instruct-2407.", "verdict": "supported", "words": "We experimented with three open weight LLMs: Gemma-2-9b-it, Llama-3.1-8b, and Mistral-Nemo-Instruct-2407."},
+        {"claim": "The models were quantized to 4 bits.", "verdict": "supported", "words": "We quantize these models into 4 bits."},
+        {"claim": "There were 100 tuning trials per model.", "verdict": "supported", "words": "a total of 100 trials conducted for each model"},
+        {"claim": "Augmentation added 40,000 paraphrased samples and 300,000 EDA samples.", "verdict": "supported", "words": "resulting in an additional 40,000 samples; ... This approach generates an additional 300,000 samples"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C1",
+      "claims": [
+        {"claim": "The authors report alignment under blind human evaluation.", "verdict": "supported", "words": "LLM-generated reviews align well with human reviewers when evaluated by blind human evaluation"},
+        {"claim": "The authors also report alignment under automatic GPT-4 comparison.", "verdict": "supported", "words": "and an automatic GPT-4 comparison"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C2",
+      "claims": [
+        {"claim": "The LLM was given information about previous editorial decisions.", "verdict": "supported", "words": "When supplied with information about previous editorial decisions"},
+        {"claim": "The authors report that the LLM aligns well with human reviewers under that condition.", "verdict": "supported", "words": "the LLM aligns well with human reviewers"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C3",
+      "claims": [
+        {"claim": "The authors conclude that the LLM detects some shortcomings, including overclaiming, well.", "verdict": "supported", "words": "the LLM performs well in detecting specific errors and shortcomings, such as overclaiming"},
+        {"claim": "The authors conclude that it does less well when authors fail to follow expected norms.", "verdict": "supported", "words": "but not others, such as detecting cases in which the authors needed to follow expected norms"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C4",
+      "claims": [
+        {"claim": "The authors consider iterative design essential for calibrating LLM reviewing.", "verdict": "supported", "words": "We find that iterative design and large-scale empirical evaluation are essential to calibrate the application of LLMs."},
+        {"claim": "The authors also consider large-scale empirical evaluation essential for calibration.", "verdict": "supported", "words": "large-scale empirical evaluation are essential to calibrate the application of LLMs"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C5",
+      "claims": [
+        {"claim": "The assessment concerns OpenReviewer review quality and is qualified as coming from user feedback.", "verdict": "supported", "words": "according to the feedback"},
+        {"claim": "The authors characterize overall review quality as very high on that basis.", "verdict": "supported", "words": "This demonstrates that the overall quality of reviews is very high, according to the feedback."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V1",
+      "claims": [
+        {"claim": "The context consists of venue-specific documents, including prior statistics, guidelines, ethics material and the review form.", "verdict": "supported", "words": "These venue-dependent documents"},
+        {"claim": "The authors say yearly updates are required to maintain alignment of score distributions.", "verdict": "supported", "words": "result in our review score distributions being similar to human distributions and yielding quality reviews using the full range of scores; however, they require yearly updates"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V2",
+      "claims": [
+        {"claim": "People's differing review preferences limit preference prediction.", "verdict": "supported", "words": "different people may prefer different reviews"},
+        {"claim": "The authors attribute some of this limitation to human behavioral bias.", "verdict": "supported", "words": "personal preferences are driven by human behavioral bias"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V3",
+      "claims": [
+        {"claim": "LLM evaluators may exhibit position bias and verbosity bias.", "verdict": "supported", "words": "models may exhibit position bias, favoring the first option presented, or verbosity bias"},
+        {"claim": "Self-enhancement bias is also a concern.", "verdict": "supported", "words": "There is also a concern with self-enhancement bias"},
+        {"claim": "These biases may distort evaluator judgments.", "verdict": "supported", "words": "LLMs exhibit various biases that can affect their judgment."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V4",
+      "claims": [
+        {"claim": "The LLM generally assigns itself high confidence.", "verdict": "supported", "words": "The LLM usually give itself a high confidence score in its rating"},
+        {"claim": "Stated confidence does not show which parts of a review can be trusted.", "verdict": "partly", "words": "knowing these difference values for each paper is essential for understanding which parts of the review can be trusted"}
+      ],
+      "overall": "minor",
+      "fix": "Say that high self-reported confidence alone is not enough to establish which parts of a review can be trusted."
+    },
+    {
+      "node": "V-V5",
+      "claims": [
+        {"claim": "The LLM does well on some shortcomings, such as overclaiming.", "verdict": "supported", "words": "the LLM performs well in detecting specific errors and shortcomings, such as overclaiming"},
+        {"claim": "The LLM misses some other shortcomings, including failures to follow expected norms.", "verdict": "supported", "words": "but not others, such as detecting cases in which the authors needed to follow expected norms"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V6",
+      "claims": [
+        {"claim": "LLM-only review carries risks of evaluation bias, favoring similar LLMs and bias against specific groups.", "verdict": "supported", "words": "evaluation bias, the risk of LLMs favoring results from similar LLMs, potential bias against specific user groups"},
+        {"claim": "Misinformation and hallucinations are also risks.", "verdict": "supported", "words": "misinformation, and hallucinations"},
+        {"claim": "The authors consider fully automated review unsuitable for the current academic review process.", "verdict": "supported", "words": "it is unsuitable for the current academic review process"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V7",
+      "claims": [
+        {"claim": "User feedback noted that suggestions tend to add material, potentially at the expense of focus and conciseness.", "verdict": "supported", "words": "while the reviews help propose additions to the papers, there is a balance to be struck with maintaining focus and conciseness"},
+        {"claim": "User feedback suggested more targeted and specific recommendations.", "verdict": "supported", "words": "recommendations could be more targeted and specific to enhance their utility"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    }
+  ]
+}

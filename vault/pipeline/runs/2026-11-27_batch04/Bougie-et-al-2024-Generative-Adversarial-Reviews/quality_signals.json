@@ -1,0 +1,1907 @@
+{
+ "raw": [
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "construct-validity",
+   "rater": "neon",
+   "counted": true,
+   "rating": "high-risk",
+   "confidence": "medium",
+   "quote": "As LLM Evaluators Chiang & Lee (2023) achieve comparable performance with human evaluators, we use GPT-4o to evaluate the generated reviews.",
+   "quote_raw": "As LLM Evaluators Chiang & Lee (2023) achieve comparable performance with human evaluators, we use GPT-4o to evaluate the generated reviews.",
+   "quote_source": "anchors",
+   "pdf_page": 10,
+   "locator": "Experiments, Section 5.1; PDF p. 10",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/construct-validity__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "internal-validity",
+   "rater": "neon",
+   "counted": true,
+   "rating": "high-risk",
+   "confidence": "high",
+   "quote": "Furthermore, we must question: Are we certain that these papers are not already part of the LLMs’ training corpus? If such overlap exists, it could inadvertently introduce bias, as the model may demonstrate familiarity with the content, concepts, or style of certain papers, providing an unfair advantage or skewing evaluations.",
+   "quote_raw": "Furthermore, we must question: Are we certain that these papers are not already part of the LLMs’ training corpus? If such overlap exists, it could inadvertently introduce bias, as the model may demonstrate familiarity with the content, concepts, or style of certain papers, providing an unfair advantage or skewing evaluations.",
+   "quote_source": "anchors",
+   "pdf_page": 18,
+   "locator": "Discussion; PDF p. 18",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/internal-validity__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "external-validity",
+   "rater": "neon",
+   "counted": true,
+   "rating": "some-concerns",
+   "confidence": "medium",
+   "quote": "We primary conduct the experiments on the ICLR 2023 dataset, which consists of 3,797 papers obtained from Openreview. Each paper was retrieved by at least three reviewers. In some experiments, we also conducted experiments on the ICLR 2022, and NeurIPS 2023 Beygelzimer et al. (2021) datasets.",
+   "quote_raw": "We primary conduct the experiments on the ICLR 2023 dataset, which consists of 3,797 papers obtained from Openreview. Each paper was retrieved by at least three reviewers. In some experiments, we also conducted experiments on the ICLR 2022, and NeurIPS 2023 Beygelzimer et al. (2021) datasets.",
+   "quote_source": "anchors",
+   "pdf_page": 9,
+   "locator": "Experiments, Datasets; PDF p. 9",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/external-validity__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "statistical-rigor",
+   "rater": "neon",
+   "counted": true,
+   "rating": "high-risk",
+   "confidence": "high",
+   "quote": "The improvement of GAR over baselines is statistically significant (measured by student’s t-test at p < 0.05). (*) Human scores are based on the NeurIPS experiment Beygelzimer et al. (2021).",
+   "quote_raw": "The improvement of GAR over baselines is statistically significant (measured by student’s t-test at p < 0.05). (*) Human scores are based on the NeurIPS experiment Beygelzimer et al. (2021).",
+   "quote_source": "anchors",
+   "pdf_page": 12,
+   "locator": "Experiments, Table 3; PDF p. 12",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/statistical-rigor__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "reproducibility",
+   "rater": "neon",
+   "counted": true,
+   "rating": "high-risk",
+   "confidence": "high",
+   "quote": "The prompts and other implementation details can be found in the Appendix.",
+   "quote_raw": "The prompts and other implementation details can be found in the Appendix.",
+   "quote_source": "anchors",
+   "pdf_page": 9,
+   "locator": "Experiments, Implementation; PDF p. 9",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/reproducibility__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "baseline-adequacy",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "high",
+   "quote": "The improvement of GAR over baselines is statistically significant (measured by student’s t-test at p < 0.05). (*) Human scores are based on the NeurIPS experiment Beygelzimer et al. (2021).",
+   "quote_raw": "The improvement of GAR over baselines is statistically significant (measured by student’s t-test at p < 0.05). (*) Human scores are based on the NeurIPS experiment Beygelzimer et al. (2021).",
+   "quote_source": "anchors",
+   "pdf_page": 12,
+   "locator": "Experiments, Table 3; PDF p. 12",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/statistical-rigor__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "human-baseline",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "high",
+   "quote": "In order to assess the quality of reviews generated by large language models, five expert evaluators were given 200 papers, each with two anonymous reviews.",
+   "quote_raw": "In order to assess the quality of reviews generated by large language models, five expert evaluators were given 200 papers, each with two anonymous reviews.",
+   "quote_source": "anchors",
+   "pdf_page": 10,
+   "locator": "Experiments, Section 5.1; PDF p. 10",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/human-baseline__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "train-dev-test",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "high",
+   "quote": "To evaluate the effectiveness of our LLM-powered review system, we compared its decisions against a ground truth dataset comprised of 1,000 papers from the NeurIPS 23, ICLR 22, and ICLR 23 submissions. The remaining reviews (e.g., 2,797 for ICLR 23) in each dataset were utilized to initialize the memory module.",
+   "quote_raw": "To evaluate the effectiveness of our LLM-powered review system, we compared its decisions against a ground truth dataset comprised of 1,000 papers from the NeurIPS 23, ICLR 22, and ICLR 23 sub- missions. The remaining reviews (e.g., 2,797 for ICLR 23) in each dataset were utilized to initialize the memory module.",
+   "quote_source": "anchors",
+   "pdf_page": 11,
+   "locator": "Experiments, Section 5.3; PDF p. 11",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/train-dev-test__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "ablation-experiments",
+   "rater": "neon",
+   "counted": true,
+   "rating": "addressed",
+   "confidence": "high",
+   "quote": "Table 4: Ablation study of GAR on three datasets, each consisting of 1,000 papers. Lines 3-5 report results for different approaches to select reviewers’ persona. Line 6 highlights the performance without memory module.",
+   "quote_raw": "Table 4: Ablation study of GAR on three datasets, each consisting of 1,000 papers. Lines 3-5 report results for different approaches to select reviewers’ persona. Line 6 highlights the performance without memory module.",
+   "quote_source": "anchors",
+   "pdf_page": 12,
+   "locator": "Experiments, Table 4; PDF p. 12",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/ablation-experiments__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "prompt-engineering",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "medium",
+   "quote": "The prompts and other implementation details can be found in the Appendix.",
+   "quote_raw": "The prompts and other implementation details can be found in the Appendix.",
+   "quote_source": "anchors",
+   "pdf_page": 9,
+   "locator": "Experiments, Implementation; PDF p. 9",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/reproducibility__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "confidence-intervals",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "high",
+   "quote": "The results, shown in Table 8, demonstrate that GPT-4o achieves the highest overall scores across all datasets, with a mean score of 4.11 ± 0.10 on ICLR 2023.",
+   "quote_raw": "The results, shown in Table 8, demonstrate that GPT-4o achieves the highest overall scores across all datasets, with a mean score of 4.11 ± 0.10 on ICLR 2023.",
+   "quote_source": "anchors",
+   "pdf_page": 17,
+   "locator": "Experiments, Section 5.11; PDF p. 17",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/confidence-intervals__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "chance-corrected-metrics",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "Experiments, Table 3",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "multiple-comparisons",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "Experiments, Table 3",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "data-leakage",
+   "rater": "neon",
+   "counted": true,
+   "rating": "unresolved",
+   "confidence": "high",
+   "quote": "Furthermore, we must question: Are we certain that these papers are not already part of the LLMs’ training corpus? If such overlap exists, it could inadvertently introduce bias, as the model may demonstrate familiarity with the content, concepts, or style of certain papers, providing an unfair advantage or skewing evaluations.",
+   "quote_raw": "Furthermore, we must question: Are we certain that these papers are not already part of the LLMs’ training corpus? If such overlap exists, it could inadvertently introduce bias, as the model may demonstrate familiarity with the content, concepts, or style of certain papers, providing an unfair advantage or skewing evaluations.",
+   "quote_source": "anchors",
+   "pdf_page": 18,
+   "locator": "Discussion; PDF p. 18",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/internal-validity__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "statistical-power",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "Experiments",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "effect-size",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "medium",
+   "quote": "Pearson correlation coefficients were calculated to measure the alignment of scores between human and LLM reviewers.",
+   "quote_raw": "Pearson correlation coefficients were calculated to measure the alignment of scores between human and LLM reviewers.",
+   "quote_source": "anchors",
+   "pdf_page": 14,
+   "locator": "Experiments, Section 5.8; PDF p. 14",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/effect-size__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "exact-p-values",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "confidence": "high",
+   "quote": "The improvement of GAR over baselines is statistically significant (measured by student’s t-test at p < 0.05).",
+   "quote_raw": "The improvement of GAR over baselines is statistically significant (measured by student’s t-test at p < 0.05).",
+   "quote_source": "anchors",
+   "pdf_page": 12,
+   "locator": "Experiments, Table 3; PDF p. 12",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/exact-p-values__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "spin",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "confidence": "low",
+   "quote": "Our experiments demonstrate that GAR performs comparably to human reviewers in providing detailed feedback and predicting paper outcomes. Beyond mere performance comparison, we conduct insightful experiments, such as evaluating the impact of reviewer expertise and examining fairness in reviews.",
+   "quote_raw": "Our experiments demonstrate that GAR performs comparably to human review- ers in providing detailed feedback and predicting paper outcomes. Beyond mere performance comparison, we conduct insightful experiments, such as evaluating the impact of reviewer expertise and examining fairness in reviews.",
+   "quote_source": "anchors",
+   "pdf_page": 1,
+   "locator": "Abstract; PDF p. 1",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/spin__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "sample-size-estimation",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-done",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "Experiments",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "study-type",
+   "rater": "neon",
+   "counted": true,
+   "rating": "exploratory",
+   "confidence": "high",
+   "quote": "We validate the framework through experiments comparing its performance to human reviewers, highlighting its potential to improve both feedback quality and consistency. We further explore insightful experiments, such as evaluating the impact of reviewer expertise levels and examining fairness in human reviews.",
+   "quote_raw": "We validate the framework through experiments comparing its performance to human re- viewers, highlighting its potential to improve both feedback quality and consistency. We further explore insightful experiments, such as evaluating the impact of reviewer expertise levels and examining fairness in human reviews.",
+   "quote_source": "anchors",
+   "pdf_page": 2,
+   "locator": "Introduction; PDF p. 2",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/study-type__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "registration",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-disclosed",
+   "confidence": "medium",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "Entire paper",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "protocol",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-disclosed",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "Entire paper",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "ethical-approval",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-disclosed",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "Experiments, Section 5.2",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "funding-disclosure",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-disclosed",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "Title page",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "coi-disclosure",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-disclosed",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "Title page",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "code-check",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-addressed",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "Experiments, Implementation",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "data-repo-check",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "medium",
+   "quote": "We primary conduct the experiments on the ICLR 2023 dataset, which consists of 3,797 papers obtained from Openreview.",
+   "quote_raw": "We primary conduct the experiments on the ICLR 2023 dataset, which consists of 3,797 papers obtained from Openreview.",
+   "quote_source": "anchors",
+   "pdf_page": 9,
+   "locator": "Experiments, Datasets; PDF p. 9",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/data-repo-check__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-1",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "medium",
+   "quote": "GENERATIVE ADVERSARIAL REVIEWS: WHEN LLMS BECOME THE CRITIC",
+   "quote_raw": "GENERATIVE ADVERSARIAL REVIEWS: WHEN LLMS BECOME THE CRITIC",
+   "quote_source": "anchors",
+   "pdf_page": 1,
+   "locator": "Title; PDF p. 1",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/tripod-1__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-3a",
+   "rater": "neon",
+   "counted": true,
+   "rating": "fully",
+   "confidence": "high",
+   "quote": "Assessing the quality of research is central to the advancement of scientific discovery. Peer review remains a cornerstone of scientific publication, ensuring that manuscripts meet standards of novelty, rigor, and significance. Although essential, this process faces several challenges, including biases Stelmakh et al. (2021), inconsistencies among reviewers Kravitz et al. (2010), and an urgent need for scalable solutions Liu & Shah (2023).",
+   "quote_raw": "Assessing the quality of research is central to the advancement of scientific discovery. Peer review remains a cornerstone of scientific publication, ensuring that manuscripts meet standards of novelty, rigor, and significance. Although essential, this process faces several challenges, including biases Stelmakh et al. (2021), inconsistencies among reviewers Kravitz et al. (2010), and an urgent need for scalable solutions Liu & Shah (2023).",
+   "quote_source": "anchors",
+   "pdf_page": 1,
+   "locator": "Introduction; PDF p. 1",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/tripod-3a__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-3b",
+   "rater": "neon",
+   "counted": true,
+   "rating": "fully",
+   "confidence": "high",
+   "quote": "GAR is designed to address two key challenges in the peer review process: (1) providing researchers with early-stage, high-quality feedback across several aspects, such as novelty, significance, technical soundness, and clarity, and (2) predicting acceptance likelihood at major conferences.",
+   "quote_raw": "GAR is designed to address two key challenges in the peer review pro- cess: (1) providing researchers with early-stage, high-quality feedback across several aspects, such as novelty, significance, technical soundness, and clarity, and (2) predicting acceptance likelihood at major conferences.",
+   "quote_source": "anchors",
+   "pdf_page": 2,
+   "locator": "Introduction; PDF p. 2",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/tripod-3b__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-4",
+   "rater": "neon",
+   "counted": true,
+   "rating": "fully",
+   "confidence": "high",
+   "quote": "We present Generative Agent Reviewers (GAR), a novel framework that simulates peer reviewers through LLM-based agents. GAR is designed to address two key challenges in the peer review process: (1) providing researchers with early-stage, high-quality feedback across several aspects, such as novelty, significance, technical soundness, and clarity, and (2) predicting acceptance likelihood at major conferences.",
+   "quote_raw": "We present Generative Agent Reviewers (GAR), a novel framework that simulates peer reviewers through LLM-based agents. GAR is designed to address two key challenges in the peer review pro- cess: (1) providing researchers with early-stage, high-quality feedback across several aspects, such as novelty, significance, technical soundness, and clarity, and (2) predicting acceptance likelihood at major conferences.",
+   "quote_source": "anchors",
+   "pdf_page": 2,
+   "locator": "Introduction; PDF p. 2",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/tripod-4__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-5a",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "medium",
+   "quote": "We primary conduct the experiments on the ICLR 2023 dataset, which consists of 3,797 papers obtained from Openreview. Each paper was retrieved by at least three reviewers. In some experiments, we also conducted experiments on the ICLR 2022, and NeurIPS 2023 Beygelzimer et al. (2021) datasets.",
+   "quote_raw": "We primary conduct the experiments on the ICLR 2023 dataset, which consists of 3,797 papers obtained from Openreview. Each paper was retrieved by at least three reviewers. In some experiments, we also conducted experiments on the ICLR 2022, and NeurIPS 2023 Beygelzimer et al. (2021) datasets.",
+   "quote_source": "anchors",
+   "pdf_page": 9,
+   "locator": "Experiments; PDF p. 9",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/external-validity__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-5b",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "high",
+   "quote": "To evaluate the effectiveness of our LLM-powered review system, we compared its decisions against a ground truth dataset comprised of 1,000 papers from the NeurIPS 23, ICLR 22, and ICLR 23 submissions. The remaining reviews (e.g., 2,797 for ICLR 23) in each dataset were utilized to initialize the memory module.",
+   "quote_raw": "To evaluate the effectiveness of our LLM-powered review system, we compared its decisions against a ground truth dataset comprised of 1,000 papers from the NeurIPS 23, ICLR 22, and ICLR 23 sub- missions. The remaining reviews (e.g., 2,797 for ICLR 23) in each dataset were utilized to initialize the memory module.",
+   "quote_source": "anchors",
+   "pdf_page": 11,
+   "locator": "Experiments, Section 5.3; PDF p. 11",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/train-dev-test__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-5c",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "medium",
+   "quote": "We primary conduct the experiments on the ICLR 2023 dataset, which consists of 3,797 papers obtained from Openreview. Each paper was retrieved by at least three reviewers. In some experiments, we also conducted experiments on the ICLR 2022, and NeurIPS 2023 Beygelzimer et al. (2021) datasets.",
+   "quote_raw": "We primary conduct the experiments on the ICLR 2023 dataset, which consists of 3,797 papers obtained from Openreview. Each paper was retrieved by at least three reviewers. In some experiments, we also conducted experiments on the ICLR 2022, and NeurIPS 2023 Beygelzimer et al. (2021) datasets.",
+   "quote_source": "anchors",
+   "pdf_page": 9,
+   "locator": "Experiments; PDF p. 9",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/external-validity__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-5d",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "high",
+   "quote": "Unlike prior work such as AI-Scientist Lu et al. (2024b), which converts PDFs to plain text and may compromise document formatting, we utilize Nougat Blecher et al. (2023) to extract the Markdown (MMD) version of each manuscript, maintaining structural and formatting fidelity.",
+   "quote_raw": "Unlike prior work such as AI-Scientist Lu et al. (2024b), which converts PDFs to plain text and may compromise document formatting, we utilize Nougat Blecher et al. (2023) to extract the Markdown (MMD) version of each manuscript, maintaining structural and formatting fidelity.",
+   "quote_source": "anchors",
+   "pdf_page": 9,
+   "locator": "Environment Overview; PDF p. 9",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/tripod-5d__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-5e",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-reported",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-6a",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "high",
+   "quote": "All agents are powered by the GPT-4o-mini version of ChatGPT OpenAI et al. (2024). In some experiments, we also use the following state-of-the-art LLMs as the backend of reviewer agents: GPT-4o OpenAI et al. (2024) and Llama-3.1 (8b and 70b) Grattafiori et al. (2024).",
+   "quote_raw": "All agents are powered by the GPT-4o-mini version of ChatGPT OpenAI et al. (2024). In some experiments, we also use the following state-of-the-art LLMs as the backend of reviewer agents: GPT-4o OpenAI et al. (2024) and Llama-3.1 (8b and 70b) Grattafiori et al. (2024).",
+   "quote_source": "anchors",
+   "pdf_page": 9,
+   "locator": "Experiments; PDF p. 9",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/tripod-6a__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-6b",
+   "rater": "neon",
+   "counted": true,
+   "rating": "fully",
+   "confidence": "medium",
+   "quote": "In this work, we use pre-trained LLMs without further finetuning them.",
+   "quote_raw": "In this work, we use pre-trained LLMs without further finetuning them.",
+   "quote_source": "anchors",
+   "pdf_page": 4,
+   "locator": "Methodology; PDF p. 4",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/tripod-6b__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-6c",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "high",
+   "quote": "Each run on Llama-3.1 (8b) takes approximately 20 minutes, and all results reported are averaged over 20 independent runs to ensure reliability and robustness of the findings. The prompts and other implementation details can be found in the Appendix.",
+   "quote_raw": "Each run on Llama-3.1 (8b) takes approximately 20 minutes, and all results reported are averaged over 20 independent runs to ensure reliability and robustness of the findings. The prompts and other implementation details can be found in the Appendix.",
+   "quote_source": "anchors",
+   "pdf_page": 9,
+   "locator": "Experiments; PDF p. 9",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/tripod-6c__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-6d",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "high",
+   "quote": "Synthetic reviewers generate comprehensive reviews structured into four sections: significance and novelty, strengths, weaknesses, and suggestions for improvement. This format mirrors the conventional review frameworks utilized by major conferences. Additionally, each reviewer provides an overall score for the paper, assigning a numerical rating on a scale from 1 to 10.",
+   "quote_raw": "Synthetic reviewers generate comprehensive reviews structured into four sections: significance and novelty, strengths, weaknesses, and suggestions for improvement. This format mirrors the conventional review frameworks utilized by major conferences. Addition- ally, each reviewer provides an overall score for the paper, assigning a numerical rating on a scale from 1 to 10.",
+   "quote_source": "anchors",
+   "pdf_page": 4,
+   "locator": "Methodology; PDF p. 4",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/tripod-6d__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-6e",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "medium",
+   "quote": "we set the decision threshold at a score of 6, aligned with the ”Weak Accept” category from ICLR’s review standards, and compare this threshold-based reviewers with vanilla GAR.",
+   "quote_raw": "we set the decision threshold at a score of 6, aligned with the ”Weak Accept” category from ICLR’s review standards, and compare this threshold-based reviewers with vanilla GAR.",
+   "quote_source": "anchors",
+   "pdf_page": 12,
+   "locator": "Experiments, Section 5.3; PDF p. 12",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/tripod-6e__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-7a",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "medium",
+   "quote": "Therefore, this experiment measures and ranks reviewers based on match outcomes, using a win matrix, coefficients from the Bradley-Terry (BT) model, and logistic regression.",
+   "quote_raw": "Therefore, this experiment measures and ranks reviewers based on match outcomes, using a win matrix, coefficients from the Bradley-Terry (BT) model, and logistic regression.",
+   "quote_source": "anchors",
+   "pdf_page": 10,
+   "locator": "Experiments, Section 5.1; PDF p. 10",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/tripod-7a__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-7b",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "medium",
+   "quote": "This experiment examines the alignment between the LLM-based reviewer and human reviewers on key review criteria: soundness, presentation, and contribution. A subset of 1,000 papers from ICLR 2023 was selected, with both human and LLM-based reviewers providing scores for each criterion on a scale from 1 (Poor) to 4 (Excellent). Pearson correlation coefficients were calculated to measure the alignment of scores between human and LLM reviewers.",
+   "quote_raw": "This experiment examines the alignment between the LLM-based reviewer and human reviewers on key review criteria: soundness, presentation, and contribution. A subset of 1,000 papers from ICLR 2023 was selected, with both human and LLM-based reviewers providing scores for each criterion on a scale from 1 (Poor) to 4 (Excellent). Pearson correlation coefficients were calculated to measure the alignment of scores between human and LLM reviewers.",
+   "quote_source": "anchors",
+   "pdf_page": 14,
+   "locator": "Experiments, Section 5.8; PDF p. 14",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/tripod-7b__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-7c",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "medium",
+   "quote": "To evaluate the effectiveness of our LLM-powered review system, we compared its decisions against a ground truth dataset comprised of 1,000 papers from the NeurIPS 23, ICLR 22, and ICLR 23 submissions.",
+   "quote_raw": "To evaluate the effectiveness of our LLM-powered review system, we compared its decisions against a ground truth dataset comprised of 1,000 papers from the NeurIPS 23, ICLR 22, and ICLR 23 sub- missions.",
+   "quote_source": "anchors",
+   "pdf_page": 11,
+   "locator": "Experiments, Section 5.3; PDF p. 11",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/tripod-7c__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-7d",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "medium",
+   "quote": "In order to assess the quality of reviews generated by large language models, five expert evaluators were given 200 papers, each with two anonymous reviews. As LLM Evaluators Chiang & Lee (2023) achieve comparable performance with human evaluators, we use GPT-4o to evaluate the generated reviews.",
+   "quote_raw": "In order to assess the quality of reviews generated by large language models, five expert evaluators were given 200 papers, each with two anonymous reviews. As LLM Evaluators Chiang & Lee (2023) achieve comparable performance with human evaluators, we use GPT-4o to evaluate the generated reviews.",
+   "quote_source": "anchors",
+   "pdf_page": 10,
+   "locator": "Experiments, Section 5.1; PDF p. 10",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/tripod-7d__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-7e",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "medium",
+   "quote": "Baselines We compare our method with AI-Scientist Lu et al. (2024b), OpenReviewer Tyser et al. (2024), ReviewerGPT Liu & Shah (2023), and AI-Review Chiang & Lee (2023).",
+   "quote_raw": "Baselines We compare our method with AI-Scientist Lu et al. (2024b), OpenReviewer Tyser et al. (2024), ReviewerGPT Liu & Shah (2023), and AI-Review Chiang & Lee (2023).",
+   "quote_source": "anchors",
+   "pdf_page": 9,
+   "locator": "Experiments; PDF p. 9",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/tripod-7e__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-8a",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-reported",
+   "confidence": "medium",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-8b",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "high",
+   "quote": "In order to assess the quality of reviews generated by large language models, five expert evaluators were given 200 papers, each with two anonymous reviews.",
+   "quote_raw": "In order to assess the quality of reviews generated by large language models, five expert evaluators were given 200 papers, each with two anonymous reviews.",
+   "quote_source": "anchors",
+   "pdf_page": 10,
+   "locator": "Experiments, Section 5.1; PDF p. 10",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/human-baseline__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-8c",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "medium",
+   "quote": "In order to assess the quality of reviews generated by large language models, five expert evaluators were given 200 papers, each with two anonymous reviews.",
+   "quote_raw": "In order to assess the quality of reviews generated by large language models, five expert evaluators were given 200 papers, each with two anonymous reviews.",
+   "quote_source": "anchors",
+   "pdf_page": 10,
+   "locator": "Experiments, Section 5.1; PDF p. 10",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/human-baseline__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-9a",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "high",
+   "quote": "The prompts and other implementation details can be found in the Appendix.",
+   "quote_raw": "The prompts and other implementation details can be found in the Appendix.",
+   "quote_source": "anchors",
+   "pdf_page": 9,
+   "locator": "Experiments; PDF p. 9",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/reproducibility__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-9b",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-reported",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-10",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-reported",
+   "confidence": "low",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-11",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-applicable",
+   "confidence": "high",
+   "quote": "In this work, we use pre-trained LLMs without further finetuning them.",
+   "quote_raw": "In this work, we use pre-trained LLMs without further finetuning them.",
+   "quote_source": "anchors",
+   "pdf_page": 4,
+   "locator": "Methodology; PDF p. 4",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/tripod-6b__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-12",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "high",
+   "quote": "For each experimental run with Llama-3.1 (8b), we utilize a single NVIDIA A100 40G GPU. Each run on Llama-3.1 (8b) takes approximately 20 minutes, and all results reported are averaged over 20 independent runs to ensure reliability and robustness of the findings.",
+   "quote_raw": "For each experimental run with Llama-3.1 (8b), we utilize a single NVIDIA A100 40G GPU. Each run on Llama-3.1 (8b) takes approximately 20 minutes, and all results reported are averaged over 20 independent runs to ensure reliability and robustness of the findings.",
+   "quote_source": "anchors",
+   "pdf_page": 9,
+   "locator": "Experiments; PDF p. 9",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/tripod-12__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-13",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-reported",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-14a",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-reported",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-14b",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-reported",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-14c",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-reported",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-14d",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-reported",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-14e",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-reported",
+   "confidence": "medium",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-14f",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-reported",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-15",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-reported",
+   "confidence": "low",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-16a",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "high",
+   "quote": "To evaluate the effectiveness of our LLM-powered review system, we compared its decisions against a ground truth dataset comprised of 1,000 papers from the NeurIPS 23, ICLR 22, and ICLR 23 submissions. The remaining reviews (e.g., 2,797 for ICLR 23) in each dataset were utilized to initialize the memory module.",
+   "quote_raw": "To evaluate the effectiveness of our LLM-powered review system, we compared its decisions against a ground truth dataset comprised of 1,000 papers from the NeurIPS 23, ICLR 22, and ICLR 23 sub- missions. The remaining reviews (e.g., 2,797 for ICLR 23) in each dataset were utilized to initialize the memory module.",
+   "quote_source": "anchors",
+   "pdf_page": 11,
+   "locator": "Experiments, Section 5.3; PDF p. 11",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/train-dev-test__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-16b",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "medium",
+   "quote": "We primary conduct the experiments on the ICLR 2023 dataset, which consists of 3,797 papers obtained from Openreview. Each paper was retrieved by at least three reviewers.",
+   "quote_raw": "We primary conduct the experiments on the ICLR 2023 dataset, which consists of 3,797 papers obtained from Openreview. Each paper was retrieved by at least three reviewers.",
+   "quote_source": "anchors",
+   "pdf_page": 9,
+   "locator": "Experiments; PDF p. 9",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/tripod-16b__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-16c",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-reported",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-16d",
+   "rater": "neon",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "high",
+   "quote": "Table 3: Performance comparison of GAR and baselines on three datasets, each consisting of 1,000 papers.",
+   "quote_raw": "Table 3: Performance comparison of GAR and baselines on three datasets, each consisting of 1,000 papers.",
+   "quote_source": "anchors",
+   "pdf_page": 12,
+   "locator": "Experiments, Table 3; PDF p. 12",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/tripod-16d__neon.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-18",
+   "rater": "neon",
+   "counted": true,
+   "rating": "not-reported",
+   "confidence": "high",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "spin",
+   "rater": "sol",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "medium",
+   "quote": "By offering early expert-level feedback, typically restricted to a limited group of researchers, GAR democratizes access to transparent and in-depth evaluation.",
+   "quote_raw": "By offering early expert-level feedback, typically restricted to a limited group of researchers, GAR democratizes access to transparent and in-depth evaluation.",
+   "quote_source": "anchors",
+   "pdf_page": 1,
+   "locator": "Abstract; PDF p. 1",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/spin__sol.png"
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-10",
+   "rater": "sol",
+   "counted": true,
+   "rating": "not-reported",
+   "confidence": "medium",
+   "quote": "none",
+   "quote_raw": "",
+   "quote_source": "anchors",
+   "pdf_page": null,
+   "locator": "§5.5 Effect of Paper Representation, Table 5",
+   "quote_found": null,
+   "reason": ""
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-15",
+   "rater": "sol",
+   "counted": true,
+   "rating": "partial",
+   "confidence": "low",
+   "quote": "As stated above, the evaluators were asked which of the two reviews for each paper they preferred.",
+   "quote_raw": "As stated above, the evaluators were asked which of the two reviews for each paper they preferred.",
+   "quote_source": "anchors",
+   "pdf_page": 11,
+   "locator": "§5.2 Human Review Preferences; PDF p. 11",
+   "quote_found": true,
+   "reason": "",
+   "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Bougie-et-al-2024-Generative-Adversarial-Reviews/qs_crops/tripod-15__sol.png"
+  }
+ ],
+ "aggregate": [
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "construct-validity",
+   "votes": {
+    "high-risk": 1
+   },
+   "majority": "high-risk",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "internal-validity",
+   "votes": {
+    "high-risk": 1
+   },
+   "majority": "high-risk",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "external-validity",
+   "votes": {
+    "some-concerns": 1
+   },
+   "majority": "some-concerns",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "statistical-rigor",
+   "votes": {
+    "high-risk": 1
+   },
+   "majority": "high-risk",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "reproducibility",
+   "votes": {
+    "high-risk": 1
+   },
+   "majority": "high-risk",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "baseline-adequacy",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "human-baseline",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "train-dev-test",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "ablation-experiments",
+   "votes": {
+    "addressed": 1
+   },
+   "majority": "addressed",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "prompt-engineering",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "confidence-intervals",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "chance-corrected-metrics",
+   "votes": {
+    "not-addressed": 1
+   },
+   "majority": "not-addressed",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "multiple-comparisons",
+   "votes": {
+    "not-addressed": 1
+   },
+   "majority": "not-addressed",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "data-leakage",
+   "votes": {
+    "unresolved": 1
+   },
+   "majority": "unresolved",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "statistical-power",
+   "votes": {
+    "not-addressed": 1
+   },
+   "majority": "not-addressed",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "effect-size",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "exact-p-values",
+   "votes": {
+    "not-addressed": 1
+   },
+   "majority": "not-addressed",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "spin",
+   "votes": {
+    "not-addressed": 1,
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "fallback",
+   "agreement": "Sol rated it because Neon was not confident (Neon said not-addressed)",
+   "adjudicated": true,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "sample-size-estimation",
+   "votes": {
+    "not-done": 1
+   },
+   "majority": "not-done",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "study-type",
+   "votes": {
+    "exploratory": 1
+   },
+   "majority": "exploratory",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "registration",
+   "votes": {
+    "not-disclosed": 1
+   },
+   "majority": "not-disclosed",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "protocol",
+   "votes": {
+    "not-disclosed": 1
+   },
+   "majority": "not-disclosed",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "ethical-approval",
+   "votes": {
+    "not-disclosed": 1
+   },
+   "majority": "not-disclosed",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "funding-disclosure",
+   "votes": {
+    "not-disclosed": 1
+   },
+   "majority": "not-disclosed",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "coi-disclosure",
+   "votes": {
+    "not-disclosed": 1
+   },
+   "majority": "not-disclosed",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "code-check",
+   "votes": {
+    "not-addressed": 1
+   },
+   "majority": "not-addressed",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "data-repo-check",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-1",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-3a",
+   "votes": {
+    "fully": 1
+   },
+   "majority": "fully",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-3b",
+   "votes": {
+    "fully": 1
+   },
+   "majority": "fully",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-4",
+   "votes": {
+    "fully": 1
+   },
+   "majority": "fully",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-5a",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-5b",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-5c",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-5d",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-5e",
+   "votes": {
+    "not-reported": 1
+   },
+   "majority": "not-reported",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-6a",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-6b",
+   "votes": {
+    "fully": 1
+   },
+   "majority": "fully",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-6c",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-6d",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-6e",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-7a",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-7b",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-7c",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-7d",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-7e",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-8a",
+   "votes": {
+    "not-reported": 1
+   },
+   "majority": "not-reported",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-8b",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-8c",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-9a",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-9b",
+   "votes": {
+    "not-reported": 1
+   },
+   "majority": "not-reported",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-10",
+   "votes": {
+    "not-reported": 2
+   },
+   "majority": "not-reported",
+   "status": "fallback",
+   "agreement": "Sol rated it because Neon was not confident (same rating as Neon)",
+   "adjudicated": true,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-11",
+   "votes": {
+    "not-applicable": 1
+   },
+   "majority": "not-applicable",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-12",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-13",
+   "votes": {
+    "not-reported": 1
+   },
+   "majority": "not-reported",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-14a",
+   "votes": {
+    "not-reported": 1
+   },
+   "majority": "not-reported",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-14b",
+   "votes": {
+    "not-reported": 1
+   },
+   "majority": "not-reported",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-14c",
+   "votes": {
+    "not-reported": 1
+   },
+   "majority": "not-reported",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-14d",
+   "votes": {
+    "not-reported": 1
+   },
+   "majority": "not-reported",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-14e",
+   "votes": {
+    "not-reported": 1
+   },
+   "majority": "not-reported",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-14f",
+   "votes": {
+    "not-reported": 1
+   },
+   "majority": "not-reported",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-15",
+   "votes": {
+    "not-reported": 1,
+    "partial": 1
+   },
+   "majority": "needs_human",
+   "status": "needs_human",
+   "agreement": "needs your judgment: Neon and Sol both reported low confidence or no valid rating",
+   "adjudicated": true,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-16a",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-16b",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (medium)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-16c",
+   "votes": {
+    "not-reported": 1
+   },
+   "majority": "not-reported",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-16d",
+   "votes": {
+    "partial": 1
+   },
+   "majority": "partial",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "signal": "tripod-18",
+   "votes": {
+    "not-reported": 1
+   },
+   "majority": "not-reported",
+   "status": "confident",
+   "agreement": "Neon only, confident (high)",
+   "adjudicated": false,
+   "quotes_not_found": 0
+  }
+ ]
+}

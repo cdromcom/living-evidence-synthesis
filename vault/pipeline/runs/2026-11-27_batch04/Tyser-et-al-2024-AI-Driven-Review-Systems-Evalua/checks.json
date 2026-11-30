@@ -1,0 +1,1010 @@
+[
+ {
+  "ck": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+  "id": "F1",
+  "tier": "primary",
+  "statement": "Across 150 OpenReview papers judged via pairwise comparisons by 5 human experts, GPT-4 Turbo ranked first with a Bradley-Terry score of 0.558, ahead of Human reviewers (0.501), Command R+ (0.277), Claude 3 Opus (0.000), and Gemini Pro (Bard) (-0.522).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9864798510750139,
+    "fidelity": 0.9728224742535299,
+    "numbers_in_source": 0.9965700114324811,
+    "table_cell_matches": 0.9731813800173951,
+    "_tokens": 821
+   },
+   "liquid": {
+    "relevancy": 0.9588060361408962,
+    "fidelity": 0.973843631799758,
+    "numbers_in_source": 0.9886005756210285,
+    "table_cell_matches": 0.9507102289376983,
+    "_tokens": 737
+   },
+   "baseten": {
+    "relevancy": 0.9902915235185259,
+    "fidelity": 0.9796676466573412,
+    "numbers_in_source": 0.9706877692486436,
+    "table_cell_matches": 0.8519528019683106,
+    "_tokens": 1001
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.979,
+    "fidelity": 0.975,
+    "numbers_in_source": 0.985,
+    "table_cell_matches": 0.925
+   },
+   "score": 0.925,
+   "spread": 0.121
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/crops/F1.png",
+  "sol": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not identify the papers as coming from OpenReview, explicitly name the evaluation procedure as pairwise comparison, or show the table heading identifying the scores as Bradley–Terry coefficients.",
+   "reason": "The complete quoted spans are visible, and the crop shows 150 papers, five expert evaluators, and all five scores in the stated rank order."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+  "id": "F2",
+  "tier": "primary",
+  "statement": "In the direct Human–GPT-4 matchup, human evaluators preferred the human review more often, even though GPT-4 ranked first in the aggregate Bradley–Terry model.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9476045619817378,
+    "fidelity": 0.5092588806627709,
+    "numbers_in_source": 0.842932225339933,
+    "table_cell_matches": 0.8585481867891714,
+    "_tokens": 969
+   },
+   "liquid": {
+    "relevancy": 0.9128391088079234,
+    "fidelity": 0.7465790919597013,
+    "numbers_in_source": 0.709415199328286,
+    "table_cell_matches": 0.7553635387963226,
+    "_tokens": 890
+   },
+   "baseten": {
+    "relevancy": 0.9740426428022031,
+    "fidelity": 0.7549149868676283,
+    "numbers_in_source": 0.7310585786300049,
+    "table_cell_matches": 0.5926665999540697,
+    "_tokens": 1135
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.945,
+    "fidelity": 0.67,
+    "numbers_in_source": 0.761,
+    "table_cell_matches": 0.736
+   },
+   "score": 0.67,
+   "spread": 0.266
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": null,
+  "sol": {
+   "overall": "cannot_verify",
+   "reason": "no crop could be made: the quoted span was not located in the PDF text, so there is nothing to look at"
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+  "id": "F3",
+  "tier": "primary",
+  "statement": "When GPT-4 Turbo automatically judged pairwise review comparisons across the 150 papers, it ranked GPT-4 Turbo first with a Bradley-Terry score of 0.179, followed by Human reviewers (0.119), Claude 3 Opus (0.000), Gemini Pro (Bard) (-0.819), and Command R+ (-1.267).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9280580515497623,
+    "fidelity": 0.5378545750628496,
+    "numbers_in_source": 0.9496054213052356,
+    "table_cell_matches": 0.9655245537136312,
+    "_tokens": 832
+   },
+   "liquid": {
+    "relevancy": 0.9050682087440491,
+    "fidelity": 0.9200300910306537,
+    "numbers_in_source": 0.9849449306940209,
+    "table_cell_matches": 0.9588060432187426,
+    "_tokens": 756
+   },
+   "baseten": {
+    "relevancy": 0.9770226300899744,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9706877692486436,
+    "table_cell_matches": 0.8175744761936437,
+    "_tokens": 1004
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.937,
+    "fidelity": 0.81,
+    "numbers_in_source": 0.968,
+    "table_cell_matches": 0.914
+   },
+   "score": 0.81,
+   "spread": 0.433
+  },
+  "why_vision": [
+   "checks disagree",
+   "flagged: multi_page,number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/crops/F3.png",
+  "sol": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 150-paper sample size and the specific Turbo version of GPT-4 used as the judge are not shown.",
+   "reason": "The highlighted text describes GPT-4 judging preferences between two reviews, and Table 2 shows all five scores in the stated rank order."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 150-paper sample size and the Bradley-Terry model name are not stated in the crop. The adjacent text mentions only 'BT coefficients'. The table's bottom rule is also cut off, though all five listed rows are fully visible.",
+   "reason": "The highlighted sentence says GPT-4 provides the preferences between two reviews, and Table 2 shows the five reviewers in the stated rank order with scores 0.179, 0.119, 0.000, -0.819 and -1.267."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+  "id": "F4",
+  "tier": "primary",
+  "statement": "Under GPT-4 Turbo as automatic evaluator, Human reviewers beat GPT-4 Turbo with a win rate of 0.60 (versus 0.40), Claude 3 Opus at 0.53, Command R+ at 0.60, and Gemini Pro at 0.80, whereas GPT-4 Turbo beat Claude 3 Opus at 0.67, Command R+ at 0.73, and Gemini Pro at 0.80.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9132156058346012,
+    "fidelity": 0.8765802187090511,
+    "numbers_in_source": 0.9859979010619725,
+    "table_cell_matches": 0.8516707497002558,
+    "_tokens": 825
+   },
+   "liquid": {
+    "relevancy": 0.8966829234870378,
+    "fidelity": 0.8922491280641581,
+    "numbers_in_source": 0.9671460532631466,
+    "table_cell_matches": 0.7465790919597013,
+    "_tokens": 767
+   },
+   "baseten": {
+    "relevancy": 0.9740426428022031,
+    "fidelity": 0.9399133498259924,
+    "numbers_in_source": 0.9241418199787566,
+    "table_cell_matches": 0.7549149868676283,
+    "_tokens": 991
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.928,
+    "fidelity": 0.903,
+    "numbers_in_source": 0.959,
+    "table_cell_matches": 0.784
+   },
+   "score": 0.784,
+   "spread": 0.105
+  },
+  "why_vision": [
+   "flagged: number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/crops/F4.png",
+  "sol": {
+   "id": "F4",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": null,
+   "direction_right": null,
+   "overall": "cannot_verify",
+   "unseen": "The pairwise win rates and which reviewer won each comparison.",
+   "reason": "The highlighted caption matches the quote and identifies GPT-4 Turbo as the evaluator, but Figure 5 itself is not visible in the crop."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+  "id": "F5",
+  "tier": "primary",
+  "statement": "Human reviewers averaged an overall recommendation score of 5.88 (SD 1.61), whereas GPT-4 gave higher scores under P1 (7.21, SD 1.03), P2 (7.58), and P3 (7.62), dropped to 4.61 when area chair guidelines were added (P4), and reached 5.56 when previous year's conference statistics were added (P5).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9792296272298289,
+    "fidelity": 0.6937023867380334,
+    "numbers_in_source": 0.8210109005088262,
+    "table_cell_matches": 0.4992730622645091,
+    "_tokens": 999
+   },
+   "liquid": {
+    "relevancy": 0.9384634444580042,
+    "fidelity": 0.8443738582273654,
+    "numbers_in_source": 0.9234188627418304,
+    "table_cell_matches": 0.7094151900930026,
+    "_tokens": 921
+   },
+   "baseten": {
+    "relevancy": 0.9902915235185259,
+    "fidelity": 0.9669140216112958,
+    "numbers_in_source": 0.9525741268224334,
+    "table_cell_matches": 0.7057850278370112,
+    "_tokens": 1187
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.969,
+    "fidelity": 0.835,
+    "numbers_in_source": 0.899,
+    "table_cell_matches": 0.638
+   },
+   "score": 0.638,
+   "spread": 0.273
+  },
+  "why_vision": [
+   "flagged: number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/crops/F5.png",
+  "sol": {
+   "id": "F5",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": false,
+   "overall": "cannot_verify",
+   "unseen": "The P5 mean recommendation score of 5.56 and the increase from P4 to P5.",
+   "reason": "The crop supports the human and P1–P4 scores and comparisons, but the P5 sentence is cut off before it reports the score."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+  "id": "F6",
+  "tier": "secondary",
+  "statement": "Across the ablation, GPT-4's mean confidence and both mean novelty scores exceeded the human baseline, while its mean correctness scores were lower.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8050688771115158,
+    "fidelity": 0.10618393113220273,
+    "numbers_in_source": 0.7767713056327363,
+    "table_cell_matches": 0.6111254455942652,
+    "_tokens": 1064
+   },
+   "liquid": {
+    "relevancy": 0.6996368976164096,
+    "fidelity": 0.5117418602249286,
+    "numbers_in_source": 0.7283955842676572,
+    "table_cell_matches": 0.7094151900930026,
+    "_tokens": 971
+   },
+   "baseten": {
+    "relevancy": 0.8519528019683106,
+    "fidelity": 0.8670357598021706,
+    "numbers_in_source": 0.8807970779778823,
+    "table_cell_matches": 0.679178699175393,
+    "_tokens": 1251
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.786,
+    "fidelity": 0.495,
+    "numbers_in_source": 0.795,
+    "table_cell_matches": 0.667
+   },
+   "score": 0.495,
+   "spread": 0.761
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree",
+   "flagged: multi_page,number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": null,
+  "sol": {
+   "overall": "cannot_verify",
+   "reason": "no crop could be made: the quoted span was not located in the PDF text, so there is nothing to look at"
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+  "id": "F7",
+  "tier": "primary",
+  "statement": "In the full score distribution comparison, GPT-4 (P5) had a mean overall recommendation of 5.58 versus 5.92 for human reviewers with similar distribution shapes, while GPT-4 confidence was skewed higher with a mean of 3.85 versus 3.67 for human reviewers.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9909819153732342,
+    "fidelity": 0.6830989606504889,
+    "numbers_in_source": 0.9919615060974366,
+    "table_cell_matches": 0.5204906078287866,
+    "_tokens": 594
+   },
+   "liquid": {
+    "relevancy": 0.9165049414466437,
+    "fidelity": 0.626384417782937,
+    "numbers_in_source": 0.9328089525169547,
+    "table_cell_matches": 0.6041494329922349,
+    "_tokens": 533
+   },
+   "baseten": {
+    "relevancy": 0.9770226300899744,
+    "fidelity": 0.9669140216112958,
+    "numbers_in_source": 0.9579122720843811,
+    "table_cell_matches": 0.5312093733737563,
+    "_tokens": 780
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.962,
+    "fidelity": 0.759,
+    "numbers_in_source": 0.961,
+    "table_cell_matches": 0.552
+   },
+   "score": 0.552,
+   "spread": 0.341
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page,number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/crops/F7.png",
+  "sol": {
+   "id": "F7",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "Both quoted spans are fully visible, and Figure 31 confirms all four means, broadly similar overall recommendation distributions, and a greater concentration of GPT-4 confidence scores at the high end."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F7",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The claim of 'similar distribution shapes' for overall recommendation is only loosely supported. The text says the means and standard deviations are similar, and the Figure 31 curves differ somewhat in shape (the human curve peaks near 6 and 8, the LLM curve near 5 and 7). The 'all documents' (P5) setting is stated in the captions.",
+   "reason": "Both quoted spans are fully visible and match. Figure 31 labels the means as LLM 5.58 vs human 5.92 for overall recommendation and LLM 3.85 vs human 3.67 for confidence, and the confidence distribution is skewed higher for GPT-4."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+  "id": "F8",
+  "tier": "secondary",
+  "statement": "In the sub-dimension score distribution plots, GPT-4 (P5) had similar distributions to humans with means of 2.81 versus 3.22 for correctness, 2.83 versus 2.64 for technical novelty and significance, and 2.86 versus 2.67 for empirical novelty and significance.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9775189421655089,
+    "fidelity": 0.9363923899609851,
+    "numbers_in_source": 0.9909349321367317,
+    "table_cell_matches": 0.5811480300599673,
+    "_tokens": 652
+   },
+   "liquid": {
+    "relevancy": 0.8443738523403633,
+    "fidelity": 0.7884037053155,
+    "numbers_in_source": 0.9738436280910135,
+    "table_cell_matches": 0.6896735176439814,
+    "_tokens": 591
+   },
+   "baseten": {
+    "relevancy": 0.9706877692486436,
+    "fidelity": 0.9669140216112958,
+    "numbers_in_source": 0.9399133498259924,
+    "table_cell_matches": 0.46879062662624377,
+    "_tokens": 833
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.931,
+    "fidelity": 0.897,
+    "numbers_in_source": 0.968,
+    "table_cell_matches": 0.58
+   },
+   "score": 0.58,
+   "spread": 0.221
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: number_not_in_pdf_text",
+   "Opus unsure"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/crops/F8.png",
+  "sol": {
+   "id": "F8",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": null,
+   "direction_right": null,
+   "overall": "cannot_verify",
+   "unseen": "The score distributions and all six reported mean scores.",
+   "reason": "The complete caption matches the quote, but the crop omits the plots needed to verify the means, their ordering, and the claimed similarity of the distributions."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+  "id": "F9",
+  "tier": "primary",
+  "statement": "On a 5% randomized paper sample rated on a 0 to 5 scale, human evaluators scored human-written reviews at 4.80 (SD 0.39) and GPT-4 (P5) reviews at 4.76 (SD 0.51) for explaining the score, whereas GPT-4 as evaluator scored human reviews at 4.27 (SD 0.65) and P5 reviews at 4.65 (SD 0.52).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9720642656098881,
+    "fidelity": 0.8389688343423043,
+    "numbers_in_source": 0.9726131487673789,
+    "table_cell_matches": 0.8062496894201934,
+    "_tokens": 984
+   },
+   "liquid": {
+    "relevancy": 0.8779324654779525,
+    "fidelity": 0.9507102352357037,
+    "numbers_in_source": 0.9782268109758696,
+    "table_cell_matches": 0.8779324654779525,
+    "_tokens": 917
+   },
+   "baseten": {
+    "relevancy": 0.9859363729567544,
+    "fidelity": 0.9796676466573412,
+    "numbers_in_source": 0.9465966702001757,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1163
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.945,
+    "fidelity": 0.923,
+    "numbers_in_source": 0.966,
+    "table_cell_matches": 0.863
+   },
+   "score": 0.863,
+   "spread": 0.141
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/crops/F9.png",
+  "sol": {
+   "id": "F9",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not define the ± values as standard deviations.",
+   "reason": "The highlighted quote, 5% sample fraction, 0–5 scale, and all four reported value pairs match, with human evaluators scoring human-written reviews higher and GPT-4 scoring P5 reviews higher."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+  "id": "F10",
+  "tier": "primary",
+  "statement": "For guiding authors to improve the paper on a 0 to 5 scale, human evaluators rated GPT-4 (P5) reviews at 4.79 (SD 0.71) versus 4.66 (SD 0.51) for human reviews, while GPT-4 as evaluator rated P5 reviews at 4.27 (SD 0.45) and human reviews at 4.14 (SD 0.50).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9831642755714854,
+    "fidelity": 0.9467316404574113,
+    "numbers_in_source": 0.9860191489955901,
+    "table_cell_matches": 0.8616830810191347,
+    "_tokens": 975
+   },
+   "liquid": {
+    "relevancy": 0.9298041140330916,
+    "fidelity": 0.9686063826797693,
+    "numbers_in_source": 0.9750139504583801,
+    "table_cell_matches": 0.8876488971436567,
+    "_tokens": 907
+   },
+   "baseten": {
+    "relevancy": 0.991422514586288,
+    "fidelity": 0.9820137900379085,
+    "numbers_in_source": 0.9579122720843811,
+    "table_cell_matches": 0.8807970779778823,
+    "_tokens": 1153
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.968,
+    "fidelity": 0.966,
+    "numbers_in_source": 0.973,
+    "table_cell_matches": 0.877
+   },
+   "score": 0.877,
+   "spread": 0.062
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/crops/F10.png",
+  "sol": {
+   "id": "F10",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 0–5 scale is stated in the caption, and the evaluator and review-writer labels are in the column headers; neither is visible in the crop.",
+   "reason": "The full quoted row is visible, all four mean ± SD pairs match in the supplied column order, and both P5 means are 0.13 points higher than the corresponding human-review means."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+  "id": "F11",
+  "tier": "primary",
+  "statement": "For paper-specific content on a 0 to 5 scale, human evaluators rated GPT-4 (P5) reviews at 4.68 (SD 0.82) versus 4.53 (SD 0.79) for human reviews, whereas GPT-4 as evaluator rated human reviews at 4.97 (SD 0.16) and P5 reviews at 4.95 (SD 0.22).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9742112911254028,
+    "fidelity": 0.9379563437173142,
+    "numbers_in_source": 0.9813781721929227,
+    "table_cell_matches": 0.8552400329398291,
+    "_tokens": 948
+   },
+   "liquid": {
+    "relevancy": 0.9165049414466437,
+    "fidelity": 0.9726200324763963,
+    "numbers_in_source": 0.9827058683005436,
+    "table_cell_matches": 0.923418854821607,
+    "_tokens": 880
+   },
+   "baseten": {
+    "relevancy": 0.9820137900379085,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9579122720843811,
+    "table_cell_matches": 0.8807970779778823,
+    "_tokens": 1128
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.958,
+    "fidelity": 0.96,
+    "numbers_in_source": 0.974,
+    "table_cell_matches": 0.886
+   },
+   "score": 0.886,
+   "spread": 0.068
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/crops/F11.png",
+  "sol": {
+   "id": "F11",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The caption specifying the 0–5 scale and the column headers identifying the evaluators and review writers.",
+   "reason": "The full quoted row is visible, all four mean ± SD pairs match in the supplied column order, and the comparisons are correct: 4.68 exceeds 4.53, while 4.97 exceeds 4.95."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+  "id": "F12",
+  "tier": "primary",
+  "statement": "Using average human ratings as ground truth, GPT-4 accepted 1 paper (score at least 7) that humans rejected (score at most 3) and rejected 4 papers (score at most 3) that humans accepted (score at least 7); at thresholds of at least 6 versus at most 4, GPT-4 produced 8 false-positive acceptances and 22 false-negative rejections.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9333395531464072,
+    "fidelity": 0.8510096927902905,
+    "numbers_in_source": 0.9578986591513996,
+    "_tokens": 768
+   },
+   "liquid": {
+    "relevancy": 0.8316248121811637,
+    "fidelity": 0.8675011669332454,
+    "numbers_in_source": 0.9623610133173092,
+    "_tokens": 723
+   },
+   "baseten": {
+    "relevancy": 0.9579122720843811,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.8519528019683106,
+    "_tokens": 920
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.908,
+    "fidelity": 0.898,
+    "numbers_in_source": 0.924
+   },
+   "score": 0.898,
+   "spread": 0.126
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/crops/F12.png",
+  "sol": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop calls the model an LLM but does not identify it as GPT-4.",
+   "reason": "All four quoted sentences are visible and confirm 1 false-positive acceptance and 4 false-negative rejections at the 7/3 thresholds, and 8 and 22, respectively, at the 6/4 thresholds."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+  "id": "F13",
+  "tier": "primary",
+  "statement": "Overclaiming drew the largest average score penalty and technical errors the smallest. The paper-level heatmap also shows no score change or a score increase for some edits.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9731207179421306,
+    "fidelity": 0.8832922323305828,
+    "numbers_in_source": 0.8569822169831575,
+    "table_cell_matches": 0.8839508730950516,
+    "_tokens": 1676
+   },
+   "liquid": {
+    "relevancy": 0.8675011823815276,
+    "fidelity": 0.9328089539209026,
+    "numbers_in_source": 0.8876488971436565,
+    "table_cell_matches": 0.7283956019936658,
+    "_tokens": 1617
+   },
+   "baseten": {
+    "relevancy": 0.9820137900379085,
+    "fidelity": 0.9626731126558706,
+    "numbers_in_source": 0.8933094060543487,
+    "table_cell_matches": 0.5926665999540697,
+    "_tokens": 1826
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.941,
+    "fidelity": 0.926,
+    "numbers_in_source": 0.879,
+    "table_cell_matches": 0.735
+   },
+   "score": 0.735,
+   "spread": 0.291
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": null,
+  "sol": {
+   "overall": "cannot_verify",
+   "reason": "no crop could be made: the quoted span was not located in the PDF text, so there is nothing to look at"
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+  "id": "F14",
+  "tier": "secondary",
+  "statement": "In illustrative error-injection edits on a paper whose original LLM review score was 7, deleting related work reduced the score to 5, removing citations reduced it to 5, modifying equations reduced it to 5 (with the LLM detecting a flipped inequality in a proof), removing baseline comparisons reduced it to 4, and introducing over-claiming reduced it to 3.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9645150229735271,
+    "fidelity": 0.9212658035684368,
+    "numbers_in_source": 0.9722288495550966,
+    "_tokens": 645
+   },
+   "liquid": {
+    "relevancy": 0.9128391088079234,
+    "fidelity": 0.9549310196374196,
+    "numbers_in_source": 0.9827058682053718,
+    "_tokens": 578
+   },
+   "baseten": {
+    "relevancy": 0.9740426428022031,
+    "fidelity": 0.9399133498259924,
+    "numbers_in_source": 0.9324533088603709,
+    "_tokens": 787
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.95,
+    "fidelity": 0.939,
+    "numbers_in_source": 0.962
+   },
+   "score": 0.939,
+   "spread": 0.061
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/crops/F14.png",
+  "sol": {
+   "id": "F14",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The highlighted text contains both quoted spans, confirms the original score of 7 and all five score reductions, and states that the LLM detected the flipped inequality in the proof of Theorem 3."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+  "id": "F15",
+  "tier": "primary",
+  "statement": "Using GPT-4 to extract and match review summary points, the average overlap between human reviewers and the LLM was 3.67 (SD 1.58), higher than the human-human reviewer overlap of 3.05 (SD 1.56), with some papers reaching up to 6 overlapping points between human and LLM reviews.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9445502551299639,
+    "fidelity": 0.8397484702711525,
+    "numbers_in_source": 0.9958779835737717,
+    "_tokens": 642
+   },
+   "liquid": {
+    "relevancy": 0.862007779565729,
+    "fidelity": 0.9640261212105139,
+    "numbers_in_source": 0.9917688155243768,
+    "_tokens": 580
+   },
+   "baseten": {
+    "relevancy": 0.9770226300899744,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9465966702001757,
+    "_tokens": 802
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.928,
+    "fidelity": 0.926,
+    "numbers_in_source": 0.978
+   },
+   "score": 0.926,
+   "spread": 0.134
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/crops/F15.png",
+  "sol": {
+   "id": "F15",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The use of GPT-4 to extract and match review summary points.",
+   "reason": "The highlighted quote is complete and matches the supplied text, reporting higher mean overlap for human–LLM reviews (3.67, SD 1.58) than for human–human reviews (3.05, SD 1.56), with up to 6 overlapping points for human–LLM reviews."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+  "id": "F16",
+  "tier": "secondary",
+  "statement": "The paper reports a mean weighted Jaccard similarity of 0.214 across all pairs. The displayed off-diagonal similarities range from 0.17 to 0.26.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.7744373166953714,
+    "fidelity": 0.9202782493069608,
+    "numbers_in_source": 0.946529474391098,
+    "table_cell_matches": 0.8643655841302876,
+    "_tokens": 1089
+   },
+   "liquid": {
+    "relevancy": 0.6373112051923895,
+    "fidelity": 0.9234188564056518,
+    "numbers_in_source": 0.9090283041291003,
+    "table_cell_matches": 0.8180563929531462,
+    "_tokens": 997
+   },
+   "baseten": {
+    "relevancy": 0.7057850278370112,
+    "fidelity": 0.9669140216112958,
+    "numbers_in_source": 0.9241418199787566,
+    "table_cell_matches": 0.679178699175393,
+    "_tokens": 1249
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.706,
+    "fidelity": 0.937,
+    "numbers_in_source": 0.927,
+    "table_cell_matches": 0.787
+   },
+   "score": 0.706,
+   "spread": 0.185
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": null,
+  "sol": {
+   "overall": "cannot_verify",
+   "reason": "no crop could be made: the quoted span was not located in the PDF text, so there is nothing to look at"
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+  "id": "F17",
+  "tier": "primary",
+  "statement": "User feedback scores on the overall quality of OpenReviewer reviews collected from Papers with Reviews ranged from 5 to 7 on a 1 to 7 scale, classifying submitted reviews as very good to exceptional.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9682284498100756,
+    "fidelity": 0.9159731154194245,
+    "numbers_in_source": 0.9787067065520091,
+    "table_cell_matches": 0.786371404143681,
+    "_tokens": 499
+   },
+   "liquid": {
+    "relevancy": 0.9686063857448932,
+    "fidelity": 0.932808949709059,
+    "numbers_in_source": 0.9772034598761501,
+    "table_cell_matches": 0.788403720262827,
+    "_tokens": 449
+   },
+   "baseten": {
+    "relevancy": 0.9525741268224334,
+    "fidelity": 0.9399133498259924,
+    "numbers_in_source": 0.9149009549929797,
+    "table_cell_matches": 0.5621765008857981,
+    "_tokens": 693
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.963,
+    "fidelity": 0.93,
+    "numbers_in_source": 0.957,
+    "table_cell_matches": 0.712
+   },
+   "score": 0.712,
+   "spread": 0.226
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/crops/F17.png",
+  "sol": {
+   "id": "F17",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not name OpenReviewer.",
+   "reason": "Both quoted spans are fully visible and match, and Figure 10 shows observed scores only at 5, 6, and 7 on a 1–7 axis, consistent with the text’s very good to exceptional characterization."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+  "id": "F18",
+  "tier": "tertiary",
+  "statement": "The collected open-review conference dataset comprised 7404 papers from ICLR 2024, 4955 papers from ICLR 2023, 12345 papers from NeurIPS 2023, and 10411 papers from NeurIPS 2022.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.20740293804233337,
+    "fidelity": 0.9913956451961619,
+    "numbers_in_source": 0.9940548770985839,
+    "table_cell_matches": 0.9487587006975758,
+    "_tokens": 741
+   },
+   "liquid": {
+    "relevancy": 0.1123510983885263,
+    "fidelity": 0.978226815508309,
+    "numbers_in_source": 0.9792052010008191,
+    "table_cell_matches": 0.9356940468841405,
+    "_tokens": 662
+   },
+   "baseten": {
+    "relevancy": 0.34864513533394575,
+    "fidelity": 0.9890130573694068,
+    "numbers_in_source": 0.9579122720843811,
+    "table_cell_matches": 0.7772998611746911,
+    "_tokens": 935
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.223,
+    "fidelity": 0.986,
+    "numbers_in_source": 0.977,
+    "table_cell_matches": 0.887
+   },
+   "score": 0.223,
+   "spread": 0.236
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/crops/F18.png",
+  "sol": {
+   "id": "F18",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The table caption and column header are not shown, so the crop does not independently identify the dataset as open-review or label the counts as papers.",
+   "reason": "All four quoted rows are fully visible, and each count matches the stated conference and year."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F18",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop has no header or caption, so it does not show that the numbers are paper counts or that the dataset was collected from OpenReview.",
+   "reason": "All four highlighted rows are fully visible between the table rules, and each venue-year pairs with the stated count (ICLR 2024 7404, ICLR 2023 4955, NeurIPS 2023 12345, NeurIPS 2022 10411); the statement draws no comparison between them."
+  },
+  "final": "pass"
+ }
+]

@@ -1,0 +1,486 @@
+```json
+{
+  "checks": [
+    {
+      "node": "E-F1",
+      "details": [
+        {
+          "detail": "GAR with GPT-4o-mini",
+          "verdict": "supported",
+          "words": "GAR (powered by GPT-4o-mini)"
+        },
+        {
+          "detail": "reviewed 200 OpenReview research reports",
+          "verdict": "supported",
+          "words": "200 papers from OpenReview submissions"
+        },
+        {
+          "detail": "won more head-to-head review comparisons than humans or the four AI baselines when GPT-4o judged the reviews",
+          "verdict": "supported",
+          "words": "we use GPT-4o to evaluate the generated reviews; GAR outperformed human reviewers with a 0.56 win rate and defeated all four LLM baselines"
+        },
+        {
+          "detail": "win rate: 0.56 vs. humans; 0.62-0.80 vs. AI baselines",
+          "verdict": "supported",
+          "words": "0.56 win rate and defeated all four LLM baselines with win rates of 0.62 against AI-Scientist, 0.65 against ReviewerGPT, 0.77 against AI-Review, and 0.80 against OpenReviewer"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F2",
+      "details": [
+        {
+          "detail": "GAR with GPT-4o-mini reviewed 200 OpenReview research reports",
+          "verdict": "supported",
+          "words": "GAR (powered by GPT-4o-mini); 200 papers from OpenReview submissions"
+        },
+        {
+          "detail": "ranked ahead of human reviewers and all AI baselines in GPT-4o's review comparisons",
+          "verdict": "supported",
+          "words": "Under Bradley-Terry preference modeling of GPT-4o pairwise evaluations on 200 papers, GAR ranked first"
+        },
+        {
+          "detail": "Bradley-Terry score: 0.684 vs. 0.523 for humans and 0.242 for AI-Scientist, the top AI baseline",
+          "verdict": "supported",
+          "words": "GAR leads with a score of 0.684, outperforming the human reviewer at 0.523. AI-Scientist and ReviewerGPT achieve scores of 0.242 and 0.000, respectively, while OpenReviewer records the lowest score of -0.632; 5 AI-Review -0.365"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F3",
+      "details": [
+        {
+          "detail": "GAR with GPT-4o-mini reviewed 200 OpenReview research reports",
+          "verdict": "supported",
+          "words": "GAR (powered by GPT-4o-mini); 200 papers from OpenReview submissions"
+        },
+        {
+          "detail": "ranked just ahead of human reviewers when 5 experts compared the reviews",
+          "verdict": "supported",
+          "words": "In pairwise human preference evaluations by 5 expert evaluators across 200 papers, GAR achieved the highest Bradley-Terry score of 0.143, exceeding human reviewers at 0.112"
+        },
+        {
+          "detail": "Bradley-Terry score: 0.143 vs. 0.112 for humans and 0.000 for AI-Scientist, the top AI baseline",
+          "verdict": "supported",
+          "words": "GAR achieves a top score of 0.143, higher than the human reviewers. On the other hand, baseline methods underperformed (≤ 0) compared to human reviewers (0.112); 3 AI-Scientist 0.000"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F4",
+      "details": [
+        {
+          "detail": "GAR> predicted acceptance for 1,000 machine learning research reports per dataset at NeurIPS 2023 and ICLR 2022 and 2023",
+          "verdict": "supported",
+          "words": "Across NeurIPS 23, ICLR 22, and ICLR 23 (1,000 papers per dataset), threshold-based GAR>"
+        },
+        {
+          "detail": "beating AI-Scientist (mean F1 score: 0.66 vs. 0.54; external human benchmark: 0.49)",
+          "verdict": "supported",
+          "words": "Our method outperforms previous state-of-the-art methods, including AI-Scientist (0.54) with an average f1 score of 0.66. This f1 score is significantly higher than the 0.49 achieved by human reviewers in the NeurIPS 2023 consistency study Beygelzimer et al. (2021)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F5",
+      "details": [
+        {
+          "detail": "GAR> predicted acceptance for 1,000 machine learning research reports from NeurIPS 2023",
+          "verdict": "supported",
+          "words": "1,000 papers from NeurIPS 23 submissions; Binary paper acceptance prediction"
+        },
+        {
+          "detail": "beating GAR and the external human benchmark",
+          "verdict": "supported",
+          "words": "GAR> achieved the highest Balanced Accuracy (0.68±0.05) and F1 score (0.62±0.05), outperforming vanilla GAR ... Human*"
+        },
+        {
+          "detail": "F1 score: 0.62 vs. 0.61 vs. 0.49",
+          "verdict": "supported",
+          "words": "GAR> 0.68±0.05 0.62±0.05; GAR 0.64±0.05 0.61±0.04; Human* 0.66 0.49"
+        },
+        {
+          "detail": "balanced accuracy: 0.68 vs. 0.64 vs. 0.66",
+          "verdict": "supported",
+          "words": "GAR> 0.68±0.05; GAR 0.64±0.05; Human* 0.66"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F6",
+      "details": [
+        {
+          "detail": "GAR> predicted acceptance for 1,000 machine learning research reports from ICLR 2022",
+          "verdict": "supported",
+          "words": "1,000 papers from ICLR 22 submissions"
+        },
+        {
+          "detail": "beating GAR and the external human benchmark",
+          "verdict": "supported",
+          "words": "GAR> achieved the highest Balanced Accuracy (0.71±0.04) and F1 score (0.67±0.06), followed by vanilla GAR ... outperforming Human*"
+        },
+        {
+          "detail": "F1 score: 0.67 vs. 0.66 vs. 0.49",
+          "verdict": "supported",
+          "words": "GAR> 0.67±0.06; GAR 0.66±0.05; Human* 0.49"
+        },
+        {
+          "detail": "balanced accuracy: 0.71 vs. 0.68 vs. 0.66",
+          "verdict": "supported",
+          "words": "GAR> 0.71±0.04; GAR 0.68±0.03; Human* 0.66"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F7",
+      "details": [
+        {
+          "detail": "GAR> predicted acceptance for 1,000 machine learning research reports from ICLR 2023",
+          "verdict": "supported",
+          "words": "1,000 papers from ICLR 23 submissions"
+        },
+        {
+          "detail": "beating GAR and the external human benchmark",
+          "verdict": "supported",
+          "words": "GAR> achieved the highest Balanced Accuracy (0.70±0.05) and F1 score (0.69±0.05), followed by vanilla GAR ... outperforming Human*"
+        },
+        {
+          "detail": "F1 score: 0.69 vs. 0.60 vs. 0.49",
+          "verdict": "supported",
+          "words": "GAR> 0.69±0.05; GAR 0.60±0.04; Human* 0.49"
+        },
+        {
+          "detail": "balanced accuracy: 0.70 vs. 0.66 vs. 0.66",
+          "verdict": "supported",
+          "words": "GAR> 0.70±0.05; GAR 0.66±0.04; Human* 0.66"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F12",
+      "details": [
+        {
+          "detail": "GAR> with expert personas predicted acceptance of ICLR 2022 research reports",
+          "verdict": "supported",
+          "words": "Table 6: Performance for predicting the acceptance of manuscripts with varying levels of review expertise; Expert Reviewers>; ICLR 22"
+        },
+        {
+          "detail": "higher balanced accuracy than with novice or intermediate personas (0.68 vs. 0.63 vs. 0.66)",
+          "verdict": "supported",
+          "words": "Expert Reviewers> ICLR 22 Balanced Acc. 0.68 ± 0.05; Novice Reviewers> 0.63 ± 0.04; Intermediate Reviewers> 0.66 ± 0.04"
+        },
+        {
+          "detail": "trailed intermediate personas on F1 (0.63 vs. 0.64)",
+          "verdict": "supported",
+          "words": "Expert Reviewers> ICLR 22 F1 Score 0.63 ± 0.05; Intermediate Reviewers> 0.64 ± 0.05"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F13",
+      "details": [
+        {
+          "detail": "GAR scored 1,000 machine learning research reports from ICLR 2023",
+          "verdict": "supported",
+          "words": "A subset of 1,000 papers from ICLR 2023 was selected, with both human and LLM-based reviewers providing scores"
+        },
+        {
+          "detail": "correlated more strongly with human scores than the four AI baselines did",
+          "verdict": "supported",
+          "words": "GAR achieved the highest Pearson correlations with human reviewer scores across all criteria; AI-Scientist, OpenReviewer, ReviewerGPT, AI-Review"
+        },
+        {
+          "detail": "Pearson correlation: 0.78 for presentation; 0.72 for soundness; 0.62 for contribution",
+          "verdict": "supported",
+          "words": "0.78 for Presentation, 0.72 for Soundness, and 0.62 for Contribution"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F14",
+      "details": [
+        {
+          "detail": "GAR reviewed research reports from NeurIPS 2023 and ICLR 2022 and 2023",
+          "verdict": "supported",
+          "words": "Agent-generated reviews for NeurIPS 23, ICLR 22, and ICLR 23 papers"
+        },
+        {
+          "detail": "sounded more human to GPT-4o than the other AI reviewers",
+          "verdict": "supported",
+          "words": "On a 5-point Likert human-likeness scale judged by GPT-4o, GAR scored highest across NeurIPS..., ICLR 22..., and ICLR 23..., outperforming AI-Review..., AI-Scientist..., ReviewerGPT..., and OpenReviewer"
+        },
+        {
+          "detail": "human-likeness on a 5-point scale: 3.89, 4.02 and 3.99 vs. 3.34, 3.42 and 3.38 for the best baseline at each venue",
+          "verdict": "supported",
+          "words": "GAR 3.89 ± 0.11* 4.02 ± 0.10* 3.99 ± 0.09*; AI-Scientist 3.34 ± 0.09 ... 3.38 ± 0.08; AI-Review ... 3.42 ± 0.11 3.38 ± 0.08"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F15",
+      "details": [
+        {
+          "detail": "GAR reviewed research reports and mentioned novelty less often than humans",
+          "verdict": "supported",
+          "words": "GAR underrepresents aspects such as Missing Citations (-0.11) and Novelty (-0.33)"
+        },
+        {
+          "detail": "came closer to human reviewers than OpenReviewer, ReviewerGPT or AI-Review did (log frequency ratio relative to humans: -0.33 vs. -0.63, -0.85 and -0.79)",
+          "verdict": "supported",
+          "words": "GAR ... Novelty (-0.33); OpenReviewer ... Novelty (-0.63); ReviewerGPT ... Novelty (-0.85); AI-Review ... Novelty (-0.79)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F8",
+      "details": [
+        {
+          "detail": "GAR˃ predicted acceptance for 1,000 NeurIPS and ICLR research reports per dataset",
+          "verdict": "supported",
+          "words": "1,000 papers each from NeurIPS 23, ICLR 22, and ICLR 23 submissions"
+        },
+        {
+          "detail": "better with neural-network-selected personas than with historical or random personas, except for a tie with random on ICLR 22 (F1 score: 0.69 vs. 0.69)",
+          "verdict": "supported",
+          "words": "GAR> (NN selected) 0.70±0.06 0.63±0.05 0.74±0.05 0.69±0.04 0.74±0.05 0.70±0.06; GAR> (historical persona) 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05; GAR> (random persona) 0.62±0.05 0.59±0.04 0.63±0.04 0.69±0.05 0.64±0.06 0.65±0.06"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F9",
+      "details": [
+        {
+          "detail": "GAR and GAR˃ predicted acceptance less well for NeurIPS and ICLR research reports without the memory module than with it",
+          "verdict": "supported",
+          "words": "Removing the memory module substantially reduced acceptance prediction performance across all datasets"
+        },
+        {
+          "detail": "F1 score without memory: 0.52-0.54 for GAR and 0.54-0.58 for GAR˃",
+          "verdict": "supported",
+          "words": "GAR (w/o memory) 0.54±0.04 0.54±0.06 0.61±0.05 0.53±0.04 0.61±0.05 0.52±0.06; GAR> (w/o memory) 0.59±0.04 0.54±0.05 0.65±0.04 0.58±0.06 0.64±0.05 0.54±0.05"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F10",
+      "details": [
+        {
+          "detail": "GAR˃ predicted acceptance of NeurIPS and ICLR research reports better from community descriptors than from node-edge graphs or raw text",
+          "verdict": "supported",
+          "words": "Community-descriptor input yielded the highest GAR> performance across NeurIPS..., ICLR 22..., and ICLR 23..., outperforming node-edge representations ... and raw text"
+        },
+        {
+          "detail": "F1 score: 0.62-0.69 vs. 0.57-0.63 vs. 0.53-0.64",
+          "verdict": "supported",
+          "words": "GAR> (♦) ... 0.62±0.05 ... 0.67±0.06 ... 0.69±0.05; GAR> (♠) ... 0.60±0.06 ... 0.63±0.05 ... 0.57±0.05; GAR> (♥) ... 0.53±0.04 ... 0.59±0.04 ... 0.64±0.06"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F11",
+      "details": [
+        {
+          "detail": "GAR gave ICLR 23 research reports a wider spread of overall ratings than AI-Scientist",
+          "verdict": "supported",
+          "words": "On ICLR 23 papers ... AI-Scientist exhibits a concentrated distribution around 4 ... while GAR showed greater variability"
+        },
+        {
+          "detail": "ReviewerGPT and OpenReviewer tended to score higher",
+          "verdict": "supported",
+          "words": "ReviewerGPT and OpenReviewer skewed higher"
+        },
+        {
+          "detail": "GAR ratings: 1-10 vs. AI-Scientist ratings clustered around 4",
+          "verdict": "supported",
+          "words": "GAR demonstrates consistent scores between 1 and 10; AI-Scientist exhibits a concentrated distribution around 4"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F16",
+      "details": [
+        {
+          "detail": "GAR reviews of NeurIPS and ICLR research reports scored higher for human-likeness with GPT-4o than with GPT-4o-mini or the open-weight models tested",
+          "verdict": "supported",
+          "words": "GPT-4o achieved the highest human-likeness scores on NeurIPS..., ICLR 22..., and ICLR 23..., followed closely by GPT-4o-mini..., while open-weight models scored lower"
+        },
+        {
+          "detail": "3.91-4.11 vs. 3.89-4.02 vs. 3.33-3.73",
+          "verdict": "supported",
+          "words": "GPT-4o 3.91 ± 0.10 4.08 ± 0.10 4.11 ± 0.10; GPT-4o-mini 3.89 ± 0.11 4.02 ± 0.10 3.99 ± 0.09; Llama-3.1 (8b) 3.33 ± 0.08 ... Llama-3.1 (70b) ... 3.73 ± 0.07"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F17",
+      "details": [
+        {
+          "detail": "GAR with GPT-4o best predicted acceptance for 1,000 NeurIPS and ICLR research reports per dataset",
+          "verdict": "supported",
+          "words": "Across foundation models on 1,000 papers per dataset, vanilla GAR with GPT-4o achieved the highest acceptance prediction across NeurIPS..., ICLR 22..., and ICLR 23"
+        },
+        {
+          "detail": "its fixed-threshold version scored lower, unlike with the other models",
+          "verdict": "supported",
+          "words": "followed by GPT-4o> ... whereas for smaller models the threshold variant outperformed vanilla GAR"
+        },
+        {
+          "detail": "F1 score: 0.71-0.73 vs. 0.68-0.71",
+          "verdict": "supported",
+          "words": "GPT-4o ... 0.71 ± 0.03 ... 0.72 ± 0.03 ... 0.73 ± 0.03; GPT-4o> ... 0.68 ± 0.03 ... 0.70 ± 0.03 ... 0.71 ± 0.03"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F18",
+      "details": [
+        {
+          "detail": "GAR with Llama-3.1 (8b) ran on one NVIDIA A100 40 GB GPU",
+          "verdict": "supported",
+          "words": "For each experimental run with Llama-3.1 (8b), we utilize a single NVIDIA A100 40G GPU."
+        },
+        {
+          "detail": "no comparable timings reported for the other models",
+          "verdict": "supported",
+          "words": "Runtimes and monetary API costs for GPT-4o, GPT-4o-mini, Mistral-7b Instruct, and Llama-3.1 (70b) are not reported."
+        },
+        {
+          "detail": "about 20 minutes per run; 20 independent runs",
+          "verdict": "supported",
+          "words": "Each run on Llama-3.1 (8b) takes approximately 20 minutes, and all results reported are averaged over 20 independent runs"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F19",
+      "details": [
+        {
+          "detail": "GAR's main dataset contained 3,797 ICLR 2023 research reports from OpenReview",
+          "verdict": "supported",
+          "words": "We primary conduct the experiments on the ICLR 2023 dataset, which consists of 3,797 papers obtained from Openreview."
+        },
+        {
+          "detail": "with at least 3 reviewers per report",
+          "verdict": "supported",
+          "words": "Each paper was retrieved by at least three reviewers."
+        },
+        {
+          "detail": "kept the test set separate from the reports used to initialize memory",
+          "verdict": "supported",
+          "words": "split into 1,000 ground-truth test papers and 2,797 remaining papers used to initialize the memory module; The remaining reviews (e.g., 2,797 for ICLR 23) in each dataset were utilized to initialize the memory module."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C1",
+      "details": [
+        {
+          "detail": "LLM agents can give human-like feedback",
+          "verdict": "supported",
+          "words": "potential of end-to-end LLM-empowered agent frameworks to provide human-like feedback"
+        },
+        {
+          "detail": "help assess whether research reports meet publication standards at major machine learning conferences",
+          "verdict": "supported",
+          "words": "applied to major machine learning conferences, showcasing its potential to provide human-like feedback and determine which papers meet the quality standards for publication"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C2",
+      "details": [
+        {
+          "detail": "In the benchmarks, automated reviews approached human standards",
+          "verdict": "supported",
+          "words": "automated paper review framework, which demonstrates that LLMs, while still evolving, can provide review quality close to human standards"
+        },
+        {
+          "detail": "with GPT-4o leading the models tested and sometimes scoring above the human benchmark",
+          "verdict": "supported",
+          "words": "GPT-4o consistently produced the best results, occasionally reaching scores above human experts."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C3",
+      "details": [
+        {
+          "detail": "Open-weight models scored lower in the review benchmarks",
+          "verdict": "supported",
+          "words": "Although open models currently show slightly lower quality"
+        },
+        {
+          "detail": "may offer a cost-effective and adaptable option for automated peer review",
+          "verdict": "supported",
+          "words": "they hold the potential for cost-effective and adaptable AI systems."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C4",
+      "details": [
+        {
+          "detail": "Generative reviewers show promise for producing feedback close to human standards and predicting acceptance",
+          "verdict": "supported",
+          "words": "demonstrate the potential of generative reviewers to achieve human-level feedback and accurately predict acceptance outcomes"
+        },
+        {
+          "detail": "may help human reviewers by giving early feedback rather than replacing them",
+          "verdict": "supported",
+          "words": "Our vision is not to replace human reviewers but to enhance the review process by supporting them with synthetic reviewers capable of managing the increasing volume of submissions and providing early, constructive feedback."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V1",
+      "details": [
+        {
+          "detail": "GAR's novelty module evaluates individual research reports",
+          "verdict": "supported",
+          "

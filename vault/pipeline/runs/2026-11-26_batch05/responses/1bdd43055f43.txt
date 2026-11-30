@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F5",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": false,
+      "overall": "fail",
+      "unseen": "The caption giving the sample size of 1,000 papers and the column headers identifying the NeurIPS metrics are outside the crop.",
+      "reason": "GAR> has the highest point estimate on both metrics, but Human* ranks ahead of vanilla GAR only in balanced accuracy; its F1 of 0.49 is below both vanilla GAR (0.61) and AI-Scientist (0.51), and ties AI-Review (0.49)."
+    }
+  ]
+}

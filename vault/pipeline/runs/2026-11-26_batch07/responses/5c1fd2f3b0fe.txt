@@ -1,0 +1,43 @@
+{"nodes": [
+  {
+    "id": "E-F2",
+    "type": "EVD",
+    "source_id": "F2",
+    "tier": "primary",
+    "answers_QUE": ["Q-Q1", "Q-Q2"],
+    "supports_EVD": [],
+    "statement": "Claude-3-Opus, Claude-2, GPT-4, Mixtral-8x22B, and GPT-3.5 evaluating 112 pediatric surgery systematic reviews with PRISMA agreed less with human consensus than a human rater (Cohen's kappa = 0.40-0.51 vs. 0.81; accuracy = 63-70% vs. 89%).",
+    "quote": "(2) Claude-3-Opus 0.51 (0.47–0.55)b 2073/2943 (70%, 68%–72%)b 0.68 (0.64-0.71)b 2318/2889 (80%, 78%-82%)b",
+    "page": "5"
+  },
+  {
+    "id": "E-F3",
+    "type": "EVD",
+    "source_id": "F3",
+    "tier": "primary",
+    "answers_QUE": ["Q-Q1", "Q-Q2"],
+    "supports_EVD": [],
+    "statement": "Claude-3-Opus, GPT-4, Claude-2, Mixtral-8x22B, and GPT-3.5 appraising 112 pediatric surgery systematic reviews with AMSTAR agreed less with human consensus than a human rater (Cohen's kappa = 0.27-0.56 vs. 0.80; accuracy = 53-74% vs. 89%).",
+    "quote": "(2) Claude-3-Opus 0.56 (0.52–0.60)b 888/1199 (74%, 72%–76%)b 0.68 (0.63–0.72)b 947/1177 (80%, 78%–83%)b",
+    "page": "5"
+  },
+  {
+    "id": "E-F4",
+    "type": "EVD",
+    "source_id": "F4",
+    "tier": "primary",
+    "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+    "supports_EVD": [],
+    "statement": "Claude-3-Opus, Claude-2, GPT-4, GPT-3.5, and Mixtral-8x22B appraising 56 randomized controlled trials from PragMeta with PRECIS-2 trailed a human rater (weighted Cohen's kappa = 0.01-0.12 vs. 0.57; accuracy = 38-55% vs. 75%).",
+    "quote": "(2) Claude-3-Opus 0.12 (0.06–0.19) 225/504 (45%, 40%–49%) 0.65 (0.57–0.71) 364/504 (72%, 68%–77%)",
+    "page": "5"
+  },
+  {
+    "id": "E-F5",
+    "type": "EVD",
+    "source_id": "F5",
+    "tier": "primary",
+    "answers_QUE": ["Q-Q1", "Q-Q2"],
+    "supports_EVD": [],
+    "statement": "Claude-3-Opus appraising 112 systematic reviews and 56 trials with PRISMA, AMSTAR, and PRECIS-2 outperformed Claude-2, GPT-4, Mixtral-8x22B, and GPT-3.5 (average Cohen's kappa = 0.40 vs. 0.24-0.31; accuracy = 63% vs. 57-59%).",
+    "quote": "The best average accuracy was achieved by Claude-3-Opus (63%), followed by Claude-2 (59%), GPT-4 (59%), Mixtral-8x2

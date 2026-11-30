@@ -1,0 +1,366 @@
+{
+  "checks": [
+    {
+      "node": "E-F10",
+      "claims": [
+        {"claim": "The original papers averaged about 7.6 under LLM review.", "verdict": "supported", "words": "LLM review scores without errors: ≈7.6 (Figure 15, PDF p. 15)."},
+        {"claim": "Papers with planted overclaiming had the lowest modified-paper mean, about 4.2, and the largest mean penalty, about −3.4.", "verdict": "supported", "words": "Overclaiming: ≈4.2 (Figure 15); ≈-3.4 (Figure 17)."},
+        {"claim": "Technical errors had the smallest plotted mean penalty, about −1.7.", "verdict": "supported", "words": "Technical: ≈-1.7 (Figure 17)."},
+        {"claim": "The Figure 17 caption is quoted on PDF p. 16.", "verdict": "supported", "words": "Figure 17: Average LLM review score penalty for different types of errors or shortcomings. The LLM review detects the different types of errors and markedly penalizes overclaiming."}
+      ],
+      "overall": "pass",
+      "fix": "None. Cite Figure 15 (PDF p. 15) as well as Figure 17 if the node can carry two locators."
+    },
+    {
+      "node": "E-F2",
+      "claims": [
+        {"claim": "Human judges preferred human reviews in 0.73 of direct matches and GPT-4 Turbo reviews in 0.27.", "verdict": "supported", "words": "Figure 4: human × gpt4 = 0.73; gpt4 × human = 0.27."},
+        {"claim": "Under human judging, GPT-4 Turbo beat Claude 3 Opus in 0.73 of their matches.", "verdict": "supported", "words": "Figure 4: gpt4 × claude3 = 0.73."},
+        {"claim": "The Figure 4 caption is quoted on PDF p. 4.", "verdict": "supported", "words": "Figure 4: Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on human preferences."}
+      ],
+      "overall": "pass",
+      "fix": "None."
+    },
+    {
+      "node": "E-F8",
+      "claims": [
+        {"claim": "The blinded human evaluation used a 5% sample of ICLR 2023 papers.", "verdict": "supported", "words": "Randomized sample of 5% of ICLR 2023 papers evaluated by human experts (exact N not reported)."},
+        {"claim": "Human raters scored GPT-4 and human reviews alike.", "verdict": "partly", "words": "The means were close, but the extract does not establish equivalence. The GPT-4 reviews specifically used context P5."},
+        {"claim": "Human raters' mean score-explanation ratings were 4.76 for GPT-4 P5 and 4.80 for human reviews.", "verdict": "supported", "words": "How well does the review explain the score? 4.80±0.39 4.76±0.51 4.27±0.65 4.65±0.52"},
+        {"claim": "Human raters' mean author-guidance ratings were 4.79 for GPT-4 P5 and 4.66 for human reviews.", "verdict": "supported", "words": "How well does the review guide the authors to improve the paper? 4.66±0.51 4.79±0.71 4.14±0.50 4.27±0.45"},
+        {"claim": "GPT-4 as rater gave human reviews a lower mean score-explanation rating than P5 reviews, 4.27 versus 4.65.", "verdict": "supported", "words": "How well does the review explain the score? 4.80±0.39 4.76±0.51 4.27±0.65 4.65±0.52"},
+        {"claim": "The score-explanation row is quoted on PDF p. 14.", "verdict": "supported", "words": "How well does the review explain the score? 4.80±0.39 4.76±0.51 4.27±0.65 4.65±0.52"}
+      ],
+      "overall": "fail",
+      "fix": "Use 'gave GPT-4 P5 and human reviews similar mean ratings on these two criteria'; state the 0–5 scale and identify P5 as the comparator for 4.27 versus 4.65."
+    },
+    {
+      "node": "E-F4",
+      "claims": [
+        {"claim": "GPT-4 Turbo judged the matches and preferred human reviews in 0.60 and GPT-4 Turbo reviews in 0.40 of direct matches.", "verdict": "supported", "words": "Figure 5: human × gpt4 = 0.60; gpt4 × human = 0.40."},
+        {"claim": "Human judges preferred the same reviewer source in aggregate for that matchup: 0.73 versus 0.27.", "verdict": "supported", "words": "Figure 4: human × gpt4 = 0.73; gpt4 × human = 0.27."},
+        {"claim": "The Figure 5 caption is quoted on PDF p. 5.", "verdict": "supported", "words": "Figure 5: Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on GPT 4 Turbo preferences."}
+      ],
+      "overall": "pass",
+      "fix": "None. The human-judge comparison comes from F2, Figure 4 (PDF p. 4)."
+    },
+    {
+      "node": "E-F3",
+      "claims": [
+        {"claim": "With GPT-4 Turbo judging, GPT-4 Turbo ranked first with a Bradley–Terry coefficient of 0.179 and the human reviewer ranked second with 0.119.", "verdict": "supported", "words": "1 GPT-4 Turbo (April 9, 2024) 0.179 2 Human 0.119"},
+        {"claim": "The top two ranks matched the human judges' aggregate ranking.", "verdict": "supported", "words": "Table 1: GPT-4 Turbo rank 1; Human rank 2."},
+        {"claim": "Command R+ ranked last under GPT-4 Turbo (−1.267) but third under human judges.", "verdict": "supported", "words": "5 Command R+ -1.267; Table 1: Command R+, rank 3."},
+        {"claim": "The Table 2 transcription is on PDF p. 5.", "verdict": "supported", "words": "Table 2: LLM preference ranking of reviewers. Rank Reviewer Score 1 GPT-4 Turbo (April 9, 2024) 0.179 2 Human 0.119 3 Claude 3 Opus 0.000 4 Gemini Pro (Bard) -0.819 5 Command R+ -1.267"}
+      ],
+      "overall": "pass",
+      "fix": "None."
+    },
+    {
+      "node": "E-F11",
+      "claims": [
+        {"claim": "After overclaiming was added, all displayed papers received lower LLM scores, with drops of 1–5 points.", "verdict": "supported", "words": "Figure 16, Overclaiming: 3, 5, 5, 2, 2, 4, 2, 3, 3, 4, 2, 5, 4, 4, 1, 2, 3, 2 (original minus modified)."},
+        {"claim": "Technical errors and missing baseline comparisons sometimes left scores unchanged or increased them by up to 2 points.", "verdict": "supported", "words": "Figure 16: Technical has 0 at papers 5, 9, and 16 and −2 at paper 18; Lack of Baseline Comparisons has 0 at papers 15 and 16 and −2 at paper 18."},
+        {"claim": "The Figure 16 caption is quoted on PDF p. 16.", "verdict": "supported", "words": "Figure 16: Heatmap of difference between LLM review scores with and without errors, by magnitude over errors categories and papers (green is better)."}
+      ],
+      "overall": "pass",
+      "fix": "None."
+    },
+    {
+      "node": "E-F12",
+      "claims": [
+        {"claim": "GPT-4 automatically extracted and matched review-summary points.", "verdict": "supported", "words": "LLM-generated peer review summary points extracted and matched via GPT-4"},
+        {"claim": "Mean human–LLM overlap was 3.67 points (SD 1.58), above mean human–human overlap of 3.05 (SD 1.56).", "verdict": "supported", "words": "The average overlap between human reviewers is 3.05, with a standard deviation of 1.56, which indicates a slight consensus among human reviewers about specific aspects of the papers they reviewed. The average overlap between human reviewers and the LLM is 3.67, with a standard deviation of 1.58, which is higher than the human-human average"},
+        {"claim": "Some papers had up to 6 overlapping points.", "verdict": "supported", "words": "The overlaps between human reviewers and LLM are diverse, with some papers having up to 6 points of overlap with the LLM."},
+        {"claim": "The quoted comparison is on PDF p. 29.", "verdict": "supported", "words": "The average overlap between human reviewers and the LLM is 3.67, with a standard deviation of 1.58, which is higher than the human-human average"}
+      ],
+      "overall": "pass",
+      "fix": "None."
+    },
+    {
+      "node": "E-F14",
+      "claims": [
+        {"claim": "Users of Papers with Reviews rated automated review quality on a 1–7 scale; observed scores were 5–7 only.", "verdict": "supported", "words": "The histogram shows the distribution of human feedback scores collected from the site Papers with Reviews. The scores range from 5 to 7, indicating that most reviews are rated very good to exceptional."},
+        {"claim": "A rating of 6 was most common (≈0.54), followed by 7 (≈0.29) and 5 (≈0.17).", "verdict": "supported", "words": "Figure 10: score 6 ≈0.54; score 7 ≈0.29; score 5 ≈0.17."},
+        {"claim": "The quoted description is on PDF p. 11.", "verdict": "supported", "words": "The scores range from 5 to 7, indicating that most reviews are rated very good to exceptional."}
+      ],
+      "overall": "pass",
+      "fix": "None. The proportions are visual estimates; the response count is not reported in the extraction."
+    },
+    {
+      "node": "E-F15",
+      "claims": [
+        {"claim": "One original paper scored 7.", "verdict": "unsupported", "words": "F15 is absent. F10 gives the original-paper mean; F11 gives differences, not this example's original score."},
+        {"claim": "For that paper, deleting related work yielded 5, removing baselines 4, removing citations 5, altering equations 5, and adding overclaiming 3.", "verdict": "unsupported", "words": "No supplied span links these five modified scores to the same paper."},
+        {"claim": "The LLM flagged a flipped inequality in Theorem 3.", "verdict": "unsupported", "words": "No supplied span mentions Theorem 3 or a flipped inequality."},
+        {"claim": "The quoted account of Figures 18–26 appears on PDF p. 15.", "verdict": "unsupported", "words": "The supplied p. 15 spans do not contain this quotation."}
+      ],
+      "overall": "fail",
+      "fix": "Supply F15 with the example and theorem spans, or omit the node."
+    },
+    {
+      "node": "E-F16",
+      "claims": [
+        {"claim": "Users praised OpenReviewer reviews as detailed, well organized, and constructive.", "verdict": "unsupported", "words": "F16 is absent; F14 reports numeric feedback from Papers with Reviews, not these comments or this product attribution."},
+        {"claim": "Users said suggestions were too additive, rarely named locations, and needed more depth on correctness.", "verdict": "unsupported", "words": "No supplied span contains those qualitative findings."},
+        {"claim": "The quoted praise appears on PDF p. 11.", "verdict": "unsupported", "words": "The supplied p. 11 spans describe the feedback histogram, not this quotation."}
+      ],
+      "overall": "fail",
+      "fix": "Supply the qualitative feedback spans and verify the product name, or omit the node."
+    },
+    {
+      "node": "E-F17",
+      "claims": [
+        {"claim": "The authors collected 35,115 conference papers with open reviews.", "verdict": "unsupported", "words": "F17 and the collection total are absent."},
+        {"claim": "The venue counts were ICLR 2024: 7,404; ICLR 2023: 4,955; NeurIPS 2023: 12,345; NeurIPS 2022: 10,411.", "verdict": "unsupported", "words": "No supplied table or span gives these four counts."},
+        {"claim": "The authors listed 15 open-access Nature journals.", "verdict": "unsupported", "words": "No supplied span lists the journals or their count."},
+        {"claim": "The quoted Table 3 transcription is on PDF p. 10.", "verdict": "unsupported", "words": "Table 3 is not in the supplied extraction."}
+      ],
+      "overall": "fail",
+      "fix": "Supply Table 3 and the separate journal-list span, or omit the node. Keep collection counts distinct from benchmark sample sizes."
+    },
+    {
+      "node": "E-F18",
+      "claims": [
+        {"claim": "CVPR grew 25.8% from 9,155 submissions in 2023 to 11,532 in 2024, the largest stated rise.", "verdict": "unsupported", "words": "F18 is absent; no supplied span gives CVPR counts, growth, or the comparison for 'largest.'"},
+        {"claim": "NeurIPS grew 18.6% from 2022 to 2023, and AAAI grew 12.3% from 2023 to 2024.", "verdict": "unsupported", "words": "No supplied span reports either growth figure or its time interval."},
+        {"claim": "arXiv postings grew 12.3% from 2022 to 2023.", "verdict": "unsupported", "words": "No supplied span reports arXiv growth."},
+        {"claim": "The quoted passage with the AAAI, NeurIPS, and CVPR counts and growth rates appears on PDF p. 10.", "verdict": "unsupported", "words": "This quotation is absent from the extraction."}
+      ],
+      "overall": "fail",
+      "fix": "Supply the venue and arXiv growth spans, or omit the node. The proposed quotation alone does not cover arXiv growth."
+    },
+    {
+      "node": "E-F19",
+      "claims": [
+        {"claim": "Papers with Reviews collects about 500 arXiv papers a day and about 1,000 open-access Nature journal papers a month.", "verdict": "unsupported", "words": "F14 names the site but reports user ratings, not deployment volumes. F19 is absent."},
+        {"claim": "The system automatically reviews those volumes of papers.", "verdict": "unsupported", "words": "No supplied span establishes review throughput. The proposed quotation says 'collects,' not that all collected papers are reviewed."},
+        {"claim": "The figures are deployment volumes, not a timing test.", "verdict": "unsupported", "words": "The underlying deployment figures are not in the extraction. No measured review time is provided in the supplied findings."},
+        {"claim": "The quoted deployment description appears on PDF p. 3.", "verdict": "unsupported", "words": "No supplied p. 3 span contains this quotation."}
+      ],
+      "overall": "fail",
+      "fix": "Supply the deployment span. If it establishes only collection volume, say 'collects' and do not report it as review throughput or latency."
+    },
+    {
+      "node": "E-F20",
+      "claims": [
+        {"claim": "The authors fine-tuned three open-weight models, Gemma-2-9b-it, Llama-3.1-8b, and Mistral-Nemo-Instruct-2407, using 4-bit quantization.", "verdict": "unsupported", "words": "F20 is absent; no supplied span identifies these models, fine-tuning, or quantization."},
+        {"claim": "The target was LMSYS Chatbot Arena human preferences.", "verdict": "unsupported", "words": "The supplied findings cover Reviewer Arena preference judgments, not LMSYS training targets."},
+        {"claim": "There were 100 tuning trials per model, 40,000 added paraphrased samples, and 300,000 added EDA samples.", "verdict": "unsupported", "words": "No supplied span or number gives these training details."},
+        {"claim": "The quoted model and quantization passage appears on PDF p. 38.", "verdict": "unsupported", "words": "No supplied p. 38 span contains this quotation."}
+      ],
+      "overall": "fail",
+      "fix": "Supply the fine-tuning, dataset, and augmentation spans, or omit the node. Do not treat generic chatbot preference prediction as a scholarly-review benchmark without evidence."
+    },
+    {
+      "node": "Q-Q1",
+      "claims": [
+        {"claim": "The study compares LLM-generated and human-generated peer-review quality using pairwise human preferences.", "verdict": "supported", "words": "Figure 4: Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on human preferences."},
+        {"claim": "The original-wording sentence is verbatim.", "verdict": "unsupported", "words": "The supplied extraction contains the Figure 4 caption, not the stated original sentence."}
+      ],
+      "overall": "fail",
+      "fix": "Keep the question; replace original_wording with a supplied span or label it as a paraphrase."
+    },
+    {
+      "node": "Q-Q2",
+      "claims": [
+        {"claim": "The study compares LLM and human judges' rankings of peer reviews.", "verdict": "supported", "words": "Table 1: Human preference ranking of reviewers. / Table 2: LLM preference ranking of reviewers."},
+        {"claim": "The authors used automatic judgments because human preference collection may be time-consuming, to increase sample efficiency and reduce bias.", "verdict": "partly", "words": "Inspired by autoevaluation we repeat our evaluation using GPT-4 for providing preferences. The stated time, efficiency, and bias rationale is not in the supplied span."},
+        {"claim": "The original-wording sentence is verbatim.", "verdict": "unsupported", "words": "No supplied span contains that sentence."}
+      ],
+      "overall": "fail",
+      "fix": "Keep the ranking question and use the supplied GPT-4 autoevaluation span; omit the unsupported rationale unless sourced."
+    },
+    {
+      "node": "Q-Q3",
+      "claims": [
+        {"claim": "A fine-tuned LLM was tested on predicting which of two LLM responses humans would prefer.", "verdict": "unsupported", "words": "The supplied rankings compare GPT-4 Turbo's own preferences with human preferences; no supplied finding describes this fine-tuned prediction experiment."},
+        {"claim": "The original-wording sentence specifically describes predictions for head-to-head LLM reviews.", "verdict": "unsupported", "words": "No supplied span contains this sentence or establishes that the prediction experiment used scholarly reviews."}
+      ],
+      "overall": "fail",
+      "fix": "Supply the prediction-experiment span and verify its target and dataset, or omit the node."
+    },
+    {
+      "node": "Q-Q4",
+      "claims": [
+        {"claim": "The study introduced errors into papers and examined LLM review responses.", "verdict": "supported", "words": "Figure 15: Average human and LLM review scores of the original papers, and average LLM review scores for each type of error or shortcoming introduced into the papers."},
+        {"claim": "The results directly measure how well LLMs identify errors.", "verdict": "partly", "words": "Figure 16: Heatmap of difference between LLM review scores with and without errors, by magnitude over errors categories and papers (green is better). This measures score changes, not whether a review named the planted issue."},
+        {"claim": "The original-wording sentence is verbatim.", "verdict": "unsupported", "words": "No supplied span contains that sentence."}
+      ],
+      "overall": "fail",
+      "fix": "Ask how LLM review scores respond to planted errors and shortcomings, and cite the Figure 15 or Figure 16 caption."
+    },
+    {
+      "node": "Q-Q5",
+      "claims": [
+        {"claim": "The study tests whether venue documents and prior-year statistics bring LLM review scores closer to human scores.", "verdict": "supported", "words": "With the addition of the previous year’s conference statistics (P5), the recommendation score improves and is near the human reviewer’s score."},
+        {"claim": "The added context includes the review form, reviewer guide, ethics and conduct codes, area-chair guidelines, and prior-year statistics.", "verdict": "supported", "words": "F5: P1 paper and review form; P2 adds reviewer guide; P3 adds ethics and conduct codes; P4 adds area-chair guidelines; P5 adds prior-year statistics."},
+        {"claim": "These procedures mitigate misuse, inflated scores, overconfidence, and skewed distributions.", "verdict": "partly", "words": "Human recommendation: 5.88; P1: 7.21; P5: 5.56. F6 still reports P5 confidence of 3.84 versus 3.57 for humans. Misuse mitigation is not established."},
+        {"claim": "The long original-wording sentence is verbatim.", "verdict": "unsupported", "words": "No supplied span contains that sentence."}
+      ],
+      "overall": "fail",
+      "fix": "Keep the calibration question; use the P5 span or Figure 14 caption and avoid implying that all listed risks were reduced."
+    },
+    {
+      "node": "Q-Q6",
+      "claims": [
+        {"claim": "The study uses human and automatic LLM evaluation to compare peer reviews.", "verdict": "supported", "words": "Table 1: Human preference ranking of reviewers. / Table 2: LLM preference ranking of reviewers."},
+        {"claim": "The paper lists four evaluation methods and the quoted words reproduce the first two verbatim.", "verdict": "unsupported", "words": "The supplied extraction does not contain the numbered list or establish the exact wording and ordering."}
+      ],
+      "overall": "fail",
+      "fix": "Use the supplied tables as evidence or provide the source span for the numbered list. Consider merging the duplicate question with Q-Q1."
+    },
+    {
+      "node": "Q-Q7",
+      "claims": [
+        {"claim": "The study benchmarks an LLM's accuracy in predicting which of two LLM outputs humans will prefer.", "verdict": "unsupported", "words": "No supplied finding reports predictive accuracy for human choices between two LLM outputs."},
+        {"claim": "Automatic LLM prediction of human preferences is the verbatim third method in the list.", "verdict": "unsupported", "words": "No supplied span contains this numbered list item."}
+      ],
+      "overall": "fail",
+      "fix": "Supply the method and prediction results, or omit the node. Do not equate aggregate judge rankings with predictive accuracy."
+    },
+    {
+      "node": "Q-Q8",
+      "claims": [
+        {"claim": "The authors used synthesis and analysis of planted errors and shortcomings to map limitations of LLM reviewing.", "verdict": "supported", "words": "Appendix G: Synthesis and Analysis for Mapping Review Capabilities and Limitations"},
+        {"claim": "The extracted experiment directly measures error identification.", "verdict": "partly", "words": "Figure 17: Average LLM review score penalty for different types of errors or shortcomings. Score sensitivity alone does not establish identification accuracy."},
+        {"claim": "The stated original wording is verbatim method (iv).", "verdict": "unsupported", "words": "No supplied span contains the numbered wording."}
+      ],
+      "overall": "fail",
+      "fix": "Use the Appendix G heading or caption and ask how scores respond to planted errors. Consider merging with Q-Q4."
+    },
+    {
+      "node": "Q-Q9",
+      "claims": [
+        {"claim": "Users rated automated peer-review quality.", "verdict": "supported", "words": "Figure 10: User feedback: Histogram of the scores for the overall quality of the reviews."},
+        {"claim": "Users rated trustworthiness.", "verdict": "unsupported", "words": "F14 reports overall-quality ratings only; no trustworthiness outcome is supplied."},
+        {"claim": "The numbered original-wording heading is verbatim.", "verdict": "unsupported", "words": "No supplied span contains that heading."}
+      ],
+      "overall": "fail",
+      "fix": "Ask only about user-rated quality and use the Figure 10 caption unless a trustworthiness measure is supplied."
+    },
+    {
+      "node": "C-C1",
+      "claims": [
+        {"claim": "Blinded human evaluation showed that LLM reviews align well with human reviews.", "verdict": "partly", "words": "Table 5 gives close means on selected criteria, but Figure 4 gives a 0.73 versus 0.27 direct preference for human reviews."},
+        {"claim": "Automatic GPT-4 comparisons showed broad alignment with human reviewers.", "verdict": "partly", "words": "The average overlap between human reviewers and the LLM is 3.67, with a standard deviation of 1.58, which is higher than the human-human average. Tables 1–2 agree on the top two ranks but disagree on the other three."},
+        {"claim": "The quoted broad conclusion is verbatim.", "verdict": "unsupported", "words": "No supplied span contains this conclusion verbatim."}
+      ],
+      "overall": "fail",
+      "fix": "Report the similar means on selected rubric items and the automatic overlap separately, alongside the head-to-head human preference and ranking differences."
+    },
+    {
+      "node": "C-C2",
+      "claims": [
+        {"claim": "The LLM was supplied with information about previous editorial decisions.", "verdict": "partly", "words": "With the addition of the previous year’s conference statistics (P5), the recommendation score improves and is near the human reviewer’s score. The extraction does not establish that individual editorial decisions were supplied."},
+        {"claim": "The resulting LLM reviews aligned well with human reviewers.", "verdict": "partly", "words": "Figure 14 recommendation means: P5 5.56 versus human 5.88. Confidence remained higher, and similar means do not show paper-level agreement."},
+        {"claim": "The quoted conclusion is verbatim.", "verdict": "unsupported", "words": "No supplied span contains this sentence verbatim."}
+      ],
+      "overall": "fail",
+      "fix": "Say that adding prior-year conference statistics brought the mean recommendation closer to the human mean in Figure 14, without implying agreement on individual papers."
+    },
+    {
+      "node": "C-C3",
+      "claims": [
+        {"claim": "The LLM detects overclaiming well.", "verdict": "partly", "words": "The LLM review detects the different types of errors and markedly penalizes overclaiming. The extracted numbers show score penalties, not whether the review text explicitly identified the planted overclaim."},
+        {"claim": "The LLM missed cases where authors failed to follow expected norms.", "verdict": "unsupported", "words": "No supplied result specifically measures textual detection of failures to follow expected norms."},
+        {"claim": "The quoted conclusion is verbatim.", "verdict": "unsupported", "words": "The Figure 17 caption is supplied; this broader sentence is not."}
+      ],
+      "overall": "fail",
+      "fix": "State that planted overclaiming consistently lowered scores, while some other planted changes produced no decrease. Do not equate scores with detection or rely on absent F15."
+    },
+    {
+      "node": "C-C4",
+      "claims": [
+        {"claim": "Iterative design is essential to calibrate LLM peer reviewing.", "verdict": "partly", "words": "Figure 14: Ablation of in-context LLM review scores. The observed prompt effects show sensitivity to design, not that iteration is necessary."},
+        {"claim": "Large-scale empirical evaluation is essential for calibration.", "verdict": "unsupported", "words": "No supplied finding tests the necessity of large-scale evaluation."},
+        {"claim": "The quoted author conclusion is verbatim.", "verdict": "unsupported", "words": "No supplied span contains this sentence."}
+      ],
+      "overall": "fail",
+      "fix": "Replace the necessity claim with the observed changes across prompt contexts, or supply a source span and attribute the recommendation to the authors."
+    },
+    {
+      "node": "C-C5",
+      "claims": [
+        {"claim": "Respondents gave automated reviews high overall-quality ratings.", "verdict": "supported", "words": "The scores range from 5 to 7, indicating that most reviews are rated very good to exceptional."},
+        {"claim": "The ratings establish very high overall quality for OpenReviewer reviews.", "verdict": "partly", "words": "The histogram shows the distribution of human feedback scores collected from the site Papers with Reviews. The extraction does not establish the OpenReviewer attribution or generalizability beyond respondents."},
+        {"claim": "The full two-sentence quotation is verbatim.", "verdict": "partly", "words": "The scores range from 5 to 7, indicating that most reviews are rated very good to exceptional. The second sentence is not supplied."}
+      ],
+      "overall": "fail",
+      "fix": "Say that respondents on Papers with Reviews gave automated reviews scores of 5–7 on a 1–7 scale. Quote only the verified sentence and do not rely on absent F16."
+    },
+    {
+      "node": "V-V1",
+      "claims": [
+        {"claim": "Venue documents included past statistics, reviewer guidelines, an ethics code, and a review form.", "verdict": "supported", "words": "F5: P1 paper and review form; P2 adds reviewer guide; P3 adds ethics and conduct codes; P5 adds prior-year statistics."},
+        {"claim": "The documents must be updated every year to keep scores calibrated.", "verdict": "unsupported", "words": "The extraction tests the addition of the previous year's conference statistics, not the required frequency of updates."},
+        {"claim": "The quoted annual-update caveat and full-range assertion are verbatim.", "verdict": "unsupported", "words": "No supplied span contains this quotation or establishes use of the full score range."}
+      ],
+      "overall": "fail",
+      "fix": "Limit the caveat to sensitivity to venue-specific context, or supply the annual-update span and attribute the requirement to the authors."
+    },
+    {
+      "node": "V-V2",
+      "claims": [
+        {"claim": "Human reviewers can differ in what they say about the same paper.", "verdict": "supported", "words": "The average overlap between human reviewers is 3.05, with a standard deviation of 1.56"},
+        {"claim": "Individual preference differences limit human-preference prediction over reviews.", "verdict": "partly", "words": "F12 documents variation in review content, not individual voting differences or their impact on predictive performance."},
+        {"claim": "Human behavioral bias drives personal preferences, and correcting it partially mitigates the prediction gap.", "verdict": "unsupported", "words": "No supplied finding tests this cause or mitigation."},
+        {"claim": "The quoted caveat is verbatim.", "verdict": "unsupported", "words": "Neither segment of the quotation appears in the supplied spans."}
+      ],
+      "overall": "fail",
+      "fix": "Use a narrower caveat about variability in human review content, or supply the author caveat and supporting prediction evidence."
+    },
+    {
+      "node": "V-V3",
+      "claims": [
+        {"claim": "LLM judgments may show position bias.", "verdict": "unsupported", "words": "No supplied finding or span describes position bias."},
+        {"claim": "LLM judgments may show verbosity bias.", "verdict": "unsupported", "words": "No supplied finding or span describes verbosity bias."},
+        {"claim": "GPT-4 judging may show self-preference.", "verdict": "supported", "words": "F8 notes: GPT-4 rated its own P5 reviews higher than human reviews on score explanation and author guidance while grading human reviews noticeably lower than human evaluators did, suggesting possible self-preference."},
+        {"claim": "The quoted bias passage and citations are verbatim.", "verdict": "unsupported", "words": "No supplied span contains the quotation or cited references."}
+      ],
+      "overall": "fail",
+      "fix": "Retain possible self-preference, not established bias, and cite Table 5. Supply separate spans for position and verbosity bias if retained."
+    },
+    {
+      "node": "V-V4",
+      "claims": [
+        {"claim": "GPT-4 gave itself higher confidence ratings than human reviewers.", "verdict": "supported", "words": "Figures 30 and 31 show that GPT-4 P5 score distributions are similar to human scores for correctness, technical and empirical novelty, and significance; however, they are skewed to higher values compared with the human distributions for confidence."},
+        {"claim": "The LLM usually gives itself a high confidence score.", "verdict": "partly", "words": "F6 reports GPT-4 context means of 3.80–3.86 versus 3.57 for humans, not a frequency above a defined high-confidence cutoff."},
+        {"claim": "Stated confidence does not show which parts of a review can be trusted.", "verdict": "unsupported", "words": "No supplied finding validates confidence against the correctness of individual review statements."},
+        {"claim": "The quoted confidence caveat is verbatim.", "verdict": "unsupported", "words": "No supplied span contains that sentence."}
+      ],
+      "overall": "fail",
+      "fix": "State that mean self-rated confidence was higher than human confidence across prompt conditions and that its reliability as a claim-level signal was not established."
+    },
+    {
+      "node": "V-V5",
+      "claims": [
+        {"claim": "Overclaiming is an error type the LLM detects well.", "verdict": "partly", "words": "The LLM review detects the different types of errors and markedly penalizes overclaiming. Figures 16–17 quantify score penalties, not explicit detection in review text."},
+        {"claim": "The LLM misses failures to follow expected norms.", "verdict": "unsupported", "words": "No supplied result shows that reviews failed to identify this class of mistakes. Some score changes were zero or reversed, which is not the same as a textual miss."},
+        {"claim": "The quoted caveat is verbatim.", "verdict": "unsupported", "words": "No supplied span contains that sentence."}
+      ],
+      "overall": "fail",
+      "fix": "Describe score sensitivity by modification type and avoid asserting detection or misses without review-text evidence."
+    },
+    {
+      "node": "V-V6",
+      "claims": [
+        {"claim": "LLM-only reviewing risks evaluation bias and favoritism toward similar LLMs.", "verdict": "partly", "words": "F8 suggests possible self-preference by GPT-4 on two rubric items; it does not test favoritism toward similar models generally."},
+        {"claim": "LLM-only reviewing risks bias against user groups, misinformation, and hallucinations.", "verdict": "unsupported", "words": "No supplied finding tests those risks."},
+        {"claim": "Fully automated reviewing is unsuitable for the current academic review process.", "verdict": "unsupported", "words": "The supplied results show limitations but do not establish or quote this broad suitability conclusion."},
+        {"claim": "The quoted risk and suitability passages are verbatim.", "verdict": "unsupported", "words": "Neither segment is present in the supplied spans."}
+      ],
+      "overall": "fail",
+      "fix": "Restrict the caveat to documented disagreement and possible self-preference, or supply the conclusion and attribute the broader concerns to the authors."
+    },
+    {
+      "node": "V-V7",
+      "claims": [
+        {"claim": "Users said suggestions mostly add material.", "verdict": "unsupported", "words": "F14 provides numeric ratings, not qualitative feedback on additions."},
+        {"claim": "Users said additions can hurt focus and conciseness, and recommendations should be more targeted and specific.", "verdict": "unsupported", "words": "F16 is absent; no supplied span reports these comments."},
+        {"claim": "The quoted user-feedback caveat is verbatim.", "verdict": "unsupported", "words": "No supplied span contains this quotation."}
+      ],
+      "overall": "fail",
+      "fix": "Supply the qualitative feedback passage or omit the caveat."
+    }
+  ]
+}

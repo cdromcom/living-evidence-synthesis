@@ -1,0 +1,13 @@
+{
+  "checks": [
+    {
+      "id": "F13",
+      "whole_quote": true,
+      "quote_matches": false,
+      "table_or_figure_supports": false,
+      "supports_statement": false,
+      "overall": "cannot_verify",
+      "reason": "The crop shows all three quoted spans, but the table-row highlight omits both dashes; the caption confirms 0.78125 and no improvement, while the missing column headers and evaluation context prevent verification of the metric labels, the GPT-4o configuration, and the 32-idea test set."
+    }
+  ]
+}

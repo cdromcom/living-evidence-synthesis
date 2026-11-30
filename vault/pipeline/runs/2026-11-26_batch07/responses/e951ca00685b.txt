@@ -1,0 +1,6 @@
+```json
+{
+  "who_is_right": "extraction_wrong",
+  "failure_type": "scope_added",
+  "reason": "The reframed question replaces \"increases accuracy\" with \"increase agreement with human consensus\", which adds a reference standard the passage never names; \"appraisal complexity\" for \"complexity of assessment\" and \"combining multiple LLM assessments\" for \"their combination\" are close paraphrases, and dropping \"current\" is minor.",
+  "fix": "Rewrite the reframed question to say \"increase accuracy\" instead of \"agreement with human consensus\", or send the verifier the Meth

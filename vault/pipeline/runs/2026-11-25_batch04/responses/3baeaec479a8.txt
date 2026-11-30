@@ -1,0 +1,320 @@
+{
+  "findings": [
+    {
+      "id": "F4",
+      "found": true,
+      "P": "Pediatric-surgery systematic reviews and randomized trials from PragMeta.",
+      "I": "Individual LLM appraisal using PRISMA, AMSTAR, and PRECIS-2.",
+      "C": "Human consensus ratings.",
+      "O": "Mean percentage agreement with human consensus and mean Cohen’s kappa across the three appraisal tools.",
+      "S": "Benchmarking study using existing human ratings.",
+      "T": "Not reported",
+      "statement": "Claude-3-Opus had the highest mean accuracy and mean kappa. Claude-2 and GPT-4 tied on mean accuracy, as did Mixtral-8x22B and GPT-3.5.",
+      "numbers": [
+        {"label":"Claude-3-Opus mean accuracy","value":"63","unit":"%","printed_page":"6","pdf_page":6,"table_or_figure":"Results §3.1.2 (prose)","row":"Claude-3-Opus","column":"Average accuracy"},
+        {"label":"Claude-2 mean accuracy","value":"59","unit":"%","printed_page":"6","pdf_page":6,"table_or_figure":"Results §3.1.2 (prose)","row":"Claude-2","column":"Average accuracy"},
+        {"label":"GPT-4 mean accuracy","value":"59","unit":"%","printed_page":"6","pdf_page":6,"table_or_figure":"Results §3.1.2 (prose)","row":"GPT-4","column":"Average accuracy"},
+        {"label":"Mixtral-8x22B mean accuracy","value":"57","unit":"%","printed_page":"6","pdf_page":6,"table_or_figure":"Results §3.1.2 (prose)","row":"Mixtral-8x22B","column":"Average accuracy"},
+        {"label":"GPT-3.5 mean accuracy","value":"57","unit":"%","printed_page":"6","pdf_page":6,"table_or_figure":"Results §3.1.2 (prose)","row":"GPT-3.5","column":"Average accuracy"},
+        {"label":"Claude-3-Opus mean kappa","value":"0.40","unit":"kappa","printed_page":"7","pdf_page":7,"table_or_figure":"Results §3.1.2 (prose)","row":"Claude-3-Opus","column":"Average kappa"},
+        {"label":"Claude-2 mean kappa","value":"0.30","unit":"kappa","printed_page":"7","pdf_page":7,"table_or_figure":"Results §3.1.2 (prose)","row":"Claude-2","column":"Average kappa"},
+        {"label":"GPT-4 mean kappa","value":"0.31","unit":"kappa","printed_page":"7","pdf_page":7,"table_or_figure":"Results §3.1.2 (prose)","row":"GPT-4","column":"Average kappa"},
+        {"label":"Mixtral-8x22B mean kappa","value":"0.27","unit":"kappa","printed_page":"7","pdf_page":7,"table_or_figure":"Results §3.1.2 (prose)","row":"Mixtral-8x22B","column":"Average kappa"},
+        {"label":"GPT-3.5 mean kappa","value":"0.24","unit":"kappa","printed_page":"7","pdf_page":7,"table_or_figure":"Results §3.1.2 (prose)","row":"GPT-3.5","column":"Average kappa"}
+      ],
+      "spans": [
+        {"text":"The best average accuracy was achieved by Claude-3-Opus (63%), followed by Claude-2 (59%), GPT-4 (59%), Mixtral-8x22B (57%), and GPT-3.5 (57%).","pdf_page":6},
+        {"text":"reflected by their average kappas: 0.40, 0.30, 0.31, 0.27, and 0.24, respectively.","pdf_page":7}
+      ],
+      "notes": "Confidence intervals for the across-tool means: Not reported. The sentence assigning kappas to models continues from page 6 onto page 7."
+    },
+    {
+      "id": "F8",
+      "found": true,
+      "P": "Systematic reviews and meta-analyses in pediatric surgery.",
+      "I": "PRISMA ratings from Human Rater 1 paired with each individual LLM; discordant items deferred to a second human rater.",
+      "C": "Human consensus ratings.",
+      "O": "Percentage agreement and Cohen’s kappa on nondeferred items, and percentage of items deferred, each with a 95% CI.",
+      "S": "Benchmarking study using existing human ratings.",
+      "T": "Not reported",
+      "statement": "For PRISMA, Human Rater 1 paired with Claude-2 had the highest agreement with human consensus on nondeferred items. The GPT-4 pairing deferred the fewest items but had the lowest agreement among the pairings.",
+      "numbers": [
+        {"label":"Claude-3-Opus pairing: agreement (95% CI)","value":"94 (93–96)","unit":"%","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (4) Human Rater 1 & Claude-3-Opus","column":"Agreement (%, 95% CI)"},
+        {"label":"Claude-3-Opus pairing: kappa (95% CI)","value":"0.90 (0.88–0.93)","unit":"kappa","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (4) Human Rater 1 & Claude-3-Opus","column":"Cohen’s kappa (95% CI)"},
+        {"label":"Claude-3-Opus pairing: deferred (95% CI)","value":"32 (30–34)","unit":"%","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (4) Human Rater 1 & Claude-3-Opus","column":"Deferring fraction (%, 95% CI)"},
+        {"label":"Claude-2 pairing: agreement (95% CI)","value":"96 (94–97)","unit":"%","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (4) Human Rater 1 & Claude-2","column":"Agreement (%, 95% CI)"},
+        {"label":"Claude-2 pairing: kappa (95% CI)","value":"0.92 (0.90–0.94)","unit":"kappa","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (4) Human Rater 1 & Claude-2","column":"Cohen’s kappa (95% CI)"},
+        {"label":"Claude-2 pairing: deferred (95% CI)","value":"35 (33–37)","unit":"%","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (4) Human Rater 1 & Claude-2","column":"Deferring fraction (%, 95% CI)"},
+        {"label":"GPT-4 pairing: agreement (95% CI)","value":"89 (87–91)","unit":"%","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (4) Human Rater 1 & GPT-4","column":"Agreement (%, 95% CI)"},
+        {"label":"GPT-4 pairing: kappa (95% CI)","value":"0.81 (0.78–0.83)","unit":"kappa","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (4) Human Rater 1 & GPT-4","column":"Cohen’s kappa (95% CI)"},
+        {"label":"GPT-4 pairing: deferred (95% CI)","value":"25 (23–28)","unit":"%","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (4) Human Rater 1 & GPT-4","column":"Deferring fraction (%, 95% CI)"},
+        {"label":"GPT-3.5 pairing: agreement (95% CI)","value":"95 (93–97)","unit":"%","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (4) Human Rater 1 & GPT-3.5","column":"Agreement (%, 95% CI)"},
+        {"label":"GPT-3.5 pairing: kappa (95% CI)","value":"0.91 (0.88–0.94)","unit":"kappa","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (4) Human Rater 1 & GPT-3.5","column":"Cohen’s kappa (95% CI)"},
+        {"label":"GPT-3.5 pairing: deferred (95% CI)","value":"41 (39–43)","unit":"%","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (4) Human Rater 1 & GPT-3.5","column":"Deferring fraction (%, 95% CI)"},
+        {"label":"Mixtral-8x22B pairing: agreement (95% CI)","value":"95 (94–97)","unit":"%","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (4) Human Rater 1 & Mixtral-8x22B","column":"Agreement (%, 95% CI)"},
+        {"label":"Mixtral-8x22B pairing: kappa (95% CI)","value":"0.92 (0.89–0.94)","unit":"kappa","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (4) Human Rater 1 & Mixtral-8x22B","column":"Cohen’s kappa (95% CI)"},
+        {"label":"Mixtral-8x22B pairing: deferred (95% CI)","value":"40 (37–44)","unit":"%","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"PRISMA — (4) Human Rater 1 & Mixtral-8x22B","column":"Deferring fraction (%, 95% CI)"}
+      ],
+      "spans": [
+        {"text":"For PRISMA, combining human rater 1 with individual LLMs by only considering ratings consistent between human and LLM led to accuracies ranging from 89% (GPT-4) to 96% (Claude-2) while deferring 25% and 35% of responses to the second human rater, respectively.","pdf_page":7},
+        {"text":"1883/1970 (96%, 94%–97%)","pdf_page":7}
+      ],
+      "notes": "The prose gives the deferral percentages for the pairings at the accuracy endpoints, not the full range of deferral across models. Table 3 gives the complete Human Rater 1 results; the article refers readers to Supplementary Table 2 for additional pairings."
+    },
+    {
+      "id": "F9",
+      "found": true,
+      "P": "Systematic reviews and meta-analyses in pediatric surgery.",
+      "I": "AMSTAR ratings from Human Rater 1 paired with each individual LLM; discordant items deferred to a second human rater.",
+      "C": "Human consensus ratings.",
+      "O": "Percentage agreement and Cohen’s kappa on nondeferred items, and percentage of items deferred, each with a 95% CI.",
+      "S": "Benchmarking study using existing human ratings.",
+      "T": "Not reported",
+      "statement": "For AMSTAR, the GPT-3.5 pairing had the highest agreement in Table 3 but also deferred the most items. The Claude-3-Opus pairing achieved nearly the same agreement with substantially less deferral.",
+      "numbers": [
+        {"label":"Claude-3-Opus pairing: agreement (95% CI)","value":"95 (94–97)","unit":"%","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (4) Human Rater 1 & Claude-3-Opus","column":"Agreement (%, 95% CI)"},
+        {"label":"Claude-3-Opus pairing: kappa (95% CI)","value":"0.92 (0.89–0.94)","unit":"kappa","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (4) Human Rater 1 & Claude-3-Opus","column":"Cohen’s kappa (95% CI)"},
+        {"label":"Claude-3-Opus pairing: deferred (95% CI)","value":"30 (28–33)","unit":"%","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (4) Human Rater 1 & Claude-3-Opus","column":"Deferring fraction (%, 95% CI)"},
+        {"label":"Claude-2 pairing: agreement (95% CI)","value":"93 (92–95)","unit":"%","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (4) Human Rater 1 & Claude-2","column":"Agreement (%, 95% CI)"},
+        {"label":"Claude-2 pairing: kappa (95% CI)","value":"0.88 (0.85–0.91)","unit":"kappa","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (4) Human Rater 1 & Claude-2","column":"Cohen’s kappa (95% CI)"},
+        {"label":"Claude-2 pairing: deferred (95% CI)","value":"39 (36–42)","unit":"%","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (4) Human Rater 1 & Claude-2","column":"Deferring fraction (%, 95% CI)"},
+        {"label":"GPT-4 pairing: agreement (95% CI)","value":"91 (89–93)","unit":"%","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (4) Human Rater 1 & GPT-4","column":"Agreement (%, 95% CI)"},
+        {"label":"GPT-4 pairing: kappa (95% CI)","value":"0.83 (0.80–0.87)","unit":"kappa","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (4) Human Rater 1 & GPT-4","column":"Cohen’s kappa (95% CI)"},
+        {"label":"GPT-4 pairing: deferred (95% CI)","value":"27 (25–30)","unit":"%","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (4) Human Rater 1 & GPT-4","column":"Deferring fraction (%, 95% CI)"},
+        {"label":"GPT-3.5 pairing: agreement (95% CI)","value":"96 (94–97)","unit":"%","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (4) Human Rater 1 & GPT-3.5","column":"Agreement (%, 95% CI)"},
+        {"label":"GPT-3.5 pairing: kappa (95% CI)","value":"0.93 (0.90–0.96)","unit":"kappa","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (4) Human Rater 1 & GPT-3.5","column":"Cohen’s kappa (95% CI)"},
+        {"label":"GPT-3.5 pairing: deferred (95% CI)","value":"52 (49–56)","unit":"%","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (4) Human Rater 1 & GPT-3.5","column":"Deferring fraction (%, 95% CI)"},
+        {"label":"Mixtral-8x22B pairing: agreement (95% CI)","value":"95 (93–96)","unit":"%","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (4) Human Rater 1 & Mixtral-8x22B","column":"Agreement (%, 95% CI)"},
+        {"label":"Mixtral-8x22B pairing: kappa (95% CI)","value":"0.91 (0.87–0.94)","unit":"kappa","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (4) Human Rater 1 & Mixtral-8x22B","column":"Cohen’s kappa (95% CI)"},
+        {"label":"Mixtral-8x22B pairing: deferred (95% CI)","value":"44 (41–48)","unit":"%","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"AMSTAR — (4) Human Rater 1 & Mixtral-8x22B","column":"Deferring fraction (%, 95% CI)"}
+      ],
+      "spans": [
+        {"text":"563/587 (96%, 94%–97%)","pdf_page":7},
+        {"text":"645/1232 (52%, 49%–56%)","pdf_page":7},
+        {"text":"led to accuracies ranging from 91% (GPT-4) to 95% (Claude-3-Opus) while deferring 27% and 30% of responses, respectively.","pdf_page":8}
+      ],
+      "notes": "The page 8 prose gives an upper agreement value of 95% for the Claude-3-Opus pairing. Table 3 also lists the GPT-3.5 pairing at 96% agreement with 52% deferred. The extraction follows Table 3."
+    },
+    {
+      "id": "F10",
+      "found": true,
+      "P": "Randomized controlled trials from PragMeta.",
+      "I": "PRECIS-2 ratings from Human Rater 1 paired with each individual LLM; discordant items deferred to a second human rater.",
+      "C": "Human consensus ratings.",
+      "O": "Percentage agreement and weighted Cohen’s kappa on nondeferred domains, and percentage of domains deferred, each with a 95% CI.",
+      "S": "Benchmarking study using existing human ratings.",
+      "T": "Not reported",
+      "statement": "For PRECIS-2, the GPT-3.5 pairing had the highest percentage agreement and the Claude-3-Opus pairing had the highest weighted kappa. Every pairing deferred most domains.",
+      "numbers": [
+        {"label":"Claude-3-Opus pairing: agreement (95% CI)","value":"83 (77–90)","unit":"%","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (4) Human Rater 1 & Claude-3-Opus","column":"Agreement (%, 95% CI)"},
+        {"label":"Claude-3-Opus pairing: weighted kappa (95% CI)","value":"0.73 (0.62–0.83)","unit":"weighted kappa","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (4) Human Rater 1 & Claude-3-Opus","column":"Cohen’s kappa (95% CI)"},
+        {"label":"Claude-3-Opus pairing: deferred (95% CI)","value":"75 (72–78)","unit":"%","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (4) Human Rater 1 & Claude-3-Opus","column":"Deferring fraction (%, 95% CI)"},
+        {"label":"Claude-2 pairing: agreement (95% CI)","value":"80 (72–88)","unit":"%","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (4) Human Rater 1 & Claude-2","column":"Agreement (%, 95% CI)"},
+        {"label":"Claude-2 pairing: weighted kappa (95% CI)","value":"0.56 (0.35–0.76)","unit":"weighted kappa","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (4) Human Rater 1 & Claude-2","column":"Cohen’s kappa (95% CI)"},
+        {"label":"Claude-2 pairing: deferred (95% CI)","value":"75 (71–79)","unit":"%","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (4) Human Rater 1 & Claude-2","column":"Deferring fraction (%, 95% CI)"},
+        {"label":"GPT-4 pairing: agreement (95% CI)","value":"80 (72–87)","unit":"%","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (4) Human Rater 1 & GPT-4","column":"Agreement (%, 95% CI)"},
+        {"label":"GPT-4 pairing: weighted kappa (95% CI)","value":"0.63 (0.49–0.76)","unit":"weighted kappa","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (4) Human Rater 1 & GPT-4","column":"Cohen’s kappa (95% CI)"},
+        {"label":"GPT-4 pairing: deferred (95% CI)","value":"76 (72–80)","unit":"%","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (4) Human Rater 1 & GPT-4","column":"Deferring fraction (%, 95% CI)"},
+        {"label":"GPT-3.5 pairing: agreement (95% CI)","value":"86 (79–91)","unit":"%","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (4) Human Rater 1 & GPT-3.5","column":"Agreement (%, 95% CI)"},
+        {"label":"GPT-3.5 pairing: weighted kappa (95% CI)","value":"0.68 (0.49–0.83)","unit":"weighted kappa","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (4) Human Rater 1 & GPT-3.5","column":"Cohen’s kappa (95% CI)"},
+        {"label":"GPT-3.5 pairing: deferred (95% CI)","value":"71 (68–75)","unit":"%","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (4) Human Rater 1 & GPT-3.5","column":"Deferring fraction (%, 95% CI)"},
+        {"label":"Mixtral-8x22B pairing: agreement (95% CI)","value":"83 (76–89)","unit":"%","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (4) Human Rater 1 & Mixtral-8x22B","column":"Agreement (%, 95% CI)"},
+        {"label":"Mixtral-8x22B pairing: weighted kappa (95% CI)","value":"0.61 (0.45–0.77)","unit":"weighted kappa","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (4) Human Rater 1 & Mixtral-8x22B","column":"Cohen’s kappa (95% CI)"},
+        {"label":"Mixtral-8x22B pairing: deferred (95% CI)","value":"70 (66–75)","unit":"%","printed_page":"7","pdf_page":7,"table_or_figure":"Table 3","row":"PRECIS-2 — (4) Human Rater 1 & Mixtral-8x22B","column":"Deferring fraction (%, 95% CI)"}
+      ],
+      "spans": [
+        {"text":"For PRECIS-2, accuracies were ranging from 80% (GPT-4) to 86% (GPT-3.5) while deferring 76% and 71% of responses, respectively.","pdf_page":8},
+        {"text":"355/504 (70%, 66%–75%)","pdf_page":7}
+      ],
+      "notes": "The prose lists the deferral rates for the GPT-4 and GPT-3.5 pairings, not the lowest deferral rate: Table 3 shows that Mixtral-8x22B deferred 70%. The Methods specify weighted kappa for PRECIS-2 even though Table 3 uses a shared kappa column heading."
+    },
+    {
+      "id": "F11",
+      "found": true,
+      "P": "Systematic reviews and meta-analyses in pediatric surgery.",
+      "I": "Individual human and individual LLM ratings using PRISMA.",
+      "C": "Human consensus ratings.",
+      "O": "Percentage agreement with human consensus and Cohen’s kappa, with 95% CIs.",
+      "S": "Benchmarking study using existing human ratings.",
+      "T": "Not reported",
+      "statement": "Both individual human raters agreed with the PRISMA consensus more often than any individual LLM. Claude-3-Opus and Claude-2 shared the highest rounded LLM agreement and kappa.",
+      "numbers": [
+        {"label":"Human Rater 1 agreement (95% CI)","value":"89 (87–90)","unit":"%","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRISMA — (1) Human Rater 1","column":"Agreement with human consensus — Agreement (%, 95% CI)"},
+        {"label":"Human Rater 1 kappa (95% CI)","value":"0.81 (0.78–0.83)","unit":"kappa","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRISMA — (1) Human Rater 1","column":"Agreement with human consensus — Cohen’s kappa (95% CI)"},
+        {"label":"Human Rater 2 agreement","value":"90","unit":"%","printed_page":"5","pdf_page":5,"table_or_figure":"Results §3.1.1 (prose)","row":"PRISMA — Human Rater 2","column":"Accuracy"},
+        {"label":"Claude-3-Opus agreement (95% CI)","value":"70 (68–72)","unit":"%","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRISMA — (2) Claude-3-Opus","column":"Agreement with human consensus — Agreement (%, 95% CI)"},
+        {"label":"Claude-3-Opus kappa (95% CI)","value":"0.51 (0.47–0.55)","unit":"kappa","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRISMA — (2) Claude-3-Opus","column":"Agreement with human consensus — Cohen’s kappa (95% CI)"},
+        {"label":"Claude-2 agreement (95% CI)","value":"70 (68–72)","unit":"%","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRISMA — (2) Claude-2","column":"Agreement with human consensus — Agreement (%, 95% CI)"},
+        {"label":"Claude-2 kappa (95% CI)","value":"0.51 (0.47–0.55)","unit":"kappa","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRISMA — (2) Claude-2","column":"Agreement with human consensus — Cohen’s kappa (95% CI)"},
+        {"label":"GPT-4 agreement (95% CI)","value":"69 (66–71)","unit":"%","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRISMA — (2) GPT-4","column":"Agreement with human consensus — Agreement (%, 95% CI)"},
+        {"label":"GPT-4 kappa (95% CI)","value":"0.45 (0.42–0.48)","unit":"kappa","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRISMA — (2) GPT-4","column":"Agreement with human consensus — Cohen’s kappa (95% CI)"},
+        {"label":"GPT-3.5 agreement (95% CI)","value":"63 (62–66)","unit":"%","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRISMA — (2) GPT-3.5","column":"Agreement with human consensus — Agreement (%, 95% CI)"},
+        {"label":"GPT-3.5 kappa (95% CI)","value":"0.40 (0.37–0.44)","unit":"kappa","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRISMA — (2) GPT-3.5","column":"Agreement with human consensus — Cohen’s kappa (95% CI)"},
+        {"label":"Mixtral-8x22B agreement (95% CI)","value":"64 (61–67)","unit":"%","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRISMA — (2) Mixtral-8x22B","column":"Agreement with human consensus — Agreement (%, 95% CI)"},
+        {"label":"Mixtral-8x22B kappa (95% CI)","value":"0.42 (0.37–0.47)","unit":"kappa","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRISMA — (2) Mixtral-8x22B","column":"Agreement with human consensus — Cohen’s kappa (95% CI)"}
+      ],
+      "spans": [
+        {"text":"Accuracies of human raters 1 and 2 were 89% and 90% for PRISMA","pdf_page":5},
+        {"text":"2686/3024 (89%, 87%–90%)","pdf_page":5},
+        {"text":"2116/3024 (70%, 68%–72%)","pdf_page":5}
+      ],
+      "notes": "Human Rater 2’s kappa and agreement CI are Not reported in the supplied main article. The human reliability columns in Table 2 give inter-rater reliability, not Human Rater 2’s agreement with consensus. The prose names Claude-3-Opus at the upper end of the LLM range; Claude-2 also rounds to 70% in Table 2."
+    },
+    {
+      "id": "F13",
+      "found": true,
+      "P": "Randomized controlled trials from PragMeta.",
+      "I": "Individual human and individual LLM ratings using PRECIS-2.",
+      "C": "Human consensus ratings.",
+      "O": "Percentage agreement with human consensus and weighted Cohen’s kappa, with 95% CIs.",
+      "S": "Benchmarking study using existing human ratings.",
+      "T": "Not reported",
+      "statement": "Both individual human raters agreed with the PRECIS-2 consensus more often than any individual LLM. GPT-3.5 had the highest LLM percentage agreement, whereas Claude-3-Opus had the highest LLM weighted kappa.",
+      "numbers": [
+        {"label":"Human Rater 1 agreement (95% CI)","value":"75 (70–80)","unit":"%","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRECIS-2 — (1) Human Rater 1","column":"Agreement with human consensus — Agreement (%, 95% CI)"},
+        {"label":"Human Rater 1 weighted kappa (95% CI)","value":"0.57 (0.48–0.65)","unit":"weighted kappa","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRECIS-2 — (1) Human Rater 1","column":"Agreement with human consensus — Cohen’s kappa (95% CI)"},
+        {"label":"Human Rater 2 agreement","value":"73","unit":"%","printed_page":"6","pdf_page":6,"table_or_figure":"Results §3.1.1 (prose)","row":"PRECIS-2 — Human Rater 2","column":"Accuracy"},
+        {"label":"Claude-3-Opus agreement (95% CI)","value":"45 (40–49)","unit":"%","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRECIS-2 — (2) Claude-3-Opus","column":"Agreement with human consensus — Agreement (%, 95% CI)"},
+        {"label":"Claude-3-Opus weighted kappa (95% CI)","value":"0.12 (0.06–0.19)","unit":"weighted kappa","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRECIS-2 — (2) Claude-3-Opus","column":"Agreement with human consensus — Cohen’s kappa (95% CI)"},
+        {"label":"Claude-2 agreement (95% CI)","value":"44 (39–49)","unit":"%","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRECIS-2 — (2) Claude-2","column":"Agreement with human consensus — Agreement (%, 95% CI)"},
+        {"label":"Claude-2 weighted kappa (95% CI)","value":"0.01 (−0.08 to 0.08)","unit":"weighted kappa","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRECIS-2 — (2) Claude-2","column":"Agreement with human consensus — Cohen’s kappa (95% CI)"},
+        {"label":"GPT-4 agreement (95% CI)","value":"38 (33–43)","unit":"%","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRECIS-2 — (2) GPT-4","column":"Agreement with human consensus — Agreement (%, 95% CI)"},
+        {"label":"GPT-4 weighted kappa (95% CI)","value":"0.02 (−0.04 to 0.08)","unit":"weighted kappa","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRECIS-2 — (2) GPT-4","column":"Agreement with human consensus — Cohen’s kappa (95% CI)"},
+        {"label":"GPT-3.5 agreement (95% CI)","value":"55 (50–58)","unit":"%","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRECIS-2 — (2) GPT-3.5","column":"Agreement with human consensus — Agreement (%, 95% CI)"},
+        {"label":"GPT-3.5 weighted kappa (95% CI)","value":"0.04 (−0.05 to 0.12)","unit":"weighted kappa","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRECIS-2 — (2) GPT-3.5","column":"Agreement with human consensus — Cohen’s kappa (95% CI)"},
+        {"label":"Mixtral-8x22B agreement (95% CI)","value":"48 (43–54)","unit":"%","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRECIS-2 — (2) Mixtral-8x22B","column":"Agreement with human consensus — Agreement (%, 95% CI)"},
+        {"label":"Mixtral-8x22B weighted kappa (95% CI)","value":"0.05 (−0.03 to 0.13)","unit":"weighted kappa","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRECIS-2 — (2) Mixtral-8x22B","column":"Agreement with human consensus — Cohen’s kappa (95% CI)"}
+      ],
+      "spans": [
+        {"text":"379/504 (75%, 70%–80%)","pdf_page":5},
+        {"text":"265/486 (55%, 50%–58%)","pdf_page":5},
+        {"text":"73% for PRECIS-2, respectively","pdf_page":6}
+      ],
+      "notes": "Human Rater 2’s weighted kappa and agreement CI are Not reported in the supplied main article. The point estimate in the prose continues from page 5 onto page 6."
+    },
+    {
+      "id": "F14",
+      "found": true,
+      "P": "Systematic reviews and meta-analyses in pediatric surgery.",
+      "I": "Duplicate PRISMA assessments by each LLM.",
+      "C": "Independent PRISMA assessments by the two human raters.",
+      "O": "LLM intrarater and human inter-rater reliability, measured by percentage agreement and Cohen’s kappa with 95% CIs.",
+      "S": "Benchmarking study comparing repeat LLM runs with independent human ratings.",
+      "T": "Not reported",
+      "statement": "For PRISMA, GPT-3.5 had the highest repeat-run agreement. The paper describes the reliabilities of Claude-2, GPT-4, and GPT-3.5 as similar to human inter-rater reliability, and those of Claude-3-Opus and Mixtral-8x22B as lower.",
+      "numbers": [
+        {"label":"Human inter-rater agreement (95% CI)","value":"91 (89–93)","unit":"%","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRISMA — (1) Human Rater 1","column":"Reliability — Agreement (%, 95% CI)"},
+        {"label":"Human inter-rater kappa (95% CI)","value":"0.84 (0.80–0.88)","unit":"kappa","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRISMA — (1) Human Rater 1","column":"Reliability — Cohen’s kappa (95% CI)"},
+        {"label":"Claude-3-Opus agreement (95% CI)","value":"80 (78–82)","unit":"%","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRISMA — (2) Claude-3-Opus","column":"Reliability — Agreement (%, 95% CI)"},
+        {"label":"Claude-3-Opus kappa (95% CI)","value":"0.68 (0.64–0.71)","unit":"kappa","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRISMA — (2) Claude-3-Opus","column":"Reliability — Cohen’s kappa (95% CI)"},
+        {"label":"Claude-2 agreement (95% CI)","value":"89 (87–91)","unit":"%","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRISMA — (2) Claude-2","column":"Reliability — Agreement (%, 95% CI)"},
+        {"label":"Claude-2 kappa (95% CI)","value":"0.83 (0.80–0.85)","unit":"kappa","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRISMA — (2) Claude-2","column":"Reliability — Cohen’s kappa (95% CI)"},
+        {"label":"GPT-4 agreement (95% CI)","value":"90 (85–93)","unit":"%","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRISMA — (2) GPT-4","column":"Reliability — Agreement (%, 95% CI)"},
+        {"label":"GPT-4 kappa (95% CI)","value":"0.80 (0.72–0.86)","unit":"kappa","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRISMA — (2) GPT-4","column":"Reliability — Cohen’s kappa (95% CI)"},
+        {"label":"GPT-3.5 agreement (95% CI)","value":"94 (92–96)","unit":"%","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRISMA — (2) GPT-3.5","column":"Reliability — Agreement (%, 95% CI)"},
+        {"label":"GPT-3.5 kappa (95% CI)","value":"0.90 (0.87–0.93)","unit":"kappa","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRISMA — (2) GPT-3.5","column":"Reliability — Cohen’s kappa (95% CI)"},
+        {"label":"Mixtral-8x22B agreement (95% CI)","value":"67 (63–70)","unit":"%","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRISMA — (2) Mixtral-8x22B","column":"Reliability — Agreement (%, 95% CI)"},
+        {"label":"Mixtral-8x22B kappa (95% CI)","value":"0.46 (0.40–0.52)","unit":"kappa","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRISMA — (2) Mixtral-8x22B","column":"Reliability — Cohen’s kappa (95% CI)"}
+      ],
+      "spans": [
+        {"text":"2384/2619 (91%, 89%–93%)","pdf_page":5},
+        {"text":"2762/2943 (94%, 92%–96%)","pdf_page":5},
+        {"text":"For PRISMA, intrarater reliability of LLMs was similar to human inter-rater-reliability for Claude-2, GPT-4, and GPT-3.5 but worse for Claude-3-Opus and Mixtral-8x22B.","pdf_page":8}
+      ],
+      "notes": "The human reliability values are for the two human raters despite appearing on the Human Rater 1 row. The footnotes indicate missing Human Rater 2 ratings and a publication subset for repeat GPT-4 runs."
+    },
+    {
+      "id": "F15",
+      "found": true,
+      "P": "Systematic reviews and meta-analyses in pediatric surgery.",
+      "I": "Duplicate AMSTAR assessments by each LLM.",
+      "C": "Independent AMSTAR assessments by the two human raters.",
+      "O": "LLM intrarater and human inter-rater reliability, measured by percentage agreement and Cohen’s kappa with 95% CIs.",
+      "S": "Benchmarking study comparing repeat LLM runs with independent human ratings.",
+      "T": "Not reported",
+      "statement": "For AMSTAR, Claude-2 had higher repeat-run reliability than the human inter-rater benchmark. The paper describes GPT-4 and GPT-3.5 as similar to the human benchmark and Claude-3-Opus and Mixtral-8x22B as lower.",
+      "numbers": [
+        {"label":"Human inter-rater agreement (95% CI)","value":"88 (85–90)","unit":"%","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"AMSTAR — (1) Human Rater 1","column":"Reliability — Agreement (%, 95% CI)"},
+        {"label":"Human inter-rater kappa (95% CI)","value":"0.77 (0.72–0.82)","unit":"kappa","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"AMSTAR — (1) Human Rater 1","column":"Reliability — Cohen’s kappa (95% CI)"},
+        {"label":"Claude-3-Opus agreement (95% CI)","value":"80 (78–83)","unit":"%","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"AMSTAR — (2) Claude-3-Opus","column":"Reliability — Agreement (%, 95% CI)"},
+        {"label":"Claude-3-Opus kappa (95% CI)","value":"0.68 (0.63–0.72)","unit":"kappa","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"AMSTAR — (2) Claude-3-Opus","column":"Reliability — Cohen’s kappa (95% CI)"},
+        {"label":"Claude-2 agreement (95% CI)","value":"94 (92–96)","unit":"%","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"AMSTAR — (2) Claude-2","column":"Reliability — Agreement (%, 95% CI)"},
+        {"label":"Claude-2 kappa (95% CI)","value":"0.91 (0.87–0.94)","unit":"kappa","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"AMSTAR — (2) Claude-2","column":"Reliability — Cohen’s kappa (95% CI)"},
+        {"label":"GPT-4 agreement (95% CI)","value":"89 (83–94)","unit":"%","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"AMSTAR — (2) GPT-4","column":"Reliability — Agreement (%, 95% CI)"},
+        {"label":"GPT-4 kappa (95% CI)","value":"0.79 (0.68–0.87)","unit":"kappa","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"AMSTAR — (2) GPT-4","column":"Reliability — Cohen’s kappa (95% CI)"},
+        {"label":"GPT-3.5 agreement (95% CI)","value":"87 (83–90)","unit":"%","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"AMSTAR — (2) GPT-3.5","column":"Reliability — Agreement (%, 95% CI)"},
+        {"label":"GPT-3.5 kappa (95% CI)","value":"0.79 (0.73–0.83)","unit":"kappa","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"AMSTAR — (2) GPT-3.5","column":"Reliability — Cohen’s kappa (95% CI)"},
+        {"label":"Mixtral-8x22B agreement (95% CI)","value":"64 (60–68)","unit":"%","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"AMSTAR — (2) Mixtral-8x22B","column":"Reliability — Agreement (%, 95% CI)"},
+        {"label":"Mixtral-8x22B kappa (95% CI)","value":"0.44 (0.38–0.50)","unit":"kappa","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"AMSTAR — (2) Mixtral-8x22B","column":"Reliability — Cohen’s kappa (95% CI)"}
+      ],
+      "spans": [
+        {"text":"936/1067 (88%, 85%–90%)","pdf_page":5},
+        {"text":"1163/1232 (94%, 92%–96%)","pdf_page":5},
+        {"text":"For AMSTAR, it was better than humans for Claude-2, similar for GPT-4 and GPT-3.5, but worse for Claude-3-Opus and Mixtral-8x22B.","pdf_page":8}
+      ],
+      "notes": "The human reliability values are for the two human raters despite appearing on the Human Rater 1 row. The footnotes indicate missing Human Rater 2 ratings and a publication subset for repeat GPT-4 runs."
+    },
+    {
+      "id": "F16",
+      "found": true,
+      "P": "Randomized controlled trials from PragMeta.",
+      "I": "Duplicate PRECIS-2 assessments by each LLM.",
+      "C": "Independent PRECIS-2 assessments by the two human raters.",
+      "O": "LLM intrarater and human inter-rater reliability, measured by percentage agreement and weighted Cohen’s kappa with 95% CIs.",
+      "S": "Benchmarking study comparing repeat LLM runs with independent human ratings.",
+      "T": "Not reported",
+      "statement": "For PRECIS-2, GPT-3.5 had the highest repeat-run percentage agreement and Claude-2 had the highest repeat-run weighted kappa. High repeat-run reliability did not imply high agreement with human consensus.",
+      "numbers": [
+        {"label":"Human inter-rater agreement (95% CI)","value":"57 (51–63)","unit":"%","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRECIS-2 — (1) Human Rater 1","column":"Reliability — Agreement (%, 95% CI)"},
+        {"label":"Human inter-rater weighted kappa (95% CI)","value":"0.29 (0.20–0.37)","unit":"weighted kappa","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRECIS-2 — (1) Human Rater 1","column":"Reliability — Cohen’s kappa (95% CI)"},
+        {"label":"Claude-3-Opus agreement (95% CI)","value":"72 (68–77)","unit":"%","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRECIS-2 — (2) Claude-3-Opus","column":"Reliability — Agreement (%, 95% CI)"},
+        {"label":"Claude-3-Opus weighted kappa (95% CI)","value":"0.65 (0.57–0.71)","unit":"weighted kappa","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRECIS-2 — (2) Claude-3-Opus","column":"Reliability — Cohen’s kappa (95% CI)"},
+        {"label":"Claude-2 agreement (95% CI)","value":"76 (71–81)","unit":"%","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRECIS-2 — (2) Claude-2","column":"Reliability — Agreement (%, 95% CI)"},
+        {"label":"Claude-2 weighted kappa (95% CI)","value":"0.71 (0.63–0.77)","unit":"weighted kappa","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRECIS-2 — (2) Claude-2","column":"Reliability — Cohen’s kappa (95% CI)"},
+        {"label":"GPT-4 agreement (95% CI)","value":"63 (52–75)","unit":"%","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRECIS-2 — (2) GPT-4","column":"Reliability — Agreement (%, 95% CI)"},
+        {"label":"GPT-4 weighted kappa (95% CI)","value":"0.68 (0.52–0.80)","unit":"weighted kappa","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRECIS-2 — (2) GPT-4","column":"Reliability — Cohen’s kappa (95% CI)"},
+        {"label":"GPT-3.5 agreement (95% CI)","value":"78 (71–84)","unit":"%","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRECIS-2 — (2) GPT-3.5","column":"Reliability — Agreement (%, 95% CI)"},
+        {"label":"GPT-3.5 weighted kappa (95% CI)","value":"0.62 (0.52–0.71)","unit":"weighted kappa","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRECIS-2 — (2) GPT-3.5","column":"Reliability — Cohen’s kappa (95% CI)"},
+        {"label":"Mixtral-8x22B agreement (95% CI)","value":"61 (54–67)","unit":"%","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRECIS-2 — (2) Mixtral-8x22B","column":"Reliability — Agreement (%, 95% CI)"},
+        {"label":"Mixtral-8x22B weighted kappa (95% CI)","value":"0.40 (0.29–0.50)","unit":"weighted kappa","printed_page":"5","pdf_page":5,"table_or_figure":"Table 2","row":"PRECIS-2 — (2) Mixtral-8x22B","column":"Reliability — Cohen’s kappa (95% CI)"}
+      ],
+      "spans": [
+        {"text":"288/504 (57%, 51%–63%)","pdf_page":5},
+        {"text":"370/477 (78%, 71%–84%)","pdf_page":5},
+        {"text":"For PRECIS-2, it was better than humans for Claude-3-Opus, Claude-2, GPT-4, and GPT-3.5, and similar for Mixtral-8x22B (Table 2).","pdf_page":8}
+      ],
+      "notes": "The human reliability values compare the two human raters; the model values compare duplicate runs of the same model. The GPT-4 repeat-run estimates are based on a publication subset. The Methods specify weighted kappa for PRECIS-2."
+    },
+    {
+      "id": "F18",
+      "found": true,
+      "P": "Systematic reviews and randomized trial reports processed in the benchmark.",
+      "I": "API-based evidence appraisal by Claude-3-Opus, Claude-2, GPT-4, GPT-3.5, and Mixtral-8x22B.",
+      "C": "Descriptive comparison across models.",
+      "O": "Median cost and IQR per publication, reported median costs per 100 papers, approximate model response times, and API rate-limit interruptions.",
+      "S": "Benchmarking study using Anthropic, OpenRouter, and OpenAI APIs.",
+      "T": "During the benchmark API queries.",
+      "statement": "Mixtral-8x22B was the least expensive model, GPT-4 was the most expensive, and GPT-3.5 had the shortest reported response time. Rate limits rarely required waiting until the end of the day before resuming calls to Claude-3-Opus, Claude-2, or GPT-4.",
+      "numbers": [
+        {"label":"Claude-3-Opus median cost (IQR)","value":"0.40 (0.14–0.78)","unit":"USD per publication","printed_page":"3","pdf_page":3,"table_or_figure":"Table 1","row":"Anthropic: Claude-3-Opus (claude-3-opus-20240229)","column":"Median cost (IQR) and response time per publication"},
+        {"label":"Claude-3-Opus response time","value":"Approximately 1–2","unit":"minutes per publication","printed_page":"3","pdf_page":3,"table_or_figure":"Table 1","row":"Anthropic: Claude-3-Opus (claude-3-opus-20240229)","column":"Median cost (IQR) and response time per publication"},
+        {"label":"Claude-2 median cost (IQR)","value":"0.19 (0.09–0.81)","unit":"USD per publication","printed_page":"3","pdf_page":3,"table_or_figure":"Table 1","row":"Anthropic: Claude-2 (claude-2.0)","column":"Median cost (IQR) and response time per publication"},
+        {"label":"Claude-2 response time","value":"Approximately 1","unit":"minute per publication","printed_page":"3","pdf_page":3,"table_or_figure":"Table 1","row":"Anthropic: Claude-2 (claude-2.0)","column":"Median cost (IQR) and response time per publication"},
+        {"label":"GPT-4 median cost (IQR)","value":"1.15 (0.65–1.98)","unit":"USD per publication","printed_page":"3","pdf_page":3,"table_or_figure":"Table 1","row":"OpenAI: GPT-4 (gpt-4-32k-0613)","column":"Median cost (IQR) and response time per publication"},
+        {"label":"GPT-4 response time","value":"Approximately 2","unit":"minutes per publication","printed_page":"3","pdf_page":3,"table_or_figure":"Table 1","row":"OpenAI: GPT-4 (gpt-4-32k-0613)","column":"Median cost (IQR) and response time per publication"},
+        {"label":"GPT-3.5 median cost (IQR)","value":"0.06 (0.03–0.10)","unit":"USD per publication","printed_page":"3","pdf_page":3,"table_or_figure":"Table 1","row":"OpenAI: GPT-3.5 (gpt-3.5-turbo-16k-0613)","column":"Median cost (IQR) and response time per publication"},
+        {"label":"GPT-3.5 response time","value":"Approximately 10","unit":"seconds per publication","printed_page":"3","pdf_page":3,"table_or_figure":"Table 1","row":"OpenAI: GPT-3.5 (gpt-3.5-turbo-16k-0613)","column":"Median cost (IQR) and response time per publication"},
+        {"label":"Mixtral-8x22B median cost (IQR)","value":"0.012 (0.010–0.017)","unit":"USD per publication","printed_page":"3","pdf_page":3,"table_or_figure":"Table 1","row":"Mistral AI: Mixtral-8x22B (Mixtral-8x22b-instruct-v0.1)","column":"Median cost (IQR) and response time per publication"},
+        {"label":"Mixtral-8x22B response time","value":"Approximately 1–2","unit":"minutes per publication","printed_page":"3","pdf_page":3,"table_or_figure":"Table 1","row":"Mistral AI: Mixtral-8x22B (Mixtral-8x22b-instruct-v0.1)","column":"Median cost (IQR) and response time per publication"},
+        {"label":"Mixtral-8x22B median cost per 100 papers","value":"1.20","unit":"USD per 100 papers","printed_page":"8","pdf_page":8,"table_or_figure":"Results §3.3 (prose)","row":"Mixtral-8x22B","column":"Median cost per 100 papers"},
+        {"label":"GPT-4 median cost per 100 papers","value":"115.00","unit":"USD per 100 papers","printed_page":"8","pdf_page":8,"table_or_figure":"Results §3.3 (prose)","row":"GPT-4","column":"Median cost per 100 papers"}
+      ],
+      "spans": [
+        {"text":"Median cost (IQR) and response time per publication","pdf_page":3},
+        {"text":"Mixtral-8x22B was the most affordable model with a median of $1.20 per 100 papers and GPT-4 the most expensive one with a median of $115.00.","pdf_page":8},
+        {"text":"Rarely, API rate limits required a break until the end of the day to continue calling Claude-3-Opus, Claude-2, and GPT-4.","pdf_page":8}
+      ],
+      "notes": "Median costs per 100 papers are Not reported for Claude-3-Opus, Claude-2, and GPT-3.5. The number and exact durations of rate-limit interruptions are Not reported. The prose does not state whether GPT-3.5 or Mixtral-8x22B encountered rate limits."
+    }
+  ]
+}

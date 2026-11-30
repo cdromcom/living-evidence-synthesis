@@ -1,0 +1,28 @@
+{"nodes": [
+  {
+    "id": "E-F1",
+    "type": "EVD",
+    "source_id": "F1",
+    "tier": "primary",
+    "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+    "supports_EVD": [],
+    "statement": "Fine-tuned PubMedBERT classified citation context in PMC-OA biomedical research reports no better than a citation-sentence baseline (F1 score = 0.93 vs 0.94, precision = 0.97 vs 1.00, recall = 0.90 vs 0.90).",
+    "quote": "Fine-tuned PubMedBERT model was unable to improve on this simple baseline due to lower precision.",
+    "page": "5"
+  },
+  {
+    "id": "E-F2",
+    "type": "EVD",
+    "source_id": "F2",
+    "tier": "primary",
+    "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+    "supports_EVD": [],
+    "statement": "GPT-3.5-turbo using 5-shot prompting classified citation context in PMC-OA biomedical research reports worse than a citation-sentence baseline (F1 score = 0.89 vs 0.94).",
+    "quote": "An additional experiment of 5-shot in-context learning with GPT-3.5-turbo also did not improve results over baseline (0.89 F1 score).",
+    "page": "6"
+  },
+  {
+    "id": "E-F3",
+    "type": "EVD",
+    "source_id": "F3",
+    "tier": "primary",

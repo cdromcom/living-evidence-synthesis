@@ -1,0 +1,29 @@
+```json
+{"ratings": [
+{"signal": "construct-validity", "rating": "some-concerns", "quote": "a set of judges: human experts or LLM, who then vote on which review they find more insightful and valuable.", "locator": "Section 2 Reviewer Arena, PDF p. 4"},
+{"signal": "internal-validity", "rating": "high-risk", "quote": "Inspired by autoevaluation we repeat our evaluation using GPT-4 for providing preferences.", "locator": "Section 3 Anonymous Human and LLM Evaluation, PDF p. 5"},
+{"signal": "external-validity", "rating": "high-risk", "quote": "The human reviews were obtained from OpenReview submissions.", "locator": "Section 3 Anonymous Human and LLM Evaluation, PDF p. 4"},
+{"signal": "statistical-rigor", "rating": "high-risk", "quote": "Once the BT coefficients ξ are estimated, competitors are ranked from strongest to weakest based on these coefficients.", "locator": "Section 3, PDF p. 5, Table 1"},
+{"signal": "reproducibility", "rating": "high-risk", "quote": "Ethical concerns are introduced manually since GPT-4 does not introduce such errors.", "locator": "Section 3 Automatic Discovery of LLM Review Limitations, PDF p. 6"},
+{"signal": "baseline-adequacy", "rating": "partial", "quote": "Each paper was randomly assigned two reviewers from the list of five potential reviewers: Human, GPT-4 (Turbo-2024-04-09), Claude 3 Opus, Gemini Pro (Bard), and Command R+.", "locator": "Section 3 Anonymous Human and LLM Evaluation, PDF p. 4"},
+{"signal": "human-baseline", "rating": "partial", "quote": "five expert evaluators were provided with 150 papers together with two anonymous reviews for each paper.", "locator": "Section 3 Anonymous Human and LLM Evaluation, PDF p. 4"},
+{"signal": "train-dev-test", "rating": "not-addressed", "quote": "We generate three datasets by data augmentation applied to the original competition training dataset", "locator": "Appendix N, PDF p. 38"},
+{"signal": "ablation-experiments", "rating": "addressed", "quote": "P1, P2, P3, P4, P5 ablate the increasing documents used in the GPT-4 context prompt.", "locator": "Appendix D, PDF p. 13, Fig 14"},
+{"signal": "prompt-engineering", "rating": "partial", "quote": "Figure 29: Meta prompt for editorial review process.", "locator": "Appendix J, PDF p. 32, Fig 29"},
+{"signal": "confidence-intervals", "rating": "partial", "quote": "4.80±0.39", "locator": "Appendix E, PDF p. 14, Table 5"},
+{"signal": "chance-corrected-metrics", "rating": "not-addressed", "quote": "none", "locator": "none"},
+{"signal": "multiple-comparisons", "rating": "not-addressed", "quote": "none", "locator": "none"},
+{"signal": "data-leakage", "rating": "not-addressed", "quote": "none", "locator": "none"},
+{"signal": "statistical-power", "rating": "not-addressed", "quote": "none", "locator": "none"},
+{"signal": "effect-size", "rating": "partial", "quote": "the LLM has an average recommendation of 7.21, higher than the human reviewers.", "locator": "Appendix D, PDF p. 13"},
+{"signal": "exact-p-values", "rating": "not-addressed", "quote": "none", "locator": "none"},
+{"signal": "spin", "rating": "not-addressed", "quote": "Our analysis reveals that the system facilitates a more efficient review process and enhances the accessibility and quality of academic literature for both authors and the broader scholarly community.", "locator": "Section 6 Conclusions, PDF p. 7"},
+{"signal": "registration", "rating": "not-disclosed", "quote": "none", "locator": "none"},
+{"signal": "protocol", "rating": "not-disclosed", "quote": "none", "locator": "none"},
+{"signal": "ethical-approval", "rating": "not-disclosed", "quote": "none", "locator": "none"},
+{"signal": "funding-disclosure", "rating": "not-disclosed", "quote": "none", "locator": "none"},
+{"signal": "coi-disclosure", "rating": "not-disclosed", "quote": "none", "locator": "none"},
+{"signal": "code-check", "rating": "partial", "quote": "Listing 1: Compute win rate matrix from preferences.", "locator": "Appendix P, PDF p. 40"},
+{"signal": "data-repo-check", "rating": "not-addressed", "quote": "We make the reviews of publicly available arXiv and open-access Nature journal papers available online", "locator": "Abstract, PDF p. 1"}
+]}
+```

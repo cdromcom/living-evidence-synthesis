@@ -1,0 +1,22 @@
+{
+  "ratings": [
+    {
+      "signal": "baseline-adequacy",
+      "rating": "addressed",
+      "page": 5,
+      "quote_start": "Using title and abstract as the evidence",
+      "quote_end": "the evidence is considered the baseline.",
+      "locator": "Results, Section 3.3.3, Citation accuracy classification",
+      "reason": "The paper evaluates meaningful simple baselines for both context identification and accuracy classification, although unequal evidence budgets limit direct comparisons between GPT and MultiVerS."
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "The prompt consists of a detailed task instruction",
+      "quote_end": "and two for NOT_ACCURATE).",
+      "locator": "Materials and Methods, Section 2.5.4, In-context learning for citation accuracy classification",
+      "reason": "The paper states that prompt demonstrations came from the training set and that annotated evidence in one non-oracle experiment was used only for training, but it does not report how the splits were constructed or whether related articles could appear across them."
+    }
+  ]
+}

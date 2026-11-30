@@ -1,0 +1,50 @@
+{"checks": [
+{"node":"E-F5","claims":[
+{"claim":"Zero-shot GPT-4 rated ROBINS-I Domain 4 (deviations from intended interventions) in 307 non-randomised medical studies, compared with Cochrane reviewers","verdict":"supported","words":"extraction P, I and C fields: 307 studies, zero-shot GPT-4, Cochrane reviewers' judgements"},
+{"claim":"31% raw agreement, the lowest across domains","verdict":"supported","words":"Per cent agreements 47% 46% 71% 31% 37% 42% 36% 61% (31% is the minimum, fourth column)"},
+{"claim":"Weighted Cohen's kappa 0.02, the lowest across domains","verdict":"supported","words":"Kappas 0.07 0.28 0.10 0.02 0.14 0.15 0.03 0.13 (0.02 is the minimum, fourth column)"},
+{"claim":"Kendall's tau 0.43","verdict":"supported","words":"Kendall coefficient 0.38 0.54 0.23 0.43 ... (fourth column)"}],
+"overall":"pass","fix":""},
+{"node":"E-F4","claims":[
+{"claim":"Zero-shot GPT-4 rated ROBINS-I Domain 3 (classification of interventions) in 307 studies, compared with Cochrane reviewers","verdict":"supported","words":"extraction P, I and C fields"},
+{"claim":"71% raw agreement, the highest across domains","verdict":"supported","words":"Per cent agreements 47% 46% 71% ...; also 'Raw per cent agreement was the highest for the domain of ‘Classification of Intervention’.'"},
+{"claim":"Weighted Cohen's kappa 0.10","verdict":"supported","words":"Kappas 0.07 0.28 0.10 ... (third column)"},
+{"claim":"Kendall's tau 0.23, the lowest across domains","verdict":"supported","words":"Kendall coefficient 0.38 0.54 0.23 0.43 0.49 0.46 0.38 0.35 (0.23 is the minimum)"}],
+"overall":"pass","fix":""},
+{"node":"E-F6","claims":[
+{"claim":"Zero-shot GPT-4 rated ROBINS-I Domain 5 (missing data) in 307 studies, compared with Cochrane reviewers","verdict":"supported","words":"extraction P, I and C fields"},
+{"claim":"37% raw agreement","verdict":"supported","words":"... 31% 37% 42% ... (fifth column)"},
+{"claim":"Weighted Cohen's kappa 0.14","verdict":"supported","words":"0.02 0.14 0.15 (fifth column)"},
+{"claim":"Kendall's tau 0.49","verdict":"supported","words":"0.43 0.49 0.46 (fifth column)"}],
+"overall":"pass","fix":""},
+{"node":"E-F3","claims":[
+{"claim":"Zero-shot GPT-4 rated ROBINS-I Domain 2 (participant selection) in 307 studies, compared with Cochrane reviewers","verdict":"supported","words":"extraction P, I and C fields"},
+{"claim":"46% raw agreement","verdict":"supported","words":"47% 46% 71% (second column)"},
+{"claim":"Weighted Cohen's kappa 0.28 and Kendall's tau 0.54","verdict":"supported","words":"Kappas 0.07 0.28 ...; Kendall coefficient 0.38 0.54 ..."},
+{"claim":"Both coefficients (kappa and tau) were the highest across domains","verdict":"supported","words":"0.28 is the maximum of the kappa row; 0.54 is the maximum of the Kendall row"}],
+"overall":"pass","fix":""},
+{"node":"E-F1","claims":[
+{"claim":"Zero-shot GPT-4 rated overall ROBINS-I risk of bias using Methods and Results text from 307 studies, compared with Cochrane reviewers","verdict":"supported","words":"extraction I field: zero-shot prompts on Methods and Results text; 307 studies; Cochrane reviewers"},
+{"claim":"61% raw agreement","verdict":"supported","words":"Agreement about the overall RoB across domains was fair (61% raw agreement, Kendall coefficient 0.35)."},
+{"claim":"Weighted Cohen's kappa 0.13","verdict":"supported","words":"Kappas ... 0.03 0.13 (last column)"},
+{"claim":"Kendall's tau 0.35","verdict":"supported","words":"Kendall coefficient ... 0.38 0.35 (last column)"}],
+"overall":"pass","fix":""},
+{"node":"E-F8","claims":[
+{"claim":"Zero-shot GPT-4 rated ROBINS-I Domain 7 (selective reporting) in 307 studies, compared with Cochrane reviewers","verdict":"supported","words":"extraction P, I and C fields"},
+{"claim":"36% raw agreement","verdict":"supported","words":"... 42% 36% 61% (seventh column)"},
+{"claim":"Weighted Cohen's kappa 0.03","verdict":"supported","words":"0.15 0.03 0.13 (seventh column)"},
+{"claim":"Kendall's tau 0.38","verdict":"supported","words":"0.46 0.38 0.35 (seventh column)"}],
+"overall":"pass","fix":""},
+{"node":"E-F2","claims":[
+{"claim":"Zero-shot GPT-4 rated ROBINS-I Domain 1 (confounding) in 307 studies, compared with Cochrane reviewers","verdict":"supported","words":"extraction P, I and C fields"},
+{"claim":"47% raw agreement","verdict":"supported","words":"Per cent agreements 47% ... (first column)"},
+{"claim":"Weighted Cohen's kappa 0.07","verdict":"supported","words":"Kappas 0.07 ..."},
+{"claim":"Kendall's tau 0.38","verdict":"supported","words":"Kendall coefficient 0.38 ..."}],
+"overall":"pass","fix":""},
+{"node":"E-F7","claims":[
+{"claim":"Zero-shot GPT-4 rated ROBINS-I Domain 6 (measurement of outcomes) in 307 studies, compared with Cochrane reviewers","verdict":"supported","words":"extraction P, I and C fields"},
+{"claim":"42% raw agreement","verdict":"supported","words":"... 37% 42% 36% ... (sixth column)"},
+{"claim":"Weighted Cohen's kappa 0.15","verdict":"supported","words":"0.14 0.15 0.03 (sixth column)"},
+{"claim":"Kendall's tau 0.46","verdict":"supported","words":"0.49 0.46 0.38 (sixth column)"}],
+"overall":"pass","fix":""}
+]}

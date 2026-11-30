@@ -1,0 +1,18 @@
+{
+  "picks": [
+    {"node": "E-F1", "pick": "A", "reason": "It reports the shared top ranking and the Bradley–Terry scores from both sets of judges."},
+    {"node": "E-F2", "pick": "B", "reason": "It preserves the direct human-versus-GPT-4 Turbo result and adds the supported comparison with Claude 3 Opus."},
+    {"node": "E-F3", "pick": "B", "reason": "It gives the automated judge’s coefficients for the top two review sources and identifies the clearest ranking disagreement."},
+    {"node": "E-F4", "pick": "B", "reason": "It reports the automated judge’s head-to-head result and shows that human judges favored the same review source by a larger margin."},
+    {"node": "E-F5", "pick": "A", "reason": "It reports every recommendation mean and clearly separates the effects of adding area-chair guidelines and prior-year statistics."},
+    {"node": "E-F6", "pick": "A", "reason": "It names both novelty dimensions and reports the correctness comparison without implying that correctness fell from the preceding prompt."},
+    {"node": "E-F7", "pick": "A", "reason": "It gives the exact means and directions without making a subjective claim about how close the scores were."},
+    {"node": "E-F8", "pick": "B", "reason": "It adds the human ratings for author guidance while retaining the contrasting human and GPT-4 ratings for score explanation."},
+    {"node": "E-F9", "pick": "A", "reason": "It gives both sets of thresholds and disagreement counts and notes that no denominator was reported."},
+    {"node": "E-F10", "pick": "B", "reason": "It reports the largest and smallest mean penalties and supplies the original-paper and overclaiming means for context."},
+    {"node": "E-F11", "pick": "B", "reason": "It quantifies the overclaiming drops and identifies modifications that sometimes left scores unchanged or raised them by up to two points."},
+    {"node": "E-F12", "pick": "B", "reason": "It includes both means and standard deviations, identifies GPT-4 as the matcher, and gives the maximum observed overlap."},
+    {"node": "E-F13", "pick": "A", "reason": "It correctly identifies the objects compared as sets of shared review points, not individual reviews."},
+    {"node": "E-F14", "pick": "B", "reason": "It reports the approximate share for each observed rating rather than only the most common rating."}
+  ]
+}

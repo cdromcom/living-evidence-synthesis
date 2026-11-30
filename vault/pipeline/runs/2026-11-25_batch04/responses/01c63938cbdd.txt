@@ -1,0 +1,188 @@
+{
+  "critiques": [
+    {
+      "draft": "A",
+      "node": "E-F9",
+      "problem": "The retrospective pairing is described as if the human and model worked together. The 96% applies only to ratings they independently agreed on, and it is the Table 3 value; the paper's prose gives a different maximum.",
+      "evidence": "F9 S, numbers, and notes: Human Rater 1 and GPT-3.5 matched consensus on 563 of 587 retained ratings, with 645 of 1232 deferred. The prose instead highlights 95% with Claude-3-Opus.",
+      "severity": "major"
+    },
+    {
+      "draft": "A",
+      "node": "E-F7",
+      "problem": "The draft gives the kappa change but omits the raw agreement change and the lower threshold's coverage. The lower deferral figure needs attribution to Table 3 because it conflicts with the prose and figure.",
+      "evidence": "F7 numbers and notes: Table 3 shows agreement rising from 64% to 79% and deferral rising from 18% to 88%; other parts of the paper give 29% at the lower threshold.",
+      "severity": "major"
+    },
+    {
+      "draft": "A",
+      "node": "E-F5",
+      "problem": "The draft does not state that the scores apply only to retained items. 'At five votes' also obscures that the threshold was at least five of nine runs, and giving only the unanimity deferral rate hides the coverage trade-off.",
+      "evidence": "F5 I, O, and Table 3 spans: 75% agreement with 4% deferred at five of nine, versus 88% agreement with 74% deferred at unanimity.",
+      "severity": "major"
+    },
+    {
+      "draft": "A",
+      "node": "E-F6",
+      "problem": "The draft does not state that the scores apply only to retained items. It omits both raw agreement rates and the lower threshold's deferral rate.",
+      "evidence": "F6 O and Table 3 spans: 74% agreement with 6% deferred at five of nine, versus 89% agreement with 84% deferred at unanimity.",
+      "severity": "major"
+    },
+    {
+      "draft": "A",
+      "node": "E-F10",
+      "problem": "The draft presents one pairing without showing how it compares with the other pairings or with the human benchmark. It also omits that only the pairing with Human Rater 2 showed a significant gain.",
+      "evidence": "F3 statement gives 75% agreement for Human Rater 1 alone. F10 statement and p. 8 excerpt give 80% to 86% for Human Rater 1 pairings and identify Human Rater 2 with GPT-3.5 as the only significant gain.",
+      "severity": "major"
+    },
+    {
+      "draft": "A",
+      "node": "E-F1",
+      "problem": "The draft gives the models' kappa range but leaves the human comparison unquantified and does not identify the reports as systematic reviews.",
+      "evidence": "F1 P and statement: 112 systematic reviews; model agreement was 63% to 70%, versus 89% for Human Rater 1.",
+      "severity": "minor"
+    },
+    {
+      "draft": "A",
+      "node": "E-F2",
+      "problem": "The draft gives the models' kappa range but leaves the human comparison unquantified and does not identify the reports as systematic reviews.",
+      "evidence": "F2 P and statement: 112 systematic reviews; model agreement was 53% to 74%, versus 89% for Human Rater 1.",
+      "severity": "minor"
+    },
+    {
+      "draft": "A",
+      "node": "E-F3",
+      "problem": "The draft gives only the model kappa range, leaving out both raw agreement and a numeric human baseline.",
+      "evidence": "F3 P and statement: 56 randomized trials; model agreement was 38% to 55% with weighted Cohen's kappa of 0.01 to 0.12, versus 75% and 0.57 for Human Rater 1.",
+      "severity": "minor"
+    },
+    {
+      "draft": "A",
+      "node": "E-F8",
+      "problem": "'Shared ratings' does not clearly distinguish agreement between the human and the model, which determined which ratings were kept, from agreement with expert consensus, which was the outcome.",
+      "evidence": "F8 I and Table 3 span: only matching ratings were kept; 1883 of the 1970 retained ratings matched consensus, and 1054 of 3024 were deferred.",
+      "severity": "minor"
+    },
+    {
+      "draft": "A",
+      "node": "E-F4",
+      "problem": "The draft names all four comparator models but omits their results and the mean Cohen's kappa comparison.",
+      "evidence": "F4 numbers: the other models averaged 57% to 59% agreement and mean Cohen's kappa of 0.24 to 0.31, versus 63% and 0.40 for Claude-3-Opus.",
+      "severity": "minor"
+    }
+  ],
+  "revised": {
+    "nodes": [
+      {
+        "id": "E-F1",
+        "type": "EVD",
+        "source_id": "F1",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q5", "Q-Q8"],
+        "supports_EVD": [],
+        "statement": "On PRISMA reporting in 112 pediatric surgery systematic reviews, five LLMs matched expert consensus on 63% to 70% of ratings, versus 89% for Human Rater 1. Cohen's kappa was 0.40 to 0.51 for the models and 0.81 for the rater.",
+        "quote": "(2) Claude-3-Opus 0.51 (0.47–0.55)b 2073/2943 (70%, 68%–72%)b",
+        "page": "5"
+      },
+      {
+        "id": "E-F2",
+        "type": "EVD",
+        "source_id": "F2",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q2", "Q-Q6", "Q-Q8"],
+        "supports_EVD": [],
+        "statement": "On AMSTAR methods in 112 pediatric surgery systematic reviews, five LLMs matched expert consensus on 53% to 74% of ratings, versus 89% for Human Rater 1. Cohen's kappa was 0.27 to 0.56 for the models and 0.80 for the rater.",
+        "quote": "(2) Claude-3-Opus 0.56 (0.52–0.60)b 888/1199 (74%, 72%–76%)b",
+        "page": "5"
+      },
+      {
+        "id": "E-F3",
+        "type": "EVD",
+        "source_id": "F3",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q3", "Q-Q7", "Q-Q8"],
+        "supports_EVD": [],
+        "statement": "On PRECIS-2 in 56 PragMeta trials, five LLMs matched expert consensus on 38% to 55% of ratings, versus 75% for Human Rater 1. Weighted Cohen's kappa was 0.01 to 0.12 for the models and 0.57 for the rater.",
+        "quote": "(2) Claude-3-Opus 0.12 (0.06–0.19) 225/504 (45%, 40%–49%)",
+        "page": "5"
+      },
+      {
+        "id": "E-F4",
+        "type": "EVD",
+        "source_id": "F4",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3", "Q-Q5", "Q-Q6", "Q-Q7", "Q-Q8"],
+        "supports_EVD": [],
+        "statement": "Across three appraisal tools applied to 112 systematic reviews and 56 trials, Claude-3-Opus had the highest mean agreement with expert consensus: 63% versus 57% to 59% for four other LLMs. Mean Cohen's kappa was 0.40 versus 0.24 to 0.31.",
+        "quote": "The best average accuracy was achieved by Claude-3-Opus (63%), followed by Claude-2 (59%), GPT-4 (59%), Mixtral-8x22B (57%), and GPT-3.5 (57%).",
+        "page": "6"
+      },
+      {
+        "id": "E-F5",
+        "type": "EVD",
+        "source_id": "F5",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q8", "Q-Q9"],
+        "supports_EVD": [],
+        "statement": "On PRISMA in 112 pediatric surgery reviews, requiring all nine LLM runs to agree rather than at least five raised expert consensus agreement from 75% to 88% on retained items (Cohen's kappa, 0.59 to 0.77). Deferral rose from 4% to 74%.",
+        "quote": "(3) Combined LLMs (consistent in 9/9) 0.77 (0.72–0.81) 679/776 (88%, 85%–90%) 2248/3024 (74%, 72%–77%)",
+        "page": "7"
+      },
+      {
+        "id": "E-F6",
+        "type": "EVD",
+        "source_id": "F6",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q2", "Q-Q8", "Q-Q9"],
+        "supports_EVD": [],
+        "statement": "On AMSTAR in 112 pediatric surgery reviews, requiring all nine LLM runs to agree rather than at least five raised expert consensus agreement from 74% to 89% on retained items (Cohen's kappa, 0.56 to 0.82). Deferral rose from 6% to 84%.",
+        "quote": "(3) Combined LLMs (consistent in 9/9) 0.82 (0.75–0.89) 173/194 (89%, 85%–94%) 1038/1232 (84%, 82%–87%)",
+        "page": "7"
+      },
+      {
+        "id": "E-F7",
+        "type": "EVD",
+        "source_id": "F7",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q3", "Q-Q8", "Q-Q9"],
+        "supports_EVD": [],
+        "statement": "On PRECIS-2 in 56 trials, requiring nine LLM votes rather than at least five raised agreement with expert consensus from 64% to 79% on kept items (weighted Cohen's kappa, 0.11 to 0.49). Table 3 shows deferral rising from 18% to 88%.",
+        "quote": "(3) Combined LLMs (consistent in 9/9) 0.49 (0.20–0.73) 49/62 (79%, 67%–89%) 442/504 (88%, 84%–91%)",
+        "page": "7"
+      },
+      {
+        "id": "E-F8",
+        "type": "EVD",
+        "source_id": "F8",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q4", "Q-Q8", "Q-Q10"],
+        "supports_EVD": [],
+        "statement": "On PRISMA in 112 pediatric surgery reviews, keeping only ratings on which Human Rater 1 and Claude-2 agreed yielded 96% agreement with expert consensus (Cohen's kappa, 0.92). The other 35% of ratings were deferred.",
+        "quote": "(4) Human Rater 1 & Claude-2 0.92 (0.90–0.94) 1883/1970 (96%, 94%–97%) 1054/3024 (35%, 33%–37%)",
+        "page": "7"
+      },
+      {
+        "id": "E-F9",
+        "type": "EVD",
+        "source_id": "F9",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q4", "Q-Q8", "Q-Q10"],
+        "supports_EVD": [],
+        "statement": "On AMSTAR in 112 pediatric surgery reviews, Table 3 shows 96% agreement with expert consensus when Human Rater 1 and GPT-3.5 gave the same rating (Cohen's kappa, 0.93). This rule deferred 52% of ratings.",
+        "quote": "(4) Human Rater 1 & GPT-3.5 0.93 (0.90–0.96) 563/587 (96%, 94%–97%) 645/1232 (52%, 49%–56%)",
+        "page": "7"
+      },
+      {
+        "id": "E-F10",
+        "type": "EVD",
+        "source_id": "F10",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q4", "Q-Q8", "Q-Q10"],
+        "supports_EVD": [],
+        "statement": "On PRECIS-2 in 56 PragMeta trials, Human Rater 1 pairings with five LLMs matched expert consensus on 80% to 86% of retained ratings and deferred 70% to 76%. Human Rater 1 alone matched consensus on 75% of ratings.",
+        "quote": "(4) Human Rater 1 & GPT-3.5 0.68 (0.49–0.83)a 119/139 (86%, 79%–91%)a 347/486 (71%, 68%–75%)a",
+        "page": "7"
+      }
+    ]
+  }
+}

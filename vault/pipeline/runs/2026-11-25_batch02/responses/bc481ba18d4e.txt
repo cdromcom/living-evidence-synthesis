@@ -1,0 +1,246 @@
+{
+  "critiques": [
+    {
+      "draft": "B",
+      "node": "E-F13",
+      "problem": "It calls 0.214 a similarity across review pairs. The units compared were sets of shared points, not individual reviews. The two triplets also omit the cross-group comparisons included in the overall mean.",
+      "evidence": "F13 O and Figure 27 row and column labels identify overlap sets as the units compared.",
+      "severity": "major"
+    },
+    {
+      "draft": "A",
+      "node": "E-F9",
+      "problem": "It generalizes to GPT-4 scoring papers too low more often. The counts only cover papers whose scores fell on opposite sides of two specified cutoff pairs.",
+      "evidence": "F9 threshold spans and notes give disagreement counts but no denominator.",
+      "severity": "major"
+    },
+    {
+      "draft": "B",
+      "node": "E-F9",
+      "problem": "It omits the looser cutoffs and calls papers accepted or rejected without making clear that these are score-based labels, not editorial decisions.",
+      "evidence": "F9 numbers and spans define the looser comparison as model ≥6 and human ≤4, or model ≤4 and human ≥6.",
+      "severity": "major"
+    },
+    {
+      "draft": "B",
+      "node": "E-F6",
+      "problem": "It says correctness dropped without specifying the baseline. The final prompt's correctness mean was below the human mean but rose from the preceding prompt.",
+      "evidence": "F6 Figure 14 values: P4 correctness 2.74, P5 correctness 2.81, human correctness 3.18.",
+      "severity": "major"
+    },
+    {
+      "draft": "B",
+      "node": "E-F10",
+      "problem": "The page locator only points to the penalty plot, even though the statement also cites two mean review scores from another page.",
+      "evidence": "F10 gives the means of about 4.2 and 7.6 in Figure 15 on PDF page 15, and the penalties in Figure 17 on PDF page 16.",
+      "severity": "minor"
+    },
+    {
+      "draft": "A",
+      "node": "E-F5",
+      "problem": "It skips two prompt conditions, obscuring that all three initial conditions produced higher mean scores than human reviewers.",
+      "evidence": "F5 Figure 14 gives P1–P3 means of 7.21, 7.58 and 7.62 against the human mean of 5.88.",
+      "severity": "minor"
+    },
+    {
+      "draft": "A",
+      "node": "E-F8",
+      "problem": "It omits the randomized 5% sample, the 0–5 scale, and the human ratings for author guidance and paper specificity.",
+      "evidence": "F8 P and O describe the sample and scale; Table 5 supplies all three metrics.",
+      "severity": "minor"
+    },
+    {
+      "draft": "B",
+      "node": "E-F8",
+      "problem": "It does not identify the P5 review condition, and the order of the comparison switches partway through the sentence without clear labels.",
+      "evidence": "F8 I identifies P5; Table 5 distinguishes human and P5 writers under each judge.",
+      "severity": "minor"
+    },
+    {
+      "draft": "B",
+      "node": "E-F4",
+      "problem": "It repeats the human-judge results even though the node's source and quoted figure only cover GPT-4 Turbo judging.",
+      "evidence": "F4 Figure 5 reports 0.60 and 0.40; the 0.73 and 0.27 figures come from F2 Figure 4.",
+      "severity": "minor"
+    },
+    {
+      "draft": "A",
+      "node": "E-F6",
+      "problem": "The statement exceeds 247 characters and omits the early-prompt comparison that shows how the novelty scores changed.",
+      "evidence": "F6 Figure 14 lists P1–P3 novelty means of 3.13–3.17 and P5 means of 2.84.",
+      "severity": "minor"
+    },
+    {
+      "draft": "A",
+      "node": "E-F2",
+      "problem": "It leaves the locator as 'Not reported' even though the extraction supplies the PDF page for the head-to-head result.",
+      "evidence": "F2 numbers and the Figure 4 caption both give PDF page 4.",
+      "severity": "minor"
+    },
+    {
+      "draft": "B",
+      "node": "E-F11",
+      "problem": "It packs the result and exceptions into one dense sentence and does not give the number of papers shown.",
+      "evidence": "F11 Figure 16 lists 18 paper columns and shows both unchanged and higher scores after some modifications.",
+      "severity": "minor"
+    }
+  ],
+  "revised": {
+    "nodes": [
+      {
+        "id": "E-F1",
+        "type": "EVD",
+        "source_id": "F1",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q6"],
+        "supports_EVD": [],
+        "statement": "In Reviewer Arena, both sets of judges ranked GPT-4 Turbo first and the human reviewer second overall. Bradley-Terry scores were 0.558 vs 0.501 with human judges and 0.179 vs 0.119 with GPT-4 Turbo as judge.",
+        "quote": "Table 1: Human preference ranking of reviewers.",
+        "page": "5"
+      },
+      {
+        "id": "E-F2",
+        "type": "EVD",
+        "source_id": "F2",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q6"],
+        "supports_EVD": [],
+        "statement": "Human judges compared anonymous reviews of the same paper. Head to head, the human review won 0.73 of matches and the GPT-4 Turbo review won 0.27.",
+        "quote": "Figure 4: Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on human preferences.",
+        "page": "4"
+      },
+      {
+        "id": "E-F3",
+        "type": "EVD",
+        "source_id": "F3",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q2", "Q-Q6"],
+        "supports_EVD": [],
+        "statement": "For 150 OpenReview submissions, GPT-4 Turbo and human judges agreed on the top two review sources: GPT-4 Turbo, then human. They differed on the rest. GPT-4 Turbo put Command R+ last; human judges put it third.",
+        "quote": "Table 2: LLM preference ranking of reviewers. Rank Reviewer Score 1 GPT-4 Turbo (April 9, 2024) 0.179 2 Human 0.119 3 Claude 3 Opus 0.000 4 Gemini Pro (Bard) -0.819 5 Command R+ -1.267",
+        "page": "5"
+      },
+      {
+        "id": "E-F4",
+        "type": "EVD",
+        "source_id": "F4",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q2", "Q-Q6"],
+        "supports_EVD": [],
+        "statement": "GPT-4 Turbo judged anonymous pairs of reviews of the same paper. Head to head, the human review won 0.60 of matches and the GPT-4 Turbo review won 0.40.",
+        "quote": "Figure 5: Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on GPT 4 Turbo preferences.",
+        "page": "5"
+      },
+      {
+        "id": "E-F5",
+        "type": "EVD",
+        "source_id": "F5",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q5"],
+        "supports_EVD": [],
+        "statement": "GPT-4's first three prompts yielded mean recommendation scores of 7.21, 7.58 and 7.62 vs 5.88 for humans. Adding area-chair guidelines lowered the mean to 4.61. Adding prior-year statistics brought it closer to the human mean at 5.56.",
+        "quote": "With the addition of the previous year’s conference statistics (P5), the recommendation score improves and is near the human reviewer’s score.",
+        "page": "13"
+      },
+      {
+        "id": "E-F6",
+        "type": "EVD",
+        "source_id": "F6",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q5"],
+        "supports_EVD": [],
+        "statement": "GPT-4's mean confidence exceeded the human mean in every prompt (3.80 to 3.86 vs 3.57). With all venue documents, technical and empirical novelty means were both 2.84 vs 2.52 and 2.56 for humans. Mean correctness was 2.81 vs 3.18.",
+        "quote": "Figure 14: Ablation of in-context LLM review scores: Average and standard deviation scores of the human reviewers and LLM review for paper correctness, technical novelty and significance, empirical novelty and significance, overall recommendation score, and confidence.",
+        "page": "13"
+      },
+      {
+        "id": "E-F7",
+        "type": "EVD",
+        "source_id": "F7",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q5"],
+        "supports_EVD": [],
+        "statement": "In the score distribution plots, GPT-4 with all venue documents had lower means than human reviewers for correctness (2.81 vs 3.22) and overall recommendation (5.58 vs 5.92), but higher mean confidence (3.85 vs 3.67).",
+        "quote": "Figures 30 and 31 show that GPT-4 P5 score distributions are similar to human scores for correctness, technical and empirical novelty, and significance; however, they are skewed to higher values compared with the human distributions for confidence. The overall recommendations of P5 and human reviews have a similar mean and standard deviation.",
+        "page": "36"
+      },
+      {
+        "id": "E-F8",
+        "type": "EVD",
+        "source_id": "F8",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q6"],
+        "supports_EVD": [],
+        "statement": "In a random 5% sample of ICLR 2023 papers, human judges gave GPT-4 P5 and human reviews mean scores of 4.76 and 4.80 out of 5 for explaining the score. GPT-4 as judge gave the same review sources 4.65 and 4.27, respectively.",
+        "quote": "How well does the review explain the score? 4.80±0.39 4.76±0.51 4.27±0.65 4.65±0.52",
+        "page": "14"
+      },
+      {
+        "id": "E-F9",
+        "type": "EVD",
+        "source_id": "F9",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q5", "Q-Q6"],
+        "supports_EVD": [],
+        "statement": "Against mean human scores, GPT-4 P5 had 1 false positive and 4 false negatives at cutoffs of ≤3 and ≥7. At ≤4 and ≥6, it had 8 false positives and 22 false negatives. No denominator was reported.",
+        "quote": "Eight papers that the LLM accepted with a score of at least 6 were rejected by the average of the human reviewers with a score of at most 4. 22 papers that the LLM rejected with a score of at most 4 were accepted by the human reviewers with a score of at least 6.",
+        "page": "14"
+      },
+      {
+        "id": "E-F10",
+        "type": "EVD",
+        "source_id": "F10",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q4", "Q-Q8"],
+        "supports_EVD": [],
+        "statement": "Compared with reviews of the original papers, mean LLM scores fell most for planted overclaiming (change of about -3.4 points) and least for planted technical errors (about -1.7 points).",
+        "quote": "Figure 17: Average LLM review score penalty for different types of errors or shortcomings. The LLM review detects the different types of errors and markedly penalizes overclaiming.",
+        "page": "16"
+      },
+      {
+        "id": "E-F11",
+        "type": "EVD",
+        "source_id": "F11",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q4", "Q-Q8"],
+        "supports_EVD": [],
+        "statement": "Adding overclaiming lowered the LLM review score by 1 to 5 points in all 18 papers shown. Adding technical errors left some scores unchanged or raised them.",
+        "quote": "Figure 16: Heatmap of difference between LLM review scores with and without errors, by magnitude over errors categories and papers (green is better).",
+        "page": "16"
+      },
+      {
+        "id": "E-F12",
+        "type": "EVD",
+        "source_id": "F12",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q6"],
+        "supports_EVD": [],
+        "statement": "GPT-4 extracted and matched review points. Human and LLM review pairs shared a mean of 3.67 points (standard deviation 1.58). Pairs of human reviews shared 3.05 points (standard deviation 1.56).",
+        "quote": "The average overlap between human reviewers is 3.05, with a standard deviation of 1.56, which indicates a slight consensus among human reviewers about specific aspects of the papers they reviewed. The average overlap between human reviewers and the LLM is 3.67, with a standard deviation of 1.58, which is higher than the human-human average",
+        "page": "29"
+      },
+      {
+        "id": "E-F13",
+        "type": "EVD",
+        "source_id": "F13",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q6"],
+        "supports_EVD": [],
+        "statement": "The study compared sets of shared points from human and LLM review pairings. Mean weighted Jaccard similarity was 0.214 across pairs of these sets, not across pairs of individual reviews.",
+        "quote": "The average weighted Jaccard similarity across all pairs is 0.214.",
+        "page": "29"
+      },
+      {
+        "id": "E-F14",
+        "type": "EVD",
+        "source_id": "F14",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q9"],
+        "supports_EVD": [],
+        "statement": "On Papers with Reviews, users rated automated review quality from 5 to 7 on a 1 to 7 scale. A score of 6 was most common (about 0.54 of ratings). The response count was not reported.",
+        "quote": "The histogram shows the distribution of human feedback scores collected from the site Papers with Reviews. The scores range from 5 to 7, indicating that most reviews are rated very good to exceptional.",
+        "page": "11"
+      }
+    ]
+  }
+}

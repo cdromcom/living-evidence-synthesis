@@ -1,0 +1,94 @@
+{
+  "ratings": [
+    {
+      "signal": "effect-size",
+      "rating": "addressed",
+      "page": 6,
+      "quote_start": "For PRISMA, individual LLM accuracies ranged from",
+      "quote_end": "(Table 2, Fig 2, Supplementary Figs 7-21).",
+      "locator": "Results, §3.1.2; Table 2",
+      "reason": "The study reports the magnitude of agreement with human consensus as percentages and Cohen’s kappa, with 95% confidence intervals in Tables 2 and 3."
+    },
+    {
+      "signal": "spin",
+      "rating": "addressed",
+      "page": 1,
+      "quote_start": "Human–AI collaboration may reduce workload for the second",
+      "quote_end": "but not for complex tasks such as PRECIS-2.",
+      "locator": "Abstract, Conclusion",
+      "reason": "The abstract and conclusion frame workload reduction as possible rather than demonstrated, and the limitations explicitly state that no actual time savings were measured."
+    },
+    {
+      "signal": "code-check",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "Codes and data are openly available on GitHub",
+      "quote_end": "Codes and data are openly available on GitHub [29].",
+      "locator": "Methods, §2.3.3",
+      "reason": "The analysis code and data are shared, but the paper does not report a check of the analysis code."
+    },
+    {
+      "signal": "tripod-5c",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "none",
+      "locator": "Methods, §2.1 and Table 1",
+      "reason": "Table 1 dates the model queries, but the paper does not state the period covered by the benchmark publications or when the human reference ratings were collected."
+    },
+    {
+      "signal": "tripod-5e",
+      "rating": "fully",
+      "page": 8,
+      "quote_start": "Claude-3-Opus could persistently not process 3 of 112",
+      "quote_end": "Anthropic’s content filtering policy or being too long.",
+      "locator": "Results, §3.3; Tables 2–3; Discussion, §4.1",
+      "reason": "The paper reports failed queries, retries, missing human ratings, and exclusions through the analysis denominators, and discusses how the predominance of pragmatic trials may affect the unadjusted PRECIS-2 results."
+    },
+    {
+      "signal": "tripod-6b",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "All application programming interface (API) queries were performed",
+      "quote_end": "to allow the highest possible intrarater reliability.",
+      "locator": "Methods, §§2.2 and 2.3.2; Table 1; Box 1",
+      "reason": "The paper identifies the released model versions and APIs and describes how the models were used off the shelf with task-specific prompts and a temperature of zero."
+    },
+    {
+      "signal": "tripod-7d",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "In case humans raters 1 and 2 rated differently,",
+      "quote_end": "item and agreed on a consensus on equal terms.",
+      "locator": "Methods, §2.1",
+      "reason": "The paper describes the raters’ expertise, their independent assessments, and how they resolved subjective disagreements through discussion and consensus."
+    },
+    {
+      "signal": "tripod-8a",
+      "rating": "fully",
+      "page": 6,
+      "quote_start": "Give a score X from 1 (very explanatory)",
+      "quote_end": "to assess a specific domain, report \"Score: [NA]\".",
+      "locator": "Box 1, user prompt, step 3; Methods, §2.1",
+      "reason": "The paper identifies the published rating instruments, describes their response scales, and provides scoring instructions in Box 1 and prompt templates in the supplement."
+    },
+    {
+      "signal": "tripod-16a",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "For reporting and methodological rigor, we used human assessments",
+      "quote_end": "(data kindly shared by Cullis and colleagues) [14].",
+      "locator": "Methods, §2.1; Results, §3.3 and Tables 2–3",
+      "reason": "The paper reports the starting publication and item counts, identifies processing failures by model, and gives denominators and retained or deferred counts for the analyses."
+    },
+    {
+      "signal": "tripod-18",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "none",
+      "locator": "Methods, §2.2 and Table 1",
+      "reason": "The paper identifies the versions tested and notes that later GPT-4 releases had different capabilities, but does not report whether any tested model changed or drifted during the study."
+    }
+  ]
+}

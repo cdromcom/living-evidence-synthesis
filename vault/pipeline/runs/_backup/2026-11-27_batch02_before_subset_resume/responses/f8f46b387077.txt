@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F3",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": true,
+      "overall": "cannot_verify",
+      "unseen": "The query-type column headers and the identification of BM25 as the first-stage retriever.",
+      "reason": "All quoted values match the visible rows, and the rightmost column leads on every metric, but the missing headers prevent verifying which query type each column represents."
+    }
+  ]
+}

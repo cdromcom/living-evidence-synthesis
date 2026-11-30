@@ -1,0 +1,8 @@
+```json
+{
+  "who_is_right": "unclear",
+  "failure_type": "value_outside_shown_passage",
+  "reason": "The reframed question adds \"simulated\" reviewer expertise and \"LLM-generated peer reviews\", which the passage never states; the passage only says \"impact of reviewer expertise levels\" and \"fairness in human reviews\", though the contrast with \"human reviews\" suggests the paper is about LLM reviewers, so the added framing is probably supported elsewhere in the paper.",
+  "fix": "Send the abstract or title to the verifier so it can see the LLM-reviewer context, or rewrite the question to drop \"simulated\" and \"LLM-generated\" if that context is not shown."
+}
+```

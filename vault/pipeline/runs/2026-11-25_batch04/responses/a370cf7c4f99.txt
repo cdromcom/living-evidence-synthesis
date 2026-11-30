@@ -1,0 +1,7 @@
+Q004 asks in which tasks the approach works better, which is a scoping question about where. Q010 asks whether it works better at all, a yes or no question. They share the same subject, comparison and outcome, but the question type differs. Q004 presupposes that it can outperform and asks which tasks. Q010 asks if it can. They are closely related but not identical. The instructions say subtle differences mean do not merge, so I split them.
+
+{"subgroups":[{"members":["Q004"],"unified_question":"In which evidence appraisal tasks can human–AI collaboration outperform traditional human consensus in efficiency?","relation":"related","reason":"It asks which specific tasks show an efficiency gain, which is a narrower and different question from whether a gain exists at all."}],"note":"see next"}
+
+Correction, here is the final object with every question placed:
+
+{"subgroups":[{"members":["Q004"],"unified_question":"In which evidence appraisal tasks can human–AI collaboration outperform traditional human consensus in efficiency?","relation":"related","reason":"It asks which tasks show an efficiency gain, not whether a gain exists overall."},{"members":["Q010"],"unified_question":"Can human–AI collaboration outperform traditional human consensus in efficiency for evidence appraisal?","relation":"related","reason":"It asks a general yes or no question about efficiency, not which tasks benefit."}]}

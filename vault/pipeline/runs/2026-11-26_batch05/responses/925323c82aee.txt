@@ -1,0 +1,8 @@
+```json
+{
+  "who_is_right": "extraction_correct",
+  "failure_type": "verifier_too_strict",
+  "reason": "The Timeframe slot \"2022-2023 conference submissions\" follows directly from the passage's \"1,000 papers from the NeurIPS 23, ICLR 22, and ICLR 23 submissions\", so the low score (liquid 0.42) most likely came from requiring the full years \"2022\"/\"2023\" to appear verbatim; Sonnet's reason about GPT-4o-mini and 20 runs concerns other slots, not Timeframe.",
+  "fix": "Add a line to the timeframe check instruction saying that conference-year abbreviations such as \"ICLR 22\" or \"NeurIPS 23\" count as stating the year, and tell verifiers to judge only the slot named in WHAT WAS CHECKED."
+}
+```

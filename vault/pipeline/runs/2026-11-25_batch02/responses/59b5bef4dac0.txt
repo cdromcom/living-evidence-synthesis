@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F15",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The referenced figures and the LLM's review text are not shown.",
+      "reason": "The highlighted text gives the original score of 7 and all five reduced scores as stated, and explicitly reports that the LLM detected the flipped inequality in the proof of Theorem 3."
+    }
+  ]
+}

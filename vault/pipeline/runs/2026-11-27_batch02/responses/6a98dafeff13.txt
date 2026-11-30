@@ -1,0 +1,125 @@
+{
+  "nodes": [
+    {
+      "id": "E-F1",
+      "type": "EVD",
+      "source_id": "F1",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q3", "Q-Q5"],
+      "supports_EVD": [],
+      "statement": "GAR reviewing 200 OpenReview research reports ranked first ahead of human reviewers and four AI systems in pairwise judgments by GPT-4o, called GPT-4 in Table 1 (Bradley-Terry score: 0.684 vs. 0.523 for humans).",
+      "quote": "GAR leads with a score of 0.684, outperforming the human reviewer at 0.523.",
+      "page": "11"
+    },
+    {
+      "id": "E-F2",
+      "type": "EVD",
+      "source_id": "F2",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q3", "Q-Q5"],
+      "supports_EVD": [],
+      "statement": "GAR reviewing 200 OpenReview research reports beat human reviewers and four AI systems in GPT-4 pairwise judgments (win rates: 0.56 vs. humans; 0.62 vs. AI-Scientist; 0.65 vs. ReviewerGPT; 0.77 vs. AI-Review; 0.80 vs. OpenReviewer).",
+      "quote": "Figure 2: Win rates between six types of reviews (five LLM-generated and a human reviewer) based on GPT-4 preferences.",
+      "page": "10"
+    },
+    {
+      "id": "E-F3",
+      "type": "EVD",
+      "source_id": "F3",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q3", "Q-Q5"],
+      "supports_EVD": [],
+      "statement": "GAR reviewing 200 OpenReview research reports ranked just ahead of human reviewers and above four AI systems in pairwise judgments by 5 human experts (Bradley-Terry score: 0.143 vs. 0.112 for humans).",
+      "quote": "Similarly with LLM preferences, GAR achieves a top score of 0.143, higher than the human reviewers.",
+      "page": "11"
+    },
+    {
+      "id": "E-F4",
+      "type": "EVD",
+      "source_id": "F4",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q4", "Q-Q5"],
+      "supports_EVD": [],
+      "statement": "GAR> used a score threshold of 6 to predict acceptance for 1,000 research reports per NeurIPS and ICLR dataset, beating AI-Scientist and a historical human benchmark (mean F1 score: 0.66 vs. 0.54 vs. 0.49).",
+      "quote": "Our method outperforms previous state-of-the-art methods, including AI-Scientist (0.54) with an average f1 score of 0.66.",
+      "page": "11"
+    },
+    {
+      "id": "E-F5",
+      "type": "EVD",
+      "source_id": "F5",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q4", "Q-Q5"],
+      "supports_EVD": [],
+      "statement": "GAR> led GAR and a historical human benchmark in predicting acceptance for 1,000 NeurIPS 2023 research reports, but GAR trailed humans on balanced accuracy (balanced accuracy: 0.68 vs. 0.64 vs. 0.66; F1 score: 0.62 vs. 0.61 vs. 0.49).",
+      "quote": "GAR> 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05",
+      "page": "12"
+    },
+    {
+      "id": "E-F6",
+      "type": "EVD",
+      "source_id": "F6",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q4", "Q-Q5"],
+      "supports_EVD": [],
+      "statement": "GAR> predicting acceptance for 1,000 ICLR 2022 research reports beat GAR and a historical human benchmark (balanced accuracy: 0.71 vs. 0.68 vs. 0.66; F1 score: 0.67 vs. 0.66 vs. 0.49).",
+      "quote": "GAR> 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05",
+      "page": "12"
+    },
+    {
+      "id": "E-F7",
+      "type": "EVD",
+      "source_id": "F7",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q4", "Q-Q5"],
+      "supports_EVD": [],
+      "statement": "GAR> predicting acceptance for 1,000 ICLR 2023 research reports beat GAR and a historical human benchmark (balanced accuracy: 0.70 vs. 0.66 vs. 0.66; F1 score: 0.69 vs. 0.60 vs. 0.49).",
+      "quote": "GAR> 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05",
+      "page": "12"
+    },
+    {
+      "id": "E-F12",
+      "type": "EVD",
+      "source_id": "F12",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q2", "Q-Q6"],
+      "supports_EVD": [],
+      "statement": "GAR predicting acceptance for NeurIPS and ICLR research reports got higher balanced accuracy with expert than with other fixed personas, but experts trailed intermediate personas with the threshold on ICLR 22 (F1 score: 0.63 vs. 0.64).",
+      "quote": "Table 6: Performance for predicting the acceptance of manuscripts with varying levels of review expertise.",
+      "page": "14"
+    },
+    {
+      "id": "E-F13",
+      "type": "EVD",
+      "source_id": "F13",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q3", "Q-Q5"],
+      "supports_EVD": [],
+      "statement": "GAR scoring 1,000 ICLR 2023 research reports correlated more closely with human scores than four other AI reviewers did (Pearson correlation: 0.72 for soundness; 0.78 for presentation; 0.62 for contribution).",
+      "quote": "Pearson correlation coefficients were calculated to measure the alignment of scores between human and LLM reviewers.",
+      "page": "14"
+    },
+    {
+      "id": "E-F14",
+      "type": "EVD",
+      "source_id": "F14",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q3", "Q-Q5"],
+      "supports_EVD": [],
+      "statement": "GAR reviewing NeurIPS and ICLR research reports scored higher for human-likeness than all four AI baselines in GPT-4o ratings (5-point scale: 3.89 for NeurIPS; 4.02 for ICLR 22; 3.99 for ICLR 23).",
+      "quote": "GAR 3.89 ± 0.11* 4.02 ± 0.10* 3.99 ± 0.09*",
+      "page": "15"
+    },
+    {
+      "id": "E-F15",
+      "type": "EVD",
+      "source_id": "F15",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q3", "Q-Q5"],
+      "supports_EVD": [],
+      "statement": "GAR reviews mentioned research implications and requests for more datasets more often than human reviews, but missing citations and novelty less often (log frequency ratios: 0.3; 0.13; -0.11; -0.33, respectively).",
+      "quote": "However, GAR underrepresents aspects such as Missing Citations (-0.11) and Novelty (-0.33), suggesting a more cautious focus on experimental and technical aspects over broad or less measurable categories.",
+      "page": "16"
+    }
+  ]
+}

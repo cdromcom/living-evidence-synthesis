@@ -1,0 +1,270 @@
+{
+  "checks": [
+    {
+      "node": "E-F3",
+      "claims": [
+        {"claim": "Five LLMs were evaluated on PRECIS-2 across 56 randomized trials against human consensus.", "verdict": "supported", "words": "56 randomized controlled trials from the PragMeta database (9 PRECIS-2 domains, up to 504 ratings)"},
+        {"claim": "GPT-4 had the lowest agreement (38%) and GPT-3.5 the highest (55%).", "verdict": "supported", "words": "193/504 (38%, 33%–43%); 265/486 (55%, 50%–58%)"},
+        {"claim": "Model weighted Cohen’s κ ranged from 0.01 to 0.12.", "verdict": "supported", "words": "(2) Claude-2 0.01 (−0.08 to 0.08); (2) Claude-3-Opus 0.12 (0.06–0.19)"},
+        {"claim": "Human Rater 1 reached 75% agreement and weighted κ=0.57.", "verdict": "supported", "words": "379/504 (75%, 70%–80%); 0.57 (0.48–0.65)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F4",
+      "claims": [
+        {"claim": "Claude-3-Opus had the highest mean agreement and κ across PRISMA, AMSTAR and PRECIS-2: 63% and 0.40.", "verdict": "supported", "words": "The best average accuracy was achieved by Claude-3-Opus (63%); This ranking is also reflected by their average kappas: 0.40, 0.30, 0.31, 0.27, and 0.24, respectively."},
+        {"claim": "Claude-2 and GPT-4 averaged 59%, and Mixtral-8x22B and GPT-3.5 averaged 57%.", "verdict": "supported", "words": "followed by Claude-2 (59%), GPT-4 (59%), Mixtral-8x22B (57%), and GPT-3.5 (57%)."},
+        {"claim": "The other four models had mean κ values from 0.24 to 0.31.", "verdict": "supported", "words": "0.40, 0.30, 0.31, 0.27, and 0.24, respectively."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F2",
+      "claims": [
+        {"claim": "Five LLMs were evaluated on AMSTAR across 112 systematic reviews against human consensus.", "verdict": "supported", "words": "112 systematic reviews and meta-analyses in pediatric surgery (11 AMSTAR items, up to 1232 ratings)"},
+        {"claim": "Agreement ranged from 53% for GPT-3.5 to 74% for Claude-3-Opus.", "verdict": "supported", "words": "652/1232 (53%, 50%–56%); 888/1199 (74%, 72%–76%)"},
+        {"claim": "Model Cohen’s κ ranged from 0.27 to 0.56.", "verdict": "supported", "words": "(2) GPT-3.5 0.27 (0.22–0.32); (2) Claude-3-Opus 0.56 (0.52–0.60)"},
+        {"claim": "Human Rater 1 reached 89% agreement and κ=0.80.", "verdict": "supported", "words": "(1) Human Rater 1 0.80 (0.76–0.83) 1096/1232 (89%, 87%–91%)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F1",
+      "claims": [
+        {"claim": "Five LLMs were evaluated on PRISMA across 112 systematic reviews against human consensus.", "verdict": "supported", "words": "112 systematic reviews and meta-analyses in pediatric surgery (27 PRISMA items, up to 3024 ratings)"},
+        {"claim": "Agreement ranged from 63% for GPT-3.5 to a rounded 70% for both Claude-3-Opus and Claude-2.", "verdict": "supported", "words": "1868/2943 (63%, 62%–66%); 2073/2943 (70%, 68%–72%); 2116/3024 (70%, 68%–72%)"},
+        {"claim": "Model Cohen’s κ ranged from 0.40 to 0.51.", "verdict": "supported", "words": "(2) GPT-3.5 0.40 (0.37–0.44); (2) Claude-3-Opus 0.51 (0.47–0.55); (2) Claude-2 0.51 (0.47–0.55)"},
+        {"claim": "Human Rater 1 reached 89% agreement and κ=0.81.", "verdict": "supported", "words": "2686/3024 (89%, 87%–90%); 0.81 (0.78–0.83)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F11",
+      "claims": [
+        {"claim": "The two human raters agreed with the PRISMA consensus 89% and 90% of the time, respectively.", "verdict": "supported", "words": "Accuracies of human raters 1 and 2 were 89% and 90% for PRISMA"},
+        {"claim": "All five named LLMs had lower agreement, ranging from 63% to 70%.", "verdict": "supported", "words": "Claude-3-Opus … (70%, 68%–72%); Claude-2 … (70%, 68%–72%); GPT-4 … (69%, 66%–71%); GPT-3.5 … (63%, 62%–66%); Mixtral-8x22B … (64%, 61%–67%)"},
+        {"claim": "The best LLM Cohen’s κ was 0.51 versus 0.81 for Rater 1.", "verdict": "supported", "words": "0.51 (0.47–0.55); 0.81 (0.78–0.83)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F12",
+      "claims": [
+        {"claim": "Both human raters achieved 89% agreement with AMSTAR consensus in the 112-review pediatric surgery dataset.", "verdict": "partly", "words": "89% and 89% for AMSTAR; Table 2 footnote a notes Human Rater 2 ratings were missing for 15 publications on AMSTAR."},
+        {"claim": "Rater 1 agreed on 1096 of 1232 ratings and had Cohen’s κ=0.80.", "verdict": "supported", "words": "(1) Human Rater 1 0.80 (0.76–0.83) 1096/1232 (89%, 87%–91%)"},
+        {"claim": "The human results provide a benchmark for comparison with the LLMs.", "verdict": "supported", "words": "Agreement with human consensus"}
+      ],
+      "overall": "minor",
+      "fix": "Say 'in the 112-review dataset' and note that Rater 2 lacked ratings for 15 reviews, so the two 89% values do not imply identical coverage."
+    },
+    {
+      "node": "E-F13",
+      "claims": [
+        {"claim": "On PRECIS-2 for randomized trials, the two human raters reached 75% and 73% agreement with consensus.", "verdict": "supported", "words": "379/504 (75%, 70%–80%); 73% for PRECIS-2, respectively"},
+        {"claim": "All five named LLMs had lower agreement, ranging from 38% to 55%.", "verdict": "supported", "words": "Claude-3-Opus … (45%, 40%–49%); Claude-2 … (44%, 39%–49%); GPT-4 … (38%, 33%–43%); GPT-3.5 … (55%, 50%–58%); Mixtral-8x22B … (48%, 43%–54%)"},
+        {"claim": "The best LLM weighted κ was 0.12 versus 0.57 for Rater 1.", "verdict": "supported", "words": "0.12 (0.06–0.19); 0.57 (0.48–0.65)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F14",
+      "claims": [
+        {"claim": "PRISMA human inter-rater agreement was 91%, with Cohen’s κ=0.84.", "verdict": "supported", "words": "2384/2619 (91%, 89%–93%); 0.84 (0.80–0.88)"},
+        {"claim": "Repeat agreement for Claude-2 (89%), GPT-4 (90%) and GPT-3.5 (94%) was similar to human inter-rater agreement.", "verdict": "supported", "words": "2695/3024 (89%, 87%–91%); 677/756 (90%, 85%–93%); 2762/2943 (94%, 92%–96%); intrarater reliability of LLMs was similar to human inter-rater-reliability for Claude-2, GPT-4, and GPT-3.5"},
+        {"claim": "Claude-3-Opus (80%) and Mixtral-8x22B (67%) had lower repeat agreement.", "verdict": "supported", "words": "2318/2889 (80%, 78%-82%); 1997/2997 (67%, 63%–70%); but worse for Claude-3-Opus and Mixtral-8x22B"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F15",
+      "claims": [
+        {"claim": "AMSTAR human inter-rater agreement was 88%, with Cohen’s κ=0.77.", "verdict": "supported", "words": "0.77 (0.72–0.82)a 936/1067 (88%, 85%–90%)a"},
+        {"claim": "Claude-2 repeat agreement was higher at 94%.", "verdict": "supported", "words": "1163/1232 (94%, 92%–96%); For AMSTAR, it was better than humans for Claude-2"},
+        {"claim": "GPT-4 (89%) and GPT-3.5 (87%) were similar to the human comparator.", "verdict": "supported", "words": "274/308 (89%, 83%–94%); 1067/1232 (87%, 83%–90%); similar for GPT-4 and GPT-3.5"},
+        {"claim": "Claude-3-Opus (80%) and Mixtral-8x22B (64%) were lower.", "verdict": "supported", "words": "947/1177 (80%, 78%–83%); 784/1221 (64%, 60%–68%); but worse for Claude-3-Opus and Mixtral-8x22B"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F16",
+      "claims": [
+        {"claim": "PRECIS-2 human inter-rater agreement was 57%, with weighted Cohen’s κ=0.29.", "verdict": "supported", "words": "288/504 (57%, 51%–63%); 0.29 (0.20–0.37)"},
+        {"claim": "Claude-3-Opus (72%), Claude-2 (76%) and GPT-3.5 (78%) had higher repeat agreement.", "verdict": "supported", "words": "364/504 (72%, 68%–77%); 384/504 (76%, 71%–81%); 370/477 (78%, 71%–84%)"},
+        {"claim": "GPT-4 at 63% was more consistent than the two humans.", "verdict": "partly", "words": "80/126 (63%, 52%–75%); 288/504 (57%, 51%–63%); 0.68 (0.52–0.80); 0.29 (0.20–0.37)"},
+        {"claim": "Mixtral-8x22B (61%) had similar reliability.", "verdict": "supported", "words": "305/504 (61%, 54%–67%); and similar for Mixtral-8x22B (Table 2)."}
+      ],
+      "overall": "minor",
+      "fix": "For GPT-4, distinguish the higher percentage point estimate, whose CI overlapped the human CI, from the higher weighted κ. GPT-4 repeatability was assessed on a 25% subsample."
+    },
+    {
+      "node": "E-F17",
+      "claims": [
+        {"claim": "Publication-level and item-level median agreement and deferral fractions were similar to pooled results across the three tools and evaluation approaches.", "verdict": "supported", "words": "In all cases, median agreements with human consensus and deferring fractions for individual publications and for individual items were very similar to the overall metrics (Supplementary Figures 1-51)."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F18",
+      "claims": [
+        {"claim": "Mixtral-8x22B was cheapest at a median $0.012 per paper; GPT-4 was most expensive at $1.15 per paper.", "verdict": "supported", "words": "Mixtral-8x22B was the most affordable model with a median of $1.20 per 100 papers and GPT-4 the most expensive one with a median of $115.00."},
+        {"claim": "The other median API costs per paper were $0.06 for GPT-3.5, $0.19 for Claude-2 and $0.40 for Claude-3-Opus.", "verdict": "supported", "words": "0.06 (0.03-0.10); 0.19 (0.09-0.81); 0.40 (0.14-0.78)"},
+        {"claim": "Response times ranged from roughly 10 seconds for GPT-3.5 to 2 minutes for GPT-4.", "verdict": "supported", "words": "Model response speeds were ranging from ~10 seconds (GPT-3.5) to 2 minutes (GPT-4) per paper (Table 1)."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F19",
+      "claims": [
+        {"claim": "Claude-2 processed every publication.", "verdict": "supported", "words": "Claude-2 was able to process all publications."},
+        {"claim": "Claude-3-Opus and GPT-4 each failed on 3 of 112 publications, and Mixtral-8x22B failed on 1 of 112.", "verdict": "partly", "words": "3 of 112 (2.7%) publications for PRISMA and AMSTAR; GPT-4 could not process 3 lengthy publications (2.7%) for PRISMA and AMSTAR combined; Mixtral-8x22B could persistently not process 1/112 publications (1%) for PRISMA and AMSTAR."},
+        {"claim": "GPT-3.5 failed on 3 of 112 PRISMA publications and 2 of 56 PRECIS-2 publications.", "verdict": "supported", "words": "GPT-3.5 could persistently not process 3 of 112 publications (2.7%) for PRISMA and 2 of 56 publications (3.6%) for PRECIS-2."},
+        {"claim": "Three models required reprompting for up to 13% of publications.", "verdict": "supported", "words": "Claude-3-Opus, GPT-3.5, and Mixtral-8x22B had to be reprompted several times for up to 13% of publications until success."}
+      ],
+      "overall": "minor",
+      "fix": "Specify that the Claude-3-Opus, GPT-4 and Mixtral-8x22B failure counts were for PRISMA and AMSTAR."
+    },
+    {
+      "node": "E-F20",
+      "claims": [
+        {"claim": "The median numbers of quotes per paper were 14 for PRISMA, 7 for AMSTAR and 10 for PRECIS-2.", "verdict": "supported", "words": "a median of 14 quotes (range 5-17) were provided per publication; a median of 7 quotes (range 4-8) were provided per publication; a median of 10 quotes (range 9-10) were provided per publication"},
+        {"claim": "Quotes were 99% similar to the original text.", "verdict": "partly", "words": "The median quote similarity with the original full text was 99%"},
+        {"claim": "Claude-3-Opus, Claude-2 and Mixtral-8x22B sometimes quoted the briefings instead of the assessed article.", "verdict": "supported", "words": "Claude-3-Opus, Claude-2, and Mixtral-8x22B sometimes quoted from the provided briefings instead of the full text to be assessed"}
+      ],
+      "overall": "minor",
+      "fix": "State explicitly that 99% was the median quote similarity, not the similarity of every quote."
+    },
+    {
+      "node": "C-C1",
+      "claims": [
+        {"claim": "Individual LLMs performed worse than human raters on PRISMA, AMSTAR and PRECIS-2.", "verdict": "supported", "words": "Individual LLMs performed significantly worse than humans for all three evidence appraisal tools."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C2",
+      "claims": [
+        {"claim": "LLMs performed best on PRISMA reporting, followed by AMSTAR methodological rigor.", "verdict": "partly", "words": "They generally performed best for reporting assessment with PRISMA, followed by the assessment of systematic review methodological rigor with AMSTAR."},
+        {"claim": "Performance was poor on PRECIS-2 trial pragmatism.", "verdict": "supported", "words": "For the assessment of clinical trial pragmatism through PRECIS-2, the accuracy was poor and not useful in research practice."},
+        {"claim": "The authors attribute the pattern to increasing task complexity as a likely explanation.", "verdict": "supported", "words": "This graded performance likely reflects the increasing complexity between these tasks."}
+      ],
+      "overall": "minor",
+      "fix": "Use 'generally performed best on PRISMA' because some individual models scored higher on AMSTAR than on PRISMA."
+    },
+    {
+      "node": "C-C3",
+      "claims": [
+        {"claim": "Newer and larger LLMs did not always perform better.", "verdict": "supported", "words": "This highlights that newer and larger LLMs do not always perform better"},
+        {"claim": "Open-source Mixtral-8x22B performed better on average than proprietary GPT-3.5.", "verdict": "partly", "words": "Of note, the fully open source Mixtral-8x22B on average performed better than the proprietary GPT-3.5.; Mixtral-8x22B (57%), and GPT-3.5 (57%)."}
+      ],
+      "overall": "minor",
+      "fix": "Specify the metric: Mixtral-8x22B had higher mean κ (0.27 vs 0.24), while both models had 57% mean agreement after rounding."
+    },
+    {
+      "node": "C-C4",
+      "claims": [
+        {"claim": "Combined LLMs matched human performance only at high consistency thresholds and on a small retained subset.", "verdict": "partly", "words": "At the highest consistency-thresholds, performance reached that of human raters, albeit only for few responses due to very high deferring fractions"},
+        {"claim": "The tested combined-model approach was insufficient for standalone appraisal.", "verdict": "supported", "words": "individual and combined LLMs with our prompts are not yet good enough to be used alone in these evidence appraisals"}
+      ],
+      "overall": "minor",
+      "fix": "Say agreement estimates were comparable to those of individual human raters on the retained items at high thresholds. Overlapping confidence intervals do not establish equivalence."
+    },
+    {
+      "node": "C-C5",
+      "claims": [
+        {"claim": "Pairing a first human rater with an LLM may reduce the second rater’s workload on PRISMA and AMSTAR while retaining high agreement.", "verdict": "supported", "words": "Pairing a first human rater with an LLM as human–AI collaboration may reduce workload for the second human rater for the assessment of reporting (PRISMA) and methodological rigor (AMSTAR) while maintaining very high accuracy"},
+        {"claim": "The same benefit was not shown for the more complex PRECIS-2 appraisal.", "verdict": "supported", "words": "but not for more complex tasks such as assessing pragmatism of clinical trials (PRECIS-2)."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C6",
+      "claims": [
+        {"claim": "The authors recommend prospective, preregistered testing of human–AI PRISMA and AMSTAR appraisal against traditional consensus.", "verdict": "supported", "words": "they should be evaluated prospectively against a traditional consensus process within the workflow of a new review with a preregistered protocol in a confirmatory fashion"},
+        {"claim": "Human time on task should be measured to verify efficiency gains.", "verdict": "supported", "words": "Time on task should be recorded precisely to allow quantification of efficiency and potential time savings."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V1",
+      "claims": [
+        {"claim": "The benchmark datasets are public, so training contamination cannot be ruled out.", "verdict": "supported", "words": "the human consensus benchmark datasets are publicly available online as tabular files; there is a general concern about ''train/test contamination'' or ''data leakage''"},
+        {"claim": "Prospective replication with new consensus data would eliminate that risk.", "verdict": "supported", "words": "only prospective replication of these results with new human consensus datasets would eliminate the risk of train/test contamination."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V2",
+      "claims": [
+        {"claim": "The PRECIS-2 dataset contained mostly pragmatic trials and few explanatory trials.", "verdict": "supported", "words": "the dataset used in this study to assess PRECIS-2 contains mostly pragmatic trials and few explanatory ones."},
+        {"claim": "The apparent superiority of GPT-3.5 and Mixtral-8x22B over larger models may reflect the imbalance.", "verdict": "partly", "words": "A more balanced dataset could complement the current findings and challenge the surprising superiority of GPT-3.5 and Mixtral-8x22B compared to larger models."}
+      ],
+      "overall": "minor",
+      "fix": "Specify that the advantage was in raw percentage agreement, not necessarily weighted κ: Claude-3-Opus had the highest model weighted κ."
+    },
+    {
+      "node": "V-V3",
+      "claims": [
+        {"claim": "The study used older PRISMA and AMSTAR versions, and results might only partly generalize to PRISMA 2020 and AMSTAR-2.", "verdict": "supported", "words": "2 of the 3 tools used have seen updates in recent years: PRISMA 2020 [33] and AMSTAR-2 [34], meaning the current results might only partly apply to them."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V4",
+      "claims": [
+        {"claim": "All tested LLMs except Claude-3-Opus used text-only inputs and could not see figures, flowcharts or image-based tables.", "verdict": "supported", "words": "except Claude-3-Opus, the LLMs used could only process text and were blind to images. Figures potentially relevant for PRISMA, AMSTAR, and PRECIS-2 include flowcharts and sometimes tables are also presented as images."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V5",
+      "claims": [
+        {"claim": "The consensus came from only two human experts per dataset and should not be treated as ground truth.", "verdict": "supported", "words": "the presented datasets contain ratings from only two human experts, whereas a higher number would make the human consensus more robust and eventually approximate a ''ground truth''—a strong term which cannot be claimed for the presented datasets."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V6",
+      "claims": [
+        {"claim": "The datasets did not record human appraisal or consensus time.", "verdict": "supported", "words": "the presented datasets do not contain information on how long it took the human raters to assess each publication and item individually and how long the consensus process took"},
+        {"claim": "Actual time savings cannot be quantified from these data.", "verdict": "supported", "words": "This means the efficiency and potential time savings cannot be quantified."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V7",
+      "claims": [
+        {"claim": "Differences in prompts complicate direct comparisons between individual models.", "verdict": "supported", "words": "While differences in the prompts used complicate comparisons between individual LLMs, averaging their performance nevertheless gives a broad overview:"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V8",
+      "claims": [
+        {"claim": "GPT-4 was run in duplicate on only 25% of publications because of cost.", "verdict": "supported", "words": "GPT-4 [only 25% of publications, due to high cost]"},
+        {"claim": "Human Rater 2 lacked PRISMA and AMSTAR ratings for 15 publications.", "verdict": "supported", "words": "Human Rater 2 was missing ratings for 15 publications on PRISMA and AMSTAR."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    }
+  ]
+}

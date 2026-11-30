@@ -1,0 +1,168 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "page": 4,
+      "quote_start": "The evaluators were asked which of the two reviews",
+      "quote_end": "through a series of one-on-one comparisons.",
+      "locator": "Section 3",
+      "confidence": "medium"
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "high-risk",
+      "page": 5,
+      "quote_start": "Inspired by autoevaluation we repeat our evaluation using GPT-4",
+      "quote_end": "(Angelopoulos, Duchi, and Zrnic 2023) of the BT coefficients.",
+      "locator": "Section 3",
+      "confidence": "high"
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "page": 4,
+      "quote_start": "To evaluate the quality of the LLM-generated reviews, five",
+      "quote_end": "The human reviews were obtained from OpenReview submissions.",
+      "locator": "Section 3",
+      "confidence": "high"
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "high-risk",
+      "page": 5,
+      "quote_start": "Once the BT coefficients ξ are estimated, competitors are",
+      "quote_end": "of reviewer for our results are shown in Table 1.",
+      "locator": "Section 3, Table 1",
+      "confidence": "high"
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "high-risk",
+      "page": 2,
+      "quote_start": "The supplementary materials consist of 20 Appendices including dataset",
+      "quote_end": "review questions and scores, evaluation results, and code.",
+      "locator": "Section 1",
+      "confidence": "medium"
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "Each paper was randomly assigned two reviewers from the",
+      "quote_end": "The human reviews were obtained from OpenReview submissions.",
+      "locator": "Section 3",
+      "confidence": "medium"
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "To evaluate the quality of the LLM-generated reviews, five",
+      "quote_end": "with two anonymous reviews for each paper.",
+      "locator": "Section 3",
+      "confidence": "high"
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "not-addressed",
+      "page": 38,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Appendix N",
+      "confidence": "high"
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "addressed",
+      "page": 13,
+      "quote_start": "P1, P2, P3, P4, P5 ablate the increasing",
+      "quote_end": "documents used in the GPT-4 context prompt.",
+      "locator": "Appendix D, Figure 14",
+      "confidence": "medium"
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "partial",
+      "page": 13,
+      "quote_start": "Figure 14 shows the average and standard deviation scores",
+      "quote_end": "and significance, overall recommendation score, and confidence.",
+      "locator": "Appendix D, Figure 14",
+      "confidence": "medium"
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "not-addressed",
+      "page": 14,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Appendix E",
+      "confidence": "high"
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "not-addressed",
+      "page": 4,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Section 3",
+      "confidence": "high"
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "not-addressed",
+      "page": 4,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Section 3",
+      "confidence": "high"
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "not-justified",
+      "page": 4,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Section 3",
+      "confidence": "high"
+    },
+    {
+      "signal": "effect-size",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "This work quantifies and ranks reviewers based on observed",
+      "quote_end": "Bradley-Terry (BT) model coefficients, and logistic regression.",
+      "locator": "Section 3",
+      "confidence": "medium"
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "not-addressed",
+      "page": 5,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Section 3",
+      "confidence": "high"
+    },
+    {
+      "signal": "spin",
+      "rating": "not-addressed",
+      "page": 1,
+      "quote_start": "We mitigate the risks of misuse, inflated review scores,",
+      "quote_end": "automated reviews, and evaluating pairwise reviewer preferences.",
+      "locator": "Abstract",
+      "confidence": "medium"
+    },
+    {
+      "signal": "study-type",
+      "rating": "exploratory",
+      "page": 1,
+      "quote_start": "This work develops proof-of-concept LLM reviewing systems that quickly",
+      "quote_end": "deliver consistent, high-quality reviews and evaluate their quality.",
+      "locator": "Abstract",
+      "confidence": "high"
+    }
+  ]
+}
+```

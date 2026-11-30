@@ -1,0 +1,202 @@
+{
+  "checks": [
+    {
+      "node": "E-F4",
+      "claims": [
+        {"claim": "The benchmark used 400 held-out NeurIPS 2024 and ICLR 2025 papers.", "verdict": "supported", "words": "400 held-out papers and their human expert reviews from NeurIPS 2024 and ICLR 2025"},
+        {"claim": "GPT-4o judged pairwise alignment with human expert reviews and favored OpenReviewer against each baseline.", "verdict": "supported", "words": "GPT-4o (2024-11-20) as an LLM-as-a-judge evaluating section-by-section alignment (excluding summary) with human expert reviews; According to the LLM judge, OpenReviewer wins against other LLMs for most papers"},
+        {"claim": "The win rate against GPT-4o was 60%.", "verdict": "supported", "words": "60% against GPT4o"},
+        {"claim": "The win rate against Claude-3.5-Sonnet was 69%.", "verdict": "supported", "words": "Claude-3.5-Sonnet 69% 12% 19% (Figure 2 extraction; the full figure transcription was not text-matched)"},
+        {"claim": "The win rate against Llama-3.1-8B-Instruct was 70%.", "verdict": "supported", "words": "Llama-3.1-8B-Instr. 70% 20% 10% (Figure 2 extraction; the full figure transcription was not text-matched)"},
+        {"claim": "The win rate against Llama-3.1-70B-Instruct was 76%.", "verdict": "supported", "words": "76% against Llama-3.1-70B-Instruct"}
+      ],
+      "overall": "pass",
+      "fix": null
+    },
+    {
+      "node": "E-F2",
+      "claims": [
+        {"claim": "The benchmark used 400 held-out NeurIPS 2024 and ICLR 2025 papers.", "verdict": "supported", "words": "400 held-out papers and their human reviews from NeurIPS 2024 and ICLR 2025"},
+        {"claim": "The outcome was mean absolute error from the mean human recommendation on a 1–10 scale, not percentage error.", "verdict": "supported", "words": "The average error is the average absolute difference between the LLM’s recommendations and the human reviewers’ average recommendation. The extraction specifies a normalized 1 (strong reject) to 10 (strong accept) scale."},
+        {"claim": "OpenReviewer's mean absolute error was 0.96, lower than all four baselines.", "verdict": "supported", "words": "OpenReviewer 55.5 0.96 ± 0.85"},
+        {"claim": "GPT-4o's error was 2.34.", "verdict": "supported", "words": "GPT-4o (2024-11-20) 23.8 2.34 ± 1.17"},
+        {"claim": "Claude-3.5-Sonnet's error was 2.77.", "verdict": "supported", "words": "Claude-3.5-Sonnet 15.5 2.77 ± 1.27"},
+        {"claim": "Llama-3.1-8B-Instruct's error was 2.95.", "verdict": "supported", "words": "Llama-3.1-8B-Instruct 14.0 2.95 ± 1.19"},
+        {"claim": "Llama-3.1-70B-Instruct's error was 3.03.", "verdict": "supported", "words": "Llama-3.1-70B-Instruct 11.5 3.03 ± 1.34"}
+      ],
+      "overall": "pass",
+      "fix": null
+    },
+    {
+      "node": "E-F3",
+      "claims": [
+        {"claim": "The comparison used 400 held-out NeurIPS 2024 and ICLR 2025 papers.", "verdict": "supported", "words": "400 held-out papers and their human reviews from NeurIPS 2024 and ICLR 2025"},
+        {"claim": "OpenReviewer and human reviewers both averaged 5.4 on the 1–10 scale at the reported precision.", "verdict": "supported", "words": "OpenReviewer matches the human reviewers with an average recommendation of 5.4 out of 10"},
+        {"claim": "Llama-3.1-70B-Instruct averaged 6.9, above the human mean.", "verdict": "supported", "words": "Llama-3.1-70B-Instruct 6.9 ± 2.8"},
+        {"claim": "Claude-3.5-Sonnet averaged 7.6, above the human mean.", "verdict": "supported", "words": "Claude-3.5-Sonnet 7.6 ± 1.7"},
+        {"claim": "GPT-4o averaged 7.7, above the human mean.", "verdict": "supported", "words": "GPT-4o (2024-11-20) 7.7 ± 0.8"},
+        {"claim": "Llama-3.1-8B-Instruct averaged 8.1, above the human mean.", "verdict": "supported", "words": "Llama-3.1-8B-Instruct 8.1 ± 1.4"}
+      ],
+      "overall": "pass",
+      "fix": null
+    },
+    {
+      "node": "E-F5",
+      "claims": [
+        {"claim": "The authors collected 36K papers and 141K reviews for OpenReviewer's training corpus.", "verdict": "supported", "words": "we collected a dataset of 36K submitted papers and 141K reviews"},
+        {"claim": "The corpus covers ICLR and NeurIPS editions from 2022 onward in machine learning.", "verdict": "supported", "words": "from the International Conference on Learning Representations (ICLR) and the Conference on Neural Information Processing Systems (NeurIPS), considering editions from 2022 onwards"},
+        {"claim": "Approximately 79K high-confidence reviews remained after length and confidence filtering.", "verdict": "supported", "words": "We filter papers and reviews by length, removing the top and bottom 1% quantile. Finally, we keep only high-confidence reviews. For each venue, we select a reviewer confidence threshold roughly equal to “Confident, but not absolutely certain”. After filtering, approximately 79K reviews are remaining."}
+      ],
+      "overall": "pass",
+      "fix": null
+    },
+    {
+      "node": "E-F6",
+      "claims": [
+        {"claim": "Llama-3.1-8B-Instruct was fully fine-tuned for 3 epochs.", "verdict": "supported", "words": "We full finetune Llama-3.1-8B-Instruct for three epochs"},
+        {"claim": "Fine-tuning used the filtered training set.", "verdict": "supported", "words": "Filtered training set of approximately 79K paper-review pairs"},
+        {"claim": "Training took about 34 hours on 64 NVIDIA A100 80GB GPUs.", "verdict": "supported", "words": "The training process took approximately 34 hours using 64 NVIDIA A100 80GB GPUs."},
+        {"claim": "Inference time and monetary cost per review were not reported.", "verdict": "supported", "words": "Inference latency and monetary cost per review are not reported."}
+      ],
+      "overall": "pass",
+      "fix": null
+    },
+    {
+      "node": "Q-Q1",
+      "claims": [
+        {"claim": "The abstract presents OpenReviewer as an open-source system intended to generate high-quality reviews of ML/AI conference papers.", "verdict": "supported", "words": "We present OpenReviewer, an open-source system for generating high-quality peer reviews of machine learning and AI conference papers."},
+        {"claim": "The paper-level aim can be framed as how well LLMs review research reports without restricting the type of report.", "verdict": "partly", "words": "peer reviews of machine learning and AI conference papers"}
+      ],
+      "overall": "fail",
+      "fix": "Use a scoped title: ‘How well can OpenReviewer generate peer reviews of machine learning and AI conference papers?’"
+    },
+    {
+      "node": "Q-Q2",
+      "claims": [
+        {"claim": "The abstract reports an evaluation on 400 papers and claims OpenReviewer produces more critical and realistic reviews than general-purpose LLMs such as GPT-4 and Claude-3.5.", "verdict": "supported", "words": "Our evaluation on 400 test papers shows that OpenReviewer produces considerably more critical and realistic reviews compared to general-purpose LLMs like GPT-4 and Claude-3.5."},
+        {"claim": "The question title frames the evaluation as a direct comparison of the quality of LLM-generated and human-generated reviews.", "verdict": "partly", "words": "Our evaluation approach for OpenReviewer is based on comparing generated reviews to human reviews. This approach assumes that similarity to human reviews equals quality, which may not always be accurate as the quality control for human-written reviews is limited."}
+      ],
+      "overall": "fail",
+      "fix": "Ask how closely OpenReviewer's reviews align with human reviews compared with general-purpose LLMs; do not frame alignment as a direct quality comparison."
+    },
+    {
+      "node": "Q-Q3",
+      "claims": [
+        {"claim": "The introduction describes OpenReviewer as an open-source system designed for human-like, high-quality reviews of ML/AI papers.", "verdict": "supported", "words": "In this paper, we present OpenReviewer, an open-source system designed to generate human-like, high-quality reviews of machine learning and AI papers."},
+        {"claim": "The paper-level aim can be framed as how well LLMs review research reports without restricting the type of report.", "verdict": "partly", "words": "reviews of machine learning and AI papers"}
+      ],
+      "overall": "fail",
+      "fix": "Use a scoped title: ‘How well can OpenReviewer generate human-like peer reviews of machine learning and AI papers?’"
+    },
+    {
+      "node": "Q-Q4",
+      "claims": [
+        {"claim": "The introduction claims OpenReviewer aligns better with human expert reviews than other LLMs, including GPT-4o and Claude-3.5-Sonnet.", "verdict": "supported", "words": "An evaluation demonstrating that OpenReviewer generates reviews that align considerably better with human expert reviews compared to state-of-the-art LLMs, including GPT-4o and Claude-3.5-Sonnet."},
+        {"claim": "The question title equates alignment with human reviews to a direct comparison of review quality.", "verdict": "partly", "words": "align considerably better with human expert reviews compared to state-of-the-art LLMs"}
+      ],
+      "overall": "fail",
+      "fix": "Ask whether OpenReviewer aligns more closely with human expert reviews than GPT-4o, Claude-3.5-Sonnet, and the other baselines."
+    },
+    {
+      "node": "C-C1",
+      "claims": [
+        {"claim": "The authors conclude that OpenReviewer aligns considerably better with human expert judgments than the general-purpose LLMs tested.", "verdict": "supported", "words": "Our results demonstrate that OpenReviewer generates reviews that align considerably better with human expert judgments than general-purpose LLMs."}
+      ],
+      "overall": "pass",
+      "fix": null
+    },
+    {
+      "node": "C-C2",
+      "claims": [
+        {"claim": "Specialized training on peer-review data may reduce the tendency toward overly favorable reviews.", "verdict": "supported", "words": "This suggests that specialized training on peer review data helps overcome the tendency of LLMs to be overly favorable"}
+      ],
+      "overall": "pass",
+      "fix": null
+    },
+    {
+      "node": "C-C3",
+      "claims": [
+        {"claim": "Specialized peer-review training could matter more than model size for review quality.", "verdict": "partly", "words": "our evaluation suggests that specialized training on peer review data could be more important than the model scale"},
+        {"claim": "Larger models might perform better still.", "verdict": "supported", "words": "While larger models might achieve better results"}
+      ],
+      "overall": "fail",
+      "fix": "Replace ‘review quality’ with ‘alignment with human reviews on this benchmark.’"
+    },
+    {
+      "node": "C-C4",
+      "claims": [
+        {"claim": "OpenReviewer was fine-tuned on expert reviews.", "verdict": "supported", "words": "Through careful fine-tuning on expert reviews"},
+        {"claim": "The authors describe OpenReviewer's reviews as more realistic and critical than those of general-purpose LLMs.", "verdict": "supported", "words": "we demonstrated that OpenReviewer produces more realistic and critical reviews than general-purpose LLMs"},
+        {"claim": "Fine-tuning itself made the reviews more realistic and critical, as an established causal result.", "verdict": "partly", "words": "Through careful fine-tuning on expert reviews and evaluation against multiple baselines, we demonstrated that OpenReviewer produces more realistic and critical reviews than general-purpose LLMs."}
+      ],
+      "overall": "fail",
+      "fix": "Attribute the interpretation and state the comparison without the stronger causal verb: ‘The authors conclude that the fine-tuned OpenReviewer produced more realistic and critical reviews than the general-purpose LLMs tested.’"
+    },
+    {
+      "node": "V-V1",
+      "claims": [
+        {"claim": "The evaluation uses similarity to human reviews as a proxy for quality.", "verdict": "supported", "words": "This approach assumes that similarity to human reviews equals quality"},
+        {"claim": "The proxy may not hold because human-review quality control is limited.", "verdict": "supported", "words": "which may not always be accurate as the quality control for human-written reviews is limited"}
+      ],
+      "overall": "pass",
+      "fix": null
+    },
+    {
+      "node": "V-V2",
+      "claims": [
+        {"claim": "Commercial LLM usage costs constrained the test set to 400 papers.", "verdict": "supported", "words": "a test set of only 400 papers due to commercial LLM usage costs"},
+        {"claim": "The evaluation relies mainly on automated metrics rather than detailed human analysis.", "verdict": "supported", "words": "focuses primarily on automated metrics rather than detailed human analysis"},
+        {"claim": "Only a limited set of baseline models was compared.", "verdict": "supported", "words": "compares against a limited set of baseline models due to resource constraints"}
+      ],
+      "overall": "pass",
+      "fix": null
+    },
+    {
+      "node": "V-V3",
+      "claims": [
+        {"claim": "The training and test data are restricted to ICLR and NeurIPS papers in ML/AI from 2022 onward.", "verdict": "supported", "words": "our dataset is restricted to papers from 2022 onwards from only ICLR and NeurIPS conferences within the machine learning and AI domain"},
+        {"claim": "The restriction may limit generalization to other venues, fields, and review formats.", "verdict": "supported", "words": "potentially limiting generalization to other venues, domains, and review templates"}
+      ],
+      "overall": "pass",
+      "fix": null
+    },
+    {
+      "node": "V-V4",
+      "claims": [
+        {"claim": "Some non-anonymized paper versions were used.", "verdict": "supported", "words": "The partial use of non-anonymized papers"},
+        {"claim": "This creates a potential information leakage concern.", "verdict": "supported", "words": "may also introduce information leakage concerns"},
+        {"claim": "The potential leakage is specifically into the data.", "verdict": "unsupported", "words": "may also introduce information leakage concerns"}
+      ],
+      "overall": "fail",
+      "fix": "Remove the unspecified leakage destination: ‘The use of some non-anonymized papers raises potential information leakage concerns.’"
+    },
+    {
+      "node": "V-V5",
+      "claims": [
+        {"claim": "OpenReviewer depends on PDF-to-Markdown conversion accuracy.", "verdict": "supported", "words": "OpenReviewer’s dependence on PDF-to-markdown conversion accuracy"},
+        {"claim": "OpenReviewer has a relatively modest 8B parameters.", "verdict": "supported", "words": "its relatively modest 8B parameter size"},
+        {"claim": "Larger models may have better document understanding.", "verdict": "supported", "words": "compared to larger models with potentially better document understanding capabilities"}
+      ],
+      "overall": "pass",
+      "fix": null
+    },
+    {
+      "node": "V-V6",
+      "claims": [
+        {"claim": "OpenReviewer is intended as a pre-submission feedback tool.", "verdict": "supported", "words": "OpenReviewer shows promise as a pre-submission feedback tool"},
+        {"claim": "It is not intended to replace human peer review.", "verdict": "supported", "words": "it is not intended to replace human peer review"}
+      ],
+      "overall": "pass",
+      "fix": null
+    },
+    {
+      "node": "V-V7",
+      "claims": [
+        {"claim": "Training data comes primarily from top ML/AI conferences.", "verdict": "supported", "words": "Our training data comes primarily from top ML/AI conferences"},
+        {"claim": "The training data may encode existing field biases about what counts as good research.", "verdict": "supported", "words": "which may encode existing biases in the field regarding what constitutes “good research”"}
+      ],
+      "overall": "pass",
+      "fix": null
+    }
+  ]
+}

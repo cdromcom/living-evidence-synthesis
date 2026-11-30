@@ -1,0 +1,197 @@
+{
+  "nodes": [
+    {
+      "id": "E-F8",
+      "type": "EVD",
+      "source_id": "F8",
+      "tier": "secondary",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F4", "E-F5", "E-F6", "E-F7"],
+      "statement": "MultiVerS checked biomedical citations better with gold evidence than top-20 retrieval, and improved with added gold context (F1 score, overall: 0.75 to 0.78; accurate: 0.79 to 0.80; not accurate: 0.52 to 0.57; irrelevant: 0.93 to 0.96).",
+      "quote": "Oracle (gold citation + gold evidence) ACC 0.80 N_ACC 0.57 0.75/0.78 IRR 0.96",
+      "page": 6
+    },
+    {
+      "id": "E-F9",
+      "type": "EVD",
+      "source_id": "F9",
+      "tier": "secondary",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F3", "E-F4"],
+      "statement": "MultiVerS checked biomedical citations more accurately when its top-20 retriever found at least one human-annotated evidence sentence than when it found none (accuracy: 63% vs. 51%).",
+      "quote": "Examining the model predictions, we find that in cases where some gold evidence sentences are retrieved by the sentence retriever, 63% of the predictions are correct.",
+      "page": 7
+    },
+    {
+      "id": "E-F10",
+      "type": "EVD",
+      "source_id": "F10",
+      "tier": "secondary",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7"],
+      "statement": "Human raters, the screening benchmark, agreed more on citation context than on evidence or accuracy for 30 biomedical research reports (Cohen's kappa: context 0.96; evidence 0.20 to 0.37; accuracy 0.18 to 0.31 from phase one to two).",
+      "quote": "Agreement was lower on evidence sentence and accuracy label annotations, although the agreement improved in the second phase to fair agreement levels (evidence sentence: 0.20 in the first phase to 0.37 in the second; accuracy labels: 0.18–0.31).",
+      "page": 5
+    },
+    {
+      "id": "E-F11",
+      "type": "EVD",
+      "source_id": "F11",
+      "tier": "secondary",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F4", "E-F5", "E-F6", "E-F7"],
+      "statement": "Human raters, the screening benchmark, found fewer errors than accurate citations among 3063 biomedical citations in PubMed Central Open Access (1200 errors, 39.18% vs. 1863 accurate, 60.82%; 552 major, 18.02%; 648 minor, 21.16%).",
+      "quote": "Total errors 1200 39.18",
+      "page": 5
+    },
+    {
+      "id": "E-F12",
+      "type": "EVD",
+      "source_id": "F12",
+      "tier": "tertiary",
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "Human raters classified major and minor errors across 3063 PubMed Central Open Access biomedical citations (major: 92 contradict, 243 not substantiate, 217 irrelevant; minor: 38 misquote, 111 oversimplify, 82 indirect, 417 etiquette).",
+      "quote": "ETIQUETTE 417 13.61",
+      "page": 5
+    },
+    {
+      "id": "E-F13",
+      "type": "EVD",
+      "source_id": "F13",
+      "tier": "tertiary",
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "Raters counted more evidence than context sentences for 3063 citations to 100 biomedical research reports in PubMed Central Open Access (3791 vs. 3420; 1.24 vs. 1.12 per citation; medians per report: 27 citations and 22 citing reports).",
+      "quote": "A total of 3063 citation instances corresponding 3420 citation context sentences and 3791 evidence sentences were annotated (1.12 context and 1.24 evidence sentences per citation).",
+      "page": 5
+    },
+    {
+      "id": "E-F14",
+      "type": "EVD",
+      "source_id": "F14",
+      "tier": "tertiary",
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "In citations to 100 biomedical research reports in PubMed Central Open Access, minor and major citation errors differed significantly in frequency per report (Student's t-test, p = 0.0085).",
+      "quote": "Per paper, there was a statistically significant difference between the occurrence of minor and errors (Student's t-test, P = .0085).",
+      "page": 5
+    },
+    {
+      "id": "E-F15",
+      "type": "EVD",
+      "source_id": "F15",
+      "tier": "tertiary",
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "Biomedical reviews in PubMed Central Open Access had a slightly lower citation error rate than original research reports, but not significantly so (mean error rate: 0.37 vs. 0.4, p = 0.095; mean error types: 0.52 vs. 0.54, both 0-4).",
+      "quote": "On average, review articles had fewer citation errors than original articles (0.37 versus 0.4), although the difference was not statistically significant (Student's t-test, P = .095).",
+      "page": 5
+    },
+    {
+      "id": "Q-Q1",
+      "type": "QUE",
+      "source_id": "Q1",
+      "title": "How well can NLP models identify citation errors in biomedical research reports?",
+      "original_wording": "We construct a corpus and propose natural language processing (NLP) methods to identify such errors in biomedical publications."
+    },
+    {
+      "id": "Q-Q2",
+      "type": "QUE",
+      "source_id": "Q2",
+      "title": "How well can NLP models identify inaccurate citations at scale?",
+      "original_wording": "In this article, we pose the question of whether natural language processing (NLP) techniques can help address the problem of inaccurate citations in a scalable manner."
+    },
+    {
+      "id": "Q-Q3",
+      "type": "QUE",
+      "source_id": "Q3",
+      "title": "How well can NLP models screen research reports for citation errors?",
+      "original_wording": "In this study, we aim to address this gap by developing an annotated corpus and NLP models toward automating citation integrity screening."
+    },
+    {
+      "id": "C-C1",
+      "type": "CLM",
+      "source_id": "C1",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+      "statement": "The authors favored fine-tuned MultiVerS with the top 20 retrieved sentences because it performed best on the not accurate class and second best on the irrelevant class.",
+      "quote": "The best MultiVerS model (top-20) yielded the highest F1 for the NOT_ACCURATE class (0.43) and the second highest F1 for the IRRELEVANT class after GPT-4 (0.42 versus 0.48). Therefore, we consider this model our best model.",
+      "supports": ["E-F4", "E-F5", "E-F6", "E-F7"]
+    },
+    {
+      "id": "C-C2",
+      "type": "CLM",
+      "source_id": "C2",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+      "statement": "GPT-4 performed too poorly on the not accurate class for practical citation screening in the tested setup.",
+      "quote": "On the other hand, its performance on NOT_ACCURATE class is quite poor, which makes it unsuitable for practical use as this is arguably the most important label.",
+      "supports": ["E-F6", "E-F7"]
+    },
+    {
+      "id": "C-C3",
+      "type": "CLM",
+      "source_id": "C3",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+      "statement": "MultiVerS classified citation accuracy better when it received human-annotated citation context as well as human-annotated evidence, suggesting that more precise context selection could help.",
+      "quote": "Using gold citation contexts in addition to gold evidence segments did improve citation accuracy classification (Table 4), suggesting that span-level citation context classification could benefit the accuracy classification task.",
+      "supports": ["E-F3", "E-F8", "E-F9"]
+    },
+    {
+      "id": "C-C4",
+      "type": "CLM",
+      "source_id": "C4",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+      "statement": "The tested NLP models were not yet accurate enough for routine citation screening.",
+      "quote": "While the performance of the models are not yet high for practical use, with further improvements, such models could help authors in improving their citation practices and journals in scrutinizing submitted manuscripts more effectively for citation integrity errors.",
+      "supports": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7"]
+    },
+    {
+      "id": "V-V1",
+      "type": "CVT",
+      "source_id": "V1",
+      "limitation": "Annotators without topic-specific expertise achieved only fair agreement on which sentences counted as evidence and whether citations were accurate.",
+      "quote": "Our annotation yielded fair inter-annotator agreement for evidence sentence annotation and citation accuracy classification. Hiring annotators with specific expertise in the topic areas of the reference papers could have improved agreement, but was not feasible.",
+      "applies_to": ["E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F10", "E-F11", "E-F12"]
+    },
+    {
+      "id": "V-V2",
+      "type": "CVT",
+      "source_id": "V2",
+      "limitation": "The study did not distinguish citations that mattered to the citing report from those included in passing.",
+      "quote": "We did not consider whether or not a citation is significant for the citing article; it may be less important to assess the citation accuracy if a given citation is perfunctory.",
+      "applies_to": ["E-F4", "E-F5", "E-F6", "E-F7", "E-F11"]
+    },
+    {
+      "id": "V-V3",
+      "type": "CVT",
+      "source_id": "V3",
+      "limitation": "The study excluded citations whose relevant evidence appeared in tables, figures, or supplementary material.",
+      "quote": "We excluded cases in which the relevant evidence was in tables/figures or in Supplementary Material, which is fairly common.",
+      "applies_to": ["E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F11", "E-F13"]
+    },
+    {
+      "id": "V-V4",
+      "type": "CVT",
+      "source_id": "V4",
+      "limitation": "The model evaluation used only three broad classes rather than testing whether models could distinguish specific citation errors.",
+      "quote": "The performance of our models on citation errors was low, although this is not entirely surprising given the challenging nature of the task even for humans. We focused on a three-way classification, whereas our annotation consists of fine-grained labels.",
+      "applies_to": ["E-F4", "E-F5", "E-F6", "E-F7"]
+    },
+    {
+      "id": "V-V5",
+      "type": "CVT",
+      "source_id": "V5",
+      "limitation": "GPT-3.5-turbo and GPT-4 were tested with only the top five retrieved sentences and slight variations on one hand-written prompt.",
+      "quote": "However, we only experimented with slight variations on a manual prompt and better prompting strategies, specifically focusing on NOT_ACCURATE, could yield better results.",
+      "applies_to": ["E-F6", "E-F7"]
+    },
+    {
+      "id": "V-V6",
+      "type": "CVT",
+      "source_id": "V6",
+      "limitation": "The sentence retriever was not trained on the annotated evidence and missed nearly half of those sentences even when returning its top 20 results.",
+      "quote": "Based on our preliminary experiments, we decided to use a pre-trained model for sentence retrieval, but further improvements might be possible by training a dense retriever using the annotated evidence sentences.",
+      "applies_to": ["E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F9"]
+    }
+  ]
+}

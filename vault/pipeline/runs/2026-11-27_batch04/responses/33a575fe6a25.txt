@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F8",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": false,
+      "overall": "fail",
+      "unseen": "The caption reporting 1,000 papers per dataset and the column headers identifying the datasets and metrics are outside the crop.",
+      "reason": "The displayed values match, but on ICLR 22 the NN-selected and random personas tie at an F1 of 0.69, so NN selection does not outperform random selection on that metric."
+    }
+  ]
+}

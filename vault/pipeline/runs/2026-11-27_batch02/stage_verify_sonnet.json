@@ -1,0 +1,1109 @@
+{
+ "g::Woelfle-et-al-2024-Benchmarking-Human-AI-collabo|F3": {
+  "id": "g::Woelfle-et-al-2024-Benchmarking-Human-AI-collabo|F3",
+  "ok": true,
+  "text": "{\n  \"slots\": {\n    \"P\": \"unsure\",\n    \"I\": \"yes\",\n    \"C\": \"yes\",\n    \"O\": \"yes\",\n    \"S\": \"yes\",\n    \"T\": \"yes\"\n  },\n  \"reason\": \"The Population slot is only partially supported: the passage confirms 56 randomized trials, nine PRECIS-2 domains, and up to 504 ratings, but does not identify PragMeta as the source.\"\n}",
+  "tin": 5447,
+  "tout": 167,
+  "finish": "completed",
+  "err": ""
+ },
+ "g::Woelfle-et-al-2024-Benchmarking-Human-AI-collabo|F11": {
+  "id": "g::Woelfle-et-al-2024-Benchmarking-Human-AI-collabo|F11",
+  "ok": true,
+  "text": "{\n  \"slots\": {\n    \"P\": \"no\",\n    \"I\": \"yes\",\n    \"C\": \"yes\",\n    \"O\": \"yes\",\n    \"S\": \"yes\",\n    \"T\": \"yes\"\n  },\n  \"reason\": \"P: The passage confirms the counts and appraisal tools but does not identify the systematic reviews as pediatric surgery reviews or the RCTs as coming from PragMeta.\"\n}",
+  "tin": 5351,
+  "tout": 118,
+  "finish": "completed",
+  "err": ""
+ },
+ "g::Woelfle-et-al-2024-Benchmarking-Human-AI-collabo|F12": {
+  "id": "g::Woelfle-et-al-2024-Benchmarking-Human-AI-collabo|F12",
+  "ok": true,
+  "text": "{\n  \"slots\": {\n    \"P\": \"unsure\",\n    \"I\": \"yes\",\n    \"C\": \"yes\",\n    \"O\": \"yes\",\n    \"S\": \"yes\",\n    \"T\": \"yes\"\n  },\n  \"reason\": \"Population is uncertain because the paired-rating totals are consistent with 97 complete reviews, but the passage does not establish that Rater 2 was missing all ratings for exactly 15 reviews.\"\n}",
+  "tin": 5600,
+  "tout": 259,
+  "finish": "completed",
+  "err": ""
+ },
+ "g::Woelfle-et-al-2024-Benchmarking-Human-AI-collabo|F16": {
+  "id": "g::Woelfle-et-al-2024-Benchmarking-Human-AI-collabo|F16",
+  "ok": true,
+  "text": "{\"slots\":{\"P\":\"unsure\",\"I\":\"yes\",\"C\":\"yes\",\"O\":\"yes\",\"S\":\"yes\",\"T\":\"yes\"},\"reason\":\"The Population counts and publication types are supported, but the passage does not identify the reviews as pediatric surgery reviews or the trials as coming from PragMeta.\"}",
+  "tin": 4348,
+  "tout": 146,
+  "finish": "completed",
+  "err": ""
+ },
+ "g::Woelfle-et-al-2024-Benchmarking-Human-AI-collabo|F19": {
+  "id": "g::Woelfle-et-al-2024-Benchmarking-Human-AI-collabo|F19",
+  "ok": true,
+  "text": "{\n  \"slots\": {\n    \"P\": \"yes\",\n    \"I\": \"yes\",\n    \"C\": \"yes\",\n    \"O\": \"yes\",\n    \"S\": \"yes\",\n    \"T\": \"yes\"\n  },\n  \"reason\": \"All six slots are supported; the timeframe refers to the LLM queries, and the overall metrics are the comparator for the publication- and item-level medians.\"\n}",
+  "tin": 4247,
+  "tout": 117,
+  "finish": "completed",
+  "err": ""
+ },
+ "g::Sarol-et-al-2024-Assessing-citation-integrity|F1": {
+  "id": "g::Sarol-et-al-2024-Assessing-citation-integrity|F1",
+  "ok": true,
+  "text": "{\n  \"slots\": {\n    \"P\": \"no\",\n    \"I\": \"no\",\n    \"C\": \"yes\",\n    \"O\": \"yes\",\n    \"S\": \"yes\",\n    \"T\": \"yes\"\n  },\n  \"reason\": \"P: The passage confirms annotated biomedical citations but does not identify PMC-OA as their source; I: the table identifies a fine-tuned BERT model but does not specify PubMedBERT or a sentence-level binary classifier.\"\n}",
+  "tin": 3517,
+  "tout": 284,
+  "finish": "completed",
+  "err": ""
+ },
+ "g::Sarol-et-al-2024-Assessing-citation-integrity|F3": {
+  "id": "g::Sarol-et-al-2024-Assessing-citation-integrity|F3",
+  "ok": true,
+  "text": "{\n  \"slots\": {\n    \"P\": \"unsure\",\n    \"I\": \"unsure\",\n    \"C\": \"yes\",\n    \"O\": \"yes\",\n    \"S\": \"yes\",\n    \"T\": \"yes\"\n  },\n  \"reason\": \"P and I are not fully supported: the passage does not identify PMC-OA as the source, confirm that 60 sentences were retrieved before reranking, or define full context as including intervening sentences.\"\n}",
+  "tin": 4321,
+  "tout": 192,
+  "finish": "completed",
+  "err": ""
+ },
+ "g::Sarol-et-al-2024-Assessing-citation-integrity|F4": {
+  "id": "g::Sarol-et-al-2024-Assessing-citation-integrity|F4",
+  "ok": true,
+  "text": "{\n  \"slots\": {\n    \"P\": \"yes\",\n    \"I\": \"unsure\",\n    \"C\": \"unsure\",\n    \"O\": \"yes\",\n    \"S\": \"yes\",\n    \"T\": \"no\"\n  },\n  \"reason\": \"The passage does not establish HealthVER initialization (I) or the baseline’s fine-tuning and use of the reference title and abstract as evidence (C), and it reports that the models were evaluated in February 2024 (T).\"\n}",
+  "tin": 4401,
+  "tout": 246,
+  "finish": "completed",
+  "err": ""
+ },
+ "g::Sarol-et-al-2024-Assessing-citation-integrity|F11": {
+  "id": "g::Sarol-et-al-2024-Assessing-citation-integrity|F11",
+  "ok": true,
+  "text": "{\n  \"slots\": {\n    \"P\": \"unsure\",\n    \"I\": \"unsure\",\n    \"C\": \"yes\",\n    \"O\": \"yes\",\n    \"S\": \"yes\",\n    \"T\": \"yes\"\n  },\n  \"reason\": \"P is unsure because the passage confirms 3,063 citations to 100 highly cited biomedical articles but does not identify PMC-OA as their source; I is unsure because it confirms manual annotation but does not specify that the annotators were five life sciences students.\"\n}",
+  "tin": 3500,
+  "tout": 167,
+  "finish": "completed",
+  "err": ""
+ },
+ "g::Sarol-et-al-2024-Assessing-citation-integrity|F13": {
+  "id": "g::Sarol-et-al-2024-Assessing-citation-integrity|F13",
+  "ok": true,
+  "text": "{\n  \"slots\": {\n    \"P\": \"unsure\",\n    \"I\": \"yes\",\n    \"C\": \"yes\",\n    \"O\": \"yes\",\n    \"S\": \"yes\",\n    \"T\": \"yes\"\n  },\n  \"reason\": \"Population: The passage and screenshot establish the 100 PMC-OA reference articles, but do not establish that citing articles were selected for citing a reference article multiple times.\"\n}",
+  "tin": 3651,
+  "tout": 171,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0187": {
+  "id": "v0187",
+  "ok": true,
+  "text": "{\"verdict\":\"no\",\"reason\":\"The reframed question preserves the aim of testing whether combining LLMs improves accuracy, but omits the aim of determining how much assessment complexity current LLMs can handle.\"}",
+  "tin": 465,
+  "tout": 48,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0191": {
+  "id": "v0191",
+  "ok": true,
+  "text": "{\"verdict\":\"no\",\"reason\":\"The passage supports the performance ranking but does not state that it reflects increasing task complexity.\"}",
+  "tin": 524,
+  "tout": 30,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0195": {
+  "id": "v0195",
+  "ok": true,
+  "text": "{\"verdict\":\"no\",\"reason\":\"The passage supports matching human raters on only a few responses at the highest consistency thresholds, but does not establish that combining LLMs improves accuracy or that neither individual nor combined LLMs are ready for standalone evidence appraisal.\"}",
+  "tin": 475,
+  "tout": 58,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0207": {
+  "id": "v0207",
+  "ok": true,
+  "text": "{\"verdict\":\"no\",\"reason\":\"The passage says a more balanced dataset could challenge the smaller models’ apparent advantage, but it does not suggest that those models are biased toward pragmatic scores.\"}",
+  "tin": 505,
+  "tout": 43,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0218": {
+  "id": "v0218",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage identifies a measurement gap: without time-on-task data for individual assessments and consensus, the study cannot quantify efficiency or potential time savings.\"}",
+  "tin": 639,
+  "tout": 41,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0230": {
+  "id": "v0230",
+  "ok": true,
+  "text": "{\"verdict\":\"no\",\"reason\":\"The passage identifies accuracy and Cohen’s kappa as agreement measures but reports no observed values for either.\"}",
+  "tin": 587,
+  "tout": 33,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0232": {
+  "id": "v0232",
+  "ok": true,
+  "text": "{\"verdict\":\"no\",\"reason\":\"The passage recommends a future preregistered confirmatory evaluation but does not establish whether the current study had prespecified hypotheses or an analysis plan.\"}",
+  "tin": 675,
+  "tout": 151,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0243": {
+  "id": "v0243",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage reports that the authors extracted full text for the four text-only models, but it does not describe the extraction procedure or any data quality checks.\"}",
+  "tin": 743,
+  "tout": 43,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0244": {
+  "id": "v0244",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage reports how many publications each model failed to process and why, but does not explain how those missing evaluations were handled in the analysis.\"}",
+  "tin": 757,
+  "tout": 41,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0246": {
+  "id": "v0246",
+  "ok": true,
+  "text": "{\"verdict\":\"no\",\"reason\":\"The passage names the five models but neither describes how they were developed, fine-tuned, or adapted nor states that they were used off the shelf.\"}",
+  "tin": 681,
+  "tout": 43,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0253": {
+  "id": "v0253",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage explains that the two human raters resolved disagreements through discussion and consensus, but it does not explain how they made their initial judgments.\"}",
+  "tin": 630,
+  "tout": 41,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0258": {
+  "id": "v0258",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage describes the subjective judgment as choosing the preferred review from an anonymous pair, but does not specify the criteria for that choice or how evaluator disagreements were handled.\"}",
+  "tin": 882,
+  "tout": 45,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0261": {
+  "id": "v0261",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage reports five expert evaluators but does not report inter-annotator agreement.\"}",
+  "tin": 680,
+  "tout": 30,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0413": {
+  "id": "v0413",
+  "ok": true,
+  "text": "{\n  \"verdict\": \"no\",\n  \"reason\": \"The reframed question asks how well NLP models perform, whereas the original describes building a corpus and proposing detection methods, and the passage does not establish that “such errors” means citation integrity errors.\"\n}",
+  "tin": 463,
+  "tout": 58,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0415": {
+  "id": "v0415",
+  "ok": true,
+  "text": "{\"verdict\":\"no\",\"reason\":\"Both ask about using NLP to address inaccurate citations, but the reframed question narrows the task to detection in research reports and drops the original requirement of scalability.\"}",
+  "tin": 479,
+  "tout": 45,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0417": {
+  "id": "v0417",
+  "ok": true,
+  "text": "{\"verdict\":\"no\",\"reason\":\"The reframed question asks how well the NLP models perform, while the original states an aim to develop both an annotated corpus and models for automated citation integrity screening.\"}",
+  "tin": 468,
+  "tout": 45,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0425": {
+  "id": "v0425",
+  "ok": true,
+  "text": "{\"verdict\":\"no\",\"reason\":\"The passage says improved models could help authors and journals, but it does not say they should supplement rather than replace human judgment.\"}",
+  "tin": 476,
+  "tout": 38,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0433": {
+  "id": "v0433",
+  "ok": true,
+  "text": "{\"verdict\":\"no\",\"reason\":\"The passage confirms the focus on three-way classification and low performance on citation errors, but does not state that INDIRECT was merged into ACCURATE.\"}",
+  "tin": 482,
+  "tout": 42,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0438": {
+  "id": "v0438",
+  "ok": true,
+  "text": "{\"verdict\":\"no\",\"reason\":\"The passage reports inter-annotator agreement, which addresses reliability, but does not show whether the annotations capture the intended construct.\"}",
+  "tin": 647,
+  "tout": 38,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0445": {
+  "id": "v0445",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage reports that Table 4 presents results for MultiVerS-based models under different evidence retrieval strategies, testing sensitivity to that pipeline choice.\"}",
+  "tin": 570,
+  "tout": 41,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0447": {
+  "id": "v0447",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage confirms that Cohen’s kappa was used for inter-annotator agreement on all tasks, but does not establish whether the classes were imbalanced.\"}",
+  "tin": 579,
+  "tout": 44,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0449": {
+  "id": "v0449",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage quantifies the gains as 14 and 23 percentage points for micro-F and macro-F, respectively, but provides no uncertainty estimates for those differences.\"}",
+  "tin": 418,
+  "tout": 128,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0480": {
+  "id": "v0480",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage identifies the training set as the source of the four prompt demonstrations and distinguishes them from the test case, but does not say what data, if any, were used to develop or tune the rest of the prompt.\"}",
+  "tin": 703,
+  "tout": 57,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0482": {
+  "id": "v0482",
+  "ok": true,
+  "text": "{\"verdict\":\"no\",\"reason\":\"The reframed question retains the topic of document-augmented LLM reviewing but omits the specific risk-mitigation goals and the evaluations of detectable paper shortcomings and pairwise reviewer preferences.\"}",
+  "tin": 576,
+  "tout": 51,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0487": {
+  "id": "v0487",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage reports how many citation instances, context sentences, and evidence sentences were annotated, but does not report counts at other stages of the study.\"}",
+  "tin": 748,
+  "tout": 42,
+  "finish": "completed",
+  "err": ""
+ },
+ "g::Bougie-et-al-2024-Generative-Adversarial-Reviews|F1": {
+  "id": "g::Bougie-et-al-2024-Generative-Adversarial-Reviews|F1",
+  "ok": true,
+  "text": "{\n  \"slots\": {\n    \"P\": \"unsure\",\n    \"I\": \"no\",\n    \"C\": \"yes\",\n    \"O\": \"yes\",\n    \"S\": \"yes\",\n    \"T\": \"yes\"\n  },\n  \"reason\": \"P: The passage confirms 200 papers and identifies OpenReview as the source of the human reviews, but does not establish that all 200 papers came from OpenReview; I: It identifies GAR but does not support the claim that GPT-4o-mini powers it.\"\n}",
+  "tin": 4012,
+  "tout": 236,
+  "finish": "completed",
+  "err": ""
+ },
+ "g::Bougie-et-al-2024-Generative-Adversarial-Reviews|F5": {
+  "id": "g::Bougie-et-al-2024-Generative-Adversarial-Reviews|F5",
+  "ok": true,
+  "text": "{\n  \"slots\": {\n    \"P\": \"no\",\n    \"I\": \"no\",\n    \"C\": \"no\",\n    \"O\": \"yes\",\n    \"S\": \"no\",\n    \"T\": \"no\"\n  },\n  \"reason\": \"P and T lack support for the NeurIPS 2023 date; I lacks support for GPT-4o-mini; C lists the correct baselines, but the passage does not identify the cited 2021 human experiment as a consistency benchmark; and S lacks support for averaging over 20 independent runs.\"\n}",
+  "tin": 4142,
+  "tout": 195,
+  "finish": "completed",
+  "err": ""
+ },
+ "g::Bougie-et-al-2024-Generative-Adversarial-Reviews|F9": {
+  "id": "g::Bougie-et-al-2024-Generative-Adversarial-Reviews|F9",
+  "ok": true,
+  "text": "{\n  \"slots\": {\n    \"P\": \"unsure\",\n    \"I\": \"yes\",\n    \"C\": \"yes\",\n    \"O\": \"yes\",\n    \"S\": \"yes\",\n    \"T\": \"unsure\"\n  },\n  \"reason\": \"Population and Timeframe are uncertain because the passage confirms three datasets of 1,000 papers each and identifies ICLR 2022 and 2023, but does not specify the year of the NeurIPS dataset.\"\n}",
+  "tin": 4141,
+  "tout": 149,
+  "finish": "completed",
+  "err": ""
+ },
+ "g::Bougie-et-al-2024-Generative-Adversarial-Reviews|F10": {
+  "id": "g::Bougie-et-al-2024-Generative-Adversarial-Reviews|F10",
+  "ok": true,
+  "text": "{\n  \"slots\": {\n    \"P\": \"unsure\",\n    \"I\": \"yes\",\n    \"C\": \"yes\",\n    \"O\": \"yes\",\n    \"S\": \"yes\",\n    \"T\": \"unsure\"\n  },\n  \"reason\": \"Population and Timeframe are unsure because the passage identifies ICLR 2022 and ICLR 2023 but does not specify the year of the NeurIPS dataset.\"\n}",
+  "tin": 5068,
+  "tout": 96,
+  "finish": "completed",
+  "err": ""
+ },
+ "g::Bougie-et-al-2024-Generative-Adversarial-Reviews|F12": {
+  "id": "g::Bougie-et-al-2024-Generative-Adversarial-Reviews|F12",
+  "ok": true,
+  "text": "{\n  \"slots\": {\n    \"P\": \"unsure\",\n    \"I\": \"yes\",\n    \"C\": \"yes\",\n    \"O\": \"yes\",\n    \"S\": \"yes\",\n    \"T\": \"unsure\"\n  },\n  \"reason\": \"The Population and Timeframe are uncertain because the passage identifies the ICLR 2022 and 2023 datasets but does not specify the year of the NeurIPS dataset.\"\n}",
+  "tin": 5138,
+  "tout": 140,
+  "finish": "completed",
+  "err": ""
+ },
+ "g::Bougie-et-al-2024-Generative-Adversarial-Reviews|F14": {
+  "id": "g::Bougie-et-al-2024-Generative-Adversarial-Reviews|F14",
+  "ok": true,
+  "text": "{\n  \"slots\": {\n    \"P\": \"unsure\",\n    \"I\": \"no\",\n    \"C\": \"yes\",\n    \"O\": \"no\",\n    \"S\": \"unsure\",\n    \"T\": \"unsure\"\n  },\n  \"reason\": \"P and T are only partly supported because Table 7 identifies ICLR 2022 and 2023 but gives no year for NeurIPS; I and O add unsupported model names (GPT-4o-mini and GPT-4o, respectively), and S is uncertain because the passage reports a comparative evaluation without identifying an LLM as the judge.\"\n}",
+  "tin": 3237,
+  "tout": 242,
+  "finish": "completed",
+  "err": ""
+ },
+ "g::Bougie-et-al-2024-Generative-Adversarial-Reviews|F15": {
+  "id": "g::Bougie-et-al-2024-Generative-Adversarial-Reviews|F15",
+  "ok": true,
+  "text": "{\n  \"slots\": {\n    \"P\": \"yes\",\n    \"I\": \"yes\",\n    \"C\": \"yes\",\n    \"O\": \"yes\",\n    \"S\": \"yes\",\n    \"T\": \"yes\"\n  },\n  \"reason\": \"All six slots are supported: the passage describes a human-annotated comparison of randomly sampled feedback, reports log frequency ratios for GAR relative to human reviews across 11 aspects, and gives neither a sample size nor a timeframe for this analysis.\"\n}",
+  "tin": 3857,
+  "tout": 131,
+  "finish": "completed",
+  "err": ""
+ },
+ "g::Bougie-et-al-2024-Generative-Adversarial-Reviews|F16": {
+  "id": "g::Bougie-et-al-2024-Generative-Adversarial-Reviews|F16",
+  "ok": true,
+  "text": "{\n  \"slots\": {\n    \"P\": \"no\",\n    \"I\": \"yes\",\n    \"C\": \"yes\",\n    \"O\": \"yes\",\n    \"S\": \"no\",\n    \"T\": \"yes\"\n  },\n  \"reason\": \"The passage compares agent and human feedback but does not report random sampling (P) or say that humans annotated the feedback aspects (S).\"\n}",
+  "tin": 3396,
+  "tout": 119,
+  "finish": "completed",
+  "err": ""
+ },
+ "g::Bougie-et-al-2024-Generative-Adversarial-Reviews|F17": {
+  "id": "g::Bougie-et-al-2024-Generative-Adversarial-Reviews|F17",
+  "ok": true,
+  "text": "{\n  \"slots\": {\n    \"P\": \"unsure\",\n    \"I\": \"yes\",\n    \"C\": \"yes\",\n    \"O\": \"unsure\",\n    \"S\": \"yes\",\n    \"T\": \"unsure\"\n  },\n  \"reason\": \"Population and Timeframe are uncertain because Table 8 labels NeurIPS without a year, and Outcome is uncertain because the passage reports human-likeness scores without specifying GPT-4o as the rater or a 5-point Likert scale.\"\n}",
+  "tin": 3355,
+  "tout": 196,
+  "finish": "completed",
+  "err": ""
+ },
+ "g::Bougie-et-al-2024-Generative-Adversarial-Reviews|F18": {
+  "id": "g::Bougie-et-al-2024-Generative-Adversarial-Reviews|F18",
+  "ok": true,
+  "text": "{\n  \"slots\": {\n    \"P\": \"unsure\",\n    \"I\": \"yes\",\n    \"C\": \"unsure\",\n    \"O\": \"yes\",\n    \"S\": \"no\",\n    \"T\": \"unsure\"\n  },\n  \"reason\": \"P and T are uncertain because the NeurIPS dataset has no year label; C is uncertain because the table compares all five backends but does not define the > variant as threshold-based; S is not supported because the passage does not report 20 independent runs.\"\n}",
+  "tin": 4074,
+  "tout": 214,
+  "finish": "completed",
+  "err": ""
+ },
+ "g::Bougie-et-al-2024-Generative-Adversarial-Reviews|F20": {
+  "id": "g::Bougie-et-al-2024-Generative-Adversarial-Reviews|F20",
+  "ok": true,
+  "text": "{\n  \"slots\": {\n    \"P\": \"yes\",\n    \"I\": \"yes\",\n    \"C\": \"yes\",\n    \"O\": \"yes\",\n    \"S\": \"yes\",\n    \"T\": \"yes\"\n  },\n  \"reason\": \"All six slots are supported in the scope of the ICLR 2023 dataset summary; the intervention and comparators described elsewhere concern the model evaluation, not the dataset description.\"\n}",
+  "tin": 4397,
+  "tout": 185,
+  "finish": "completed",
+  "err": ""
+ },
+ "g::Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua|F3": {
+  "id": "g::Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua|F3",
+  "ok": true,
+  "text": "{\n  \"slots\": {\n    \"P\": \"no\",\n    \"I\": \"yes\",\n    \"C\": \"no\",\n    \"O\": \"yes\",\n    \"S\": \"no\",\n    \"T\": \"yes\"\n  },\n  \"reason\": \"P: Neither the 150-paper count nor the OpenReview source is stated; C: pairwise comparisons among five reviewers are supported, but the OpenReview source of the human reviews is not; S: automated pairwise evaluation by GPT-4 Turbo is supported, but the name “Reviewer Arena” is not stated.\"\n}",
+  "tin": 2261,
+  "tout": 182,
+  "finish": "completed",
+  "err": ""
+ },
+ "g::Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua|F4": {
+  "id": "g::Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua|F4",
+  "ok": true,
+  "text": "{\n  \"slots\": {\n    \"P\": \"no\",\n    \"I\": \"yes\",\n    \"C\": \"no\",\n    \"O\": \"yes\",\n    \"S\": \"no\",\n    \"T\": \"yes\"\n  },\n  \"reason\": \"P lacks support for the 150-paper count and OpenReview source, C lacks support for the human reviews’ OpenReview provenance, and S describes a supported pairwise design but adds the unreported name “Reviewer Arena.”\"\n}",
+  "tin": 2250,
+  "tout": 171,
+  "finish": "completed",
+  "err": ""
+ },
+ "g::Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua|F6": {
+  "id": "g::Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua|F6",
+  "ok": true,
+  "text": "{\"slots\":{\"P\":\"yes\",\"I\":\"yes\",\"C\":\"yes\",\"O\":\"yes\",\"S\":\"yes\",\"T\":\"yes\"},\"reason\":\"All six slots are supported: the passage compares human and GPT-4 review scores for conference papers across five progressively augmented prompts, reports means for the listed outcomes, and does not specify a sample size or study timeframe.\"}",
+  "tin": 3394,
+  "tout": 78,
+  "finish": "completed",
+  "err": ""
+ },
+ "g::Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua|F8": {
+  "id": "g::Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua|F8",
+  "ok": true,
+  "text": "{\"slots\":{\"P\":\"yes\",\"I\":\"yes\",\"C\":\"yes\",\"O\":\"unsure\",\"S\":\"yes\",\"T\":\"yes\"},\"reason\":\"O: Table 5 reports mean scores with ± values on a 0–5 scale for the specified question, but does not identify the ± values as standard deviations.\"}",
+  "tin": 2320,
+  "tout": 168,
+  "finish": "completed",
+  "err": ""
+ },
+ "g::Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua|F11": {
+  "id": "g::Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua|F11",
+  "ok": true,
+  "text": "{\n  \"slots\": {\"P\": \"yes\", \"I\": \"yes\", \"C\": \"yes\", \"O\": \"yes\", \"S\": \"yes\", \"T\": \"yes\"},\n  \"reason\": \"All six slots are supported; the passage does not report a total sample size or a timeframe for the confusion-matrix analysis.\"\n}",
+  "tin": 2303,
+  "tout": 119,
+  "finish": "completed",
+  "err": ""
+ },
+ "g::Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua|F12": {
+  "id": "g::Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua|F12",
+  "ok": true,
+  "text": "{\n  \"slots\": {\n    \"P\": \"no\",\n    \"I\": \"no\",\n    \"C\": \"no\",\n    \"O\": \"unsure\",\n    \"S\": \"no\",\n    \"T\": \"yes\"\n  },\n  \"reason\": \"The passage does not substantiate the 18-paper count (P) or the 10-category count (P, S), identifies GPT-4 as the editor rather than establishing OpenReviewer (GPT-4) as the reviewer (I, C), and reports score differences without specifying the subtraction order for Figure 17 (O).\"\n}",
+  "tin": 2288,
+  "tout": 222,
+  "finish": "completed",
+  "err": ""
+ },
+ "g::Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua|F14": {
+  "id": "g::Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua|F14",
+  "ok": true,
+  "text": "{\n  \"slots\": {\n    \"P\": \"yes\",\n    \"I\": \"no\",\n    \"C\": \"no\",\n    \"O\": \"yes\",\n    \"S\": \"no\",\n    \"T\": \"yes\"\n  },\n  \"reason\": \"I, C, and S are not supported as written because the passage describes automated overlap comparisons but does not identify GPT-4 as the model that extracted or compared the review summaries.\"\n}",
+  "tin": 1836,
+  "tout": 154,
+  "finish": "completed",
+  "err": ""
+ },
+ "g::Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua|F15": {
+  "id": "g::Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua|F15",
+  "ok": true,
+  "text": "{\n  \"slots\": {\n    \"P\": \"unsure\",\n    \"I\": \"yes\",\n    \"C\": \"yes\",\n    \"O\": \"unsure\",\n    \"S\": \"unsure\",\n    \"T\": \"yes\"\n  },\n  \"reason\": \"The passage does not establish exactly three human reviews per paper (P), identify GPT-4 as the extractor of summary points (O), or establish that GPT-4 performed the automated similarity analysis (S).\"\n}",
+  "tin": 2718,
+  "tout": 225,
+  "finish": "completed",
+  "err": ""
+ },
+ "g::Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua|F16": {
+  "id": "g::Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua|F16",
+  "ok": true,
+  "text": "{\n  \"slots\": {\"P\": \"yes\", \"I\": \"no\", \"C\": \"yes\", \"O\": \"no\", \"S\": \"unsure\", \"T\": \"yes\"},\n  \"reason\": \"I: The passage does not identify OpenReviewer; O: it reports observed ratings of 5–7 and open-ended feedback, but not a full 1–7 scale; S: it describes online feedback collection without specifying whether a survey was used.\"\n}",
+  "tin": 1922,
+  "tout": 144,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0206": {
+  "id": "v0206",
+  "ok": true,
+  "text": "{\"verdict\":\"no\",\"reason\":\"The passage supports the potential to provide human-like feedback and assess publication quality, but it does not name GAR, describe the method as end-to-end LLM-agent simulation, or establish cost efficiency or scalability.\"}",
+  "tin": 467,
+  "tout": 54,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0212": {
+  "id": "v0212",
+  "ok": true,
+  "text": "{\"verdict\":\"no\",\"reason\":\"The passage describes the potential for human-level feedback and accurate acceptance predictions, but it does not say that generative reviewers would support rather than replace human reviewers or improve paper quality.\"}",
+  "tin": 444,
+  "tout": 48,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0224": {
+  "id": "v0224",
+  "ok": true,
+  "text": "{\"verdict\":\"no\",\"reason\":\"The passage advises against replacing human reviewers but does not cite ethical concerns or explicitly require human oversight of LLM-generated reviews.\"}",
+  "tin": 442,
+  "tout": 37,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0226": {
+  "id": "v0226",
+  "ok": true,
+  "text": "{\"verdict\":\"no\",\"reason\":\"The passage says open models currently show slightly lower quality, but it does not specify review quality or identify proprietary models such as GPT-4o as the comparator.\"}",
+  "tin": 433,
+  "tout": 45,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0227": {
+  "id": "v0227",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage cites prior evidence that LLM evaluators perform comparably to humans, but does not establish that GPT-4o captures review quality in this study.\"}",
+  "tin": 646,
+  "tout": 45,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0229": {
+  "id": "v0229",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"Most experiments used ICLR 2023, with only some extending to ICLR 2022 and NeurIPS 2023, so generalization beyond those conference datasets remains uncertain.\"}",
+  "tin": 726,
+  "tout": 50,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0236": {
+  "id": "v0236",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage reports 4.11 ± 0.10 for GPT-4o on ICLR 2023 but does not define the uncertainty measure or report uncertainty for the broader claim across datasets.\"}",
+  "tin": 655,
+  "tout": 53,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0238": {
+  "id": "v0238",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage identifies Pearson correlation coefficients as the effect-size measure, but the excerpt describes them only qualitatively and gives no numerical values.\"}",
+  "tin": 618,
+  "tout": 39,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0239": {
+  "id": "v0239",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage reports only that the t-test p-value is below 0.05, not its exact value.\"}",
+  "tin": 643,
+  "tout": 35,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0240": {
+  "id": "v0240",
+  "ok": true,
+  "text": "{\n  \"verdict\": \"yes\",\n  \"reason\": \"The passage describes the experiments but does not provide results against which to judge whether the abstract or conclusions overstate the findings.\"\n}",
+  "tin": 604,
+  "tout": 43,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0241": {
+  "id": "v0241",
+  "ok": true,
+  "text": "{\"verdict\":\"unsure\",\"reason\":\"The passage describes the expertise and fairness analyses as exploratory, but does not establish whether the main validation experiments had pre-stated hypotheses or an analysis plan.\"}",
+  "tin": 685,
+  "tout": 44,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0250": {
+  "id": "v0250",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage names all models and specifies Llama 3.1 and its two sizes, but it does not report exact snapshots or release dates for GPT-4o-mini or GPT-4o.\"}",
+  "tin": 770,
+  "tout": 53,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0255": {
+  "id": "v0255",
+  "ok": true,
+  "text": "{\"verdict\":\"no\",\"reason\":\"The passage names the evaluation methods, but the screenshot defines only the win matrix, not the Bradley–Terry coefficients or the quality measure derived from logistic regression.\"}",
+  "tin": 678,
+  "tout": 45,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0256": {
+  "id": "v0256",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage explains that Pearson correlation measures alignment with human review scores, but does not explain why that alignment matters for the intended downstream use of the LLM reviewer.\"}",
+  "tin": 809,
+  "tout": 45,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0259": {
+  "id": "v0259",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage explicitly identifies all four comparison baselines—AI-Scientist, OpenReviewer, ReviewerGPT, and AI-Review—and cites each one.\"}",
+  "tin": 696,
+  "tout": 43,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0260": {
+  "id": "v0260",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage confirms that human annotation was performed and cites prior research, but it does not describe or provide the annotation guidelines.\"}",
+  "tin": 725,
+  "tout": 37,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0266": {
+  "id": "v0266",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage reports the hardware and approximate runtime per Llama-3.1 (8b) run, but does not report compute cost.\"}",
+  "tin": 743,
+  "tout": 41,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0270": {
+  "id": "v0270",
+  "ok": true,
+  "text": "{\n  \"verdict\": \"yes\",\n  \"reason\": \"The passage cites prior agreement between LLM and human evaluators but does not establish that GPT-4o’s preferences capture review quality in this study.\"\n}",
+  "tin": 646,
+  "tout": 49,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0272": {
+  "id": "v0272",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The experiments rely primarily on ICLR 2023 OpenReview papers, and although the screenshot notes some experiments on ICLR 2022 and NeurIPS 2023, generalizability beyond those settings remains uncertain.\"}",
+  "tin": 645,
+  "tout": 57,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0275": {
+  "id": "v0275",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage addresses baseline adequacy by explicitly comparing the proposed method with four named prior methods.\"}",
+  "tin": 665,
+  "tout": 31,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0279": {
+  "id": "v0279",
+  "ok": true,
+  "text": "{\"verdict\":\"no\",\"reason\":\"The passage says results were averaged over 20 independent runs, but it reports no confidence intervals or other measures of uncertainty.\"}",
+  "tin": 630,
+  "tout": 37,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0280": {
+  "id": "v0280",
+  "ok": true,
+  "text": "{\"verdict\":\"no\",\"reason\":\"The passage reports F1, which is not chance-corrected, and provides no evidence that kappa or MCC was used for imbalanced classes.\"}",
+  "tin": 656,
+  "tout": 43,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0281": {
+  "id": "v0281",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage raises the possibility that the papers were included in the LLMs’ training corpus without ruling out that overlap.\"}",
+  "tin": 578,
+  "tout": 37,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0282": {
+  "id": "v0282",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage reports scores for GAR (0.684) and the human reviewer (0.523), allowing the difference to be calculated, but does not explicitly report a comparative effect size.\"}",
+  "tin": 563,
+  "tout": 50,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0283": {
+  "id": "v0283",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage gives only the significance threshold (p < 0.05), not an exact p-value.\"}",
+  "tin": 632,
+  "tout": 34,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0284": {
+  "id": "v0284",
+  "ok": true,
+  "text": "{\"verdict\":\"no\",\"reason\":\"The passage makes a broad claim that GAR outperforms both conventional AI methods and human reviewers, so it provides evidence relevant to assessing spin rather than leaving the signal unaddressed.\"}",
+  "tin": 636,
+  "tout": 49,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0291": {
+  "id": "v0291",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage identifies the datasets by conference year (ICLR 2022 and NeurIPS 2023) but does not state the dates the data cover or when they were collected.\"}",
+  "tin": 686,
+  "tout": 50,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0293": {
+  "id": "v0293",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage names GPT-4o-mini, but it does not identify a specific snapshot or release date; 2024 is the citation year.\"}",
+  "tin": 673,
+  "tout": 42,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0298": {
+  "id": "v0298",
+  "ok": true,
+  "text": "{\"verdict\":\"no\",\"reason\":\"The passage names the win matrix, Bradley–Terry coefficients, and logistic regression, but the visible text defines only the win matrix and does not explain how the model-based measures quantify output quality.\"}",
+  "tin": 678,
+  "tout": 52,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0299": {
+  "id": "v0299",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage identifies key peer-review criteria and frames the metric as measuring agreement with human reviewers, but does not explain how that agreement would inform downstream research evaluation.\"}",
+  "tin": 676,
+  "tout": 44,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0303": {
+  "id": "v0303",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage reports that human annotation followed prior research and cites two studies, but it does not describe or provide the annotation guidelines themselves.\"}",
+  "tin": 721,
+  "tout": 39,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0304": {
+  "id": "v0304",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage reports five expert evaluators but does not report inter-annotator agreement.\"}",
+  "tin": 680,
+  "tout": 30,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0306": {
+  "id": "v0306",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage points readers to the Appendix for the prompts but does not itself provide the prompts or describe how they were designed.\"}",
+  "tin": 658,
+  "tout": 37,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0308": {
+  "id": "v0308",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage reports the hardware and approximate runtime per run for Llama-3.1 (8b), but does not report compute cost.\"}",
+  "tin": 743,
+  "tout": 41,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0309": {
+  "id": "v0309",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage identifies OpenReview as the data source but does not explain how to access the specific dataset used in the simulation.\"}",
+  "tin": 706,
+  "tout": 37,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0310": {
+  "id": "v0310",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage directs readers to the Appendix for the prompts but does not say where to access the code or why it is unavailable.\"}",
+  "tin": 663,
+  "tout": 38,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0313": {
+  "id": "v0313",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The caption reports 1,000 papers per dataset for the Table 3 comparison but does not establish the number of data points in every analysis in the paper.\"}",
+  "tin": 669,
+  "tout": 45,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0319": {
+  "id": "v0319",
+  "ok": true,
+  "text": "{\"verdict\": \"yes\", \"reason\": \"The passage provides a brief description of the rating scale and its general criterion (a 5-point Likert scale where higher scores indicate stronger resemblance to human reviewers' style and consistency), which supports a 'partial' rating for reporting annotation or rating guidelines.\"}",
+  "tin": 1599,
+  "tout": 543,
+  "finish": "STOP",
+  "err": ""
+ },
+ "v0320": {
+  "id": "v0320",
+  "ok": true,
+  "text": "{\"verdict\": \"no\", \"reason\": \"The passage explicitly reports where the prompts can be accessed (in the Appendix), contradicting the 'not-reported' rating for code or prompt availability.\"}",
+  "tin": 1595,
+  "tout": 505,
+  "finish": "STOP",
+  "err": ""
+ },
+ "v0484": {
+  "id": "v0484",
+  "ok": true,
+  "text": "{\n  \"verdict\": \"no\",\n  \"reason\": \"The reframed question omits automatic prediction of human preferences and synthesis and analysis to map review limitations, and shifts the focus from errors made by LLM reviewers to errors they detect in research reports.\"\n}",
+  "tin": 538,
+  "tout": 58,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0490": {
+  "id": "v0490",
+  "ok": true,
+  "text": "{\"verdict\":\"no\",\"reason\":\"The passage supports alignment when the LLM receives information about previous editorial decisions, but it does not mention venue-specific reviewing documents.\"}",
+  "tin": 443,
+  "tout": 38,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0494": {
+  "id": "v0494",
+  "ok": true,
+  "text": "{\"verdict\":\"no\",\"reason\":\"The passage says these methods are essential for calibrating the use of LLMs, but does not specify academic reviewing.\"}",
+  "tin": 441,
+  "tout": 37,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0496": {
+  "id": "v0496",
+  "ok": true,
+  "text": "{\"verdict\":\"no\",\"reason\":\"The passage says fully automated reviewing is unsuitable for the current academic review process, but it does not recommend combining humans and LLMs.\"}",
+  "tin": 446,
+  "tout": 40,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0502": {
+  "id": "v0502",
+  "ok": true,
+  "text": "{\"verdict\":\"no\",\"reason\":\"The passage supports position bias and verbosity bias but does not mention self-enhancement bias.\"}",
+  "tin": 477,
+  "tout": 30,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0510": {
+  "id": "v0510",
+  "ok": true,
+  "text": "{\"verdict\":\"no\",\"reason\":\"The passage supports more detailed critiques and balancing additions with conciseness, but it does not name correctness as a section or say that most suggestions were additive.\"}",
+  "tin": 472,
+  "tout": 44,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0511": {
+  "id": "v0511",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"Pairwise preferences directly measure which review evaluators favor, but they are only a proxy for reviewer quality, and the passage gives no criteria showing what aspects of quality those preferences capture.\"}",
+  "tin": 630,
+  "tout": 49,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0513": {
+  "id": "v0513",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The evaluation used 150 papers, five expert evaluators, four specific LLMs, and human reviews from OpenReview, leaving generalizability to other models, paper samples, and review settings untested in the passage.\"}",
+  "tin": 701,
+  "tout": 58,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0516": {
+  "id": "v0516",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The study includes human reviews and four LLMs, but each paper is evaluated with only two randomly assigned reviewers, so the same comparators are not used across all papers.\"}",
+  "tin": 645,
+  "tout": 48,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0526": {
+  "id": "v0526",
+  "ok": true,
+  "text": "{\"verdict\":\"no\",\"reason\":\"The passage lists three systems and describes their functions, but it does not state the study’s objectives or research questions.\"}",
+  "tin": 662,
+  "tout": 83,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0529": {
+  "id": "v0529",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The table identifies conference editions spanning 2022–2024, giving year-level coverage without reporting exact coverage dates or when the papers were collected.\"}",
+  "tin": 747,
+  "tout": 42,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0530": {
+  "id": "v0530",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage describes a preprocessing step—paraphrasing training prompts while keeping their responses unchanged—but does not report any data quality checks.\"}",
+  "tin": 734,
+  "tout": 40,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0535": {
+  "id": "v0535",
+  "ok": true,
+  "text": "{\n  \"verdict\": \"yes\",\n  \"reason\": \"The passage explicitly reports the LLM acceptance cutoff of at least 7 for this analysis, and the surrounding text reports the other acceptance and rejection cutoffs used in the confusion-matrix analysis.\"\n}",
+  "tin": 737,
+  "tout": 57,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0541": {
+  "id": "v0541",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage defines the scale endpoints and explains what a score of 0 means for the third question, but does not give criteria for intermediate scores or question-specific guidance for the other questions.\"}",
+  "tin": 737,
+  "tout": 50,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0542": {
+  "id": "v0542",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage reports five expert evaluators but does not report inter-annotator agreement.\"}",
+  "tin": 608,
+  "tout": 30,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0550": {
+  "id": "v0550",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage reports the overall evaluation sample of 150 papers with two reviews per paper, but does not give the number of data points used in each analysis.\"}",
+  "tin": 603,
+  "tout": 44,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0551": {
+  "id": "v0551",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The study uses judges’ relative preferences for perceived insightfulness and value as a measure of overall review quality, but the passage does not establish that these votes capture all relevant dimensions of quality.\"}",
+  "tin": 591,
+  "tout": 50,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0552": {
+  "id": "v0552",
+  "ok": true,
+  "text": "{\"verdict\":\"no\",\"reason\":\"The passage reports a repeat evaluation using GPT-4 to provide preferences but does not identify a design flaw, leakage, or confound that could explain the results.\"}",
+  "tin": 562,
+  "tout": 45,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0553": {
+  "id": "v0553",
+  "ok": true,
+  "text": "{\n  \"verdict\": \"yes\",\n  \"reason\": \"The passage identifies the human review writer as an ICLR 2023 reviewer, which limits the evidence for generalizing to reviewers at other venues or in other years.\"\n}",
+  "tin": 682,
+  "tout": 52,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0558": {
+  "id": "v0558",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage describes augmenting the training dataset but does not describe development or test datasets or explain how the splits are kept separate.\"}",
+  "tin": 598,
+  "tout": 38,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0562": {
+  "id": "v0562",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage claims gains in efficiency, accessibility, and quality but does not report the results needed to judge whether those claims overstate the findings.\"}",
+  "tin": 612,
+  "tout": 153,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0565": {
+  "id": "v0565",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The screenshot situates AI-based peer review in the AI, machine learning, and computer vision communities and explains the rationale: giving authors early feedback and helping conferences maintain timely, high-quality reviews.\"}",
+  "tin": 596,
+  "tout": 73,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0568": {
+  "id": "v0568",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage names OpenReview submissions as the source of the human reviews but does not identify the source of the papers used in the evaluation.\"}",
+  "tin": 591,
+  "tout": 40,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0575": {
+  "id": "v0575",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage and screenshot explicitly report the LLM score thresholds used to classify papers as accepted or rejected in the confusion-matrix analysis.\"}",
+  "tin": 737,
+  "tout": 39,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0578": {
+  "id": "v0578",
+  "ok": true,
+  "text": "{\"verdict\":\"no\",\"reason\":\"The passage explicitly defines the outcome as the evaluator’s choice of which of the two reviews for each paper they preferred.\"}",
+  "tin": 585,
+  "tout": 116,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0582": {
+  "id": "v0582",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage reports five expert evaluators but does not report inter-annotator agreement, supporting a partial rating.\"}",
+  "tin": 608,
+  "tout": 35,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0589": {
+  "id": "v0589",
+  "ok": true,
+  "text": "{\n  \"verdict\": \"yes\",\n  \"reason\": \"The caption identifies the papers as having open reviews and indicates that counts are grouped by venue, but the excerpt provides no further dataset characteristics.\"\n}",
+  "tin": 575,
+  "tout": 46,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0590": {
+  "id": "v0590",
+  "ok": true,
+  "text": "{\"verdict\":\"yes\",\"reason\":\"The passage reports that Table 5 uses a randomized 5% sample, but it does not give the actual number of papers or data points in each analysis.\"}",
+  "tin": 720,
+  "tout": 45,
+  "finish": "completed",
+  "err": ""
+ },
+ "v0595": {
+  "id": "v0595",
+  "ok": true,
+  "text": "```json\n{\"verdict\": \"yes\", \"reason\": \"The passage describes data augmentation applied to the training dataset as a form of pre-processing, but does not describe any data quality checks, which supports the 'partial' rating.\"}\n```",
+  "tin": 1561,
+  "tout": 735,
+  "finish": "STOP",
+  "err": ""
+ }
+}

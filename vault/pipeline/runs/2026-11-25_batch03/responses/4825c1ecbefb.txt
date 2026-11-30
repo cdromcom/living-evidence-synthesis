@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F3",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The column headers, the GPT-4 model label, and the description of the 13 papers as short papers.",
+      "reason": "The highlighted Overall row matches the full quote, and its first three result groups show detections rising from 5 to 6 to 7, misses falling from 8 to 7 to 6, and one false alarm in each group."
+    }
+  ]
+}

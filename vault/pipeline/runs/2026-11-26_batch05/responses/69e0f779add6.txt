@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F1",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop does not identify GPT-4o as the evaluator or label the scores as Bradley–Terry scores. The table header and rows 1–4 are not visible, but the prose gives their scores.",
+      "reason": "All quoted spans, the 200-paper sample size, and all six scores are visible and match, and the crop supports GAR ranking first ahead of the human reviewer and the other systems."
+    }
+  ]
+}

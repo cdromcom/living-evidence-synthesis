@@ -1,0 +1,94 @@
+> [!success] **Summary**
+> The paper asks whether large language models can review research reports, match human scores and preferences, spot errors, and earn users’ trust. The authors compared anonymous reviews using human and model judges, tested how venue guidance changed scores, inserted errors into reports, and collected user feedback. They conclude that automated reviews can offer useful feedback and that venue guidance can bring recommendation scores closer to human scores. The model penalized overclaiming more consistently than technical errors. Similar average scores did not ensure agreement on individual reports, and model judges could favor certain review styles. The paper does not report how accurately the preference predictors work on peer reviews. The authors recommend keeping humans in charge.
+
+### ❓ Questions
+- [[Q-Q1]] How do reviews written by a large language model (LLM) compare with human reviews when people judge them?
+- [[Q-Q2]] How do model-written and human-written reviews compare when a model judges them?
+- [[Q-Q3]] How accurately can a model predict which of two model-written reviews people will prefer?
+- [[Q-Q4]] Which errors in research reports can an LLM spot reliably?
+- [[Q-Q5]] How closely can an LLM match human reviewers’ scores at a particular venue?
+- [[Q-Q6]] How well can LLMs review research reports overall?
+- [[Q-Q7]] How do users rate the quality and trustworthiness of model-written reviews?
+
+### 🔬 Methods
+- [[E-F1]] **Design.** Blinded, randomized pairwise review comparisons, alongside rubric ratings, prompt comparisons, tests with edited reports, and voluntary user feedback.
+- **Tools.**
+  - **OpenReviewer:** Generates feedback on research reports.
+  - **Reviewer Arena:** Presents anonymous review pairs and records preferences.
+  - **Papers with Reviews:** Publishes automated reviews and collects user ratings.
+  - **GPT-4 Turbo (April 9, 2024):** Writes reviews and judges review pairs (Section 3, p. unnumbered).
+  - **Claude 3 Opus:** Writes reviews for the pairwise benchmark (Section 3, p. unnumbered).
+  - **Gemini Pro (Bard):** Writes reviews for the pairwise benchmark (Section 3, p. unnumbered).
+  - **Command R+:** Writes reviews for the pairwise benchmark.
+  - **Gemma-2-9b-it:** Model with publicly available weights, tuned to predict preferences (Appendix N, p. unnumbered).
+  - **Llama-3.1-8b:** Model with publicly available weights, tuned to predict preferences (Appendix N, p. unnumbered).
+  - **Mistral-Nemo-Instruct-2407:** Model with publicly available weights, tuned to predict preferences (Appendix N, p. unnumbered).
+  - **Chatbot Arena dataset:** Supplies human preferences about chatbot responses for predictor training.
+  - **Bradley-Terry model:** Estimates each reviewer’s relative standing from all pairwise wins and losses.
+- **Sample.** Reviewer Arena used 150 OpenReview reports and five expert judges; the paper does not give the original sampling pool or exclusions (Section 3, p. unnumbered). A separate rubric evaluation used a randomized 5% sample of reports from the ICLR 2023 machine learning conference, without an exact count (Appendix E, p. unnumbered).
+- **Procedure.**
+  1. Randomly assign each benchmark report a pair of reviewers drawn from the human and model sources.
+  2. Ask human experts and the model judge to choose between the anonymous reviews.
+  3. Calculate head-to-head win rates and fit overall reviewer rankings.
+  4. Rate human-written and model-written reviews on score explanation, revision guidance, and report-specific content.
+  5. Add venue documents in stages and compare model recommendation scores with human scores.
+  6. Compare reviews of original reports and versions with deliberately introduced flaws.
+  7. Extract and compare the main points of human and model reviews.
+  8. Tune preference predictors on chatbot comparisons.
+  9. Collect ratings and written feedback from website users.
+
+**Table 3, p. unnumbered.** Conference reports collected with open reviews, not the final evaluation sample.
+
+| Source | Number of Papers |
+| --- | --- |
+| ICLR 2024 | 7404 |
+| ICLR 2023 | 4955 |
+| NeurIPS 2023 | 12345 |
+| NeurIPS 2022 | 10411 |
+
+### 📊 Findings
+- [[E-F1]] **Human judges ranked GPT-4 Turbo first overall.** Primary evidence. The Bradley-Terry review preference scores were 0.558 for GPT-4 Turbo and 0.501 for human reviewers (Table 1, p. unnumbered). Command R+ scored 0.277, Claude 3 Opus scored 0.000, and Gemini Pro scored -0.522 (Table 1, p. unnumbered).
+- [[E-F2]] **Human reviews led in direct expert comparisons.** Primary evidence, not yet confirmed by a human. The extracted head-to-head win rates were 0.73 for human reviews and 0.27 for GPT-4 Turbo reviews (Figure 4, p. unnumbered). The head-to-head result contrasts with the overall ranking, which pools comparisons against all reviewers.
+- [[E-F3]] **The model judge also ranked itself first.** Primary evidence. With GPT-4 Turbo judging review pairs, Bradley-Terry scores were 0.179 for its own reviews and 0.119 for human reviews (Table 2, p. unnumbered). Claude 3 Opus scored 0.000, Gemini Pro scored -0.819, and Command R+ scored -1.267 (Table 2, p. unnumbered).
+- [[E-F4]] **The model judge preferred humans head to head.** Primary evidence, not yet confirmed by a human. With GPT-4 Turbo judging, the extracted head-to-head win rates were 0.60 for human reviews and 0.40 for its own reviews (Figure 5, p. unnumbered). Human reviews also led in the model judge’s direct comparisons against each other model.
+- [[E-F5]] **Prior venue statistics narrowed the recommendation gap.** Primary evidence, not yet confirmed by a human. Mean recommendations were 5.88 for humans and 7.21 for GPT-4 given the report and review form (Appendix D, p. unnumbered). The model mean rose to 7.58 with the reviewer guide and to 7.62 with the codes of ethics and conduct (Appendix D, p. unnumbered). It fell to 4.61 with area chair guidance, then moved closer to the human mean after adding prior conference statistics (Appendix D, p. unnumbered).
+- [[E-F6]] **Area chair guidance lowered several model scores.** Primary evidence, not yet confirmed by a human. Adding that guidance lowered GPT-4’s mean correctness score from 3.03 to 2.74 compared with the preceding prompt (Figure 14, p. unnumbered). Novelty scores also fell, while mean confidence stayed at 3.86 (Figure 14, p. unnumbered).
+- [[E-F7]] **Full venue context did not close the confidence gap.** Primary evidence, not yet confirmed by a human. In the score distribution comparison, full-context GPT-4 averaged 5.58 on recommendations versus 5.92 for humans (Figure 31, p. unnumbered). Its mean confidence was higher, at 3.85 versus 3.67 for humans (Figure 31, p. unnumbered).
+- [[E-F8]] **Experts rated score explanations similarly across writers.** Primary evidence. On a 0 to 5 rubric, experts rated score explanations 4.76 for full-context GPT-4 reviews and 4.80 for human reviews (Table 5, p. unnumbered). The model judge rated its own reviews 4.65 and human reviews 4.27 on that task (Table 5, p. unnumbered).
+- [[E-F9]] **Both judges rated model revision guidance higher.** Primary evidence. Experts rated guidance for improving the report 4.79 for full-context GPT-4 reviews and 4.66 for human reviews (Table 5, p. unnumbered). The model judge rated guidance 4.27 for model reviews and 4.14 for human reviews (Table 5, p. unnumbered).
+- [[E-F10]] **Judges differed slightly on report-specific review content.** Primary evidence. Experts rated report specificity 4.68 for full-context GPT-4 reviews and 4.53 for human reviews (Table 5, p. unnumbered). The model judge rated both near the top of the scale, at 4.95 for model reviews and 4.97 for human reviews (Table 5, p. unnumbered).
+- [[E-F11]] **Low model scores more often contradicted humans.** Primary evidence. Using opposite score cutoffs of at least 7 and at most 3, GPT-4 rated 4 reports low that humans rated high (Appendix E, p. unnumbered). The reverse happened for 1 report at those cutoffs (Appendix E, p. unnumbered). At cutoffs of at least 6 and at most 4, the counts were 22 and 8, respectively (Appendix E, p. unnumbered).
+- [[E-F12]] **Overclaiming drew stronger penalties than technical errors.** Primary evidence, not yet confirmed by a human. GPT-4 gave overclaiming versions lower scores than their originals, while some technical edits left scores unchanged or raised them. A lower score shows sensitivity to an edit, not necessarily that the review identified the specific flaw.
+- [[E-F14]] **Model reviews shared more points with humans.** Primary evidence. GPT-4 found a mean of 3.67 shared summary points in human-model review pairs versus 3.05 in human-human pairs (Appendix I, p. unnumbered). The model both extracted the points and judged which ones matched.
+- [[E-F15]] **Shared review points showed similar overlap ranges.** Primary evidence, not yet confirmed by a human. Weighted Jaccard similarity, an overlap measure that gives partial credit for similar points, averaged 0.214 across all comparisons of overlap sets (Appendix I, p. unnumbered). The plotted ranges were 0.19 to 0.26 within the human-model group and 0.18 to 0.26 within the human-human group (Figure 27, p. unnumbered).
+- [[E-F16]] **Website users gave only high quality ratings.** Primary evidence. Overall review quality ratings ran from 5 to 7 on a 1 to 7 scale, with more than half choosing 6 (Figure 10, p. unnumbered). The voluntary ratings had no human-review comparison and do not establish trustworthiness.
+- [[E-F13]] **One edited report exposed a flipped inequality.** Secondary evidence. The original scored 7, versus 5 without related work, 4 without baseline comparisons, and 5 without citations (Appendix G, p. unnumbered). The equation edit scored 5, and the overclaiming edit scored 3 (Appendix G, p. unnumbered). The model explicitly flagged the reversed inequality.
+- [[E-F17]] **Collection scale exceeded the direct evaluation sample.** Tertiary evidence. Papers with Reviews collected about 500 arXiv reports daily and about 1000 open-access Nature reports monthly (Section 2, p. unnumbered). These totals describe collection, not the number of reports used to test review quality.
+
+### 💡 Claim supported
+- [[C-C1]] The authors conclude that model reviews align well with human reviews in blind and automated evaluations. The evidence supports similarity on some measures, not a general preference for model reviews.
+- [[C-C2]] The authors conclude that prior venue information helps align model and human scores. Similar average scores can still hide disagreement on individual reports.
+- [[C-C3]] The authors conclude that the model can detect overclaiming but is less reliable when a report departs from expected research norms.
+- [[C-C4]] The authors argue that academic review tools need repeated adjustments and broad testing before their scores can be relied on.
+- [[C-C5]] The authors judge fully automated reviewing unsuitable for current academic peer review. In practice, these results support using model reviews for early feedback while leaving editorial decisions to people.
+
+### 🚧 Caveats
+- [[V-V1]] **Venue guidance needs upkeep.** A prompt tuned to one venue and year may not carry over unchanged. "yielding quality reviews using the full range of scores; however, they require yearly updates." (p. unnumbered)
+- [[V-V2]] **Human preferences can differ.** A preference rank does not show how consistently judges agreed. "different people may prefer different reviews." is the concern the authors raise: "A problem with applying the prediction of human preferences to reviews is that different people may prefer different reviews." (p. unnumbered)
+- [[V-V3]] **Model judges may favor presentation.** Review order or length can influence a judgment without changing the quality of the critique. "models may exhibit position bias, favoring the first option presented, or verbosity bias, where longer, more detailed responses are preferred irrespective of quality" (p. unnumbered)
+- [[V-V4]] **High confidence does not establish reliability.** The model’s confidence ratings did not show which parts of a review warranted trust. "The LLM usually give itself a high confidence score in its rating" (p. unnumbered)
+- [[V-V5]] **Technical scrutiny remained uneven.** Spotting a reversed inequality in one example does not show reliable detection across reports. "Technical has mostly low values across papers, suggesting that the technical errors in many paper reviews are not detected." (p. unnumbered)
+- [[V-V6]] **Model-only review carries additional risks.** The authors warn that shared model biases and invented information can affect both reviews and their evaluation. "the risk of LLMs favoring results from similar LLMs, potential bias against specific user groups, misinformation, and hallucinations." (p. unnumbered)
+- [[V-V7]] **Users wanted more focused feedback.** Some wanted more detail in specific sections and fewer suggestions that simply add material. "balancing suggestions for additions with the need for focus and conciseness in the papers." (p. unnumbered)
+
+### 📭 Not reported
+- Quantitative performance or competition rank for the tuned human-preference predictors.
+- Significance tests, p-values, and confidence intervals for the rankings, win rates, prompt comparisons, rubric ratings, and summary overlap measures.
+- Agreement among the human judges in Reviewer Arena or the separate rubric evaluation.
+- Exact sample sizes for the prompt comparison, rubric evaluation, score disagreement analysis, aggregate error tests, summary overlap, and score distributions.
+- Total number of website feedback responses.
+- Quantitative comparisons for the editorial role-play, adaptive versus fixed review questions, or the contribution of figure analysis.
+- Bias-corrected Bradley-Terry estimates from PPI++, a method that uses human labels to correct model-based estimates.
+- Measured review or simulation times and computing costs.
+- Exact model snapshot and decoding settings for the appendix experiments.
+- Exact dates of the human and automated evaluations.

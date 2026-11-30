@@ -1,0 +1,3 @@
+```json
+{"who_is_right": "unclear", "failure_type": "ambiguous_instruction", "reason": "The passage gives only the threshold 'p < 0.05' from a t-test and no exact p-values, so 'not-addressed' is correct if the signal means exact values are reported, but wrong if it means the topic of p-values is absent, which is how Sonnet read it (0.0 vs liquid 0.66).", "fix": "State in the exact-p-values rating definition whether threshold-only reporting such as 'p < 0.05' counts as not-addressed or as a partial rating, and give that definition to both the extractor and the verifier."}
+```

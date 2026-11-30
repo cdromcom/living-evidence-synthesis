@@ -1,0 +1,5498 @@
+{
+ "paper": {
+  "title": "Benchmarking Human–AI collaboration for common evidence appraisal tools",
+  "authors": "Tim Woelfle, Julian Hirt, Perrine Janiaud, Ludwig Kappos, John P.A. Ioannidis, Lars G. Hemkens",
+  "year": "2024",
+  "venue": "Journal of Clinical Epidemiology",
+  "doi": "10.1016/j.jclinepi.2024.111533",
+  "version": "published",
+  "printed_page_source": "text"
+ },
+ "questions": [
+  {
+   "id": "Q1",
+   "original_wording": "Our objectives were to quantify the agreement of 5 individual LLMs with human consensus in the assessment of evidence appraisal tools of different levels of complexity: reporting (PRISMA) and methodological rigor (AMSTAR) of systematic reviews, and degree of pragmatism of clinical trials (PRECIS-2).",
+   "kind": "aim",
+   "section": "Introduction",
+   "pdf_page": 2,
+   "printed_page": "2",
+   "reframed": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?",
+   "split_from": null,
+   "found": true
+  },
+  {
+   "id": "Q2",
+   "original_wording": "Our objectives were to quantify the agreement of 5 individual LLMs with human consensus in the assessment of evidence appraisal tools of different levels of complexity: reporting (PRISMA) and methodological rigor (AMSTAR) of systematic reviews, and degree of pragmatism of clinical trials (PRECIS-2).",
+   "kind": "aim",
+   "section": "Introduction",
+   "pdf_page": 2,
+   "printed_page": "2",
+   "reframed": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?",
+   "split_from": "Q1",
+   "found": true
+  },
+  {
+   "id": "Q3",
+   "original_wording": "Our objectives were to quantify the agreement of 5 individual LLMs with human consensus in the assessment of evidence appraisal tools of different levels of complexity: reporting (PRISMA) and methodological rigor (AMSTAR) of systematic reviews, and degree of pragmatism of clinical trials (PRECIS-2).",
+   "kind": "aim",
+   "section": "Introduction",
+   "pdf_page": 2,
+   "printed_page": "2",
+   "reframed": "How accurately can LLMs evaluate the pragmatism of clinical trial designs?",
+   "split_from": "Q1",
+   "found": true
+  },
+  {
+   "id": "Q4",
+   "original_wording": "We aimed to assess how much complexity of assessment can be handled by current LLMs and whether their combination increases accuracy.",
+   "kind": "aim",
+   "section": "Introduction",
+   "pdf_page": 2,
+   "printed_page": "2",
+   "reframed": "How well do LLMs handle increasing task complexity in evidence appraisal?",
+   "split_from": null,
+   "found": true
+  },
+  {
+   "id": "Q5",
+   "original_wording": "We aimed to assess how much complexity of assessment can be handled by current LLMs and whether their combination increases accuracy.",
+   "kind": "aim",
+   "section": "Introduction",
+   "pdf_page": 2,
+   "printed_page": "2",
+   "reframed": "Does combining assessments from multiple LLMs improve accuracy in evidence appraisal?",
+   "split_from": "Q4",
+   "found": true
+  },
+  {
+   "id": "Q6",
+   "original_wording": "Finally, we aimed to combine individual human raters with LLMs and to evaluate whether such human–AI collaboration might outperform a traditional consensus process of multiple human raters in efficiency.",
+   "kind": "aim",
+   "section": "Introduction",
+   "pdf_page": 2,
+   "printed_page": "2",
+   "reframed": "Can human–AI collaboration outperform a traditional multi-human consensus process in accuracy and efficiency during evidence appraisal?",
+   "split_from": null,
+   "found": false
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "tier": "primary",
+   "tier_reason": "Directly answers Q1 and Q4 by quantifying agreement of five individual LLMs vs individual human raters with human consensus on PRISMA reporting appraisal.",
+   "answers_QUE": [
+    "Q1",
+    "Q4"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "On PRISMA reporting assessment (112 systematic reviews, 27 items), individual LLM accuracy against human consensus ranged from 63% (GPT-3.5, kappa 0.40) to 70% (Claude-3-Opus and Claude-2, both kappa 0.51), with Mixtral-8x22B at 64% (kappa 0.42) and GPT-4 at 69% (kappa 0.45), all substantially lower than individual human raters (Human Rater 1: 89%, kappa 0.81; Human Rater 2: 90%).",
+   "P": "112 systematic reviews and meta-analyses in pediatric surgery (27 PRISMA items per publication; up to 3024 item ratings)",
+   "I": "Five individual LLMs (Claude-3-Opus, Claude-2, GPT-4, GPT-3.5, Mixtral-8x22B) prompted to rate PRISMA items as no/yes/not applicable (temperature 0; Claude-3-Opus given page PNG images, others given extracted full text)",
+   "C": "Human consensus of two British pediatric surgeons (reference standard), benchmarked against individual human raters (Human Rater 1 and Human Rater 2)",
+   "O": "Agreement with human consensus measured by accuracy (agreement fraction, %) and Cohen's kappa with bootstrapped 95% CIs",
+   "S": "Retrospective benchmarking study using an existing dataset of independent dual human ratings and consensus",
+   "T": "LLM API queries conducted August 7, 2023 (GPT-3.5), September 2023 (Claude-2, GPT-4), and April 2024 (Claude-3-Opus, Mixtral-8x22B); publication dates of the 112 systematic reviews Not reported",
+   "numbers": [
+    {
+     "label": "PRISMA Human Rater 1 kappa",
+     "value": "0.81 (95% CI 0.78–0.83)",
+     "unit": "Cohen's kappa",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "PRISMA: (1) Human Rater 1",
+     "column": "Agreement with human consensus: Cohen's kappa (95% CI)"
+    },
+    {
+     "label": "PRISMA Human Rater 1 accuracy",
+     "value": "2686/3024 (89%, 95% CI 87%–90%)",
+     "unit": "count (%)",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "PRISMA: (1) Human Rater 1",
+     "column": "Agreement with human consensus: Agreement (%, 95% CI)"
+    },
+    {
+     "label": "PRISMA Human Rater 2 accuracy",
+     "value": "90",
+     "unit": "%",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Prose (Section 3.1.1)",
+     "row": "N/A",
+     "column": "N/A"
+    },
+    {
+     "label": "PRISMA Claude-3-Opus kappa",
+     "value": "0.51 (95% CI 0.47–0.55)",
+     "unit": "Cohen's kappa",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "PRISMA: (2) Claude-3-Opus",
+     "column": "Agreement with human consensus: Cohen's kappa (95% CI)"
+    },
+    {
+     "label": "PRISMA Claude-3-Opus accuracy",
+     "value": "2073/2943 (70%, 95% CI 68%–72%)",
+     "unit": "count (%)",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "PRISMA: (2) Claude-3-Opus",
+     "column": "Agreement with human consensus: Agreement (%, 95% CI)"
+    },
+    {
+     "label": "PRISMA Claude-2 kappa",
+     "value": "0.51 (95% CI 0.47–0.55)",
+     "unit": "Cohen's kappa",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "PRISMA: (2) Claude-2",
+     "column": "Agreement with human consensus: Cohen's kappa (95% CI)"
+    },
+    {
+     "label": "PRISMA Claude-2 accuracy",
+     "value": "2116/3024 (70%, 95% CI 68%–72%)",
+     "unit": "count (%)",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "PRISMA: (2) Claude-2",
+     "column": "Agreement with human consensus: Agreement (%, 95% CI)"
+    },
+    {
+     "label": "PRISMA GPT-4 kappa",
+     "value": "0.45 (95% CI 0.42–0.48)",
+     "unit": "Cohen's kappa",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "PRISMA: (2) GPT-4",
+     "column": "Agreement with human consensus: Cohen's kappa (95% CI)"
+    },
+    {
+     "label": "PRISMA GPT-4 accuracy",
+     "value": "2018/2943 (69%, 95% CI 66%–71%)",
+     "unit": "count (%)",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "PRISMA: (2) GPT-4",
+     "column": "Agreement with human consensus: Agreement (%, 95% CI)"
+    },
+    {
+     "label": "PRISMA GPT-3.5 kappa",
+     "value": "0.40 (95% CI 0.37–0.44)",
+     "unit": "Cohen's kappa",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "PRISMA: (2) GPT-3.5",
+     "column": "Agreement with human consensus: Cohen's kappa (95% CI)"
+    },
+    {
+     "label": "PRISMA GPT-3.5 accuracy",
+     "value": "1868/2943 (63%, 95% CI 62%–66%)",
+     "unit": "count (%)",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "PRISMA: (2) GPT-3.5",
+     "column": "Agreement with human consensus: Agreement (%, 95% CI)"
+    },
+    {
+     "label": "PRISMA Mixtral-8x22B kappa",
+     "value": "0.42 (95% CI 0.37–0.47)",
+     "unit": "Cohen's kappa",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "PRISMA: (2) Mixtral-8x22B",
+     "column": "Agreement with human consensus: Cohen's kappa (95% CI)"
+    },
+    {
+     "label": "PRISMA Mixtral-8x22B accuracy",
+     "value": "1922/2997 (64%, 95% CI 61%–67%)",
+     "unit": "count (%)",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "PRISMA: (2) Mixtral-8x22B",
+     "column": "Agreement with human consensus: Agreement (%, 95% CI)"
+    }
+   ],
+   "spans": [
+    {
+     "text": "(1) Human Rater 1 0.81 (0.78–0.83) 2686/3024 (89%, 87%–90%)",
+     "pdf_page": 5,
+     "found": true,
+     "pages_found": [
+      5
+     ],
+     "bbox": [
+      [
+       55.8,
+       416.7,
+       66.0,
+       424.7
+      ],
+      [
+       68.7,
+       416.7,
+       93.8,
+       424.7
+      ],
+      [
+       96.4,
+       416.7,
+       115.0,
+       424.7
+      ],
+      [
+       117.6,
+       416.7,
+       122.5,
+       424.7
+      ],
+      [
+       131.8,
+       416.7,
+       148.8,
+       424.7
+      ],
+      [
+       151.5,
+       415.1,
+       196.9,
+       424.7
+      ],
+      [
+       222.2,
+       416.7,
+       263.6,
+       424.7
+      ],
+      [
+       266.2,
+       416.7,
+       288.1,
+       424.7
+      ],
+      [
+       290.7,
+       415.1,
+       333.0,
+       424.7
+      ]
+     ]
+    },
+    {
+     "text": "(2) Claude-3-Opus 0.51 (0.47–0.55)b 2073/2943 (70%, 68%–72%)b",
+     "pdf_page": 5,
+     "found": true,
+     "pages_found": [
+      5
+     ],
+     "bbox": [
+      [
+       55.8,
+       428.5,
+       66.0,
+       436.4
+      ],
+      [
+       68.7,
+       428.5,
+       120.3,
+       436.4
+      ],
+      [
+       131.8,
+       428.5,
+       148.8,
+       436.4
+      ],
+      [
+       151.5,
+       426.8,
+       200.1,
+       436.4
+      ],
+      [
+       222.2,
+       428.5,
+       263.6,
+       436.4
+      ],
+      [
+       266.2,
+       428.5,
+       288.1,
+       436.4
+      ],
+      [
+       290.7,
+       426.8,
+       336.2,
+       436.4
+      ]
+     ]
+    },
+    {
+     "text": "(2) Claude-2 0.51 (0.47–0.55) 2116/3024 (70%, 68%–72%)",
+     "pdf_page": 5,
+     "found": true,
+     "pages_found": [
+      5
+     ],
+     "bbox": [
+      [
+       55.8,
+       440.3,
+       66.0,
+       448.2
+      ],
+      [
+       68.7,
+       440.3,
+       100.1,
+       448.2
+      ],
+      [
+       131.8,
+       440.3,
+       148.8,
+       448.2
+      ],
+      [
+       151.5,
+       438.6,
+       196.9,
+       448.2
+      ],
+      [
+       222.2,
+       440.3,
+       263.6,
+       448.2
+      ],
+      [
+       266.2,
+       440.3,
+       288.1,
+       448.2
+      ],
+      [
+       290.7,
+       438.6,
+       333.0,
+       448.2
+      ]
+     ]
+    },
+    {
+     "text": "For PRISMA, individual LLM accuracies ranged from 63% (GPT-3.5) to 70% (Claude-3-Opus), for AMSTAR from 53% (GPT-3.5) to 74% (Claude-3-Opus), and for PRECIS-2 from 38% (GPT-4) to 55% (GPT-3.5) (Table 2, Fig 2, Supplementary Figs 7-21).",
+     "pdf_page": 6,
+     "found": true,
+     "pages_found": [
+      6
+     ],
+     "bbox": [
+      [
+       56.1,
+       686.4,
+       69.8,
+       696.4
+      ],
+      [
+       73.8,
+       686.4,
+       113.3,
+       696.4
+      ],
+      [
+       117.2,
+       686.4,
+       157.7,
+       696.4
+      ],
+      [
+       161.7,
+       686.4,
+       182.7,
+       696.4
+      ],
+      [
+       186.8,
+       686.4,
+       228.5,
+       696.4
+      ],
+      [
+       232.6,
+       686.4,
+       259.8,
+       696.4
+      ],
+      [
+       263.8,
+       686.4,
+       283.2,
+       696.4
+      ],
+      [
+       44.1,
+       698.4,
+       62.4,
+       708.3
+      ],
+      [
+       67.7,
+       698.4,
+       108.1,
+       708.3
+      ],
+      [
+       113.4,
+       698.4,
+       121.2,
+       708.3
+      ],
+      [
+       126.5,
+       698.4,
+       144.8,
+       708.3
+      ],
+      [
+       150.1,
+       698.4,
+       220.3,
+       708.3
+      ],
+      [
+       225.6,
+       698.4,
+       237.3,
+       708.3
+      ],
+      [
+       242.6,
+       698.4,
+       283.2,
+       708.3
+      ],
+      [
+       44.1,
+       710.3,
+       63.5,
+       720.3
+      ],
+      [
+       69.1,
+       710.3,
+       87.3,
+       720.3
+      ],
+      [
+       92.9,
+       710.3,
+       133.3,
+       720.3
+      ],
+      [
+       138.8,
+       710.3,
+       146.6,
+       720.3
+      ],
+      [
+       152.1,
+       710.3,
+       170.4,
+       720.3
+      ],
+      [
+       175.9,
+       710.3,
+       246.1,
+       720.3
+      ],
+      [
+       251.6,
+       710.3,
+       266.0,
+       720.3
+      ],
+      [
+       271.6,
+       710.3,
+       283.2,
+       720.3
+      ],
+      [
+       44.1,
+       722.3,
+       86.2,
+       732.3
+      ],
+      [
+       89.6,
+       722.3,
+       109.0,
+       732.3
+      ],
+      [
+       112.4,
+       722.3,
+       130.6,
+       732.3
+      ],
+      [
+       134.0,
+       722.3,
+       167.0,
+       732.3
+      ],
+      [
+       170.3,
+       722.3,
+       178.1,
+       732.3
+      ],
+      [
+       181.5,
+       722.3,
+       199.7,
+       732.3
+      ],
+      [
+       203.1,
+       722.3,
+       243.5,
+       732.3
+      ],
+      [
+       246.9,
+       722.3,
+       272.3,
+       732.3
+      ],
+      [
+       275.7,
+       722.3,
+       283.2,
+       732.3
+      ],
+      [
+       307.1,
+       638.6,
+       320.4,
+       648.5
+      ],
+      [
+       325.5,
+       638.6,
+       333.0,
+       648.5
+      ],
+      [
+       337.9,
+       638.6,
+       398.5,
+       648.5
+      ],
+      [
+       403.6,
+       638.6,
+       420.7,
+       648.5
+      ],
+      [
+       425.8,
+       638.6,
+       449.8,
+       648.5
+      ]
+     ]
+    }
+   ],
+   "multi_page": true,
+   "confidence": "high",
+   "notes": "Both Claude-3-Opus (2073/2943 = 70.4%) and Claude-2 (2116/3024 = 70.0%) rounded to 70% accuracy and 0.51 kappa, although the prose highlights Claude-3-Opus at the top of the range. Responses for 1–3 publications were missing for Claude-3-Opus, GPT-4, GPT-3.5, and Mixtral-8x22B (footnote b).",
+   "flags": [
+    "multi_page",
+    "number_not_in_pdf_text"
+   ],
+   "merged_screenshot": "F1_merged_p5-6.png"
+  },
+  {
+   "id": "F2",
+   "tier": "primary",
+   "tier_reason": "Directly answers Q2 and Q4 by quantifying agreement of five individual LLMs vs individual human raters with human consensus on AMSTAR methodological rigor appraisal.",
+   "answers_QUE": [
+    "Q2",
+    "Q4"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "On AMSTAR methodological rigor assessment (112 systematic reviews, 11 items), individual LLM accuracy against human consensus ranged from 53% (GPT-3.5, kappa 0.27) to 74% (Claude-3-Opus, kappa 0.56), with Mixtral-8x22B at 59% (kappa 0.34), Claude-2 at 63% (kappa 0.39), and GPT-4 at 70% (kappa 0.45), all substantially below individual human raters (Human Rater 1: 89%, kappa 0.80; Human Rater 2: 89%).",
+   "P": "112 systematic reviews and meta-analyses in pediatric surgery (11 AMSTAR items per publication; up to 1232 item ratings)",
+   "I": "Five individual LLMs (Claude-3-Opus, Claude-2, GPT-4, GPT-3.5, Mixtral-8x22B) prompted to rate AMSTAR items as no/yes/not applicable (temperature 0)",
+   "C": "Human consensus of two British pediatric surgeons (reference standard), benchmarked against individual human raters (Human Rater 1 and Human Rater 2)",
+   "O": "Agreement with human consensus measured by accuracy (agreement fraction, %) and Cohen's kappa with bootstrapped 95% CIs",
+   "S": "Retrospective benchmarking study using an existing dataset of independent dual human ratings and consensus",
+   "T": "LLM API queries conducted August 7, 2023 (GPT-3.5), September 2023 (Claude-2, GPT-4), and April 2024 (Claude-3-Opus, Mixtral-8x22B); publication dates of the 112 systematic reviews Not reported",
+   "numbers": [
+    {
+     "label": "AMSTAR Human Rater 1 kappa",
+     "value": "0.80 (95% CI 0.76–0.83)",
+     "unit": "Cohen's kappa",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "AMSTAR: (1) Human Rater 1",
+     "column": "Agreement with human consensus: Cohen's kappa (95% CI)"
+    },
+    {
+     "label": "AMSTAR Human Rater 1 accuracy",
+     "value": "1096/1232 (89%, 95% CI 87%–91%)",
+     "unit": "count (%)",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "AMSTAR: (1) Human Rater 1",
+     "column": "Agreement with human consensus: Agreement (%, 95% CI)"
+    },
+    {
+     "label": "AMSTAR Human Rater 2 accuracy",
+     "value": "89",
+     "unit": "%",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Prose (Section 3.1.1)",
+     "row": "N/A",
+     "column": "N/A"
+    },
+    {
+     "label": "AMSTAR Claude-3-Opus kappa",
+     "value": "0.56 (95% CI 0.52–0.60)",
+     "unit": "Cohen's kappa",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "AMSTAR: (2) Claude-3-Opus",
+     "column": "Agreement with human consensus: Cohen's kappa (95% CI)"
+    },
+    {
+     "label": "AMSTAR Claude-3-Opus accuracy",
+     "value": "888/1199 (74%, 95% CI 72%–76%)",
+     "unit": "count (%)",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "AMSTAR: (2) Claude-3-Opus",
+     "column": "Agreement with human consensus: Agreement (%, 95% CI)"
+    },
+    {
+     "label": "AMSTAR Claude-2 kappa",
+     "value": "0.39 (95% CI 0.34–0.43)",
+     "unit": "Cohen's kappa",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "AMSTAR: (2) Claude-2",
+     "column": "Agreement with human consensus: Cohen's kappa (95% CI)"
+    },
+    {
+     "label": "AMSTAR Claude-2 accuracy",
+     "value": "777/1232 (63%, 95% CI 60%–66%)",
+     "unit": "count (%)",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "AMSTAR: (2) Claude-2",
+     "column": "Agreement with human consensus: Agreement (%, 95% CI)"
+    },
+    {
+     "label": "AMSTAR GPT-4 kappa",
+     "value": "0.45 (95% CI 0.40–0.51)",
+     "unit": "Cohen's kappa",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "AMSTAR: (2) GPT-4",
+     "column": "Agreement with human consensus: Cohen's kappa (95% CI)"
+    },
+    {
+     "label": "AMSTAR GPT-4 accuracy",
+     "value": "836/1199 (70%, 95% CI 67%–73%)",
+     "unit": "count (%)",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "AMSTAR: (2) GPT-4",
+     "column": "Agreement with human consensus: Agreement (%, 95% CI)"
+    },
+    {
+     "label": "AMSTAR GPT-3.5 kappa",
+     "value": "0.27 (95% CI 0.22–0.32)",
+     "unit": "Cohen's kappa",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "AMSTAR: (2) GPT-3.5",
+     "column": "Agreement with human consensus: Cohen's kappa (95% CI)"
+    },
+    {
+     "label": "AMSTAR GPT-3.5 accuracy",
+     "value": "652/1232 (53%, 95% CI 50%–56%)",
+     "unit": "count (%)",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "AMSTAR: (2) GPT-3.5",
+     "column": "Agreement with human consensus: Agreement (%, 95% CI)"
+    },
+    {
+     "label": "AMSTAR Mixtral-8x22B kappa",
+     "value": "0.34 (95% CI 0.29–0.39)",
+     "unit": "Cohen's kappa",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "AMSTAR: (2) Mixtral-8x22B",
+     "column": "Agreement with human consensus: Cohen's kappa (95% CI)"
+    },
+    {
+     "label": "AMSTAR Mixtral-8x22B accuracy",
+     "value": "726/1221 (59%, 95% CI 56%–63%)",
+     "unit": "count (%)",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "AMSTAR: (2) Mixtral-8x22B",
+     "column": "Agreement with human consensus: Agreement (%, 95% CI)"
+    }
+   ],
+   "spans": [
+    {
+     "text": "(1) Human Rater 1 0.80 (0.76–0.83) 1096/1232 (89%, 87%–91%)",
+     "pdf_page": 5,
+     "found": true,
+     "pages_found": [
+      5
+     ],
+     "bbox": [
+      [
+       55.8,
+       503.6,
+       66.0,
+       511.6
+      ],
+      [
+       68.7,
+       503.6,
+       93.8,
+       511.6
+      ],
+      [
+       96.4,
+       503.6,
+       115.0,
+       511.6
+      ],
+      [
+       117.6,
+       503.6,
+       122.5,
+       511.6
+      ],
+      [
+       131.8,
+       503.6,
+       148.8,
+       511.6
+      ],
+      [
+       151.5,
+       501.9,
+       196.9,
+       511.6
+      ],
+      [
+       222.2,
+       503.6,
+       263.6,
+       511.6
+      ],
+      [
+       266.2,
+       503.6,
+       288.1,
+       511.6
+      ],
+      [
+       290.7,
+       501.9,
+       333.0,
+       511.6
+      ]
+     ]
+    },
+    {
+     "text": "(2) Claude-3-Opus 0.56 (0.52–0.60)b 888/1199 (74%, 72%–76%)b",
+     "pdf_page": 5,
+     "found": true,
+     "pages_found": [
+      5
+     ],
+     "bbox": [
+      [
+       55.8,
+       516.6,
+       66.0,
+       524.5
+      ],
+      [
+       68.7,
+       516.6,
+       120.3,
+       524.5
+      ],
+      [
+       131.8,
+       516.6,
+       148.8,
+       524.5
+      ],
+      [
+       151.5,
+       514.9,
+       200.1,
+       524.5
+      ],
+      [
+       222.2,
+       516.6,
+       258.7,
+       524.5
+      ],
+      [
+       261.3,
+       516.6,
+       283.2,
+       524.5
+      ],
+      [
+       285.8,
+       514.9,
+       331.3,
+       524.5
+      ]
+     ]
+    },
+    {
+     "text": "(2) GPT-3.5 0.27 (0.22–0.32) 652/1232 (53%, 50%–56%)",
+     "pdf_page": 5,
+     "found": true,
+     "pages_found": [
+      5
+     ],
+     "bbox": [
+      [
+       55.8,
+       555.5,
+       66.0,
+       563.4
+      ],
+      [
+       68.7,
+       555.5,
+       98.0,
+       563.4
+      ],
+      [
+       131.8,
+       555.5,
+       148.8,
+       563.4
+      ],
+      [
+       151.5,
+       553.8,
+       196.9,
+       563.4
+      ],
+      [
+       222.2,
+       555.5,
+       258.7,
+       563.4
+      ],
+      [
+       261.3,
+       555.5,
+       283.2,
+       563.4
+      ],
+      [
+       285.8,
+       553.8,
+       328.1,
+       563.4
+      ]
+     ]
+    }
+   ],
+   "multi_page": true,
+   "confidence": "high",
+   "notes": "Responses for 1–3 publications were unsuccessful and missing for Claude-3-Opus, GPT-4, and Mixtral-8x22B (footnote b).",
+   "model_says_multi_page_but_one_page": true,
+   "flags": [
+    "number_not_in_pdf_text"
+   ]
+  },
+  {
+   "id": "F3",
+   "tier": "primary",
+   "tier_reason": "Directly answers Q3 and Q4 by quantifying agreement of five individual LLMs vs individual human raters with human consensus on PRECIS-2 clinical trial pragmatism appraisal.",
+   "answers_QUE": [
+    "Q3",
+    "Q4"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "On PRECIS-2 pragmatism assessment (56 randomized controlled trials, 9 domains), individual LLM accuracy against human consensus was poor, ranging from 38% (GPT-4, weighted kappa 0.02) to 55% (GPT-3.5, kappa 0.04), with Claude-2 at 44% (kappa 0.01), Claude-3-Opus at 45% (kappa 0.12), and Mixtral-8x22B at 48% (kappa 0.05), compared with 75% (kappa 0.57) for Human Rater 1 and 73% for Human Rater 2.",
+   "P": "56 randomized controlled trials from the PragMeta database (9 PRECIS-2 domains per trial; up to 504 domain ratings)",
+   "I": "Five individual LLMs (Claude-3-Opus, Claude-2, GPT-4, GPT-3.5, Mixtral-8x22B) prompted to rate PRECIS-2 domains ordinally from 1 to 5 or NA (pooled to 1/2, 3, 4/5, NA for analysis)",
+   "C": "Human consensus of an experienced systematic-reviewer/metaresearcher (Human Rater 1) and an experienced epidemiology MSc student or senior clinical epidemiologist (Human Rater 2), benchmarked against individual human raters",
+   "O": "Agreement with human consensus measured by accuracy (agreement fraction, %) and weighted Cohen's kappa with bootstrapped 95% CIs",
+   "S": "Retrospective benchmarking study using an existing dataset of independent dual human ratings and consensus",
+   "T": "LLM API queries conducted August 7, 2023 (GPT-3.5), September 2023 (Claude-2, GPT-4), and April 2024 (Claude-3-Opus, Mixtral-8x22B); publication dates of the 56 RCTs Not reported",
+   "numbers": [
+    {
+     "label": "PRECIS-2 Human Rater 1 weighted kappa",
+     "value": "0.57 (95% CI 0.48–0.65)",
+     "unit": "weighted Cohen's kappa",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "PRECIS-2: (1) Human Rater 1",
+     "column": "Agreement with human consensus: Cohen's kappa (95% CI)"
+    },
+    {
+     "label": "PRECIS-2 Human Rater 1 accuracy",
+     "value": "379/504 (75%, 95% CI 70%–80%)",
+     "unit": "count (%)",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "PRECIS-2: (1) Human Rater 1",
+     "column": "Agreement with human consensus: Agreement (%, 95% CI)"
+    },
+    {
+     "label": "PRECIS-2 Human Rater 2 accuracy",
+     "value": "73",
+     "unit": "%",
+     "printed_page": "6",
+     "pdf_page": 6,
+     "table_or_figure": "Prose (Section 3.1.1)",
+     "row": "N/A",
+     "column": "N/A"
+    },
+    {
+     "label": "PRECIS-2 Claude-3-Opus weighted kappa",
+     "value": "0.12 (95% CI 0.06–0.19)",
+     "unit": "weighted Cohen's kappa",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "PRECIS-2: (2) Claude-3-Opus",
+     "column": "Agreement with human consensus: Cohen's kappa (95% CI)"
+    },
+    {
+     "label": "PRECIS-2 Claude-3-Opus accuracy",
+     "value": "225/504 (45%, 95% CI 40%–49%)",
+     "unit": "count (%)",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "PRECIS-2: (2) Claude-3-Opus",
+     "column": "Agreement with human consensus: Agreement (%, 95% CI)"
+    },
+    {
+     "label": "PRECIS-2 Claude-2 weighted kappa",
+     "value": "0.01 (95% CI -0.08 to 0.08)",
+     "unit": "weighted Cohen's kappa",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "PRECIS-2: (2) Claude-2",
+     "column": "Agreement with human consensus: Cohen's kappa (95% CI)"
+    },
+    {
+     "label": "PRECIS-2 Claude-2 accuracy",
+     "value": "222/504 (44%, 95% CI 39%–49%)",
+     "unit": "count (%)",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "PRECIS-2: (2) Claude-2",
+     "column": "Agreement with human consensus: Agreement (%, 95% CI)"
+    },
+    {
+     "label": "PRECIS-2 GPT-4 weighted kappa",
+     "value": "0.02 (95% CI -0.04 to 0.08)",
+     "unit": "weighted Cohen's kappa",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "PRECIS-2: (2) GPT-4",
+     "column": "Agreement with human consensus: Cohen's kappa (95% CI)"
+    },
+    {
+     "label": "PRECIS-2 GPT-4 accuracy",
+     "value": "193/504 (38%, 95% CI 33%–43%)",
+     "unit": "count (%)",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "PRECIS-2: (2) GPT-4",
+     "column": "Agreement with human consensus: Agreement (%, 95% CI)"
+    },
+    {
+     "label": "PRECIS-2 GPT-3.5 weighted kappa",
+     "value": "0.04 (95% CI -0.05 to 0.12)",
+     "unit": "weighted Cohen's kappa",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "PRECIS-2: (2) GPT-3.5",
+     "column": "Agreement with human consensus: Cohen's kappa (95% CI)"
+    },
+    {
+     "label": "PRECIS-2 GPT-3.5 accuracy",
+     "value": "265/486 (55%, 95% CI 50%–58%)",
+     "unit": "count (%)",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "PRECIS-2: (2) GPT-3.5",
+     "column": "Agreement with human consensus: Agreement (%, 95% CI)"
+    },
+    {
+     "label": "PRECIS-2 Mixtral-8x22B weighted kappa",
+     "value": "0.05 (95% CI -0.03 to 0.13)",
+     "unit": "weighted Cohen's kappa",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "PRECIS-2: (2) Mixtral-8x22B",
+     "column": "Agreement with human consensus: Cohen's kappa (95% CI)"
+    },
+    {
+     "label": "PRECIS-2 Mixtral-8x22B accuracy",
+     "value": "244/504 (48%, 95% CI 43%–54%)",
+     "unit": "count (%)",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "PRECIS-2: (2) Mixtral-8x22B",
+     "column": "Agreement with human consensus: Agreement (%, 95% CI)"
+    }
+   ],
+   "spans": [
+    {
+     "text": "(1) Human Rater 1 0.57 (0.48–0.65) 379/504 (75%, 70%–80%)",
+     "pdf_page": 5,
+     "found": true,
+     "pages_found": [
+      5
+     ],
+     "bbox": [
+      [
+       55.8,
+       592.9,
+       66.0,
+       600.9
+      ],
+      [
+       68.7,
+       592.9,
+       93.8,
+       600.9
+      ],
+      [
+       96.4,
+       592.9,
+       115.0,
+       600.9
+      ],
+      [
+       117.6,
+       592.9,
+       122.5,
+       600.9
+      ],
+      [
+       131.8,
+       592.9,
+       148.8,
+       600.9
+      ],
+      [
+       151.5,
+       591.3,
+       196.9,
+       600.9
+      ],
+      [
+       222.2,
+       592.9,
+       253.8,
+       600.9
+      ],
+      [
+       256.4,
+       592.9,
+       278.3,
+       600.9
+      ],
+      [
+       280.9,
+       591.3,
+       323.2,
+       600.9
+      ]
+     ]
+    },
+    {
+     "text": "(2) GPT-4 0.02 (-0.04 to 0.08) 193/504 (38%, 33%–43%)",
+     "pdf_page": 5,
+     "found": true,
+     "pages_found": [
+      5
+     ],
+     "bbox": [
+      [
+       55.8,
+       628.2,
+       66.0,
+       636.2
+      ],
+      [
+       68.7,
+       628.2,
+       90.8,
+       636.2
+      ],
+      [
+       131.8,
+       628.2,
+       148.8,
+       636.2
+      ],
+      [
+       160.2,
+       628.2,
+       177.3,
+       636.2
+      ],
+      [
+       179.9,
+       628.2,
+       186.6,
+       636.2
+      ],
+      [
+       189.2,
+       628.2,
+       209.0,
+       636.2
+      ],
+      [
+       222.2,
+       628.2,
+       253.8,
+       636.2
+      ],
+      [
+       256.4,
+       628.2,
+       278.3,
+       636.2
+      ],
+      [
+       280.9,
+       626.5,
+       323.2,
+       636.2
+      ]
+     ]
+    },
+    {
+     "text": "(2) GPT-3.5 0.04 (-0.05 to 0.12)b 265/486 (55%, 50%–58%)b",
+     "pdf_page": 5,
+     "found": true,
+     "pages_found": [
+      5
+     ],
+     "bbox": [
+      [
+       55.8,
+       639.9,
+       66.0,
+       647.9
+      ],
+      [
+       68.7,
+       639.9,
+       98.0,
+       647.9
+      ],
+      [
+       131.8,
+       639.9,
+       148.8,
+       647.9
+      ],
+      [
+       160.2,
+       639.9,
+       177.3,
+       647.9
+      ],
+      [
+       179.9,
+       639.9,
+       186.6,
+       647.9
+      ],
+      [
+       189.2,
+       638.3,
+       212.2,
+       647.9
+      ],
+      [
+       222.2,
+       639.9,
+       253.8,
+       647.9
+      ],
+      [
+       256.4,
+       639.9,
+       278.3,
+       647.9
+      ],
+      [
+       280.9,
+       638.3,
+       326.4,
+       647.9
+      ]
+     ]
+    }
+   ],
+   "multi_page": true,
+   "confidence": "high",
+   "notes": "All LLMs except Claude-3-Opus had weighted kappa 95% CIs crossing zero on PRECIS-2. GPT-3.5 had 2 unsuccessful publications (footnote b).",
+   "flags": [
+    "multi_page",
+    "number_not_in_pdf_text"
+   ]
+  },
+  {
+   "id": "F4",
+   "tier": "primary",
+   "tier_reason": "Directly answers Q5 and Q4 by evaluating whether combining multiple LLM assessments using consistency thresholds improves accuracy over individual LLMs and reaches human performance.",
+   "answers_QUE": [
+    "Q5",
+    "Q4"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "Combining nine LLM assessments via consistency thresholds (5/9 to 9/9) increased accuracy over individual LLMs to 75%–88% for PRISMA (4%–74% deferred), 74%–89% for AMSTAR (6%–84% deferred), and 64%–79% for PRECIS-2 (18%–88% deferred in Table 3), matching Human Rater 1 statistically only at high consistency thresholds (9/9 for PRISMA/AMSTAR, >=8/9 for PRECIS-2) where 74%–88% of items were deferred.",
+   "P": "112 pediatric surgery systematic reviews (PRISMA: up to 3024 ratings; AMSTAR: up to 1232 ratings) and 56 RCTs from PragMeta (PRECIS-2: up to 504 ratings)",
+   "I": "Nine combined LLM assessments (2 x Claude-3-Opus, 2 x Claude-2, 1 x GPT-4, 2 x GPT-3.5, 2 x Mixtral-8x22B) filtered by consistency thresholds from >=5/9 to 9/9, deferring inconsistent items to human raters",
+   "C": "Human consensus (reference standard), compared with individual LLMs and Human Rater 1 alone",
+   "O": "Accuracy (%), Cohen's kappa (weighted for PRECIS-2), and deferring fraction (%) with bootstrapped 95% CIs",
+   "S": "Retrospective benchmarking study",
+   "T": "LLM API queries conducted August 2023 to April 2024; publication timeframe of included reviews and trials Not reported",
+   "numbers": [
+    {
+     "label": "PRISMA combined LLMs 5/9 accuracy",
+     "value": "2180/2899 (75%, 95% CI 73%–77%)",
+     "unit": "count (%)",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "PRISMA: (3) Combined LLMs (consistent in 5/9)",
+     "column": "Agreement (%, 95% CI)"
+    },
+    {
+     "label": "PRISMA combined LLMs 5/9 deferring fraction",
+     "value": "125/3024 (4%, 95% CI 3%–5%)",
+     "unit": "count (%)",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "PRISMA: (3) Combined LLMs (consistent in 5/9)",
+     "column": "Deferring fraction (%, 95% CI)"
+    },
+    {
+     "label": "PRISMA combined LLMs 9/9 kappa",
+     "value": "0.77 (95% CI 0.72–0.81)",
+     "unit": "Cohen's kappa",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "PRISMA: (3) Combined LLMs (consistent in 9/9)",
+     "column": "Cohen's kappa (95% CI)"
+    },
+    {
+     "label": "PRISMA combined LLMs 9/9 accuracy",
+     "value": "679/776 (88%, 95% CI 85%–90%)",
+     "unit": "count (%)",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "PRISMA: (3) Combined LLMs (consistent in 9/9)",
+     "column": "Agreement (%, 95% CI)"
+    },
+    {
+     "label": "PRISMA combined LLMs 9/9 deferring fraction",
+     "value": "2248/3024 (74%, 95% CI 72%–77%)",
+     "unit": "count (%)",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "PRISMA: (3) Combined LLMs (consistent in 9/9)",
+     "column": "Deferring fraction (%, 95% CI)"
+    },
+    {
+     "label": "AMSTAR combined LLMs 5/9 accuracy",
+     "value": "863/1164 (74%, 95% CI 72%–76%)",
+     "unit": "count (%)",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "AMSTAR: (3) Combined LLMs (consistent in 5/9)",
+     "column": "Agreement (%, 95% CI)"
+    },
+    {
+     "label": "AMSTAR combined LLMs 5/9 deferring fraction",
+     "value": "68/1232 (6%, 95% CI 4%–7%)",
+     "unit": "count (%)",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "AMSTAR: (3) Combined LLMs (consistent in 5/9)",
+     "column": "Deferring fraction (%, 95% CI)"
+    },
+    {
+     "label": "AMSTAR combined LLMs 9/9 kappa",
+     "value": "0.82 (95% CI 0.75–0.89)",
+     "unit": "Cohen's kappa",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "AMSTAR: (3) Combined LLMs (consistent in 9/9)",
+     "column": "Cohen's kappa (95% CI)"
+    },
+    {
+     "label": "AMSTAR combined LLMs 9/9 accuracy",
+     "value": "173/194 (89%, 95% CI 85%–94%)",
+     "unit": "count (%)",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "AMSTAR: (3) Combined LLMs (consistent in 9/9)",
+     "column": "Agreement (%, 95% CI)"
+    },
+    {
+     "label": "AMSTAR combined LLMs 9/9 deferring fraction",
+     "value": "1038/1232 (84%, 95% CI 82%–87%)",
+     "unit": "count (%)",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "AMSTAR: (3) Combined LLMs (consistent in 9/9)",
+     "column": "Deferring fraction (%, 95% CI)"
+    },
+    {
+     "label": "PRECIS-2 combined LLMs 5/9 accuracy",
+     "value": "266/415 (64%, 95% CI 58%–69%)",
+     "unit": "count (%)",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "PRECIS-2: (3) Combined LLMs (consistent in 5/9)",
+     "column": "Agreement (%, 95% CI)"
+    },
+    {
+     "label": "PRECIS-2 combined LLMs 5/9 deferring fraction",
+     "value": "89/504 (18%, 95% CI 14%–21%)",
+     "unit": "count (%)",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "PRECIS-2: (3) Combined LLMs (consistent in 5/9)",
+     "column": "Deferring fraction (%, 95% CI)"
+    },
+    {
+     "label": "PRECIS-2 combined LLMs 8/9 accuracy",
+     "value": "79/106 (75%, 95% CI 65%–83%)",
+     "unit": "count (%)",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "PRECIS-2: (3) Combined LLMs (consistent in 8/9)",
+     "column": "Agreement (%, 95% CI)"
+    },
+    {
+     "label": "PRECIS-2 combined LLMs 8/9 deferring fraction",
+     "value": "398/504 (79%, 95% CI 74%–84%)",
+     "unit": "count (%)",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "PRECIS-2: (3) Combined LLMs (consistent in 8/9)",
+     "column": "Deferring fraction (%, 95% CI)"
+    },
+    {
+     "label": "PRECIS-2 combined LLMs 9/9 kappa",
+     "value": "0.49 (95% CI 0.20–0.73)",
+     "unit": "weighted Cohen's kappa",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "PRECIS-2: (3) Combined LLMs (consistent in 9/9)",
+     "column": "Cohen's kappa (95% CI)"
+    },
+    {
+     "label": "PRECIS-2 combined LLMs 9/9 accuracy",
+     "value": "49/62 (79%, 95% CI 67%–89%)",
+     "unit": "count (%)",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "PRECIS-2: (3) Combined LLMs (consistent in 9/9)",
+     "column": "Agreement (%, 95% CI)"
+    },
+    {
+     "label": "PRECIS-2 combined LLMs 9/9 deferring fraction",
+     "value": "442/504 (88%, 95% CI 84%–91%)",
+     "unit": "count (%)",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "PRECIS-2: (3) Combined LLMs (consistent in 9/9)",
+     "column": "Deferring fraction (%, 95% CI)"
+    }
+   ],
+   "spans": [
+    {
+     "text": "This approach led to substantial improvements with accuracies ranging from 75% to 88% for PRISMA (while deferring 4%-74% of ratings), from 74% to 89% for AMSTAR (while deferring 6%-84% of ratings), and from 64% to 79% for PRECIS-2 (with deferring fractions from 29% to 88%) (Fig 2, Supplementary Figs 22-36).",
+     "pdf_page": 7,
+     "found": true,
+     "pages_found": [
+      7
+     ],
+     "bbox": [
+      [
+       150.5,
+       151.6,
+       168.3,
+       161.5
+      ],
+      [
+       173.1,
+       151.6,
+       209.7,
+       161.5
+      ],
+      [
+       214.5,
+       151.6,
+       226.8,
+       161.5
+      ],
+      [
+       231.5,
+       151.6,
+       239.3,
+       161.5
+      ],
+      [
+       244.1,
+       151.6,
+       286.9,
+       161.5
+      ],
+      [
+       47.8,
+       163.5,
+       104.8,
+       173.5
+      ],
+      [
+       108.9,
+       163.5,
+       126.6,
+       173.5
+      ],
+      [
+       130.7,
+       163.5,
+       172.4,
+       173.5
+      ],
+      [
+       176.5,
+       163.5,
+       207.0,
+       173.5
+      ],
+      [
+       211.1,
+       163.5,
+       230.5,
+       173.5
+      ],
+      [
+       234.5,
+       163.5,
+       252.8,
+       173.5
+      ],
+      [
+       256.8,
+       163.5,
+       264.6,
+       173.5
+      ],
+      [
+       268.6,
+       163.5,
+       286.9,
+       173.5
+      ],
+      [
+       47.8,
+       175.5,
+       59.5,
+       185.5
+      ],
+      [
+       64.1,
+       175.5,
+       101.0,
+       185.5
+      ],
+      [
+       105.7,
+       175.5,
+       131.2,
+       185.5
+      ],
+      [
+       135.9,
+       175.5,
+       172.6,
+       185.5
+      ],
+      [
+       177.3,
+       175.5,
+       212.1,
+       185.5
+      ],
+      [
+       216.8,
+       175.5,
+       225.1,
+       185.5
+      ],
+      [
+       229.8,
+       175.5,
+       262.8,
+       185.5
+      ],
+      [
+       267.5,
+       175.5,
+       286.9,
+       185.5
+      ],
+      [
+       47.8,
+       187.4,
+       66.1,
+       197.4
+      ],
+      [
+       68.7,
+       187.4,
+       76.4,
+       197.4
+      ],
+      [
+       79.0,
+       187.4,
+       97.3,
+       197.4
+      ],
+      [
+       99.8,
+       187.4,
+       111.5,
+       197.4
+      ],
+      [
+       114.1,
+       187.4,
+       154.7,
+       197.4
+      ],
+      [
+       157.3,
+       187.4,
+       182.8,
+       197.4
+      ],
+      [
+       185.4,
+       187.4,
+       222.0,
+       197.4
+      ],
+      [
+       224.6,
+       187.4,
+       259.5,
+       197.4
+      ],
+      [
+       262.1,
+       187.4,
+       270.4,
+       197.4
+      ],
+      [
+       273.0,
+       187.4,
+       286.9,
+       197.4
+      ],
+      [
+       47.8,
+       199.4,
+       70.3,
+       209.3
+      ],
+      [
+       73.2,
+       199.4,
+       87.7,
+       209.3
+      ],
+      [
+       90.7,
+       199.4,
+       110.1,
+       209.3
+      ],
+      [
+       113.1,
+       199.4,
+       131.4,
+       209.3
+      ],
+      [
+       134.4,
+       199.4,
+       142.1,
+       209.3
+      ],
+      [
+       145.1,
+       199.4,
+       163.4,
+       209.3
+      ],
+      [
+       166.4,
+       199.4,
+       178.1,
+       209.3
+      ],
+      [
+       181.1,
+       199.4,
+       223.2,
+       209.3
+      ],
+      [
+       226.1,
+       199.4,
+       247.2,
+       209.3
+      ],
+      [
+       250.2,
+       199.4,
+       286.8,
+       209.3
+      ],
+      [
+       47.8,
+       211.3,
+       82.8,
+       221.3
+      ],
+      [
+       85.3,
+       211.3,
+       104.7,
+       221.3
+      ],
+      [
+       107.1,
+       211.3,
+       125.4,
+       221.3
+      ],
+      [
+       127.8,
+       211.3,
+       135.6,
+       221.3
+      ],
+      [
+       138.0,
+       211.3,
+       159.6,
+       221.3
+      ],
+      [
+       162.1,
+       211.3,
+       178.7,
+       221.3
+      ],
+      [
+       181.1,
+       211.3,
+       188.6,
+       221.3
+      ],
+      [
+       191.0,
+       211.3,
+       251.6,
+       221.3
+      ],
+      [
+       254.0,
+       211.3,
+       271.2,
+       221.3
+      ],
+      [
+       273.6,
+       211.3,
+       286.9,
+       221.3
+      ],
+      [
+       47.8,
+       223.3,
+       63.6,
+       233.3
+      ]
+     ]
+    },
+    {
+     "text": "(3) Combined LLMs (consistent in 5/9) 0.11 (0.01–0.22) 266/415 (64%, 58%–69%) 89/504 (18%, 14%–21%)",
+     "pdf_page": 7,
+     "found": true,
+     "pages_found": [
+      7
+     ],
+     "bbox": [
+      [
+       55.8,
+       624.6,
+       66.0,
+       632.5
+      ],
+      [
+       68.7,
+       624.6,
+       103.5,
+       632.5
+      ],
+      [
+       106.1,
+       624.6,
+       125.1,
+       632.5
+      ],
+      [
+       127.7,
+       624.6,
+       165.8,
+       632.5
+      ],
+      [
+       168.4,
+       624.6,
+       175.0,
+       632.5
+      ],
+      [
+       177.7,
+       624.6,
+       192.4,
+       632.5
+      ],
+      [
+       208.7,
+       624.6,
+       225.8,
+       632.5
+      ],
+      [
+       228.4,
+       622.9,
+       273.8,
+       632.5
+      ],
+      [
+       306.2,
+       624.6,
+       337.8,
+       632.5
+      ],
+      [
+       340.4,
+       624.6,
+       362.3,
+       632.5
+      ],
+      [
+       364.9,
+       622.9,
+       407.2,
+       632.5
+      ],
+      [
+       436.3,
+       624.6,
+       463.0,
+       632.5
+      ],
+      [
+       465.6,
+       624.6,
+       487.5,
+       632.5
+      ],
+      [
+       490.1,
+       622.9,
+       532.3,
+       632.5
+      ]
+     ]
+    },
+    {
+     "text": "The performance of combined LLMs at high-consistency thresholds (9/9 for PRISMA and AMSTAR and ≥8/9 for PRECIS-2) was statistically indifferent from human performance, evidenced by overlapping CIs for both accuracy and kappa, Table 3.",
+     "pdf_page": 7,
+     "found": true,
+     "pages_found": [
+      7
+     ],
+     "bbox": [
+      [
+       426.5,
+       76.6,
+       442.0,
+       86.6
+      ],
+      [
+       445.2,
+       76.6,
+       495.8,
+       86.6
+      ],
+      [
+       499.0,
+       76.6,
+       507.3,
+       86.6
+      ],
+      [
+       510.4,
+       76.6,
+       549.9,
+       86.6
+      ],
+      [
+       310.8,
+       88.6,
+       335.7,
+       98.6
+      ],
+      [
+       338.5,
+       88.6,
+       345.8,
+       98.6
+      ],
+      [
+       348.4,
+       88.6,
+       416.2,
+       98.6
+      ],
+      [
+       418.8,
+       88.6,
+       459.9,
+       98.6
+      ],
+      [
+       462.6,
+       88.6,
+       478.7,
+       98.6
+      ],
+      [
+       481.4,
+       88.6,
+       493.0,
+       98.6
+      ],
+      [
+       495.8,
+       88.6,
+       532.7,
+       98.6
+      ],
+      [
+       535.5,
+       88.6,
+       549.9,
+       98.6
+      ],
+      [
+       310.8,
+       100.6,
+       351.4,
+       110.5
+      ],
+      [
+       354.8,
+       100.6,
+       369.2,
+       110.5
+      ],
+      [
+       380.2,
+       100.6,
+       392.9,
+       110.5
+      ],
+      [
+       396.3,
+       100.6,
+       407.9,
+       110.5
+      ],
+      [
+       411.2,
+       100.6,
+       456.6,
+       110.5
+      ],
+      [
+       459.9,
+       100.6,
+       475.3,
+       110.5
+      ],
+      [
+       478.7,
+       100.6,
+       524.4,
+       110.5
+      ],
+      [
+       527.7,
+       100.6,
+       549.9,
+       110.5
+      ],
+      [
+       310.8,
+       112.5,
+       334.2,
+       122.5
+      ],
+      [
+       337.2,
+       112.5,
+       356.6,
+       122.5
+      ],
+      [
+       359.6,
+       112.5,
+       386.9,
+       122.5
+      ],
+      [
+       389.8,
+       112.5,
+       442.9,
+       122.5
+      ],
+      [
+       445.9,
+       112.5,
+       486.4,
+       122.5
+      ],
+      [
+       489.4,
+       112.5,
+       499.3,
+       122.5
+      ],
+      [
+       502.3,
+       112.5,
+       549.9,
+       122.5
+      ],
+      [
+       310.8,
+       124.5,
+       324.6,
+       134.4
+      ],
+      [
+       328.0,
+       124.5,
+       339.6,
+       134.4
+      ],
+      [
+       342.9,
+       124.5,
+       360.7,
+       134.4
+      ],
+      [
+       364.0,
+       124.5,
+       399.7,
+       134.4
+      ],
+      [
+       402.9,
+       124.5,
+       417.3,
+       134.4
+      ],
+      [
+       420.7,
+       124.5,
+       447.1,
+       134.4
+      ],
+      [
+       450.4,
+       124.5,
+       472.6,
+       134.4
+      ],
+      [
+       475.9,
+       124.5,
+       483.4,
+       134.4
+      ]
+     ]
+    }
+   ],
+   "multi_page": true,
+   "confidence": "high",
+   "notes": "Text-table discrepancy: For PRECIS-2 at 5/9 consistency, Table 3 (p. 7) reports a deferring fraction of 89/504 (18%, 95% CI 14%–21%), whereas the Abstract (p. 1), Results Section 3.1.3 (p. 7), and Figure 3 (p. 4) report 29%. Also, Figure 3's caption (p. 4) mistakenly refers to '12 LLM ratings' before saying '5-9 out of nine ratings'.",
+   "model_says_multi_page_but_one_page": true,
+   "flags": [
+    "number_not_in_pdf_text"
+   ]
+  },
+  {
+   "id": "F5",
+   "tier": "primary",
+   "tier_reason": "Directly answers Q6 by quantifying accuracy and deferring fractions of human–AI collaboration vs individual human raters on PRISMA and AMSTAR.",
+   "answers_QUE": [
+    "Q6"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "In human–AI collaboration (Human Rater 1 paired with one LLM, deferring disagreements to a second human rater), accuracies ranged from 89% (GPT-4, 25% deferred) to 96% (Claude-2, 35% deferred) for PRISMA and from 91% (GPT-4, 27% deferred) to 96% (GPT-3.5, 52% deferred; Claude-3-Opus 95% with 30% deferred) for AMSTAR, with 4 of 5 LLMs (all except GPT-4; 8 of 10 total human–AI pairs per tool) significantly outperforming either human rater alone.",
+   "P": "112 systematic reviews and meta-analyses in pediatric surgery (PRISMA: up to 3024 ratings; AMSTAR: up to 1232 ratings)",
+   "I": "Human–AI collaboration combining Human Rater 1 (or Human Rater 2 in supplementary pairs) with each of 5 individual LLMs, accepting consistent ratings and deferring inconsistent ratings to a second human rater",
+   "C": "Human consensus (reference standard) and individual human raters alone (Human Rater 1: 89% for PRISMA and AMSTAR)",
+   "O": "Accuracy (%), Cohen's kappa, and deferring fraction (%) with bootstrapped 95% CIs (statistical superiority judged by non-overlapping 95% CIs)",
+   "S": "Retrospective benchmarking study",
+   "T": "LLM API queries conducted August 2023 to April 2024; publication dates of the 112 systematic reviews Not reported",
+   "numbers": [
+    {
+     "label": "PRISMA Human Rater 1 & Claude-3-Opus",
+     "value": "kappa 0.90 (0.88–0.93); accuracy 1878/1989 (94%, 93%–96%); deferred 954/2943 (32%, 30%–34%)",
+     "unit": "kappa; count (%)",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "PRISMA: (4) Human Rater 1 & Claude-3-Opus",
+     "column": "All columns"
+    },
+    {
+     "label": "PRISMA Human Rater 1 & Claude-2",
+     "value": "kappa 0.92 (0.90–0.94); accuracy 1883/1970 (96%, 94%–97%); deferred 1054/3024 (35%, 33%–37%)",
+     "unit": "kappa; count (%)",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "PRISMA: (4) Human Rater 1 & Claude-2",
+     "column": "All columns"
+    },
+    {
+     "label": "PRISMA Human Rater 1 & GPT-4",
+     "value": "kappa 0.81 (0.78–0.83); accuracy 1955/2194 (89%, 87%–91%); deferred 749/2943 (25%, 23%–28%)",
+     "unit": "kappa; count (%)",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "PRISMA: (4) Human Rater 1 & GPT-4",
+     "column": "All columns"
+    },
+    {
+     "label": "PRISMA Human Rater 1 & GPT-3.5",
+     "value": "kappa 0.91 (0.88–0.94); accuracy 1653/1740 (95%, 93%–97%); deferred 1203/2943 (41%, 39%–43%)",
+     "unit": "kappa; count (%)",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "PRISMA: (4) Human Rater 1 & GPT-3.5",
+     "column": "All columns"
+    },
+    {
+     "label": "PRISMA Human Rater 1 & Mixtral-8x22B",
+     "value": "kappa 0.92 (0.89–0.94); accuracy 1715/1801 (95%, 94%–97%); deferred 1196/2997 (40%, 37%–44%)",
+     "unit": "kappa; count (%)",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "PRISMA: (4) Human Rater 1 & Mixtral-8x22B",
+     "column": "All columns"
+    },
+    {
+     "label": "AMSTAR Human Rater 1 & Claude-3-Opus",
+     "value": "kappa 0.92 (0.89–0.94); accuracy 798/837 (95%, 94%–97%); deferred 362/1199 (30%, 28%–33%)",
+     "unit": "kappa; count (%)",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "AMSTAR: (4) Human Rater 1 & Claude-3-Opus",
+     "column": "All columns"
+    },
+    {
+     "label": "AMSTAR Human Rater 1 & Claude-2",
+     "value": "kappa 0.88 (0.85–0.91); accuracy 703/753 (93%, 92%–95%); deferred 479/1232 (39%, 36%–42%)",
+     "unit": "kappa; count (%)",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "AMSTAR: (4) Human Rater 1 & Claude-2",
+     "column": "All columns"
+    },
+    {
+     "label": "AMSTAR Human Rater 1 & GPT-4",
+     "value": "kappa 0.83 (0.80–0.87); accuracy 793/872 (91%, 89%–93%); deferred 327/1199 (27%, 25%–30%)",
+     "unit": "kappa; count (%)",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "AMSTAR: (4) Human Rater 1 & GPT-4",
+     "column": "All columns"
+    },
+    {
+     "label": "AMSTAR Human Rater 1 & GPT-3.5",
+     "value": "kappa 0.93 (0.90–0.96); accuracy 563/587 (96%, 94%–97%); deferred 645/1232 (52%, 49%–56%)",
+     "unit": "kappa; count (%)",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "AMSTAR: (4) Human Rater 1 & GPT-3.5",
+     "column": "All columns"
+    },
+    {
+     "label": "AMSTAR Human Rater 1 & Mixtral-8x22B",
+     "value": "kappa 0.91 (0.87–0.94); accuracy 643/679 (95%, 93%–96%); deferred 542/1221 (44%, 41%–48%)",
+     "unit": "kappa; count (%)",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "AMSTAR: (4) Human Rater 1 & Mixtral-8x22B",
+     "column": "All columns"
+    }
+   ],
+   "spans": [
+    {
+     "text": "(4) Human Rater 1 & Claude-2 0.92 (0.90–0.94) 1883/1970 (96%, 94%–97%) 1054/3024 (35%, 33%–37%)",
+     "pdf_page": 7,
+     "found": true,
+     "pages_found": [
+      7
+     ],
+     "bbox": [
+      [
+       55.8,
+       373.0,
+       66.0,
+       381.0
+      ],
+      [
+       68.7,
+       373.0,
+       93.8,
+       381.0
+      ],
+      [
+       96.4,
+       373.0,
+       115.0,
+       381.0
+      ],
+      [
+       117.6,
+       373.0,
+       122.5,
+       381.0
+      ],
+      [
+       133.1,
+       373.0,
+       164.5,
+       381.0
+      ],
+      [
+       208.7,
+       373.0,
+       224.1,
+       381.0
+      ],
+      [
+       226.8,
+       371.4,
+       268.8,
+       381.0
+      ],
+      [
+       306.2,
+       373.0,
+       343.6,
+       381.0
+      ],
+      [
+       346.2,
+       373.0,
+       367.0,
+       381.0
+      ],
+      [
+       369.6,
+       371.4,
+       409.9,
+       381.0
+      ],
+      [
+       436.3,
+       373.0,
+       473.7,
+       381.0
+      ],
+      [
+       476.3,
+       373.0,
+       497.0,
+       381.0
+      ],
+      [
+       499.6,
+       371.4,
+       539.9,
+       381.0
+      ]
+     ]
+    },
+    {
+     "text": "(4) Human Rater 1 & Claude-3-Opus 0.92 (0.89–0.94)a 798/837 (95%, 94%–97%)a 362/1199 (30%, 28%–33%)a",
+     "pdf_page": 7,
+     "found": true,
+     "pages_found": [
+      7
+     ],
+     "bbox": [
+      [
+       55.8,
+       501.2,
+       66.0,
+       509.2
+      ],
+      [
+       68.7,
+       501.2,
+       93.8,
+       509.2
+      ],
+      [
+       96.4,
+       501.2,
+       115.0,
+       509.2
+      ],
+      [
+       117.6,
+       501.2,
+       122.5,
+       509.2
+      ],
+      [
+       133.1,
+       501.2,
+       184.7,
+       509.2
+      ],
+      [
+       208.7,
+       501.2,
+       224.1,
+       509.2
+      ],
+      [
+       226.8,
+       499.5,
+       271.8,
+       509.2
+      ],
+      [
+       306.2,
+       501.2,
+       334.8,
+       509.2
+      ],
+      [
+       337.4,
+       501.2,
+       358.2,
+       509.2
+      ],
+      [
+       360.8,
+       499.5,
+       404.0,
+       509.2
+      ],
+      [
+       436.3,
+       501.2,
+       469.3,
+       509.2
+      ],
+      [
+       471.9,
+       501.2,
+       492.6,
+       509.2
+      ],
+      [
+       495.2,
+       499.5,
+       538.5,
+       509.2
+      ]
+     ]
+    },
+    {
+     "text": "(4) Human Rater 1 & GPT-3.5 0.93 (0.90–0.96) 563/587 (96%, 94%–97%) 645/1232 (52%, 49%–56%)",
+     "pdf_page": 7,
+     "found": true,
+     "pages_found": [
+      7
+     ],
+     "bbox": [
+      [
+       55.8,
+       540.1,
+       66.0,
+       548.1
+      ],
+      [
+       68.7,
+       540.1,
+       93.8,
+       548.1
+      ],
+      [
+       96.4,
+       540.1,
+       115.0,
+       548.1
+      ],
+      [
+       117.6,
+       540.1,
+       122.5,
+       548.1
+      ],
+      [
+       133.1,
+       540.1,
+       162.5,
+       548.1
+      ],
+      [
+       208.7,
+       540.1,
+       224.1,
+       548.1
+      ],
+      [
+       226.8,
+       538.4,
+       268.8,
+       548.1
+      ],
+      [
+       306.2,
+       540.1,
+       334.8,
+       548.1
+      ],
+      [
+       337.4,
+       540.1,
+       358.2,
+       548.1
+      ],
+      [
+       360.8,
+       538.4,
+       401.1,
+       548.1
+      ],
+      [
+       436.3,
+       540.1,
+       469.3,
+       548.1
+      ],
+      [
+       471.9,
+       540.1,
+       492.6,
+       548.1
+      ],
+      [
+       495.2,
+       538.4,
+       535.5,
+       548.1
+      ]
+     ]
+    },
+    {
+     "text": "Human–AI collaboration with Claude-3-Opus, Claude-2, GPT-3.5, and Mixtral-8x22B led to significantly more accurate responses than either human rater 1 or 2 alone (8 of 10 possible human–AI pairs, Table 3, Figure 2, Supplementary Table 2, Supplementary Figures 42-46).",
+     "pdf_page": 8,
+     "found": false,
+     "pages_found": []
+    }
+   ],
+   "multi_page": true,
+   "confidence": "high",
+   "notes": "Text-table discrepancy: For AMSTAR, the Abstract (p. 1), Results Section 3.1.4 (p. 8), Figure 2 (p. 4), and Discussion (p. 9) state accuracies ranged from 91% (GPT-4) to 95% (Claude-3-Opus, 30% deferred), whereas Table 3 (p. 7) reports 96% accuracy (563/587, kappa 0.93) for Human Rater 1 & GPT-3.5 at a higher deferring fraction (52%, 645/1232). Also, Table 3's caption erroneously says '(compare Table 1)' instead of Table 2.",
+   "flags": [
+    "multi_page",
+    "number_not_in_pdf_text",
+    "span_not_found"
+   ]
+  },
+  {
+   "id": "F6",
+   "tier": "primary",
+   "tier_reason": "Directly answers Q6 by quantifying accuracy and deferring fractions of human–AI collaboration vs individual human raters on PRECIS-2.",
+   "answers_QUE": [
+    "Q6"
+   ],
+   "supports": [],
+   "section": "Results",
+   "statement": "On PRECIS-2, human–AI collaboration pairing Human Rater 1 with an LLM yielded accuracies from 80% (GPT-4 at 76% deferred; Claude-2 at 75% deferred) to 86% (GPT-3.5 at 71% deferred), with none of the five Human Rater 1 pairs significantly outperforming Human Rater 1 alone (only 1 of 10 total human–AI pairs, Human Rater 2 with GPT-3.5, significantly outperformed Human Rater 2 alone) while still deferring 70%–76% of items.",
+   "P": "56 randomized controlled trials from the PragMeta database (9 PRECIS-2 domains per trial; up to 504 domain ratings)",
+   "I": "Human–AI collaboration combining Human Rater 1 (or Human Rater 2 in supplementary pairs) with each of 5 individual LLMs, deferring disagreements to a second human rater",
+   "C": "Human consensus (reference standard) and individual human raters alone (Human Rater 1: 75%, kappa 0.57; Human Rater 2: 73%)",
+   "O": "Accuracy (%), weighted Cohen's kappa, and deferring fraction (%) with bootstrapped 95% CIs",
+   "S": "Retrospective benchmarking study",
+   "T": "LLM API queries conducted August 2023 to April 2024; publication dates of the 56 RCTs Not reported",
+   "numbers": [
+    {
+     "label": "PRECIS-2 Human Rater 1 & Claude-3-Opus",
+     "value": "kappa 0.73 (0.62–0.83); accuracy 106/127 (83%, 77%–90%); deferred 377/504 (75%, 72%–78%)",
+     "unit": "weighted kappa; count (%)",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "PRECIS-2: (4) Human Rater 1 & Claude-3-Opus",
+     "column": "All columns"
+    },
+    {
+     "label": "PRECIS-2 Human Rater 1 & Claude-2",
+     "value": "kappa 0.56 (0.35–0.76); accuracy 101/126 (80%, 72%–88%); deferred 378/504 (75%, 71%–79%)",
+     "unit": "weighted kappa; count (%)",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "PRECIS-2: (4) Human Rater 1 & Claude-2",
+     "column": "All columns"
+    },
+    {
+     "label": "PRECIS-2 Human Rater 1 & GPT-4",
+     "value": "kappa 0.63 (0.49–0.76); accuracy 98/123 (80%, 72%–87%); deferred 381/504 (76%, 72%–80%)",
+     "unit": "weighted kappa; count (%)",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "PRECIS-2: (4) Human Rater 1 & GPT-4",
+     "column": "All columns"
+    },
+    {
+     "label": "PRECIS-2 Human Rater 1 & GPT-3.5",
+     "value": "kappa 0.68 (0.49–0.83); accuracy 119/139 (86%, 79%–91%); deferred 347/486 (71%, 68%–75%)",
+     "unit": "weighted kappa; count (%)",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "PRECIS-2: (4) Human Rater 1 & GPT-3.5",
+     "column": "All columns"
+    },
+    {
+     "label": "PRECIS-2 Human Rater 1 & Mixtral-8x22B",
+     "value": "kappa 0.61 (0.45–0.77); accuracy 123/149 (83%, 76%–89%); deferred 355/504 (70%, 66%–75%)",
+     "unit": "weighted kappa; count (%)",
+     "printed_page": "7",
+     "pdf_page": 7,
+     "table_or_figure": "Table 3",
+     "row": "PRECIS-2: (4) Human Rater 1 & Mixtral-8x22B",
+     "column": "All columns"
+    }
+   ],
+   "spans": [
+    {
+     "text": "(4) Human Rater 1 & GPT-4 0.63 (0.49–0.76) 98/123 (80%, 72%–87%) 381/504 (76%, 72%–80%)",
+     "pdf_page": 7,
+     "found": true,
+     "pages_found": [
+      7
+     ],
+     "bbox": [
+      [
+       55.8,
+       659.8,
+       66.0,
+       667.8
+      ],
+      [
+       68.7,
+       659.8,
+       93.8,
+       667.8
+      ],
+      [
+       96.4,
+       659.8,
+       115.0,
+       667.8
+      ],
+      [
+       117.6,
+       659.8,
+       122.5,
+       667.8
+      ],
+      [
+       133.1,
+       659.8,
+       155.2,
+       667.8
+      ],
+      [
+       208.7,
+       659.8,
+       225.8,
+       667.8
+      ],
+      [
+       228.4,
+       658.2,
+       273.8,
+       667.8
+      ],
+      [
+       306.2,
+       659.8,
+       332.9,
+       667.8
+      ],
+      [
+       335.5,
+       659.8,
+       357.4,
+       667.8
+      ],
+      [
+       360.1,
+       658.2,
+       402.3,
+       667.8
+      ],
+      [
+       436.3,
+       659.8,
+       467.9,
+       667.8
+      ],
+      [
+       470.4,
+       659.8,
+       492.3,
+       667.8
+      ],
+      [
+       495.0,
+       658.2,
+       537.2,
+       667.8
+      ]
+     ]
+    },
+    {
+     "text": "(4) Human Rater 1 & GPT-3.5 0.68 (0.49–0.83)a 119/139 (86%, 79%–91%)a 347/486 (71%, 68%–75%)a",
+     "pdf_page": 7,
+     "found": true,
+     "pages_found": [
+      7
+     ],
+     "bbox": [
+      [
+       55.8,
+       671.6,
+       66.0,
+       679.6
+      ],
+      [
+       68.7,
+       671.6,
+       93.8,
+       679.6
+      ],
+      [
+       96.4,
+       671.6,
+       115.0,
+       679.6
+      ],
+      [
+       117.6,
+       671.6,
+       122.5,
+       679.6
+      ],
+      [
+       133.1,
+       671.6,
+       162.5,
+       679.6
+      ],
+      [
+       208.7,
+       671.6,
+       225.8,
+       679.6
+      ],
+      [
+       228.4,
+       669.9,
+       276.8,
+       679.6
+      ],
+      [
+       306.2,
+       671.6,
+       337.8,
+       679.6
+      ],
+      [
+       340.4,
+       671.6,
+       362.3,
+       679.6
+      ],
+      [
+       364.9,
+       669.9,
+       410.2,
+       679.6
+      ],
+      [
+       436.3,
+       671.6,
+       467.9,
+       679.6
+      ],
+      [
+       470.4,
+       671.6,
+       492.3,
+       679.6
+      ],
+      [
+       495.0,
+       669.9,
+       540.2,
+       679.6
+      ]
+     ]
+    },
+    {
+     "text": "Only the combination of human rater 2 with GPT-3.5 led to significantly more accurate responses than human rater 2 alone (1 of 10 possible human–AI pairs, Table 3, Figure 2, Supplementary Table 2, Supplementary Figures 47-51).",
+     "pdf_page": 8,
+     "found": false,
+     "pages_found": []
+    }
+   ],
+   "multi_page": true,
+   "confidence": "high",
+   "notes": "Both Claude-2 (101/126, 80%) and GPT-4 (98/123, 80%) tied at the low end of accuracy for PRECIS-2 human–AI collaboration, while Mixtral-8x22B had the lowest deferring fraction (70%, sparing 30% of items at 83% accuracy).",
+   "flags": [
+    "multi_page",
+    "number_not_in_pdf_text",
+    "span_not_found"
+   ]
+  },
+  {
+   "id": "F7",
+   "tier": "secondary",
+   "tier_reason": "Contextualizes F1–F3 by reporting human inter-rater reliability (reflecting baseline task complexity) alongside LLM intrarater reliability across duplicate runs at temperature 0.",
+   "answers_QUE": [],
+   "supports": [
+    "F1",
+    "F2",
+    "F3"
+   ],
+   "section": "Results",
+   "statement": "Human inter-rater reliability declined with task complexity from 91% (kappa 0.84) for PRISMA and 88% (kappa 0.77) for AMSTAR to 57% (kappa 0.29) for PRECIS-2, whereas LLM duplicate-run intrarater reliability at temperature 0 ranged from 67%–94% (kappa 0.46–0.90) for PRISMA, 64%–94% (kappa 0.44–0.91) for AMSTAR, and 61%–78% (kappa 0.40–0.71) for PRECIS-2.",
+   "P": "112 systematic reviews (PRISMA, AMSTAR; 97 with both human raters due to 15 missing for Human Rater 2; 28 for GPT-4 duplicate runs) and 56 RCTs (PRECIS-2; 14 for GPT-4 duplicate runs)",
+   "I": "Duplicate LLM API runs at temperature 0 for Claude-3-Opus, Claude-2, GPT-4 (25% subset), GPT-3.5, and Mixtral-8x22B",
+   "C": "Inter-rater reliability between the two independent human raters",
+   "O": "Reliability measured by agreement fraction (%) and Cohen's kappa (weighted for PRECIS-2) with 95% CIs",
+   "S": "Test–retest (intrarater) reliability evaluation for LLMs compared with human inter-rater reliability",
+   "T": "LLM API queries conducted August 2023 to April 2024",
+   "numbers": [
+    {
+     "label": "PRISMA human inter-rater reliability",
+     "value": "kappa 0.84 (0.80–0.88); agreement 2384/2619 (91%, 89%–93%)",
+     "unit": "kappa; count (%)",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "PRISMA: (1) Human Rater 1",
+     "column": "Reliability"
+    },
+    {
+     "label": "PRISMA LLM intrarater reliability range (Mixtral-8x22B to GPT-3.5)",
+     "value": "Mixtral-8x22B 67% (kappa 0.46) to GPT-3.5 94% (kappa 0.90); Claude-3-Opus 80% (0.68); Claude-2 89% (0.83); GPT-4 90% (0.80)",
+     "unit": "% (kappa)",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "PRISMA: (2) LLMs",
+     "column": "Reliability"
+    },
+    {
+     "label": "AMSTAR human inter-rater reliability",
+     "value": "kappa 0.77 (0.72–0.82); agreement 936/1067 (88%, 85%–90%)",
+     "unit": "kappa; count (%)",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "AMSTAR: (1) Human Rater 1",
+     "column": "Reliability"
+    },
+    {
+     "label": "AMSTAR LLM intrarater reliability range (Mixtral-8x22B to Claude-2)",
+     "value": "Mixtral-8x22B 64% (kappa 0.44) to Claude-2 94% (kappa 0.91); Claude-3-Opus 80% (0.68); GPT-3.5 87% (0.79); GPT-4 89% (0.79)",
+     "unit": "% (kappa)",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "AMSTAR: (2) LLMs",
+     "column": "Reliability"
+    },
+    {
+     "label": "PRECIS-2 human inter-rater reliability",
+     "value": "kappa 0.29 (0.20–0.37); agreement 288/504 (57%, 51%–63%)",
+     "unit": "weighted kappa; count (%)",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "PRECIS-2: (1) Human Rater 1",
+     "column": "Reliability"
+    },
+    {
+     "label": "PRECIS-2 LLM intrarater reliability range (Mixtral-8x22B to GPT-3.5/Claude-2)",
+     "value": "Mixtral-8x22B 61% (kappa 0.40), GPT-4 63% (0.68), Claude-3-Opus 72% (0.65), Claude-2 76% (0.71), GPT-3.5 78% (0.62)",
+     "unit": "% (weighted kappa)",
+     "printed_page": "5",
+     "pdf_page": 5,
+     "table_or_figure": "Table 2",
+     "row": "PRECIS-2: (2) LLMs",
+     "column": "Reliability"
+    }
+   ],
+   "spans": [
+    {
+     "text": "Human inter-rater reliability measured by agreement was 91%, 88%, and 57% and by kappa 0.84, 0.77, nd 0.29 for PRISMA, AMSTAR, and PRECIS-2, respectively.",
+     "pdf_page": 8,
+     "found": true,
+     "pages_found": [
+      8
+     ],
+     "bbox": [
+      [
+       56.1,
+       483.2,
+       85.4,
+       493.1
+      ],
+      [
+       91.2,
+       483.2,
+       131.1,
+       493.1
+      ],
+      [
+       136.9,
+       483.2,
+       176.0,
+       493.1
+      ],
+      [
+       181.7,
+       483.2,
+       220.1,
+       493.1
+      ],
+      [
+       225.8,
+       483.2,
+       235.7,
+       493.1
+      ],
+      [
+       241.4,
+       483.2,
+       283.2,
+       493.1
+      ],
+      [
+       44.1,
+       495.1,
+       59.6,
+       505.1
+      ],
+      [
+       64.7,
+       495.1,
+       85.5,
+       505.1
+      ],
+      [
+       90.6,
+       495.1,
+       111.4,
+       505.1
+      ],
+      [
+       116.5,
+       495.1,
+       130.9,
+       505.1
+      ],
+      [
+       136.1,
+       495.1,
+       154.3,
+       505.1
+      ],
+      [
+       159.5,
+       495.1,
+       173.9,
+       505.1
+      ],
+      [
+       179.0,
+       495.1,
+       189.0,
+       505.1
+      ],
+      [
+       194.1,
+       495.1,
+       218.0,
+       505.1
+      ],
+      [
+       223.1,
+       495.1,
+       243.0,
+       505.1
+      ],
+      [
+       248.2,
+       495.1,
+       268.1,
+       505.1
+      ],
+      [
+       273.3,
+       495.1,
+       283.2,
+       505.1
+      ],
+      [
+       44.1,
+       507.0,
+       61.5,
+       517.0
+      ],
+      [
+       64.6,
+       507.0,
+       76.3,
+       517.0
+      ],
+      [
+       79.3,
+       507.0,
+       118.8,
+       517.0
+      ],
+      [
+       121.9,
+       507.0,
+       165.0,
+       517.0
+      ],
+      [
+       168.0,
+       507.0,
+       182.5,
+       517.0
+      ],
+      [
+       185.6,
+       507.0,
+       230.1,
+       517.0
+      ],
+      [
+       233.2,
+       507.0,
+       283.2,
+       517.0
+      ]
+     ]
+    },
+    {
+     "text": "(2) GPT-3.5 0.40 (0.37–0.44)b 1868/2943 (63%, 62%–66%)b 0.90 (0.87–0.93)b 2762/2943 (94%, 92%–96%)b",
+     "pdf_page": 5,
+     "found": true,
+     "pages_found": [
+      5
+     ],
+     "bbox": [
+      [
+       55.8,
+       463.7,
+       66.0,
+       471.7
+      ],
+      [
+       68.7,
+       463.7,
+       98.0,
+       471.7
+      ],
+      [
+       131.8,
+       463.7,
+       148.8,
+       471.7
+      ],
+      [
+       151.5,
+       462.1,
+       200.1,
+       471.7
+      ],
+      [
+       222.2,
+       463.7,
+       263.6,
+       471.7
+      ],
+      [
+       266.2,
+       463.7,
+       288.1,
+       471.7
+      ],
+      [
+       290.7,
+       462.1,
+       336.2,
+       471.7
+      ],
+      [
+       345.5,
+       463.7,
+       362.6,
+       471.7
+      ],
+      [
+       365.2,
+       462.1,
+       413.9,
+       471.7
+      ],
+      [
+       436.0,
+       463.7,
+       477.3,
+       471.7
+      ],
+      [
+       479.9,
+       463.7,
+       501.8,
+       471.7
+      ],
+      [
+       504.4,
+       462.1,
+       549.9,
+       471.7
+      ]
+     ]
+    },
+    {
+     "text": "(2) Mixtral-8x22B 0.34 (0.29-0.39)b 726/1221 (59%, 56%-63%)b 0.44 (0.38-0.50)b 784/1221 (64%, 60%–68%)b",
+     "pdf_page": 5,
+     "found": true,
+     "pages_found": [
+      5
+     ],
+     "bbox": [
+      [
+       55.8,
+       569.4,
+       66.0,
+       577.4
+      ],
+      [
+       68.7,
+       569.4,
+       118.7,
+       577.4
+      ],
+      [
+       131.8,
+       569.4,
+       148.8,
+       577.4
+      ],
+      [
+       151.5,
+       567.7,
+       196.8,
+       577.4
+      ],
+      [
+       222.2,
+       569.4,
+       258.7,
+       577.4
+      ],
+      [
+       261.3,
+       569.4,
+       283.2,
+       577.4
+      ],
+      [
+       285.8,
+       567.7,
+       328.0,
+       577.4
+      ],
+      [
+       345.5,
+       569.4,
+       362.6,
+       577.4
+      ],
+      [
+       365.2,
+       567.7,
+       410.6,
+       577.4
+      ],
+      [
+       436.0,
+       569.4,
+       472.5,
+       577.4
+      ],
+      [
+       475.0,
+       569.4,
+       496.9,
+       577.4
+      ],
+      [
+       499.5,
+       567.7,
+       545.1,
+       577.4
+      ]
+     ]
+    }
+   ],
+   "multi_page": true,
+   "confidence": "high",
+   "notes": "GPT-4 intrarater reliability was assessed on only 25% of publications (28 for PRISMA & AMSTAR, 14 for PRECIS-2) due to high cost (Table 2 footnote c). Note typo 'nd' for 'and' in Section 3.2.",
+   "flags": [
+    "multi_page",
+    "number_not_in_pdf_text"
+   ],
+   "merged_screenshot": "F7_merged_p5-8.png"
+  },
+  {
+   "id": "F8",
+   "tier": "secondary",
+   "tier_reason": "Quantifies financial cost and response time of each LLM, helping readers interpret the practical feasibility and efficiency of F1–F6.",
+   "answers_QUE": [],
+   "supports": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "section": "Results",
+   "statement": "Median API cost per publication spanned nearly two orders of magnitude from $0.012 ($1.20 per 100 papers) for Mixtral-8x22B to $1.15 ($115.00 per 100 papers) for GPT-4, with response times ranging from ~10 seconds (GPT-3.5) to ~2 minutes (GPT-4) per publication.",
+   "P": "112 systematic reviews (PRISMA and AMSTAR) and 56 RCTs (PRECIS-2) processed via LLM APIs",
+   "I": "Five LLMs queried via Anthropic, OpenAI, or OpenRouter APIs (Claude-3-Opus, Claude-2, GPT-4, GPT-3.5, Mixtral-8x22B)",
+   "C": "Cross-model comparison among the 5 LLMs (human cost and time on task Not reported)",
+   "O": "Median API cost (USD, IQR) per publication (and per 100 papers) and approximate response time per publication",
+   "S": "Descriptive resource quantification within a benchmarking study",
+   "T": "August 7, 2023 (GPT-3.5), September 2023 (Claude-2, GPT-4), and April 2024 (Claude-3-Opus, Mixtral-8x22B)",
+   "numbers": [
+    {
+     "label": "Claude-3-Opus median cost and response time",
+     "value": "$0.40 (IQR 0.14–0.78); ~1–2 mins",
+     "unit": "USD/publication; time",
+     "printed_page": "3",
+     "pdf_page": 3,
+     "table_or_figure": "Table 1",
+     "row": "Anthropic: Claude-3-Opus (claude-3-opus-20240229)",
+     "column": "Median cost (IQR) and response time per publication"
+    },
+    {
+     "label": "Claude-2 median cost and response time",
+     "value": "$0.19 (IQR 0.09–0.81); ~1 minute",
+     "unit": "USD/publication; time",
+     "printed_page": "3",
+     "pdf_page": 3,
+     "table_or_figure": "Table 1",
+     "row": "Anthropic: Claude-2 (claude-2.0)",
+     "column": "Median cost (IQR) and response time per publication"
+    },
+    {
+     "label": "GPT-4 median cost and response time",
+     "value": "$1.15 (IQR 0.65–1.98); ~2 mins ($115.00 per 100 papers)",
+     "unit": "USD/publication; time",
+     "printed_page": "3",
+     "pdf_page": 3,
+     "table_or_figure": "Table 1",
+     "row": "OpenAI: GPT-4 (gpt-4-32k-0613)",
+     "column": "Median cost (IQR) and response time per publication"
+    },
+    {
+     "label": "GPT-3.5 median cost and response time",
+     "value": "$0.06 (IQR 0.03–0.10); ~10 s",
+     "unit": "USD/publication; time",
+     "printed_page": "3",
+     "pdf_page": 3,
+     "table_or_figure": "Table 1",
+     "row": "OpenAI: GPT-3.5 (gpt-3.5-turbo-16k-0613)",
+     "column": "Median cost (IQR) and response time per publication"
+    },
+    {
+     "label": "Mixtral-8x22B median cost and response time",
+     "value": "$0.012 (IQR 0.010–0.017); ~1–2 mins ($1.20 per 100 papers)",
+     "unit": "USD/publication; time",
+     "printed_page": "3",
+     "pdf_page": 3,
+     "table_or_figure": "Table 1",
+     "row": "Mistral AI: Mixtral-8x22B (Mixtral-8x22b-instruct-v0.1)",
+     "column": "Median cost (IQR) and response time per publication"
+    }
+   ],
+   "spans": [
+    {
+     "text": "Mixtral-8x22B was the most affordable model with a median of $1.20 per 100 papers and GPT-4 the most expensive one with a median of $115.00. Model response speeds were ranging from ~10 seconds (GPT-3.5) to 2 minutes (GPT-4) per paper (Table 1).",
+     "pdf_page": 8,
+     "found": true,
+     "pages_found": [
+      8
+     ],
+     "bbox": [
+      [
+       56.1,
+       650.5,
+       116.0,
+       660.5
+      ],
+      [
+       120.6,
+       650.5,
+       136.0,
+       660.5
+      ],
+      [
+       140.6,
+       650.5,
+       152.8,
+       660.5
+      ],
+      [
+       157.4,
+       650.5,
+       176.9,
+       660.5
+      ],
+      [
+       181.4,
+       650.5,
+       222.3,
+       660.5
+      ],
+      [
+       226.9,
+       650.5,
+       251.9,
+       660.5
+      ],
+      [
+       256.4,
+       650.5,
+       274.2,
+       660.5
+      ],
+      [
+       278.8,
+       650.5,
+       283.2,
+       660.5
+      ],
+      [
+       44.1,
+       662.5,
+       73.6,
+       672.4
+      ],
+      [
+       76.2,
+       662.5,
+       84.5,
+       672.4
+      ],
+      [
+       87.0,
+       662.5,
+       109.4,
+       672.4
+      ],
+      [
+       112.0,
+       662.5,
+       124.8,
+       672.4
+      ],
+      [
+       127.3,
+       662.5,
+       142.3,
+       672.4
+      ],
+      [
+       144.9,
+       662.5,
+       171.0,
+       672.4
+      ],
+      [
+       173.5,
+       662.5,
+       187.9,
+       672.4
+      ],
+      [
+       190.5,
+       662.5,
+       216.8,
+       672.4
+      ],
+      [
+       219.3,
+       662.5,
+       231.5,
+       672.4
+      ],
+      [
+       234.1,
+       662.5,
+       253.6,
+       672.4
+      ],
+      [
+       256.1,
+       662.5,
+       283.3,
+       672.4
+      ],
+      [
+       44.1,
+       674.4,
+       60.0,
+       684.4
+      ],
+      [
+       62.9,
+       674.4,
+       77.3,
+       684.4
+      ],
+      [
+       80.1,
+       674.4,
+       97.8,
+       684.4
+      ],
+      [
+       100.7,
+       674.4,
+       105.2,
+       684.4
+      ],
+      [
+       108.1,
+       674.4,
+       137.6,
+       684.4
+      ],
+      [
+       140.6,
+       674.4,
+       148.9,
+       684.4
+      ],
+      [
+       151.8,
+       674.4,
+       186.8,
+       684.4
+      ],
+      [
+       189.7,
+       674.4,
+       215.7,
+       684.4
+      ],
+      [
+       218.7,
+       674.4,
+       253.6,
+       684.4
+      ],
+      [
+       256.6,
+       674.4,
+       283.2,
+       684.4
+      ],
+      [
+       44.1,
+       686.4,
+       63.5,
+       696.4
+      ],
+      [
+       68.2,
+       686.4,
+       98.7,
+       696.4
+      ],
+      [
+       103.4,
+       686.4,
+       122.8,
+       696.4
+      ],
+      [
+       127.5,
+       686.0,
+       143.5,
+       696.4
+      ],
+      [
+       148.2,
+       686.4,
+       179.7,
+       696.4
+      ],
+      [
+       184.4,
+       686.4,
+       224.8,
+       696.4
+      ],
+      [
+       229.5,
+       686.4,
+       237.3,
+       696.4
+      ],
+      [
+       241.9,
+       686.4,
+       246.9,
+       696.4
+      ],
+      [
+       251.5,
+       686.4,
+       283.2,
+       696.4
+      ],
+      [
+       44.1,
+       698.4,
+       77.0,
+       708.3
+      ],
+      [
+       83.6,
+       698.4,
+       96.4,
+       708.3
+      ],
+      [
+       103.0,
+       698.4,
+       125.1,
+       708.3
+      ],
+      [
+       131.7,
+       698.4,
+       157.1,
+       708.3
+      ],
+      [
+       163.7,
+       698.4,
+       174.5,
+       708.3
+      ]
+     ]
+    },
+    {
+     "text": "Anthropic: Claude-3-Opus (claude-3-opus-20240229) 200k (~150k) April 2024 via Anthropic $ 0.40 (0.14-0.78) ~1-2 mins",
+     "pdf_page": 3,
+     "found": true,
+     "pages_found": [
+      3
+     ],
+     "bbox": [
+      [
+       47.8,
+       102.8,
+       83.7,
+       110.7
+      ],
+      [
+       86.4,
+       102.8,
+       138.1,
+       110.7
+      ],
+      [
+       55.8,
+       112.7,
+       152.2,
+       120.7
+      ],
+      [
+       218.1,
+       102.8,
+       236.8,
+       110.7
+      ],
+      [
+       239.4,
+       102.7,
+       268.2,
+       110.7
+      ],
+      [
+       291.0,
+       102.8,
+       307.4,
+       110.7
+      ],
+      [
+       310.1,
+       102.8,
+       329.6,
+       110.7
+      ],
+      [
+       332.2,
+       102.8,
+       342.0,
+       110.7
+      ],
+      [
+       344.6,
+       102.8,
+       378.2,
+       110.7
+      ],
+      [
+       431.4,
+       102.8,
+       448.5,
+       110.7
+      ],
+      [
+       451.2,
+       102.8,
+       493.2,
+       110.7
+      ],
+      [
+       495.9,
+       102.7,
+       513.2,
+       110.7
+      ],
+      [
+       515.8,
+       102.8,
+       532.7,
+       110.7
+      ]
+     ]
+    }
+   ],
+   "multi_page": true,
+   "confidence": "high",
+   "notes": "API rate limits rarely required waiting until the end of the day for Claude-3-Opus, Claude-2, and GPT-4.",
+   "merged_screenshot": "F8_merged_p3-8.png",
+   "flags": [
+    "multi_page",
+    "number_not_in_pdf_text"
+   ]
+  },
+  {
+   "id": "F9",
+   "tier": "secondary",
+   "tier_reason": "Documents technical failure rates, reprompting requirements, and formatting errors that explain missing ratings and operational friction in F1–F6.",
+   "answers_QUE": [],
+   "supports": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "section": "Results",
+   "statement": "While Claude-2 processed all publications, persistent processing failures affected 1%–3.6% of publications for the other four LLMs due to content filtering, output length, or context-window limits, and up to 13% of publications required repeated reprompting for Claude-3-Opus, GPT-3.5, and Mixtral-8x22B.",
+   "P": "112 systematic reviews (PRISMA, AMSTAR) and 56 RCTs (PRECIS-2)",
+   "I": "Five LLMs queried via API",
+   "C": "Cross-model comparison among the 5 LLMs",
+   "O": "Rate of persistent processing failure (%), reprompting frequency (%), and qualitative occurrence of formatting errors",
+   "S": "Failure and error analysis within a benchmarking study",
+   "T": "August 2023 to April 2024",
+   "numbers": [
+    {
+     "label": "Claude-3-Opus persistent failures (PRISMA and AMSTAR)",
+     "value": "3/112 (2.7%)",
+     "unit": "publications (%)",
+     "printed_page": "8",
+     "pdf_page": 8,
+     "table_or_figure": "Prose (Section 3.3)",
+     "row": "N/A",
+     "column": "N/A"
+    },
+    {
+     "label": "GPT-4 persistent failures (PRISMA and AMSTAR combined)",
+     "value": "3/112 (2.7%)",
+     "unit": "publications (%)",
+     "printed_page": "8",
+     "pdf_page": 8,
+     "table_or_figure": "Prose (Section 3.3)",
+     "row": "N/A",
+     "column": "N/A"
+    },
+    {
+     "label": "GPT-3.5 persistent failures (PRISMA)",
+     "value": "3/112 (2.7%)",
+     "unit": "publications (%)",
+     "printed_page": "8",
+     "pdf_page": 8,
+     "table_or_figure": "Prose (Section 3.3)",
+     "row": "N/A",
+     "column": "N/A"
+    },
+    {
+     "label": "GPT-3.5 persistent failures (PRECIS-2)",
+     "value": "2/56 (3.6%)",
+     "unit": "publications (%)",
+     "printed_page": "8",
+     "pdf_page": 8,
+     "table_or_figure": "Prose (Section 3.3)",
+     "row": "N/A",
+     "column": "N/A"
+    },
+    {
+     "label": "Mixtral-8x22B persistent failures (PRISMA and AMSTAR)",
+     "value": "1/112 (1%)",
+     "unit": "publications (%)",
+     "printed_page": "8",
+     "pdf_page": 8,
+     "table_or_figure": "Prose (Section 3.3)",
+     "row": "N/A",
+     "column": "N/A"
+    },
+    {
+     "label": "Maximum reprompting rate (Claude-3-Opus, GPT-3.5, Mixtral-8x22B)",
+     "value": "up to 13",
+     "unit": "% of publications",
+     "printed_page": "8",
+     "pdf_page": 8,
+     "table_or_figure": "Prose (Section 3.3)",
+     "row": "N/A",
+     "column": "N/A"
+    }
+   ],
+   "spans": [
+    {
+     "text": "Claude-3-Opus could persistently not process 3 of 112 (2.7%) publications for PRISMA and AMSTAR because of the output being blocked by Anthropic's content filtering policy or being too long. Claude-2 was able to process all publications. GPT-4 could not process 3 lengthy publications (2.7%) for PRISMA and AMSTAR combined due to its context length.",
+     "pdf_page": 8,
+     "found": true,
+     "pages_found": [
+      8
+     ],
+     "bbox": [
+      [
+       319.1,
+       64.7,
+       380.0,
+       74.7
+      ],
+      [
+       383.9,
+       64.7,
+       406.2,
+       74.7
+      ],
+      [
+       410.0,
+       64.7,
+       456.2,
+       74.7
+      ],
+      [
+       460.0,
+       64.7,
+       472.7,
+       74.7
+      ],
+      [
+       476.6,
+       64.7,
+       506.5,
+       74.7
+      ],
+      [
+       510.3,
+       64.7,
+       515.3,
+       74.7
+      ],
+      [
+       519.1,
+       64.7,
+       527.4,
+       74.7
+      ],
+      [
+       531.3,
+       64.7,
+       546.2,
+       74.7
+      ],
+      [
+       307.1,
+       76.6,
+       334.6,
+       86.6
+      ],
+      [
+       339.1,
+       76.6,
+       388.1,
+       86.6
+      ],
+      [
+       392.6,
+       76.6,
+       404.2,
+       86.6
+      ],
+      [
+       408.8,
+       76.6,
+       445.7,
+       86.6
+      ],
+      [
+       450.4,
+       76.6,
+       464.8,
+       86.6
+      ],
+      [
+       469.3,
+       76.6,
+       510.0,
+       86.6
+      ],
+      [
+       514.5,
+       76.6,
+       546.2,
+       86.6
+      ],
+      [
+       307.1,
+       88.6,
+       315.5,
+       98.5
+      ],
+      [
+       318.0,
+       88.6,
+       330.2,
+       98.5
+      ],
+      [
+       332.9,
+       88.6,
+       358.4,
+       98.5
+      ],
+      [
+       361.0,
+       88.6,
+       383.2,
+       98.5
+      ],
+      [
+       385.8,
+       88.6,
+       417.5,
+       98.5
+      ],
+      [
+       420.1,
+       88.6,
+       430.1,
+       98.5
+      ],
+      [
+       432.6,
+       88.6,
+       479.8,
+       98.5
+      ],
+      [
+       482.4,
+       88.6,
+       511.9,
+       98.5
+      ],
+      [
+       514.5,
+       88.6,
+       546.2,
+       98.5
+      ],
+      [
+       307.1,
+       100.5,
+       332.2,
+       110.5
+      ],
+      [
+       335.5,
+       100.5,
+       343.8,
+       110.5
+      ],
+      [
+       347.1,
+       100.5,
+       369.4,
+       110.5
+      ],
+      [
+       372.8,
+       100.5,
+       385.5,
+       110.5
+      ],
+      [
+       389.0,
+       100.5,
+       409.2,
+       110.5
+      ],
+      [
+       412.6,
+       100.5,
+       449.2,
+       110.5
+      ],
+      [
+       452.7,
+       100.5,
+       468.1,
+       110.5
+      ],
+      [
+       471.5,
+       100.5,
+       488.2,
+       110.5
+      ],
+      [
+       491.6,
+       100.5,
+       499.4,
+       110.5
+      ],
+      [
+       502.8,
+       100.5,
+       532.8,
+       110.5
+      ],
+      [
+       536.1,
+       100.5,
+       546.2,
+       110.5
+      ],
+      [
+       307.1,
+       112.5,
+       358.5,
+       122.5
+      ],
+      [
+       362.7,
+       112.5,
+       388.9,
+       122.5
+      ],
+      [
+       393.1,
+       112.5,
+       415.3,
+       122.5
+      ],
+      [
+       419.4,
+       112.5,
+       432.1,
+       122.5
+      ],
+      [
+       436.2,
+       112.5,
+       466.2,
+       122.5
+      ],
+      [
+       470.2,
+       112.5,
+       475.2,
+       122.5
+      ],
+      [
+       479.3,
+       112.5,
+       509.3,
+       122.5
+      ],
+      [
+       513.4,
+       112.5,
+       546.2,
+       122.5
+      ],
+      [
+       307.1,
+       124.5,
+       326.6,
+       134.4
+      ],
+      [
+       329.9,
+       124.5,
+       357.4,
+       134.4
+      ],
+      [
+       360.7,
+       124.5,
+       372.3,
+       134.4
+      ],
+      [
+       375.7,
+       124.5,
+       412.6,
+       134.4
+      ],
+      [
+       416.0,
+       124.5,
+       430.4,
+       134.4
+      ],
+      [
+       433.8,
+       124.5,
+       474.4,
+       134.4
+      ],
+      [
+       477.8,
+       124.5,
+       517.3,
+       134.4
+      ],
+      [
+       520.7,
+       124.5,
+       535.1,
+       134.4
+      ],
+      [
+       538.4,
+       124.5,
+       546.2,
+       134.4
+      ],
+      [
+       307.1,
+       136.4,
+       316.6,
+       146.4
+      ],
+      [
+       320.5,
+       136.4,
+       350.1,
+       146.4
+      ],
+      [
+       353.9,
+       136.4,
+       381.4,
+       146.4
+      ]
+     ]
+    },
+    {
+     "text": "GPT-3.5 could persistently not process 3 of 112 publications (2.7%) for PRISMA and 2 of 56 publications (3.6%) for PRECIS-2. Mixtral-8x22B could persistently not process 1/112 publications (1%) for PRISMA and AMSTAR. Claude-3-Opus, GPT-3.5, and Mixtral-8x22B had to be reprompted several times for up to 13% of publications until success.",
+     "pdf_page": 8,
+     "found": true,
+     "pages_found": [
+      8
+     ],
+     "bbox": [
+      [
+       385.5,
+       136.4,
+       419.2,
+       146.4
+      ],
+      [
+       423.2,
+       136.4,
+       445.4,
+       146.4
+      ],
+      [
+       449.4,
+       136.4,
+       495.6,
+       146.4
+      ],
+      [
+       499.5,
+       136.4,
+       512.3,
+       146.4
+      ],
+      [
+       516.3,
+       136.4,
+       546.2,
+       146.4
+      ],
+      [
+       307.1,
+       148.4,
+       312.1,
+       158.4
+      ],
+      [
+       314.8,
+       148.4,
+       323.1,
+       158.4
+      ],
+      [
+       325.8,
+       148.4,
+       340.8,
+       158.4
+      ],
+      [
+       343.5,
+       148.4,
+       392.4,
+       158.4
+      ],
+      [
+       395.2,
+       148.4,
+       422.6,
+       158.4
+      ],
+      [
+       425.3,
+       148.4,
+       436.9,
+       158.4
+      ],
+      [
+       439.7,
+       148.4,
+       476.7,
+       158.4
+      ],
+      [
+       479.4,
+       148.4,
+       493.8,
+       158.4
+      ],
+      [
+       496.6,
+       148.4,
+       501.6,
+       158.4
+      ],
+      [
+       504.2,
+       148.4,
+       512.5,
+       158.4
+      ],
+      [
+       515.3,
+       148.4,
+       525.2,
+       158.4
+      ],
+      [
+       527.9,
+       148.4,
+       546.2,
+       158.4
+      ],
+      [
+       307.1,
+       160.4,
+       341.1,
+       170.3
+      ],
+      [
+       349.0,
+       160.4,
+       376.4,
+       170.3
+      ],
+      [
+       384.3,
+       160.4,
+       395.9,
+       170.3
+      ],
+      [
+       403.7,
+       160.4,
+       448.3,
+       170.3
+      ],
+      [
+       456.2,
+       160.4,
+       516.1,
+       170.3
+      ],
+      [
+       524.0,
+       160.4,
+       546.2,
+       170.3
+      ],
+      [
+       307.1,
+       172.3,
+       353.2,
+       182.2
+      ],
+      [
+       356.5,
+       172.3,
+       369.3,
+       182.2
+      ],
+      [
+       372.5,
+       172.3,
+       402.4,
+       182.2
+      ],
+      [
+       405.7,
+       172.3,
+       428.4,
+       182.2
+      ],
+      [
+       431.7,
+       172.3,
+       480.6,
+       182.2
+      ],
+      [
+       483.9,
+       172.3,
+       503.8,
+       182.2
+      ],
+      [
+       507.1,
+       172.3,
+       518.7,
+       182.2
+      ],
+      [
+       521.9,
+       172.3,
+       546.2,
+       182.2
+      ],
+      [
+       307.1,
+       184.2,
+       323.1,
+       194.2
+      ],
+      [
+       326.1,
+       184.2,
+       340.5,
+       194.2
+      ],
+      [
+       343.6,
+       184.2,
+       386.7,
+       194.2
+      ],
+      [
+       389.7,
+       184.2,
+       453.2,
+       194.2
+      ],
+      [
+       456.2,
+       184.2,
+       492.4,
+       194.2
+      ],
+      [
+       495.4,
+       184.2,
+       509.9,
+       194.2
+      ],
+      [
+       512.8,
+       184.2,
+       546.2,
+       194.2
+      ],
+      [
+       307.1,
+       196.2,
+       333.7,
+       206.2
+      ],
+      [
+       336.4,
+       196.2,
+       350.8,
+       206.2
+      ],
+      [
+       353.4,
+       196.2,
+       361.2,
+       206.2
+      ],
+      [
+       363.9,
+       196.2,
+       373.3,
+       206.2
+      ],
+      [
+       375.9,
+       196.2,
+       422.1,
+       206.2
+      ],
+      [
+       424.7,
+       196.2,
+       452.8,
+       206.2
+      ],
+      [
+       455.4,
+       196.2,
+       477.1,
+       206.2
+      ],
+      [
+       479.7,
+       196.2,
+       491.4,
+       206.2
+      ],
+      [
+       494.0,
+       196.2,
+       504.0,
+       206.2
+      ],
+      [
+       506.6,
+       196.2,
+       514.4,
+       206.2
+      ],
+      [
+       517.0,
+       196.2,
+       535.2,
+       206.2
+      ],
+      [
+       537.9,
+       196.2,
+       546.2,
+       206.2
+      ],
+      [
+       307.1,
+       208.2,
+       356.0,
+       218.1
+      ],
+      [
+       361.5,
+       208.2,
+       379.9,
+       218.1
+      ],
+      [
+       385.3,
+       208.2,
+       417.8,
+       218.1
+      ]
+     ]
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "Claude-3-Opus and Claude-2 rarely exhibited minor automatically fixable formatting issues, whereas GPT-3.5 and Mixtral-8x22B often did (e.g., missing square brackets or '[Unclear]').",
+   "flags": [
+    "number_not_in_pdf_text"
+   ]
+  },
+  {
+   "id": "F10",
+   "tier": "secondary",
+   "tier_reason": "Quantifies quote extraction adherence and fidelity, helping readers evaluate trustworthiness and verifiability of LLM appraisal rationales in F1–F3.",
+   "answers_QUE": [],
+   "supports": [
+    "F1",
+    "F2",
+    "F3"
+   ],
+   "section": "Results",
+   "statement": "Despite instructions to extract 1–3 quotes per item, LLMs provided a median of 0.5 quotes/item for PRISMA (14/publication), 0.6 quotes/item for AMSTAR (7/publication), and 1 quote/domain for PRECIS-2 (10/publication), achieving 99% median textual similarity with the source article, although Claude-3-Opus, Claude-2, and Mixtral-8x22B sometimes erroneously quoted the briefing materials.",
+   "P": "LLM outputs across 112 systematic reviews (PRISMA, AMSTAR) and 56 RCTs (PRECIS-2)",
+   "I": "Prompts requiring 5 LLMs to extract 1–3 relevant quotes from the full text per item",
+   "C": "Original full text of each appraised publication (assessed via parasail and rapidfuzz string alignment)",
+   "O": "Median number of extracted quotes per publication and per item, and median quote similarity (%) with original full text",
+   "S": "Automated quote-fidelity analysis within a benchmarking study",
+   "T": "August 2023 to April 2024",
+   "numbers": [
+    {
+     "label": "PRISMA median quotes per publication",
+     "value": "14 (range 5–17); 0.5 quotes/item",
+     "unit": "quotes",
+     "printed_page": "8",
+     "pdf_page": 8,
+     "table_or_figure": "Prose (Section 3.3)",
+     "row": "N/A",
+     "column": "N/A"
+    },
+    {
+     "label": "AMSTAR median quotes per publication",
+     "value": "7 (range 4–8); 0.6 quotes/item",
+     "unit": "quotes",
+     "printed_page": "8",
+     "pdf_page": 8,
+     "table_or_figure": "Prose (Section 3.3)",
+     "row": "N/A",
+     "column": "N/A"
+    },
+    {
+     "label": "PRECIS-2 median quotes per publication",
+     "value": "10 (range 9–10); 1 quote/domain",
+     "unit": "quotes",
+     "printed_page": "8",
+     "pdf_page": 8,
+     "table_or_figure": "Prose (Section 3.3)",
+     "row": "N/A",
+     "column": "N/A"
+    },
+    {
+     "label": "Median quote similarity with original full text",
+     "value": "99",
+     "unit": "%",
+     "printed_page": "8",
+     "pdf_page": 8,
+     "table_or_figure": "Prose (Section 3.3)",
+     "row": "N/A",
+     "column": "N/A"
+    }
+   ],
+   "spans": [
+    {
+     "text": "For PRISMA (27 items), a median of 14 quotes (range 5-17) were provided per publication, 0.5 quotes/item. For AMSTAR (11 items), a median of 7 quotes (range 4-8) were provided per publication, 0.6 quotes/item. For PRECIS-2 (9 domains), a median of 10 quotes (range 9-10) were provided per publication, 1 quote/domain.",
+     "pdf_page": 8,
+     "found": true,
+     "pages_found": [
+      8
+     ],
+     "bbox": [
+      [
+       471.2,
+       279.9,
+       484.9,
+       289.8
+      ],
+      [
+       490.5,
+       279.9,
+       527.4,
+       289.8
+      ],
+      [
+       532.9,
+       279.9,
+       546.2,
+       289.8
+      ],
+      [
+       307.1,
+       291.8,
+       334.7,
+       301.8
+      ],
+      [
+       338.1,
+       291.8,
+       342.6,
+       301.8
+      ],
+      [
+       346.1,
+       291.8,
+       375.5,
+       301.8
+      ],
+      [
+       379.1,
+       291.8,
+       387.4,
+       301.8
+      ],
+      [
+       390.8,
+       291.8,
+       400.8,
+       301.8
+      ],
+      [
+       404.2,
+       291.8,
+       430.3,
+       301.8
+      ],
+      [
+       433.8,
+       291.8,
+       459.3,
+       301.8
+      ],
+      [
+       462.8,
+       291.8,
+       484.4,
+       301.8
+      ],
+      [
+       487.9,
+       291.8,
+       507.3,
+       301.8
+      ],
+      [
+       510.8,
+       291.8,
+       546.2,
+       301.8
+      ],
+      [
+       307.1,
+       303.8,
+       319.9,
+       313.8
+      ],
+      [
+       323.0,
+       303.8,
+       370.6,
+       313.8
+      ],
+      [
+       373.7,
+       303.8,
+       386.2,
+       313.8
+      ],
+      [
+       389.3,
+       303.8,
+       438.6,
+       313.8
+      ],
+      [
+       441.7,
+       303.8,
+       455.4,
+       313.8
+      ],
+      [
+       458.5,
+       303.8,
+       499.1,
+       313.8
+      ],
+      [
+       502.3,
+       303.8,
+       515.6,
+       313.8
+      ],
+      [
+       518.7,
+       303.8,
+       546.2,
+       313.8
+      ],
+      [
+       307.1,
+       315.8,
+       311.6,
+       325.7
+      ],
+      [
+       314.8,
+       315.8,
+       344.3,
+       325.7
+      ],
+      [
+       347.5,
+       315.8,
+       355.8,
+       325.7
+      ],
+      [
+       359.0,
+       315.8,
+       364.0,
+       325.7
+      ],
+      [
+       367.2,
+       315.8,
+       393.2,
+       325.7
+      ],
+      [
+       396.5,
+       315.8,
+       422.0,
+       325.7
+      ],
+      [
+       425.3,
+       315.8,
+       441.9,
+       325.7
+      ],
+      [
+       445.1,
+       315.8,
+       464.5,
+       325.7
+      ],
+      [
+       467.7,
+       315.8,
+       503.2,
+       325.7
+      ],
+      [
+       506.3,
+       315.8,
+       519.1,
+       325.7
+      ],
+      [
+       522.3,
+       315.8,
+       546.2,
+       325.7
+      ],
+      [
+       307.1,
+       327.7,
+       334.2,
+       337.7
+      ],
+      [
+       337.4,
+       327.7,
+       350.0,
+       337.7
+      ],
+      [
+       353.3,
+       327.7,
+       402.5,
+       337.7
+      ],
+      [
+       405.8,
+       327.7,
+       419.6,
+       337.7
+      ],
+      [
+       422.8,
+       327.7,
+       464.9,
+       337.7
+      ],
+      [
+       468.2,
+       327.7,
+       476.5,
+       337.7
+      ],
+      [
+       479.9,
+       327.7,
+       519.6,
+       337.7
+      ],
+      [
+       522.9,
+       327.7,
+       527.3,
+       337.7
+      ],
+      [
+       530.7,
+       327.7,
+       546.2,
+       337.7
+      ],
+      [
+       307.1,
+       339.7,
+       324.4,
+       349.6
+      ],
+      [
+       332.2,
+       339.7,
+       340.5,
+       349.6
+      ],
+      [
+       348.3,
+       339.7,
+       358.3,
+       349.6
+      ],
+      [
+       366.1,
+       339.7,
+       392.2,
+       349.6
+      ],
+      [
+       400.1,
+       339.7,
+       425.6,
+       349.6
+      ],
+      [
+       433.5,
+       339.7,
+       455.1,
+       349.6
+      ],
+      [
+       462.9,
+       339.7,
+       482.3,
+       349.6
+      ],
+      [
+       490.2,
+       339.7,
+       525.6,
+       349.6
+      ],
+      [
+       533.4,
+       339.7,
+       546.2,
+       349.6
+      ],
+      [
+       307.1,
+       351.6,
+       354.7,
+       361.6
+      ],
+      [
+       361.3,
+       351.6,
+       366.3,
+       361.6
+      ],
+      [
+       372.8,
+       351.6,
+       430.4,
+       361.6
+      ]
+     ]
+    },
+    {
+     "text": "The median quote similarity with the original full text was 99%, with some quotes slightly shortened (eg, removing references or brackets) or rephrased (Supplementary Table 3).",
+     "pdf_page": 8,
+     "found": true,
+     "pages_found": [
+      8
+     ],
+     "bbox": [
+      [
+       389.4,
+       399.4,
+       405.1,
+       409.4
+      ],
+      [
+       409.2,
+       399.4,
+       438.7,
+       409.4
+      ],
+      [
+       442.9,
+       399.4,
+       465.1,
+       409.4
+      ],
+      [
+       469.4,
+       399.4,
+       507.7,
+       409.4
+      ],
+      [
+       512.0,
+       399.4,
+       529.7,
+       409.4
+      ],
+      [
+       533.9,
+       399.4,
+       546.2,
+       409.4
+      ],
+      [
+       307.1,
+       411.4,
+       338.3,
+       421.4
+      ],
+      [
+       341.1,
+       411.4,
+       355.0,
+       421.4
+      ],
+      [
+       357.7,
+       411.4,
+       372.7,
+       421.4
+      ],
+      [
+       375.4,
+       411.4,
+       390.8,
+       421.4
+      ],
+      [
+       393.6,
+       411.4,
+       414.3,
+       421.4
+      ],
+      [
+       417.1,
+       411.4,
+       434.8,
+       421.4
+      ],
+      [
+       437.6,
+       411.4,
+       458.7,
+       421.4
+      ],
+      [
+       461.4,
+       411.4,
+       487.5,
+       421.4
+      ],
+      [
+       490.2,
+       411.4,
+       520.2,
+       421.4
+      ],
+      [
+       522.9,
+       411.4,
+       546.2,
+       421.4
+      ],
+      [
+       307.1,
+       423.4,
+       326.0,
+       433.3
+      ],
+      [
+       330.8,
+       423.4,
+       346.1,
+       433.3
+      ],
+      [
+       350.8,
+       423.4,
+       389.0,
+       433.3
+      ],
+      [
+       393.8,
+       423.4,
+       434.9,
+       433.3
+      ],
+      [
+       439.7,
+       423.4,
+       448.0,
+       433.3
+      ],
+      [
+       452.8,
+       423.4,
+       489.5,
+       433.3
+      ],
+      [
+       494.3,
+       423.4,
+       502.6,
+       433.3
+      ],
+      [
+       507.3,
+       423.4,
+       546.2,
+       433.3
+      ],
+      [
+       307.1,
+       435.3,
+       371.0,
+       445.3
+      ],
+      [
+       374.4,
+       435.3,
+       396.5,
+       445.3
+      ],
+      [
+       399.9,
+       435.3,
+       410.7,
+       445.3
+      ]
+     ]
+    }
+   ],
+   "multi_page": false,
+   "confidence": "high",
+   "notes": "GPT-4 and GPT-3.5 rarely quoted from the provided briefings, whereas Claude-3-Opus, Claude-2, and Mixtral-8x22B sometimes did.",
+   "flags": [
+    "number_not_in_pdf_text"
+   ]
+  },
+  {
+   "id": "F11",
+   "tier": "tertiary",
+   "tier_reason": "Exploratory cross-tool average ranking of the five LLMs, explicitly qualified by the authors as complicated by prompt differences across models.",
+   "answers_QUE": [],
+   "supports": [],
+   "section": "Results",
+   "statement": "Averaging performance across PRISMA, AMSTAR, and PRECIS-2, Claude-3-Opus ranked highest (63% average accuracy, 0.40 average kappa), followed by Claude-2 (59%, 0.30), GPT-4 (59%, 0.31), open-source Mixtral-8x22B (57%, 0.27), and GPT-3.5 (57%, 0.24).",
+   "P": "Combined evaluation across 112 systematic reviews (PRISMA, AMSTAR) and 56 RCTs (PRECIS-2)",
+   "I": "Five individual LLMs (Claude-3-Opus, Claude-2, GPT-4, Mixtral-8x22B, GPT-3.5)",
+   "C": "Cross-model comparison across the five LLMs",
+   "O": "Mean accuracy (%) and mean Cohen's kappa averaged across the three appraisal tools",
+   "S": "Exploratory aggregate summary across three benchmark tasks",
+   "T": "August 2023 to April 2024",
+   "numbers": [
+    {
+     "label": "Claude-3-Opus average accuracy and kappa",
+     "value": "63%; kappa 0.40",
+     "unit": "%; kappa",
+     "printed_page": "6–7",
+     "pdf_page": 6,
+     "table_or_figure": "Prose (Section 3.1.2)",
+     "row": "N/A",
+     "column": "N/A"
+    },
+    {
+     "label": "Claude-2 average accuracy and kappa",
+     "value": "59%; kappa 0.30",
+     "unit": "%; kappa",
+     "printed_page": "6–7",
+     "pdf_page": 6,
+     "table_or_figure": "Prose (Section 3.1.2)",
+     "row": "N/A",
+     "column": "N/A"
+    },
+    {
+     "label": "GPT-4 average accuracy and kappa",
+     "value": "59%; kappa 0.31",
+     "unit": "%; kappa",
+     "printed_page": "6–7",
+     "pdf_page": 6,
+     "table_or_figure": "Prose (Section 3.1.2)",
+     "row": "N/A",
+     "column": "N/A"
+    },
+    {
+     "label": "Mixtral-8x22B average accuracy and kappa",
+     "value": "57%; kappa 0.27",
+     "unit": "%; kappa",
+     "printed_page": "6–7",
+     "pdf_page": 6,
+     "table_or_figure": "Prose (Section 3.1.2)",
+     "row": "N/A",
+     "column": "N/A"
+    },
+    {
+     "label": "GPT-3.5 average accuracy and kappa",
+     "value": "57%; kappa 0.24",
+     "unit": "%; kappa",
+     "printed_page": "6–7",
+     "pdf_page": 6,
+     "table_or_figure": "Prose (Section 3.1.2)",
+     "row": "N/A",
+     "column": "N/A"
+    }
+   ],
+   "spans": [
+    {
+     "text": "The best average accuracy was achieved by Claude-3-Opus (63%), followed by Claude-2 (59%), GPT-4 (59%), Mixtral-8x22B (57%), and GPT-3.5 (57%).",
+     "pdf_page": 6,
+     "found": true,
+     "pages_found": [
+      6
+     ],
+     "bbox": [
+      [
+       508.2,
+       686.4,
+       523.7,
+       696.4
+      ],
+      [
+       530.1,
+       686.4,
+       546.2,
+       696.4
+      ],
+      [
+       307.1,
+       698.4,
+       338.1,
+       708.3
+      ],
+      [
+       342.0,
+       698.4,
+       377.6,
+       708.3
+      ],
+      [
+       381.4,
+       698.4,
+       396.9,
+       708.3
+      ],
+      [
+       400.8,
+       698.4,
+       436.2,
+       708.3
+      ],
+      [
+       440.0,
+       698.4,
+       450.0,
+       708.3
+      ],
+      [
+       453.9,
+       698.4,
+       514.9,
+       708.3
+      ],
+      [
+       518.8,
+       698.4,
+       546.2,
+       708.3
+      ],
+      [
+       307.1,
+       710.3,
+       342.5,
+       720.3
+      ],
+      [
+       349.6,
+       710.3,
+       359.5,
+       720.3
+      ],
+      [
+       366.6,
+       710.3,
+       403.3,
+       720.3
+      ],
+      [
+       410.4,
+       710.3,
+       437.9,
+       720.3
+      ],
+      [
+       444.9,
+       710.3,
+       471.2,
+       720.3
+      ],
+      [
+       478.3,
+       710.3,
+       505.8,
+       720.3
+      ],
+      [
+       512.8,
+       710.3,
+       546.2,
+       720.3
+      ],
+      [
+       307.1,
+       722.3,
+       333.7,
+       732.3
+      ],
+      [
+       338.5,
+       722.3,
+       366.0,
+       732.3
+      ],
+      [
+       370.8,
+       722.3,
+       385.2,
+       732.3
+      ],
+      [
+       390.0,
+       722.3,
+       423.7,
+       732.3
+      ],
+      [
+       428.5,
+       722.3,
+       456.0,
+       732.3
+      ]
+     ]
+    },
+    {
+     "text": "reflected by their average kappas: 0.40, 0.30, 0.31, 0.27, and 0.24, respectively.",
+     "pdf_page": 7,
+     "found": true,
+     "pages_found": [
+      7
+     ],
+     "bbox": [
+      [
+       47.8,
+       64.7,
+       82.3,
+       74.7
+      ],
+      [
+       86.7,
+       64.7,
+       96.6,
+       74.7
+      ],
+      [
+       101.0,
+       64.7,
+       119.4,
+       74.7
+      ],
+      [
+       123.8,
+       64.7,
+       154.7,
+       74.7
+      ],
+      [
+       159.1,
+       64.7,
+       189.7,
+       74.7
+      ],
+      [
+       194.0,
+       64.7,
+       213.9,
+       74.7
+      ],
+      [
+       218.3,
+       64.7,
+       238.2,
+       74.7
+      ],
+      [
+       242.6,
+       64.7,
+       262.6,
+       74.7
+      ],
+      [
+       267.0,
+       64.7,
+       286.9,
+       74.7
+      ],
+      [
+       47.8,
+       76.6,
+       62.3,
+       86.6
+      ],
+      [
+       65.6,
+       76.6,
+       85.5,
+       86.6
+      ],
+      [
+       88.9,
+       76.6,
+       138.9,
+       86.6
+      ]
+     ]
+    }
+   ],
+   "multi_page": true,
+   "confidence": "high",
+   "notes": "The authors note that differences in prompts across models complicate direct model-to-model comparisons. Note that GPT-4's average kappa (0.31) slightly exceeded Claude-2's (0.30) while tying on average accuracy (59%).",
+   "merged_screenshot": "F11_merged_p6-7.png",
+   "flags": [
+    "multi_page",
+    "number_not_in_pdf_text"
+   ]
+  }
+ ],
+ "caveats": [
+  {
+   "id": "V1",
+   "section": "Limitations",
+   "text": "Because the human consensus datasets are publicly available online, train/test contamination (data leakage) cannot be completely ruled out without prospective replication, although memorization is considered unlikely because the data exist only as low-duplication tabular files (Excel/CSV).",
+   "applies_to": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F11"
+   ],
+   "span": {
+    "text": "Nevertheless, only prospective replication of these results with new human consensus datasets would eliminate the risk of train/test contamination.",
+    "pdf_page": 9
+   },
+   "found": true
+  },
+  {
+   "id": "V2",
+   "section": "Limitations",
+   "text": "The PRECIS-2 dataset was class-imbalanced, containing mostly pragmatic trials and few explanatory ones, which may bias smaller models (GPT-3.5, Mixtral-8x22B) toward higher apparent accuracy than larger models.",
+   "applies_to": [
+    "F3",
+    "F4",
+    "F6",
+    "F11"
+   ],
+   "span": {
+    "text": "Second, as discussed above, the dataset used in this study to assess PRECIS-2 contains mostly pragmatic trials and few explanatory ones. A more balanced dataset could complement the current findings and challenge the surprising superiority of GPT-3.5 and Mixtral-8x22B compared to larger models.",
+    "pdf_page": 9
+   },
+   "found": true
+  },
+  {
+   "id": "V3",
+   "section": "Limitations",
+   "text": "Older versions of PRISMA (2009) and AMSTAR (2007) were used rather than the updated PRISMA 2020 and AMSTAR-2 tools, so findings may only partly generalize to the updated versions.",
+   "applies_to": [
+    "F1",
+    "F2",
+    "F4",
+    "F5"
+   ],
+   "span": {
+    "text": "Third, 2 of the 3 tools used have seen updates in recent years: PRISMA 2020 [33] and AMSTAR-2 [34], meaning the current results might only partly apply to them.",
+    "pdf_page": 9
+   },
+   "found": true
+  },
+  {
+   "id": "V4",
+   "section": "Limitations",
+   "text": "Except for Claude-3-Opus (which received page PNG images), all LLMs processed extracted text only and were blind to figures, flowcharts, and image-formatted tables.",
+   "applies_to": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F11"
+   ],
+   "span": {
+    "text": "Fourth, except Claude-3-Opus, the LLMs used could only process text and were blind to images. Figures potentially relevant for PRISMA, AMSTAR, and PRECIS-2 include flowcharts and sometimes tables are also presented as images.",
+    "pdf_page": 9
+   },
+   "found": true
+  },
+  {
+   "id": "V5",
+   "section": "Limitations",
+   "text": "The human consensus benchmark relied on only two human experts per dataset rather than a larger expert panel, so it cannot be claimed as an absolute ground truth.",
+   "applies_to": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F11"
+   ],
+   "span": {
+    "text": "Fifth, the presented datasets contain ratings from only two human experts, whereas a higher number would make the human consensus more robust and eventually approximate a ''ground truth''—a strong term which cannot be claimed for the presented datasets.",
+    "pdf_page": 9
+   },
+   "found": false
+  },
+  {
+   "id": "V6",
+   "section": "Limitations",
+   "text": "Human time on task (individual rating time and consensus duration) was not recorded in the datasets, so actual workload and time savings from human–AI collaboration could not be quantified and might be minimal if the second human rater must still read the whole paper to appraise deferred items.",
+   "applies_to": [
+    "F5",
+    "F6"
+   ],
+   "span": {
+    "text": "Finally, the presented datasets do not contain information on how long it took the human raters to assess each publication and item individually and how long the consensus process took (''time on task''). This means the efficiency and potential time savings cannot be quantified.",
+    "pdf_page": 10
+   },
+   "found": true
+  },
+  {
+   "id": "V7",
+   "section": "Results",
+   "text": "Differences in prompts used across models complicate direct comparisons between individual LLMs.",
+   "applies_to": [
+    "F1",
+    "F2",
+    "F3",
+    "F11"
+   ],
+   "span": {
+    "text": "While differences in the prompts used complicate comparisons between individual LLMs, averaging their performance nevertheless gives a broad overview:",
+    "pdf_page": 6
+   },
+   "found": true
+  }
+ ],
+ "claims": [
+  {
+   "id": "C1",
+   "section": "Discussion",
+   "text": "Individual LLMs perform significantly worse than humans across all three evidence appraisal tools and are not yet good enough to be used alone, with graded performance reflecting increasing task complexity (best on PRISMA, then AMSTAR, and poor/not useful in research practice on PRECIS-2).",
+   "answers_QUE": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+   ],
+   "supports": [
+    "F1",
+    "F2",
+    "F3"
+   ],
+   "span": {
+    "text": "Individual LLMs performed significantly worse than humans for all three evidence appraisal tools. They generally performed best for reporting assessment with PRISMA, followed by the assessment of systematic review methodological rigor with AMSTAR. For the assessment of clinical trial pragmatism through PRECIS-2, the accuracy was poor and not useful in research practice.",
+    "pdf_page": 8
+   },
+   "found": true
+  },
+  {
+   "id": "C2",
+   "section": "Discussion",
+   "text": "Combining multiple LLM assessments with consistency thresholds increases accuracy and provides an uncertainty measure, reaching human-level accuracy only for few responses at very high deferring fractions; thus combined LLMs with these prompts are also not yet suitable for standalone use.",
+   "answers_QUE": [
+    "Q5"
+   ],
+   "supports": [
+    "F4"
+   ],
+   "span": {
+    "text": "Overall, these levels of accuracy suggest that individual and combined LLMs with our prompts are not yet good enough to be used alone in these evidence appraisals, and their performance is worse in more complex situations.",
+    "pdf_page": 9
+   },
+   "found": true
+  },
+  {
+   "id": "C3",
+   "section": "Conclusion",
+   "text": "Human–AI collaboration pairing a first human rater with an LLM may reduce workload for the second human rater while maintaining very high accuracy for reporting (PRISMA) and methodological rigor (AMSTAR), but not for more complex tasks such as clinical trial pragmatism (PRECIS-2).",
+   "answers_QUE": [
+    "Q6"
+   ],
+   "supports": [
+    "F5",
+    "F6"
+   ],
+   "span": {
+    "text": "Pairing a first human rater with an LLM as human–AI collaboration may reduce workload for the second human rater for the assessment of reporting (PRISMA) and methodological rigor (AMSTAR) while maintaining very high accuracy but not for more complex tasks such as assessing pragmatism of clinical trials (PRECIS-2).",
+    "pdf_page": 10
+   },
+   "found": false
+  },
+  {
+   "id": "C4",
+   "section": "Discussion",
+   "text": "Newer and larger LLMs do not always outperform smaller models (as shown by the inverted ranking on PRECIS-2), and the open-source Mixtral-8x22B outperformed the proprietary GPT-3.5 on average.",
+   "answers_QUE": [
+    "Q3",
+    "Q4"
+   ],
+   "supports": [
+    "F3",
+    "F11"
+   ],
+   "span": {
+    "text": "This highlights that newer and larger LLMs do not always perform better.",
+    "pdf_page": 9
+   },
+   "found": true
+  }
+ ],
+ "omitted": {
+  "primary": {
+   "count": 2,
+   "note": "Omitted detailed metrics for Human Rater 2 human–AI collaboration pairs (reported only in Supplementary Table 2; summarized in F5 and F6 as 8/10 significant pairs for PRISMA and AMSTAR and 1/10 for PRECIS-2) and individual publication-level/item-level median agreements and deferring fractions (reported only qualitatively as very similar to overall metrics, with details in Supplementary Figures 1–51)."
+  },
+  "secondary": {
+   "count": 1,
+   "note": "Omitted detailed item-level confusion matrix category breakdowns (no/yes/NA and 1/2, 3, 4/5, NA cell counts shown in Figure 2 for selected raters and combinations)."
+  },
+  "tertiary": {
+   "count": 0,
+   "note": ""
+  }
+ },
+ "not_reported": [
+  "Human raters' time on task (time per publication/item and consensus duration) and financial cost",
+  "Publication dates/timeframe of the 112 systematic reviews (PRISMA/AMSTAR) and 56 RCTs (PRECIS-2)",
+  "Exact 95% CIs, numerator/denominator counts, and Cohen's kappa for Human Rater 2 alone in the main text",
+  "Numerical results for Human Rater 2 paired with each LLM in the main text (deferred to Supplementary Table 2)",
+  "Full prompt templates and prompt differences across models in the main text (except one GPT-4/PRECIS-2 example in Box 1; rest in Supplement)",
+  "Quantitative breakdown of formatting error rates and briefing-quoting frequencies per model in the main text (deferred to Supplementary Table 3)"
+ ]
+}

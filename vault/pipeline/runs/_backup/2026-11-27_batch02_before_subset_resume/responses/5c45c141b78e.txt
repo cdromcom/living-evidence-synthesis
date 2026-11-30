@@ -1,0 +1,545 @@
+{
+  "checks": [
+    {
+      "node": "E-F1",
+      "details": [
+        {
+          "detail": "Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B evaluated on PRISMA",
+          "verdict": "supported",
+          "words": "(2) Claude-3-Opus ... (2) Claude-2 ... (2) GPT-4 ... (2) GPT-3.5 ... (2) Mixtral-8x22B"
+        },
+        {
+          "detail": "112 pediatric surgery systematic reviews",
+          "verdict": "supported",
+          "words": "112 systematic reviews and meta-analyses in pediatric surgery"
+        },
+        {
+          "detail": "agreed less with expert consensus than human rater 1 did (Cohen's kappa: 0.40-0.51 vs. 0.81)",
+          "verdict": "supported",
+          "words": "(1) Human Rater 1 0.81 (0.78–0.83) ... (2) Claude-3-Opus 0.51 ... (2) Claude-2 0.51 ... (2) GPT-4 0.45 ... (2) GPT-3.5 0.40 ... (2) Mixtral-8x22B 0.42"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F2",
+      "details": [
+        {
+          "detail": "Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B appraised 112 pediatric surgery systematic reviews with AMSTAR",
+          "verdict": "supported",
+          "words": "112 systematic reviews and meta-analyses in pediatric surgery (11 AMSTAR items; up to 1232 ratings)"
+        },
+        {
+          "detail": "agreed less with expert consensus than human rater 1 did (Cohen's kappa: 0.27-0.56 vs. 0.80)",
+          "verdict": "supported",
+          "words": "(1) Human Rater 1 0.80 (0.76–0.83) ... (2) Claude-3-Opus 0.56 ... (2) Claude-2 0.39 ... (2) GPT-4 0.45 ... (2) GPT-3.5 0.27 ... (2) Mixtral-8x22B 0.34"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F3",
+      "details": [
+        {
+          "detail": "Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B rated 56 randomized trials from PragMeta with PRECIS-2",
+          "verdict": "supported",
+          "words": "56 randomized controlled trials from the PragMeta database (9 PRECIS-2 domains; up to 504 ratings)"
+        },
+        {
+          "detail": "agreed less with consensus than human rater 1 did (weighted Cohen's kappa: 0.01-0.12 vs. 0.57)",
+          "verdict": "supported",
+          "words": "(1) Human Rater 1 0.57 (0.48–0.65) ... (2) Claude-3-Opus 0.12 ... (2) Claude-2 0.01 ... (2) GPT-4 0.02 ... (2) GPT-3.5 0.04 ... (2) Mixtral-8x22B 0.05"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F4",
+      "details": [
+        {
+          "detail": "Claude 3 Opus led Claude 2, GPT-4, Mixtral-8x22B and GPT 3.5 on PRISMA, AMSTAR and PRECIS-2 across 112 pediatric surgery systematic reviews and 56 PragMeta trials",
+          "verdict": "supported",
+          "words": "112 systematic reviews in pediatric surgery (PRISMA and AMSTAR) and 56 RCTs from PragMeta (PRECIS-2)"
+        },
+        {
+          "detail": "mean accuracy: 63% vs. 57-59%",
+          "verdict": "supported",
+          "words": "The best average accuracy was achieved by Claude-3-Opus (63%), followed by Claude-2 (59%), GPT-4 (59%), Mixtral-8x22B (57%), and GPT-3.5 (57%)."
+        },
+        {
+          "detail": "mean Cohen's kappa: 0.40 vs. 0.24-0.31",
+          "verdict": "supported",
+          "words": "reflected by their average kappas: 0.40, 0.30, 0.31, 0.27, and 0.24, respectively."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F5",
+      "details": [
+        {
+          "detail": "Combined five LLMs (9 ratings) on PRISMA for 112 pediatric surgery systematic reviews",
+          "verdict": "supported",
+          "words": "Consistency ensemble of 9 LLM assessments (2 × Claude-3-Opus, 2 × Claude-2, 1 × GPT-4, 2 × GPT-3.5, 2 × Mixtral-8x22B)"
+        },
+        {
+          "detail": "agreed more with consensus when all 9 ratings matched vs. 5 (Cohen's kappa: 0.77 vs. 0.59; deferred: 74% vs. 4%)",
+          "verdict": "supported",
+          "words": "(3) Combined LLMs (consistent in 9/9) 0.77 (0.72–0.81) 679/776 (88%, 85%–90%) 2248/3024 (74%, 72%–77%) ... (3) Combined LLMs (consistent in 5/9) 0.59 (0.55–0.62) 2180/2899 (75%, 73%–77%) 125/3024 (4%, 3%–5%)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F6",
+      "details": [
+        {
+          "detail": "Combined five LLMs (9 ratings) on AMSTAR for 112 pediatric surgery systematic reviews",
+          "verdict": "supported",
+          "words": "112 systematic reviews and meta-analyses in pediatric surgery (11 AMSTAR items; up to 1232 ratings)"
+        },
+        {
+          "detail": "agreed more with consensus when all 9 ratings matched vs. 5 (Cohen's kappa: 0.82 vs. 0.56; deferred: 84% vs. 6%)",
+          "verdict": "supported",
+          "words": "(3) Combined LLMs (consistent in 9/9) 0.82 (0.75–0.89) 173/194 (89%, 85%–94%) 1038/1232 (84%, 82%–87%) ... (3) Combined LLMs (consistent in 5/9) 0.56 (0.52–0.60) 863/1164 (74%, 72%–76%) 68/1232 (6%, 4%–7%)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F7",
+      "details": [
+        {
+          "detail": "Combined five LLMs (9 ratings) on PRECIS-2 for 56 randomized trials from PragMeta",
+          "verdict": "supported",
+          "words": "56 randomized controlled trials from the PragMeta database (9 PRECIS-2 domains; up to 504 ratings)"
+        },
+        {
+          "detail": "agreed more with consensus when all 9 ratings matched vs. 5 (weighted Cohen's kappa: 0.49 vs. 0.11; deferred: 88% vs. 18%)",
+          "verdict": "supported",
+          "words": "(3) Combined LLMs (consistent in 9/9) 0.49 (0.20–0.73) 49/62 (79%, 67%–89%) 442/504 (88%, 84%–91%) ... (3) Combined LLMs (consistent in 5/9) 0.11 (0.01–0.22) 266/415 (64%, 58%–69%) 89/504 (18%, 14%–21%)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F8",
+      "details": [
+        {
+          "detail": "Claude 2 and human rater 1 checked 112 pediatric surgery systematic reviews against PRISMA",
+          "verdict": "supported",
+          "words": "(4) Human Rater 1 & Claude-2 ... 112 systematic reviews and meta-analyses in pediatric surgery"
+        },
+        {
+          "detail": "beating the rater alone on items where they agreed",
+          "verdict": "supported",
+          "words": "Human–AI collaboration with Claude-3-Opus, Claude-2, GPT-3.5, and Mixtral-8x22B led to significantly more accurate responses than either human rater 1 or 2 alone"
+        },
+        {
+          "detail": "Cohen's kappa: 0.92; accuracy: 96%; deferred to a second rater: 35%",
+          "verdict": "supported",
+          "words": "(4) Human Rater 1 & Claude-2 0.92 (0.90–0.94) 1883/1970 (96%, 94%–97%) 1054/3024 (35%, 33%–37%)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F9",
+      "details": [
+        {
+          "detail": "Claude 3 Opus and human rater 1 appraised 112 pediatric surgery systematic reviews with AMSTAR",
+          "verdict": "supported",
+          "words": "(4) Human Rater 1 & Claude-3-Opus ... 112 systematic reviews and meta-analyses in pediatric surgery (11 AMSTAR items; up to 1232 ratings)"
+        },
+        {
+          "detail": "beating the rater alone on items where they agreed",
+          "verdict": "supported",
+          "words": "8 of 10 human–AI pairs (all models except GPT-4) were significantly more accurate than human rater 1 or 2 alone."
+        },
+        {
+          "detail": "Cohen's kappa: 0.92; accuracy: 95%; deferred to a second rater: 30%",
+          "verdict": "supported",
+          "words": "(4) Human Rater 1 & Claude-3-Opus 0.92 (0.89–0.94)a 798/837 (95%, 94%–97%)a 362/1199 (30%, 28%–33%)a"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F10",
+      "details": [
+        {
+          "detail": "GPT 3.5 paired with human rater 2 was the only pairing to significantly beat its human rater alone (1 of 10 human–AI pairs)",
+          "verdict": "supported",
+          "words": "Only the combination of human rater 2 with GPT-3.5 led to significantly more accurate responses than human rater 2 alone (1 of 10 possible human–AI pairs"
+        },
+        {
+          "detail": "PRECIS-2 ratings of 56 randomized trials from PragMeta",
+          "verdict": "supported",
+          "words": "56 randomized controlled trials from the PragMeta database (9 PRECIS-2 domains; up to 504 ratings)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F11",
+      "details": [
+        {
+          "detail": "Two human raters appraising 112 pediatric surgery systematic reviews and 56 PragMeta trials",
+          "verdict": "supported",
+          "words": "112 systematic reviews in pediatric surgery (PRISMA and AMSTAR) and 56 RCTs from PragMeta (PRECIS-2)"
+        },
+        {
+          "detail": "matched consensus less often on PRECIS-2 than on PRISMA or AMSTAR (75% and 73% vs. 89% and 90% for PRISMA and 89% each for AMSTAR)",
+          "verdict": "supported",
+          "words": "Accuracies of human raters 1 and 2 were 89% and 90% for PRISMA, 89% and 89% for AMSTAR, and 75% and 73% for PRECIS-2, respectively"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F12",
+      "details": [
+        {
+          "detail": "Human raters appraising 97 pediatric surgery systematic reviews and 56 PragMeta trials",
+          "verdict": "supported",
+          "words": "97 systematic reviews for PRISMA and AMSTAR (15 of 112 missing rater 2) and 56 RCTs for PRECIS-2"
+        },
+        {
+          "detail": "agreed less with each other on PRECIS-2 than on AMSTAR or PRISMA (Cohen's kappa: 0.29 weighted vs. 0.77 and 0.84)",
+          "verdict": "supported",
+          "words": "Human inter-rater reliability measured by agreement was 91%, 88%, and 57% and by kappa 0.84, 0.77, nd 0.29 for PRISMA, AMSTAR, and PRECIS-2, respectively."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F13",
+      "details": [
+        {
+          "detail": "Across repeat PRISMA runs on 112 pediatric surgery systematic reviews",
+          "verdict": "partly",
+          "words": "112 systematic reviews in pediatric surgery (28 publications [25%] for GPT-4)"
+        },
+        {
+          "detail": "GPT 3.5, GPT-4, and Claude 2 agreed about as well as humans, but Claude 3 Opus and Mixtral-8x22B agreed less",
+          "verdict": "supported",
+          "words": "For PRISMA, intrarater reliability of LLMs was similar to human inter-rater-reliability for Claude-2, GPT-4, and GPT-3.5 but worse for Claude-3-Opus and Mixtral-8x22B."
+        },
+        {
+          "detail": "Cohen's kappa: 0.90, 0.80, 0.83, 0.68, 0.46 vs. 0.84",
+          "verdict": "supported",
+          "words": "GPT-3.5 (94%, kappa 0.90), GPT-4 (90%, kappa 0.80, tested on 25% of publications), and Claude-2 (89%, kappa 0.83), but lower for Claude-3-Opus (80%, kappa 0.68) and Mixtral-8x22B (67%, kappa 0.46) ... human inter-rater reliability (91%, kappa 0.84)"
+        }
+      ],
+      "overall": "minor",
+      "fix": "Note that GPT-4 intrarater reliability was tested on a 25% subsample (28 of 112 reviews) and that the human comparator is inter-rater reliability."
+    },
+    {
+      "node": "E-F14",
+      "details": [
+        {
+          "detail": "On repeat AMSTAR runs for 112 pediatric surgery reviews",
+          "verdict": "partly",
+          "words": "112 systematic reviews in pediatric surgery (28 publications [25%] for GPT-4)"
+        },
+        {
+          "detail": "Claude 2 agreed more than humans, GPT-4 and GPT 3.5 about as much, and Claude 3 Opus and Mixtral-8x22B less",
+          "verdict": "supported",
+          "words": "For AMSTAR, it was better than humans for Claude-2, similar for GPT-4 and GPT-3.5, but worse for Claude-3-Opus and Mixtral-8x22B."
+        },
+        {
+          "detail": "Cohen's kappa: 0.91, 0.79, 0.79, 0.68, 0.44 vs. 0.77",
+          "verdict": "supported",
+          "words": "Claude-2 (94%, kappa 0.91), similar for GPT-4 (89%, kappa 0.79, on 25% of publications) and GPT-3.5 (87%, kappa 0.79), and lower for Claude-3-Opus (80%, kappa 0.68) and Mixtral-8x22B (64%, kappa 0.44) ... human inter-rater reliability (88%, kappa 0.77)"
+        }
+      ],
+      "overall": "minor",
+      "fix": "Note that GPT-4 intrarater reliability was tested on a 25% subsample (28 of 112 reviews) and that the human comparator is inter-rater reliability."
+    },
+    {
+      "node": "E-F15",
+      "details": [
+        {
+          "detail": "On repeat PRECIS-2 runs for 56 PragMeta trials",
+          "verdict": "partly",
+          "words": "56 randomized controlled trials from PragMeta (14 publications [25%] for GPT-4)"
+        },
+        {
+          "detail": "GPT 3.5, Claude 2, Claude 3 Opus, and GPT-4 agreed more than humans, and Mixtral-8x22B agreed about as much",
+          "verdict": "supported",
+          "words": "For PRECIS-2, it was better than humans for Claude-3-Opus, Claude-2, GPT-4, and GPT-3.5, and similar for Mixtral-8x22B (Table 2)."
+        },
+        {
+          "detail": "weighted Cohen's kappa: 0.62, 0.71, 0.65, 0.68, 0.40 vs. 0.29",
+          "verdict": "supported",
+          "words": "GPT-3.5 (78%, kappa 0.62), Claude-2 (76%, kappa 0.71), Claude-3-Opus (72%, kappa 0.65), and GPT-4 (63%, kappa 0.68, on 25% of publications), and was similar for Mixtral-8x22B (61%, kappa 0.40) ... human inter-rater reliability (57%, weighted kappa 0.29)"
+        }
+      ],
+      "overall": "minor",
+      "fix": "Note that GPT-4 intrarater reliability was tested on a 25% subsample (14 of 56 trials) and that the human comparator is inter-rater reliability."
+    },
+    {
+      "node": "E-F16",
+      "details": [
+        {
+          "detail": "GPT-4 cost more than Mixtral-8x22B (median API cost: $1.15 vs. $0.012 per report)",
+          "verdict": "supported",
+          "words": "Mixtral-8x22B was the most affordable model with a median of $1.20 per 100 papers and GPT-4 the most expensive one with a median of $115.00."
+        },
+        {
+          "detail": "took longer than GPT 3.5 (response time: 2 minutes vs. about 10 seconds)",
+          "verdict": "supported",
+          "words": "Model response speeds were ranging from ≈10 seconds (GPT-3.5) to 2 minutes (GPT-4) per paper (Table 1)."
+        },
+        {
+          "detail": "112 pediatric surgery systematic reviews and 56 PragMeta trials",
+          "verdict": "supported",
+          "words": "112 systematic reviews in pediatric surgery and 56 RCTs from PragMeta"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F17",
+      "details": [
+        {
+          "detail": "Claude 2 processed all 112 pediatric surgery reviews and 56 PragMeta trials",
+          "verdict": "supported",
+          "words": "While Claude-2 processed all publications"
+        },
+        {
+          "detail": "Claude 3 Opus, GPT-4, GPT 3.5, and Mixtral-8x22B had persistent failures (1-3.6% on affected tasks)",
+          "verdict": "supported",
+          "words": "Claude-3-Opus could persistently not process 3 of 112 (2.7%) ... GPT-4 could not process 3 lengthy publications (2.7%) ... GPT-3.5 could persistently not process 3 of 112 publications (2.7%) for PRISMA and 2 of 56 publications (3.6%) for PRECIS-2 ... Mixtral-8x22B could persistently not process 1/112 publications (1%)"
+        },
+        {
+          "detail": "up to 13% needed repeat prompts for some models",
+          "verdict": "supported",
+          "words": "Claude-3-Opus, GPT-3.5, and Mixtral-8x22B had to be reprompted several times for up to 13% of publications until success."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F18",
+      "details": [
+        {
+          "detail": "LLMs appraising 112 pediatric surgery reviews and 56 PragMeta trials quoted text close to the original (99% median similarity)",
+          "verdict": "supported",
+          "words": "The median quote similarity with the original full text was 99%, with some quotes slightly shortened (eg, removing references or brackets) or rephrased"
+        },
+        {
+          "detail": "median quotes per report: 14 for PRISMA, 7 for AMSTAR, and 10 for PRECIS-2",
+          "verdict": "supported",
+          "words": "For PRISMA (27 items), a median of 14 quotes (range 5-17) were provided per publication ... For AMSTAR (11 items), a median of 7 quotes (range 4-8) were provided per publication ... For PRECIS-2 (9 domains), a median of 10 quotes (range 9-10) were provided per publication"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F19",
+      "details": [
+        {
+          "detail": "Across appraisal approaches on 112 pediatric surgery systematic reviews and 56 PragMeta trials, median agreement with human consensus and share of judgments deferred by report or item were similar to pooled results",
+          "verdict": "supported",
+          "words": "In all cases, median agreements with human consensus and deferring fractions for individual publications and for individual items were very similar to the overall metrics"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C1",
+      "details": [
+        {
+          "detail": "Individual LLMs performed worse than humans on all three tools",
+          "verdict": "supported",
+          "words": "Individual LLMs performed significantly worse than humans for all three evidence appraisal tools."
+        },
+        {
+          "detail": "doing best on reporting, less well on methodological rigor, and too poorly on trial pragmatism to be useful in research practice",
+          "verdict": "supported",
+          "words": "They generally performed best for reporting assessment with PRISMA, followed by the assessment of systematic review methodological rigor with AMSTAR. For the assessment of clinical trial pragmatism through PRECIS-2, the accuracy was poor and not useful in research practice."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C2",
+      "details": [
+        {
+          "detail": "Newer and larger LLMs did not always appraise evidence more accurately than older or smaller models",
+          "verdict": "supported",
+          "words": "This highlights that newer and larger LLMs do not always perform better."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C3",
+      "details": [
+        {
+          "detail": "Combined LLM judgments matched human accuracy only when strict agreement thresholds left most items unrated",
+          "verdict": "supported",
+          "words": "At the highest consistency-thresholds, performance reached that of human raters, albeit only for few responses due to very high deferring fractions."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C4",
+      "details": [
+        {
+          "detail": "Pairing the first human rater with an LLM may reduce the second rater's workload while keeping accuracy high for PRISMA and AMSTAR, but not for PRECIS-2",
+          "verdict": "supported",
+          "words": "Pairing a first human rater with an LLM as human–AI collaboration may reduce workload for the second human rater for the assessment of reporting (PRISMA) and methodological rigor (AMSTAR) while maintaining very high accuracy but not for more complex tasks such as assessing pragmatism of clinical trials (PRECIS-2)."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C5",
+      "details": [
+        {
+          "detail": "Multimodal Claude 3 Opus averaged 63% accuracy versus 59% for text-only Claude 2",
+          "verdict": "supported",
+          "words": "However, the difference in average accuracy between Claude-3-Opus (multimodal, 63%) and Claude-2 (text-only, 59%) was not major"
+        },
+        {
+          "detail": "a modest gap the authors attributed more to model differences than to input format",
+          "verdict": "supported",
+          "words": "only a part of this difference is due to multimodality of the input data—the presumably bigger part is due to LLM-properties."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V1",
+      "details": [
+        {
+          "detail": "Different prompts make it hard to compare the models directly",
+          "verdict": "supported",
+          "words": "While differences in the prompts used complicate comparisons between individual LLMs"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V2",
+      "details": [
+        {
+          "detail": "Workload savings may be small if the second rater still needs to read items not assigned to them to understand the items they must assess",
+          "verdict": "supported",
+          "words": "We cannot exclude that the reduction may not be that substantial, for example, if the context of the nondeferred items needs to be read and understood anyway before the deferred items are also appraised."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V3",
+      "details": [
+        {
+          "detail": "Because the consensus ratings were public, the authors could not rule out their presence in training data without retesting on new datasets",
+          "verdict": "supported",
+          "words": "Nevertheless, only prospective replication of these results with new human consensus datasets would eliminate the risk of train/test contamination."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V4",
+      "details": [
+        {
+          "detail": "The PRECIS-2 dataset contained mostly pragmatic trials, and the smaller models' advantage might not hold in a more balanced sample",
+          "verdict": "supported",
+          "words": "the dataset used in this study to assess PRECIS-2 contains mostly pragmatic trials and few explanatory ones. A more balanced dataset could complement the current findings and challenge the surprising superiority of GPT-3.5 and Mixtral-8x22B compared to larger models."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V5",
+      "details": [
+        {
+          "detail": "Results from older versions of the tools may only partly apply to PRISMA 2020 and AMSTAR-2",
+          "verdict": "supported",
+          "words": "Third, 2 of the 3 tools used have seen updates in recent years: PRISMA 2020 [33] and AMSTAR-2 [34], meaning the current results might only partly apply to them."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V6",
+      "details": [
+        {
+          "detail": "Only Claude 3 Opus could process images, so the other models could miss evidence in flowcharts or tables presented as images",
+          "verdict": "supported",
+          "words": "Fourth, except Claude-3-Opus, the LLMs used could only process text and were blind to images. Figures potentially relevant for PRISMA, AMSTAR, and PRECIS-2 include flowcharts and sometimes tables are also presented as images."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V7",
+      "details": [
+        {
+          "detail": "The reference standard was consensus between only two experts per dataset, not a definitive ground truth",
+          "verdict": "supported",
+          "words": "Fifth, the presented datasets contain ratings from only two human experts, whereas a higher number would make the human consensus more robust"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V8",
+      "details": [
+        {
+          "detail": "Without measurements of the time humans spent appraising items and reaching consensus, the study could not quantify time savings",
+          "verdict": "supported",
+          "words": "the presented datasets do not contain information on how long it took the human raters to assess each publication and item individually and how long the consensus process took (''time on task''). This means the efficiency and potential time savings cannot be quantified."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V9",
+      "details": [
+        {
+          "detail": "The standalone accuracy results apply to the tested prompts and may differ with other prompts or fine-tuned models",
+          "verdict": "supported",
+          "words": "Results reflect the specific prompts tested and may change with more diverse prompt engineering techniques or fine-tuned open-source/biomedical models."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    }
+  ]
+}

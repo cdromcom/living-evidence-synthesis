@@ -1,0 +1,41 @@
+{"checks": [
+{"node": "E-F1", "claims": [
+{"claim": "GPT-4 Turbo ranked first and the human reviewer second under human judges", "verdict": "supported", "words": "Table 1: GPT-4 Turbo (April 9, 2024) rank 1, Score 0.558; Human rank 2, Score 0.501"},
+{"claim": "GPT-4 Turbo ranked first and the human reviewer second under GPT-4 Turbo as judge", "verdict": "supported", "words": "Table 2: 1 GPT-4 Turbo (April 9, 2024) 0.179 2 Human 0.119"},
+{"claim": "Bradley-Terry scores were 0.558 vs 0.501 with human judges", "verdict": "supported", "words": "0.558; 0.501 (Table 1)"},
+{"claim": "Bradley-Terry scores were 0.179 vs 0.119 with GPT-4 Turbo as judge", "verdict": "supported", "words": "0.179; 0.119 (Table 2)"},
+{"claim": "Setting is Reviewer Arena", "verdict": "supported", "words": "Papers paired with anonymous human or LLM reviews in Reviewer Arena"}],
+"overall": "pass",
+"fix": "The quote is only the Table 1 caption but the node also relies on Table 2. Add the Table 2 caption, 'Table 2: LLM preference ranking of reviewers.', so both judge conditions are quoted."},
+{"node": "E-F9", "claims": [
+{"claim": "1 false positive at LLM ≥7 vs human ≤3", "verdict": "supported", "words": "One paper that the LLM accepted with a score of at least 7 was rejected by the average of the human reviewers with a score of at most 3."},
+{"claim": "4 false negatives at LLM ≤3 vs human ≥7", "verdict": "supported", "words": "Four papers that the LLM rejected with a score of at most 3 were accepted by the human reviewers with a score of at least 7."},
+{"claim": "8 false positives at LLM ≥6 vs human ≤4", "verdict": "supported", "words": "Eight papers that the LLM accepted with a score of at least 6 were rejected by the average of the human reviewers with a score of at most 4."},
+{"claim": "22 false negatives at LLM ≤4 vs human ≥6", "verdict": "supported", "words": "22 papers that the LLM rejected with a score of at most 4 were accepted by the human reviewers with a score of at least 6."},
+{"claim": "No denominator was reported", "verdict": "supported", "words": "Total denominator (number of evaluated papers) is not reported (extraction note)"},
+{"claim": "The LLM is GPT-4 with context P5", "verdict": "supported", "words": "I: GPT-4 with context P5 review scores"}],
+"overall": "pass",
+"fix": "The quote covers only the looser threshold. Add the first span (1 and 4 papers) so it backs the whole statement."},
+{"node": "E-F6", "claims": [
+{"claim": "GPT-4 mean confidence exceeded the human mean in every prompt, 3.80 to 3.86 vs 3.57", "verdict": "supported", "words": "P1 3.8, P2 3.84, P3 3.86, P4 3.86, P5 3.84; Human confidence 3.57"},
+{"claim": "With all venue documents (P5), technical and empirical novelty means were both 2.84", "verdict": "supported", "words": "P5: S+AC+RG+CE+CC+P+RF ... 2.81 / 2.84 / 2.84 / 3.84"},
+{"claim": "Human novelty means were 2.52 and 2.56", "verdict": "supported", "words": "Human tech novelty mean 2.52; Human emp novelty mean 2.56"},
+{"claim": "Mean correctness was 2.81 vs 3.18", "verdict": "supported", "words": "P5 correctness 2.81; Human correctness mean 3.18"}],
+"overall": "pass",
+"fix": "No change to the claims. The quote is the Figure 14 caption, which has no numbers; the values come from the bar labels."},
+{"node": "E-F5", "claims": [
+{"claim": "First three prompts gave mean recommendation scores of 7.21, 7.58 and 7.62", "verdict": "supported", "words": "P1 7.21; P2 7.58; P3 7.62"},
+{"claim": "Human mean recommendation was 5.88", "verdict": "supported", "words": "The human reviewers have an average recommendation score of 5.88, with a standard deviation 1.61."},
+{"claim": "Adding area-chair guidelines lowered the mean to 4.61", "verdict": "supported", "words": "P4 (AC+RG+CE+CC+P+RF) mean 4.61"},
+{"claim": "Adding prior-year statistics brought the mean closer to the human mean at 5.56", "verdict": "supported", "words": "With the addition of the previous year's conference statistics (P5), the recommendation score improves and is near the human reviewer's score. P5 mean 5.56"}],
+"overall": "pass",
+"fix": ""},
+{"node": "E-F13", "claims": [
+{"claim": "The study compared sets of shared points from human and LLM review pairings", "verdict": "supported", "words": "row/column labels 'human1-LLM overlap', 'human2-LLM overlap', 'human1-2 overlap'"},
+{"claim": "Mean weighted Jaccard similarity was 0.214 across pairs", "verdict": "supported", "words": "The average weighted Jaccard similarity across all pairs is 0.214."},
+{"claim": "The 0.214 is across pairs of overlap sets, not pairs of individual reviews", "verdict": "supported", "words": "The heatmap compares overlap sets with one another, rather than reporting a direct similarity between individual reviews."}],
+"overall": "pass",
+"fix": "The quote says only 'all pairs' and does not show that these are overlap sets. Add the Figure 27 caption or the row labels so the quote supports the distinction the node draws."},
+{"node": "E-F7", "claims": [
+{"claim": "GPT-4 with all venue documents (P5) had a lower mean than humans for correctness, 2.81 vs 3.22", "verdict": "supported", "words": "Correctness mean (LLM P5 vs Human) 2.81 vs 3.22"},
+{"claim": "P5 had a

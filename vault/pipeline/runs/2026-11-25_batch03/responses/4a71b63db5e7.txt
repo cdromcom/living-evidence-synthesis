@@ -1,0 +1,136 @@
+{
+  "critiques": [
+    {
+      "draft": "C",
+      "node": "E-F2",
+      "problem": "The statement mixes GPT-4's 5 direct-prompt detections with its 7 detections across all prompts. Only the direct-prompt result is comparable to the other models' results.",
+      "evidence": "F2.C and F2.numbers distinguish the direct-prompt comparison from the result across all GPT-4 prompts.",
+      "severity": "major"
+    },
+    {
+      "draft": "B",
+      "node": "E-F9",
+      "problem": "The statement omits that the benchmark included only checklist entries the authors marked Yes, making the accuracy sound applicable to the full checklist.",
+      "evidence": "F9.P restricts the 119 pairs to author-marked Yes entries. The p. 29 span identifies the excluded No and N/A entries.",
+      "severity": "major"
+    },
+    {
+      "draft": "C",
+      "node": "E-F9",
+      "problem": "The statement gives the number of checklist items but leaves out the restriction to author-marked Yes entries. The reported accuracy does not cover all responses to those items.",
+      "evidence": "F9.P defines the 119 observations as checklist-item and paper pairs restricted to Yes entries.",
+      "severity": "major"
+    },
+    {
+      "draft": "C",
+      "node": "E-F17",
+      "problem": "The statement gives pair-level accuracy without saying that all three replies had to be correct. The label 'errors = 6 of 10' can also be mistaken for a count of wrong replies rather than pairs with at least one wrong reply.",
+      "evidence": "F17.O defines the all-three rule, and F17.numbers labels the six as pairs with at least one incorrect selection.",
+      "severity": "major"
+    },
+    {
+      "draft": "C",
+      "node": "E-F1",
+      "problem": "The statement lists the prompt names but omits that each was tried three times and that one correct reply was enough to count a paper as detected.",
+      "evidence": "F1.I and F1.notes specify three replies per prompt and the rule for counting a detection.",
+      "severity": "major"
+    },
+    {
+      "draft": "A",
+      "node": "E-F1",
+      "problem": "The statement gives the total number of replies without saying how they were split or that one correct reply was enough to count a paper as detected.",
+      "evidence": "F1.I and F1.notes specify three prompts with three replies each and an at-least-one detection rule.",
+      "severity": "minor"
+    },
+    {
+      "draft": "B",
+      "node": "E-F1",
+      "problem": "The statement gives the number of prompts and replies but does not say how the replies were scored. Its quote supports the 7 detections but does not show the miss or false-alarm counts.",
+      "evidence": "F1.notes defines the scoring rule. The overall row in Table 1 on p. 6 shows all three counts.",
+      "severity": "minor"
+    },
+    {
+      "draft": "A",
+      "node": "E-F9",
+      "problem": "The wording blurs 119 item-paper pairs with 119 distinct checklist items. It also omits that GPT-4 was scored using the majority answer from three replies.",
+      "evidence": "F9.P distinguishes 119 pairs from 16 checklist items, and F9.I and F9.O describe the three replies and scoring rule.",
+      "severity": "minor"
+    },
+    {
+      "draft": "B",
+      "node": "E-F17",
+      "problem": "The statement does not say that GPT-4 was asked to judge scientific contribution. It also singles out one pair after giving the overall result, but the selected quote does not document that pair's result.",
+      "evidence": "F17.I names the comparison criterion. F17.numbers places the pair-specific result in Table 3 on p. 34, while the p. 33 quote gives the overall result.",
+      "severity": "minor"
+    },
+    {
+      "draft": "B",
+      "node": "E-F2",
+      "problem": "The long model list interrupts the comparison, and the wording leaves it implicit that the other models received the same direct prompt.",
+      "evidence": "F2.C states that each comparison model was tested with Prompt-Direct.",
+      "severity": "minor"
+    },
+    {
+      "draft": "A",
+      "node": "E-F2",
+      "problem": "The statement exceeds the 247-character cap, and the selected quote supports only the comparison models' zero detections, not GPT-4's five.",
+      "evidence": "F2.spans reports no detections for the comparison models. F2.numbers gives GPT-4's direct-prompt count in Table 1 on p. 6.",
+      "severity": "minor"
+    },
+    {
+      "draft": "A",
+      "node": "E-F17",
+      "problem": "The single sentence and parenthetical repeat the same result as both a count and a labeled percentage, making the scoring rule harder to scan.",
+      "evidence": "F17.O defines the all-three rule, and F17.numbers gives 4 of 10 and 40% as two forms of the same result.",
+      "severity": "minor"
+    }
+  ],
+  "revised": {
+    "nodes": [
+      {
+        "id": "E-F1",
+        "type": "EVD",
+        "source_id": "F1",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q5", "Q-Q6", "Q-Q7"],
+        "supports_EVD": [],
+        "statement": "GPT-4 checked 13 short computer science papers with one planted error each. It gave 3 replies for each of 3 prompts per paper. At least one reply found the error in 7 papers. It missed the error in 6 papers and raised false alarms in 2.",
+        "quote": "Overall 5✓ 8× 1! 6✓ 7× 1! 7✓ 6× 1! 7✓ 6× 2!",
+        "page": "6"
+      },
+      {
+        "id": "E-F2",
+        "type": "EVD",
+        "source_id": "F2",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q5", "Q-Q6", "Q-Q7"],
+        "supports_EVD": [],
+        "statement": "With a direct prompt, GPT-4 found planted errors in 5 of 13 short computer science papers. With the same prompt, Bard, Vicuna, Koala, Alpaca, LLaMa, Dolly, OpenAssistant, and StableLM found none.",
+        "quote": "None of these models\nwere able to identify the error in any of the papers.",
+        "page": "5"
+      },
+      {
+        "id": "E-F9",
+        "type": "EVD",
+        "source_id": "F9",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q3", "Q-Q5", "Q-Q6", "Q-Q8", "Q-Q9"],
+        "supports_EVD": [],
+        "statement": "The test covered 119 checklist entries marked Yes by authors across 15 NeurIPS 2022 papers. Using a vote across 3 replies, GPT-4 matched manual labels on 103 entries (86.6%). Author answers matched at the same rate.",
+        "quote": "compared to the hand-labeled ground truth, GPT-4 achieves 86.6% accuracy across 119 examples.",
+        "page": "28"
+      },
+      {
+        "id": "E-F17",
+        "type": "EVD",
+        "source_id": "F17",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q4", "Q-Q5", "Q-Q6", "Q-Q10", "Q-Q11", "Q-Q12"],
+        "supports_EVD": [],
+        "statement": "GPT-4 judged which abstract made the stronger scientific contribution. It picked the abstract designed to be stronger in all 3 replies for 4 of 10 test pairs (40%). It picked the weaker abstract at least once in the other 6 pairs.",
+        "quote": "the LLM makes at least one incorrect choice in 6 of the 10 cases.",
+        "page": "33"
+      }
+    ]
+  }
+}

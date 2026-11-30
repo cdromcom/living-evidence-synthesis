@@ -1,0 +1,553 @@
+```json
+{
+  "checks": [
+    {
+      "node": "E-F1",
+      "details": [
+        {
+          "detail": "blind review comparisons for 150 OpenReview research reports by experts",
+          "verdict": "supported",
+          "words": "five expert evaluators were provided with 150 papers together with two anonymous reviews for each paper"
+        },
+        {
+          "detail": "ranked GPT-4 Turbo ahead of humans, Command R+, Claude 3 Opus, and Gemini Pro (Bard)",
+          "verdict": "supported",
+          "words": "1 GPT-4 Turbo (April 9, 2024) 0.558; 2 Human 0.501; 3 Command R+ 0.277; 4 Claude 3 Opus 0.000; 5 Gemini Pro (Bard) -0.522"
+        },
+        {
+          "detail": "Bradley-Terry scores: 0.558 vs. 0.501, 0.277, 0.000, and -0.522",
+          "verdict": "supported",
+          "words": "0.558; 0.501; 0.277; 0.000; -0.522"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F2",
+      "details": [
+        {
+          "detail": "GPT-4 Turbo reviews ranked first overall",
+          "verdict": "supported",
+          "words": "even though GPT-4 ranked first in the aggregate Bradley–Terry model; 1 GPT-4 Turbo (April 9, 2024) 0.558"
+        },
+        {
+          "detail": "lost to human reviews when experts compared the two head-to-head",
+          "verdict": "supported",
+          "words": "In the direct Human–GPT-4 matchup, human evaluators preferred the human review more often"
+        },
+        {
+          "detail": "win rates: 27% vs. 73%",
+          "verdict": "supported",
+          "words": "Win rate 0.27 (row: gpt4, column: human); Win rate 0.73 (row: human, column: gpt4)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F3",
+      "details": [
+        {
+          "detail": "GPT-4 Turbo judging reviews of 150 OpenReview research reports",
+          "verdict": "supported",
+          "words": "Inspired by autoevaluation we repeat our evaluation using GPT-4 for providing preferences; 150 OpenReview submissions"
+        },
+        {
+          "detail": "ranked itself above humans, Claude 3 Opus, Gemini Pro (Bard), and Command R+",
+          "verdict": "supported",
+          "words": "1 GPT-4 Turbo (April 9, 2024) 0.179; 2 Human 0.119; 3 Claude 3 Opus 0.000; 4 Gemini Pro (Bard) -0.819; 5 Command R+ -1.267"
+        },
+        {
+          "detail": "Command R+ was ranked third by experts",
+          "verdict": "supported",
+          "words": "3 Command R+ 0.277; Command R+ dropped from rank 3 under human judges to rank 5 under GPT-4"
+        },
+        {
+          "detail": "Bradley-Terry scores: 0.179, 0.119, 0.000, -0.819, and -1.267",
+          "verdict": "supported",
+          "words": "0.179; 0.119; 0.000; -0.819; -1.267"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F4",
+      "details": [
+        {
+          "detail": "GPT-4 Turbo judging reviews of 150 OpenReview research reports",
+          "verdict": "supported",
+          "words": "150 OpenReview submissions; based on GPT 4 Turbo preferences"
+        },
+        {
+          "detail": "preferred human reviews to its own (own win rate 40% vs. humans)",
+          "verdict": "supported",
+          "words": "Human vs GPT-4 Turbo win rate 0.60; GPT-4 Turbo vs Human win rate 0.40"
+        },
+        {
+          "detail": "preferred its own to Claude 3 Opus, Command R+, and Gemini Pro (Bard) (67%, 73%, and 80%)",
+          "verdict": "supported",
+          "words": "GPT-4 Turbo vs Claude 3 Opus 0.67; GPT-4 Turbo vs Command R+ 0.73; GPT-4 Turbo vs Gemini Pro 0.80"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F5",
+      "details": [
+        {
+          "detail": "GPT-4 reviewing conference research reports scored them above humans with the first prompts (7.21, 7.58, 7.62 vs. 5.88)",
+          "verdict": "supported",
+          "words": "human reviewers have an average recommendation score of 5.88; (P1), the LLM has an average recommendation of 7.21; (P2) slightly increases the recommendation score to 7.58; (P3), the recommendation score slightly increases to 7.62"
+        },
+        {
+          "detail": "scored below humans after adding area chair guidelines (4.61 vs. 5.88)",
+          "verdict": "supported",
+          "words": "After adding guidelines for the area chair (P4), the recommendation score decreases to 4.61"
+        },
+        {
+          "detail": "closest with prior conference statistics (5.56 vs. 5.88)",
+          "verdict": "supported",
+          "words": "reached 5.56 when previous year's conference statistics were added (P5)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F7",
+      "details": [
+        {
+          "detail": "GPT-4 reviewing conference research reports with all venue documents (P5)",
+          "verdict": "supported",
+          "words": "GPT-4 with all documents (P5)"
+        },
+        {
+          "detail": "slightly lower recommendations than humans (5.58 vs. 5.92)",
+          "verdict": "supported",
+          "words": "GPT-4 P5 mean overall recommendation 5.58; Human mean overall recommendation 5.92"
+        },
+        {
+          "detail": "higher confidence scores than humans (3.85 vs. 3.67)",
+          "verdict": "supported",
+          "words": "GPT-4 P5 mean confidence 3.85; Human mean confidence 3.67; skewed to higher values compared with the human distributions for confidence"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F9",
+      "details": [
+        {
+          "detail": "GPT-4 reviews of a random 5% of conference research reports on a 0-5 scale",
+          "verdict": "supported",
+          "words": "randomized sample of 5% of the papers; Randomized 5% sample of ICLR 2023 papers; 0–5 scale"
+        },
+        {
+          "detail": "explained scores slightly less well than human reviews to experts (4.76 vs. 4.80)",
+          "verdict": "supported",
+          "words": "How well does the review explain the score? 4.80±0.39 4.76±0.51"
+        },
+        {
+          "detail": "explained scores better than human reviews to GPT-4 (4.65 vs. 4.27)",
+          "verdict": "supported",
+          "words": "How well does the review explain the score? ... 4.27±0.65 4.65±0.52"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F10",
+      "details": [
+        {
+          "detail": "GPT-4 reviews of a random 5% of conference research reports on a 0-5 scale",
+          "verdict": "supported",
+          "words": "Randomized 5% sample of ICLR 2023 papers; 0–5 scale"
+        },
+        {
+          "detail": "scored slightly higher than human reviews for guiding revisions with both judges",
+          "verdict": "supported",
+          "words": "How well does the review guide the authors to improve the paper? 4.66±0.51 4.79±0.71 4.14±0.50 4.27±0.45"
+        },
+        {
+          "detail": "4.79 vs. 4.66 from experts; 4.27 vs. 4.14 from GPT-4",
+          "verdict": "supported",
+          "words": "4.66±0.51 4.79±0.71 4.14±0.50 4.27±0.45"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F11",
+      "details": [
+        {
+          "detail": "GPT-4 reviews of a random 5% of conference research reports on a 0-5 scale",
+          "verdict": "supported",
+          "words": "Randomized 5% sample of ICLR 2023 papers; 0–5 scale"
+        },
+        {
+          "detail": "scored higher than human reviews for paper-specific content with experts (4.68 vs. 4.53)",
+          "verdict": "supported",
+          "words": "Does the review contain content specific to the paper? 4.53±0.79 4.68±0.82"
+        },
+        {
+          "detail": "scored lower with GPT-4 (4.95 vs. 4.97)",
+          "verdict": "supported",
+          "words": "Does the review contain content specific to the paper? ... 4.97±0.16 4.95±0.22"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F12",
+      "details": [
+        {
+          "detail": "GPT-4 reviewing conference research reports against mean human ratings",
+          "verdict": "supported",
+          "words": "ICLR 2023 papers; average of the human reviewers"
+        },
+        {
+          "detail": "more false rejections than false acceptances: 4 vs. 1 with accept at 7 or higher and reject at 3 or lower",
+          "verdict": "supported",
+          "words": "One paper that the LLM accepted with a score of at least 7 was rejected by the average of the human reviewers with a score of at most 3. Four papers that the LLM rejected with a score of at most 3 were accepted by the human reviewers with a score of at least 7."
+        },
+        {
+          "detail": "22 vs. 8 with accept at 6 or higher and reject at 4 or lower",
+          "verdict": "supported",
+          "words": "Eight papers that the LLM accepted with a score of at least 6 were rejected by the average of the human reviewers with a score of at most 4. 22 papers that the LLM rejected with a score of at most 4 were accepted by the human reviewers with a score of at least 6."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F13",
+      "details": [
+        {
+          "detail": "model reviewing edited research reports penalized overclaiming most and technical errors least relative to the originals",
+          "verdict": "supported",
+          "words": "Overclaiming drew the largest average score penalty and technical errors the smallest"
+        },
+        {
+          "detail": "some edits left scores unchanged or raised them",
+          "verdict": "supported",
+          "words": "The paper-level heatmap also shows no score change or a score increase for some edits; annotated differences include 0, -1, -2"
+        },
+        {
+          "detail": "mean changes: about -3.4 vs. -1.7 points",
+          "verdict": "supported",
+          "words": "Overclaiming: approximately -3.4; Technical: approximately -1.7"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F15",
+      "details": [
+        {
+          "detail": "GPT-4 matching summary points in reviews of research reports",
+          "verdict": "supported",
+          "words": "Using GPT-4 to extract and match review summary points"
+        },
+        {
+          "detail": "more overlap between its own reviews and human reviews than between human reviews",
+          "verdict": "supported",
+          "words": "The average overlap between human reviewers and the LLM is 3.67, with a standard deviation of 1.58, which is higher than the human-human average"
+        },
+        {
+          "detail": "means: 3.67 vs. 3.05 points; standard deviations: 1.58 vs. 1.56",
+          "verdict": "supported",
+          "words": "3.67, with a standard deviation of 1.58; 3.05, with a standard deviation of 1.56"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F17",
+      "details": [
+        {
+          "detail": "OpenReviewer reviews scored at the high end of the user feedback scale on Papers with Reviews",
+          "verdict": "supported",
+          "words": "User feedback scores on the overall quality of OpenReviewer reviews collected from Papers with Reviews; The scores range from 5 to 7, indicating that most reviews are rated very good to exceptional."
+        },
+        {
+          "detail": "no human review comparison",
+          "verdict": "supported",
+          "words": "C: Not reported"
+        },
+        {
+          "detail": "observed scores: 5-7 on a 1-7 scale",
+          "verdict": "supported",
+          "words": "Minimum observed 5, Maximum observed 7, Feedback scale minimum 1, Feedback scale maximum 7"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F6",
+      "details": [
+        {
+          "detail": "GPT-4 reviewing research reports across P1-P5 scored correctness lower than humans (2.74-3.07 vs. 3.18)",
+          "verdict": "supported",
+          "words": "Human Correctness 3.18; P1 3.07, P2 3.06, P3 3.03, P4 2.74, P5 2.81"
+        },
+        {
+          "detail": "scored confidence higher than humans (3.80-3.86 vs. 3.67)",
+          "verdict": "supported",
+          "words": "Human Confidence 3.67; P1 3.8, P2 3.84, P3 3.86, P4 3.86, P5 3.84"
+        },
+        {
+          "detail": "scored both novelty measures higher except at P4",
+          "verdict": "supported",
+          "words": "Human Tech. Novelty 2.62, Emp. Novelty 2.66; P1-P3 and P5 range 2.84-3.17; P4 Tech. Novelty 2.56, Emp. Novelty 2.56"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F8",
+      "details": [
+        {
+          "detail": "GPT-4 reviewing conference research reports with all venue documents (P5)",
+          "verdict": "supported",
+          "words": "GPT-4 with all documents (P5)"
+        },
+        {
+          "detail": "scored correctness lower than humans (2.81 vs. 3.22)",
+          "verdict": "supported",
+          "words": "GPT-4 P5 mean correctness 2.81; Human mean correctness 3.22"
+        },
+        {
+          "detail": "scored technical novelty (2.83 vs. 2.64) and empirical novelty (2.86 vs. 2.67) higher than humans",
+          "verdict": "partly",
+          "words": "GPT-4 P5 mean technical novelty and significance 2.83 vs. 2.64; empirical novelty and significance 2.86 vs. 2.67"
+        }
+      ],
+      "overall": "minor",
+      "fix": "Specify 'technical novelty and significance' and 'empirical novelty and significance' to match the full Figure 30 dimension labels."
+    },
+    {
+      "node": "E-F14",
+      "details": [
+        {
+          "detail": "GPT-4 reviewing one research report flagged a flipped inequality",
+          "verdict": "supported",
+          "words": "the LLM detects that the inequality in the proof of Theorem 3 is flipped"
+        },
+        {
+          "detail": "scored edits below the original (7 vs. 5 for deleting related work, removing citations or changing equations; 4 for removing baseline comparisons; 3 for overclaiming)",
+          "verdict": "supported",
+          "words": "original paper (which received a review score of 7) and edits deleting related work (reducing the score to 5), removing baseline comparisons (reducing the score to 4), removing citations (reducing the score to 5), modifying equations (reducing the score to 5), and over-claiming (reducing the score to 3)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F16",
+      "details": [
+        {
+          "detail": "GPT-4 matched review summary points to compare human reviewer pairs' overlap with human-model reviewer pairs' overlap",
+          "verdict": "partly",
+          "words": "Human–LLM overlap sets compared with one another and with human–human overlap sets; human–human overlap sets also compared with one another"
+        },
+        {
+          "detail": "weighted Jaccard similarity across all overlap-set pairs: mean 0.214, range 0.17-0.26",
+          "verdict": "partly",
+          "words": "The average weighted Jaccard similarity across all pairs is 0.214. The displayed off-diagonal similarities range from 0.17 to 0.26."
+        }
+      ],
+      "overall": "minor",
+      "fix": "Note that the comparison covers all pairs of human-human and human-LLM overlap sets (not only human-human vs. human-LLM) and that 0.17-0.26 is the range of off-diagonal pairs."
+    },
+    {
+      "node": "E-F18",
+      "details": [
+        {
+          "detail": "open-review dataset contained more research reports per NeurIPS year than per ICLR year",
+          "verdict": "supported",
+          "words": "NeurIPS 2023 12345; NeurIPS 2022 10411; ICLR 2024 7404; ICLR 2023 4955"
+        },
+        {
+          "detail": "NeurIPS 2023: 12,345; NeurIPS 2022: 10,411; ICLR 2024: 7,404; ICLR 2023: 4,955",
+          "verdict": "supported",
+          "words": "NeurIPS 2023 12345; NeurIPS 2022 10411; ICLR 2024 7404; ICLR 2023 4955"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C1",
+      "details": [
+        {
+          "detail": "LLM-generated reviews aligned well with human reviews in both blind human evaluations and automated GPT-4 comparisons",
+          "verdict": "supported",
+          "words": "LLM-generated reviews align well with human reviewers when evaluated by blind human evaluation and an automatic GPT-4 comparison."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C2",
+      "details": [
+        {
+          "detail": "when the LLM had information about past editorial decisions, its review scores broadly resembled those of human reviewers",
+          "verdict": "supported",
+          "words": "When supplied with information about previous editorial decisions, the LLM aligns well with human reviewers."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C3",
+      "details": [
+        {
+          "detail": "the LLM detected some problems, such as overclaiming, more reliably than failures to follow expected scientific norms",
+          "verdict": "supported",
+          "words": "Furthermore, the LLM performs well in detecting specific errors and shortcomings, such as overclaiming, but not others, such as detecting cases in which the authors needed to follow expected norms."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C4",
+      "details": [
+        {
+          "detail": "users who gave feedback generally rated OpenReviewer reviews as very good to exceptional",
+          "verdict": "supported",
+          "words": "The scores range from 5 to 7, indicating that most reviews are rated very good to exceptional."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C5",
+      "details": [
+        {
+          "detail": "the authors report that GPT-4 simulated a multi-role editorial process in minutes rather than the months a human process takes",
+          "verdict": "supported",
+          "words": "Simulating the multi-role human editorial process with GPT-4 reduces editorial process time from human months to machine minutes; reducing the editorial process time from human months to machine minutes"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V1",
+      "details": [
+        {
+          "detail": "venue documents used to bring LLM review scores closer to human scores need yearly updates",
+          "verdict": "supported",
+          "words": "These venue-dependent documents result in our review score distributions being similar to human distributions and yielding quality reviews using the full range of scores; however, they require yearly updates."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V2",
+      "details": [
+        {
+          "detail": "predictions of which review people will prefer may not generalize because different people can prefer different reviews",
+          "verdict": "supported",
+          "words": "A problem with applying the prediction of human preferences to reviews is that different people may prefer different reviews."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V3",
+      "details": [
+        {
+          "detail": "LLM evaluators can favor the first option or a longer review regardless of quality",
+          "verdict": "supported",
+          "words": "models may exhibit position bias, favoring the first option presented, or verbosity bias, where longer, more detailed responses are preferred irrespective of quality"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V4",
+      "details": [
+        {
+          "detail": "GPT-4 often gave high confidence scores",
+          "verdict": "supported",
+          "words": "The LLM usually give itself a high confidence score in its rating"
+        },
+        {
+          "detail": "uneven error detection across papers and a tendency to miss ethical concerns and technical errors",
+          "verdict": "supported",
+          "words": "In contrast, Ethical Concerns and Technical may be overlooked. The ability of the LLM also varies for different papers."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V5",
+      "details": [
+        {
+          "detail": "even with all venue documents, GPT-4 gave higher confidence ratings more often than human reviewers did",
+          "verdict": "supported",
+          "words": "GPT-4 P5 score distributions ... are skewed to higher values compared with the human distributions for confidence."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V6",
+      "details": [
+        {
+          "detail": "some users wanted more detailed explanations in review sections such as correctness",
+          "verdict": "supported",
+          "words": "A few responses suggest that certain sections, such as correctness, could benefit from more detailed explanations or elaboration."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V7",
+      "details": [
+        {
+          "detail": "relying on LLMs alone for peer review risks bias against some user groups, favoritism toward outputs from similar models, and false or fabricated information",
+          "verdict": "supported",
+          "words": "Problems with solely using LLMs include evaluation bias, the risk of LLMs favoring results from similar LLMs, potential bias against specific user groups, misinformation, and hallucinations."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V8",
+      "details": [
+        {
+          "detail": "GPT-4 struggled to identify when authors had not followed expected scientific norms",
+          "verdict": "supported",
+          "words": "GPT-4 struggles to detect cases in which authors failed to follow expected scientific norms; not others, such as detecting cases in which the authors needed to follow expected norms."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    }
+  ]
+}
+```

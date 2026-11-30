@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F1",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop does not identify OpenReview as the paper source, show the pairwise judgment procedure, label the scores as Bradley–Terry coefficients, or state that Claude 3 Opus was the constrained reference.",
+      "reason": "The highlighted text and table rows match the quoted spans, and the visible scores support the stated ranking."
+    }
+  ]
+}

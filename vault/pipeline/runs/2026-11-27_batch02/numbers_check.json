@@ -1,0 +1,893 @@
+{
+ "checked_findings": 71,
+ "flagged": [
+  {
+   "paper": "Sarol-et-al-2024-Assessing-citation-integrity",
+   "id": "F6",
+   "pages": [
+    6
+   ],
+   "numbers": [
+    "5",
+    "0.65",
+    "0.45",
+    "0.80",
+    "0.90",
+    "0.48",
+    "0.09",
+    "0.001",
+    "20",
+    "0.05"
+   ],
+   "not_on_cited_pages": [
+    "0.001"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "Few-shot in-context learning with GPT-4 using top 5 retrieved sentences achieved 0.65 micro-F1 and 0.45 macro-F1, outperforming MultiVerS models on ACCURATE (0.80 F1, 0.90 recall) and IRRELEVANT (0.48",
+   "tokens": [
+    "0.001"
+   ],
+   "found": [
+    0.626384417782937
+   ],
+   "control": [
+    0.010882000304543891
+   ],
+   "images": [
+    "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/crops/F6.png",
+    "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/highlights/F6_s1_p6.png",
+    "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/highlights/F6_s2_p6.png"
+   ],
+   "result": [
+    "seen on screenshot"
+   ]
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "id": "F2",
+   "pages": [
+    10
+   ],
+   "numbers": [
+    "200",
+    "0.56",
+    "0.44",
+    "0.62",
+    "0.65",
+    "0.77",
+    "0.80"
+   ],
+   "not_on_cited_pages": [
+    "0.56",
+    "0.44",
+    "0.62",
+    "0.65",
+    "0.77",
+    "0.80"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "In the GPT-4 pairwise preference win matrix across 200 papers, GAR achieved a win rate of 0.56 against Human reviewers (Human win rate 0.44), 0.62 against AI-Scientist, 0.65 against ReviewerGPT, 0.77 ",
+   "tokens": [
+    "0.56",
+    "0.44",
+    "0.62",
+    "0.65",
+    "0.77",
+    "0.80"
+   ],
+   "found": [
+    0.9656201984641095,
+    0.9772034596266499,
+    0.9623610169685063,
+    0.9686063779117984,
+    0.9750139496398277,
+    0.9549310225295495
+   ],
+   "control": [
+    0.002944011773256068,
+    0.005536412446053736,
+    0.012221482956679963,
+    0.03937801259604086,
+    0.0069919703339629494,
+    0.22769401975266773
+   ],
+   "images": [
+    "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Bougie-et-al-2024-Generative-Adversarial-Reviews/crops/F2.png",
+    "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Bougie-et-al-2024-Generative-Adversarial-Reviews/highlights/F2_s1_p10.png",
+    "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Bougie-et-al-2024-Generative-Adversarial-Reviews/highlights/F2_s2_p10.png"
+   ],
+   "result": [
+    "seen on screenshot",
+    "seen on screenshot",
+    "seen on screenshot",
+    "seen on screenshot",
+    "seen on screenshot",
+    "seen on screenshot"
+   ]
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "id": "F13",
+   "pages": [
+    14,
+    15
+   ],
+   "numbers": [
+    "1,000",
+    "2023",
+    "1",
+    "4",
+    "0.78",
+    "0.72",
+    "0.62"
+   ],
+   "not_on_cited_pages": [
+    "0.78",
+    "0.72"
+   ],
+   "old_flag": true,
+   "old_gaps": [
+    "1,000"
+   ],
+   "statement": "On a subset of 1,000 ICLR 2023 papers scored from 1 to 4, GAR achieved the highest Pearson correlations with human reviewers across all three criteria—0.78 on Presentation, 0.72 on Soundness, and 0.62",
+   "tokens": [
+    "0.78",
+    "0.72"
+   ],
+   "found": [
+    0.014374126460168586,
+    0.043089889912023574
+   ],
+   "control": [
+    0.009915847633271881,
+    0.0376389870883794
+   ],
+   "images": [
+    "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Bougie-et-al-2024-Generative-Adversarial-Reviews/highlights/F13_merged_p14-15.png"
+   ],
+   "result": [
+    "not found: JP check",
+    "not found: JP check"
+   ]
+  },
+  {
+   "paper": "Bougie-et-al-2024-Generative-Adversarial-Reviews",
+   "id": "F19",
+   "pages": [
+    9
+   ],
+   "numbers": [
+    "1",
+    "20",
+    "20"
+   ],
+   "not_on_cited_pages": [
+    "1"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "Each experimental run of GAR using Llama-3.1 (8b) deployed via Ollama on 1 NVIDIA A100 40G GPU required approximately 20 minutes, and all reported experimental results were averaged over 20 independen",
+   "tokens": [
+    "1"
+   ],
+   "found": [
+    0.6896734984674865
+   ],
+   "control": [
+    0.9569101063934959
+   ],
+   "images": [
+    "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Bougie-et-al-2024-Generative-Adversarial-Reviews/crops/F19.png",
+    "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Bougie-et-al-2024-Generative-Adversarial-Reviews/highlights/F19_s1_p9.png",
+    "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Bougie-et-al-2024-Generative-Adversarial-Reviews/highlights/F19_s2_p9.png"
+   ],
+   "result": [
+    "too short to check by image"
+   ]
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "id": "F2",
+   "pages": [
+    4,
+    5
+   ],
+   "numbers": [
+    "150",
+    "0.73",
+    "0.27",
+    "0.53",
+    "0.80",
+    "3",
+    "0.33",
+    "3",
+    "0.73",
+    "0.67",
+    "0.80",
+    "0.87",
+    "3",
+    "0.47",
+    "3",
+    "0.67"
+   ],
+   "not_on_cited_pages": [
+    "0.73",
+    "0.27",
+    "0.53",
+    "0.80",
+    "0.33",
+    "0.73",
+    "0.67",
+    "0.80",
+    "0.87",
+    "0.47",
+    "0.67"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "In head-to-head human preference matches across the 150 papers, human reviewers beat GPT-4 Turbo with a win rate of 0.73 (GPT-4 Turbo vs. human: 0.27), beat Command R+ (0.53) and Gemini Pro (0.80), an",
+   "tokens": [
+    "0.73",
+    "0.27",
+    "0.53",
+    "0.80",
+    "0.33",
+    "0.67",
+    "0.87",
+    "0.47"
+   ],
+   "found": [
+    0.9298041140330916,
+    0.900954517044931,
+    0.9384634412240237,
+    0.8922491280641581,
+    0.8381005577452831,
+    0.6692159738800086,
+    0.9569101123970266,
+    0.971340885902281
+   ],
+   "control": [
+    0.011941157670762922,
+    0.026156373620714803,
+    0.07332453570889577,
+    0.16189943009710409,
+    0.1033170889641025,
+    0.4185247102847435,
+    0.26241120757278064,
+    0.2360602262488555
+   ],
+   "images": [
+    "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/highlights/F2_s1_p4.png",
+    "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/highlights/F2_s2_p4.png"
+   ],
+   "result": [
+    "seen on screenshot",
+    "seen on screenshot",
+    "seen on screenshot",
+    "seen on screenshot",
+    "seen on screenshot",
+    "seen on screenshot",
+    "seen on screenshot",
+    "seen on screenshot"
+   ]
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "id": "F4",
+   "pages": [
+    5
+   ],
+   "numbers": [
+    "0.60",
+    "0.40",
+    "3",
+    "0.53",
+    "0.60",
+    "0.80",
+    "3",
+    "0.67",
+    "0.73",
+    "0.80",
+    "3",
+    "0.93",
+    "0.67",
+    "0.73"
+   ],
+   "not_on_cited_pages": [
+    "0.60",
+    "0.40",
+    "0.53",
+    "0.60",
+    "0.80",
+    "0.67",
+    "0.73",
+    "0.80",
+    "0.93",
+    "0.67",
+    "0.73"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "In pairwise comparisons judged by GPT-4 Turbo, human reviewers beat GPT-4 Turbo (0.60 vs. 0.40), Claude 3 Opus (0.53), Command R+ (0.60), and Gemini Pro (0.80); GPT-4 Turbo beat Claude 3 Opus (0.67), ",
+   "tokens": [
+    "0.60",
+    "0.40",
+    "0.53",
+    "0.80",
+    "0.67",
+    "0.73",
+    "0.93"
+   ],
+   "found": [
+    0.6480979585917052,
+    0.8316248153177149,
+    0.8620077742367669,
+    0.9128391088079234,
+    0.8109597410226115,
+    0.8966829214118478,
+    0.8180563929531465
+   ],
+   "control": [
+    0.6795309959886612,
+    0.46482613745002505,
+    0.027379963646242098,
+    0.5700013024843406,
+    0.010387816208255714,
+    0.2716044157323428,
+    0.20386572405596495
+   ],
+   "images": [
+    "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/crops/F4.png",
+    "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/highlights/F4_s1_p5.png"
+   ],
+   "result": [
+    "unclear (a changed number also scored high)",
+    "seen on screenshot",
+    "seen on screenshot",
+    "unclear (a changed number also scored high)",
+    "seen on screenshot",
+    "seen on screenshot",
+    "seen on screenshot"
+   ]
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "id": "F5",
+   "pages": [
+    13
+   ],
+   "numbers": [
+    "5.88",
+    "1.61",
+    "7.21",
+    "1.03",
+    "7.58",
+    "7.62",
+    "4.61",
+    "5.56"
+   ],
+   "not_on_cited_pages": [
+    "5.56"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "Compared with human reviewers' average recommendation score of 5.88 (SD 1.61), GPT-4 scored higher under P1 (paper and review form: 7.21, SD 1.03), P2 (adding reviewer guide: 7.58), and P3 (adding cod",
+   "tokens": [
+    "5.56"
+   ],
+   "found": [
+    0.08349505598216919
+   ],
+   "control": [
+    0.3626888051629069
+   ],
+   "images": [
+    "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/crops/F5.png",
+    "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/highlights/F5_s1_p13.png",
+    "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/highlights/F5_s2_p13.png"
+   ],
+   "result": [
+    "not found: JP check"
+   ]
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "id": "F6",
+   "pages": [
+    8,
+    13,
+    38
+   ],
+   "numbers": [
+    "14",
+    "3.18",
+    "2.52",
+    "2.56",
+    "3.57",
+    "2.81",
+    "2.84",
+    "2.84",
+    "3.84",
+    "3.03",
+    "3.07",
+    "3.13",
+    "3.17",
+    "2.74",
+    "2.56",
+    "3.8",
+    "3.86"
+   ],
+   "not_on_cited_pages": [
+    "3.18",
+    "2.52",
+    "2.56",
+    "3.57",
+    "2.81",
+    "2.84",
+    "2.84",
+    "3.84",
+    "3.03",
+    "3.07",
+    "3.13",
+    "3.17",
+    "2.74",
+    "2.56",
+    "3.8",
+    "3.86"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "Across review sub-dimensions in Figure 14, human reviewers averaged 3.18 for correctness, 2.52 for technical novelty, 2.56 for empirical novelty, and 3.57 for confidence, compared with 2.81, 2.84, 2.8",
+   "tokens": [
+    "3.18",
+    "2.52",
+    "2.56",
+    "3.57",
+    "2.81",
+    "2.84",
+    "3.84",
+    "3.03",
+    "3.07",
+    "3.13",
+    "3.17",
+    "2.74",
+    "3.8",
+    "3.86"
+   ],
+   "found": [
+    0.7884037127891637,
+    0.06430594637675988,
+    0.5351738625499749,
+    0.15562613588563298,
+    0.7639397656721226,
+    0.2905848283775647,
+    0.7190029853458407,
+    0.08716088940985063,
+    0.9528655218151725,
+    0.09097169401851782,
+    0.3626887948076105,
+    0.21953914122030657,
+    0.7375887924272194,
+    0.5584516184405741
+   ],
+   "control": [
+    0.19634727625558035,
+    0.12719184113696155,
+    0.061536559422772454,
+    0.34126431204306995,
+    0.13799221776978995,
+    0.06719105450278462,
+    0.15562613588563298,
+    0.592861797015125,
+    0.02865911316237256,
+    0.35190204140829484,
+    0.06719105309883672,
+    0.018533310224284748,
+    0.02386681549389007,
+    0.5
+   ],
+   "images": [
+    "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/highlights/F6_s1_p13.png"
+   ],
+   "result": [
+    "seen on screenshot",
+    "not found: JP check",
+    "seen on screenshot",
+    "not found: JP check",
+    "seen on screenshot",
+    "not found: JP check",
+    "seen on screenshot",
+    "not found: JP check",
+    "seen on screenshot",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "seen on screenshot",
+    "unclear (a changed number also scored high)"
+   ]
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "id": "F7",
+   "pages": [
+    13,
+    29,
+    36
+   ],
+   "numbers": [
+    "2.81",
+    "3.22",
+    "2.83",
+    "2.54",
+    "2.86",
+    "2.49",
+    "5.58",
+    "5.92",
+    "3.85",
+    "3.67"
+   ],
+   "not_on_cited_pages": [
+    "2.81",
+    "3.22",
+    "2.83",
+    "2.54",
+    "2.86",
+    "2.49",
+    "5.58",
+    "5.92",
+    "3.85"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "Score distributions of full-context GPT-4 (P5) were similar to human reviewers for correctness (mean 2.81 vs. human 3.22), technical novelty and significance (2.83 vs. 2.54), empirical novelty and sig",
+   "tokens": [
+    "2.81",
+    "3.22",
+    "2.83",
+    "2.54",
+    "2.86",
+    "2.49",
+    "5.58",
+    "5.92",
+    "3.85"
+   ],
+   "found": [
+    0.0074985995389819276,
+    0.020794796946659193,
+    0.041193959877814997,
+    0.04928977106230166,
+    0.039378011748709744,
+    0.07019587719485659,
+    0.06153655683558796,
+    0.04506896686597509,
+    0.06430595311585945
+   ],
+   "control": [
+    0.008041641340398167,
+    0.031393614595676134,
+    0.041193954569430535,
+    0.04713448170598318,
+    0.043089890835643664,
+    0.04928976161529372,
+    0.06153654778044304,
+    0.05887892478834594,
+    0.03437980004863164
+   ],
+   "images": [
+    "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/highlights/F7_merged_p13-36.png"
+   ],
+   "result": [
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check"
+   ]
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "id": "F11",
+   "pages": [
+    14
+   ],
+   "numbers": [
+    "1",
+    "7",
+    "3",
+    "4",
+    "3",
+    "7",
+    "8",
+    "6",
+    "4",
+    "22",
+    "4",
+    "6"
+   ],
+   "not_on_cited_pages": [
+    "1",
+    "8"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "Using average human review ratings as ground truth, GPT-4 (P5) produced 1 extreme false positive (LLM score at least 7 vs. human average at most 3) and 4 extreme false negatives (LLM score at most 3 v",
+   "tokens": [
+    "1",
+    "8"
+   ],
+   "found": [
+    0.23606022624885545,
+    0.20386572405596495
+   ],
+   "control": [
+    0.9090283059814822,
+    0.16189944225471686
+   ],
+   "images": [
+    "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/crops/F11.png",
+    "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/highlights/F11_s1_p14.png",
+    "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/highlights/F11_s2_p14.png"
+   ],
+   "result": [
+    "too short to check by image",
+    "too short to check by image"
+   ]
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "id": "F12",
+   "pages": [
+    15,
+    16,
+    29
+   ],
+   "numbers": [
+    "10",
+    "18",
+    "16",
+    "-2",
+    "5",
+    "1",
+    "5",
+    "1",
+    "5",
+    "-1",
+    "-2",
+    "-2",
+    "-1",
+    "17",
+    "-3.5",
+    "-1.5"
+   ],
+   "not_on_cited_pages": [
+    "10",
+    "-2",
+    "-1",
+    "-2",
+    "-2",
+    "-1",
+    "-3.5",
+    "-1.5"
+   ],
+   "old_flag": true,
+   "old_gaps": [
+    "-1",
+    "-1.5",
+    "-2",
+    "-3.5"
+   ],
+   "statement": "Across 10 error and shortcoming categories introduced into 18 papers in Figure 16, GPT-4 score reductions (original minus modified score) ranged from -2 to 5, with exclusively positive reductions for ",
+   "tokens": [
+    "10",
+    "-2",
+    "-1",
+    "-3.5",
+    "-1.5"
+   ],
+   "found": [
+    0.013102033414077719,
+    0.17505585174839747,
+    0.04713447868784977,
+    0.9507102341860364,
+    0.9700038136231768
+   ],
+   "control": [
+    0.009034692356620458,
+    0.01166718628547782,
+    0.01505507005332927,
+    0.005042445817389184,
+    0.021278494456046602
+   ],
+   "images": [
+    "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/highlights/F12_merged_p15-16.png"
+   ],
+   "result": [
+    "not found: JP check",
+    "too short to check by image",
+    "too short to check by image",
+    "seen on screenshot",
+    "seen on screenshot"
+   ]
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "id": "F15",
+   "pages": [
+    5,
+    29
+   ],
+   "numbers": [
+    "0.214",
+    "27",
+    "0.17",
+    "0.26",
+    "0.26",
+    "0.19",
+    "0.24",
+    "0.26",
+    "0.18",
+    "0.26"
+   ],
+   "not_on_cited_pages": [
+    "0.17",
+    "0.26",
+    "0.26",
+    "0.19",
+    "0.24",
+    "0.26",
+    "0.18",
+    "0.26"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "Across all review summary overlap pairs, average weighted Jaccard similarity was 0.214, with heatmap entries in Figure 27 ranging from 0.17 to 0.26, including 0.26, 0.19, and 0.24 among human-LLM over",
+   "tokens": [
+    "0.17",
+    "0.26",
+    "0.19",
+    "0.24",
+    "0.18"
+   ],
+   "found": [
+    0.9726200291955513,
+    0.9569101114734067,
+    0.9849449319396042,
+    0.9849449287841261,
+    0.9900841525866402
+   ],
+   "control": [
+    0.0037205612353321507,
+    0.005938205418009185,
+    0.0043825304576921905,
+    0.005042445929770116,
+    0.004281227599495343
+   ],
+   "images": [
+    "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/highlights/F15_s1_p29.png",
+    "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/highlights/F15_s2_p29.png"
+   ],
+   "result": [
+    "seen on screenshot",
+    "seen on screenshot",
+    "seen on screenshot",
+    "seen on screenshot",
+    "seen on screenshot"
+   ]
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "id": "F16",
+   "pages": [
+    11
+   ],
+   "numbers": [
+    "5",
+    "7",
+    "1",
+    "7",
+    "1",
+    "4",
+    "0.5",
+    "6"
+   ],
+   "not_on_cited_pages": [
+    "1",
+    "1",
+    "4",
+    "0.5",
+    "6"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "User feedback scores collected on Papers with Reviews for the overall quality of OpenReviewer's automated reviews ranged exclusively from 5 to 7 on a 1 to 7 scale (very good to exceptional), with zero",
+   "tokens": [
+    "1",
+    "4",
+    "0.5",
+    "6"
+   ],
+   "found": [
+    0.9298041133020872,
+    0.9640261270366973,
+    0.9750139450013632,
+    0.9507102341860364
+   ],
+   "control": [
+    0.9328089539209026,
+    0.9880588416685191,
+    0.005283691048185337,
+    0.01576775583922984
+   ],
+   "images": [
+    "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/crops/F16.png",
+    "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/highlights/F16_s1_p11.png",
+    "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/highlights/F16_s2_p11.png"
+   ],
+   "result": [
+    "too short to check by image",
+    "too short to check by image",
+    "seen on screenshot",
+    "too short to check by image"
+   ]
+  },
+  {
+   "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+   "id": "F17",
+   "pages": [
+    3,
+    10
+   ],
+   "numbers": [
+    "7404",
+    "2024",
+    "4955",
+    "2023",
+    "12345",
+    "2023",
+    "10411",
+    "2022",
+    "15",
+    "500",
+    "1000"
+   ],
+   "not_on_cited_pages": [
+    "15",
+    "500",
+    "1000"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "The collected open-review dataset comprises 7404 ICLR 2024 papers, 4955 ICLR 2023 papers, 12345 NeurIPS 2023 papers, and 10411 NeurIPS 2022 papers alongside 15 open-access Nature journals, while Paper",
+   "tokens": [
+    "15",
+    "500",
+    "1000"
+   ],
+   "found": [
+    0.00553641247688591,
+    0.04119395368469986,
+    0.03937802149301863
+   ],
+   "control": [
+    0.00308517291632541,
+    0.005938206013024274,
+    0.01896541511085257
+   ],
+   "images": [
+    "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/crops/F17.png",
+    "/Users/ppatel/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/highlights/F17_merged_p3-10.png"
+   ],
+   "result": [
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check"
+   ]
+  }
+ ]
+}

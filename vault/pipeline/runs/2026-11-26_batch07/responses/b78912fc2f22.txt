@@ -1,0 +1,188 @@
+{
+  "critiques": [
+    {
+      "draft": "A",
+      "node": "E-F9",
+      "problem": "Saying rater 1 agreed more with Claude-2 than with GPT-4 risks implying a comparison on the same items. The pairs deferred different shares and were scored on their own retained items. The statement also omits the 96% and 89% agreement rates.",
+      "evidence": "F9 O and Table 3 spans: Claude-2 retained 1970 of 3024 ratings; GPT-4 retained 2194 of 2943.",
+      "severity": "major"
+    },
+    {
+      "draft": "A",
+      "node": "E-F8",
+      "problem": "The quote establishes only the lower-threshold deferral rate. The statement omits the agreement rates, which show what the higher deferral bought.",
+      "evidence": "F8 numbers and Table 3 spans: agreement rose from 64% to 79%, with deferral rising from 18% to 88%. The abstract and Results prose instead report 29% at the lower threshold.",
+      "severity": "major"
+    },
+    {
+      "draft": "A",
+      "node": "E-F2",
+      "problem": "The human–model comparison gives kappa but omits percent agreement for every rater.",
+      "evidence": "F2 statement and Table 2 numbers: human rater 1 had 89% agreement; the five models had 63% to 70%.",
+      "severity": "major"
+    },
+    {
+      "draft": "A",
+      "node": "E-F3",
+      "problem": "The human–model comparison gives kappa but omits percent agreement for every rater.",
+      "evidence": "F3 statement and Table 2 numbers: human rater 1 had 89% agreement; the five models had 53% to 74%.",
+      "severity": "major"
+    },
+    {
+      "draft": "A",
+      "node": "E-F4",
+      "problem": "Leaving out percent agreement hides a ranking difference: GPT-3.5 led the models on percent agreement, while Claude-3-Opus led on weighted kappa.",
+      "evidence": "F4 Table 2 numbers: GPT-3.5 had 55% agreement and weighted kappa 0.04; Claude-3-Opus had 45% agreement and weighted kappa 0.12.",
+      "severity": "major"
+    },
+    {
+      "draft": "A",
+      "node": "E-F5",
+      "problem": "The statement omits mean percent agreement and thus misses the two ties at the reported precision.",
+      "evidence": "F5 p. 6 span: Claude-3-Opus scored 63%, Claude-2 and GPT-4 scored 59%, and Mixtral-8x22B and GPT-3.5 scored 57%.",
+      "severity": "major"
+    },
+    {
+      "draft": "A",
+      "node": "E-F6",
+      "problem": "The statement omits the percent agreement values supplied by its own quote, leaving the trade-off harder to interpret.",
+      "evidence": "F6 p. 7 span: “75% to 88% for PRISMA (while deferring 4%-74% of ratings)”.",
+      "severity": "major"
+    },
+    {
+      "draft": "A",
+      "node": "E-F7",
+      "problem": "The statement omits the 74% to 89% agreement gain and does not make clear that the 89% at unanimity applies to only 194 retained ratings.",
+      "evidence": "F7 Table 3 spans: 863/1164 at the 5-of-9 threshold and 173/194 at the 9-of-9 threshold.",
+      "severity": "major"
+    },
+    {
+      "draft": "A",
+      "node": "E-F10",
+      "problem": "The kappa-only comparison hides the practical trade-off: GPT-3.5 gained one percentage point of agreement over Claude-3-Opus but deferred 22 percentage points more.",
+      "evidence": "F10 Table 3 spans: GPT-3.5 had 96% agreement and 52% deferral; Claude-3-Opus had 95% agreement and 30% deferral.",
+      "severity": "major"
+    },
+    {
+      "draft": "A",
+      "node": "E-F11",
+      "problem": "The statement omits the 80% to 86% agreement range and does not distinguish these retained-item results from evidence of improvement over a human alone.",
+      "evidence": "F11 Table 3 spans and p. 8 Results span: only human rater 2 with GPT-3.5 significantly outperformed that rater alone.",
+      "severity": "major"
+    }
+  ],
+  "revised": {
+    "nodes": [
+      {
+        "id": "E-F2",
+        "type": "EVD",
+        "source_id": "F2",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q2"],
+        "supports_EVD": [],
+        "statement": "On PRISMA (112 pediatric surgery reviews), agreement with consensus (Cohen's kappa): human rater 1, 89% (0.81); Claude-3-Opus and Claude-2, 70% (0.51) each; GPT-4, 69% (0.45); Mixtral-8x22B, 64% (0.42); GPT-3.5, 63% (0.40).",
+        "quote": "(2) Claude-3-Opus 0.51 (0.47–0.55)b 2073/2943 (70%, 68%–72%)b",
+        "page": "5"
+      },
+      {
+        "id": "E-F3",
+        "type": "EVD",
+        "source_id": "F3",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q2"],
+        "supports_EVD": [],
+        "statement": "On AMSTAR (112 pediatric surgery reviews), agreement with consensus (Cohen's kappa): human rater 1, 89% (0.80); Claude-3-Opus, 74% (0.56); GPT-4, 70% (0.45); Claude-2, 63% (0.39); Mixtral-8x22B, 59% (0.34); GPT-3.5, 53% (0.27).",
+        "quote": "(2) Claude-3-Opus 0.56 (0.52–0.60)b 888/1199 (74%, 72%–76%)b",
+        "page": "5"
+      },
+      {
+        "id": "E-F4",
+        "type": "EVD",
+        "source_id": "F4",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+        "supports_EVD": [],
+        "statement": "On PRECIS-2 (56 trials), agreement with consensus (weighted Cohen's kappa): human rater 1, 75% (0.57); GPT-3.5, 55% (0.04); Mixtral-8x22B, 48% (0.05); Claude-3-Opus, 45% (0.12); Claude-2, 44% (0.01); GPT-4, 38% (0.02).",
+        "quote": "(2) GPT-3.5 0.04 (−0.05 to 0.12)b 265/486 (55%, 50%–58%)b",
+        "page": "5"
+      },
+      {
+        "id": "E-F5",
+        "type": "EVD",
+        "source_id": "F5",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q2"],
+        "supports_EVD": [],
+        "statement": "Across PRISMA, AMSTAR and PRECIS-2, mean agreement with human consensus (mean kappa): Claude-3-Opus, 63% (0.40); Claude-2, 59% (0.30); GPT-4, 59% (0.31); Mixtral-8x22B, 57% (0.27); GPT-3.5, 57% (0.24).",
+        "quote": "The best average accuracy was achieved by Claude-3-Opus (63%), followed by Claude-2 (59%), GPT-4 (59%), Mixtral-8x22B (57%), and GPT-3.5 (57%).",
+        "page": "6"
+      },
+      {
+        "id": "E-F6",
+        "type": "EVD",
+        "source_id": "F6",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q3"],
+        "supports_EVD": [],
+        "statement": "For 3024 PRISMA items, requiring 9 rather than 5 of 9 LLM ratings to agree raised agreement with human consensus on retained items from 75% to 88% (Cohen's kappa 0.59 to 0.77). Deferral rose from 4% to 74%.",
+        "quote": "75% to 88% for PRISMA (while deferring 4%-74% of ratings)",
+        "page": "7"
+      },
+      {
+        "id": "E-F7",
+        "type": "EVD",
+        "source_id": "F7",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q3"],
+        "supports_EVD": [],
+        "statement": "For 1232 AMSTAR items, requiring 9 rather than 5 of 9 LLM ratings to agree raised agreement with human consensus on retained items from 74% to 89% (Cohen's kappa 0.56 to 0.82). Deferral rose from 6% to 84%.",
+        "quote": "(3) Combined LLMs (consistent in 9/9) 0.82 (0.75–0.89) 173/194 (89%, 85%–94%) 1038/1232 (84%, 82%–87%)",
+        "page": "7"
+      },
+      {
+        "id": "E-F8",
+        "type": "EVD",
+        "source_id": "F8",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q3"],
+        "supports_EVD": [],
+        "statement": "For 504 PRECIS-2 items, requiring 9 rather than 5 of 9 LLM ratings to agree raised agreement with human consensus on retained items from 64% to 79% (weighted Cohen's kappa 0.11 to 0.49). Table 3 shows deferral rose from 18% to 88%.",
+        "quote": "89/504 (18%, 14%–21%)",
+        "page": "7"
+      },
+      {
+        "id": "E-F9",
+        "type": "EVD",
+        "source_id": "F9",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q4"],
+        "supports_EVD": [],
+        "statement": "On PRISMA (112 reviews), human rater 1 plus Claude-2 reached 96% agreement with human consensus (Cohen's kappa 0.92) on retained items, deferring 35%. With GPT-4, the pair reached 89% (0.81) and deferred 25%.",
+        "quote": "(4) Human Rater 1 & Claude-2 0.92 (0.90–0.94) 1883/1970 (96%, 94%–97%) 1054/3024 (35%, 33%–37%)",
+        "page": "7"
+      },
+      {
+        "id": "E-F10",
+        "type": "EVD",
+        "source_id": "F10",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q4"],
+        "supports_EVD": [],
+        "statement": "On AMSTAR (112 reviews), agreement with human consensus on retained items for human rater 1 paired with GPT-3.5 was 96% (Cohen's kappa 0.93), with 52% deferred. With Claude-3-Opus it was 95% (0.92), with 30% deferred.",
+        "quote": "(4) Human Rater 1 & GPT-3.5 0.93 (0.90–0.96) 563/587 (96%, 94%–97%) 645/1232 (52%, 49%–56%)",
+        "page": "7"
+      },
+      {
+        "id": "E-F11",
+        "type": "EVD",
+        "source_id": "F11",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q4"],
+        "supports_EVD": [],
+        "statement": "On PRECIS-2 (56 trials), human rater 1 paired with an LLM reached 80% to 86% agreement with human consensus on retained items. GPT-3.5 gave the highest agreement (86%, weighted Cohen's kappa 0.68) and deferred 71%.",
+        "quote": "(4) Human Rater 1 & GPT-3.5 0.68 (0.49–0.83)a 119/139 (86%, 79%–91%)a 347/486 (71%, 68%–75%)a",
+        "page": "7"
+      }
+    ]
+  }
+}

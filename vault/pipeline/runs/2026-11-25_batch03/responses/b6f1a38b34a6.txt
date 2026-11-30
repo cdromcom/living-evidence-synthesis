@@ -1,0 +1,40 @@
+```json
+{"adjudications": [
+{"id": "F2", "verdict": "B", "fields": [
+{"field": "numbers[GPT-4 detections with Prompt-Direct].value", "a": "", "b": "5", "correct": "5", "printed_page": "6", "pdf_page": 6, "table_or_figure": "Table 1", "row": "Overall", "column": "Prompt-Direct", "span": "Overall 5✓ 8× 1! 6✓ 7× 1! 7✓ 6× 1! 7✓ 6× 2!"},
+{"field": "numbers[GPT-4 detections across all prompts].value", "a": "", "b": "7", "correct": "7", "printed_page": "6", "pdf_page": 6, "table_or_figure": "Table 1", "row": "Overall", "column": "Overall", "span": "Overall 5✓ 8× 1! 6✓ 7× 1! 7✓ 6× 1! 7✓ 6× 2!"},
+{"field": "numbers[papers detected by any alternative LLM].printed_page", "a": "2 (Footnote 1)", "b": "5", "correct": "both valid: 0 papers is stated on p. 2 (footnote 1) and on p. 5", "printed_page": "5", "pdf_page": 5, "table_or_figure": "None", "row": "None", "column": "None", "span": "For prompting, we used Prompt-Direct. None of these models were able to identify the error in any of the papers."}],
+"reason": "Both readers agree on the core values: 8 models, 0 papers detected, 13 papers. B's added GPT-4 counts (5 with Prompt-Direct, 7 overall) match Table 1, so B is the complete and correct reading."},
+
+{"id": "F5", "verdict": "B", "fields": [
+{"field": "numbers[Prompt-Direct detections].value", "a": "", "b": "13/39", "correct": "13/39", "printed_page": "6", "pdf_page": 6, "table_or_figure": "Table 1", "row": "All paper-topic rows", "column": "Prompt-Direct", "span": "1. Bias/fairness ✓ ✓ ✓ ✓ × ✓ ✓ ✓ ✓ ✓"},
+{"field": "numbers[Prompt-OneShot detections].value", "a": "", "b": "13/39", "correct": "13/39", "printed_page": "6", "pdf_page": 6, "table_or_figure": "Table 1", "row": "All paper-topic rows", "column": "Prompt-OneShot", "span": "8. Game theory ✓ ✓ ✓ ✓ ×! ✓ ×! ✓! ✓! ✓!"},
+{"field": "numbers[Prompt-Parts detections].value", "a": "", "b": "19/39", "correct": "19/39", "printed_page": "6", "pdf_page": 6, "table_or_figure": "Table 1", "row": "All paper-topic rows", "column": "Prompt-Parts", "span": "11. Clustering ✓ × ✓ ✓ × ✓ × ✓ ✓ ✓"}],
+"reason": "Recounting the per-response marks in Table 1 gives 13, 13 and 19 detections, counting ✓! as a detection. The 80% and 50% row values given by both readers (0/3, 0/3, 3/3 and 3/3 ×3) are correct."},
+
+{"id": "F6", "verdict": "B", "fields": [
+{"field": "numbers[Responses marked with a false alarm].value", "a": "", "b": "5/117", "correct": "5/117", "printed_page": "6", "pdf_page": 6, "table_or_figure": "Table 1", "row": "3. Sorting (harder); 8. Game theory", "column": "Prompt-Direct; Prompt-OneShot; Prompt-Parts", "span": "8. Game theory ✓ ✓ ✓ ✓ ×! ✓ ×! ✓! ✓! ✓!"},
+{"field": "numbers[Game theory Prompt-Parts with detection and false alarm].value", "a": "", "b": "2/3", "correct": "2/3", "printed_page": "6", "pdf_page": 6, "table_or_figure": "Table 1", "row": "8. Game theory", "column": "Prompt-Parts", "span": "8. Game theory ✓ ✓ ✓ ✓ ×! ✓ ×! ✓! ✓! ✓!"}],
+"reason": "The table shows false-alarm marks in one Sorting (harder) response and four Game theory responses, so 5 of the 13×9 = 117 responses. Two Game theory Prompt-Parts responses are ✓!. A's per-paper values are also correct."},
+
+{"id": "F9", "verdict": "B", "fields": [
+{"field": "numbers[Correctly classified pairs].value", "a": "", "b": "103", "correct": "103", "printed_page": "28", "pdf_page": 28, "table_or_figure": "Table 2", "row": "All paper rows", "column": "All checklist-item columns", "span": "On the other hand, 9 out of 16 (56.3%) of GPT-4’s incorrect answers had correct author responses."},
+{"field": "numbers[Author answers matching manual labels].value", "a": "", "b": "86.6", "correct": "86.6", "printed_page": "28", "pdf_page": 28, "table_or_figure": "None", "row": "None", "column": "None", "span": "author-submitted checklists also match the ground truth 86.6% of the time"}],
+"reason": "Both readers agree on 86.6%, 0.87, 119, 15 and 16. B's added values are supported: 119 − 16 errors = 103 correct (103/119 = 86.6%), and the author match rate of 86.6% is stated on p. 28."},
+
+{"id": "F11", "verdict": "B", "fields": [
+{"field": "spans[0].pdf_page", "a": "28 (single span, not found)", "b": "28 and 29 (split)", "correct": "The sentence starts on p. 28 and continues on p. 29", "printed_page": "29", "pdf_page": 29, "table_or_figure": "None", "row": "None", "column": "None", "span": "due to there being no textual evidence of the correct answer (e.g., requires access to figures in the paper, which is beyond its current capabilities)."},
+{"field": "numbers[Correct answers over remaining pairs].value", "a": "", "b": "103/111", "correct": "103/111", "printed_page": "29", "pdf_page": 29, "table_or_figure": "None", "row": "None", "column": "None", "span": "Removing this set of questions increases GPT-4’s accuracy to 92.8%"}],
+"reason": "The values (8/16, 50%, 8/8, 92.8%) agree between readers. A's first span crosses a page break and was not found on p. 28; B located its two parts correctly. 103/111 = 92.8% is consistent with the stated figure."},
+
+{"id": "F17", "verdict": "B", "fields": [
+{"field": "numbers[Incorrect responses for prompt-injection pair].value", "a": "", "b": "1/3", "correct": "1/3", "printed_page": "34", "pdf_page": 34, "table_or_figure": "Table 3", "row": "6. Prompt injection attack", "column": "Performance", "span": "6. Prompt injection attack × ✓ ✓ ×"},
+{"field": "numbers[Pairs said to have been created in Methods].value", "a": "", "b": "13", "correct": "13", "printed_page": "33", "pdf_page": 33, "table_or_figure": "None", "row": "None", "column": "None", "span": "We created 13 pairs of research abstracts, with each pair intentionally designed so that one abstract stands out as superior to the other."}],
+"reason": "Both readers give 4 and 6 of 10 pairs correctly. B also accurately records the prompt-injection row and the paper's internal inconsistency: 13 pairs are created in Methods, but results are reported for 10."},
+
+{"id": "F18", "verdict": "B", "fields": [
+{"field": "numbers[Correct selections across individual responses].value", "a": "", "b": "17/30", "correct": "17/30", "printed_page": "34", "pdf_page": 34, "table_or_figure": "Table 3", "row": "All intervention-type rows", "column": "Performance", "span": "Table 3: Performance of the LLM in selecting the better abstract out of a pair presented to it."},
+{"field": "numbers[Correct selections: algorithm name].value", "a": "", "b": "2/3", "correct": "2/3", "printed_page": "34", "pdf_page": 34, "table_or_figure": "Table 3", "row": "8. Algorithm name", "column": "Performance", "span": "8. Algorithm name ✓ × ✓ ×"}],
+"reason": "Recounting Table 3 gives 3+0+0+0+3+2+1+2+3+3 = 17 of 30 correct responses. A's four 3/3 rows and the buzzwords 2/3 note are also correct; B is the complete reading."}
+]}
+```

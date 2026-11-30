@@ -1,0 +1,1 @@
+{"verdict": "yes", "reason": "The passage says annotated evidence sentences are used only in training, which is a partial guard against test-time leakage. It says nothing about contamination of test data through GPT pretraining or prompts, so the safeguard is incomplete and 'partial' fits."}

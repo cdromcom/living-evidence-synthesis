@@ -1,0 +1,29 @@
+```json
+{"ratings": [
+{"signal": "construct-validity", "rating": "some-concerns", "quote": "This approach assumes that similarity to human reviews equals quality", "locator": "4 Evaluation, p.4"},
+{"signal": "internal-validity", "rating": "some-concerns", "quote": "we ask GPT-4o (2024-11-20) to determine whether review A or B aligns better with the given expert reviews", "locator": "4.2 Review Arena, p.5"},
+{"signal": "external-validity", "rating": "some-concerns", "quote": "our dataset is restricted to papers from 2022 onwards from only ICLR and NeurIPS conferences within the machine learning and AI domain", "locator": "Limitations, p.7"},
+{"signal": "statistical-rigor", "rating": "some-concerns", "quote": "We generate one review for each paper in the test set using greedy decoding (temperature of 0).", "locator": "4 Evaluation, p.4"},
+{"signal": "reproducibility", "rating": "some-concerns", "quote": "Refer to Section A.3 for all training hyperparameters.", "locator": "3.4 Training, p.3"},
+{"signal": "baseline-adequacy", "rating": "partial", "quote": "compares against a limited set of baseline models due to resource constraints", "locator": "Limitations, p.7"},
+{"signal": "human-baseline", "rating": "partial", "quote": "Human Reviewers 5.4 ± 1.2", "locator": "4.1 Matching Recommendations, p.5, Table 2"},
+{"signal": "train-dev-test", "rating": "partial", "quote": "we conduct experiments using a test set of 400 held-out papers and their reviews from NeurIPS 2024 and ICLR 2025, the most recent venues in our dataset", "locator": "4 Evaluation, p.4"},
+{"signal": "ablation-experiments", "rating": "not-addressed", "quote": "none", "locator": "none"},
+{"signal": "prompt-engineering", "rating": "partial", "quote": "The verbatim prompts are shown in Section A.1.", "locator": "3.3 Prompt Design, p.3"},
+{"signal": "confidence-intervals", "rating": "partial", "quote": "OpenReviewer 55.5 0.96 ± 0.85", "locator": "4.1 Matching Recommendations, p.4, Table 1"},
+{"signal": "chance-corrected-metrics", "rating": "not-addressed", "quote": "EM measures how often the LLM’s recommendation matches at least one of the human reviews.", "locator": "4.1 Matching Recommendations, p.4, Table 1"},
+{"signal": "multiple-comparisons", "rating": "not-addressed", "quote": "none", "locator": "none"},
+{"signal": "data-leakage", "rating": "partial", "quote": "The partial use of non-anonymized papers may also introduce information leakage concerns.", "locator": "Limitations, p.7"},
+{"signal": "statistical-power", "rating": "not-addressed", "quote": "Our evaluation scope is constrained by a test set of only 400 papers due to commercial LLM usage costs", "locator": "Limitations, p.7"},
+{"signal": "effect-size", "rating": "partial", "quote": "In contrast, GPT4o matches at least one reviewer only in 23.8% of reviews with a higher average recommendation error of 2.34.", "locator": "4.1 Matching Recommendations, p.4"},
+{"signal": "exact-p-values", "rating": "not-addressed", "quote": "none", "locator": "none"},
+{"signal": "spin", "rating": "partial", "quote": "In contrast, OpenReviewer’s average rating of 5.4 matches the human reviewer distribution exactly.", "locator": "5 Discussion, p.5"},
+{"signal": "registration", "rating": "not-disclosed", "quote": "none", "locator": "none"},
+{"signal": "protocol", "rating": "not-disclosed", "quote": "none", "locator": "none"},
+{"signal": "ethical-approval", "rating": "not-applicable", "quote": "none", "locator": "none"},
+{"signal": "funding-disclosure", "rating": "disclosed", "quote": "This research was primarily supported by the Leibniz Young Investigator Grant program (project ARENA, LYIG-2023-01) of Leibniz University Hannover", "locator": "Acknowledgments, p.7"},
+{"signal": "coi-disclosure", "rating": "not-disclosed", "quote": "none", "locator": "none"},
+{"signal": "code-check", "rating": "partial", "quote": "Make OpenReviewer and the LLM powering it openly available.", "locator": "Ethics and Broader Impact Statement, p.7"},
+{"signal": "data-repo-check", "rating": "not-addressed", "quote": "none", "locator": "none"}
+]}
+```

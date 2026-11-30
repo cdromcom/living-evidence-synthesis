@@ -1,0 +1,179 @@
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "quote": "While their RoB assessment is certainly not a reference standard and can be quite poor for some domains such as confounding",
+      "locator": "Discussion, p. 4",
+      "reason": "The metrics capture agreement with Cochrane reviewers, but agreement with an imperfect comparator does not establish the correctness of the risk-of-bias judgements."
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "some-concerns",
+      "quote": "We also had to use ChatGPT to translate a few studies published in languages other than English, truncate text when it was too lengthy and convert files format, all may have affected RoB judgements.",
+      "locator": "Discussion, p. 4",
+      "reason": "Translation and truncation may have changed the evidence available to GPT-4, so disagreements cannot be attributed solely to differences in judgement."
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "quote": "We limited our search to SRs conducted by Cochrane in the field of medicine that were fully published.",
+      "locator": "Methods, Search strategy and study identification, p. 2",
+      "reason": "The evaluation covered only one GPT-4 interface, one risk-of-bias tool, and studies drawn from published Cochrane medical reviews."
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "some-concerns",
+      "quote": "using raw per cent agreement, weighted Cohen’s kappa and Kendall’s τ for correlation.",
+      "locator": "Methods, Statistical analysis, p. 2; Results, Table 1, p. 2",
+      "reason": "Exact agreement and weighted kappa are appropriate descriptive measures and Kendall’s τ adds information about rank association, but the weighting scheme and uncertainty around the estimates are not reported."
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "some-concerns",
+      "quote": "Data are available upon reasonable request. Search strategy, selection process flowchart, prompts and boxes containing included SRs and studies are available in the appendix.",
+      "locator": "Data availability statement, p. 4",
+      "reason": "The prompts, sample, model interface, and dates are documented, but the data require a request, analysis code is not shared, and the exact inputs for truncated studies are not provided."
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "partial",
+      "quote": "the rigorous and multidomain evaluation conducted by pairs of independent reviewers in these reviews makes them a reasonable comparison for novel LLM application.",
+      "locator": "Discussion, p. 4",
+      "reason": "The published Cochrane judgements are a relevant comparator, but there is no independent reference standard or human comparison under the same input conditions."
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "partial",
+      "quote": "Human role: duplication of the assessment (by original Cochrane review authors).",
+      "locator": "Table 2, Protocol, p. 3",
+      "reason": "The paper identifies the original Cochrane reviewers and describes paired independent assessment, but does not report their individual expertise or agreement before consensus."
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "not-addressed",
+      "quote": "The processes of data entry and prompt development were done iteratively until data were appropriately uploaded and a sensical output was obtained (ie, these processes were not prespecified).",
+      "locator": "Methods, Data entry into ChatGPT, p. 2",
+      "reason": "The study used an off-the-shelf model and does not document a separate prompt-development set or a held-out test set."
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "not-addressed",
+      "quote": "We conducted several pilot tests to determine the most effective method of obtaining RoB assessments using ChatGPT (GPT-4).",
+      "locator": "Methods, Data entry into ChatGPT, p. 2",
+      "reason": "The pilots informed the choice of input method, but the paper does not compare final agreement estimates across input methods, prompt variants, or other settings."
+    },
+    {
+      "signal": "prompt-engineering",
+      "rating": "addressed",
+      "quote": "Prompts used to instruct ChatGPT are presented in the appendix.",
+      "locator": "Methods, Data entry into ChatGPT, p. 2; Table 2, Protocol, p. 3",
+      "reason": "The paper directs readers to the prompts and describes the iterative testing and refinement of prompts and input methods."
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "not-addressed",
+      "quote": "none",
+      "locator": "Results, Table 1, p. 2",
+      "reason": "The table reports point estimates without confidence intervals or other measures of uncertainty."
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "addressed",
+      "quote": "Kappa accounts for agreement occurring by chance",
+      "locator": "Discussion, p. 4; Results, Table 1, p. 2",
+      "reason": "The study reports weighted Cohen’s kappa for each domain and the overall judgement, and discusses the effect of skewed rating distributions."
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "not-addressed",
+      "quote": "none",
+      "locator": "Methods, Statistical analysis, p. 2",
+      "reason": "No multiplicity procedure is described, although the domain results are reported descriptively rather than as a series of hypothesis tests."
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "not-addressed",
+      "quote": "none",
+      "locator": "Methods, Data entry into ChatGPT, p. 2; Discussion, p. 4",
+      "reason": "The paper does not assess whether the published studies or Cochrane judgements appeared in model training or whether prompt-development examples overlapped with the evaluation sample."
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "not-addressed",
+      "quote": "none",
+      "locator": "Methods, Statistical analysis, p. 2",
+      "reason": "No power analysis or sample-size justification based on statistical power is reported."
+    },
+    {
+      "signal": "effect-size",
+      "rating": "addressed",
+      "quote": "Raw agreement about the overall risk of bias across domains was 61% (Kendall coefficient=0.35).",
+      "locator": "Abstract, p. 1; Results, Table 1, p. 2",
+      "reason": "The paper quantifies the magnitude of agreement and rank association for each domain and for the overall judgement."
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "not-addressed",
+      "quote": "none",
+      "locator": "Results, Table 1, p. 2",
+      "reason": "No exact p-values are reported for the agreement estimates."
+    },
+    {
+      "signal": "spin",
+      "rating": "addressed",
+      "quote": "Considering the agreement level with a human reviewer in the case study, pairing AI with an independent human reviewer remains required at present.",
+      "locator": "Conclusion, p. 4",
+      "reason": "The abstract reports the observed agreement, and the conclusion frames GPT-4 as a potential aid under supervision rather than claiming validated replacement of reviewers or demonstrated time savings."
+    },
+    {
+      "signal": "registration",
+      "rating": "not-disclosed",
+      "quote": "none",
+      "locator": "Methods, p. 2",
+      "reason": "No preregistration record or identifier is reported for the case study."
+    },
+    {
+      "signal": "protocol",
+      "rating": "not-disclosed",
+      "quote": "these processes were not prespecified",
+      "locator": "Methods, Data entry into ChatGPT, p. 2; Table 2, p. 3",
+      "reason": "The paper describes its procedures and illustrates the protocol component of the framework, but does not identify an available study protocol."
+    },
+    {
+      "signal": "ethical-approval",
+      "rating": "not-applicable",
+      "quote": "Ethics approval Not applicable.",
+      "locator": "Ethics approval, p. 4",
+      "reason": "The authors explicitly state that ethics approval was not applicable."
+    },
+    {
+      "signal": "funding-disclosure",
+      "rating": "disclosed",
+      "quote": "The authors have not declared a specific grant for this research from any funding agency in the public, commercial or not-for-profit sectors.",
+      "locator": "Funding, p. 4",
+      "reason": "The funding statement explicitly reports that no specific grant was declared."
+    },
+    {
+      "signal": "coi-disclosure",
+      "rating": "disclosed",
+      "quote": "Competing interests None declared.",
+      "locator": "Competing interests, p. 4",
+      "reason": "The paper explicitly states that no competing interests were declared."
+    },
+    {
+      "signal": "code-check",
+      "rating": "not-addressed",
+      "quote": "Analysis was conducted using R software package",
+      "locator": "Methods, Statistical analysis, p. 2",
+      "reason": "The paper names the analysis software but does not share the analysis code or describe a code check."
+    },
+    {
+      "signal": "data-repo-check",
+      "rating": "not-addressed",
+      "quote": "Analysed datasheet is available upon request.",
+      "locator": "Data availability statement, p. 4",
+      "reason": "The analysed data are available by request, but no repository deposit or persistent dataset link is reported."
+    }
+  ]
+}

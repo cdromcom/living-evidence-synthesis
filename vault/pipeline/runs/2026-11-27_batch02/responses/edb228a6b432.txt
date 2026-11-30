@@ -1,0 +1,366 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "tripod-1",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "Benchmarking Human–AI collaboration for common evidence appraisal tools",
+      "quote_end": "Benchmarking Human–AI collaboration for common evidence appraisal tools",
+      "locator": "Title",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-3a",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "While their potential to facilitate systematic reviews is generally",
+      "quote_end": "where they can help with these tasks [11,12].",
+      "locator": "Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-3b",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "Finally, we aimed to combine individual human raters",
+      "quote_end": "consensus process of multiple human raters in efficiency.",
+      "locator": "Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-4",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "Our objectives were to quantify the agreement of",
+      "quote_end": "degree of pragmatism of clinical trials (PRECIS-2).",
+      "locator": "Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5a",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "For reporting and methodological rigor, we used human",
+      "quote_end": "(data kindly shared by Cullis and colleagues) [14].",
+      "locator": "Methods, Section 2.1",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5b",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "Figure 2. Confusion matrices for “agreement” (blue) and",
+      "quote_end": "with human consensus for the three tools (in rows).",
+      "locator": "Results, Figure 2",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-5c",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-5d",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "The 4 other models could only process full",
+      "quote_end": "and quotes can be found the Supplementary Methods.",
+      "locator": "Methods, Section 2.2",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-5e",
+      "rating": "partial",
+      "page": 8,
+      "quote_start": "Claude-3-Opus could persistently not process 3 of 112",
+      "quote_end": "and AMSTAR combined due to its context length.",
+      "locator": "Results, Section 3.3",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-6a",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "Table 1. LLMs used: name, context length, timeframe",
+      "quote_end": "median cost and response time per publication.",
+      "locator": "Methods, Table 1",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6b",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "We used 4 proprietary LLMs (Anthropic’s Claude-3-Opus",
+      "quote_end": "LLM (Mistral AI’s Mixtral-8x22B [22]), Table 1.",
+      "locator": "Methods, Section 2.2, Table 1",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6c",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "We performed LLM prompts twice (ie, in duplicate",
+      "quote_end": "to allow the highest possible intrarater reliability.",
+      "locator": "Methods, Section 2.3.2",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6d",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "API querying, extraction of ratings, fixing minor formatting",
+      "quote_end": "using the parasail and rapidfuzz libraries [27,28].",
+      "locator": "Methods, Section 2.3.3",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6e",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "Items where the LLM aligned with the human",
+      "quote_end": "and thus “deferred to a second human rater”.",
+      "locator": "Methods, Section 2.3.1",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7a",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "Our main outcome was agreement with human consensus",
+      "quote_end": "of Cohen’s kappa was used (Supplementary Table 1).",
+      "locator": "Methods, Section 2.3.1",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7b",
+      "rating": "fully",
+      "page": 9,
+      "quote_start": "Approximately one-third of the items would still need",
+      "quote_end": "these deferred items, leading to potential workload reduction.",
+      "locator": "Discussion",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7c",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "Our main outcome was agreement with human consensus",
+      "quote_end": "between rater and human consensus) and Cohen’s kappa.",
+      "locator": "Methods, Section 2.3.1",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7d",
+      "rating": "partial",
+      "page": 2,
+      "quote_start": "In case human raters 1 and 2 rated",
+      "quote_end": "and agreed on a consensus on equal terms.",
+      "locator": "Methods, Section 2.1",
+      "confidence": "low"
+    },
+    {
+      "signal": "tripod-7e",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "We quantified the agreement between human consensus and",
+      "quote_end": "(3) combined LLMs approach; (4) human–AI collaboration.",
+      "locator": "Abstract",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8a",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "PRISMA contains 27 items and AMSTAR 11 items",
+      "quote_end": "(Supplement), rated as no/yes/not applicable (NA) [1,2].",
+      "locator": "Methods, Section 2.1",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8b",
+      "rating": "fully",
+      "page": 8,
+      "quote_start": "Human inter-rater reliability measured by agreement was 91%,",
+      "quote_end": "0.29 for PRISMA, AMSTAR, and PRECIS-2, respectively.",
+      "locator": "Results, Section 3.2",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8c",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "Human rater 1 was an experienced systematic-reviewer and",
+      "quote_end": "epidemiologist and expert in pragmatic trial design.",
+      "locator": "Methods, Section 2.1",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-9a",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "Details on LLM queries, prompt engineering, and the",
+      "quote_end": "and quotes can be found the Supplementary Methods.",
+      "locator": "Methods, Section 2.2",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-9b",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-10",
+      "rating": "not-applicable",
+      "page": 2,
+      "quote_start": "Our objectives were to quantify the agreement of",
+      "quote_end": "degree of pragmatism of clinical trials (PRECIS-2).",
+      "locator": "Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-11",
+      "rating": "not-applicable",
+      "page": 2,
+      "quote_start": "We used 4 proprietary LLMs (Anthropic’s Claude-3-Opus",
+      "quote_end": "LLM (Mistral AI’s Mixtral-8x22B [22]), Table 1.",
+      "locator": "Methods, Section 2.2, Table 1",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-12",
+      "rating": "fully",
+      "page": 8,
+      "quote_start": "Mixtral-8x22B was the most affordable model with a",
+      "quote_end": "(GPT-3.5) to 2 minutes (GPT-4) per paper (Table 1).",
+      "locator": "Results, Section 3.3, Table 1",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-13",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14a",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "Funding: The research activities of RC2NB (Research Center",
+      "quote_end": "Basel, including grants from Novartis and Roche.",
+      "locator": "Title page, Funding",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14b",
+      "rating": "fully",
+      "page": 10,
+      "quote_start": "There are no competing interests for any author.",
+      "quote_end": "There are no competing interests for any author.",
+      "locator": "Declaration of competing interest",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14c",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14d",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14e",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "Codes and data are openly available on GitHub [29].",
+      "quote_end": "Codes and data are openly available on GitHub [29].",
+      "locator": "Methods, Section 2.3.3",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14f",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "Codes and data are openly available on GitHub [29].",
+      "quote_end": "All prompt templates are in the Supplement.",
+      "locator": "Methods, Section 2.3.3",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-15",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "low"
+    },
+    {
+      "signal": "tripod-16a",
+      "rating": "partial",
+      "page": 8,
+      "quote_start": "Claude-3-Opus could persistently not process 3 of 112",
+      "quote_end": "and AMSTAR combined due to its context length.",
+      "locator": "Results, Section 3.3",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-16b",
+      "rating": "partial",
+      "page": 2,
+      "quote_start": "For reporting and methodological rigor, we used human",
+      "quote_end": "(Supplement), rated as no/yes/not applicable (NA) [1,2].",
+      "locator": "Methods, Section 2.1",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-16c",
+      "rating": "not-applicable",
+      "page": 2,
+      "quote_start": "We used 4 proprietary LLMs (Anthropic’s Claude-3-Opus",
+      "quote_end": "LLM (Mistral AI’s Mixtral-8x22B [22]), Table 1.",
+      "locator": "Methods, Section 2.2, Table 1",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16d",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "(2) Claude-2 0.51 (0.47–0.55) 2116/3024 (70%, 68%–72%)",
+      "quote_end": "68%–72%) 0.83 (0.80–0.85) 2695/3024 (89%, 87%–91%)",
+      "locator": "Results, Table 2",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-18",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "low"
+    }
+  ]
+}
+```

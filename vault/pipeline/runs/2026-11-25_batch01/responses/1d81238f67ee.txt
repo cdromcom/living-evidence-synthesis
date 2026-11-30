@@ -1,0 +1,13 @@
+{
+  "checks": [
+    {
+      "id": "F5",
+      "whole_quote": true,
+      "quote_matches": true,
+      "table_or_figure_supports": true,
+      "supports_statement": false,
+      "overall": "fail",
+      "reason": "The highlighted spans and Table 7 match the quoted text and scores, but the crop does not identify GPT-4o as the evaluator, establish a five-point Likert scale, or establish statistical significance against all four baselines."
+    }
+  ]
+}

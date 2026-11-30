@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F16",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "Table 1 rows for Mixtral-8x22B, GPT-3.5, Claude-2, and GPT-4 are not shown, so the GPT-3.5 and Claude-2 costs and the Claude-2 and Mixtral-8x22B response times are not visible; the Mixtral-8x22B and GPT-4 per-publication costs are supported by conversion from the visible per-100-paper costs.",
+      "reason": "The crop shows all three quoted spans and confirms the lowest and highest costs, the response-time endpoints, and the Claude-3-Opus cost and response time."
+    }
+  ]
+}

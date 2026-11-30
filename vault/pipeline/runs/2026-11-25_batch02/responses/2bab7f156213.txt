@@ -1,0 +1,70 @@
+{
+  "nodes": [
+    {
+      "id": "E-F6",
+      "type": "EVD",
+      "source_id": "F6",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+      "supports_EVD": [],
+      "statement": "Fine-tuned PubMedBERT identified citation context in biomedical research report paragraphs slightly worse than selecting only the sentence containing the citation (F1 score = 0.93 vs. 0.94).",
+      "quote": "The baseline method (simply labeling the citance as the citation context) yields perfect precision, because citation context always includes the citance, and leads to our best results (0.94 F1). Fine-tuned PubMedBERT model was unable to improve on this simple baseline due to lower precision.",
+      "page": "5"
+    },
+    {
+      "id": "E-F7",
+      "type": "EVD",
+      "source_id": "F7",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+      "supports_EVD": [],
+      "statement": "GPT-3.5-turbo, prompted with 5 examples, identified citation context in biomedical research report paragraphs less well than selecting only the sentence containing the citation (F1 score = 0.89 vs. 0.94).",
+      "quote": "An additional experiment of 5-shot in-context learning with GPT-3.5-turbo also did not improve results over baseline (0.89 F1 score).",
+      "page": "6"
+    },
+    {
+      "id": "E-F8",
+      "type": "EVD",
+      "source_id": "F8",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+      "supports_EVD": [],
+      "statement": "BM25 with MonoT5 retrieved nearly the same share of human-marked evidence from cited biomedical research reports using the full context, the marked context, or just the citing sentence (recall in the top 20 = 0.55, 0.54, and 0.53).",
+      "quote": "The results show that even with top-20 sentence retrieval, almost half of the sentences annotated as relevant were missed. Using different queries did not have a significant impact on the retrieval results, although using the full context performs slightly better.",
+      "page": "5"
+    },
+    {
+      "id": "E-F9",
+      "type": "EVD",
+      "source_id": "F9",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+      "supports_EVD": [],
+      "statement": "Few-shot GPT-4 classified citations in biomedical research reports better overall than fine-tuned MultiVerS with 20 retrieved sentences, but was worse at flagging inaccurate citations (micro-F1 score = 0.65 vs. 0.59; class F1 score = 0.09 vs. 0.43).",
+      "quote": "GPT-4 and the baseline MultiVerS and the best MultiVers\nmodel (top-20) were statistically significant (McNemar’s test:\nP ≤ :001 and P ≤ :05, respectively). The differences between\nGPT-3.5-turbo and the MultiverS models were not statisti­\ncally significant.",
+      "page": "6"
+    },
+    {
+      "id": "E-F11",
+      "type": "EVD",
+      "source_id": "F11",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+      "supports_EVD": [],
+      "statement": "GPT-3.5-turbo-0613, prompted with 4 examples, classified citations in biomedical research reports with no significant difference from fine-tuned MultiVerS (micro-F1 score = 0.57; macro-F1 score = 0.38; inaccurate citation F1 score = 0.05).",
+      "quote": "The differences between GPT-3.5-turbo and the MultiverS models were not statistically significant.",
+      "page": "6"
+    },
+    {
+      "id": "E-F12",
+      "type": "EVD",
+      "source_id": "F12",
+      "tier": "primary",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+      "supports_EVD": [],
+      "statement": "GPT-4, prompted with 4 examples, classified citations in biomedical research reports with higher micro-F1 but lower macro-F1 than fine-tuned MultiVerS with 20 retrieved sentences (micro-F1 score = 0.65 vs. 0.59; macro-F1 score = 0.45 vs. 0.52).",
+      "quote": "GPT-4 has a strong performance with 0.80 F1 score and 0.90 recall. However, these models perform poorly on the NOT_ACCURATE category, identifying only a few cases of this category leading to very low recall and F1. The performance differences between GPT-4 and the baseline MultiVerS and the best MultiVers model (top-20) were statistically significant (McNemar's test: P <= .001 and P <= .05, respectively).",
+      "page": "6"
+    }
+  ]
+}

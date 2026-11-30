@@ -1,0 +1,235 @@
+{
+  "checks": [
+    {
+      "node": "E-F12",
+      "claims": [
+        {"claim": "GPT-4 was evaluated with four-shot prompting on biomedical citation classification.", "verdict": "supported", "words": "F12 intervention: “GPT-4 with 4-shot chain-of-thought in-context learning”"},
+        {"claim": "GPT-4 had higher micro-F1 than top-20 MultiVerS, 0.65 vs. 0.59.", "verdict": "supported", "words": "Table 4: “GPT-4 ACC 0.80 N_ACC 0.09 0.65/0.45 IRR 0.48”; top-20 MultiVerS: “0.59/0.52”"},
+        {"claim": "McNemar’s p ≤ 0.05 establishes the micro-F1 advantage.", "verdict": "partly", "words": "“The performance differences between GPT-4 and the baseline MultiVerS and the best MultiVers model (top-20) were statistically significant (McNemar's test: P <= .001 and P <= .05, respectively).” The p-value is for the paired model comparison, not a direct test of the micro-F1 difference."},
+        {"claim": "GPT-4 scored 0.80 F1 and 0.90 recall on ACCURATE.", "verdict": "supported", "words": "“GPT-4 has a strong performance with 0.80 F1 score and 0.90 recall.”"},
+        {"claim": "GPT-4 scored 0.09 F1 on NOT_ACCURATE and had lower macro-F1 than top-20 MultiVerS, 0.45 vs. 0.52.", "verdict": "supported", "words": "Table 4: “N_ACC 0.09 0.65/0.45”; top-20 MultiVerS: “0.59/0.52”"}
+      ],
+      "overall": "fail",
+      "fix": "Report the micro-F1 comparison and the McNemar result in separate clauses. Use NOT_ACCURATE for the benchmark class, which does not include the separate IRRELEVANT class."
+    },
+    {
+      "node": "E-F8",
+      "claims": [
+        {"claim": "BM25 with MonoT5 retrieved evidence sentences from biomedical articles and was evaluated against human annotations.", "verdict": "supported", "words": "F8 intervention: “BM25 retrieval (top 60 sentences) followed by MonoT5 reranking”; results: “sentences annotated as relevant”"},
+        {"claim": "The three queries were full context, human-marked context, and the citing sentence.", "verdict": "supported", "words": "F8 intervention: “ground truth context, citance, full context”"},
+        {"claim": "Recall@20 was 0.55, 0.54, and 0.53 in that order, so nearly half of annotated evidence was missed.", "verdict": "supported", "words": "“Recall@20 0.54 0.53 0.55”; “almost half of the sentences annotated as relevant were missed.”"},
+        {"claim": "Mean reciprocal rank was 0.33, 0.31, and 0.32 in that order.", "verdict": "supported", "words": "“MRR 0.31 0.32 0.33” in ground-truth context, citance, and full-context order."}
+      ],
+      "overall": "pass",
+      "fix": "None. The prose quote is on p. 5; the numeric results are in Table 3 on p. 6."
+    },
+    {
+      "node": "E-F9",
+      "claims": [
+        {"claim": "Few-shot GPT-4 was evaluated on biomedical citation accuracy.", "verdict": "supported", "words": "F9 intervention: “few-shot GPT-3.5-turbo and GPT-4 with the top five retrieved sentences.”"},
+        {"claim": "GPT-4 had higher micro-F1 than top-20 MultiVerS and the title-plus-abstract baseline: 0.65 vs. 0.59 and 0.56.", "verdict": "supported", "words": "Table 4: GPT-4 “0.65/0.45”; top-20 MultiVerS “0.59/0.52”; F9 numbers: “MultiVerS title+abstract micro-F1” = “0.56”."},
+        {"claim": "McNemar’s p ≤ 0.05 and p ≤ 0.001 apply directly to the respective micro-F1 advantages.", "verdict": "partly", "words": "“McNemar’s test: P ≤ :001 and P ≤ :05, respectively” supports the paired comparisons with baseline and top-20 MultiVerS, not direct tests of the reported micro-F1 differences."},
+        {"claim": "GPT-4 had lower macro-F1 and NOT_ACCURATE F1 than top-20 MultiVerS: 0.45 vs. 0.52 and 0.09 vs. 0.43.", "verdict": "supported", "words": "Table 4: GPT-4 “N_ACC 0.09 0.65/0.45”; top-20 MultiVerS “N_ACC 0.43 0.59/0.52”."}
+      ],
+      "overall": "fail",
+      "fix": "Separate the score comparisons from the McNemar results. Name the title-plus-abstract baseline, and explicitly tie both lower F1 scores to top-20 MultiVerS."
+    },
+    {
+      "node": "E-F1",
+      "claims": [
+        {"claim": "Five life sciences students performed the annotation.", "verdict": "supported", "words": "F1 intervention: “Manual corpus annotation using brat by five life sciences students”."},
+        {"claim": "The students annotated 100 highly cited PMC-OA biomedical research articles.", "verdict": "partly", "words": "F1 population: “100 highly-cited biomedical research articles from PMC-OA and citing articles from PMC-OA.” The 100 were the reference articles; the annotations covered citation instances, context in citing articles, and evidence in reference articles."},
+        {"claim": "The corpus contained 3,063 citation instances, 3,420 context sentences, and 3,791 evidence sentences.", "verdict": "supported", "words": "“A total of 3063 citation instances corresponding 3420 citation context sentences and 3791 evidence sentences were annotated”."},
+        {"claim": "The median was 27 citations per article.", "verdict": "partly", "words": "“The median number of citations per reference article was 27” specifies reference articles, not articles generally."}
+      ],
+      "overall": "fail",
+      "fix": "Say the students annotated citations to 100 highly cited PMC-OA reference articles, and specify that the median was per reference article. Cite p. 2 for the 100-article sampling detail and p. 5 for the corpus counts and median."
+    },
+    {
+      "node": "E-F2",
+      "claims": [
+        {"claim": "Human annotators labeled 3,063 citations to 100 biomedical research articles.", "verdict": "supported", "words": "F2 population: “3063 citation instances to 100 highly-cited biomedical reference articles from PMC-OA”; intervention: “Manual fine-grained citation accuracy annotation”."},
+        {"claim": "1,863 citations (60.82%) were accurate.", "verdict": "supported", "words": "“ACCURATE 1863 60.82”"},
+        {"claim": "552 citations (18.02%) had major errors.", "verdict": "supported", "words": "“MAJOR 552 18.02”"},
+        {"claim": "648 citations (21.16%) had minor errors.", "verdict": "supported", "words": "“MINOR 648 21.16”"}
+      ],
+      "overall": "pass",
+      "fix": "None."
+    },
+    {
+      "node": "E-F3",
+      "claims": [
+        {"claim": "Minor errors accounted for 21.16% of citations and were slightly more common than major errors, which accounted for 18.02%.", "verdict": "supported", "words": "“were slightly more minor errors than major errors (21.16%\nversus 18.02%).”"},
+        {"claim": "The paper unambiguously reports a significant per-paper minor-versus-major comparison by Student’s t-test, p = 0.0085.", "verdict": "partly", "words": "“cant difference between the occurrence of minor and errors\n(Student’s t-test, P ¼ .0085).” The test and p-value are reported, and F3 identifies the analysis as per-paper, but the published sentence omits “major”; the comparator is inferred from the preceding sentence."}
+      ],
+      "overall": "fail",
+      "fix": "Say the paper reports a significant per-paper difference (Student’s t-test, p = 0.0085), apparently comparing minor and major errors based on the preceding sentence."
+    },
+    {
+      "node": "E-F4",
+      "claims": [
+        {"claim": "Review articles had a slightly lower mean citation error rate than original articles, 0.37 vs. 0.40.", "verdict": "supported", "words": "“On average, review articles had fewer citation errors than original articles (0.37 versus 0.4)”."},
+        {"claim": "The difference was not statistically significant by Student’s t-test, p = 0.095.", "verdict": "supported", "words": "“although the difference was not statistically significant (Student's t-test, P = .095).”"}
+      ],
+      "overall": "pass",
+      "fix": "None."
+    },
+    {
+      "node": "E-F5",
+      "claims": [
+        {"claim": "Human agreement was evaluated on 30 reference articles using Cohen’s κ.", "verdict": "supported", "words": "F5 numbers: “Reference articles included in IAA” = “30”; F5 outcome: “Average pairwise Cohen's kappa (κ)”."},
+        {"claim": "Citation context agreement was 0.96.", "verdict": "supported", "words": "“We obtained high agreement on citation context annotation (κ = 0.96)”."},
+        {"claim": "Evidence sentence agreement rose from 0.20 in phase 1 to 0.37 in phase 2.", "verdict": "supported", "words": "“evidence sentence: 0.20 in the first phase to 0.37 in the second”."},
+        {"claim": "Citation accuracy label agreement rose from 0.18 to 0.31 across the two phases.", "verdict": "supported", "words": "“accuracy labels: 0.18–0.31”; the F5 numeric records explicitly assign 0.18 to phase 1 and 0.31 to phase 2."}
+      ],
+      "overall": "pass",
+      "fix": "No factual change. The extraction flags the quoted span as not located in the PDF, so verify it before treating it as a verified verbatim quote."
+    },
+    {
+      "node": "E-F10",
+      "claims": [
+        {"claim": "MultiVerS with gold evidence and the citance achieved 0.73 micro-F1 and 0.75 macro-F1.", "verdict": "supported", "words": "“that used gold evidence sentences along with the citance\nyielded 0.73 micro-F1 and 0.75 macro-F1”."},
+        {"claim": "These scores exceeded MultiVerS with top-20 automatically retrieved sentences, which scored 0.59 micro-F1 and 0.52 macro-F1.", "verdict": "supported", "words": "Table 4: top-20 sentences “0.59/0.52”; discussion: “14% and 23%\npoints higher micro- and macro-F1, respectively.”"},
+        {"claim": "NOT_ACCURATE F1 was 0.52 with gold evidence and the citance.", "verdict": "supported", "words": "“Oracle (gold evidence)         ACC             0.79\n                               N_ACC           0.52            0.73/0.75”"}
+      ],
+      "overall": "pass",
+      "fix": "None."
+    },
+    {
+      "node": "E-F13",
+      "claims": [
+        {"claim": "A post-hoc analysis examined citation accuracy predictions using BM25 plus MonoT5 retrieval.", "verdict": "supported", "words": "“Examining the model predictions”; F13 intervention: “retrieved by BM25 + MonoT5”."},
+        {"claim": "63% of predictions were correct when the retriever found some gold evidence sentences.", "verdict": "supported", "words": "“in cases where some gold evidence sentences are retrieved by the sentence retriever, 63% of the predictions are correct.”"},
+        {"claim": "51% were correct when no gold evidence sentence was retrieved.", "verdict": "supported", "words": "“when no gold evidence sentence is retrieved, 51% are correctly predicted”."}
+      ],
+      "overall": "pass",
+      "fix": "None."
+    },
+    {
+      "node": "Q-Q1",
+      "claims": [
+        {"claim": "The original wording states an aim to construct a corpus and use NLP to identify citation errors in biomedical publications.", "verdict": "supported", "words": "“We construct a corpus and propose natural language processing (NLP) methods to identify such errors in biomedical publications.”"},
+        {"claim": "The title fully preserves the scope of that aim.", "verdict": "partly", "words": "“natural language processing (NLP) methods” is broader than “language models”; “biomedical publications” is also broader than “biomedical research reports” if the latter excludes review articles."}
+      ],
+      "overall": "fail",
+      "fix": "Use “How accurately can NLP methods identify citation integrity errors in biomedical publications?”"
+    },
+    {
+      "node": "Q-Q2",
+      "claims": [
+        {"claim": "The original wording asks whether NLP can address inaccurate citations in a scalable manner.", "verdict": "supported", "words": "“In this article, we pose the question of whether natural language processing (NLP) techniques can help address the problem of inaccurate citations in a scalable manner.”"},
+        {"claim": "The title preserves the method, domain, and scalability scope.", "verdict": "partly", "words": "“natural language processing (NLP) techniques” and “in a scalable manner” are explicit in the source. The title narrows the methods to language models, omits scalability, and does not specify the biomedical domain identified in Q2’s reframing."}
+      ],
+      "overall": "fail",
+      "fix": "Use “How accurately can NLP techniques detect inaccurate citations in biomedical publications at scale?”"
+    },
+    {
+      "node": "Q-Q3",
+      "claims": [
+        {"claim": "The original wording describes building an annotated corpus and NLP models toward automated citation integrity screening.", "verdict": "supported", "words": "“In this study, we aim to address this gap by developing an annotated corpus and NLP models toward automating citation integrity screening.”"},
+        {"claim": "The title preserves the model and publication scope.", "verdict": "partly", "words": "“NLP models toward automating citation integrity screening” supports the task, but “language models” narrows the methods and “research reports” omits the biomedical scope specified in Q3’s reframing."}
+      ],
+      "overall": "fail",
+      "fix": "Use “How accurately can NLP models automate citation integrity screening in biomedical publications?”"
+    },
+    {
+      "node": "C-C1",
+      "claims": [
+        {"claim": "The authors claim, to their knowledge, that their annotated corpus is the first focused on citation integrity in scientific literature.", "verdict": "supported", "words": "“To our knowledge, our annotated corpus is the first focused on citation integrity in scientific literature.”"}
+      ],
+      "overall": "pass",
+      "fix": "None. Retain the attribution; F1 and F2 describe the corpus but do not independently verify priority."
+    },
+    {
+      "node": "C-C2",
+      "claims": [
+        {"claim": "GPT-4 outperformed the fine-tuned MultiVerS models on ACCURATE and IRRELEVANT.", "verdict": "partly", "words": "“GPT-4 performed even better than the fine-tuned MultiVerS models in recognizing ACCURATE and IRRELEVANT citations.” Table 4 supports this against the non-oracle configurations, not the oracle variants, which reach 0.93 and 0.96 IRRELEVANT F1 versus GPT-4’s 0.48."},
+        {"claim": "GPT-4 performed poorly on NOT_ACCURATE.", "verdict": "supported", "words": "“its performance on NOT_ACCURATE class is quite poor”."},
+        {"claim": "The authors judged GPT-4 unsuitable for practical citation integrity screening as tested.", "verdict": "supported", "words": "“which makes it unsuitable for practical use as this is arguably the most important label.”"}
+      ],
+      "overall": "fail",
+      "fix": "Specify “non-oracle fine-tuned MultiVerS configurations,” and keep the suitability judgment scoped to citation integrity screening as tested."
+    },
+    {
+      "node": "C-C3",
+      "claims": [
+        {"claim": "Adding gold citation context to gold evidence improved citation accuracy classification.", "verdict": "supported", "words": "“Using gold citation contexts in addition to gold evidence segments did improve citation accuracy classification (Table 4)”."},
+        {"claim": "The result suggests, but does not demonstrate, that span-level citation context identification could help.", "verdict": "supported", "words": "“suggesting that span-level citation context classification could benefit the accuracy classification task.”"}
+      ],
+      "overall": "pass",
+      "fix": "None. F10 directly supports the gold-context comparison; F8 and F13 concern evidence retrieval."
+    },
+    {
+      "node": "C-C4",
+      "claims": [
+        {"claim": "The models were not yet good enough for practical use.", "verdict": "supported", "words": "“the performance of the models are not yet high for practical use”."},
+        {"claim": "With improvements, the models could help authors and journals check citation integrity.", "verdict": "supported", "words": "“with further improvements, such models could help authors in improving their citation practices and journals in scrutinizing submitted manuscripts more effectively for citation integrity errors.”"}
+      ],
+      "overall": "pass",
+      "fix": "None."
+    },
+    {
+      "node": "V-V1",
+      "claims": [
+        {"claim": "Human agreement was only fair for evidence sentence annotation and citation accuracy labels.", "verdict": "supported", "words": "“Our annotation yielded fair inter-annotator agreement for evidence sentence annotation and citation accuracy classification.”"},
+        {"claim": "Hiring annotators with topic-specific expertise was not feasible.", "verdict": "supported", "words": "“Hiring annotators with specific expertise in the topic areas of the reference papers could have improved agreement, but was not feasible.”"}
+      ],
+      "overall": "pass",
+      "fix": "None."
+    },
+    {
+      "node": "V-V2",
+      "claims": [
+        {"claim": "The study did not distinguish significant citations from perfunctory ones in the citing articles.", "verdict": "supported", "words": "“We did not consider whether or not a citation is significant for the citing article; it may be less important to assess the citation accuracy if a given citation is perfunctory.”"}
+      ],
+      "overall": "pass",
+      "fix": "None."
+    },
+    {
+      "node": "V-V3",
+      "claims": [
+        {"claim": "The study excluded cases with relevant evidence in tables, figures, or supplementary material.", "verdict": "supported", "words": "“We excluded cases in which the relevant evidence was in tables/figures or in Supplementary Material”."},
+        {"claim": "The authors describe such cases as fairly common.", "verdict": "supported", "words": "“which is fairly common.”"}
+      ],
+      "overall": "pass",
+      "fix": "None."
+    },
+    {
+      "node": "V-V4",
+      "claims": [
+        {"claim": "The citation accuracy models used a three-way scheme rather than the fine-grained annotation labels.", "verdict": "supported", "words": "“We focused on a three-way classification, whereas our annotation consists of fine-grained labels.”"},
+        {"claim": "All models covered by the caveat were trained on that three-way label scheme.", "verdict": "partly", "words": "The three-way task is supported, but F11 and F12 specify “4-shot chain-of-thought in-context learning” for GPT, not benchmark-specific training or fine-tuning."},
+        {"claim": "Model performance on citation errors was low.", "verdict": "supported", "words": "“The performance of our models on citation errors was low”."}
+      ],
+      "overall": "fail",
+      "fix": "Replace “were trained and tested on” with “were evaluated on.” If training is relevant, distinguish fine-tuned MultiVerS from the few-shot GPT models."
+    },
+    {
+      "node": "V-V5",
+      "claims": [
+        {"claim": "GPT-3.5-turbo and GPT-4 received only the top five retrieved evidence sentences.", "verdict": "supported", "words": "“GPT models use the top five sentences only”; F11 and F12 identify the GPT models and inputs."},
+        {"claim": "Longer inputs cost too much.", "verdict": "partly", "words": "“due to computational costs of longer evidence segments” identifies the reason for the design choice, but gives no cost threshold or estimate establishing that longer inputs were prohibitively expensive."}
+      ],
+      "overall": "fail",
+      "fix": "Say “because of the computational cost of longer evidence segments.” Do not imply a quantified or prohibitive cost."
+    },
+    {
+      "node": "V-V6",
+      "claims": [
+        {"claim": "Only slight variations of a manual GPT prompt were tested.", "verdict": "supported", "words": "“we only experimented with slight variations on a manual prompt”."},
+        {"claim": "Better prompts targeting NOT_ACCURATE might improve results.", "verdict": "supported", "words": "“better prompting strategies, specifically focusing on NOT_ACCURATE, could yield better results.”"}
+      ],
+      "overall": "pass",
+      "fix": "None."
+    },
+    {
+      "node": "V-V7",
+      "claims": [
+        {"claim": "Evidence sentence retrieval used a pre-trained model.", "verdict": "supported", "words": "“we decided to use a pre-trained model for sentence retrieval”."},
+        {"claim": "Training a dense retriever on the annotated evidence sentences might improve retrieval.", "verdict": "supported", "words": "“further improvements might be possible by training a dense retriever using the annotated evidence sentences.”"}
+      ],
+      "overall": "pass",
+      "fix": "None."
+    }
+  ]
+}

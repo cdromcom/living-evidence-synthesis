@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F2",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The table’s column headers are outside the crop.",
+      "reason": "The highlighted sentence reports a 5-shot GPT-3.5-turbo F1 of 0.89 and explicitly says it did not improve on the baseline, whose visible row ends in 0.94."
+    }
+  ]
+}

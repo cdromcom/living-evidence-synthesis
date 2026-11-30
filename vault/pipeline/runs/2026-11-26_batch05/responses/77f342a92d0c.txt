@@ -1,0 +1,31 @@
+```json
+{"ratings": [
+{"signal": "construct-validity", "rating": "some-concerns", "page": 4, "quote_start": "The evaluators were asked which of the two", "quote_end": "reviews for each paper they preferred.", "locator": "Section 3, Anonymous Human and LLM Evaluation"},
+{"signal": "internal-validity", "rating": "high-risk", "page": 14, "quote_start": "Reviews written by GPT-4 and evaluated by", "quote_end": "and evaluated by itself scored 4.65.", "locator": "Appendix F, Blind Human Evaluation"},
+{"signal": "external-validity", "rating": "some-concerns", "page": 4, "quote_start": "To evaluate the quality of the LLM-generated reviews, five", "quote_end": "with two anonymous reviews for each paper.", "locator": "Section 3, Anonymous Human and LLM Evaluation"},
+{"signal": "statistical-rigor", "rating": "high-risk", "page": 5, "quote_start": "1 GPT-4 Turbo (April 9, 2024) 0.558", "quote_end": "1 GPT-4 Turbo (April 9, 2024) 0.558", "locator": "Section 3, Table 1"},
+{"signal": "reproducibility", "rating": "some-concerns", "page": 2, "quote_start": "The supplementary materials consist of 20 Appendices", "quote_end": "scores, evaluation results, and code.", "locator": "Section 1, Introduction"},
+{"signal": "baseline-adequacy", "rating": "addressed", "page": 4, "quote_start": "Each paper was randomly assigned two reviewers", "quote_end": "Gemini Pro (Bard), and Command R+.", "locator": "Section 3, Anonymous Human and LLM Evaluation"},
+{"signal": "human-baseline", "rating": "partial", "page": 4, "quote_start": "The human reviews were obtained from OpenReview", "quote_end": "were obtained from OpenReview submissions.", "locator": "Section 3, Anonymous Human and LLM Evaluation"},
+{"signal": "train-dev-test", "rating": "not-addressed", "page": 38, "quote_start": "We generate three datasets by data augmentation applied", "quote_end": "to the original competition training dataset:", "locator": "Appendix N, Data Augmentation for Fine-Tuning"},
+{"signal": "ablation-experiments", "rating": "addressed", "page": 13, "quote_start": "P1, P2, P3, P4, P5 ablate the increasing documents", "quote_end": "used in the GPT-4 context prompt.", "locator": "Appendix D, Figure 14"},
+{"signal": "prompt-engineering", "rating": "partial", "page": 32, "quote_start": "Prompt: You are a meta expert, a highly skilled", "quote_end": "in the peer review process of academic conferences.", "locator": "Appendix J, Figure 29"},
+{"signal": "confidence-intervals", "rating": "partial", "page": 14, "quote_start": "How well does the review explain the score?", "quote_end": "4.27±0.65 4.65±0.52", "locator": "Appendix E, Table 5"},
+{"signal": "chance-corrected-metrics", "rating": "not-addressed", "page": 1, "quote_start": "none", "quote_end": "", "locator": "Whole paper"},
+{"signal": "multiple-comparisons", "rating": "not-addressed", "page": 1, "quote_start": "none", "quote_end": "", "locator": "Whole paper"},
+{"signal": "data-leakage", "rating": "not-addressed", "page": 1, "quote_start": "none", "quote_end": "", "locator": "Whole paper"},
+{"signal": "statistical-power", "rating": "not-addressed", "page": 1, "quote_start": "none", "quote_end": "", "locator": "Whole paper"},
+{"signal": "effect-size", "rating": "partial", "page": 13, "quote_start": "The human reviewers have an average recommendation score", "quote_end": "of 5.88, with a standard deviation 1.61.", "locator": "Appendix D, Review Scores"},
+{"signal": "exact-p-values", "rating": "not-addressed", "page": 1, "quote_start": "none", "quote_end": "", "locator": "Whole paper"},
+{"signal": "spin", "rating": "not-addressed", "page": 7, "quote_start": "Our analysis reveals that the system facilitates", "quote_end": "and the broader scholarly community.", "locator": "Section 6, Conclusions"},
+{"signal": "sample-size-estimation", "rating": "not-done", "page": 1, "quote_start": "none", "quote_end": "", "locator": "Whole paper"},
+{"signal": "study-type", "rating": "exploratory", "page": 1, "quote_start": "This work develops proof-of-concept LLM reviewing systems that", "quote_end": "high-quality reviews and evaluate their quality.", "locator": "Abstract"},
+{"signal": "registration", "rating": "not-disclosed", "page": 1, "quote_start": "none", "quote_end": "", "locator": "Whole paper"},
+{"signal": "protocol", "rating": "not-disclosed", "page": 1, "quote_start": "none", "quote_end": "", "locator": "Whole paper"},
+{"signal": "ethical-approval", "rating": "not-disclosed", "page": 1, "quote_start": "none", "quote_end": "", "locator": "Whole paper"},
+{"signal": "funding-disclosure", "rating": "not-disclosed", "page": 1, "quote_start": "none", "quote_end": "", "locator": "Whole paper"},
+{"signal": "coi-disclosure", "rating": "not-disclosed", "page": 1, "quote_start": "none", "quote_end": "", "locator": "Whole paper"},
+{"signal": "code-check", "rating": "partial", "page": 40, "quote_start": "Listing 1: Compute win rate matrix from preferences.", "quote_end": "Listing 1: Compute win rate matrix from preferences.", "locator": "Appendix P, Listing 1"},
+{"signal": "data-repo-check", "rating": "partial", "page": 1, "quote_start": "We make the reviews of publicly available", "quote_end": "revise their research papers and improve their quality.", "locator": "Abstract"}
+]}
+```

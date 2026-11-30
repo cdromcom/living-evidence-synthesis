@@ -1,0 +1,156 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "quote": "Finally, the presented datasets do not contain information on how long it took the human raters to assess each publication and item individually and how long the consensus process took (“time on task”). This means the efficiency and potential time savings cannot be quantified.",
+      "locator": "Limitations, p.10"
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "some-concerns",
+      "quote": "While differences in the prompts used complicate comparisons between individual LLMs, averaging their performance nevertheless gives a broad overview:",
+      "locator": "Results, p.6"
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "quote": "Second, as discussed above, the dataset used in this study to assess PRECIS-2 contains mostly pragmatic trials and few explanatory ones. A more balanced dataset could complement the current findings and challenge the surprising superiority of GPT-3.5 and Mixtral-8x22B compared to larger models.",
+      "locator": "Limitations, p.9"
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "some-concerns",
+      "quote": "The performance of combined LLMs at high-consistency thresholds (9/9 for PRISMA and AMSTAR and ≥8/9 for PRECIS-2) was statistically indifferent from human performance, evidenced by overlapping CIs for both accuracy and kappa, Table 3.",
+      "locator": "Results, p.7, Table 3"
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "low-risk",
+      "quote": "Codes and data are openly available on GitHub [29]. All prompt templates are in the Supplement. We provide a web dashboard which allows interactive exploration of results [26].",
+      "locator": "Methods, p.5"
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "addressed",
+      "quote": "We quantified the agreement between human consensus and (1) individual human raters; (2) individual LLMs; (3) combined LLMs approach; (4) human–AI collaboration.",
+      "locator": "Abstract, p.1"
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "addressed",
+      "quote": "Human rater 1 was an experienced systematic-reviewer and metaresearcher. Human rater 2 was either 1 of 2 experienced postgraduate MSc students in epidemiology with special training in PRECIS-2 assessment or a senior clinical epidemiologist and expert in pragmatic trial design.",
+      "locator": "Methods, p.2"
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "not-addressed",
+      "quote": "none",
+      "locator": "Methods, p.3"
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "partial",
+      "quote": "By consecutively increasing the consistency threshold from ≥5/9 to finally 9/9, accuracies and deferring fractions increased gradually (Fig 3).",
+      "locator": "Results, p.7, Fig 3"
+    },
+    {
+      "signal": "prompt-engineering",
+      "rating": "partial",
+      "quote": "Details on LLM queries, prompt engineering, and the extraction of ratings and quotes can be found the Supplementary Methods.",
+      "locator": "Methods, p.3"
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "addressed",
+      "quote": "Bootstrapping with 1000 resamples on the publication-level was performed to derive 95% CIs.",
+      "locator": "Methods, p.3"
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "addressed",
+      "quote": "Our main outcome was agreement with human consensus measured by accuracy (agreement fraction, i.e., the proportion of identical ratings between rater and human consensus) and Cohen’s kappa.",
+      "locator": "Methods, p.3"
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "not-addressed",
+      "quote": "none",
+      "locator": "Methods, p.3"
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "unresolved",
+      "quote": "Nevertheless, only prospective replication of these results with new human consensus datasets would eliminate the risk of train/test contamination.",
+      "locator": "Limitations, p.9"
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "not-addressed",
+      "quote": "none",
+      "locator": "Methods, p.2"
+    },
+    {
+      "signal": "effect-size",
+      "rating": "addressed",
+      "quote": "For PRISMA, combining human rater 1 with individual LLMs by only considering ratings consistent between human and LLM led to accuracies ranging from 89% (GPT-4) to 96% (Claude-2) while deferring 25% and 35% of responses to the second human rater, respectively.",
+      "locator": "Results, p.7, Table 3"
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "not-addressed",
+      "quote": "none",
+      "locator": "Results, p.7"
+    },
+    {
+      "signal": "spin",
+      "rating": "addressed",
+      "quote": "Current LLMs alone appraised evidence substantially worse than humans. Pairing a first human rater with an LLM as human–AI collaboration may reduce workload for the second human rater for the assessment of reporting (PRISMA) and methodological rigor (AMSTAR) while maintaining very high accuracy but not for more complex tasks such as assessing pragmatism of clinical trials (PRECIS-2).",
+      "locator": "Conclusion, p.10"
+    },
+    {
+      "signal": "registration",
+      "rating": "not-disclosed",
+      "quote": "none",
+      "locator": "Methods, p.2"
+    },
+    {
+      "signal": "protocol",
+      "rating": "not-disclosed",
+      "quote": "none",
+      "locator": "Methods, p.2"
+    },
+    {
+      "signal": "ethical-approval",
+      "rating": "not-applicable",
+      "quote": "none",
+      "locator": "Methods, p.2"
+    },
+    {
+      "signal": "funding-disclosure",
+      "rating": "disclosed",
+      "quote": "Funding: The research activities of RC2NB (Research Center for Clinical Neuroimmunology and Neuroscience Basel) are supported by the University Hospital and the University of Basel and the Foundation Clinical Neuroimmunology and Neuroscience Basel, including grants from Novartis and Roche.",
+      "locator": "Funding, p.1"
+    },
+    {
+      "signal": "coi-disclosure",
+      "rating": "disclosed",
+      "quote": "There are no competing interests for any author.",
+      "locator": "Declaration of competing interest, p.10"
+    },
+    {
+      "signal": "code-check",
+      "rating": "addressed",
+      "quote": "Codes and data are openly available on GitHub [29].",
+      "locator": "Methods, p.5"
+    },
+    {
+      "signal": "data-repo-check",
+      "rating": "addressed",
+      "quote": "All data are openly available: https://github.com/timwoelfle/Evidence-Appraisal-AI.",
+      "locator": "Data availability, p.10"
+    }
+  ]
+}
+```

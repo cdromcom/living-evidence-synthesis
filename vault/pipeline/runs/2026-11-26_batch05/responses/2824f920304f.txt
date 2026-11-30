@@ -1,0 +1,49 @@
+```json
+{"adjudications": [
+{"id": "F2", "verdict": "A", "fields": [
+{"field": "numbers[0].value (sample size)", "a": "200", "b": "", "correct": "200", "pdf_page": 10, "table_or_figure": "Section 5.1 text", "row": "", "column": "", "span": "five expert evaluators were given 200 papers, each with two anonymous reviews."},
+{"field": "numbers (GAR vs Human win rate)", "a": "0.56", "b": "0.56", "correct": "0.56", "pdf_page": 10, "table_or_figure": "Figure 2", "row": "GAR", "column": "Human", "span": "Figure 2: Win rates between six types of reviews (five LLM-generated and a human reviewer) based on GPT-4 preferences."}],
+"reason": "Every win-rate cell given by either reader matches the Figure 2 heatmap, so the extra cells in B are also correct. Only A records the 200-paper sample from the text. Note that the caption says GPT-4 while the prose says GPT-4o."},
+{"id": "F4", "verdict": "B", "fields": [
+{"field": "numbers (average F1, our method)", "a": "0.66 (GAR>)", "b": "0.66 (GAR>, inferred)", "correct": "0.66", "pdf_page": 11, "table_or_figure": "Section 5.3 text", "row": "", "column": "", "span": "Our method outperforms previous state-of-the-art methods, including AI-Scientist (0.54) with an average f1 score of 0.66."},
+{"field": "numbers (GAR> F1 cells)", "a": "", "b": "0.62 / 0.67 / 0.69", "correct": "0.62 / 0.67 / 0.69 (mean 0.66)", "pdf_page": 12, "table_or_figure": "Table 3", "row": "GAR>", "column": "F1 Score (NeurIPS / ICLR 22 / ICLR 23)", "span": "GAR>0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05"}],
+"reason": "The prose says only 'our method'. The 0.66 average matches the GAR> F1 cells, not vanilla GAR (about 0.62). Both readers give the same numbers, and A's p-values are also correct. B is chosen because it shows the table basis for assigning 0.66 to GAR>."},
+{"id": "F5", "verdict": "A", "fields": [
+{"field": "numbers (GAR> NeurIPS)", "a": "0.68±0.05 / 0.62±0.05", "b": "0.68 ± 0.05 / 0.62 ± 0.05", "correct": "0.68±0.05 / 0.62±0.05", "pdf_page": 12, "table_or_figure": "Table 3", "row": "GAR>", "column": "NeurIPS Balanced Acc. / F1 Score", "span": "GAR>0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05"}],
+"reason": "All Table 3 values from both readers match the PDF. A is chosen because it matches the NeurIPS-specific scope of this finding; B's extra columns are also correct."},
+{"id": "F6", "verdict": "unsure", "fields": [
+{"field": "finding scope", "a": "Table 3 ICLR 22 comparison", "b": "Table 4 random-persona rows", "correct": "Both transcriptions match the PDF; they describe different findings", "pdf_page": 12, "table_or_figure": "Table 3 / Table 4", "row": "GAR> / GAR> (random persona)", "column": "ICLR 22", "span": "GAR>(random persona) 0.62±0.05 0.59±0.04 0.63±0.04 0.69±0.05 0.64±0.06 0.65±0.06"}],
+"reason": "A's ICLR 22 Table 3 values and B's random-persona Table 4 values are both transcribed correctly. The readers extracted different findings, so a human must decide which one F6 refers to."},
+{"id": "F7", "verdict": "unsure", "fields": [
+{"field": "finding scope", "a": "Table 3 ICLR 23 comparison", "b": "Table 4 historical-persona rows", "correct": "Both transcriptions match the PDF; they describe different findings", "pdf_page": 12, "table_or_figure": "Table 3 / Table 4", "row": "GAR> / GAR (historical persona)", "column": "ICLR 23", "span": "GAR (historical persona) 0.65±0.05 0.60±0.04 0.65±0.06 0.64±0.04 0.69±0.06 0.66±0.05"}],
+"reason": "Both readers' numbers are correct, but they refer to different findings (Table 3 ICLR 23 versus Table 4 historical persona). The mapping needs a human decision."},
+{"id": "F8", "verdict": "B", "fields": [
+{"field": "statement (ICLR 22 F1, NN vs random persona GAR>)", "a": "NN outperforms random", "b": "tie", "correct": "tie: 0.69±0.04 (NN) vs 0.69±0.05 (random)", "pdf_page": 12, "table_or_figure": "Table 4", "row": "GAR> (random persona)", "column": "ICLR 22 F1 Score", "span": "GAR>(random persona) 0.62±0.05 0.59±0.04 0.63±0.04 0.69±0.05 0.64±0.06 0.65±0.06"}],
+"reason": "All cell values agree with Table 4. However, on ICLR 22 F1 the NN-selected GAR> only ties random-persona GAR> at 0.69, so A's claim that it outperforms everywhere is overstated."},
+{"id": "F9", "verdict": "B", "fields": [
+{"field": "numbers (GAR> w/o memory)", "a": "0.59/0.54, 0.65/0.58, 0.64/0.54", "b": "same", "correct": "0.59±0.04/0.54±0.05, 0.65±0.04/0.58±0.06, 0.64±0.05/0.54±0.05", "pdf_page": 12, "table_or_figure": "Table 4", "row": "GAR> (w/o memory)", "column": "all", "span": "GAR>(w/o memory) 0.59±0.04 0.54±0.05 0.65±0.04 0.58±0.06 0.64±0.05 0.54±0.05"}],
+"reason": "The no-memory values are identical in both readers and match Table 4. B also supplies the correct full-model comparator rows, which support the statement that every metric drops."},
+{"id": "F10", "verdict": "B", "fields": [
+{"field": "spans[0].pdf_page", "a": "12", "b": "13", "correct": "13", "pdf_page": 13, "table_or_figure": "Table 5", "row": "GAR> (♦)", "column": "all", "span": "GAR>(♦) 0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05"},
+{"field": "statement (node-edge vs raw text)", "a": "", "b": "node-edge not always better", "correct": "ICLR 23 F1: GAR> (♠) 0.57±0.05 < GAR> (♥) 0.64±0.06", "pdf_page": 13, "table_or_figure": "Table 5", "row": "GAR> (♥)", "column": "ICLR 23 F1 Score", "span": "GAR>(♥) 0.58±0.05 0.53±0.04 0.65±0.06 0.59±0.04 0.61±0.06 0.64±0.06"}],
+"reason": "All values agree with Table 5. A's community-descriptor span is located on page 12 (Table 3) instead of Table 5 on page 13. B correctly notes that raw text beats node-edge on ICLR 23 F1."},
+{"id": "F12", "verdict": "B", "fields": [
+{"field": "statement (Expert> vs Intermediate> F1)", "a": "Expert> outperforms Intermediate>", "b": "not uniformly", "correct": "ICLR 22 F1: Expert> 0.63±0.05 < Intermediate> 0.64±0.05; ICLR 23 F1 tie at 0.62", "pdf_page": 14, "table_or_figure": "Table 6", "row": "Expert Reviewers> / Intermediate Reviewers>", "column": "ICLR 22 F1 Score", "span": "Expert Reviewers>0.66±0.05 0.61±0.03 0.68±0.05 0.63±0.05 0.67±0.05 0.62±0.04"},
+{"field": "spans[4].pdf_page (GAR> row)", "a": "12", "b": "14", "correct": "14", "pdf_page": 14, "table_or_figure": "Table 6", "row": "GAR>", "column": "all", "span": "GAR>0.68±0.05 0.62±0.05 0.71±0.04 0.67±0.06 0.70±0.05 0.69±0.05"}],
+"reason": "The numbers are identical and correct. A's claim that Expert> beats Intermediate> fails on ICLR 22 F1 and ties on ICLR 23 F1. B's notes catch this, although B's statement wording ('met or exceeded') holds only for the vanilla rows."},
+{"id": "F13", "verdict": "unsure", "fields": [
+{"field": "numbers[5].pdf_page (GAR Contribution)", "a": "14", "b": "15", "correct": "15", "pdf_page": 15, "table_or_figure": "Figure 4", "row": "GAR", "column": "Contribution", "span": "Figure 4: Alignment Between Human and LLM Reviewer Scores."},
+{"field": "baseline Pearson values (B only)", "a": "", "b": "e.g. AI-Scientist Soundness 0.64, OpenReviewer 0.48/0.45/0.39", "correct": "unsure", "pdf_page": 15, "table_or_figure": "Figure 4", "row": "baselines", "column": "all", "span": "Figure 4: Alignment Between Human and LLM Reviewer Scores."}],
+"reason": "The GAR values 0.72 (soundness), 0.78 (presentation) and 0.62 (contribution) are legible, and Figure 4 is on page 15, not 14. The baseline labels overlap in the radar chart and cannot be confirmed reliably, so a human should check them."},
+{"id": "F15", "verdict": "unsure", "fields": [
+{"field": "AI-Review Add ablations experiments", "a": "0.26 (prose)", "b": "prose 0.26; figure approximately -0.60", "correct": "unsure (prose and figure conflict)", "pdf_page": 16, "table_or_figure": "Figure 5 / Section 5.10 text", "row": "Add ablations experiments", "column": "AI-Review", "span": "placing strong emphasis on Implications of the Research (0.82) and moderate focus on Add ablations experiments (0.26), while underrepresenting Theoretical Soundness (-0.38) and Novelty (-0.79)."},
+{"field": "AI-Review Theoretical Soundness", "a": "-0.38 (prose)", "b": "prose -0.38; figure approximately +0.25", "correct": "unsure", "pdf_page": 16, "table_or_figure": "Figure 5", "row": "Theoretical Soundness", "column": "AI-Review", "span": "underrepresenting Theoretical Soundness (-0.38) and Novelty (-0.79)."}],
+"reason": "A's values are verbatim from the prose. B's figure readings suggest sign conflicts for AI-Review, but Figure 5 prints no point values and the markers are hard to tell apart, so the internally inconsistent PDF needs human review."},
+{"id": "F17", "verdict": "B", "fields": [
+{"field": "numbers (GPT-4o> row, B only)", "a": "", "b": "0.70/0.68, 0.73/0.70, 0.72/0.71", "correct": "0.70±0.03/0.68±0.03, 0.73±0.03/0.70±0.03, 0.72±0.03/0.71±0.03", "pdf_page": 17, "table_or_figure": "Table 9", "row": "GPT-4o>", "column": "all", "span": "GPT-4o>0.70 ± 0.03 0.68 ± 0.03 0.73 ± 0.03 0.70 ± 0.03 0.72 ± 0.03 0.71 ± 0.03"}],
+"reason": "All values from both readers match Table 9. B is more complete: it includes GPT-4o> and the vanilla rows, and it correctly notes that thresholding lowered GPT-4o but raised every other model."},
+{"id": "F18", "verdict": "B", "fields": [
+{"field": "numbers (test split locator)", "a": "1,000, p.11 Section 5.3 text", "b": "1,000 per dataset, p.12 Table 3 caption", "correct": "1,000 papers per dataset", "pdf_page": 12, "table_or_figure": "Table 3 caption", "row": "", "column": "", "span": "Performance comparison of GAR and baselines on three datasets, each consisting of 1,000 papers."}],
+"reason": "Both readers give the same values (3,797; 2,797; 1,000; one A100 40G; about 20 minutes; 20 runs). The page-11 prose is ambiguous about whether 1,000 is pooled or per dataset. The Table 3 caption confirms it is per dataset."}
+]}
+```

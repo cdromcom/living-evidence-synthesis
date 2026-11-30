@@ -480,3 +480,6 @@ Overarching RQ page moved to sysrev/indexes with a PICOST table instead of a sni
 
 ## 2026-11-29 human-in-the-loop orphan links, question map sheet
 link_orphans.py now proposes first (xlsx), applies only JP's decisions (--decisions) and writes orphan_links_applied.tsv for JP to undo links (--confirm). The 22 links the script made earlier through parent evidence are shown blue in the question map sheet for JP's check. que_map_to_gsheet.py builds the sheet 'Question tiers and links to evidence, claims and caveats'. Welcome.md and the Skill say the overarching RQ must come from human experts and be fine-tuned by them. Proposed Woelfle Q-Q9 (cost and speed) exists only in the sheet.
+
+## 2026-11-29 older nodes archived, runs on GitHub
+152 older node pages (23 QUE, 28 CLM, 61 EVD, 40 CVT) and evidence/Attachments (712 images) moved to sysrev/dgraph/archive/2026-11-29-older-nodes with manifest.json; live dgraph is the four pilot papers only (19 QUE, 20 CLM, 72 EVD, 30 CVT); 1,760 links in live pages resolve. Duplicate run folders NOT removed: Bougie and Tyser exist in both 2026-11-27_batch02 and batch04 with different extractions; the live Tyser pages come from the older of the two (see TODO-JP). pipeline/runs: 3,634 JSON, JSONL, text and Markdown files (36.4 MB) pushed; PNG, JPG, PDF slices and spreadsheets stay local.

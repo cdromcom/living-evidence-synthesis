@@ -1,0 +1,168 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "page": 10,
+      "quote_start": "As LLM Evaluators Chiang & Lee (2023) achieve comparable",
+      "quote_end": "we use GPT-4o to evaluate the generated reviews.",
+      "locator": "Experiments, Section 5.1",
+      "confidence": "medium"
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "high-risk",
+      "page": 18,
+      "quote_start": "Furthermore, we must question: Are we certain that these",
+      "quote_end": "providing an unfair advantage or skewing evaluations.",
+      "locator": "Discussion",
+      "confidence": "high"
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "page": 9,
+      "quote_start": "We primary conduct the experiments on the ICLR 2023",
+      "quote_end": "and NeurIPS 2023 Beygelzimer et al. (2021) datasets.",
+      "locator": "Experiments",
+      "confidence": "high"
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "high-risk",
+      "page": 12,
+      "quote_start": "The improvement of GAR over baselines is statistically significant",
+      "quote_end": "based on the NeurIPS experiment Beygelzimer et al. (2021).",
+      "locator": "Experiments, Table 3",
+      "confidence": "medium"
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "high-risk",
+      "page": 9,
+      "quote_start": "The prompts and other implementation details can be found",
+      "quote_end": "other implementation details can be found in the Appendix.",
+      "locator": "Experiments",
+      "confidence": "high"
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "addressed",
+      "page": 9,
+      "quote_start": "We compare our method with AI-Scientist Lu et al.",
+      "quote_end": "and AI-Review Chiang & Lee (2023).",
+      "locator": "Experiments",
+      "confidence": "medium"
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "partial",
+      "page": 10,
+      "quote_start": "In order to assess the quality of reviews generated",
+      "quote_end": "given 200 papers, each with two anonymous reviews.",
+      "locator": "Experiments, Section 5.1",
+      "confidence": "high"
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "partial",
+      "page": 11,
+      "quote_start": "To evaluate the effectiveness of our LLM-powered review system,",
+      "quote_end": "each dataset were utilized to initialize the memory module.",
+      "locator": "Experiments, Section 5.3",
+      "confidence": "high"
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "addressed",
+      "page": 12,
+      "quote_start": "Table 4: Ablation study of GAR on three datasets,",
+      "quote_end": "Line 6 highlights the performance without memory module.",
+      "locator": "Experiments, Table 4",
+      "confidence": "high"
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "partial",
+      "page": 17,
+      "quote_start": "The results, shown in Table 8, demonstrate that GPT-4o",
+      "quote_end": "mean score of 4.11 ± 0.10 on ICLR 2023.",
+      "locator": "Experiments, Section 5.11, Table 8",
+      "confidence": "medium"
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "not-addressed",
+      "page": 12,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Experiments, Table 3",
+      "confidence": "high"
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "not-addressed",
+      "page": 12,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Experiments, Table 3",
+      "confidence": "high"
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "unresolved",
+      "page": 18,
+      "quote_start": "Furthermore, we must question: Are we certain that these",
+      "quote_end": "providing an unfair advantage or skewing evaluations.",
+      "locator": "Discussion",
+      "confidence": "high"
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "not-justified",
+      "page": 11,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Experiments, Section 5.3",
+      "confidence": "high"
+    },
+    {
+      "signal": "effect-size",
+      "rating": "partial",
+      "page": 14,
+      "quote_start": "Pearson correlation coefficients were calculated to measure the alignment",
+      "quote_end": "the alignment of scores between human and LLM reviewers.",
+      "locator": "Experiments, Section 5.8, Figure 4",
+      "confidence": "medium"
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "not-addressed",
+      "page": 17,
+      "quote_start": "While GPT-4o exhibits significantly higher F1-score scores (t-test p",
+      "quote_end": "achieves similar performance but with a lower inference time.",
+      "locator": "Experiments, Section 5.12",
+      "confidence": "high"
+    },
+    {
+      "signal": "spin",
+      "rating": "not-addressed",
+      "page": 1,
+      "quote_start": "Beyond mere performance comparison, we conduct insightful experiments, such",
+      "quote_end": "impact of reviewer expertise and examining fairness in reviews.",
+      "locator": "Abstract",
+      "confidence": "low"
+    },
+    {
+      "signal": "study-type",
+      "rating": "exploratory",
+      "page": 2,
+      "quote_start": "We validate the framework through experiments comparing its performance",
+      "quote_end": "reviewer expertise levels and examining fairness in human reviews.",
+      "locator": "Introduction",
+      "confidence": "high"
+    }
+  ]
+}
+```

@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F12",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop calls the model an LLM but does not identify it as GPT-4.",
+      "reason": "All four quoted sentences are visible and confirm 1 false-positive acceptance and 4 false-negative rejections at the 7/3 thresholds, and 8 and 22, respectively, at the 6/4 thresholds."
+    }
+  ]
+}

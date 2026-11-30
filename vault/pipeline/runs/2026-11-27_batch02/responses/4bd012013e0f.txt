@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F11",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop refers to the model only as the LLM and does not identify it as GPT-4 (P5).",
+      "reason": "All four quoted sentences are visible and support the reported false-positive and false-negative counts at both sets of thresholds."
+    }
+  ]
+}

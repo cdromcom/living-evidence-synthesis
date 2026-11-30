@@ -1,0 +1,179 @@
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "quote": "Evaluators were tasked with selecting their preferred review between the two provided for each paper.",
+      "locator": "§5.1, p. 10",
+      "reason": "Pairwise preference measures perceived review quality and conference decisions provide a valid target for outcome prediction, but neither establishes that the feedback is technically correct or that the system identifies publication-worthy research."
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "high-risk",
+      "quote": "Are we certain that these papers are not already part of the LLMs’ training corpus?",
+      "locator": "§6, p. 18",
+      "reason": "The test papers are held out from the retrieval memory, but the study does not rule out prior model exposure to the public papers, reviews, or decisions, leaving a plausible alternative explanation for retrospective performance."
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "quote": "As a demonstration, the proposed method has been applied to major machine learning conferences",
+      "locator": "§6, p. 17",
+      "reason": "The study spans several foundation models and three conference datasets, but all datasets are from machine learning conferences and there is no prospective evaluation or test in another discipline."
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "high-risk",
+      "quote": "Human scores are based on the NeurIPS experiment Beygelzimer et al. (2021).",
+      "locator": "Table 3, p. 12",
+      "reason": "The paper reports a paired significance test against an external human benchmark without establishing what observations were paired, and leaves both the meaning of the reported ± values and the handling of multiple tests unclear."
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "high-risk",
+      "quote": "The prompts and other implementation details can be found in the Appendix.",
+      "locator": "§5, p. 9",
+      "reason": "The supplied preprint contains no appendix, and it does not provide the full prompts, study code, or exact benchmark splits needed to recreate the experiments."
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "partial",
+      "quote": "We compare our method with AI-Scientist Lu et al. (2024b), OpenReviewer Tyser et al. (2024), ReviewerGPT Liu & Shah (2023), and AI-Review Chiang & Lee (2023).",
+      "locator": "§5, p. 9",
+      "reason": "The paper includes several relevant model comparators and simple decision baselines, but the human decision benchmark is external and the baseline implementations are not described well enough to verify comparable evaluation conditions."
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "partial",
+      "quote": "The human reviews were obtained from OpenReview submissions.",
+      "locator": "§5.1, p. 10",
+      "reason": "Genuine human reviews are included in the preference comparison, but human evaluator expertise and agreement are not adequately documented, and the decision baseline is imported from a separate study."
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "partial",
+      "quote": "The remaining reviews (e.g., 2,797 for ICLR 23) in each dataset were utilized to initialize the memory module.",
+      "locator": "§5.3, p. 11",
+      "reason": "The paper describes a holdout for evaluating retrieval-based review but does not document a separate development set or how persona-selector training and tuning were kept separate from testing."
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "addressed",
+      "quote": "Ablation study of GAR on three datasets, each consisting of 1,000 papers.",
+      "locator": "Table 4, p. 12",
+      "reason": "The paper tests removal of the memory module and compares persona selection strategies, manuscript representations, and simulated expertise levels."
+    },
+    {
+      "signal": "prompt-engineering",
+      "rating": "partial",
+      "quote": "An example prompt block is provided below:",
+      "locator": "§3.3, p. 8",
+      "reason": "The paper supplies an illustrative prompt block and several prompt schemas, but not the complete prompts or the process used to develop and select them."
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "partial",
+      "quote": "all results reported are averaged over 20 independent runs to ensure reliability and robustness of the findings.",
+      "locator": "§5, p. 9",
+      "reason": "The main decision tables report means with ± values without defining those values, and the preference rankings do not report uncertainty."
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "not-addressed",
+      "quote": "Balanced Acc. ↑ F1 Score ↑",
+      "locator": "Table 3, p. 12",
+      "reason": "Balanced accuracy accounts for class imbalance and a random baseline provides context, but neither is a chance-corrected metric such as kappa."
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "not-addressed",
+      "quote": "The improvement of GAR over baselines is statistically significant (measured by student’s t-test at p < 0.05).",
+      "locator": "Table 3, p. 12",
+      "reason": "The paper reports significance across several comparisons but does not describe a multiplicity adjustment or another strategy for handling multiple tests."
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "unresolved",
+      "quote": "Are we certain that these papers are not already part of the LLMs’ training corpus?",
+      "locator": "§6, p. 18",
+      "reason": "The authors explicitly acknowledge possible pretraining contamination and provide no audit or clean prospective test to resolve it."
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "not-addressed",
+      "quote": "none",
+      "locator": "none",
+      "reason": "The paper reports sample sizes and run counts but no power analysis."
+    },
+    {
+      "signal": "effect-size",
+      "rating": "partial",
+      "quote": "Pearson correlation coefficients were calculated to measure the alignment of scores between human and LLM reviewers.",
+      "locator": "§5.8, p. 14",
+      "reason": "Pearson correlations and Bradley–Terry coefficients quantify association and preference, but the paper does not directly report effect estimates with uncertainty for its main acceptance-prediction comparisons."
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "not-addressed",
+      "quote": "The improvement of GAR over baselines is statistically significant (measured by student’s t-test at p < 0.05).",
+      "locator": "Table 3, p. 12",
+      "reason": "The paper reports significance thresholds, including p < 0.05 and p < 0.002, rather than exact p-values."
+    },
+    {
+      "signal": "spin",
+      "rating": "not-addressed",
+      "quote": "We then demonstrate the potential of generative reviewers to achieve human-level feedback and accurately predict acceptance outcomes.",
+      "locator": "§7, p. 19",
+      "reason": "The conclusion generalizes from review preferences and retrospective decision prediction to human-level feedback without directly establishing comparable technical correctness."
+    },
+    {
+      "signal": "registration",
+      "rating": "not-disclosed",
+      "quote": "none",
+      "locator": "none",
+      "reason": "No preregistration statement, identifier, or link is reported."
+    },
+    {
+      "signal": "protocol",
+      "rating": "not-disclosed",
+      "quote": "none",
+      "locator": "none",
+      "reason": "The methods describe the experiments, but no separate study protocol is identified or linked."
+    },
+    {
+      "signal": "ethical-approval",
+      "rating": "not-disclosed",
+      "quote": "none",
+      "locator": "none",
+      "reason": "The paper reports human evaluation and annotation but states neither ethics approval nor an exemption."
+    },
+    {
+      "signal": "funding-disclosure",
+      "rating": "not-disclosed",
+      "quote": "none",
+      "locator": "none",
+      "reason": "The authors’ affiliation is listed, but the paper does not state whether or how the study was funded."
+    },
+    {
+      "signal": "coi-disclosure",
+      "rating": "not-disclosed",
+      "quote": "none",
+      "locator": "none",
+      "reason": "No conflict-of-interest declaration is provided."
+    },
+    {
+      "signal": "code-check",
+      "rating": "not-addressed",
+      "quote": "none",
+      "locator": "none",
+      "reason": "The paper does not share its analysis code or report that it was independently checked."
+    },
+    {
+      "signal": "data-repo-check",
+      "rating": "partial",
+      "quote": "The paper and review dataset for this simulation is sourced from OpenReview and includes submissions from conferences such as ICLR.",
+      "locator": "§4, p. 9",
+      "reason": "OpenReview is identified as the source repository, but the paper does not archive the exact evaluation splits, processed data, or human judgments."
+    }
+  ]
+}

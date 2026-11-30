@@ -1,0 +1,32 @@
+{
+  "ratings": [
+    {
+      "signal": "baseline-adequacy",
+      "rating": "partial",
+      "quote": "Using title and abstract as the evidence is considered the baseline.",
+      "locator": "§3.3.3 Citation accuracy classification, p. 5",
+      "reason": "The title-and-abstract baseline provides a useful retrieval comparison, but the main classification results lack a majority-class baseline, and GPT-based models receive only five evidence sentences while the best MultiVerS model receives twenty."
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "not-addressed",
+      "quote": "For citation accuracy classification, we report both micro- and macro-averaged results.",
+      "locator": "§2.6 Model evaluation, p. 5",
+      "reason": "The imbalanced classification task is evaluated with precision, recall, and F1 rather than a chance-corrected metric; Cohen’s kappa is used only for annotator agreement."
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "partial",
+      "quote": "In experiments using the top 20 sentences along with annotated evidence, annotated sentences are only used in training.",
+      "locator": "§3.3.3 Citation accuracy classification, p. 5",
+      "reason": "The paper restricts annotated evidence to training in that experiment and draws prompt demonstrations from the training set, but it does not establish whether citing or reference articles overlap across splits."
+    },
+    {
+      "signal": "spin",
+      "rating": "addressed",
+      "quote": "While the performance of the models are not yet high for practical use, with further improvements, such models could help authors in improving their citation practices and journals in scrutinizing submitted manuscripts more effectively for citation integrity errors.",
+      "locator": "§5 Conclusions, p. 7",
+      "reason": "The abstract acknowledges weak performance on erroneous citations, and the conclusion makes practical usefulness conditional on further improvement rather than claiming it was demonstrated."
+    }
+  ]
+}

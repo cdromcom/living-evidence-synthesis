@@ -1,0 +1,68 @@
+{"nodes": [
+  {
+    "id": "E-F6",
+    "type": "EVD",
+    "source_id": "F6",
+    "tier": "primary",
+    "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+    "supports_EVD": [],
+    "statement": "Fine-tuned PubMedBERT identified citation context in biomedical research reports from the citation integrity corpus worse than a simple citing-sentence baseline (F1 score = 0.93 vs. 0.94, precision = 0.97 vs. 1.00, recall = 0.90 vs. 0.90).",
+    "quote": "The baseline method (simply labeling the citance as the citation context) yields perfect precision, because citation context always includes the citance, and leads to our best results (0.94 F1). Fine-tuned PubMedBERT model was unable to improve on this simple baseline due to lower precision.",
+    "page": "5"
+  },
+  {
+    "id": "E-F7",
+    "type": "EVD",
+    "source_id": "F7",
+    "tier": "primary",
+    "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+    "supports_EVD": [],
+    "statement": "GPT-3.5-turbo with 5-shot in-context learning identified citation context in biomedical research reports from the citation integrity corpus worse than a simple citing-sentence baseline (F1 score = 0.89).",
+    "quote": "An additional experiment of 5-shot in-context learning with GPT-3.5-turbo also did not improve results over baseline (0.89 F1 score).",
+    "page": "6"
+  },
+  {
+    "id": "E-F8",
+    "type": "EVD",
+    "source_id": "F8",
+    "tier": "primary",
+    "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+    "supports_EVD": [],
+    "statement": "BM25 with MonoT5 missed nearly half of human-annotated evidence sentences in biomedical research reports from the citation integrity corpus across query types (recall at 20 = 0.53 to 0.55, mean reciprocal rank = 0.31 to 0.33).",
+    "quote": "The results show that even with top-20 sentence retrieval, almost half of the sentences annotated as relevant were missed. Using different queries did not have a significant impact on the retrieval results, although using the full context performs slightly better.",
+    "page": "5"
+  },
+  {
+    "id": "E-F9",
+    "type": "EVD",
+    "source_id": "F9",
+    "tier": "primary",
+    "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+    "supports_EVD": [],
+    "statement": "For citation accuracy in biomedical research reports, few-shot GPT-4 beat top-20 MultiVerS on micro-F1 (0.65 vs. 0.59, McNemar's test p <= 0.05) and baseline (0.56, p <= 0.001) but lagged on macro-F1 (0.45 vs. 0.52); GPT-3.5-turbo scored 0.57.",
+    "quote": "GPT-4 and the baseline MultiVerS and the best MultiVers\nmodel (top-20) were statistically significant (McNemar’s test:\nP ≤ :001 and P ≤ :05, respectively). The differences between\nGPT-3.5-turbo and the MultiverS models were not statisti­\ncally significant.",
+    "page": "6"
+  },
+  {
+    "id": "E-F11",
+    "type": "EVD",
+    "source_id": "F11",
+    "tier": "primary",
+    "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+    "supports_EVD": [],
+    "statement": "GPT-3.5-turbo-0613 with four-shot chain-of-thought prompting judged citation accuracy in biomedical research reports with no significant difference from MultiVerS (micro-F1 = 0.57, macro-F1 = 0.38, inaccurate F1 = 0.05).",
+    "quote": "The differences between GPT-3.5-turbo and the MultiverS models were not statistically significant.",
+    "page": "6"
+  },
+  {
+    "id": "E-F12",
+    "type": "EVD",
+    "source_id": "F12",
+    "tier": "primary",
+    "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+    "supports_EVD": [],
+    "statement": "GPT-4 with four-shot prompting judged citation accuracy in biomedical research reports differently from baseline and top-20 MultiVerS (McNemar's test p <= 0.001, p <= 0.05; micro-F1 = 0.65, accurate F1 = 0.80, inaccurate F1 = 0.09).",
+    "quote": "GPT-4 has a strong performance with 0.80 F1 score and 0.90 recall. However, these models perform poorly on the NOT_ACCURATE category, identifying only a few cases of this category leading to very low recall and F1. The performance differences between GPT-4 and the baseline MultiVerS and the best MultiVers model (top-20) were statistically significant (McNemar's test: P <= .001 and P <= .05, respectively).",
+    "page": "6"
+  }
+]}

@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F16",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "Dataset column headers, GAR context, the human-likeness scale, and GPT-4o's role as judge.",
+      "reason": "All 15 scores and their uncertainty values match the quoted rows in column order, with GPT-4o first and GPT-4o-mini second in each column."
+    }
+  ]
+}

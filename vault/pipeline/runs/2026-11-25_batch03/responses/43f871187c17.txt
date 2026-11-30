@@ -1,0 +1,192 @@
+{
+  "findings": [
+    {
+      "id": "F8",
+      "found": true,
+      "P": "Held-out research ideas with expert consensus novelty labels.",
+      "I": "Zero-shot novelty classification with the prompt refined using Anthropic’s prompt generator.",
+      "C": "The original zero-shot prompt, evaluated against the same expert labels.",
+      "O": "Accuracy, precision, recall, and F1.",
+      "S": "Held-out prompt benchmark on the expert-annotated dataset.",
+      "T": "Not reported",
+      "statement": "The refined zero-shot prompt achieved 0.68 accuracy, 0.70 precision, 0.64 recall, and 0.64 F1. The original zero-shot prompt achieved 0.68 accuracy, 0.76 precision, 0.64 recall, and 0.65 F1.",
+      "numbers": [
+        {"label": "Refined zero-shot accuracy", "value": "0.68", "unit": "proportion", "printed_page": "102", "pdf_page": 7, "table_or_figure": "Table 1", "row": "+ improved prompt using Anthropic prompt generator", "column": "Accuracy"},
+        {"label": "Refined zero-shot precision", "value": "0.70", "unit": "proportion", "printed_page": "102", "pdf_page": 7, "table_or_figure": "Table 1", "row": "+ improved prompt using Anthropic prompt generator", "column": "Precision"},
+        {"label": "Refined zero-shot recall", "value": "0.64", "unit": "proportion", "printed_page": "102", "pdf_page": 7, "table_or_figure": "Table 1", "row": "+ improved prompt using Anthropic prompt generator", "column": "Recall"},
+        {"label": "Refined zero-shot F1", "value": "0.64", "unit": "unitless", "printed_page": "102", "pdf_page": 7, "table_or_figure": "Table 1", "row": "+ improved prompt using Anthropic prompt generator", "column": "F1"},
+        {"label": "Original zero-shot accuracy", "value": "0.68", "unit": "proportion", "printed_page": "102", "pdf_page": 7, "table_or_figure": "Table 1", "row": "Zero Shot", "column": "Accuracy"},
+        {"label": "Original zero-shot precision", "value": "0.76", "unit": "proportion", "printed_page": "102", "pdf_page": 7, "table_or_figure": "Table 1", "row": "Zero Shot", "column": "Precision"},
+        {"label": "Original zero-shot recall", "value": "0.64", "unit": "proportion", "printed_page": "102", "pdf_page": 7, "table_or_figure": "Table 1", "row": "Zero Shot", "column": "Recall"},
+        {"label": "Original zero-shot F1", "value": "0.65", "unit": "unitless", "printed_page": "102", "pdf_page": 7, "table_or_figure": "Table 1", "row": "Zero Shot", "column": "F1"}
+      ],
+      "spans": [
+        {"text": "Zero Shot Setting", "pdf_page": 7},
+        {"text": "+ improved prompt using Anthropic prompt generator          0.68        0.70     0.64   0.64", "pdf_page": 7},
+        {"text": "Table 1: Experimental Results using gpt-4o on expert-annotated dataset.", "pdf_page": 7}
+      ],
+      "notes": "The outcome metadata does not uniquely identify a Table 1 row. F8 is interpreted as the zero-shot comparison, and both zero-shot rows are reported."
+    },
+    {
+      "id": "F13",
+      "found": true,
+      "P": "Held-out research ideas with expert consensus novelty labels.",
+      "I": "TextGRAD prompt-optimization setting using the idea, most relevant papers, and class.",
+      "C": "The starting prompt before TextGRAD optimization.",
+      "O": "Accuracy, precision, recall, and F1.",
+      "S": "Held-out prompt benchmark with a separate training and validation split for optimization.",
+      "T": "Not reported",
+      "statement": "The TextGRAD setting achieved 0.78 accuracy, 0.76 precision, 0.76 recall, and 0.76 F1. None of the optimized prompts improved on the starting prompt.",
+      "numbers": [
+        {"label": "Accuracy", "value": "0.78", "unit": "proportion", "printed_page": "102", "pdf_page": 7, "table_or_figure": "Table 1", "row": "TextGRAD — with idea, most relevant papers, class", "column": "Accuracy"},
+        {"label": "Precision", "value": "0.76", "unit": "proportion", "printed_page": "102", "pdf_page": 7, "table_or_figure": "Table 1", "row": "TextGRAD — with idea, most relevant papers, class", "column": "Precision"},
+        {"label": "Recall", "value": "0.76", "unit": "proportion", "printed_page": "102", "pdf_page": 7, "table_or_figure": "Table 1", "row": "TextGRAD — with idea, most relevant papers, class", "column": "Recall"},
+        {"label": "F1", "value": "0.76", "unit": "unitless", "printed_page": "102", "pdf_page": 7, "table_or_figure": "Table 1", "row": "TextGRAD — with idea, most relevant papers, class", "column": "F1"}
+      ],
+      "spans": [
+        {"text": "TextGRAD\n       - with idea, most relevant papers, class                    0.78        0.76     0.76   0.76", "pdf_page": 7},
+        {"text": "The final test accuracy was\n         0.78125, showing that none of the optimized prompts (1 to 12) improved over the original.", "pdf_page": 16}
+      ],
+      "notes": "Table 1 gives the rounded accuracy reported here. The Figure 5 caption gives the same result at greater precision, reported in F28."
+    },
+    {
+      "id": "F15",
+      "found": true,
+      "P": "Held-out research ideas with expert consensus novelty labels.",
+      "I": "Idea Novelty Checker with expert-labeled in-context examples containing the idea, most relevant papers, class, and reasoning.",
+      "C": "Other novelty-checker prompt configurations evaluated with the same fixed set of relevant papers for each test idea.",
+      "O": "Accuracy, precision, recall, F1, and Cohen’s kappa.",
+      "S": "Held-out comparison of novelty-checker prompts against expert consensus.",
+      "T": "Not reported",
+      "statement": "The full expert-labeled example configuration achieved 0.81 accuracy, 0.84 precision, 0.78 recall, 0.79 F1, and 0.59 Cohen’s kappa.",
+      "numbers": [
+        {"label": "Accuracy", "value": "0.81", "unit": "proportion", "printed_page": "102", "pdf_page": 7, "table_or_figure": "Table 1", "row": "Expert Labeled Examples — with idea, most relevant papers, class, reasoning", "column": "Accuracy"},
+        {"label": "Precision", "value": "0.84", "unit": "proportion", "printed_page": "102", "pdf_page": 7, "table_or_figure": "Table 1", "row": "Expert Labeled Examples — with idea, most relevant papers, class, reasoning", "column": "Precision"},
+        {"label": "Recall", "value": "0.78", "unit": "proportion", "printed_page": "102", "pdf_page": 7, "table_or_figure": "Table 1", "row": "Expert Labeled Examples — with idea, most relevant papers, class, reasoning", "column": "Recall"},
+        {"label": "F1", "value": "0.79", "unit": "unitless", "printed_page": "102", "pdf_page": 7, "table_or_figure": "Table 1", "row": "Expert Labeled Examples — with idea, most relevant papers, class, reasoning", "column": "F1"},
+        {"label": "Cohen’s kappa", "value": "0.59", "unit": "unitless", "printed_page": "102", "pdf_page": 7, "table_or_figure": "Table 1", "row": "Expert Labeled Examples — with idea, most relevant papers, class, reasoning", "column": "Cohen Kappa"}
+      ],
+      "spans": [
+        {"text": "Expert Labeled Examples", "pdf_page": 7},
+        {"text": "- with idea, most relevant papers, class, reasoning         0.81        0.84     0.78   0.79       0.59", "pdf_page": 7}
+      ],
+      "notes": "These are prompt-comparison results with the literature set held fixed, not end-to-end pipeline results."
+    },
+    {
+      "id": "F17",
+      "found": true,
+      "P": "Held-out research ideas with expert consensus novelty labels.",
+      "I": "AI Researcher novelty-checker prompt run with GPT-4o.",
+      "C": "Idea Novelty Checker and other prompts evaluated on the same test ideas and fixed relevant-paper sets.",
+      "O": "Accuracy, precision, recall, F1, and Cohen’s kappa.",
+      "S": "Held-out comparison of novelty-checker prompts against expert consensus.",
+      "T": "Not reported",
+      "statement": "The GPT-4o version of the AI Researcher prompt achieved 0.78 accuracy, 0.81 precision, 0.74 recall, 0.75 F1, and 0.52 Cohen’s kappa.",
+      "numbers": [
+        {"label": "Accuracy", "value": "0.78", "unit": "proportion", "printed_page": "102", "pdf_page": 7, "table_or_figure": "Table 1", "row": "AI Researcher — GPT-4 O", "column": "Accuracy"},
+        {"label": "Precision", "value": "0.81", "unit": "proportion", "printed_page": "102", "pdf_page": 7, "table_or_figure": "Table 1", "row": "AI Researcher — GPT-4 O", "column": "Precision"},
+        {"label": "Recall", "value": "0.74", "unit": "proportion", "printed_page": "102", "pdf_page": 7, "table_or_figure": "Table 1", "row": "AI Researcher — GPT-4 O", "column": "Recall"},
+        {"label": "F1", "value": "0.75", "unit": "unitless", "printed_page": "102", "pdf_page": 7, "table_or_figure": "Table 1", "row": "AI Researcher — GPT-4 O", "column": "F1"},
+        {"label": "Cohen’s kappa", "value": "0.52", "unit": "unitless", "printed_page": "102", "pdf_page": 7, "table_or_figure": "Table 1", "row": "AI Researcher — GPT-4 O", "column": "Cohen Kappa"}
+      ],
+      "spans": [
+        {"text": "AI Researcher (Si et al., 2024)", "pdf_page": 7},
+        {"text": "- GPT-4 O                                                   0.78        0.81     0.74   0.75       0.52", "pdf_page": 7}
+      ],
+      "notes": "The paper compared the AI Researcher prompt, not the full AI Researcher system. The prose’s relative agreement comparison is consistent with the kappa values, not with the accuracy values."
+    },
+    {
+      "id": "F19",
+      "found": true,
+      "P": "The not-novel ablation set, drawn from expert-labeled test ideas and published NLP papers.",
+      "I": "The complete system: keyword and snippet retrieval, embedding filtering, and facet-based RankGPT reranking.",
+      "C": "General relevance RankGPT, embedding filtering alone, snippet retrieval alone, and keyword retrieval alone.",
+      "O": "Accuracy of predicting “not novel” on the not-novel ablation set.",
+      "S": "Component ablation study restricted to not-novel cases.",
+      "T": "Not reported",
+      "statement": "The complete system correctly predicted “not novel” on 89.66% of cases in the ablation set.",
+      "numbers": [
+        {"label": "Accuracy of predicting not novel", "value": "89.66", "unit": "%", "printed_page": "102", "pdf_page": 7, "table_or_figure": "Table 2", "row": "Complete System", "column": "Accuracy"}
+      ],
+      "spans": [
+        {"text": "Table 2: Accuracy of predicting “not novel”.", "pdf_page": 7},
+        {"text": "Complete System         89.66%", "pdf_page": 7}
+      ],
+      "notes": "This is accuracy on the not-novel ablation set, not overall accuracy on the mixed-label test set in Table 1."
+    },
+    {
+      "id": "F24",
+      "found": true,
+      "P": "Top-10 paper rankings for ideas in the ablation study.",
+      "I": "General relevance RankGPT reranking after the same retrieval and embedding-filtering steps.",
+      "C": "The complete system’s top-10 ranking with facet-based RankGPT.",
+      "O": "Mean top-10 paper overlap and mean absolute rank shift among overlapping papers.",
+      "S": "Paired comparison of rankings from an ablation variant and the complete system.",
+      "T": "Not reported",
+      "statement": "General relevance RankGPT shared a mean of 7.97 papers with the complete system’s top-10 lists. The overlapping papers shifted by a mean of 0.67 rank positions.",
+      "numbers": [
+        {"label": "Mean top-10 paper overlap", "value": "7.97", "unit": "papers", "printed_page": "103", "pdf_page": 8, "table_or_figure": "Table 3", "row": "Relevance RankGPT", "column": "Overlap (↑)"},
+        {"label": "Mean absolute rank shift", "value": "0.67", "unit": "rank positions", "printed_page": "103", "pdf_page": 8, "table_or_figure": "Table 3", "row": "Relevance RankGPT", "column": "Rank Shift (↓)"}
+      ],
+      "spans": [
+        {"text": "Relevance RankGPT         7.97            0.67", "pdf_page": 8},
+        {"text": "Rank Shift measures        instructions also influenced accuracy, suggesting", "pdf_page": 8}
+      ],
+      "notes": "Table 3 reports higher overlap than the prose’s approximate description of how many papers differ. The table values are used."
+    },
+    {
+      "id": "F25",
+      "found": true,
+      "P": "Top-10 paper rankings for ideas in the ablation study.",
+      "I": "Embedding-based filtering without an LLM reranker.",
+      "C": "The complete system’s top-10 ranking with facet-based RankGPT.",
+      "O": "Mean top-10 paper overlap and mean absolute rank shift among overlapping papers.",
+      "S": "Paired comparison of rankings from an ablation variant and the complete system.",
+      "T": "Not reported",
+      "statement": "Embedding filtering shared a mean of 7.93 papers with the complete system’s top-10 lists. The overlapping papers shifted by a mean of 0.84 rank positions.",
+      "numbers": [
+        {"label": "Mean top-10 paper overlap", "value": "7.93", "unit": "papers", "printed_page": "103", "pdf_page": 8, "table_or_figure": "Table 3", "row": "Embedding Filtering", "column": "Overlap (↑)"},
+        {"label": "Mean absolute rank shift", "value": "0.84", "unit": "rank positions", "printed_page": "103", "pdf_page": 8, "table_or_figure": "Table 3", "row": "Embedding Filtering", "column": "Rank Shift (↓)"}
+      ],
+      "spans": [
+        {"text": "Embedding Filtering       7.93            0.84", "pdf_page": 8},
+        {"text": "among overlapping papers).", "pdf_page": 8}
+      ],
+      "notes": "Table 3 reports higher overlap than the prose’s approximate description of how many papers differ. The table values are used."
+    },
+    {
+      "id": "F28",
+      "found": true,
+      "P": "Research ideas in the expert-annotated novelty dataset, evaluated on separate validation and test splits.",
+      "I": "Successive TextGRAD-generated novelty-classification prompts.",
+      "C": "The original starting prompt.",
+      "O": "Validation accuracy by prompt iteration and final held-out test accuracy.",
+      "S": "Prompt optimization and sensitivity experiment with separate training, validation, and test sets.",
+      "T": "Not reported",
+      "statement": "The starting prompt had 0.8 validation accuracy, and no displayed optimized prompt reached that value. The final held-out test accuracy was 0.78125, and the paper reports that none of the optimized prompts improved on the original.",
+      "numbers": [
+        {"label": "Starting prompt validation accuracy", "value": "0.8", "unit": "proportion", "printed_page": "111", "pdf_page": 16, "table_or_figure": "Figure 5", "row": "Starting Prompt", "column": "Validation Accuracy"},
+        {"label": "Prompt 1 validation accuracy", "value": "0", "unit": "proportion", "printed_page": "111", "pdf_page": 16, "table_or_figure": "Figure 5", "row": "1", "column": "Validation Accuracy"},
+        {"label": "Prompt 2 validation accuracy", "value": "0.7", "unit": "proportion", "printed_page": "111", "pdf_page": 16, "table_or_figure": "Figure 5", "row": "2", "column": "Validation Accuracy"},
+        {"label": "Prompt 3 validation accuracy", "value": "0", "unit": "proportion", "printed_page": "111", "pdf_page": 16, "table_or_figure": "Figure 5", "row": "3", "column": "Validation Accuracy"},
+        {"label": "Prompt 4 validation accuracy", "value": "0.7", "unit": "proportion", "printed_page": "112", "pdf_page": 17, "table_or_figure": "Figure 6", "row": "4", "column": "Validation Accuracy"},
+        {"label": "Prompt 5 validation accuracy", "value": "0", "unit": "proportion", "printed_page": "112", "pdf_page": 17, "table_or_figure": "Figure 6", "row": "5", "column": "Validation Accuracy"},
+        {"label": "Prompt 6 validation accuracy", "value": "Not reported", "unit": "proportion", "printed_page": "112", "pdf_page": 17, "table_or_figure": "Figure 6", "row": "6 (omitted)", "column": "Validation Accuracy"},
+        {"label": "Prompt 7 validation accuracy", "value": "0.3", "unit": "proportion", "printed_page": "112", "pdf_page": 17, "table_or_figure": "Figure 6", "row": "7", "column": "Validation Accuracy"},
+        {"label": "Prompt 8 validation accuracy", "value": "0", "unit": "proportion", "printed_page": "112", "pdf_page": 17, "table_or_figure": "Figure 6", "row": "8", "column": "Validation Accuracy"},
+        {"label": "Prompt 9 validation accuracy", "value": "0.6", "unit": "proportion", "printed_page": "113", "pdf_page": 18, "table_or_figure": "Figure 7", "row": "9", "column": "Validation Accuracy"},
+        {"label": "Prompt 10 validation accuracy", "value": "0.6", "unit": "proportion", "printed_page": "113", "pdf_page": 18, "table_or_figure": "Figure 7", "row": "10", "column": "Validation Accuracy"},
+        {"label": "Prompt 11 validation accuracy", "value": "0.6", "unit": "proportion", "printed_page": "113", "pdf_page": 18, "table_or_figure": "Figure 7", "row": "11", "column": "Validation Accuracy"},
+        {"label": "Prompt 12 validation accuracy", "value": "0.5", "unit": "proportion", "printed_page": "113", "pdf_page": 18, "table_or_figure": "Figure 7", "row": "12", "column": "Validation Accuracy"},
+        {"label": "Final test accuracy", "value": "0.78125", "unit": "proportion", "printed_page": "111", "pdf_page": 16, "table_or_figure": "Figure 5", "row": "Caption", "column": "Not applicable"}
+      ],
+      "spans": [
+        {"text": "The final test accuracy was\n         0.78125, showing that none of the optimized prompts (1 to 12) improved over the original.", "pdf_page": 16},
+        {"text": "Figure 6: contd. TextGrad Prompt Optimisation.", "pdf_page": 17},
+        {"text": "Figure 7: contd. TextGrad Prompt Optimisation.", "pdf_page": 18},
+        {"text": "prompt 9 (accuracy = 0.6) include instructions", "pdf_page": 8}
+      ],
+      "notes": "Although the Figure 5 title refers to test accuracy trends, the per-prompt column is labeled Validation Accuracy. The final test accuracy is stated separately in the caption. Figure 6 skips prompt 6, and no value for it is reported on the neighboring pages."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+```json
+{"checks": [{"id": "F12", "whole_quote": true, "quote_matches": true, "numbers_match": false, "direction_right": true, "overall": "cannot_verify", "unseen": "Mapping of each value to checklist items 1c, 3a, 3b, 3c, 4a, 4b, 4c; that the setting is NeurIPS 2022 and the model is GPT-4", "reason": "The crop shows only the highlighted Overall row, which matches the quote: 16 item values plus 0.87 overall, a minimum of 0.63, then 0.64, and 1 in five places. But the column header is cut off, so it cannot confirm which items hold 0.63, 0.64 and the five 1s, and the finding's specific item attributions cannot be checked. Sol's 'supplied column order' is not visible in the crop."}]}
+```
+
+**Decision: cannot_verify, not pass.**
+
+- **What the crop confirms:** the quote matches. The row has 16 values. The lowest is 0.63, the next lowest is 0.64, and 1 appears exactly five times (columns 2, 6, 9, 10 and 11). So the range and the count support the finding.
+- **What it cannot confirm:** the finding names specific items (3c = 0.63, 3a = 0.64, and 1c, 3b, 4a, 4b, 4c = 1.00). Those labels come from the table header, which is outside the crop. Assigning values to columns is part of what `numbers_match` must check, and here the crop itself prevents that check.
+- **Why this matters:** the attribution is not automatically safe. If the columns are ordered 1a–1d, then 3a–3d, the 3a, 3b, 3c and 4a–4c labels would fit. But column 2 (1b) would hold a 1, and 1c would be 0.89, which contradicts the finding.
+- **Fix:** recrop to include the header row, then recheck.

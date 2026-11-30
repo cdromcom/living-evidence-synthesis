@@ -1,0 +1,31 @@
+```json
+{"ratings": [
+{"signal": "construct-validity", "rating": "some-concerns", "page": 5, "quote_start": "Agreement was lower on evidence sentence and accuracy label annotations,", "quote_end": "in the second; accuracy labels: 0.18–0.31).", "locator": "Results, 3.2 Inter-annotator agreement"},
+{"signal": "internal-validity", "rating": "some-concerns", "page": 5, "quote_start": "GPT models use the top five sentences only, due to", "quote_end": "computational costs of longer evidence segments.", "locator": "Results, 3.3.3 Citation accuracy classification"},
+{"signal": "external-validity", "rating": "some-concerns", "page": 7, "quote_start": "We excluded cases in which the relevant evidence was in", "quote_end": "Supplementary Material, which is fairly common.", "locator": "Discussion, 4.3 Limitations"},
+{"signal": "statistical-rigor", "rating": "some-concerns", "page": 5, "quote_start": "We assess whether the performance differences between the baseline", "quote_end": "models are statistically significant using McNemar’s test.", "locator": "Methods, 2.6 Model evaluation"},
+{"signal": "reproducibility", "rating": "some-concerns", "page": 4, "quote_start": "We evaluated two LLMs from OpenAI (GPT-3.5-turbo-0613 and", "quote_end": "GPT-4) for citation accuracy classification.", "locator": "Methods, 2.5.4 In-context learning"},
+{"signal": "baseline-adequacy", "rating": "addressed", "page": 5, "quote_start": "The results for MultiVerS-based end-to-end models using", "quote_end": "GPT-based approach are presented in Table 4.", "locator": "Results, 3.3.3, Table 4"},
+{"signal": "human-baseline", "rating": "partial", "page": 3, "quote_start": "Annotators were graduate and undergraduate students in life sciences", "quote_end": "with experience in reading life sciences papers.", "locator": "Methods, 2.3 Corpus annotation"},
+{"signal": "train-dev-test", "rating": "partial", "page": 4, "quote_start": "For our baseline experiments, we used our training set", "quote_end": "MultiVerS model trained on HealthVER (Sarrouti et al. 2021).", "locator": "Methods, 2.5.3"},
+{"signal": "ablation-experiments", "rating": "addressed", "page": 5, "quote_start": "The results for MultiVerS-based end-to-end models using", "quote_end": "GPT-based approach are presented in Table 4.", "locator": "Results, 3.3.3, Tables 3 and 4"},
+{"signal": "prompt-engineering", "rating": "partial", "page": 7, "quote_start": "However, we only experimented with slight variations on", "quote_end": "focusing on NOT_ACCURATE, could yield better results.", "locator": "Discussion, 4.2 NLP models"},
+{"signal": "confidence-intervals", "rating": "not-addressed", "page": null, "quote_start": "none", "quote_end": "", "locator": "Results, Tables 2-4"},
+{"signal": "chance-corrected-metrics", "rating": "partial", "page": 4, "quote_start": "Cohen’s kappa (κ) was used for all tasks, and", "quote_end": "average pairwise agreement between annotators was calculated.", "locator": "Methods, 2.4 Inter-annotator agreement calculation"},
+{"signal": "multiple-comparisons", "rating": "not-addressed", "page": null, "quote_start": "none", "quote_end": "", "locator": "Methods, 2.6 Model evaluation"},
+{"signal": "data-leakage", "rating": "not-addressed", "page": null, "quote_start": "none", "quote_end": "", "locator": "Methods, 2.5"},
+{"signal": "statistical-power", "rating": "not-addressed", "page": null, "quote_start": "none", "quote_end": "", "locator": "Methods"},
+{"signal": "effect-size", "rating": "partial", "page": 7, "quote_start": "Using gold evidence sentences (oracle in Table 4) yields", "quote_end": "points higher micro- and macro-F1, respectively.", "locator": "Discussion, 4.2 NLP models"},
+{"signal": "exact-p-values", "rating": "partial", "page": 6, "quote_start": "The performance differences between GPT-4 and the baseline MultiVerS", "quote_end": "P≤:001 and P≤:05, respectively).", "locator": "Results, 3.3.3"},
+{"signal": "spin", "rating": "partial", "page": 7, "quote_start": "Among two generative LLMs we experimented with,", "quote_end": "GPT-4 performed significantly better than GPT-3.5-turbo.", "locator": "Discussion, 4.2 NLP models"},
+{"signal": "sample-size-estimation", "rating": "not-done", "page": null, "quote_start": "none", "quote_end": "", "locator": "Methods, 2.1 Data collection"},
+{"signal": "study-type", "rating": "exploratory", "page": 2, "quote_start": "In this article, we pose the question of whether natural language", "quote_end": "problem of inaccurate citations in a scalable manner.", "locator": "Introduction"},
+{"signal": "registration", "rating": "not-disclosed", "page": null, "quote_start": "none", "quote_end": "", "locator": "Whole paper"},
+{"signal": "protocol", "rating": "not-disclosed", "page": null, "quote_start": "none", "quote_end": "", "locator": "Whole paper"},
+{"signal": "ethical-approval", "rating": "not-applicable", "page": null, "quote_start": "none", "quote_end": "", "locator": "Whole paper"},
+{"signal": "funding-disclosure", "rating": "disclosed", "page": 8, "quote_start": "This study was supported by the Office of Research Integrity", "quote_end": "(HHS) (grant number: ORIIR220073).", "locator": "Funding"},
+{"signal": "coi-disclosure", "rating": "disclosed", "page": 7, "quote_start": "Conflict of interest", "quote_end": "No competing interest is declared.", "locator": "Conflict of interest"},
+{"signal": "code-check", "rating": "partial", "page": 1, "quote_start": "We make the corpus and the best-performing NLP model", "quote_end": "ScienceNLP-Lab/Citation-Integrity/.", "locator": "Abstract, Availability and implementation"},
+{"signal": "data-repo-check", "rating": "addressed", "page": 1, "quote_start": "We make the corpus and the best-performing NLP model", "quote_end": "ScienceNLP-Lab/Citation-Integrity/.", "locator": "Abstract, Availability and implementation"}
+]}
+```

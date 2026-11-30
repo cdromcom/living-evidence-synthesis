@@ -1,0 +1,8 @@
+```json
+{
+  "who_is_right": "unclear",
+  "failure_type": "rating_defensible_quote_weak",
+  "reason": "The quote says only that 'Details on LLM queries, prompt engineering... can be found the Supplementary Methods', which points to documentation elsewhere but does not itself show any prompt-engineering content, so 'addressed' may be correct but cannot be confirmed from this sentence.",
+  "fix": "Replace the quote with the Supplementary Methods text that describes the prompts or prompt development, or pass the Supplementary Methods to the verifier, and downgrade the rating if that text is not available."
+}
+```

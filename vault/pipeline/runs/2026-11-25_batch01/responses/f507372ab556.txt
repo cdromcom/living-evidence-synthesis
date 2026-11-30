@@ -1,0 +1,13 @@
+{
+  "checks": [
+    {
+      "id": "F4",
+      "whole_quote": true,
+      "quote_matches": false,
+      "table_or_figure_supports": true,
+      "supports_statement": false,
+      "overall": "fail",
+      "reason": "All quoted spans are visible and Table 3 supports the stated agreement and deferral rates, including 18% for PRECIS-2 at 5/9, but that quoted row is not highlighted, the crop does not show individual-LLM baselines, and overlapping confidence intervals do not establish statistical equivalence to Human Rater 1."
+    }
+  ]
+}

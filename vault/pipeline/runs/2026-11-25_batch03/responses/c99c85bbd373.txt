@@ -1,0 +1,360 @@
+{
+  "critiques": [
+    {
+      "draft": "A",
+      "node": "E-F28",
+      "problem": "The statement does not give the optimized prompts' validation results, so the juxtaposition of 0.80 validation accuracy and 0.78 test accuracy can read as a comparison on the same split. The quote gives the exact test result but does not substantiate the starting validation value.",
+      "evidence": "F28.numbers separates starting validation accuracy (0.8), displayed optimized validation accuracies (0 to 0.7), and final test accuracy (0.78125). Its Figure 5 caption span reports the test value.",
+      "severity": "major"
+    },
+    {
+      "draft": "A",
+      "node": "E-F6",
+      "problem": "The headline result omits the 32-idea sample, the fixed set of 10 papers per idea, and the 15-example setup. It also drops precision and recall, although both appear in the quoted row.",
+      "evidence": "F6.P, F6.I, and F6.numbers: 32 ideas, fixed top 10 papers, 15 expert-labeled examples, precision 0.84, and recall 0.78.",
+      "severity": "major"
+    },
+    {
+      "draft": "A",
+      "node": "E-F15",
+      "problem": "The statement omits accuracy and does not say the comparison tested only the novelty prompt on fixed papers, not the full AI Scientist system.",
+      "evidence": "F15.P, F15.S, F15.notes, and Table 1 on p. 102: 32 ideas, fixed top 10 papers, prompt-only comparison, and accuracy 0.47.",
+      "severity": "major"
+    },
+    {
+      "draft": "A",
+      "node": "E-F17",
+      "problem": "The statement omits accuracy and the fixed-paper design, which limits the comparison to the novelty prompts rather than the full retrieval systems.",
+      "evidence": "F17.P, F17.S, F17.notes, and Table 1 on p. 102: 32 ideas, fixed top 10 papers, prompt-only comparison, and accuracy 0.78.",
+      "severity": "major"
+    },
+    {
+      "draft": "A",
+      "node": "E-F19",
+      "problem": "The statement calls 89.66% accuracy without naming the outcome in the metric. Every item was treated as not novel, so this is the correct-label rate for that class, not overall binary accuracy.",
+      "evidence": "F19.P and F19.O define the 58-item sample and the outcome as accuracy of predicting 'not novel'; Table 2 on p. 102 gives 89.66%.",
+      "severity": "major"
+    },
+    {
+      "draft": "A",
+      "node": "E-F13",
+      "problem": "The selected quote supports the lack of improvement but not the numerical results in the statement. The statement also omits the test sample size.",
+      "evidence": "F13.P gives 32 test ideas. The Table 1 span on p. 102 gives accuracy 0.78 and F1 0.76, while Figure 5 on p. 111 gives exact test accuracy 0.78125.",
+      "severity": "minor"
+    },
+    {
+      "draft": "A",
+      "node": "E-F8",
+      "problem": "The statement says the expert examples did better than OpenReview examples but gives only one side's scores. It also does not distinguish omitting papers from the examples from omitting papers for the test ideas.",
+      "evidence": "F8.P and F8.I distinguish the fixed test papers from the example contents. F8.C and F14.numbers give OpenReview accuracy 0.59 and F1 0.43.",
+      "severity": "minor"
+    },
+    {
+      "draft": "A",
+      "node": "E-F2",
+      "problem": "The statement says agreement was higher but does not give the earlier value or identify the 17 ideas that were rated again. The studies differed in both the labeling rules and sample composition.",
+      "evidence": "F2.P, F2.I, and F2.C report 34 new ideas, 17 reannotated ideas, binary paper-only judgments, and earlier kappa of 0.64.",
+      "severity": "minor"
+    },
+    {
+      "draft": "A",
+      "node": "E-F24",
+      "problem": "The overlap is missing its denominator, and the statement does not say that rank shift was calculated only for papers on both lists.",
+      "evidence": "F24.P and F24.O define overlap out of 10 and rank shift among overlapping papers; Table 3 on p. 103 reports 7.97 and 0.67.",
+      "severity": "minor"
+    },
+    {
+      "draft": "A",
+      "node": "E-F29",
+      "problem": "The statement omits the 10-idea validation sample and writes 0.60 where the extraction and quote use 0.6.",
+      "evidence": "F29.P gives 10 validation ideas; the p. 103 span and F29.numbers give accuracies of 0 and 0.6.",
+      "severity": "minor"
+    }
+  ],
+  "revised": {
+    "nodes": [
+      {
+        "id": "E-F1",
+        "type": "EVD",
+        "source_id": "F1",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q7"],
+        "supports_EVD": [],
+        "statement": "Two experts rated 51 ideas (46 from Scideator and 5 adapted from OpenReview) using three novelty categories. Their Cohen's kappa was 0.64.",
+        "quote": "The experts achieved a moderate agreement (Cohen's Kappa = 0.64).",
+        "page": "98"
+      },
+      {
+        "id": "E-F2",
+        "type": "EVD",
+        "source_id": "F2",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q7"],
+        "supports_EVD": [],
+        "statement": "Two experts used only supplied papers to rate 51 ideas as novel or not novel (34 new, 17 rated again). Cohen's kappa was 0.68, compared with 0.64 in the earlier three-category study.",
+        "quote": "By narrowing the focus to the relevant papers alone, we observed fewer disagreements and achieved a higher agreement rate (Cohen's Kappa = 0.68).",
+        "page": "98"
+      },
+      {
+        "id": "E-F6",
+        "type": "EVD",
+        "source_id": "F6",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q3", "Q-Q4", "Q-Q5"],
+        "supports_EVD": [],
+        "statement": "On 32 ideas with fixed papers, GPT-4o led the benchmark against expert consensus using 15 expert examples with ideas, papers, labels, and reasons: accuracy 0.81, precision 0.84, recall 0.78, F1 score 0.79, and Cohen's kappa 0.59.",
+        "quote": "- with idea, most relevant papers, class, reasoning 0.81 0.84 0.78 0.79 0.59",
+        "page": "102"
+      },
+      {
+        "id": "E-F7",
+        "type": "EVD",
+        "source_id": "F7",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q3", "Q-Q4"],
+        "supports_EVD": [],
+        "statement": "On 32 ideas rated by experts, GPT-4o examples with ideas, papers, and labels but no reasons yielded accuracy 0.78, precision 0.77, recall 0.76, and F1 score 0.77. The full checker reached accuracy 0.81 and F1 score 0.79.",
+        "quote": "- with idea, most relevant papers, class 0.78 0.77 0.76 0.77 -",
+        "page": "102"
+      },
+      {
+        "id": "E-F8",
+        "type": "EVD",
+        "source_id": "F8",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q3", "Q-Q4"],
+        "supports_EVD": [],
+        "statement": "On 32 expert-rated ideas, GPT-4o used expert examples without papers and reached accuracy 0.75, precision 0.76, recall 0.77, and F1 score 0.75. OpenReview examples yielded accuracy 0.59 and F1 score 0.43.",
+        "quote": "- with idea, reasoning 0.75 0.76 0.77 0.75 -",
+        "page": "102"
+      },
+      {
+        "id": "E-F9",
+        "type": "EVD",
+        "source_id": "F9",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q4"],
+        "supports_EVD": [],
+        "statement": "On 32 expert-rated ideas, GPT-4o without prompt examples reached accuracy 0.68, precision 0.76, recall 0.64, and F1 score 0.65. The Idea Novelty Checker reached accuracy 0.81 and F1 score 0.79.",
+        "quote": "Zero Shot 0.68 0.76 0.64 0.65 -",
+        "page": "102"
+      },
+      {
+        "id": "E-F10",
+        "type": "EVD",
+        "source_id": "F10",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q4"],
+        "supports_EVD": [],
+        "statement": "On 32 expert-rated ideas, GPT-4o with Anthropic's revised zero-shot prompt reached accuracy 0.68, precision 0.70, recall 0.64, and F1 score 0.64. The manual prompt tied on accuracy and scored 0.65 on F1.",
+        "quote": "+ improved prompt using Anthropic prompt generator 0.68 0.70 0.64 0.64 -",
+        "page": "102"
+      },
+      {
+        "id": "E-F11",
+        "type": "EVD",
+        "source_id": "F11",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q4"],
+        "supports_EVD": [],
+        "statement": "On 32 expert-rated ideas, GPT-4o with a DSPy-optimized prompt without reasons reached accuracy 0.68, precision 0.83, recall 0.62, and F1 score 0.58. The Idea Novelty Checker reached accuracy 0.81 and F1 score 0.79.",
+        "quote": "- with idea, most relevant papers, class 0.68 0.83 0.62 0.58 -",
+        "page": "102"
+      },
+      {
+        "id": "E-F12",
+        "type": "EVD",
+        "source_id": "F12",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q4"],
+        "supports_EVD": [],
+        "statement": "On 32 expert-rated ideas, GPT-4o with a DSPy-optimized prompt that included reasons reached accuracy 0.66, precision 0.82, recall 0.58, and F1 score 0.52. Without reasons, accuracy was 0.68 and F1 score was 0.58.",
+        "quote": "- with idea, most relevant papers, class, reasoning 0.66 0.82 0.58 0.52",
+        "page": "102"
+      },
+      {
+        "id": "E-F13",
+        "type": "EVD",
+        "source_id": "F13",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q4"],
+        "supports_EVD": [],
+        "statement": "On 32 expert-rated ideas, TextGRAD with GPT-4o yielded accuracy 0.78, precision 0.76, recall 0.76, and F1 score 0.76. The optimization did not improve on the starting prompt.",
+        "quote": "- with idea, most relevant papers, class 0.78 0.76 0.76 0.76 -",
+        "page": "102"
+      },
+      {
+        "id": "E-F14",
+        "type": "EVD",
+        "source_id": "F14",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q4"],
+        "supports_EVD": [],
+        "statement": "On 32 expert-rated ideas, GPT-4o with 5 OpenReview idea-review examples reached accuracy 0.59, precision 0.55, recall 0.51, and F1 score 0.43. The checker with full expert examples reached accuracy 0.81 and F1 score 0.79.",
+        "quote": "- with idea & review (i.e., reasoning) 0.59 0.55 0.51 0.43 -",
+        "page": "102"
+      },
+      {
+        "id": "E-F15",
+        "type": "EVD",
+        "source_id": "F15",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q3", "Q-Q5"],
+        "supports_EVD": [],
+        "statement": "On 32 expert-rated ideas with fixed papers, GPT-4o using only AI Scientist's novelty prompt scored accuracy 0.47, precision 0.55, recall 0.53, F1 score 0.44, and Cohen's kappa 0.05, versus the Idea Novelty Checker's kappa of 0.59.",
+        "quote": "AI Scientist (Lu et al., 2024) 0.47 0.55 0.53 0.44 0.05",
+        "page": "102"
+      },
+      {
+        "id": "E-F17",
+        "type": "EVD",
+        "source_id": "F17",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q3", "Q-Q5"],
+        "supports_EVD": [],
+        "statement": "On 32 expert-rated ideas with fixed papers, GPT-4o using only AI Researcher's novelty prompt scored accuracy 0.78, precision 0.81, recall 0.74, F1 score 0.75, and Cohen's kappa 0.52, versus the Idea Novelty Checker's kappa of 0.59.",
+        "quote": "- GPT-4O 0.78 0.81 0.74 0.75 0.52",
+        "page": "102"
+      },
+      {
+        "id": "E-F18",
+        "type": "EVD",
+        "source_id": "F18",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q3", "Q-Q5"],
+        "supports_EVD": [],
+        "statement": "On 32 expert-rated ideas with fixed papers, Claude 3.5 Sonnet using AI Researcher's novelty prompt scored accuracy 0.56, precision 0.63, recall 0.61, F1 score 0.56, and Cohen's kappa 0.19. GPT-4o with the same prompt reached kappa 0.52.",
+        "quote": "- CLAUDE-3-5-SONNET 0.56 0.63 0.61 0.56 0.19",
+        "page": "102"
+      },
+      {
+        "id": "E-F19",
+        "type": "EVD",
+        "source_id": "F19",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3", "Q-Q6"],
+        "supports_EVD": [],
+        "statement": "On 58 ideas treated as not novel, the full checker had the highest correct-label rate (89.66%). It used SPECTER-2 to filter papers, GPT-4o to rerank them by facets of the idea, and o3-mini to judge novelty.",
+        "quote": "Complete System 89.66%",
+        "page": "102"
+      },
+      {
+        "id": "E-F20",
+        "type": "EVD",
+        "source_id": "F20",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q2", "Q-Q6"],
+        "supports_EVD": [],
+        "statement": "On 58 ideas treated as not novel, the correct-label rate fell from 89.66% to 13.79% when GPT-4o reranked papers by overall relevance instead of by facets of the idea. O3-mini judged novelty in both cases.",
+        "quote": "- Relevance RankGPT 13.79%",
+        "page": "102"
+      },
+      {
+        "id": "E-F21",
+        "type": "EVD",
+        "source_id": "F21",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q2", "Q-Q6"],
+        "supports_EVD": [],
+        "statement": "On 58 ideas treated as not novel, the correct-label rate fell from 89.66% to 10.34% when the checker kept SPECTER-2 filtering but skipped reranking. O3-mini judged novelty in both cases.",
+        "quote": "- Embedding Filtering 10.34%",
+        "page": "102"
+      },
+      {
+        "id": "E-F22",
+        "type": "EVD",
+        "source_id": "F22",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q2", "Q-Q6"],
+        "supports_EVD": [],
+        "statement": "On 58 ideas treated as not novel, o3-mini labeled 8.62% correctly when papers came only from Semantic Scholar snippet search, compared with 89.66% for the full checker.",
+        "quote": "- Snippet Retrieval 8.62%",
+        "page": "102"
+      },
+      {
+        "id": "E-F23",
+        "type": "EVD",
+        "source_id": "F23",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q2", "Q-Q6"],
+        "supports_EVD": [],
+        "statement": "On 58 ideas treated as not novel, o3-mini labeled 5.17% correctly when papers came only from Semantic Scholar keyword search, compared with 89.66% for the full checker.",
+        "quote": "- Keyword Retrieval 5.17%",
+        "page": "102"
+      },
+      {
+        "id": "E-F24",
+        "type": "EVD",
+        "source_id": "F24",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q2", "Q-Q6"],
+        "supports_EVD": [],
+        "statement": "Across 58 ideas, ranking by overall relevance shared an average of 7.97 of the top 10 papers with the full checker. For papers on both lists, the absolute rank shift averaged 0.67 positions.",
+        "quote": "Relevance RankGPT 7.97 0.67",
+        "page": "103"
+      },
+      {
+        "id": "E-F25",
+        "type": "EVD",
+        "source_id": "F25",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q2", "Q-Q6"],
+        "supports_EVD": [],
+        "statement": "Across 58 ideas, SPECTER-2 filtering without reranking shared an average of 7.93 of the top 10 papers with the full checker. For papers on both lists, the absolute rank shift averaged 0.84 positions.",
+        "quote": "Embedding Filtering 7.93 0.84",
+        "page": "103"
+      },
+      {
+        "id": "E-F26",
+        "type": "EVD",
+        "source_id": "F26",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q2", "Q-Q6"],
+        "supports_EVD": [],
+        "statement": "Across 58 ideas, snippet search alone shared an average of 2.88 of the top 10 papers with the full checker. For papers on both lists, the absolute rank shift averaged 1.85 positions.",
+        "quote": "Snippet Retrieval 2.88 1.85",
+        "page": "103"
+      },
+      {
+        "id": "E-F27",
+        "type": "EVD",
+        "source_id": "F27",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q2", "Q-Q6"],
+        "supports_EVD": [],
+        "statement": "Across 58 ideas, keyword search alone shared an average of 1.17 of the top 10 papers with the full checker. For papers on both lists, the absolute rank shift averaged 1.39 positions.",
+        "quote": "Keyword Retrieval 1.17 1.39",
+        "page": "103"
+      },
+      {
+        "id": "E-F28",
+        "type": "EVD",
+        "source_id": "F28",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q8"],
+        "supports_EVD": [],
+        "statement": "No displayed TextGRAD prompt matched the starting prompt's validation accuracy of 0.8. The best displayed revision reached 0.7 on validation. Accuracy on the separate held-out test set was 0.78125.",
+        "quote": "The final test accuracy was\n         0.78125, showing that none of the optimized prompts (1 to 12) improved over the original.",
+        "page": "111"
+      },
+      {
+        "id": "E-F29",
+        "type": "EVD",
+        "source_id": "F29",
+        "tier": "primary",
+        "answers_QUE": ["Q-Q8"],
+        "supports_EVD": [],
+        "statement": "On 10 validation ideas, two TextGRAD prompts gave GPT-4o similar instructions for judging novelty. Prompt 3 had accuracy of 0, compared with 0.6 for Prompt 9.",
+        "quote": "For example, both prompt 3 (accuracy = 0) and prompt 9 (accuracy = 0.6) include instructions to evaluate if the idea introduces unique methodologies, and how it compares to existing work.",
+        "page": "103"
+      },
+      {
+        "id": "Q-review_level_question",
+        "type": "QUE",
+        "source_id": "review_level_question",
+        "title": "How accurately, quickly, and cost-effectively can AI evaluate scholarly writing?",
+        "original_wording": "In benchmarking experiments, how accurately, quickly, and cost-effectively can Large Language Models (LLMs), Pretrained Language Models (PLMs), other NLP models, fine-tuned systems, and AI agents evaluate scholarly abstracts, preprints, and full research reports (including journal articles, conference proceedings, scholarly coursework, research proposals and ethics-review materials), across broad tasks such as peer review and narrower tasks such as error and limitation detection, critical appraisal, risk-of-bias assessment, reporting-guideline compliance, claim checking, novelty assessment, replicability prediction, ethics and style compliance, protocol and registration concordance, plagiarism and duplicate-publication detection, and distinguishing human-written from AI-generated scholarly writing? Evidence: empirical comparisons of AI judgments against human experts or another reference standard with quantitative results, plus time and cost where reported."
+      }
+    ]
+  }
+}

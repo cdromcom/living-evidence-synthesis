@@ -1,0 +1,222 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "high-risk",
+      "page": 10,
+      "quote_start": "In order to assess the quality of reviews generated",
+      "quote_end": "we use GPT-4o to evaluate the generated reviews.",
+      "locator": "Experiments, Section 5.1"
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "high-risk",
+      "page": 18,
+      "quote_start": "Furthermore, we must question: Are we certain that these",
+      "quote_end": "providing an unfair advantage or skewing evaluations.",
+      "locator": "Discussion"
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "page": 9,
+      "quote_start": "We primary conduct the experiments on the ICLR 2023",
+      "quote_end": "and NeurIPS 2023 Beygelzimer et al. (2021) datasets.",
+      "locator": "Experiments"
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "high-risk",
+      "page": 12,
+      "quote_start": "The improvement of GAR over baselines is statistically significant",
+      "quote_end": "the NeurIPS experiment Beygelzimer et al. (2021).",
+      "locator": "Experiments, Table 3"
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "high-risk",
+      "page": 9,
+      "quote_start": "Each run on Llama-3.1 (8b) takes approximately 20 minutes,",
+      "quote_end": "implementation details can be found in the Appendix.",
+      "locator": "Experiments"
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "partial",
+      "page": 9,
+      "quote_start": "We compare our method with AI-Scientist Lu et al.",
+      "quote_end": "and AI-Review Chiang & Lee (2023).",
+      "locator": "Experiments"
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "partial",
+      "page": 10,
+      "quote_start": "In order to assess the quality of reviews generated",
+      "quote_end": "200 papers, each with two anonymous reviews.",
+      "locator": "Experiments, Section 5.1"
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "partial",
+      "page": 11,
+      "quote_start": "To evaluate the effectiveness of our LLM-powered review system,",
+      "quote_end": "dataset were utilized to initialize the memory module.",
+      "locator": "Experiments, Section 5.3"
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "addressed",
+      "page": 12,
+      "quote_start": "Table 4: Ablation study of GAR on three datasets,",
+      "quote_end": "Line 6 highlights the performance without memory module.",
+      "locator": "Experiments, Table 4"
+    },
+    {
+      "signal": "prompt-engineering",
+      "rating": "not-addressed",
+      "page": 9,
+      "quote_start": "The prompts and other implementation details",
+      "quote_end": "can be found in the Appendix.",
+      "locator": "Experiments"
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "partial",
+      "page": 17,
+      "quote_start": "The results, shown in Table 8, demonstrate that GPT-4o",
+      "quote_end": "score of 4.11 ± 0.10 on ICLR 2023.",
+      "locator": "Experiments, Section 5.11, Table 8"
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Not reported"
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Not reported"
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "unresolved",
+      "page": 18,
+      "quote_start": "Furthermore, we must question: Are we certain that these",
+      "quote_end": "providing an unfair advantage or skewing evaluations.",
+      "locator": "Discussion"
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Not reported"
+    },
+    {
+      "signal": "effect-size",
+      "rating": "partial",
+      "page": 14,
+      "quote_start": "Pearson correlation coefficients were calculated to measure",
+      "quote_end": "the alignment of scores between human and LLM reviewers.",
+      "locator": "Experiments, Section 5.8"
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "not-addressed",
+      "page": 17,
+      "quote_start": "While GPT-4o exhibits significantly higher F1-score scores",
+      "quote_end": "performance but with a lower inference time.",
+      "locator": "Experiments, Section 5.12"
+    },
+    {
+      "signal": "spin",
+      "rating": "not-addressed",
+      "page": 1,
+      "quote_start": "Beyond mere performance comparison, we conduct insightful experiments,",
+      "quote_end": "the impact of reviewer expertise and examining fairness in reviews.",
+      "locator": "Abstract"
+    },
+    {
+      "signal": "sample-size-estimation",
+      "rating": "not-done",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Not reported"
+    },
+    {
+      "signal": "study-type",
+      "rating": "exploratory",
+      "page": 2,
+      "quote_start": "We validate the framework through experiments comparing its performance",
+      "quote_end": "expertise levels and examining fairness in human reviews.",
+      "locator": "Introduction"
+    },
+    {
+      "signal": "registration",
+      "rating": "not-disclosed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Not reported"
+    },
+    {
+      "signal": "protocol",
+      "rating": "not-disclosed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Not reported"
+    },
+    {
+      "signal": "ethical-approval",
+      "rating": "not-disclosed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Not reported"
+    },
+    {
+      "signal": "funding-disclosure",
+      "rating": "not-disclosed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Not reported"
+    },
+    {
+      "signal": "coi-disclosure",
+      "rating": "not-disclosed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Not reported"
+    },
+    {
+      "signal": "code-check",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Not reported"
+    },
+    {
+      "signal": "data-repo-check",
+      "rating": "partial",
+      "page": 9,
+      "quote_start": "We primary conduct the experiments on the ICLR 2023",
+      "quote_end": "which consists of 3,797 papers obtained from Openreview.",
+      "locator": "Experiments"
+    }
+  ]
+}
+```

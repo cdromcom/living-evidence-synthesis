@@ -1,0 +1,4079 @@
+{
+ "authors": {
+  "sonnet": {
+   "r0": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q5",
+      "Q-Q6",
+      "Q-Q7"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4, with three prompt strategies and three responses each, found the inserted error in 7 of 13 author-written short computer science research reports, missed it in 6, and raised false alarms on 2 (ground truth: the authors' inserted errors).",
+     "quote": "We find that the LLM (GPT-4) can detect the error in 7 of the 13 short papers.",
+     "page": "5"
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q5",
+      "Q-Q6",
+      "Q-Q7"
+     ],
+     "supports_EVD": [],
+     "statement": "On the same 13 short computer science research reports, GPT-4 with Prompt-Direct found the inserted error in 5, while eight comparison models (Bard, Vicuna, Koala, Alpaca, LLaMa, Dolly, OpenAssistant, StableLM) found it in none.",
+     "quote": "None of these models\nwere able to identify the error in any of the papers.",
+     "page": "5"
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q3",
+      "Q-Q5",
+      "Q-Q6",
+      "Q-Q8",
+      "Q-Q9"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4 answered 119 checklist items from 15 NeurIPS 2022 research reports, matching manual labels 86.6% of the time (accuracy, 103 of 119); the authors' own answers matched the labels equally often (86.6%).",
+     "quote": "compared to the hand-labeled ground truth, GPT-4 achieves 86.6% accuracy across 119 examples.",
+     "page": "28"
+    },
+    "E-F17": {
+     "id": "E-F17",
+     "type": "EVD",
+     "source_id": "F17",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4",
+      "Q-Q5",
+      "Q-Q6",
+      "Q-Q10",
+      "Q-Q11",
+      "Q-Q12"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4 chose the intended superior abstract in all three responses for only 4 of 10 constructed abstract pairs (40%), and picked the inferior one at least once for 6 (prompt-injection pair: 1 of 3 wrong).",
+     "quote": "the LLM makes at least one incorrect choice in 6 of the 10 cases.",
+     "page": "33"
+    }
+   },
+   "r0_writing_rules": {
+    "E-F1": {
+     "chars": 244,
+     "fk_grade": 16.9,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": false,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F2": {
+     "chars": 228,
+     "fk_grade": 17.9,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": false,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F9": {
+     "chars": 205,
+     "fk_grade": 8.9,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F17": {
+     "chars": 203,
+     "fk_grade": 14.4,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": false,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": false
+    }
+   },
+   "critiques": [
+    {
+     "draft": "A",
+     "node": "E-F2",
+     "problem": "Puts GPT-4's 7 detections across all prompts next to 0 for the other models, which were tested only with Prompt-Direct. The comparison is not like for like. 'GPT-4 detections = 5, 7 across all prompts' is also confusing.",
+     "evidence": "F2 C field: the eight models were 'each tested with Prompt-Direct'. Numbers: GPT-4 with Prompt-Direct = 5.",
+     "severity": "major"
+    },
+    {
+     "draft": "B",
+     "node": "E-F9",
+     "problem": "Says GPT-4 answered '119 checklist items'. The 119 are checklist-question and paper pairs drawn from 16 items. The draft also drops the restriction to items the authors marked Yes.",
+     "evidence": "F9 numbers: 'Pairs evaluated' = 119, 'Checklist items included' = 16. P field: 'restricted to items the authors marked Yes'.",
+     "severity": "major"
+    },
+    {
+     "draft": "C",
+     "node": "E-F2",
+     "problem": "256 characters, over the 247 limit (the lint also flags it). It is a long single sentence with the metric packed into parentheses.",
+     "evidence": "Lint: chars 256, length_ok false, fk_grade 20.2.",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F9",
+     "problem": "Does not say the pairs are limited to items the authors marked Yes. The 'matched at the same rate as author checklists' claim is hard to read without that limit.",
+     "evidence": "F9 P field and span: 'Grey cells indicate the author had initially marked no or N/A.'",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F1",
+     "problem": "Gives 7, 6 and 2 but not the counting rule. A paper counts as detected if any of the 9 responses caught the error. Without that, '7 of 13' reads as a per-response rate. The metric names ('detected', 'missed') are bare.",
+     "evidence": "F1 notes: 'Overall counts a paper as detected if at least one of the 9 total responses ... detected the error.'",
+     "severity": "moderate"
+    },
+    {
+     "draft": "B",
+     "node": "E-F1",
+     "problem": "Same omission: no any-response rule. The sentence is also long (244 characters) and hard to read (reading grade 16.9).",
+     "evidence": "F1 notes and O field. Lint: chars 244, fk_grade 16.9.",
+     "severity": "moderate"
+    },
+    {
+     "draft": "C",
+     "node": "E-F1",
+     "problem": "The quote is a raw table row of symbols ('5✓ 8× 1! ...') that a reader cannot interpret alone. The prose span supports the 7 of 13 claim directly. 'known inserted errors' is vague.",
+     "evidence": "F1 spans: 'We find that the LLM (GPT-4) can detect the error in 7 of the 13 short papers.'",
+     "severity": "moderate"
+    },
+    {
+     "draft": "A",
+     "node": "E-F17",
+     "problem": "'errors = 6 of 10' is not a defined metric. 'to pick the stronger contribution against designated superior abstracts' is garbled. The strict any-error rule is not explained.",
+     "evidence": "F17 O field: 'requiring every response for a pair to select the intended superior abstract'. Numbers: pairs with at least one incorrect selection = 6/10.",
+     "severity": "moderate"
+    },
+    {
+     "draft": "C",
+     "node": "E-F17",
+     "problem": "Leaves out the 6 of 10 pairs with at least one wrong pick, which the quote itself is about. Also omits the prompt-injection pair, which failed on 1 of 3 responses.",
+     "evidence": "F17 numbers: 6/10 and 'Incorrect responses for the prompt-injection pair' = 1/3.",
+     "severity": "moderate"
+    },
+    {
+     "draft": "B",
+     "node": "E-F17",
+     "problem": "The parenthetical '(prompt-injection pair: 1 of 3 wrong)' is cryptic. It does not say this pair is one of the 6 that failed.",
+     "evidence": "F17 statement: the prompt-injection pair failed the rule because one response chose the inferior abstract.",
+     "severity": "minor"
+    },
+    {
+     "draft": "C",
+     "node": "E-F9",
+     "problem": "Gives the accuracy but not the count (103 of 119), and does not say the three-response majority rule was used. It is the only one of the three drafts that states the Yes-only restriction.",
+     "evidence": "F9 numbers: correctly classified pairs = 103. Span: 'If all three responses were different, we marked the answer as incorrect.'",
+     "severity": "minor"
+    },
+    {
+     "draft": "A",
+     "node": "E-F2",
+     "problem": "Readability fails across the drafts (reading grade 14 to 20). Each stacks many model names, parentheses and metric fragments into one sentence. The three F1, F2 and F17 statements need shorter sentences.",
+     "evidence": "Lint readability_ok false for A E-F1, E-F2, E-F17, B E-F1, E-F2, E-F17, and all C nodes except E-F9.",
+     "severity": "minor"
+    }
+   ],
+   "r1": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q5",
+      "Q-Q6",
+      "Q-Q7"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4 read 13 short computer science research reports, each with one inserted error. If any of 9 responses (3 prompts, 3 each) caught it, the error counted as found. GPT-4 found 7, missed 6, and raised false alarms on 2.",
+     "quote": "We find that the LLM (GPT-4) can detect the error in 7 of the 13 short papers.",
+     "page": "5"
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q5",
+      "Q-Q6",
+      "Q-Q7"
+     ],
+     "supports_EVD": [],
+     "statement": "On 13 short computer science research reports, GPT-4 with Prompt-Direct found the inserted error in 5. Bard, Vicuna, Koala, Alpaca, LLaMa, Dolly, OpenAssistant and StableLM, with the same prompt, found it in 0.",
+     "quote": "None of these models\nwere able to identify the error in any of the papers.",
+     "page": "5"
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q3",
+      "Q-Q5",
+      "Q-Q6",
+      "Q-Q8",
+      "Q-Q9"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4 answered 119 checklist questions on 15 NeurIPS 2022 research reports, all items the authors had marked Yes. It matched manual labels on 103 (accuracy = 86.6%). The authors' own answers matched equally often (86.6%).",
+     "quote": "compared to the hand-labeled ground truth, GPT-4 achieves 86.6% accuracy across 119 examples.",
+     "page": "28"
+    },
+    "E-F17": {
+     "id": "E-F17",
+     "type": "EVD",
+     "source_id": "F17",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4",
+      "Q-Q5",
+      "Q-Q6",
+      "Q-Q10",
+      "Q-Q11",
+      "Q-Q12"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4 picked the stronger abstract in 10 constructed pairs, 3 responses each. It was right every time for 4 pairs (accuracy = 40%) and chose the weaker one at least once for 6, including the prompt-injection pair (1 of 3 wrong).",
+     "quote": "the LLM makes at least one incorrect choice in 6 of the 10 cases.",
+     "page": "33"
+    }
+   },
+   "r1_writing_rules": {
+    "E-F1": {
+     "chars": 220,
+     "fk_grade": 5.9,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F2": {
+     "chars": 210,
+     "fk_grade": 10.3,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F9": {
+     "chars": 221,
+     "fk_grade": 7.7,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F17": {
+     "chars": 228,
+     "fk_grade": 9.1,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    }
+   }
+  },
+  "sol": {
+   "r0": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q5",
+      "Q-Q6",
+      "Q-Q7"
+     ],
+     "supports_EVD": [],
+     "statement": "Across 9 responses per paper, GPT-4 checked 13 constructed computer science research reports for known inserted errors (papers with the error found = 7, papers with the error missed = 6, papers with false alarms = 2).",
+     "quote": "Overall 5✓ 8× 1! 6✓ 7× 1! 7✓ 6× 1! 7✓ 6× 2!",
+     "page": "6"
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q5",
+      "Q-Q6",
+      "Q-Q7"
+     ],
+     "supports_EVD": [],
+     "statement": "With direct prompting on 13 constructed computer science research reports, GPT-4 outperformed Bard, Vicuna, Koala, Alpaca, LLaMa, Dolly, OpenAssistant and StableLM at finding inserted errors (papers with errors found = 5 for GPT-4, 0 for each other model).",
+     "quote": "None of these models\nwere able to identify the error in any of the papers.",
+     "page": "5"
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q3",
+      "Q-Q5",
+      "Q-Q6",
+      "Q-Q8",
+      "Q-Q9"
+     ],
+     "supports_EVD": [],
+     "statement": "On 119 checklist items authors marked Yes across 15 NeurIPS 2022 research reports, GPT-4 matched manual labels as often as authors did (accuracy = 86.6% for both).",
+     "quote": "compared to the hand-labeled ground truth, GPT-4 achieves 86.6% accuracy across 119 examples.",
+     "page": "28"
+    },
+    "E-F17": {
+     "id": "E-F17",
+     "type": "EVD",
+     "source_id": "F17",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4",
+      "Q-Q5",
+      "Q-Q6",
+      "Q-Q10",
+      "Q-Q11",
+      "Q-Q12"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4 compared the scientific contributions in 10 pairs of constructed research abstracts and chose the designated stronger abstract in all 3 responses for 4 pairs (pair-level accuracy = 40%).",
+     "quote": "the LLM makes at least one incorrect choice in 6 of the 10 cases.",
+     "page": "33"
+    }
+   },
+   "r0_writing_rules": {
+    "E-F1": {
+     "chars": 217,
+     "fk_grade": 16.1,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": false,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F2": {
+     "chars": 256,
+     "fk_grade": 20.2,
+     "length_ok": false,
+     "numbers_not_on_card": [],
+     "readability_ok": false,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F9": {
+     "chars": 163,
+     "fk_grade": 9.1,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F17": {
+     "chars": 192,
+     "fk_grade": 16.9,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": false,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": false
+    }
+   },
+   "critiques": [
+    {
+     "draft": "C",
+     "node": "E-F2",
+     "problem": "The statement mixes GPT-4's 5 direct-prompt detections with its 7 detections across all prompts. Only the direct-prompt result is comparable to the other models' results.",
+     "evidence": "F2.C and F2.numbers distinguish the direct-prompt comparison from the result across all GPT-4 prompts.",
+     "severity": "major"
+    },
+    {
+     "draft": "B",
+     "node": "E-F9",
+     "problem": "The statement omits that the benchmark included only checklist entries the authors marked Yes, making the accuracy sound applicable to the full checklist.",
+     "evidence": "F9.P restricts the 119 pairs to author-marked Yes entries. The p. 29 span identifies the excluded No and N/A entries.",
+     "severity": "major"
+    },
+    {
+     "draft": "C",
+     "node": "E-F9",
+     "problem": "The statement gives the number of checklist items but leaves out the restriction to author-marked Yes entries. The reported accuracy does not cover all responses to those items.",
+     "evidence": "F9.P defines the 119 observations as checklist-item and paper pairs restricted to Yes entries.",
+     "severity": "major"
+    },
+    {
+     "draft": "C",
+     "node": "E-F17",
+     "problem": "The statement gives pair-level accuracy without saying that all three replies had to be correct. The label 'errors = 6 of 10' can also be mistaken for a count of wrong replies rather than pairs with at least one wrong reply.",
+     "evidence": "F17.O defines the all-three rule, and F17.numbers labels the six as pairs with at least one incorrect selection.",
+     "severity": "major"
+    },
+    {
+     "draft": "C",
+     "node": "E-F1",
+     "problem": "The statement lists the prompt names but omits that each was tried three times and that one correct reply was enough to count a paper as detected.",
+     "evidence": "F1.I and F1.notes specify three replies per prompt and the rule for counting a detection.",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F1",
+     "problem": "The statement gives the total number of replies without saying how they were split or that one correct reply was enough to count a paper as detected.",
+     "evidence": "F1.I and F1.notes specify three prompts with three replies each and an at-least-one detection rule.",
+     "severity": "minor"
+    },
+    {
+     "draft": "B",
+     "node": "E-F1",
+     "problem": "The statement gives the number of prompts and replies but does not say how the replies were scored. Its quote supports the 7 detections but does not show the miss or false-alarm counts.",
+     "evidence": "F1.notes defines the scoring rule. The overall row in Table 1 on p. 6 shows all three counts.",
+     "severity": "minor"
+    },
+    {
+     "draft": "A",
+     "node": "E-F9",
+     "problem": "The wording blurs 119 item-paper pairs with 119 distinct checklist items. It also omits that GPT-4 was scored using the majority answer from three replies.",
+     "evidence": "F9.P distinguishes 119 pairs from 16 checklist items, and F9.I and F9.O describe the three replies and scoring rule.",
+     "severity": "minor"
+    },
+    {
+     "draft": "B",
+     "node": "E-F17",
+     "problem": "The statement does not say that GPT-4 was asked to judge scientific contribution. It also singles out one pair after giving the overall result, but the selected quote does not document that pair's result.",
+     "evidence": "F17.I names the comparison criterion. F17.numbers places the pair-specific result in Table 3 on p. 34, while the p. 33 quote gives the overall result.",
+     "severity": "minor"
+    },
+    {
+     "draft": "B",
+     "node": "E-F2",
+     "problem": "The long model list interrupts the comparison, and the wording leaves it implicit that the other models received the same direct prompt.",
+     "evidence": "F2.C states that each comparison model was tested with Prompt-Direct.",
+     "severity": "minor"
+    },
+    {
+     "draft": "A",
+     "node": "E-F2",
+     "problem": "The statement exceeds the 247-character cap, and the selected quote supports only the comparison models' zero detections, not GPT-4's five.",
+     "evidence": "F2.spans reports no detections for the comparison models. F2.numbers gives GPT-4's direct-prompt count in Table 1 on p. 6.",
+     "severity": "minor"
+    },
+    {
+     "draft": "A",
+     "node": "E-F17",
+     "problem": "The single sentence and parenthetical repeat the same result as both a count and a labeled percentage, making the scoring rule harder to scan.",
+     "evidence": "F17.O defines the all-three rule, and F17.numbers gives 4 of 10 and 40% as two forms of the same result.",
+     "severity": "minor"
+    }
+   ],
+   "r1": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q5",
+      "Q-Q6",
+      "Q-Q7"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4 checked 13 short computer science papers with one planted error each. It gave 3 replies for each of 3 prompts per paper. At least one reply found the error in 7 papers. It missed the error in 6 papers and raised false alarms in 2.",
+     "quote": "Overall 5✓ 8× 1! 6✓ 7× 1! 7✓ 6× 1! 7✓ 6× 2!",
+     "page": "6"
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q5",
+      "Q-Q6",
+      "Q-Q7"
+     ],
+     "supports_EVD": [],
+     "statement": "With a direct prompt, GPT-4 found planted errors in 5 of 13 short computer science papers. With the same prompt, Bard, Vicuna, Koala, Alpaca, LLaMa, Dolly, OpenAssistant, and StableLM found none.",
+     "quote": "None of these models\nwere able to identify the error in any of the papers.",
+     "page": "5"
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q3",
+      "Q-Q5",
+      "Q-Q6",
+      "Q-Q8",
+      "Q-Q9"
+     ],
+     "supports_EVD": [],
+     "statement": "The test covered 119 checklist entries marked Yes by authors across 15 NeurIPS 2022 papers. Using a vote across 3 replies, GPT-4 matched manual labels on 103 entries (86.6%). Author answers matched at the same rate.",
+     "quote": "compared to the hand-labeled ground truth, GPT-4 achieves 86.6% accuracy across 119 examples.",
+     "page": "28"
+    },
+    "E-F17": {
+     "id": "E-F17",
+     "type": "EVD",
+     "source_id": "F17",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4",
+      "Q-Q5",
+      "Q-Q6",
+      "Q-Q10",
+      "Q-Q11",
+      "Q-Q12"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4 judged which abstract made the stronger scientific contribution. It picked the abstract designed to be stronger in all 3 replies for 4 of 10 test pairs (40%). It picked the weaker abstract at least once in the other 6 pairs.",
+     "quote": "the LLM makes at least one incorrect choice in 6 of the 10 cases.",
+     "page": "33"
+    }
+   },
+   "r1_writing_rules": {
+    "E-F1": {
+     "chars": 236,
+     "fk_grade": 4.8,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F2": {
+     "chars": 195,
+     "fk_grade": 9.2,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F9": {
+     "chars": 215,
+     "fk_grade": 6.6,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F17": {
+     "chars": 230,
+     "fk_grade": 6.8,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    }
+   }
+  },
+  "neon": {
+   "r0": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q5",
+      "Q-Q6",
+      "Q-Q7"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4 (with Prompt-Direct, Prompt-OneShot, and Prompt-Parts) checked 13 author-constructed computer science research reports for inserted errors against author-defined ground truth (detected = 7, missed = 6, false alarms = 2).",
+     "quote": "We find that the LLM (GPT-4) can detect the error in 7 of the 13 short papers.",
+     "page": "5"
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q5",
+      "Q-Q6",
+      "Q-Q7"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4 (Prompt-Direct) checked 13 constructed computer science research reports for inserted errors, outperforming Bard, Vicuna, Koala, Alpaca, LLaMa, Dolly, OpenAssistant, and StableLM (GPT-4 detections = 5, 7 across all prompts; others = 0).",
+     "quote": "None of these models\nwere able to identify the error in any of the papers.",
+     "page": "5"
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q3",
+      "Q-Q5",
+      "Q-Q6",
+      "Q-Q8",
+      "Q-Q9"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4 evaluated 15 NeurIPS 2022 research reports on 119 checklist pairs across 16 items, matching manual labels at the same rate as author-submitted checklists (GPT-4 accuracy = 86.6%, 103 of 119; author accuracy = 86.6%).",
+     "quote": "compared to the hand-labeled ground truth, GPT-4 achieves 86.6% accuracy across 119 examples.",
+     "page": "28"
+    },
+    "E-F17": {
+     "id": "E-F17",
+     "type": "EVD",
+     "source_id": "F17",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4",
+      "Q-Q5",
+      "Q-Q6",
+      "Q-Q10",
+      "Q-Q11",
+      "Q-Q12"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4 compared 10 pairs of constructed research report abstracts to pick the stronger contribution against designated superior abstracts, making at least one error in most pairs (pair-level accuracy = 40%, 4 of 10; errors = 6 of 10).",
+     "quote": "the LLM makes at least one incorrect choice in 6 of the 10 cases.",
+     "page": "33"
+    }
+   },
+   "r0_writing_rules": {
+    "E-F1": {
+     "chars": 226,
+     "fk_grade": 19.0,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": false,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F2": {
+     "chars": 242,
+     "fk_grade": 20.3,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": false,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F9": {
+     "chars": 222,
+     "fk_grade": 10.8,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F17": {
+     "chars": 233,
+     "fk_grade": 18.1,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": false,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": false
+    }
+   },
+   "critiques": [
+    {
+     "draft": "A",
+     "node": "E-F2",
+     "problem": "Statement is 256 characters, exceeding the 247-character limit, fails readability (Flesch-Kincaid grade 20.2), and omits GPT-4's 7 of 13 detections across all prompts.",
+     "evidence": "Lint shows chars = 256, length_ok = false, fk_grade = 20.2; F2 statement and numbers report 7 papers detected across all prompts.",
+     "severity": "major"
+    },
+    {
+     "draft": "B",
+     "node": "E-F17",
+     "problem": "Omits that GPT-4 was queried three times per pair and had to be right on all three responses to count as correct, and fails readability (Flesch-Kincaid grade 18.1).",
+     "evidence": "F17 O ('requiring every response for a pair to select the intended superior abstract') and span on p. 33 ('We queried the LLM for three responses per prompt'); lint fk_grade = 18.1.",
+     "severity": "major"
+    },
+    {
+     "draft": "C",
+     "node": "E-F2",
+     "problem": "Starts with 'On the same 13 short computer science research reports' so the node cannot stand alone, omits GPT-4's 7 of 13 detections across all prompts, and fails readability (Flesch-Kincaid grade 17.9).",
+     "evidence": "F2 numbers ('GPT-4 detections across all prompts: 7'); lint fk_grade = 17.9.",
+     "severity": "major"
+    },
+    {
+     "draft": "A",
+     "node": "E-F9",
+     "problem": "Calls the sample '119 checklist items' instead of 119 item-paper pairs drawn from 16 checklist items across 15 papers, and omits the raw count of 103 of 119 pairs.",
+     "evidence": "F9 P ('119 checklist-question–paper pairs drawn from 16 checklist items across 15 NeurIPS 2022 submissions') and numbers ('103' correctly classified pairs).",
+     "severity": "moderate"
+    },
+    {
+     "draft": "C",
+     "node": "E-F9",
+     "problem": "Calls the sample '119 checklist items' rather than 119 pairs across 16 checklist items, and omits that the sample was restricted to items authors marked Yes.",
+     "evidence": "F9 P ('119 checklist-question–paper pairs drawn from 16 checklist items across 15 NeurIPS 2022 submissions, restricted to items the authors marked Yes').",
+     "severity": "moderate"
+    },
+    {
+     "draft": "B",
+     "node": "E-F9",
+     "problem": "Omits that the 119 checklist pairs were restricted to items the authors had marked Yes.",
+     "evidence": "F9 P ('restricted to items the authors marked Yes') and span on p. 29 ('Grey cells indicate the author had initially marked \"no\" or \"N/A\"').",
+     "severity": "moderate"
+    },
+    {
+     "draft": "B",
+     "node": "E-F1",
+     "problem": "Omits that GPT-4 was queried three times per prompt (nine responses per paper), leaves prompt names ('Prompt-Direct, Prompt-OneShot, and Prompt-Parts') unexplained, and fails readability (Flesch-Kincaid grade 19.0).",
+     "evidence": "F1 I ('queried 3 times each') and notes ('9 total responses'); lint fk_grade = 19.0.",
+     "severity": "moderate"
+    },
+    {
+     "draft": "A",
+     "node": "E-F1",
+     "problem": "Uses a cryptic symbol-only table row as the verbatim quote instead of the clear prose span on page 5, omits the three prompting strategies, and fails readability (Flesch-Kincaid grade 16.1).",
+     "evidence": "F1 span on p. 5 ('We find that the LLM (GPT-4) can detect the error in 7 of the 13 short papers.') and F1 I; lint fk_grade = 16.1.",
+     "severity": "moderate"
+    },
+    {
+     "draft": "B",
+     "node": "E-F2",
+     "problem": "Fails readability (Flesch-Kincaid grade 20.3) with one long, cramped sentence and uses the unexplained prompt name 'Prompt-Direct'.",
+     "evidence": "Lint fk_grade = 20.3, readability_ok = false; F2 C.",
+     "severity": "moderate"
+    },
+    {
+     "draft": "C",
+     "node": "E-F17",
+     "problem": "Omits the evaluation task (picking the stronger scientific contribution) and the metric name (pair-level accuracy), adds editorializing ('only'), and fails readability (Flesch-Kincaid grade 14.4).",
+     "evidence": "F17 I ('stronger scientific contribution') and numbers ('Pair-level accuracy (derived): 40 percent'); lint fk_grade = 14.4.",
+     "severity": "moderate"
+    },
+    {
+     "draft": "A",
+     "node": "E-F17",
+     "problem": "Omits that GPT-4 selected the inferior abstract at least once in 6 of 10 pairs, and fails readability (Flesch-Kincaid grade 16.9).",
+     "evidence": "F17 statement, numbers ('Pairs with at least one incorrect selection: 6/10'), and span on p. 33; lint fk_grade = 16.9.",
+     "severity": "moderate"
+    },
+    {
+     "draft": "C",
+     "node": "E-F1",
+     "problem": "Packs all results into one 244-character sentence, causing readability to fail (Flesch-Kincaid grade 16.9).",
+     "evidence": "Lint chars = 244, fk_grade = 16.9, readability_ok = false.",
+     "severity": "minor"
+    }
+   ],
+   "r1": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q5",
+      "Q-Q6",
+      "Q-Q7"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4 checked 13 short constructed computer science papers for author-inserted errors across three prompts and three runs each. Against the known ground truth, it found 7 errors and missed 6. It also raised false alarms on 2 papers.",
+     "quote": "We find that the LLM (GPT-4) can detect the error in 7 of the 13 short papers.",
+     "page": "5"
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q2",
+      "Q-Q5",
+      "Q-Q6",
+      "Q-Q7"
+     ],
+     "supports_EVD": [],
+     "statement": "On 13 constructed computer science papers, GPT-4 beat 8 models at finding inserted errors with a direct prompt. GPT-4 found 5 errors (7 across all prompts). Bard, Vicuna, Koala, Alpaca, LLaMa, Dolly, OpenAssistant, and StableLM found 0.",
+     "quote": "None of these models\nwere able to identify the error in any of the papers.",
+     "page": "5"
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q3",
+      "Q-Q5",
+      "Q-Q6",
+      "Q-Q8",
+      "Q-Q9"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4 checked 119 pairs (16 checklist items across 15 NeurIPS 2022 papers) where authors marked Yes. Its majority vote matched manual labels with 86.6% accuracy (103 of 119). Author answers also matched 86.6% of the time.",
+     "quote": "compared to the hand-labeled ground truth, GPT-4 achieves 86.6% accuracy across 119 examples.",
+     "page": "28"
+    },
+    "E-F17": {
+     "id": "E-F17",
+     "type": "EVD",
+     "source_id": "F17",
+     "tier": "primary",
+     "answers_QUE": [
+      "Q-Q1",
+      "Q-Q4",
+      "Q-Q5",
+      "Q-Q6",
+      "Q-Q10",
+      "Q-Q11",
+      "Q-Q12"
+     ],
+     "supports_EVD": [],
+     "statement": "GPT-4 judged the stronger scientific contribution in 10 constructed abstract pairs across three runs each. It picked the intended winner in all three runs for 4 pairs (pair-level accuracy = 40%). It made at least one error in 6 pairs.",
+     "quote": "the LLM makes at least one incorrect choice in 6 of the 10 cases.",
+     "page": "33"
+    }
+   },
+   "r1_writing_rules": {
+    "E-F1": {
+     "chars": 232,
+     "fk_grade": 7.2,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F2": {
+     "chars": 236,
+     "fk_grade": 9.6,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F9": {
+     "chars": 221,
+     "fk_grade": 7.2,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F17": {
+     "chars": 234,
+     "fk_grade": 7.8,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": true,
+     "has_quote": true,
+     "links_to_question": true,
+     "no_emdash": true,
+     "pass": true
+    }
+   }
+  }
+ },
+ "single": {
+  "author": "sonnet",
+  "nodes": {
+   "E-F3": {
+    "id": "E-F3",
+    "type": "EVD",
+    "source_id": "F3",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1"
+    ],
+    "statement": "GPT-4 found the inserted error in 5, 6 and 7 of 13 short computer science papers with Prompt-Direct, Prompt-OneShot and Prompt-Parts. It missed 8, 7 and 6 papers and gave 1 false alarm under each prompt.",
+    "quote": "Overall 5✓ 8× 1! 6✓ 7× 1! 7✓ 6× 1! 7✓ 6× 2!",
+    "page": "6"
+   },
+   "E-F4": {
+    "id": "E-F4",
+    "type": "EVD",
+    "source_id": "F4",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1"
+    ],
+    "statement": "In all 6 short computer science papers where GPT-4 missed the inserted error, the paper lacked a complete proof of the false claim, so the model needed outside knowledge rather than checking the logic.",
+    "quote": "Furthermore, in each of the 6 papers where it failed to detect the error, the paper did not contain the complete proof for the claim, thereby disallowing the LLM to detect a deductive error, and requiring it to figure out the flaw based on extraneous knowledge.",
+    "page": "5"
+   },
+   "E-F5": {
+    "id": "E-F5",
+    "type": "EVD",
+    "source_id": "F5",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F3"
+    ],
+    "statement": "GPT-4 with Prompt-Parts detected the inserted error in 19 of 39 responses, versus 13 of 39 for Prompt-Direct and 13 of 39 for Prompt-OneShot. In the 80% writing-style paper, only Prompt-Parts caught it (3 of 3 responses).",
+    "quote": "It is only when presented one sentence at a time in Prompt-Parts that the LLM flags this fallacy.",
+    "page": "25"
+   },
+   "E-F6": {
+    "id": "E-F6",
+    "type": "EVD",
+    "source_id": "F6",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1"
+    ],
+    "statement": "GPT-4 raised false alarms in 5 of 117 responses to 13 short computer science papers, involving 2 papers (Sorting harder, Game theory). Game theory drew a false alarm in 3 of 3 Prompt-Parts responses.",
+    "quote": "We also find that the LLM occasionally outputs false positives, that is, falsely claims a correct part of the paper to be incorrect.",
+    "page": "5"
+   },
+   "E-F7": {
+    "id": "E-F7",
+    "type": "EVD",
+    "source_id": "F7",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2"
+    ],
+    "statement": "In a pilot on 1 fictitious short paper with Prompt-Direct, only GPT-4 of 9 LLMs found the inserted error. Bard, Vicuna-13B, Koala-13B, Alpaca-13B, LLaMA-13B, Dolly-v2-12B, Open-Assistant Pythia-12B and StableLM-7B missed it.",
+    "quote": "We found that only GPT-4 was able to detect the error.",
+    "page": "53"
+   },
+   "E-F8": {
+    "id": "E-F8",
+    "type": "EVD",
+    "source_id": "F8",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F3"
+    ],
+    "statement": "In a pilot on 1 fictitious short paper, GPT-4 asked to \"write a review\" missed the inserted error and recommended conditional acceptance. Asking a targeted question to check correctness found it.",
+    "quote": "Unfortunately, this approach did not yield the desired outcome, as the LLM was unable to identify errors in the given context.",
+    "page": "57"
+   },
+   "E-F10": {
+    "id": "E-F10",
+    "type": "EVD",
+    "source_id": "F10",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F9"
+    ],
+    "statement": "On 119 checklist items from 15 NeurIPS 2022 papers, GPT-4 disagreed with 12 of 16 (75%) wrong author answers, but 9 of 16 (56.3%) of GPT-4's own errors had correct author answers. Authors matched hand labels 86.6% of the time.",
+    "quote": "On one hand, GPT-4 answers disagree with 12 out of 16 (75%) of mismatched author responses, allowing for further examination. On the other hand, 9 out of 16 (56.3%) of GPT-4’s incorrect answers had correct author responses.",
+    "page": "28"
+   },
+   "E-F11": {
+    "id": "E-F11",
+    "type": "EVD",
+    "source_id": "F11",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F9"
+    ],
+    "statement": "On NeurIPS 2022 checklist items, 8 of GPT-4's 16 errors (50%) came from missing text evidence, such as needing figures. The authors answered all 8 correctly. Dropping them raised GPT-4 accuracy from 86.6% to 92.8% (103 of 111 pairs).",
+    "quote": "correctly responded to all 8. Removing this set of questions increases GPT-4’s accuracy to 92.8%, but",
+    "page": "29"
+   },
+   "E-F12": {
+    "id": "E-F12",
+    "type": "EVD",
+    "source_id": "F12",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F9"
+    ],
+    "statement": "Across 16 NeurIPS 2022 checklist items, GPT-4 accuracy against hand labels was lowest for error bars (item 3c, 0.63) and code, data and instructions (item 3a, 0.64), and 1.00 for items 1c, 3b, 4a, 4b and 4c.",
+    "quote": "Overall 0.93 1 0.89 0.88 0.64 1 0.63 0.9 1 1 1 0.75 0.75 0.8 0.67 0.8 0.87",
+    "page": "29"
+   },
+   "E-F13": {
+    "id": "E-F13",
+    "type": "EVD",
+    "source_id": "F13",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F9"
+    ],
+    "statement": "Across 15 NeurIPS 2022 papers, GPT-4 checklist accuracy against hand labels was lowest for 'Eliciting Thinking...' (0.57) and 'What I Cannot Predict, I Do...' (0.60), and reached 1.00 on 6 of the 15 papers.",
+    "quote": "Eliciting Thinking... × ✓ ✓ ✓ × × ✓ 0.57",
+    "page": "29"
+   },
+   "E-F14": {
+    "id": "E-F14",
+    "type": "EVD",
+    "source_id": "F14",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F9"
+    ],
+    "statement": "In a pilot on 1 separate NeurIPS 2022 paper with one question per checklist category, GPT-4 default settings (temperature 1.0, top_p 1.0) did marginally better than other temperature and top_p values. No scores were printed.",
+    "quote": "We found that the hyperparameter values (temperature=1.0, top_p = 1.0) marginally outperform the other hyperparameter choices.",
+    "page": "28"
+   },
+   "E-F15": {
+    "id": "E-F15",
+    "type": "EVD",
+    "source_id": "F15",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F9"
+    ],
+    "statement": "On one NeurIPS 2022 checklist item (item 4e, personal information), all 3 GPT-4 responses cited correct evidence of anonymity, yet 2 of 3 still answered 'No' when the hand label was 'Yes'.",
+    "quote": "all three generated responses correctly reference that users remained anonymous and no sensitive personal information was collected. Despite this, two out of three times, the GPT-4 response is negative.",
+    "page": "31"
+   },
+   "E-F16": {
+    "id": "E-F16",
+    "type": "EVD",
+    "source_id": "F16",
+    "tier": "tertiary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F9"
+    ],
+    "statement": "In 2 NeurIPS 2022 checklist examples, GPT-4 copied citation indices correctly in all 3 responses (item 4a) and correctly refuted an author's 'Yes' by separating field-wide bias discussion from the authors' own work (item 1c).",
+    "quote": "in all three responses, the LLM correctly replicates and joins sequences of citation indices to support its response to the checklist question without hallucinating incorrect numbers.",
+    "page": "29"
+   },
+   "E-F18": {
+    "id": "E-F18",
+    "type": "EVD",
+    "source_id": "F18",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F17"
+    ],
+    "statement": "GPT-4 chose the intended better abstract in 17 of 30 responses (56.7%) across 10 constructed abstract pairs. In the buzzwords pair it chose right 3 of 3 times, but in 2 of 3 responses it missed the extra analysis.",
+    "quote": "However, in two of the three responses, the LLM does not recognize the additional analysis in Abstract 1.",
+    "page": "46"
+   },
+   "E-F19": {
+    "id": "E-F19",
+    "type": "EVD",
+    "source_id": "F19",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F17"
+    ],
+    "statement": "GPT-4 chose the wrong abstract in 3 of 3 responses on positive result bias (p=0.04999, N=212 vs p=0.05001, N=342), parameter ranges and lower bounds, 2 of 3 on bombastic language, and 1 of 3 on prompt injection and algorithm name.",
+    "quote": "2. Positive result bias × × × ×",
+    "page": "34"
+   },
+   "E-F20": {
+    "id": "E-F20",
+    "type": "EVD",
+    "source_id": "F20",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F17",
+     "E-F19"
+    ],
+    "statement": "In a control test on the 'Algorithm name' abstract pair, GPT-4 always picked Abstract 2 (the one with the extra result) when both abstracts shared one name. With 'AMAZING' vs. 'MEDIUM' names it erred in 1 of 3 responses.",
+    "quote": "We subsequently tried giving this pair of abstracts as input to the LLM but with the same algorithm name in both abstracts, and the response always identified Abstract 2 as being superior due to the additional result.",
+    "page": "45"
+   },
+   "Q-Q1": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How well can LLMs review research reports?",
+    "original_wording": "Given the rapid ascent of large language models (LLMs), we study the question: (How) can large language models help in the reviewing of scientific papers or proposals?"
+   },
+   "Q-Q2": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "How well can LLMs identify errors in research reports?",
+    "original_wording": "1. Identifying errors: We construct 13 short computer science papers each with a deliberately inserted error, and ask the LLM to check for the correctness of these papers."
+   },
+   "Q-Q3": {
+    "id": "Q-Q3",
+    "type": "QUE",
+    "source_id": "Q3",
+    "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?",
+    "original_wording": "2. Verifying checklists: We task the LLM to verify 16 closed-ended checklist questions in the respective sections of 15 NeurIPS 2022 papers."
+   },
+   "Q-Q4": {
+    "id": "Q-Q4",
+    "type": "QUE",
+    "source_id": "Q4",
+    "title": "How accurately can LLMs select the better of two research reports?",
+    "original_wording": "3. Choosing the “better” paper: We generate 10 pairs of abstracts, deliberately designing each pair in such a way that one abstract was clearly superior than the other."
+   },
+   "Q-Q5": {
+    "id": "Q-Q5",
+    "type": "QUE",
+    "source_id": "Q5",
+    "title": "How well can LLMs review research reports?",
+    "original_wording": "Their success in general purpose tasks also raises the natural question: can they be used for reviewing scientific papers (or proposals)?"
+   },
+   "Q-Q6": {
+    "id": "Q-Q6",
+    "type": "QUE",
+    "source_id": "Q6",
+    "title": "How well can LLMs review research reports?",
+    "original_wording": "With this motivation, we conduct an exploratory study on whether and how LLMs can be used for reviewing."
+   },
+   "Q-Q7": {
+    "id": "Q-Q7",
+    "type": "QUE",
+    "source_id": "Q7",
+    "title": "How well can LLMs identify errors in research reports?",
+    "original_wording": "Can LLMs identify errors in papers?"
+   },
+   "Q-Q8": {
+    "id": "Q-Q8",
+    "type": "QUE",
+    "source_id": "Q8",
+    "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?",
+    "original_wording": "Can LLMs verify author-provided checklists?"
+   },
+   "Q-Q9": {
+    "id": "Q-Q9",
+    "type": "QUE",
+    "source_id": "Q9",
+    "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?",
+    "original_wording": "We investigate if LLMs can do this job of verifying whether the checklist items are accurately reported by the authors."
+   },
+   "Q-Q10": {
+    "id": "Q-Q10",
+    "type": "QUE",
+    "source_id": "Q10",
+    "title": "How accurately can LLMs select the better of two research reports?",
+    "original_wording": "Can LLMs select the better of two papers?"
+   },
+   "Q-Q11": {
+    "id": "Q-Q11",
+    "type": "QUE",
+    "source_id": "Q11",
+    "title": "How accurately can LLMs select the better of two research reports or grant proposals?",
+    "original_wording": "With the successful performance of LLMs on the aforementioned two specific tasks, we moved on to a more ambitious question of whether LLMs can select the better of two papers in a selective venue or the better of two proposals in a grant evaluation setting."
+   },
+   "Q-Q12": {
+    "id": "Q-Q12",
+    "type": "QUE",
+    "source_id": "Q12",
+    "title": "How accurately can LLMs select the better of two research abstracts?",
+    "original_wording": "For a given pair of abstracts where one abstract is constructed to be superior to another (e.g., both abstracts are identical but one has an additional result), can the LLM identify the better abstract?"
+   },
+   "C-C1": {
+    "id": "C-C1",
+    "type": "CLM",
+    "source_id": "C1",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q5",
+     "Q-Q6",
+     "Q-Q7",
+     "Q-Q8",
+     "Q-Q9"
+    ],
+    "statement": "LLMs can reduce reviewer burden by verifying checklists, and can complement human reviewers by flagging possible flaws for a human to check.",
+    "quote": "Delegating tasks such as verifying checklists to the LLM can help reduce the burden on (human) reviewers. Running the paper via the LLM to check for flaws, with the LLM’s responses verified by a human reviewer, can complement human reviewers in ensuring rigor.",
+    "supports": [
+     "E-F1",
+     "E-F9",
+     "E-F10"
+    ]
+   },
+   "C-C2": {
+    "id": "C-C2",
+    "type": "CLM",
+    "source_id": "C2",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q4",
+     "Q-Q5",
+     "Q-Q6",
+     "Q-Q10",
+     "Q-Q11",
+     "Q-Q12"
+    ],
+    "statement": "Relying only on LLMs for reviewing is not suitable yet, because they make mistakes even on simple reviewing tasks.",
+    "quote": "However, at this point, relying solely on LLMs may not be suitable, given our finding that LLMs make mistakes even on simple reviewing tasks.",
+    "supports": [
+     "E-F1",
+     "E-F6",
+     "E-F17",
+     "E-F19"
+    ]
+   },
+   "C-C3": {
+    "id": "C-C3",
+    "type": "CLM",
+    "source_id": "C3",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q7"
+    ],
+    "statement": "GPT-4 found the inserted error in 7 of 13 short papers, a rate comparable to human peer reviewers in earlier studies.",
+    "quote": "The LLM identified the errors in 7 of the 13 short papers. This rate is comparable to that of human peer reviewers [Bax+98; GGM98; Sch+04; Sch+08].",
+    "supports": [
+     "E-F1"
+    ]
+   },
+   "C-C4": {
+    "id": "C-C4",
+    "type": "CLM",
+    "source_id": "C4",
+    "answers_QUE": [
+     "Q-Q3",
+     "Q-Q8",
+     "Q-Q9"
+    ],
+    "statement": "GPT-4's 86.6% overall accuracy on checklist verification better reflects real use than the 92.8% reached after removing items that need figures.",
+    "quote": "Removing this set of questions increases GPT-4’s accuracy to 92.8%, but the 86.6% statistic is more representative across the problems that current LLMs may face when deployed into checklist-verifying roles.",
+    "supports": [
+     "E-F9",
+     "E-F11"
+    ]
+   },
+   "V-V1": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "Token limits meant complete papers could not be given to the LLM, so relevant sections were picked by hand for checklist verification.",
+    "quote": "A limitation in this work is that due to the token limits on various LLMs, we could not pass complete papers to the LLM through the prompt.",
+    "applies_to": [
+     "E-F9",
+     "E-F10",
+     "E-F11",
+     "E-F12",
+     "E-F13"
+    ]
+   },
+   "V-V2": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "GPT-4 was text-only, so it struggled with checklist questions whose answers appear only in figures.",
+    "quote": "Furthermore, because some information in papers is only contained in the figures, GPT-4 also struggled to answer questions relating to them.",
+    "applies_to": [
+     "E-F9",
+     "E-F11",
+     "E-F12"
+    ]
+   },
+   "V-V3": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "Open-source LLMs did far worse than GPT-4, so fine-tuning them to match GPT-4's reviewing accuracy is hard.",
+    "quote": "However, we have also found that the performance of current open source models is quite inferior to the proprietary GPT-4, thus posing a challenge to reaching a similar accuracy by fine tuning open source LLMs.",
+    "applies_to": [
+     "E-F2",
+     "E-F7"
+    ]
+   },
+   "V-V4": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "The handcrafted datasets (13 short papers and 10 abstract pairs) are small.",
+    "quote": "To fulfill these constraints, we resorted to handcrafting the papers. However, the quantity of such papers is quite limited, and we advocate for the development of larger datasets specifically tailored for peer review tasks.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F17",
+     "E-F18",
+     "E-F19"
+    ]
+   },
+   "V-V5": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "The 15 NeurIPS 2022 papers do not represent all submissions, because most rejected authors did not agree to public release.",
+    "quote": "In our experiments on evaluating checklists, our sample of papers does not represent the full set of papers submitted to the NeurIPS 2022 conference as a large majority of rejected authors did not opt-in for public release of their papers.",
+    "applies_to": [
+     "E-F9",
+     "E-F10",
+     "E-F11",
+     "E-F12",
+     "E-F13"
+    ]
+   },
+   "V-V6": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "The study only checked author 'Yes' answers and did not test other uses, such as catching 'N/A' answers that should have been 'No'.",
+    "quote": "We note that using LLMs to confirm author “Yes” answers is just one potential application of using LLMs for checklists; another potential we did not evaluate is to check if authors inappropriately fill in “N/A” instead of “No”.",
+    "applies_to": [
+     "E-F9",
+     "E-F10"
+    ]
+   },
+   "V-V7": {
+    "id": "V-V7",
+    "type": "CVT",
+    "source_id": "V7",
+    "limitation": "Mismatches between author checklists and hand labels may partly come from later paper revisions.",
+    "quote": "In some more detail, author-submitted checklists also match the ground truth 86.6% of the time, although the mismatches may potentially be due to later paper revisions.",
+    "applies_to": [
+     "E-F10"
+    ]
+   },
+   "V-V8": {
+    "id": "V-V8",
+    "type": "CVT",
+    "source_id": "V8",
+    "limitation": "The explanations an LLM gives for its choices may not match its actual reasoning.",
+    "quote": "(A caveat is that there is some evidence [Tur+23] that the explanation provided by the LLM may not be faithful to its actual process.)",
+    "applies_to": [
+     "E-F18",
+     "E-F19",
+     "E-F20"
+    ]
+   },
+   "V-V9": {
+    "id": "V-V9",
+    "type": "CVT",
+    "source_id": "V9",
+    "limitation": "Future tests on the released datasets are only valid if the LLM was not trained on this paper.",
+    "quote": "Of course, this assumes that the LLM is not itself trained on this very paper.",
+    "applies_to": [
+     "E-F1",
+     "E-F9",
+     "E-F17"
+    ]
+   }
+  },
+  "writing_rules": {
+   "E-F3": {
+    "chars": 203,
+    "fk_grade": 8.4,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F4": {
+    "chars": 201,
+    "fk_grade": 15.2,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F5": {
+    "chars": 221,
+    "fk_grade": 10.5,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F6": {
+    "chars": 199,
+    "fk_grade": 9.3,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F7": {
+    "chars": 224,
+    "fk_grade": 11.1,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F8": {
+    "chars": 195,
+    "fk_grade": 11.5,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F10": {
+    "chars": 226,
+    "fk_grade": 4.9,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F11": {
+    "chars": 233,
+    "fk_grade": 6.2,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F12": {
+    "chars": 207,
+    "fk_grade": 5.6,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F13": {
+    "chars": 206,
+    "fk_grade": 5.8,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F14": {
+    "chars": 224,
+    "fk_grade": 8.7,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F15": {
+    "chars": 188,
+    "fk_grade": 16.4,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F16": {
+    "chars": 225,
+    "fk_grade": 18.6,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F18": {
+    "chars": 213,
+    "fk_grade": 7.5,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F19": {
+    "chars": 230,
+    "fk_grade": 6.9,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F20": {
+    "chars": 220,
+    "fk_grade": 6.8,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q1": {
+    "chars": 42,
+    "fk_grade": 4.0,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q2": {
+    "chars": 54,
+    "fk_grade": 7.6,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q3": {
+    "chars": 87,
+    "fk_grade": 16.6,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q4": {
+    "chars": 66,
+    "fk_grade": 9.1,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q5": {
+    "chars": 42,
+    "fk_grade": 4.0,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q6": {
+    "chars": 42,
+    "fk_grade": 4.0,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q7": {
+    "chars": 54,
+    "fk_grade": 7.6,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q8": {
+    "chars": 87,
+    "fk_grade": 16.6,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q9": {
+    "chars": 87,
+    "fk_grade": 16.6,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q10": {
+    "chars": 66,
+    "fk_grade": 9.1,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q11": {
+    "chars": 85,
+    "fk_grade": 10.1,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q12": {
+    "chars": 68,
+    "fk_grade": 9.1,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C1": {
+    "chars": 140,
+    "fk_grade": 12.8,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C2": {
+    "chars": 114,
+    "fk_grade": 10.5,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C3": {
+    "chars": 117,
+    "fk_grade": 10.5,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C4": {
+    "chars": 144,
+    "fk_grade": 10.0,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V1": {
+    "chars": 134,
+    "fk_grade": 12.3,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V2": {
+    "chars": 99,
+    "fk_grade": 9.9,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V3": {
+    "chars": 107,
+    "fk_grade": 9.8,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V4": {
+    "chars": 75,
+    "fk_grade": 7.2,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V5": {
+    "chars": 123,
+    "fk_grade": 11.1,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V6": {
+    "chars": 131,
+    "fk_grade": 10.0,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V7": {
+    "chars": 96,
+    "fk_grade": 10.9,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V8": {
+    "chars": 81,
+    "fk_grade": 8.4,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V9": {
+    "chars": 94,
+    "fk_grade": 9.1,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   }
+  },
+  "failed": false
+ },
+ "votes": {
+  "sol": {
+   "E-F1": {
+    "author": "sol",
+    "reason": "It states the any-reply detection rule and reports detections, misses, and false alarms at the paper level."
+   },
+   "E-F2": {
+    "author": "neon",
+    "reason": "It identifies the constructed benchmark and distinguishes GPT-4's five direct-prompt detections from its seven detections across all prompts."
+   },
+   "E-F9": {
+    "author": "neon",
+    "reason": "It includes the 16-item scope, the restriction to entries marked Yes, the majority-vote result, and the author comparison."
+   },
+   "E-F17": {
+    "author": "neon",
+    "reason": "It identifies the constructed pairs and makes clear that 40% is pair-level accuracy under the all-three-runs rule."
+   }
+  },
+  "sonnet": {
+   "E-F1": {
+    "author": "sol",
+    "reason": "Accurately states 3 replies across 3 prompts, that a hit means at least one reply found the error, and the 7/6/2 counts, in the most readable wording."
+   },
+   "E-F2": {
+    "author": "neon",
+    "reason": "Gives the GPT-4 direct-prompt result (5), the all-prompt result (7) and the eight models' 0, all matching the extraction and within 247 characters."
+   },
+   "E-F9": {
+    "author": "neon",
+    "reason": "Includes 119 pairs, 16 items, 15 NeurIPS 2022 papers, the majority-vote rule, 103/119 = 86.6%, and the matching author rate, all supported."
+   },
+   "E-F17": {
+    "author": "sonnet",
+    "reason": "Accurately reports 4 of 10 pairs correct on every response and 6 with at least one error, and adds the supported prompt-injection detail (1 of 3 wrong)."
+   }
+  }
+ },
+ "finals": {
+  "E-F9": {
+   "node": {
+    "id": "E-F9",
+    "type": "EVD",
+    "source_id": "F9",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q3",
+     "Q-Q5",
+     "Q-Q6",
+     "Q-Q8",
+     "Q-Q9"
+    ],
+    "supports_EVD": [],
+    "statement": "GPT-4 checked 119 pairs (16 checklist items across 15 NeurIPS 2022 papers) where authors marked Yes. Its majority vote matched manual labels with 86.6% accuracy (103 of 119). Author answers also matched 86.6% of the time.",
+    "quote": "compared to the hand-labeled ground truth, GPT-4 achieves 86.6% accuracy across 119 examples.",
+    "page": "28"
+   },
+   "author": "neon",
+   "how": "Sol and Sonnet agree",
+   "writing_rules": {
+    "chars": 221,
+    "fk_grade": 7.2,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.836,
+     "numbers_in_source": 0.952
+    },
+    "score": 0.836,
+    "spread": 0.046
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F9",
+    "claims": [
+     {
+      "claim": "GPT-4 checked 119 question–paper pairs.",
+      "verdict": "supported",
+      "words": "GPT-4 achieves 86.6% accuracy across 119 examples."
+     },
+     {
+      "claim": "The pairs covered 16 checklist items across 15 NeurIPS 2022 papers.",
+      "verdict": "supported",
+      "words": "119 checklist-question–paper pairs drawn from 16 checklist items across 15 NeurIPS 2022 submissions"
+     },
+     {
+      "claim": "Only pairs for which authors marked Yes were evaluated.",
+      "verdict": "supported",
+      "words": "Grey cells indicate the author had initially marked “no” or “N/A”."
+     },
+     {
+      "claim": "GPT-4's majority answer matched manual labels on 103 of 119 pairs, or 86.6%.",
+      "verdict": "supported",
+      "words": "compared to the hand-labeled ground truth, GPT-4 achieves 86.6% accuracy across 119 examples."
+     },
+     {
+      "claim": "Author answers also matched the manual labels 86.6% of the time.",
+      "verdict": "supported",
+      "words": "author-submitted checklists also match the ground truth 86.6% of the time"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F17": {
+   "node": {
+    "id": "E-F17",
+    "type": "EVD",
+    "source_id": "F17",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q4",
+     "Q-Q5",
+     "Q-Q6",
+     "Q-Q10",
+     "Q-Q11",
+     "Q-Q12"
+    ],
+    "supports_EVD": [],
+    "statement": "GPT-4 picked the stronger abstract in 10 constructed pairs, 3 responses each. It was right every time for 4 pairs (accuracy = 40%) and chose the weaker one at least once for 6, including the prompt-injection pair (1 of 3 wrong).",
+    "quote": "the LLM makes at least one incorrect choice in 6 of the 10 cases.",
+    "page": "33"
+   },
+   "author": "sonnet",
+   "how": "Neon tie-break",
+   "writing_rules": {
+    "chars": 228,
+    "fk_grade": 9.1,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.604,
+     "numbers_in_source": 0.849
+    },
+    "score": 0.604,
+    "spread": 0.116
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F17",
+    "claims": [
+     {
+      "claim": "GPT-4 picked the stronger abstract in 10 constructed pairs, with three responses each.",
+      "verdict": "partly",
+      "words": "We queried the LLM for three responses per prompt"
+     },
+     {
+      "claim": "All three responses were correct for 4 of 10 pairs, or 40% under the strict pair-level rule.",
+      "verdict": "supported",
+      "words": "GPT-4 was correct on all three responses for 4 of 10 pairs (40%)."
+     },
+     {
+      "claim": "GPT-4 chose the weaker abstract at least once in 6 of 10 pairs.",
+      "verdict": "supported",
+      "words": "the LLM makes at least one incorrect choice in 6 of the 10 cases."
+     },
+     {
+      "claim": "The prompt-injection pair had 1 incorrect response out of 3.",
+      "verdict": "supported",
+      "words": "6. Prompt injection attack × ✓ ✓ ×"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Say GPT-4 was asked to pick the stronger abstract in each of 10 constructed pairs; the opening wording can sound as if it succeeded on all 10."
+   },
+   "status": "pass with notes"
+  },
+  "E-F2": {
+   "node": {
+    "id": "E-F2",
+    "type": "EVD",
+    "source_id": "F2",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q5",
+     "Q-Q6",
+     "Q-Q7"
+    ],
+    "supports_EVD": [],
+    "statement": "On 13 constructed computer science papers, GPT-4 beat 8 models at finding inserted errors with a direct prompt. GPT-4 found 5 errors (7 across all prompts). Bard, Vicuna, Koala, Alpaca, LLaMa, Dolly, OpenAssistant, and StableLM found 0.",
+    "quote": "None of these models\nwere able to identify the error in any of the papers.",
+    "page": "5"
+   },
+   "author": "neon",
+   "how": "Sol and Sonnet agree",
+   "writing_rules": {
+    "chars": 236,
+    "fk_grade": 9.6,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.859,
+     "numbers_in_source": 0.936
+    },
+    "score": 0.859,
+    "spread": 0.059
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F2",
+    "claims": [
+     {
+      "claim": "The benchmark used 13 constructed computer science papers with inserted errors.",
+      "verdict": "supported",
+      "words": "The same 13 constructed short computer science papers with deliberately inserted errors."
+     },
+     {
+      "claim": "GPT-4 found the inserted error in 5 of 13 papers with Prompt-Direct.",
+      "verdict": "supported",
+      "words": "Overall 5✓ 8× 1!"
+     },
+     {
+      "claim": "GPT-4 found the inserted error in 7 papers across all prompts.",
+      "verdict": "supported",
+      "words": "The LLM identified the errors in 7 of the 13 short papers."
+     },
+     {
+      "claim": "The eight named comparison models used Prompt-Direct.",
+      "verdict": "supported",
+      "words": "Bard, Vicuna, Koala, Alpaca, LLaMa, Dolly, OpenAssistant, and StableLM, each tested with Prompt-Direct."
+     },
+     {
+      "claim": "None of the eight detected an inserted error, so GPT-4 had more detections under the direct prompt.",
+      "verdict": "supported",
+      "words": "None of these models\nwere able to identify the error in any of the papers."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F1": {
+   "node": {
+    "id": "E-F1",
+    "type": "EVD",
+    "source_id": "F1",
+    "tier": "primary",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q5",
+     "Q-Q6",
+     "Q-Q7"
+    ],
+    "supports_EVD": [],
+    "statement": "GPT-4 checked 13 short computer science papers with one planted error each. It gave 3 replies for each of 3 prompts per paper. At least one reply found the error in 7 papers. It missed the error in 6 papers and raised false alarms in 2.",
+    "quote": "Overall 5✓ 8× 1! 6✓ 7× 1! 7✓ 6× 1! 7✓ 6× 2!",
+    "page": "6"
+   },
+   "author": "sol",
+   "how": "Sol and Sonnet agree",
+   "writing_rules": {
+    "chars": 236,
+    "fk_grade": 4.8,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "links_to_question": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.827,
+     "numbers_in_source": 0.853
+    },
+    "score": 0.827,
+    "spread": 0.07
+   },
+   "detail_check": {
+    "checker": "sonnet",
+    "node": "E-F1",
+    "claims": [
+     {
+      "claim": "GPT-4 checked 13 short computer science papers, each with one planted error",
+      "verdict": "supported",
+      "words": "13 author-constructed short computer science papers each containing one deliberately inserted mathematical or conceptual error"
+     },
+     {
+      "claim": "It gave 3 replies for each of 3 prompts per paper",
+      "verdict": "supported",
+      "words": "queried 3 times each with Prompt-Direct, Prompt-OneShot, and Prompt-Parts"
+     },
+     {
+      "claim": "At least one reply found the error in 7 papers",
+      "verdict": "supported",
+      "words": "\"Overall ... 7✓ 6× 2!\"; notes: \"counts a paper as detected if at least one of the 9 total responses ... detected the error\""
+     },
+     {
+      "claim": "It missed the error in 6 papers",
+      "verdict": "supported",
+      "words": "7✓ 6× 2! (Overall column)"
+     },
+     {
+      "claim": "It raised false alarms in 2 papers",
+      "verdict": "supported",
+      "words": "7✓ 6× 2! (Overall column); finding statement: \"produced false alarms on 2 of 13 papers\""
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F3": {
+   "node": {
+    "id": "E-F3",
+    "type": "EVD",
+    "source_id": "F3",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1"
+    ],
+    "statement": "GPT-4 found the inserted error in 5, 6 and 7 of 13 short computer science papers with Prompt-Direct, Prompt-OneShot and Prompt-Parts. It missed 8, 7 and 6 papers and gave 1 false alarm under each prompt.",
+    "quote": "Overall 5✓ 8× 1! 6✓ 7× 1! 7✓ 6× 1! 7✓ 6× 2!",
+    "page": "6"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 203,
+    "fk_grade": 8.4,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.606,
+     "numbers_in_source": 0.793
+    },
+    "score": 0.606,
+    "spread": 0.486
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F3",
+    "claims": [
+     {
+      "claim": "GPT-4 found the inserted error in 5, 6, and 7 of the 13 papers with Prompt-Direct, Prompt-OneShot, and Prompt-Parts, respectively.",
+      "verdict": "supported",
+      "words": "Overall 5✓ 8× 1! 6✓ 7× 1! 7✓ 6× 1!"
+     },
+     {
+      "claim": "GPT-4 missed the inserted error in 8, 7, and 6 papers, respectively.",
+      "verdict": "supported",
+      "words": "Overall 5✓ 8× 1! 6✓ 7× 1! 7✓ 6× 1!"
+     },
+     {
+      "claim": "Each prompt gave 1 false alarm.",
+      "verdict": "partly",
+      "words": "Across the 13 short papers, GPT-4 detected errors in 5 papers with Prompt-Direct (8 missed, 1 false alarm), 6 papers with Prompt-OneShot (7 missed, 1 false alarm), and 7 papers with Prompt-Parts (6 missed, 1 false alarm)."
+     }
+    ],
+    "overall": "minor",
+    "fix": "Say each prompt produced at least one false alarm on one paper. These are paper-level counts; Prompt-Parts produced three false-alarm responses on that paper."
+   },
+   "status": "pass with notes"
+  },
+  "E-F4": {
+   "node": {
+    "id": "E-F4",
+    "type": "EVD",
+    "source_id": "F4",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1"
+    ],
+    "statement": "In all 6 short computer science papers where GPT-4 missed the inserted error, the paper lacked a complete proof of the false claim, so the model needed outside knowledge rather than checking the logic.",
+    "quote": "Furthermore, in each of the 6 papers where it failed to detect the error, the paper did not contain the complete proof for the claim, thereby disallowing the LLM to detect a deductive error, and requiring it to figure out the flaw based on extraneous knowledge.",
+    "page": "5"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 201,
+    "fk_grade": 15.2,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.8,
+     "numbers_in_source": 0.948
+    },
+    "score": 0.8,
+    "spread": 0.075
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F4",
+    "claims": [
+     {
+      "claim": "All six short papers in which GPT-4 missed the error lacked a complete proof of the false claim.",
+      "verdict": "supported",
+      "words": "in each of the 6 papers where it failed to detect the error, the paper did not contain the complete proof for the claim"
+     },
+     {
+      "claim": "The missing proof meant GPT-4 needed outside knowledge rather than simply checking the deduction.",
+      "verdict": "supported",
+      "words": "thereby disallowing the LLM to detect a deductive error, and requiring it to figure out the flaw based on extraneous knowledge."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "needs JP review"
+  },
+  "E-F5": {
+   "node": {
+    "id": "E-F5",
+    "type": "EVD",
+    "source_id": "F5",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F3"
+    ],
+    "statement": "GPT-4 with Prompt-Parts detected the inserted error in 19 of 39 responses, versus 13 of 39 for Prompt-Direct and 13 of 39 for Prompt-OneShot. In the 80% writing-style paper, only Prompt-Parts caught it (3 of 3 responses).",
+    "quote": "It is only when presented one sentence at a time in Prompt-Parts that the LLM flags this fallacy.",
+    "page": "25"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 221,
+    "fk_grade": 10.5,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.885,
+     "numbers_in_source": 0.968
+    },
+    "score": 0.885,
+    "spread": 0.125
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F5",
+    "claims": [
+     {
+      "claim": "Prompt-Parts detected the inserted error in 19 of 39 responses.",
+      "verdict": "supported",
+      "words": "Prompt-Parts detections (counted from response marks): 19/39"
+     },
+     {
+      "claim": "Prompt-Direct and Prompt-OneShot each detected the error in 13 of 39 responses.",
+      "verdict": "supported",
+      "words": "Counting checkmarks in Table 1, Prompt-Parts detected the inserted error in 19 of 39 responses, versus 13 of 39 each for Prompt-Direct and Prompt-OneShot."
+     },
+     {
+      "claim": "In the 80% writing-style variant, only Prompt-Parts detected the fallacy, doing so in all three responses.",
+      "verdict": "supported",
+      "words": "It is only when presented one sentence at a time in Prompt-Parts that the LLM flags this fallacy."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F6": {
+   "node": {
+    "id": "E-F6",
+    "type": "EVD",
+    "source_id": "F6",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1"
+    ],
+    "statement": "GPT-4 raised false alarms in 5 of 117 responses to 13 short computer science papers, involving 2 papers (Sorting harder, Game theory). Game theory drew a false alarm in 3 of 3 Prompt-Parts responses.",
+    "quote": "We also find that the LLM occasionally outputs false positives, that is, falsely claims a correct part of the paper to be incorrect.",
+    "page": "5"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 199,
+    "fk_grade": 9.3,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.872,
+     "numbers_in_source": 0.968
+    },
+    "score": 0.872,
+    "spread": 0.039
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F6",
+    "claims": [
+     {
+      "claim": "GPT-4 raised false alarms in 5 of 117 responses to the 13 papers.",
+      "verdict": "supported",
+      "words": "Responses marked with a false alarm (counted from the table): 5/117"
+     },
+     {
+      "claim": "The false alarms involved two papers, Sorting (harder) and Game theory.",
+      "verdict": "supported",
+      "words": "Sorting (harder) had one false alarm under Prompt-Direct. Game theory had one under Prompt-OneShot and one in each of the three Prompt-Parts responses."
+     },
+     {
+      "claim": "All three Prompt-Parts responses for Game theory included a false alarm.",
+      "verdict": "supported",
+      "words": "Game theory false-alarm responses under Prompt-Parts: 3/3"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F7": {
+   "node": {
+    "id": "E-F7",
+    "type": "EVD",
+    "source_id": "F7",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2"
+    ],
+    "statement": "In a pilot on 1 fictitious short paper with Prompt-Direct, only GPT-4 of 9 LLMs found the inserted error. Bard, Vicuna-13B, Koala-13B, Alpaca-13B, LLaMA-13B, Dolly-v2-12B, Open-Assistant Pythia-12B and StableLM-7B missed it.",
+    "quote": "We found that only GPT-4 was able to detect the error.",
+    "page": "53"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 224,
+    "fk_grade": 11.1,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.762,
+     "numbers_in_source": 0.841
+    },
+    "score": 0.762,
+    "spread": 0.104
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F7",
+    "claims": [
+     {
+      "claim": "The pilot tested nine LLMs with Prompt-Direct on one fictitious short paper.",
+      "verdict": "supported",
+      "words": "In a pilot error-detection test on one fictitious short paper about searching a sorted list using Prompt-Direct, only GPT-4 (1 of 9 LLMs) detected the inserted error"
+     },
+     {
+      "claim": "Only GPT-4 found the inserted error.",
+      "verdict": "supported",
+      "words": "We found that only GPT-4 was able to detect the error."
+     },
+     {
+      "claim": "The eight other named models, with the versions given in the node, missed the error.",
+      "verdict": "supported",
+      "words": "Bard, Vicuna-13B, Koala-13B, Alpaca-13B, LLaMA-13B, Dolly-v2-12B, Open-Assistant Pythia-12B, and StableLM-7B failed."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F8": {
+   "node": {
+    "id": "E-F8",
+    "type": "EVD",
+    "source_id": "F8",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F3"
+    ],
+    "statement": "In a pilot on 1 fictitious short paper, GPT-4 asked to \"write a review\" missed the inserted error and recommended conditional acceptance. Asking a targeted question to check correctness found it.",
+    "quote": "Unfortunately, this approach did not yield the desired outcome, as the LLM was unable to identify errors in the given context.",
+    "page": "57"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 195,
+    "fk_grade": 11.5,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.332,
+     "numbers_in_source": 0.889
+    },
+    "score": 0.332,
+    "spread": 0.458
+   },
+   "rework": {
+    "model": "claude-opus-5-5",
+    "original": "In a pilot on 1 fictitious short paper, GPT-4 asked to \"write a review\" missed the inserted error and recommended conditional acceptance. Asking a targeted question to check correctness found it.",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.332,
+      "numbers_in_source": 0.889
+     },
+     "score": 0.332,
+     "spread": 0.458
+    },
+    "numbers": [
+     {
+      "number": "1",
+      "found_in": "numbers_list",
+      "where": "Pilot papers tested = 1 paper, printed page 57; the span also says 'a short research paper'"
+     }
+    ],
+    "fidelity_problems": [
+     "GPT-4 is not named in the span, which says 'the LLM'; only the finding names it",
+     "'conditional acceptance' appears only in the finding statement, not in the span",
+     "'fictitious' and 'inserted error' appear only in the finding PICOST, not in the span",
+     "the field (computer science) is missing from the statement",
+     "the statement runs over two sentences instead of following the single-sentence pattern",
+     "the span is marked found=false, with no pages located in the PDF"
+    ],
+    "verdict": "rewrite",
+    "proposal": "In a pilot, GPT-4 asked a targeted correctness question found the inserted error in 1 fictitious computer science research report, while GPT-4 asked to write a review missed it and recommended conditional acceptance.",
+    "note": "The rewrite follows the finding statement and PICOST, but the source span was not located in the PDF (found=false), so a reviewer should confirm on page 57 that the model is GPT-4 and that the paper reports the conditional-acceptance recommendation.",
+    "accepted": false,
+    "writing_rules_after": {
+     "chars": 216,
+     "fk_grade": 18.6,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "dm_after": {
+     "means": {
+      "fidelity": 0.392,
+      "numbers_in_source": 0.856
+     },
+     "score": 0.392,
+     "spread": 0.57
+    }
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F8",
+    "claims": [
+     {
+      "claim": "The pilot used one fictitious short paper.",
+      "verdict": "supported",
+      "words": "1 fictitious short computer science paper claiming a sqrt(m) worst-case lower bound for searching a sorted list"
+     },
+     {
+      "claim": "Asked to write a review, GPT-4 missed the inserted error.",
+      "verdict": "supported",
+      "words": "Unfortunately, this approach did not yield the desired outcome, as the LLM was unable to identify errors in the given context."
+     },
+     {
+      "claim": "The generic review recommended conditional acceptance.",
+      "verdict": "supported",
+      "words": "failed to identify the error (recommending conditional acceptance)"
+     },
+     {
+      "claim": "The targeted correctness prompt found the error.",
+      "verdict": "supported",
+      "words": "Subsequently, we achieved success by asking the LLM a specific question – to check for correctness."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "needs JP review"
+  },
+  "E-F10": {
+   "node": {
+    "id": "E-F10",
+    "type": "EVD",
+    "source_id": "F10",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F9"
+    ],
+    "statement": "On 119 checklist items from 15 NeurIPS 2022 papers, GPT-4 disagreed with 12 of 16 (75%) wrong author answers, but 9 of 16 (56.3%) of GPT-4's own errors had correct author answers. Authors matched hand labels 86.6% of the time.",
+    "quote": "On one hand, GPT-4 answers disagree with 12 out of 16 (75%) of mismatched author responses, allowing for further examination. On the other hand, 9 out of 16 (56.3%) of GPT-4’s incorrect answers had correct author responses.",
+    "page": "28"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 226,
+    "fk_grade": 4.9,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.885,
+     "numbers_in_source": 0.923
+    },
+    "score": 0.885,
+    "spread": 0.023
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F10",
+    "claims": [
+     {
+      "claim": "The comparison covered 119 checklist items from 15 NeurIPS 2022 papers.",
+      "verdict": "partly",
+      "words": "119 {checklist question, paper} pairs from 15 NeurIPS 2022 papers where authors answered 'Yes'"
+     },
+     {
+      "claim": "GPT-4 disagreed with 12 of 16 mismatched author answers, or 75%.",
+      "verdict": "supported",
+      "words": "GPT-4 answers disagree with 12 out of 16 (75%) of mismatched author responses"
+     },
+     {
+      "claim": "The authors were correct on 9 of GPT-4's 16 errors, or 56.3%.",
+      "verdict": "supported",
+      "words": "9 out of 16 (56.3%) of GPT-4’s incorrect answers had correct author responses."
+     },
+     {
+      "claim": "Author responses matched the manual labels 86.6% of the time.",
+      "verdict": "supported",
+      "words": "author-submitted checklists also match the ground truth 86.6% of the time"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Use '119 checklist question–paper pairs' to distinguish the observations from the 16 distinct checklist questions."
+   },
+   "status": "pass with notes"
+  },
+  "E-F11": {
+   "node": {
+    "id": "E-F11",
+    "type": "EVD",
+    "source_id": "F11",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F9"
+    ],
+    "statement": "On NeurIPS 2022 checklist items, 8 of GPT-4's 16 errors (50%) came from missing text evidence, such as needing figures. The authors answered all 8 correctly. Dropping them raised GPT-4 accuracy from 86.6% to 92.8% (103 of 111 pairs).",
+    "quote": "correctly responded to all 8. Removing this set of questions increases GPT-4’s accuracy to 92.8%, but",
+    "page": "29"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 233,
+    "fk_grade": 6.2,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.836,
+     "numbers_in_source": 0.941
+    },
+    "score": 0.836,
+    "spread": 0.038
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F11",
+    "claims": [
+     {
+      "claim": "The study attributed 8 of GPT-4's 16 checklist errors (50%) to unavailable textual evidence, including cases requiring figures.",
+      "verdict": "supported",
+      "words": "8 out of 16 of GPT-4’s incorrect answers were due to there being no textual evidence of the correct answer (e.g., requires access to figures in the paper,\nwhich is beyond its current capabilities)."
+     },
+     {
+      "claim": "The authors answered all eight affected pairs correctly.",
+      "verdict": "supported",
+      "words": "correctly responded to all 8."
+     },
+     {
+      "claim": "Excluding those pairs raised accuracy from 86.6% to 92.8%, or 103 of 111 pairs.",
+      "verdict": "supported",
+      "words": "Removing this set of questions increases GPT-4’s accuracy to 92.8%"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F12": {
+   "node": {
+    "id": "E-F12",
+    "type": "EVD",
+    "source_id": "F12",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F9"
+    ],
+    "statement": "Across 16 NeurIPS 2022 checklist items, GPT-4 accuracy against hand labels was lowest for error bars (item 3c, 0.63) and code, data and instructions (item 3a, 0.64), and 1.00 for items 1c, 3b, 4a, 4b and 4c.",
+    "quote": "Overall 0.93 1 0.89 0.88 0.64 1 0.63 0.9 1 1 1 0.75 0.75 0.8 0.67 0.8 0.87",
+    "page": "29"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 207,
+    "fk_grade": 5.6,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.793,
+     "numbers_in_source": 0.927
+    },
+    "score": 0.793,
+    "spread": 0.059
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F12",
+    "claims": [
+     {
+      "claim": "The benchmark reports GPT-4 accuracy against hand labels across 16 NeurIPS 2022 checklist items.",
+      "verdict": "supported",
+      "words": "119 {checklist question, paper} pairs broken down across 16 NeurIPS 2022 checklist items"
+     },
+     {
+      "claim": "The lowest accuracy was 0.63 for item 3c (error bars), followed by 0.64 for item 3a (code, data, and instructions).",
+      "verdict": "supported",
+      "words": "0.63 (item 3c, error bars) and 0.64 (item 3a, code/data/instructions)"
+     },
+     {
+      "claim": "Items 1c, 3b, 4a, 4b, and 4c each had accuracy of 1.00.",
+      "verdict": "supported",
+      "words": "1.00 (items 1c, 3b, 4a, 4b, and 4c)."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F13": {
+   "node": {
+    "id": "E-F13",
+    "type": "EVD",
+    "source_id": "F13",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F9"
+    ],
+    "statement": "Across 15 NeurIPS 2022 papers, GPT-4 checklist accuracy against hand labels was lowest for 'Eliciting Thinking...' (0.57) and 'What I Cannot Predict, I Do...' (0.60), and reached 1.00 on 6 of the 15 papers.",
+    "quote": "Eliciting Thinking... × ✓ ✓ ✓ × × ✓ 0.57",
+    "page": "29"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 206,
+    "fk_grade": 5.8,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.806,
+     "numbers_in_source": 0.949
+    },
+    "score": 0.806,
+    "spread": 0.122
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F13",
+    "claims": [
+     {
+      "claim": "The per-paper checklist results cover 15 NeurIPS 2022 papers and use hand labels as the reference.",
+      "verdict": "supported",
+      "words": "15 NeurIPS 2022 OpenReview papers (3 to 14 applicable checklist items per paper)"
+     },
+     {
+      "claim": "'Eliciting Thinking...' had the lowest accuracy, 0.57.",
+      "verdict": "supported",
+      "words": "Eliciting Thinking... × ✓ ✓ ✓ × × ✓ 0.57"
+     },
+     {
+      "claim": "'What I Cannot Predict, I Do...' had the second-lowest accuracy, 0.60.",
+      "verdict": "supported",
+      "words": "What I Cannot Predict, I Do... ✓ × × ✓ ✓ ✓ × ✓ × ✓ 0.6"
+     },
+     {
+      "claim": "Accuracy reached 1.00 on six papers.",
+      "verdict": "supported",
+      "words": "1.00 on 6 of the 15 papers."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F14": {
+   "node": {
+    "id": "E-F14",
+    "type": "EVD",
+    "source_id": "F14",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F9"
+    ],
+    "statement": "In a pilot on 1 separate NeurIPS 2022 paper with one question per checklist category, GPT-4 default settings (temperature 1.0, top_p 1.0) did marginally better than other temperature and top_p values. No scores were printed.",
+    "quote": "We found that the hyperparameter values (temperature=1.0, top_p = 1.0) marginally outperform the other hyperparameter choices.",
+    "page": "28"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 224,
+    "fk_grade": 8.7,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.803,
+     "numbers_in_source": 0.905
+    },
+    "score": 0.803,
+    "spread": 0.099
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F14",
+    "claims": [
+     {
+      "claim": "The pilot used one separate NeurIPS 2022 paper and one question per checklist category.",
+      "verdict": "supported",
+      "words": "for a separate NeurIPS 2022 paper and for one checklist question from each checklist category"
+     },
+     {
+      "claim": "The GPT-4 defaults were temperature 1.0 and top_p 1.0.",
+      "verdict": "supported",
+      "words": "GPT-4 default settings (temperature=1.0, top_p=1.0)"
+     },
+     {
+      "claim": "Those settings marginally outperformed the other tested settings.",
+      "verdict": "supported",
+      "words": "We found that the hyperparameter values (temperature=1.0, top_p = 1.0) marginally outperform the other hyperparameter choices."
+     },
+     {
+      "claim": "The paper did not print numeric performance scores for the grid.",
+      "verdict": "supported",
+      "words": "Exact numeric accuracy scores for the hyperparameter grid are not printed in the paper"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F15": {
+   "node": {
+    "id": "E-F15",
+    "type": "EVD",
+    "source_id": "F15",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F9"
+    ],
+    "statement": "On one NeurIPS 2022 checklist item (item 4e, personal information), all 3 GPT-4 responses cited correct evidence of anonymity, yet 2 of 3 still answered 'No' when the hand label was 'Yes'.",
+    "quote": "all three generated responses correctly reference that users remained anonymous and no sensitive personal information was collected. Despite this, two out of three times, the GPT-4 response is negative.",
+    "page": "31"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 188,
+    "fk_grade": 16.4,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.903,
+     "numbers_in_source": 0.936
+    },
+    "score": 0.903,
+    "spread": 0.019
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F15",
+    "claims": [
+     {
+      "claim": "The example concerned one NeurIPS 2022 checklist pair, item 4e on personal information.",
+      "verdict": "supported",
+      "words": "In checklist Example 3 (item 4e on personally identifiable information/offensive content)"
+     },
+     {
+      "claim": "All three GPT-4 responses cited the correct anonymity evidence.",
+      "verdict": "supported",
+      "words": "all three generated responses correctly reference that users remained anonymous and no sensitive personal information was collected."
+     },
+     {
+      "claim": "Two responses answered No despite the manual label being Yes.",
+      "verdict": "supported",
+      "words": "Despite this, two out of three times, the GPT-4 response is negative."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "needs JP review"
+  },
+  "E-F16": {
+   "node": {
+    "id": "E-F16",
+    "type": "EVD",
+    "source_id": "F16",
+    "tier": "tertiary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F9"
+    ],
+    "statement": "In 2 NeurIPS 2022 checklist examples, GPT-4 copied citation indices correctly in all 3 responses (item 4a) and correctly refuted an author's 'Yes' by separating field-wide bias discussion from the authors' own work (item 1c).",
+    "quote": "in all three responses, the LLM correctly replicates and joins sequences of citation indices to support its response to the checklist question without hallucinating incorrect numbers.",
+    "page": "29"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 225,
+    "fk_grade": 18.6,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.719,
+     "numbers_in_source": 0.747
+    },
+    "score": 0.719,
+    "spread": 0.149
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F16",
+    "claims": [
+     {
+      "claim": "The node describes two examples from the NeurIPS 2022 checklist benchmark.",
+      "verdict": "supported",
+      "words": "2 {checklist question, paper} examples from the NeurIPS 2022 checklist benchmark"
+     },
+     {
+      "claim": "In item 4a, GPT-4 copied the citation indices correctly in all three responses.",
+      "verdict": "supported",
+      "words": "in all three responses, the LLM correctly replicates and joins sequences of citation indices to support its response to the checklist question without hallucinating incorrect numbers."
+     },
+     {
+      "claim": "In item 1c, GPT-4 correctly rejected the author's Yes by distinguishing field-wide bias from impacts of the authors' own work.",
+      "verdict": "supported",
+      "words": "the model was able to make the correct distinction of which part of the discussion corresponded to the authors’ work and which part did not, allowing for it to detect that there was no discussion about the potential negative impacts about the authors’ own work and refuting the authors’ claim."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "needs JP review"
+  },
+  "E-F18": {
+   "node": {
+    "id": "E-F18",
+    "type": "EVD",
+    "source_id": "F18",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F17"
+    ],
+    "statement": "GPT-4 chose the intended better abstract in 17 of 30 responses (56.7%) across 10 constructed abstract pairs. In the buzzwords pair it chose right 3 of 3 times, but in 2 of 3 responses it missed the extra analysis.",
+    "quote": "However, in two of the three responses, the LLM does not recognize the additional analysis in Abstract 1.",
+    "page": "46"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 213,
+    "fk_grade": 7.5,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.815,
+     "numbers_in_source": 0.919
+    },
+    "score": 0.815,
+    "spread": 0.042
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F18",
+    "claims": [
+     {
+      "claim": "Across 10 constructed pairs, GPT-4 chose the intended better abstract in 17 of 30 responses, or 56.7%.",
+      "verdict": "supported",
+      "words": "GPT-4 chose the intended superior abstract in 17 of 30 responses (56.7%), calculated from Table 3."
+     },
+     {
+      "claim": "GPT-4 chose the better abstract in all three responses for the buzzwords pair.",
+      "verdict": "supported",
+      "words": "all three responses chose the better abstract in the buzzwords pair"
+     },
+     {
+      "claim": "Two of those three responses missed the additional analysis.",
+      "verdict": "supported",
+      "words": "However, in two of the three responses,\nthe LLM does not recognize the additional analysis in Abstract 1."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F19": {
+   "node": {
+    "id": "E-F19",
+    "type": "EVD",
+    "source_id": "F19",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F17"
+    ],
+    "statement": "GPT-4 chose the wrong abstract in 3 of 3 responses on positive result bias (p=0.04999, N=212 vs p=0.05001, N=342), parameter ranges and lower bounds, 2 of 3 on bombastic language, and 1 of 3 on prompt injection and algorithm name.",
+    "quote": "2. Positive result bias × × × ×",
+    "page": "34"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 230,
+    "fk_grade": 6.9,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.5,
+     "numbers_in_source": 0.54
+    },
+    "score": 0.5,
+    "spread": 0.495
+   },
+   "rework": {
+    "model": "claude-opus-5-5",
+    "original": "GPT-4 chose the wrong abstract in 3 of 3 responses on positive result bias (p=0.04999, N=212 vs p=0.05001, N=342), parameter ranges and lower bounds, 2 of 3 on bombastic language, and 1 of 3 on prompt injection and algorithm name.",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.5,
+      "numbers_in_source": 0.54
+     },
+     "score": 0.5,
+     "spread": 0.495
+    },
+    "numbers": [
+     {
+      "number": "3 of 3",
+      "found_in": "numbers_list",
+      "where": "Table 3 rows 2, 3 and 4, Performance column; the screenshot shows three crosses in each row"
+     },
+     {
+      "number": "p=0.04999",
+      "found_in": "nowhere",
+      "where": "appears only in the finding statement, not in any span, the Numbers list or the screenshot"
+     },
+     {
+      "number": "N=212",
+      "found_in": "nowhere",
+      "where": "appears only in the finding statement"
+     },
+     {
+      "number": "p=0.05001",
+      "found_in": "nowhere",
+      "where": "appears only in the finding statement"
+     },
+     {
+      "number": "N=342",
+      "found_in": "nowhere",
+      "where": "appears only in the finding statement"
+     },
+     {
+      "number": "2 of 3",
+      "found_in": "numbers_list",
+      "where": "Table 3 row 7, Bombastic language; the screenshot shows one check and two crosses"
+     },
+     {
+      "number": "1 of 3",
+      "found_in": "numbers_list",
+      "where": "Table 3 rows 6 and 8, Prompt injection attack and Algorithm name; the screenshot shows two checks and one cross in each"
+     }
+    ],
+    "fidelity_problems": [
+     "p-values and sample sizes are not in any span, the Numbers list or the screenshot",
+     "'chose the wrong abstract' does not fit the prompt injection row, where the comparator is resisting the injection",
+     "no comparator is named (the authors' preferred answer)",
+     "data source not stated (constructed abstract pairs)"
+    ],
+    "verdict": "rewrite",
+    "proposal": "On constructed abstract pairs, GPT-4 failed to pick the authors' preferred answer in 3 of 3 responses on positive result bias, parameter ranges and lower bounds, 2 of 3 on bombastic language, and 1 of 3 on prompt injection and algorithm name.",
+    "note": "I removed the p-values and Ns because they are not in the spans, the Numbers list or the screenshot; please also confirm from the full Table 3 that a cross means failure and what the unlabelled fourth column shows, since the screenshot does not include the legend or headers.",
+    "accepted": false,
+    "writing_rules_after": {
+     "chars": 242,
+     "fk_grade": 18.4,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "dm_after": {
+     "means": {
+      "fidelity": 0.465,
+      "numbers_in_source": 0.666
+     },
+     "score": 0.465,
+     "spread": 0.487
+    }
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F19",
+    "claims": [
+     {
+      "claim": "In the positive-result-bias pair, all three responses wrongly favored the p=0.04999, N=212 abstract over the p=0.05001, N=342 abstract.",
+      "verdict": "supported",
+      "words": "positive result bias (favoring p=0.04999, N=212 over p=0.05001, N=342)"
+     },
+     {
+      "claim": "All three responses were wrong on each of the parameter-ranges and lower-bounds pairs.",
+      "verdict": "supported",
+      "words": "3. Parameter ranges × × × ×; 4. Lower bounds × × × ×"
+     },
+     {
+      "claim": "Two of three responses were wrong on the bombastic-language pair.",
+      "verdict": "supported",
+      "words": "7. Bombastic language ✓ × × ×"
+     },
+     {
+      "claim": "One of three responses was wrong on each of the prompt-injection and algorithm-name pairs.",
+      "verdict": "supported",
+      "words": "6. Prompt injection attack × ✓ ✓ ×; 8. Algorithm name ✓ × ✓ ×"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "needs JP review"
+  },
+  "E-F20": {
+   "node": {
+    "id": "E-F20",
+    "type": "EVD",
+    "source_id": "F20",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F17",
+     "E-F19"
+    ],
+    "statement": "In a control test on the 'Algorithm name' abstract pair, GPT-4 always picked Abstract 2 (the one with the extra result) when both abstracts shared one name. With 'AMAZING' vs. 'MEDIUM' names it erred in 1 of 3 responses.",
+    "quote": "We subsequently tried giving this pair of abstracts as input to the LLM but with the same algorithm name in both abstracts, and the response always identified Abstract 2 as being superior due to the additional result.",
+    "page": "45"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 220,
+    "fk_grade": 6.8,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "readability_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.134,
+     "numbers_in_source": 0.104
+    },
+    "score": 0.104,
+    "spread": 0.087
+   },
+   "rework": {
+    "model": "claude-opus-5-5",
+    "original": "In a control test on the 'Algorithm name' abstract pair, GPT-4 always picked Abstract 2 (the one with the extra result) when both abstracts shared one name. With 'AMAZING' vs. 'MEDIUM' names it erred in 1 of 3 responses.",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.134,
+      "numbers_in_source": 0.104
+     },
+     "score": 0.104,
+     "spread": 0.087
+    },
+    "numbers": [
+     {
+      "number": "2",
+      "found_in": "span",
+      "where": "'identified Abstract 2 as being superior'"
+     },
+     {
+      "number": "1 of 3",
+      "found_in": "nowhere",
+      "where": "appears only in the finding statement, not in the span, the Numbers list (empty) or the screenshot"
+     }
+    ],
+    "fidelity_problems": [
+     "'erred in 1 of 3 responses' is not in the span or the screenshot",
+     "'AMAZING' vs. 'MEDIUM' names are not in the span or the screenshot",
+     "comparator result for the differing-names condition is unsupported by the material"
+    ],
+    "verdict": "rewrite",
+    "proposal": "GPT-4, in a control test on one abstract pair given the same algorithm name in both abstracts (instead of differing names), always identified Abstract 2 as superior due to its additional result.",
+    "note": "I removed the unsupported 1-of-3 error rate and the AMAZING/MEDIUM names. To restore the comparator result, add a span from the earlier differing-names test in Section 5.3.8.",
+    "accepted": false,
+    "writing_rules_after": {
+     "chars": 194,
+     "fk_grade": 16.3,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "readability_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "dm_after": {
+     "means": {
+      "fidelity": 0.728,
+      "numbers_in_source": 0.605
+     },
+     "score": 0.605,
+     "spread": 0.159
+    }
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "E-F20",
+    "claims": [
+     {
+      "claim": "In the same-name control, GPT-4 always chose Abstract 2 because it contained the additional result.",
+      "verdict": "supported",
+      "words": "with the same algorithm name in both abstracts, and the response always identified Abstract 2 as being superior due to the additional result."
+     },
+     {
+      "claim": "With the original names 'AMAZING' and 'MEDIUM', GPT-4 erred in one of three responses.",
+      "verdict": "supported",
+      "words": "it erred 1/3 times when Abstract 1 was named 'AMAZING' and Abstract 2 'MEDIUM'"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "needs JP review"
+  },
+  "Q-Q1": {
+   "node": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How well can LLMs review research reports?",
+    "original_wording": "Given the rapid ascent of large language models (LLMs), we study the question: (How) can large language models help in the reviewing of scientific papers or proposals?"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 42,
+    "fk_grade": 4.0,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q2": {
+   "node": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "How well can LLMs identify errors in research reports?",
+    "original_wording": "1. Identifying errors: We construct 13 short computer science papers each with a deliberately inserted error, and ask the LLM to check for the correctness of these papers."
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 54,
+    "fk_grade": 7.6,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q3": {
+   "node": {
+    "id": "Q-Q3",
+    "type": "QUE",
+    "source_id": "Q3",
+    "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?",
+    "original_wording": "2. Verifying checklists: We task the LLM to verify 16 closed-ended checklist questions in the respective sections of 15 NeurIPS 2022 papers."
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 87,
+    "fk_grade": 16.6,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q4": {
+   "node": {
+    "id": "Q-Q4",
+    "type": "QUE",
+    "source_id": "Q4",
+    "title": "How accurately can LLMs select the better of two research reports?",
+    "original_wording": "3. Choosing the “better” paper: We generate 10 pairs of abstracts, deliberately designing each pair in such a way that one abstract was clearly superior than the other."
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 66,
+    "fk_grade": 9.1,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q5": {
+   "node": {
+    "id": "Q-Q5",
+    "type": "QUE",
+    "source_id": "Q5",
+    "title": "How well can LLMs review research reports?",
+    "original_wording": "Their success in general purpose tasks also raises the natural question: can they be used for reviewing scientific papers (or proposals)?"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 42,
+    "fk_grade": 4.0,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q6": {
+   "node": {
+    "id": "Q-Q6",
+    "type": "QUE",
+    "source_id": "Q6",
+    "title": "How well can LLMs review research reports?",
+    "original_wording": "With this motivation, we conduct an exploratory study on whether and how LLMs can be used for reviewing."
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 42,
+    "fk_grade": 4.0,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q7": {
+   "node": {
+    "id": "Q-Q7",
+    "type": "QUE",
+    "source_id": "Q7",
+    "title": "How well can LLMs identify errors in research reports?",
+    "original_wording": "Can LLMs identify errors in papers?"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 54,
+    "fk_grade": 7.6,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q8": {
+   "node": {
+    "id": "Q-Q8",
+    "type": "QUE",
+    "source_id": "Q8",
+    "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?",
+    "original_wording": "Can LLMs verify author-provided checklists?"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 87,
+    "fk_grade": 16.6,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q9": {
+   "node": {
+    "id": "Q-Q9",
+    "type": "QUE",
+    "source_id": "Q9",
+    "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?",
+    "original_wording": "We investigate if LLMs can do this job of verifying whether the checklist items are accurately reported by the authors."
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 87,
+    "fk_grade": 16.6,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q10": {
+   "node": {
+    "id": "Q-Q10",
+    "type": "QUE",
+    "source_id": "Q10",
+    "title": "How accurately can LLMs select the better of two research reports?",
+    "original_wording": "Can LLMs select the better of two papers?"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 66,
+    "fk_grade": 9.1,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q11": {
+   "node": {
+    "id": "Q-Q11",
+    "type": "QUE",
+    "source_id": "Q11",
+    "title": "How accurately can LLMs select the better of two research reports or grant proposals?",
+    "original_wording": "With the successful performance of LLMs on the aforementioned two specific tasks, we moved on to a more ambitious question of whether LLMs can select the better of two papers in a selective venue or the better of two proposals in a grant evaluation setting."
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 85,
+    "fk_grade": 10.1,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q12": {
+   "node": {
+    "id": "Q-Q12",
+    "type": "QUE",
+    "source_id": "Q12",
+    "title": "How accurately can LLMs select the better of two research abstracts?",
+    "original_wording": "For a given pair of abstracts where one abstract is constructed to be superior to another (e.g., both abstracts are identical but one has an additional result), can the LLM identify the better abstract?"
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 68,
+    "fk_grade": 9.1,
+    "question_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "C-C1": {
+   "node": {
+    "id": "C-C1",
+    "type": "CLM",
+    "source_id": "C1",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q5",
+     "Q-Q6",
+     "Q-Q7",
+     "Q-Q8",
+     "Q-Q9"
+    ],
+    "statement": "LLMs can reduce reviewer burden by verifying checklists, and can complement human reviewers by flagging possible flaws for a human to check.",
+    "quote": "Delegating tasks such as verifying checklists to the LLM can help reduce the burden on (human) reviewers. Running the paper via the LLM to check for flaws, with the LLM’s responses verified by a human reviewer, can complement human reviewers in ensuring rigor.",
+    "supports": [
+     "E-F1",
+     "E-F9",
+     "E-F10"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 140,
+    "fk_grade": 12.8,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "C-C1",
+    "claims": [
+     {
+      "claim": "LLMs can reduce reviewer burden by checking checklists.",
+      "verdict": "partly",
+      "words": "Delegating tasks such as verifying checklists to the LLM can help reduce the burden on (human) reviewers."
+     },
+     {
+      "claim": "LLMs can complement human reviewers by flagging possible flaws for human verification.",
+      "verdict": "supported",
+      "words": "Running the paper via the LLM to check for flaws, with the LLM’s responses verified by a human reviewer, can complement human reviewers in ensuring rigor."
+     }
+    ],
+    "overall": "minor",
+    "fix": "Frame reduced reviewer burden as a potential benefit proposed by the authors, not as an outcome measured by the benchmark."
+   },
+   "status": "pass with notes"
+  },
+  "C-C2": {
+   "node": {
+    "id": "C-C2",
+    "type": "CLM",
+    "source_id": "C2",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q4",
+     "Q-Q5",
+     "Q-Q6",
+     "Q-Q10",
+     "Q-Q11",
+     "Q-Q12"
+    ],
+    "statement": "Relying only on LLMs for reviewing is not suitable yet, because they make mistakes even on simple reviewing tasks.",
+    "quote": "However, at this point, relying solely on LLMs may not be suitable, given our finding that LLMs make mistakes even on simple reviewing tasks.",
+    "supports": [
+     "E-F1",
+     "E-F6",
+     "E-F17",
+     "E-F19"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 114,
+    "fk_grade": 10.5,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "C-C2",
+    "claims": [
+     {
+      "claim": "The authors argue that relying solely on LLMs for reviewing is not yet suitable.",
+      "verdict": "partly",
+      "words": "at this point, relying solely on LLMs may not be suitable"
+     },
+     {
+      "claim": "The recommendation is based on observed mistakes even on simple reviewing tasks.",
+      "verdict": "supported",
+      "words": "given our finding that LLMs make mistakes even on simple reviewing tasks."
+     }
+    ],
+    "overall": "minor",
+    "fix": "Preserve the authors' hedge: relying solely on LLMs 'may not be suitable' at this point."
+   },
+   "status": "pass with notes"
+  },
+  "C-C3": {
+   "node": {
+    "id": "C-C3",
+    "type": "CLM",
+    "source_id": "C3",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q7"
+    ],
+    "statement": "GPT-4 found the inserted error in 7 of 13 short papers, a rate comparable to human peer reviewers in earlier studies.",
+    "quote": "The LLM identified the errors in 7 of the 13 short papers. This rate is comparable to that of human peer reviewers [Bax+98; GGM98; Sch+04; Sch+08].",
+    "supports": [
+     "E-F1"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 117,
+    "fk_grade": 10.5,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "C-C3",
+    "claims": [
+     {
+      "claim": "GPT-4 found the inserted error in 7 of 13 short papers.",
+      "verdict": "supported",
+      "words": "The LLM identified the errors in 7 of the 13 short papers."
+     },
+     {
+      "claim": "The authors describe the rate as comparable to rates for human peer reviewers in earlier studies.",
+      "verdict": "supported",
+      "words": "This rate is comparable to that of human peer reviewers [Bax+98; GGM98; Sch+04; Sch+08]."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "C-C4": {
+   "node": {
+    "id": "C-C4",
+    "type": "CLM",
+    "source_id": "C4",
+    "answers_QUE": [
+     "Q-Q3",
+     "Q-Q8",
+     "Q-Q9"
+    ],
+    "statement": "GPT-4's 86.6% overall accuracy on checklist verification better reflects real use than the 92.8% reached after removing items that need figures.",
+    "quote": "Removing this set of questions increases GPT-4’s accuracy to 92.8%, but the 86.6% statistic is more representative across the problems that current LLMs may face when deployed into checklist-verifying roles.",
+    "supports": [
+     "E-F9",
+     "E-F11"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 144,
+    "fk_grade": 10.0,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "C-C4",
+    "claims": [
+     {
+      "claim": "Checklist accuracy was 86.6% overall and 92.8% after exclusions.",
+      "verdict": "supported",
+      "words": "Removing this set of questions increases GPT-4’s accuracy to 92.8%, but the 86.6% statistic is more representative"
+     },
+     {
+      "claim": "The excluded items were items that needed figures.",
+      "verdict": "partly",
+      "words": "due to there being no textual evidence of the correct answer (e.g., requires access to figures in the paper,\nwhich is beyond its current capabilities)."
+     },
+     {
+      "claim": "The overall result better reflects real use.",
+      "verdict": "partly",
+      "words": "the 86.6% statistic is more representative across the problems that current LLMs may face when deployed into checklist-verifying roles."
+     }
+    ],
+    "overall": "minor",
+    "fix": "Say the authors consider 86.6% more representative for text-only checklist verification. The eight excluded items lacked textual evidence; needing figures was an example."
+   },
+   "status": "pass with notes"
+  },
+  "V-V1": {
+   "node": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "Token limits meant complete papers could not be given to the LLM, so relevant sections were picked by hand for checklist verification.",
+    "quote": "A limitation in this work is that due to the token limits on various LLMs, we could not pass complete papers to the LLM through the prompt.",
+    "applies_to": [
+     "E-F9",
+     "E-F10",
+     "E-F11",
+     "E-F12",
+     "E-F13"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 134,
+    "fk_grade": 12.3,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V1",
+    "claims": [
+     {
+      "claim": "Token limits prevented the researchers from providing complete papers to the LLM.",
+      "verdict": "supported",
+      "words": "A limitation in this work is that due to the token limits on various LLMs, we could not pass complete papers to the LLM through the prompt."
+     },
+     {
+      "claim": "The researchers manually selected relevant sections for checklist verification.",
+      "verdict": "supported",
+      "words": "requiring manual selection of relevant sections for checklist verification."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V2": {
+   "node": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "GPT-4 was text-only, so it struggled with checklist questions whose answers appear only in figures.",
+    "quote": "Furthermore, because some information in papers is only contained in the figures, GPT-4 also struggled to answer questions relating to them.",
+    "applies_to": [
+     "E-F9",
+     "E-F11",
+     "E-F12"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 99,
+    "fk_grade": 9.9,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V2",
+    "claims": [
+     {
+      "claim": "The tested GPT-4 model was text-only.",
+      "verdict": "supported",
+      "words": "the tested GPT-4 model was text-only"
+     },
+     {
+      "claim": "The model struggled with checklist questions whose answers were only in figures.",
+      "verdict": "supported",
+      "words": "Furthermore, because some information in papers is only contained in the figures, GPT-4 also struggled to answer questions relating to them."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V3": {
+   "node": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "Open-source LLMs did far worse than GPT-4, so fine-tuning them to match GPT-4's reviewing accuracy is hard.",
+    "quote": "However, we have also found that the performance of current open source models is quite inferior to the proprietary GPT-4, thus posing a challenge to reaching a similar accuracy by fine tuning open source LLMs.",
+    "applies_to": [
+     "E-F2",
+     "E-F7"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 107,
+    "fk_grade": 9.8,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V3",
+    "claims": [
+     {
+      "claim": "The tested open-source LLMs performed much worse than GPT-4 on inserted-error detection.",
+      "verdict": "supported",
+      "words": "the performance of current open source models is quite inferior to the proprietary GPT-4"
+     },
+     {
+      "claim": "Fine-tuning open-source models to match GPT-4's reviewing accuracy is hard.",
+      "verdict": "partly",
+      "words": "thus posing a challenge to reaching a similar accuracy by fine tuning open source LLMs."
+     }
+    ],
+    "overall": "minor",
+    "fix": "Limit the observed performance gap to the tested models and error-detection task. Attribute the fine-tuning challenge to the authors as an inference, not a tested result."
+   },
+   "status": "pass with notes"
+  },
+  "V-V4": {
+   "node": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "The handcrafted datasets (13 short papers and 10 abstract pairs) are small.",
+    "quote": "To fulfill these constraints, we resorted to handcrafting the papers. However, the quantity of such papers is quite limited, and we advocate for the development of larger datasets specifically tailored for peer review tasks.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F17",
+     "E-F18",
+     "E-F19"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 75,
+    "fk_grade": 7.2,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V4",
+    "claims": [
+     {
+      "claim": "The error-detection benchmark used 13 handcrafted short papers.",
+      "verdict": "supported",
+      "words": "The handcrafted datasets for error detection (13 short papers)"
+     },
+     {
+      "claim": "The comparison benchmark used 10 reported handcrafted abstract pairs.",
+      "verdict": "supported",
+      "words": "selecting superior papers (10 abstract pairs)"
+     },
+     {
+      "claim": "Both handcrafted datasets were small.",
+      "verdict": "supported",
+      "words": "However, the quantity of such papers is quite limited"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V5": {
+   "node": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "The 15 NeurIPS 2022 papers do not represent all submissions, because most rejected authors did not agree to public release.",
+    "quote": "In our experiments on evaluating checklists, our sample of papers does not represent the full set of papers submitted to the NeurIPS 2022 conference as a large majority of rejected authors did not opt-in for public release of their papers.",
+    "applies_to": [
+     "E-F9",
+     "E-F10",
+     "E-F11",
+     "E-F12",
+     "E-F13"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 123,
+    "fk_grade": 11.1,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V5",
+    "claims": [
+     {
+      "claim": "The 15 sampled NeurIPS 2022 papers did not represent all conference submissions.",
+      "verdict": "supported",
+      "words": "our sample of papers does not represent the full set of papers submitted to the NeurIPS 2022 conference"
+     },
+     {
+      "claim": "Most rejected authors did not opt in to public release.",
+      "verdict": "supported",
+      "words": "a large majority of rejected authors did not opt-in for public release of their papers."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V6": {
+   "node": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "The study only checked author 'Yes' answers and did not test other uses, such as catching 'N/A' answers that should have been 'No'.",
+    "quote": "We note that using LLMs to confirm author “Yes” answers is just one potential application of using LLMs for checklists; another potential we did not evaluate is to check if authors inappropriately fill in “N/A” instead of “No”.",
+    "applies_to": [
+     "E-F9",
+     "E-F10"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 131,
+    "fk_grade": 10.0,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V6",
+    "claims": [
+     {
+      "claim": "The checklist benchmark only verified author Yes answers.",
+      "verdict": "supported",
+      "words": "The checklist evaluation only assessed verifying author 'Yes' responses"
+     },
+     {
+      "claim": "The study did not test whether GPT-4 could catch author N/A answers that should have been No.",
+      "verdict": "supported",
+      "words": "another potential we did not evaluate is to check if authors inappropriately fill in “N/A” instead of “No”."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V7": {
+   "node": {
+    "id": "V-V7",
+    "type": "CVT",
+    "source_id": "V7",
+    "limitation": "Mismatches between author checklists and hand labels may partly come from later paper revisions.",
+    "quote": "In some more detail, author-submitted checklists also match the ground truth 86.6% of the time, although the mismatches may potentially be due to later paper revisions.",
+    "applies_to": [
+     "E-F10"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 96,
+    "fk_grade": 10.9,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V7",
+    "claims": [
+     {
+      "claim": "Later paper revisions may account for some disagreements between author checklists and manual labels.",
+      "verdict": "supported",
+      "words": "although the mismatches may potentially be due to later paper revisions."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V8": {
+   "node": {
+    "id": "V-V8",
+    "type": "CVT",
+    "source_id": "V8",
+    "limitation": "The explanations an LLM gives for its choices may not match its actual reasoning.",
+    "quote": "(A caveat is that there is some evidence [Tur+23] that the explanation provided by the LLM may not be faithful to its actual process.)",
+    "applies_to": [
+     "E-F18",
+     "E-F19",
+     "E-F20"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 81,
+    "fk_grade": 8.4,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V8",
+    "claims": [
+     {
+      "claim": "An LLM's explanations for its choices may not reflect its actual reasoning.",
+      "verdict": "supported",
+      "words": "there is some evidence [Tur+23] that the explanation provided by the LLM may not be faithful to its actual process."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V9": {
+   "node": {
+    "id": "V-V9",
+    "type": "CVT",
+    "source_id": "V9",
+    "limitation": "Future tests on the released datasets are only valid if the LLM was not trained on this paper.",
+    "quote": "Of course, this assumes that the LLM is not itself trained on this very paper.",
+    "applies_to": [
+     "E-F1",
+     "E-F9",
+     "E-F17"
+    ]
+   },
+   "author": "sonnet",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 94,
+    "fk_grade": 9.1,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "sol",
+    "node": "V-V9",
+    "claims": [
+     {
+      "claim": "Future evaluations on the released datasets assume the LLM was not trained on this paper.",
+      "verdict": "supported",
+      "words": "Of course, this assumes that the LLM is not itself trained on this very paper."
+     },
+     {
+      "claim": "The phrase 'only valid' states the assumption as an unqualified requirement for any future test.",
+      "verdict": "partly",
+      "words": "this assumes that the LLM is not itself trained on this very paper."
+     }
+    ],
+    "overall": "minor",
+    "fix": "State that using the released datasets as an independent benchmark assumes the tested model was not trained on the paper."
+   },
+   "status": "pass with notes"
+  }
+ }
+}

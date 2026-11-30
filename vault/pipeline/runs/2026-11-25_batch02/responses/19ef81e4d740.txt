@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F16",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The 1,000-paper sample size and the table headers identifying the datasets and metrics are not visible.",
+      "reason": "Both quoted spans are visible, the reported values match the displayed rows in order, and the crop supports GPT-4o’s lead, the reported F1 significance, and the threshold variant’s gains for the other four models."
+    }
+  ]
+}
