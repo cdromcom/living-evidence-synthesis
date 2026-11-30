@@ -1,0 +1,10 @@
+{
+ "_about": "Elicit searches for the daily candidate update (daily_candidates.py). One query per run slot; the 9, 10, 11 and 12 o'clock runs use slots 0 to 3, so each run looks from a different side of the project question and finds papers the others miss. Edit freely: a query is plain language (at most 2000 characters); filters are the Elicit search filters (minYear, maxYear, typeTags, includeKeywords, excludeKeywords, hasPdf).",
+ "max_results": 100,
+ "slots": [
+  {"id": "rq-overall", "label": "Overall question", "query": "In benchmarking experiments, how accurately, quickly and cost-effectively can large language models, pretrained language models and AI agents evaluate scholarly abstracts, preprints and full research reports?", "filters": {"minYear": 2023}},
+  {"id": "peer-review", "label": "Peer review and manuscript assessment", "query": "large language models generating or assessing peer reviews of scientific manuscripts, comparing AI reviews with human reviewers, review quality and score agreement", "filters": {"minYear": 2023}},
+  {"id": "reporting-appraisal", "label": "Reporting and risk-of-bias appraisal", "query": "large language models appraising research reports against reporting guidelines or risk-of-bias tools, evidence appraisal and data extraction for systematic reviews, agreement with human reviewers", "filters": {"minYear": 2023}},
+  {"id": "integrity-proposals", "label": "Citation integrity, proposals and ethics review", "query": "language models checking citation accuracy and quotation errors, detecting flaws in scientific papers, assessing research proposals, grant applications or ethics review submissions", "filters": {"minYear": 2023}}
+ ]
+}
