@@ -1,36 +1,40 @@
 #!/usr/bin/env python3
-"""Daily candidate papers for the screening sheet (JP, 2026-11-30): new papers from Elicit are screened with the three local embedding models and a majority vote, and the rows go to the Google Sheet for a Human Expert to verify.
+"""Candidate papers for the screening sheet (JP, 2026-11-30): new papers from Elicit and Undermind are screened with the three local embedding models and a majority vote, and one color-coded tab per update goes to the Google Sheet for the Human Expert to label.
+(The name says daily because it started as a daily job; the update now runs every Monday at 18:30, and once on 2026-11-30 at 14:00.)
 
-  python3 daily_candidates.py query [--hour H | --slot N]     print the search for this run as JSON (config/screening_queries.json; the 9, 10, 11 and 12 o'clock runs use slots 0 to 3)
-  python3 daily_candidates.py init CSV                        mark the papers of an earlier candidate file (and the seed papers) as seen, so they are not offered again
-  python3 daily_candidates.py ingest RESULTS.json [--slot N] [--query-id ID]   RESULTS.json is the Elicit search result ({"papers": [...]}); new papers are scored and written to rows_<stamp>.json
-  python3 daily_candidates.py confirm STAMP                   the rows of that stamp are in the sheet; they count as sent
-  python3 daily_candidates.py unsent                          rows files not yet confirmed (an earlier append that failed)
-  python3 daily_candidates.py status
+  python3 daily_candidates.py plan                         print what to search this cycle as JSON: the Elicit searches (all four slots) and the Undermind searches, with the date to follow monitored Undermind searches from
+  python3 daily_candidates.py init CSV                     mark the papers of an earlier candidate file (and the seed papers) as seen
+  python3 daily_candidates.py ingest RESULT [--query-id ID] [--source elicit|undermind]   RESULT is a search result file (Elicit JSON {"papers": [...]}, or an Undermind text result); new papers are scored and written to rows_<stamp>.json
+  python3 daily_candidates.py adddois STAMP FILE           fill DOIs and links into a rows file from an Undermind get_paper_info answer ("[Key] - DOI: ..." lines)
+  python3 daily_candidates.py package [--title TITLE]      all unsent rows files become one workbook with one color-coded tab (include light green, maybe light gray, exclude light red); prints its path, sha256, tab title and the Analysis row
+  python3 daily_candidates.py confirm-all                  the packaged rows are in the sheet; they count as sent
+  python3 daily_candidates.py status | unsent
 
-What it does with a result: drops papers already seen (same DOI, or same normalized title), scores the rest against the seed papers of the vault (screen_papers.py: each model's similarity to its nearest seed, thresholds from the seeds, 2 of 3 votes = include, 1 = maybe, 0 = exclude), and writes
-  daily   rows for the sheet tab 'Daily candidates' (include and maybe), best first
-  excluded rows for the tab 'Daily excluded' (exclude), kept so that a Human Expert can check what the screen left out (recall)
-Columns of both tabs: date added, run, query, decision, votes (of 3), title, year, margin over thresholds, one vote column per model, nearest seed, DOI, venue, URL, authors, abstract (first 500 characters), Elicit id, JP: relevant? (yes/no), JP: note.
-State: ~/.cache/lives-bench/screening/daily/ (state.json, rows_*.json, log.txt). Nothing here changes the vault. Embeddings run under the embedding environment (screen_papers.py)."""
-import csv, json, os, re, sys
-from datetime import datetime
+Scoring (screen_papers.py): each model's similarity to the nearest seed paper of the vault, thresholds from the seeds, 2 of 3 votes = include, 1 = maybe, 0 = exclude. Papers already seen (same DOI or same normalized title) are dropped.
+The tab has every decision (include, maybe, exclude), the full abstract, and the yellow columns JP: relevant? (yes/no) and JP: note; every header has a hover note. The Analysis tab (section E) counts the labels of every candidate tab.
+State: ~/.cache/lives-bench/screening/daily/ (state.json, rows_*.json, cycle_*.xlsx, log.txt). Nothing here changes the vault."""
+import csv, hashlib, json, os, re, sys
+from datetime import datetime, timedelta
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import screen_papers as SP, citekey_resolver as CR, config as C
 
-DIR = Path.home() / '.cache/lives-bench/screening/daily'; STATE = DIR / 'state.json'
-HEAD = ['Date added', 'Run', 'Query', 'Decision', 'Votes (of 3)', 'Title', 'Year', 'Margin over thresholds'] + [f'{m[0]} votes similar' for m in SP.MODELS] + ['Nearest seed (majority model)', 'DOI', 'Venue', 'URL', 'Authors', 'Abstract (first 500 characters)', 'Elicit id', 'JP: relevant? (yes/no)', 'JP: note']
-
-
-def write_rows(out, stamp, head, daily, excluded, summary):
-    """A rows file: valid JSON with one row per line, so that a reader can take it in short pieces."""
-    j = lambda x: json.dumps(x, ensure_ascii=False)
-    Path(out).write_text('{"stamp": ' + j(stamp) + ', "summary": ' + j(summary) + ', "head": ' + j(head) + ',\n"daily": [\n' + ',\n'.join(j(r) for r in daily) + '\n],\n"excluded": [\n' + ',\n'.join(j(r) for r in excluded) + '\n]}\n', encoding='utf-8')
+DIR = Path(os.environ.get('LIVES_CANDIDATE_DIR') or Path.home() / '.cache/lives-bench/screening/daily'); STATE = DIR / 'state.json'   # LIVES_CANDIDATE_DIR: a separate state folder, for a test cycle
+MODELS = [m[0] for m in SP.MODELS]
+HEAD = ['Date added', 'Run', 'Source and search', 'Decision', 'Votes (of 3)', 'Title', 'Year', 'Margin over thresholds'] + [f'{m} votes similar' for m in MODELS] + ['Nearest seed (majority model)', 'DOI', 'Venue', 'URL', 'Authors', 'Abstract', 'Source id', 'JP: relevant? (yes/no)', 'JP: note']
+NOTES = {'Date added': 'The day this paper first appeared in a search of the candidate update.', 'Run': 'The time of the update run that found it.', 'Source and search': 'Where it came from (Elicit or Undermind) and which search of config/screening_queries.json found it.',
+         'Decision': 'Majority rule of the 3 embedding models: include (light green) = at least 2 vote similar to the seed papers; maybe (light gray) = exactly 1; exclude (light red) = none. Filter or sort this column to read them in groups.', 'Votes (of 3)': 'How many of the 3 models voted similar.', 'Title': 'Title from the source.', 'Year': 'Publication year from the source.',
+         'Margin over thresholds': 'Mean over the 3 models of (similarity to the nearest seed paper minus that model\'s threshold). Higher = more like the seed papers. Negative = less than the thresholds require.', 'Nearest seed (majority model)': 'The seed paper (a paper of the vault) that most models found nearest to this paper.',
+         'DOI': 'DOI from the source (Undermind DOIs are looked up with get_paper_info; blank when none was found).', 'Venue': 'Journal or venue from the source.', 'URL': 'Link: the DOI link, else a link from the source.', 'Authors': 'Authors from the source.',
+         'Abstract': 'The full abstract from the source (blank when the source has none; the paper was then screened on its title alone).', 'Source id': 'The identifier of the paper in its source (Elicit id, or Undermind cite key).',
+         'JP: relevant? (yes/no)': 'YOUR LABEL (Human Expert): is this paper relevant to the review (yes) or not (no)? This includes excluded and maybe rows: an excluded paper you label yes is a missed paper and counts against recall on the Analysis tab. Leave blank when unsure.', 'JP: note': 'Anything you want to record about this paper.'}
+for _m in MODELS: NOTES[f'{_m} votes similar'] = f"yes when {_m}'s similarity to the nearest seed paper reached its threshold."
+FILL = {'include': 'C6EFCE', 'maybe': 'E7E6E6', 'exclude': 'F8CBCB'}   # light green, light gray, light red
+ORDER = {'include': 0, 'maybe': 1, 'exclude': 2}
 
 
 def load_state():
-    return json.loads(STATE.read_text(encoding='utf-8')) if STATE.exists() else {'seen': {}, 'unsent': [], 'runs': []}
+    return json.loads(STATE.read_text(encoding='utf-8')) if STATE.exists() else {'seen': {}, 'unsent': [], 'runs': [], 'last_update': None}
 
 
 def save_state(s):
@@ -38,7 +42,6 @@ def save_state(s):
 
 
 def keys_of(p):
-    """The keys that identify a paper: its DOI and its normalized title."""
     out = []; d = CR.norm_doi(p.get('doi') or ''); t = CR.norm_title(p.get('title') or '')
     if d: out.append('doi:' + d)
     if t: out.append('title:' + t)
@@ -46,64 +49,159 @@ def keys_of(p):
 
 
 def seeds():
-    vault = Path(os.environ.get('LIVES_VAULT') or Path(__file__).resolve().parents[2])
-    return SP.vault_seeds(vault)
+    return SP.vault_seeds(Path(os.environ.get('LIVES_VAULT') or Path(__file__).resolve().parents[2]))
 
 
-def queries(hour=None, slot=None):
-    q = json.loads((C.CFG / 'screening_queries.json').read_text(encoding='utf-8')); n = len(q['slots'])
-    if slot is None: slot = ((hour if hour is not None else datetime.now().hour) - 9) % n   # 9 o'clock = slot 0
-    s = q['slots'][slot % n]; return {'slot': slot % n, 'id': s['id'], 'label': s['label'], 'query': s['query'], 'filters': s.get('filters') or {}, 'maxResults': q.get('max_results', 100)}
+def plan():
+    q = json.loads((C.CFG / 'screening_queries.json').read_text(encoding='utf-8')); st = load_state(); since = st.get('last_update') or (datetime.now() - timedelta(days=7)).strftime('%Y-%m-%d')
+    return {'elicit': [{'id': s['id'], 'label': s['label'], 'query': s['query'], 'filters': s.get('filters') or {}, 'maxResults': q.get('max_results', 100)} for s in q['slots']],
+            'undermind': {'workspace_id': q['undermind']['workspace_id'], 'searches': [{'id': s['id'], 'label': s['label'], 'sample_abstract': s['sample_abstract'], 'published_from': s.get('published_from', '2023')} for s in q['undermind']['slots']],
+                          'pages': q['undermind'].get('pages', [0, 50]), 'follow_deep_searches': q['undermind'].get('follow_deep_searches', []), 'since': since}}
 
 
 def init(csv_path):
-    st = load_state(); csv.field_size_limit(10 ** 9); n = 0; day = datetime.now().strftime('%Y-%m-%d')
+    st = load_state(); csv.field_size_limit(10 ** 9); day = datetime.now().strftime('%Y-%m-%d')
     for r in csv.DictReader(open(csv_path, encoding='utf-8-sig')):
-        for k in keys_of({'doi': r.get('DOI'), 'title': r.get('Title')}): st['seen'].setdefault(k, day); n += 1
+        for k in keys_of({'doi': r.get('DOI'), 'title': r.get('Title')}): st['seen'].setdefault(k, day)
     for sd in seeds():
         for k in keys_of(sd): st['seen'].setdefault(k, day)
     save_state(st); print(f'{len(st["seen"])} keys marked as seen')
 
 
-def ingest(results, slot=None, query_id=''):
-    d = json.loads(Path(results).read_text(encoding='utf-8')); ps = d['papers'] if isinstance(d, dict) else d; st = load_state(); now = datetime.now(); stamp = now.strftime('%Y%m%d_%H%M'); new = []; dup = 0
+# ---------------------------------------------------------------- reading search results
+def parse_undermind(text):
+    """Papers from an Undermind search_papers or inspect_deep_searches text. A paper starts with a line '[CiteKey] Title (year)' (deep searches: '[CiteKey] r=2.8[, added YYYY-MM-DD] - Title (year)'), then the venue (one or more lines), 'Date:', 'By authors - citations', 'PDF', and the abstract."""
+    head = re.compile(r"^\[([A-Za-z][^\]]*?\d{2}[a-z]?)\] (?:r=[\d.]+(?:, added (\d{4}-\d{2}-\d{2}))? - )?(.+?) \((\d{4})\)$")
+    lines = [l.strip() for l in text.split('\n')]; out = []; cur = None
+    for l in lines:
+        m = head.match(l)
+        if m: cur = {'source_id': m.group(1), 'added': m.group(2) or '', 'title': m.group(3).strip(), 'year': m.group(4), 'venue': [], 'authors': '', 'date': '', 'abstract': [], 'stage': 'venue'}; out.append(cur); continue
+        if cur is None: continue
+        if l.startswith(('Scores (r)', 'added YYYY', 'PDF symbols', 'When presenting', 'When mentioning', 'If you found')): cur['stage'] = 'done'; continue
+        if cur['stage'] == 'done': continue
+        if cur['stage'] == 'venue':
+            if l.startswith('Date:'): cur['date'] = l[5:].strip(); cur['stage'] = 'by'
+            elif l: cur['venue'].append(l)
+        elif cur['stage'] == 'by':
+            if l.startswith('By '): cur['authors'] = re.sub(r' - \d+ citation.*$', '', l[3:]).strip(); cur['stage'] = 'pdf'
+        elif cur['stage'] == 'pdf':
+            if l.startswith('PDF '): cur['stage'] = 'abs'
+        elif cur['stage'] == 'abs' and l: cur['abstract'].append(l)
+    res = []
+    for c in out:
+        ab = ' '.join(c['abstract']); ven = re.sub(r',?\s*pp\..*$', '', ' '.join(c['venue'])).strip()
+        res.append({'title': c['title'], 'abstract': '' if ab.startswith('Abstract unavailable') else ab, 'authors': c['authors'], 'year': c['year'], 'doi': '', 'venue': ven, 'urls': '', 'source_id': c['source_id'], 'date': c['date'], 'added': c['added']})
+    return res
+
+
+def read_result(path):
+    raw = Path(path).read_text(encoding='utf-8');
+    try: d = json.loads(raw)
+    except ValueError: d = None
+    if isinstance(d, dict) and 'papers' in d: return 'elicit', [{**p, 'source_id': str(p.get('elicitId') or '')} for p in d['papers']]
+    if isinstance(d, list): return 'elicit', [{**p, 'source_id': str(p.get('elicitId') or '')} for p in d]
+    text = d['result'] if isinstance(d, dict) and 'result' in d else raw
+    return 'undermind', parse_undermind(text)
+
+
+def write_rows(out, stamp, head, rows, summary, need_doi=None):
+    j = lambda x: json.dumps(x, ensure_ascii=False)
+    Path(out).write_text('{"stamp": ' + j(stamp) + ', "summary": ' + j(summary) + ', "head": ' + j(head) + ', "need_doi": ' + j(need_doi or []) + ',\n"rows": [\n' + ',\n'.join(j(r) for r in rows) + '\n]}\n', encoding='utf-8')
+
+
+def ingest(result, query_id='', source=None):
+    src, ps = read_result(result); src = source or src; st = load_state(); now = datetime.now(); stamp = now.strftime('%Y%m%d_%H%M%S'); new = []; dup = 0
+    while (DIR / f'rows_{stamp}.json').exists() or stamp in st['unsent']: stamp = (datetime.strptime(stamp, '%Y%m%d_%H%M%S') + timedelta(seconds=1)).strftime('%Y%m%d_%H%M%S')   # one file per ingest, even within the same second
     for p in ps:
         if not (p.get('title') or '').strip(): continue
         ks = keys_of(p)
         if any(k in st['seen'] for k in ks): dup += 1; continue
         new.append(p)
-        for k in ks: st['seen'][k] = now.strftime('%Y-%m-%d')   # also within this result: one row per paper
-    sd = seeds(); rows_d = []; rows_x = []; cnt = {'include': 0, 'maybe': 0, 'exclude': 0}
+        for k in ks: st['seen'][k] = now.strftime('%Y-%m-%d')
+    sd = seeds(); rows = []; cnt = {'include': 0, 'maybe': 0, 'exclude': 0}; need = []
     if new:
-        texts = [SP.text_of(p['title'], (p.get('abstract') or '')) for p in new]; res, th, _ = SP.score(texts, [SP.text_of(s['title'], s['abstract']) for s in sd]); names = [m[0] for m in SP.MODELS]
-        for p, r in sorted(zip(new, res), key=lambda t: -t[1]['score']):
+        texts = [SP.text_of(p['title'], p.get('abstract') or '') for p in new]; res, th, _ = SP.score(texts, [SP.text_of(s['title'], s['abstract']) for s in sd])
+        for p, r in zip(new, res):
             nn = max(set(r['nearest'].values()), key=list(r['nearest'].values()).count); cnt[r['decision']] += 1; au = p.get('authors') or ''
             if isinstance(au, list): au = ', '.join(au)
-            au = re.sub(r"^\[|\]$|'", '', str(au))[:200]; doi = CR.norm_doi(p.get('doi') or '')
+            au = re.sub(r"^\[|\]$|'", '', str(au)); doi = CR.norm_doi(p.get('doi') or '')
             url = (f'https://doi.org/{doi}' if doi else '') or next(iter(re.findall(r'https?://[^\s\',\]]+', str(p.get('urls') or ''))), '') or str(p.get('fullTextUrl') or '').replace('None', '')
-            row = [now.strftime('%Y-%m-%d'), now.strftime('%H:%M'), query_id or '', r['decision'], r['votes'], p['title'].strip(), str(p.get('year') or ''), round(r['score'], 3)] + ['yes' if r['sims'][n] >= th[n] else 'no' for n in names] + [sd[nn]['title'][:100], doi, str(p.get('venue') or '').replace('None', ''), url, au, (p.get('abstract') or '')[:500], str(p.get('elicitId') or ''), '', '']
-            (rows_x if r['decision'] == 'exclude' else rows_d).append(row)
+            row = [now.strftime('%Y-%m-%d'), now.strftime('%H:%M'), f'{src.capitalize()}: {query_id}', r['decision'], r['votes'], p['title'].strip(), str(p.get('year') or ''), round(r['score'], 3)] + ['yes' if r['sims'][n] >= th[n] else 'no' for n in MODELS] + [sd[nn]['title'][:100], doi, str(p.get('venue') or '').replace('None', ''), url, au, ('' if (p.get('abstract') or '') == 'None' else (p.get('abstract') or '')), p.get('source_id') or '', '', '']
+            rows.append(row)
+            if src == 'undermind' and not doi and p.get('source_id'): need.append(p['source_id'])
     DIR.mkdir(parents=True, exist_ok=True); out = DIR / f'rows_{stamp}.json'
-    write_rows(out, stamp, HEAD, rows_d, rows_x, {'papers_in_result': len(ps), 'already_seen': dup, 'new': len(new), **cnt})
-    st['unsent'].append(stamp); st['runs'].append({'stamp': stamp, 'slot': slot, 'query': query_id, 'in_result': len(ps), 'new': len(new), **cnt}); save_state(st)
-    with open(DIR / 'log.txt', 'a', encoding='utf-8') as f: f.write(f"{now.isoformat(timespec='seconds')} slot {slot} {query_id}: {len(ps)} in result, {dup} seen, {len(new)} new (include {cnt['include']}, maybe {cnt['maybe']}, exclude {cnt['exclude']}); rows {out.name}\n")
-    print(json.dumps({'rows_file': str(out), 'stamp': stamp, 'daily_rows': len(rows_d), 'excluded_rows': len(rows_x), 'in_result': len(ps), 'already_seen': dup, 'new': len(new), **cnt}))
+    write_rows(out, stamp, HEAD, rows, {'source': src, 'query': query_id, 'papers_in_result': len(ps), 'already_seen': dup, 'new': len(new), **cnt}, need)
+    st['unsent'].append(stamp); st['runs'].append({'stamp': stamp, 'source': src, 'query': query_id, 'in_result': len(ps), 'new': len(new), **cnt}); save_state(st)
+    with open(DIR / 'log.txt', 'a', encoding='utf-8') as f: f.write(f"{now.isoformat(timespec='seconds')} {src} {query_id}: {len(ps)} in result, {dup} seen, {len(new)} new (include {cnt['include']}, maybe {cnt['maybe']}, exclude {cnt['exclude']}); {out.name}\n")
+    print(json.dumps({'rows_file': str(out), 'stamp': stamp, 'source': src, 'in_result': len(ps), 'already_seen': dup, 'new': len(new), 'need_doi_keys': need, **cnt}))
 
 
-def confirm(stamp):
-    st = load_state(); st['unsent'] = [s for s in st['unsent'] if s != stamp]; save_state(st); print('confirmed', stamp)
+def adddois(stamp, file):
+    """Fills DOI and URL of the rows of one rows file from lines like '[Key] - DOI: 10.x/y' or '[Key] - Link: https://...'."""
+    f = DIR / f'rows_{stamp}.json'; d = json.loads(f.read_text(encoding='utf-8')); txt = Path(file).read_text(encoding='utf-8'); m = {}
+    try: txt = json.loads(txt)['result']
+    except Exception: pass
+    for k, kind, v in re.findall(r'\[([^\]]+)\] - (DOI|Link): (\S+)', txt): m[k] = (kind, v.rstrip('.,'))
+    n = 0; st = load_state()
+    for r in d['rows']:
+        hit = m.get(r[17])
+        if not hit: continue
+        if hit[0] == 'DOI': r[12] = CR.norm_doi(hit[1]); r[14] = f'https://doi.org/{r[12]}'; st['seen']['doi:' + r[12]] = r[0]
+        else: r[14] = hit[1]
+        n += 1
+    write_rows(f, d['stamp'], d['head'], d['rows'], d['summary'], []); save_state(st); print(f'{n} of {len(d["rows"])} rows got a DOI or link')
+
+
+# ---------------------------------------------------------------- the workbook of one update
+def package(title=None):
+    from openpyxl import Workbook
+    from openpyxl.comments import Comment
+    from openpyxl.styles import PatternFill, Font, Alignment
+    from openpyxl.worksheet.datavalidation import DataValidation
+    st = load_state(); stamps = list(st['unsent']); rows = []; summ = []
+    for s in stamps:
+        d = json.loads((DIR / f'rows_{s}.json').read_text(encoding='utf-8')); rows += d['rows']; summ.append(d['summary'])
+    now = datetime.now(); title = title or f'Candidates {now.strftime("%Y-%m-%d")}'; seen_t = set(); uniq = []
+    for r in rows:
+        k = CR.norm_doi(r[12]) or CR.norm_title(r[5])
+        if k not in seen_t: seen_t.add(k); uniq.append(r)
+    rows = uniq; rows.sort(key=lambda r: (ORDER[r[3]], -r[7]))
+    wb = Workbook(); ws = wb.active; ws.title = title; ws.append(HEAD)
+    for k, h in enumerate(HEAD, 1):
+        c = ws.cell(1, k); c.font = Font(bold=True); c.alignment = Alignment(wrap_text=True, vertical='top'); c.comment = Comment(NOTES[h], 'candidate update')
+        if h.startswith('JP:'): c.fill = PatternFill('solid', fgColor='FFF2CC')
+    for r in rows:
+        ws.append(r); fill = PatternFill('solid', fgColor=FILL[r[3]])
+        for k in range(1, len(HEAD) - 1): ws.cell(ws.max_row, k).fill = fill
+    for k, w in enumerate([11, 7, 22, 9, 8, 60, 7, 10, 10, 10, 10, 40, 24, 24, 34, 40, 90, 14, 14, 30], 1): ws.column_dimensions[ws.cell(1, k).column_letter].width = w
+    ws.freeze_panes = 'A2'; ws.auto_filter.ref = f'A1:T{max(len(rows) + 1, 2)}'
+    dv = DataValidation(type='list', formula1='"yes,no"', allow_blank=True); ws.add_data_validation(dv); dv.add(f'S2:S{max(len(rows) + 1, 2) + 2000}')
+    out = DIR / f'cycle_{now.strftime("%Y%m%d_%H%M%S")}.xlsx'; wb.save(out); sha = hashlib.sha256(out.read_bytes()).hexdigest()
+    T = f'INDIRECT("\'"&INDEX($A:$A,ROW())&"\'!$%s$2:$%s$2000")'; L = T % ('S', 'S'); D = T % ('D', 'D')
+    cnt = lambda lab, dec: f'COUNTIFS({L},"{lab}",{D},"{dec}")'
+    arow = [title, '=' + cnt('yes', 'include'), '=' + cnt('yes', 'maybe') + '+' + cnt('yes', 'exclude'), '=' + cnt('no', 'include'), '=' + cnt('no', 'maybe') + '+' + cnt('no', 'exclude'),
+            '=' + cnt('yes', 'include') + '+' + cnt('yes', 'maybe'), '=' + cnt('yes', 'exclude'), '=' + cnt('no', 'include') + '+' + cnt('no', 'maybe'), '=' + cnt('no', 'exclude')]
+    c = {k: sum(s.get(k, 0) for s in summ) for k in ('papers_in_result', 'already_seen', 'new', 'include', 'maybe', 'exclude')}
+    logrow = [now.strftime('%Y-%m-%d %H:%M'), title, len(stamps), c['papers_in_result'], c['already_seen'], c['new'], f"include {c['include']} / maybe {c['maybe']} / exclude {c['exclude']}", ', '.join(f"{s['source']} {s['query']}" for s in summ)]
+    print(json.dumps({'xlsx': str(out), 'sha256': sha, 'tab_title': title, 'rows': len(rows), 'counts': c, 'analysis_row': arow, 'log_row': logrow, 'stamps': stamps}, ensure_ascii=False))
+
+
+def confirm_all():
+    st = load_state(); n = len(st['unsent']); st['unsent'] = []; st['last_update'] = datetime.now().strftime('%Y-%m-%d'); save_state(st); print(f'{n} rows file(s) confirmed')
 
 
 def main(a):
-    if not a or a[0] not in ('query', 'init', 'ingest', 'confirm', 'unsent', 'status'): print(__doc__); return
+    cmds = ('plan', 'init', 'ingest', 'adddois', 'package', 'confirm-all', 'unsent', 'status')
+    if not a or a[0] not in cmds: print(__doc__); return
     opt = lambda k: (a[a.index(k) + 1] if k in a else None)
-    if a[0] == 'query': print(json.dumps(queries(int(opt('--hour')) if opt('--hour') else None, int(opt('--slot')) if opt('--slot') else None), ensure_ascii=False))
+    if a[0] == 'plan': print(json.dumps(plan(), ensure_ascii=False))
     elif a[0] == 'init': init(a[1])
-    elif a[0] == 'ingest': ingest(a[1], int(opt('--slot')) if opt('--slot') else None, opt('--query-id') or '')
-    elif a[0] == 'confirm': confirm(a[1])
+    elif a[0] == 'ingest': ingest(a[1], opt('--query-id') or '', opt('--source'))
+    elif a[0] == 'adddois': adddois(a[1], a[2])
+    elif a[0] == 'package': package(opt('--title'))
+    elif a[0] == 'confirm-all': confirm_all()
     elif a[0] == 'unsent': print(json.dumps([str(DIR / f'rows_{s}.json') for s in load_state()['unsent']]))
-    else:
-        st = load_state(); print(json.dumps({'seen': len(st['seen']), 'unsent': st['unsent'], 'runs': st['runs'][-8:]}, indent=1))
+    else: st = load_state(); print(json.dumps({'seen': len(st['seen']), 'unsent': st['unsent'], 'last_update': st.get('last_update'), 'runs': st['runs'][-8:]}, indent=1))
 
 
 if __name__ == '__main__':

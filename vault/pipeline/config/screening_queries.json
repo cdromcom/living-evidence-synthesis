@@ -1,10 +1,77 @@
 {
- "_about": "Elicit searches for the daily candidate update (daily_candidates.py). One query per run slot; the 9, 10, 11 and 12 o'clock runs use slots 0 to 3, so each run looks from a different side of the project question and finds papers the others miss. Edit freely: a query is plain language (at most 2000 characters); filters are the Elicit search filters (minYear, maxYear, typeTags, includeKeywords, excludeKeywords, hasPdf).",
+ "_about": "Searches of the candidate update (daily_candidates.py; every Monday at 18:30). Elicit: all four slots run each cycle (plain-language query, Elicit filters). Undermind: each slot is a sample abstract (2 to 3 sentences that could be a word-for-word match to the target papers) used with search_papers on the global corpus (pages at the listed offsets, 50 papers each), and the deep searches listed in follow_deep_searches are read for papers that Undermind added since the last update. Edit freely.",
  "max_results": 100,
  "slots": [
-  {"id": "rq-overall", "label": "Overall question", "query": "In benchmarking experiments, how accurately, quickly and cost-effectively can large language models, pretrained language models and AI agents evaluate scholarly abstracts, preprints and full research reports?", "filters": {"minYear": 2023}},
-  {"id": "peer-review", "label": "Peer review and manuscript assessment", "query": "large language models generating or assessing peer reviews of scientific manuscripts, comparing AI reviews with human reviewers, review quality and score agreement", "filters": {"minYear": 2023}},
-  {"id": "reporting-appraisal", "label": "Reporting and risk-of-bias appraisal", "query": "large language models appraising research reports against reporting guidelines or risk-of-bias tools, evidence appraisal and data extraction for systematic reviews, agreement with human reviewers", "filters": {"minYear": 2023}},
-  {"id": "integrity-proposals", "label": "Citation integrity, proposals and ethics review", "query": "language models checking citation accuracy and quotation errors, detecting flaws in scientific papers, assessing research proposals, grant applications or ethics review submissions", "filters": {"minYear": 2023}}
- ]
+  {
+   "id": "rq-overall",
+   "label": "Overall question",
+   "query": "In benchmarking experiments, how accurately, quickly and cost-effectively can large language models, pretrained language models and AI agents evaluate scholarly abstracts, preprints and full research reports?",
+   "filters": {
+    "minYear": 2023
+   }
+  },
+  {
+   "id": "peer-review",
+   "label": "Peer review and manuscript assessment",
+   "query": "large language models generating or assessing peer reviews of scientific manuscripts, comparing AI reviews with human reviewers, review quality and score agreement",
+   "filters": {
+    "minYear": 2023
+   }
+  },
+  {
+   "id": "reporting-appraisal",
+   "label": "Reporting and risk-of-bias appraisal",
+   "query": "large language models appraising research reports against reporting guidelines or risk-of-bias tools, evidence appraisal and data extraction for systematic reviews, agreement with human reviewers",
+   "filters": {
+    "minYear": 2023
+   }
+  },
+  {
+   "id": "integrity-proposals",
+   "label": "Citation integrity, proposals and ethics review",
+   "query": "language models checking citation accuracy and quotation errors, detecting flaws in scientific papers, assessing research proposals, grant applications or ethics review submissions",
+   "filters": {
+    "minYear": 2023
+   }
+  }
+ ],
+ "undermind": {
+  "workspace_id": "a5260f1a-3fb5-4b72-a343-eccf7a564a76",
+  "pages": [
+   0,
+   50
+  ],
+  "slots": [
+   {
+    "id": "rq-overall",
+    "label": "Overall question",
+    "sample_abstract": "We benchmark how accurately, quickly and cost-effectively large language models and other NLP models evaluate scholarly work, comparing their judgments of abstracts, preprints and full research reports with those of human experts.",
+    "published_from": "2023"
+   },
+   {
+    "id": "peer-review",
+    "label": "Peer review and manuscript assessment",
+    "sample_abstract": "We evaluate large language models that generate peer reviews of scientific manuscripts, and compare the review quality, scores and accept or reject decisions of the models with those of human reviewers.",
+    "published_from": "2023"
+   },
+   {
+    "id": "reporting-appraisal",
+    "label": "Reporting and risk-of-bias appraisal",
+    "sample_abstract": "We assess whether large language models can appraise research reports against reporting guidelines and risk-of-bias tools, and extract data for systematic reviews, measuring agreement with human reviewers.",
+    "published_from": "2023"
+   },
+   {
+    "id": "integrity-proposals",
+    "label": "Citation integrity, proposals and ethics review",
+    "sample_abstract": "We test whether language models can detect citation errors, quotation errors and methodological flaws in scientific papers, and assess research proposals, grant applications or ethics review submissions.",
+    "published_from": "2023"
+   }
+  ],
+  "follow_deep_searches": [
+   "LLMs evaluating research reports",
+   "LLM vs human expert benchmarking scholarly evaluation tasks",
+   "Benchmarking AI scholarly evaluation",
+   "Protocols benchmarking AI scholarly evaluation"
+  ]
+ }
 }
