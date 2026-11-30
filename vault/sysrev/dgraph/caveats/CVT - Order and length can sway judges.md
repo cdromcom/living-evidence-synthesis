@@ -13,7 +13,7 @@ appliesTo:
   - "[[sysrev/dgraph/evidence/EVD - The model found more shared points with humans|EVD E-F15 · The model found more shared points with humans]]"
   - "[[sysrev/dgraph/evidence/EVD - Review overlap sets had limited similarity|EVD E-F16 · Review overlap sets had limited similarity]]"
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-11-30
 nodeID: 01a22516-7060-71f9-9879-f653d3a0267d
 draftID: V-V3
 title: "Order and length can sway judges"

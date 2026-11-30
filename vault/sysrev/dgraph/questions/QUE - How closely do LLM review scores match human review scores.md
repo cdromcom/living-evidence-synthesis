@@ -6,7 +6,7 @@ aliases:
   - "QUE - How closely do LLM review scores match human review scores?"
 overarchingRQ: "[[sysrev/indexes/QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks|Overarching RQ - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?]]"
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-11-30
 nodeID: 01a22516-3b99-76a8-8bb7-3e15890be42c
 draftID: Q-Q5
 title: "How closely do LLM review scores match human review scores?"

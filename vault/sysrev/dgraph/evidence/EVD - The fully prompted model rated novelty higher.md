@@ -11,7 +11,7 @@ answers_QUE:
 supports_EVD:
   - "[[sysrev/dgraph/evidence/EVD - Model recommendations were lower, but confidence higher|EVD E-F7 · Model recommendations were lower, but confidence higher]]"
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-11-30
 nodeID: 01a22516-1883-76e4-bdbd-c469e3fc9664
 draftID: E-F8
 title: "The fully prompted model rated novelty higher"

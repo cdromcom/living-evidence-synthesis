@@ -11,7 +11,7 @@ answers_QUE:
 supports_EVD:
   - "[[sysrev/dgraph/evidence/EVD - Venue documents moved scores toward human ratings|EVD E-F5 · Venue documents moved scores toward human ratings]]"
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-11-30
 nodeID: 01a22516-0fdd-76ba-a545-b670b6a8fda7
 draftID: E-F6
 title: "Prompt changes did not remove higher model confidence"

@@ -6,7 +6,7 @@ TruthValue: 0.5
 aliases:
   - "CLM - When the LLM had information about past editorial decisions, its review scores broadly resembled those of human reviewers."
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-11-30
 nodeID: 01a22516-3bf8-7648-9b0c-8074ba379ead
 draftID: C-C2
 title: "When the LLM had information about past editorial decisions, its review scores broadly resembled those of human reviewers."

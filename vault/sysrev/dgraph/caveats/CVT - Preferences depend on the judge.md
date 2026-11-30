@@ -10,7 +10,7 @@ appliesTo:
   - "[[sysrev/dgraph/evidence/EVD - The model judge matched the top ranks|EVD E-F3 · The model judge matched the top ranks]]"
   - "[[sysrev/dgraph/evidence/EVD - The model judge also preferred human reviews head-to-head|EVD E-F4 · The model judge also preferred human reviews head-to-head]]"
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-11-30
 nodeID: 01a22516-67af-76be-9c25-70359be87133
 draftID: V-V2
 title: "Preferences depend on the judge"

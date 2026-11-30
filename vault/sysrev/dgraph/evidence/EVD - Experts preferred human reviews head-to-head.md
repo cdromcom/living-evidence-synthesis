@@ -12,7 +12,7 @@ answers_QUE:
 supports_EVD:
   - "[[sysrev/dgraph/evidence/EVD - Experts ranked GPT-4 Turbo first overall|EVD E-F1 · Experts ranked GPT-4 Turbo first overall]]"
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-11-30
 nodeID: 01a22515-b8ec-767f-b258-4cf0296d9d49
 draftID: E-F2
 title: "Experts preferred human reviews head-to-head"

@@ -6,7 +6,7 @@ TruthValue: 0.5
 aliases:
   - "CLM - LLM reviews align well with human reviews in automated LLM comparison."
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-11-30
 nodeID: 01a22597-e0b7-7041-b6c1-287cbc7f6982
 draftID: C-C1b
 title: "LLM reviews align well with human reviews in automated LLM comparison."
@@ -58,6 +58,7 @@ LLM reviews align well with human reviews in automated LLM comparison.
 ### Answers Question(s)
 
 - [[sysrev/dgraph/questions/QUE - How do LLM-generated peer reviews compare to human-generated peer reviews in quality|QUE Q-Q1 - How do LLM-generated peer reviews compare to human-generated peer reviews in quality]]
+- [[sysrev/dgraph/questions/QUE - How closely do LLMs agree with human evaluators when ranking peer reviews|QUE Q-Q2 - How closely do LLMs agree with human evaluators when ranking peer reviews]]
 - [[sysrev/dgraph/questions/QUE - How well can LLMs review research reports|QUE Q-Q6 - How well can LLMs review research reports]]
 
 ### Caveats

@@ -9,7 +9,7 @@ appliesTo:
   - "[[sysrev/dgraph/evidence/EVD - Model recommendations were lower, but confidence higher|EVD E-F7 · Model recommendations were lower, but confidence higher]]"
   - "[[sysrev/dgraph/evidence/EVD - The fully prompted model rated novelty higher|EVD E-F8 · The fully prompted model rated novelty higher]]"
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-11-30
 nodeID: 01a22516-81c4-77ad-bea6-fb6555cd9e0a
 draftID: V-V5
 title: "Calibration did not fix confidence"

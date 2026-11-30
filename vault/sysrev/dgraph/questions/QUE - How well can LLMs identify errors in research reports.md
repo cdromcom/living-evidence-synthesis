@@ -6,7 +6,7 @@ aliases:
   - "QUE - How well can LLMs identify errors in research reports?"
 overarchingRQ: "[[sysrev/indexes/QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks|Overarching RQ - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?]]"
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-11-30
 nodeID: 01a22516-3b85-7169-81c8-ee8a36fec624
 draftID: Q-Q4
 title: "How well can LLMs identify errors in research reports?"
