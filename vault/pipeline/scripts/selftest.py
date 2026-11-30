@@ -308,6 +308,20 @@ check('question scope: the bullets of a left-out node (resolved or bare link) go
 check('question scope: a paper with no confirmed tiers returns None (the writers stop before any call)', QS.tiers('noSuchPaper2099') is None)
 _t = '- **Design.** d\n\n- **Tools.**\n  - **A.** a\n  - **B.** b\n  - **C.** c\n\n- **Sample.** s'
 _l = ST.tool_lines(_t)
+_x = QS.explain(_n, {'Q-Q1': 'primary', 'Q-Q2': 'secondary'}, confirmed=False)
+check('question scope: the review sheet columns say each node\'s question tier and whether it is shown (a claim on a secondary question only reads "no: connects only to secondary question(s) Q-Q2"; "(proposed, not yet confirmed)" is added before a person confirms)', _x['Q-Q1'] == ('primary', 'yes (proposed, not yet confirmed)') and _x['C-C1'][1].startswith('no: connects only to secondary question(s) Q-Q2') and _x['E-F3'][0] == 'primary' and _x['V-V1'][0] == 'secondary', str(_x))
+check('question scope: without tiers every node reads "not tiered yet"', QS.explain(_n, None)['E-F1'] == ('not tiered yet', 'not decided'))
+import que_tier as QT, tempfile as _tf, types as _ty
+with _tf.TemporaryDirectory() as _d2:
+    _real = QS.FILE; QS.FILE = Path(_d2) / 'que_tiers.json'; _fi = QT.WS.load_inputs
+    QS.FILE.write_text(json.dumps({'smithTest2026': {'run': 'R1', 'paper_folder': 'P1', 'confirmed_by': None, 'questions': {'Q-Q1': {'tier': 'primary', 'reason': 'r1'}, 'Q-Q2': {'tier': 'secondary', 'reason': 'r2', 'supports_QUE': 'Q-Q1'}}}}), encoding='utf-8')
+    QT.WS.load_inputs = lambda run, k: {'nodes': {i: dict(v) for i, v in _n.items()}, 'picost': {'paper': {'authors': 'Smith', 'year': 2026, 'title': 'A test'}}}
+    _M = _ty.SimpleNamespace(m={'run_id': 'R1', 'papers': {'P1': {'stages': {'picost': {}}}}}, dir=Path(_d2), save=lambda: None); (Path(_d2) / 'P1').mkdir(); (Path(_d2) / 'P1' / 'drafts.json').write_text('{}')
+    _ans = iter(['Dr Test', '', 't', 'y']); _ok = QT.review(_M, ask=lambda q: next(_ans)); _e = json.loads(QS.FILE.read_text(encoding='utf-8'))['smithTest2026']
+    check('question tier review: Enter keeps the proposed tier, t sets tertiary, a yes confirms with the reviewer\'s name; the paper then counts as confirmed', _ok and _e['questions']['Q-Q1']['tier'] == 'primary' and _e['questions']['Q-Q2']['tier'] == 'tertiary' and _e['confirmed_by'].startswith('Dr Test') and QS.tiers('smithTest2026') == {'Q-Q1': 'primary', 'Q-Q2': 'tertiary'}, str(_e))
+    QS.FILE.write_text(json.dumps({'smithTest2026': {'run': 'R1', 'paper_folder': 'P1', 'confirmed_by': None, 'questions': {'Q-Q1': {'tier': 'primary'}}}}), encoding='utf-8')
+    check('question tier review: a proposal nobody confirmed does not count (tiers() is None; tiers_for() too) and the run is not confirmed', QS.tiers('smithTest2026') is None and QS.tiers_for('other', 'R1', 'P1') is None and not QT.all_confirmed(_M)[0])
+    QT.WS.load_inputs = _fi; QS.FILE = _real
 check('tool grouping: the Tools list is found and numbered; a list of fewer than three lines is left alone', len(_l) == 3 and ST.tool_lines('- **Tools.**\n  - **A.** a\n  - **B.** b\n') == [])
 _g = ST.parse('{"groups":[{"type":"LLMs","items":[3]},{"type":"Datasets","items":[1,2]}]}', 3)
 _r = ST.rebuild(_t, _g)

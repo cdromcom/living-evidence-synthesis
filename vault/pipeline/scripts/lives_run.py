@@ -13,6 +13,7 @@ Stages (one request per paper, or per paper with flagged findings, per stage; th
   5 checks      decision models score every finding (relevancy, fidelity, quote and table grounding); Sol vision on flagged, low-confidence and 10% sampled crops; Opus on rare disputes
   2b qmerge     (JP, 2026-11-28) question_merges.py proposes merges (EmbeddingGemma 2 candidates, a cheap model's judgement); STOP FOR REVIEW question_merges: the run stops before draft until JP has decided each proposal
   6 draft       EVD, QUE, CLM, CVT nodes: roles.authors draft, roles.critics revise, roles.voters vote, roles.tiebreak breaks ties (see config/models.json); drafts stay in the run folder
+  6a            (JP, 2026-11-30) que_tier.py proposes the tier of every drafted question (Sonnet 5.5, batch); STOP FOR REVIEW question_tiers: a human expert decides which questions are primary (shown on LIVES) and which are left out (secondary, tertiary; they stay in drafts.json and in the review workbook); in a terminal the run offers the review at once, otherwise: python3 que_tier.py review RUN, then --resume RUN --approve question_tiers
   6b            STOP FOR REVIEW node_review: the run stops after draft until a human expert has approved or revised every node name (node_review.py; then --resume RUN --approve node_review)
   7 qs          quality signals and TRIPOD-LLM rows: roles.raters rate with a confidence, roles.qs_fallback re-rates low-confidence rows, still low = needs_human (--skip checks draft qs leaves stages out)
   then STOP: status awaiting_spot_check_a. A person reviews review.md; writing nodes and the decision-model gates are separate, later steps.
@@ -399,6 +400,7 @@ def halt(M, reason):
 
 # ---------------------------------------------------------------- stops for human review (JP, 2026-11-28; a "gate" in the code is a stop where the run waits for a person)
 GATE_TEXT = {'question_merges': ('awaiting_question_merges', 'JP decides the question merges before any node is drafted: see {d}/question_merge_proposals.tsv (if the proposal step failed, compare the questions by hand and approve with --approve question_merges). For each group: python3 question_merges.py --decide QM-nn merge [--wording "..."] or --decide QM-nn separate. Then: python3 lives_run.py --resume {r}'),
+             'question_tiers': ('awaiting_question_tiers', 'A human expert decides which questions are primary (shown on LIVES, with the evidence, claims and caveats that connect to them) and which are left out: python3 que_tier.py review {r}. The proposed tiers are also in the Drafts tab of the review workbook (columns Question tier and On LIVES). Then: python3 lives_run.py --resume {r} --approve question_tiers'),
              'node_review': ('awaiting_node_review', 'A human expert reviews the drafted QUE, CLM, EVD and CVT nodes (the Drafts tab of the review workbook; the decision models and judges have already looked and restyled) before quality signals, verification, SRC pages and node pages. Apply JP\'s edits with apply_node_edits.py, then: python3 lives_run.py --resume {r} --approve node_review')}
 
 
@@ -420,6 +422,12 @@ def wait_for_gate(M, name):
         import question_merges as QM
         if not QM.pending(): approve_gate(M, name, 'no proposal waiting')
     if gate_status(M, name) == 'approved': return
+    if name == 'question_tiers':   # JP, 2026-11-30: at a terminal the human expert reviews the proposed tiers now; otherwise the run pauses with the instructions
+        import que_tier as QT
+        if sys.stdin.isatty():
+            print('\nThe proposed question tiers are ready for your review (primary = shown on LIVES; secondary and tertiary stay in the run files and the review workbook).')
+            if input('Review them now? [Y/n] ').strip().lower() in ('', 'y', 'yes') and QT.review(M): approve_gate(M, name, 'confirmed in the terminal'); return
+        elif QT.all_confirmed(M)[0]: approve_gate(M, name, 'tiers already confirmed'); return
     status, msg = GATE_TEXT[name]; cleanup_files(M); M.m['status'] = status; M.event(f'PAUSED for review ({name}): a person decides first'); M.save()
     print('\nPAUSED (' + status + '): ' + msg.format(d=M.dir, r=M.m['run_id'])); sys.exit(3)
 
@@ -464,7 +472,7 @@ def recheck_numbers_list(run):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); ap.add_argument('pdfs', nargs='*'); ap.add_argument('--mode', choices=['standard', 'batch'], default='batch', help='batch (default, JP 2026-11-26: standard mode is too expensive) is about half price and slower; standard answers now at full price')
     ap.add_argument('--cap', type=float, default=CAP); ap.add_argument('--question', default=C.PIPE.get('project_question', ''), help='the overarching project question (default: project_question in pipeline.json); every question found in a paper is taken to fit under it. Pass "" to leave it out'); ap.add_argument('--dry-run', action='store_true'); ap.add_argument('--resume'); ap.add_argument('--new-batch', action='store_true', help='with --resume: start a new batch of the same run with a fresh cap (the earlier spend is kept in spent_previous_batches)'); ap.add_argument('--run-id')
-    ap.add_argument('--approve', nargs='+', choices=['question_merges', 'node_review'], metavar='REVIEW', help='with --resume: record JP\'s approval of a review stop (question_merges is approved by deciding every proposal; node_review after the expert review of the drafted nodes)')
+    ap.add_argument('--approve', nargs='+', choices=['question_merges', 'question_tiers', 'node_review'], metavar='REVIEW', help='with --resume: record JP\'s approval of a review stop (question_merges is approved by deciding every proposal; node_review after the expert review of the drafted nodes)')
     ap.add_argument('--extract-effort', choices=['medium', 'high'], default='high', help='Gemini thinking level for the extraction; use medium for a long, table-heavy paper whose extraction ends with finishReason CONTINUATION (the thinking tokens leave too little room for the answer)'); ap.add_argument('--recheck-numbers-list', metavar='RUN', help='apply the numbers-list check to a finished run (local, free) and print what it finds'); ap.add_argument('--mark-reviewed', nargs='+', metavar='RUN', help='record that JP has reviewed these batches (spot checks A and B, drafts, rework and question groups). Run this only when JP says so'); ap.add_argument('--review-status', choices=['done', 'superseded'], default='done'); ap.add_argument('--waive-review', metavar='REASON', help='start a new batch although an earlier one is not reviewed; only when JP says so, and the reason is recorded in the manifest'); ap.add_argument('--fast', action='store_true', help='standard mode for every stage, and drafting and quality signals at the same time: about 25 minutes for four papers, at about twice the cost'); ap.add_argument('--skip', nargs='*', default=[], choices=['checks', 'draft', 'qs', 'verify', 'qs_export'], help='leave out the later stages'); ap.add_argument('--allow-repeat', action='store_true'); ap.add_argument('--flag-medium', action='store_true', help='also send medium-confidence findings to the independent recheck (more cost, fewer misses)'); a = ap.parse_args()
     cl.load_env()
     if a.recheck_numbers_list: return recheck_numbers_list(a.recheck_numbers_list)
@@ -475,6 +483,9 @@ def main():
         mode = M.m['mode']
         M.m['status'] = 'running'; M.m.pop('stop_reason', None)
         for g_ in (a.approve or []):
+            if g_ == 'question_tiers':
+                import que_tier as QT; okq, pend_ = QT.all_confirmed(M)
+                if not okq: sys.exit('Refused: the tiers of these papers are not confirmed by a person yet: ' + ', '.join(pend_) + '. Run: python3 que_tier.py review ' + M.m['run_id'])
             if g_ == 'node_review':
                 import node_review as NR
                 if any((v['node'].get('jp_review') or {}).get('decision') == 'disapproved' for f_ in M.dir.glob('*/drafts.json') for v in json.loads(f_.read_text(encoding='utf-8'))['finals'].values()): sys.exit('Refused: some nodes are disapproved without a revision (node_review.py status).')
@@ -537,7 +548,9 @@ def main():
         if 'checks' not in a.skip: S.stage_checks(M, mode)
         if 'draft' not in a.skip:
             wait_for_gate(M, 'question_merges')   # before any node is drafted
-            S.stage_draft(M, mode); open_gate(M, 'node_review', 'the drafted nodes wait for a human expert')
+            S.stage_draft(M, mode)
+            import que_tier as QT; QT.propose_run(M); open_gate(M, 'question_tiers', 'the proposed question tiers wait for a human expert'); wait_for_gate(M, 'question_tiers')   # JP, 2026-11-30: only primary questions and what connects to them are shown; a person confirms the tiers
+            open_gate(M, 'node_review', 'the drafted nodes wait for a human expert')
             if gate_status(M, 'node_review') != 'approved': import node_review as NR; NR.write_tsv(M)   # the names the human reads: first draft, name after restyling, automatic checks, empty JP columns
             wait_for_gate(M, 'node_review')       # JP, 2026-11-28: a human expert reviews QUE, CLM, EVD and CVT before the downstream steps (decision models and judges have looked first)
         if 'qs' not in a.skip: S.stage_qs(M, mode)

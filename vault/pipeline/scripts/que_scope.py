@@ -25,9 +25,24 @@ def load():
     return json.loads(FILE.read_text(encoding='utf-8')) if FILE.exists() else {}
 
 
-def tiers(ck):
-    """{draft id of a question: tier} for a paper, or None when no tier was recorded or the proposal is not confirmed by a person."""
-    e = load().get(ck); return {q: v['tier'] for q, v in e['questions'].items()} if e and e.get('confirmed_by') else None   # a proposal nobody has confirmed does not count
+def tiers(ck, proposed=False):
+    """{draft id of a question: tier} for a paper, or None when no tier was recorded or the proposal is not confirmed by a person (proposed=True also returns an unconfirmed proposal, for the review sheet)."""
+    e = load().get(ck); return {q: v['tier'] for q, v in e['questions'].items()} if e and (proposed or e.get('confirmed_by')) else None   # a proposal nobody has confirmed does not count
+
+
+def tiers_for(ck, run, paper_folder):
+    """The confirmed tiers of a paper: by vault citekey, else by the run and paper folder (the citekey a person passed with --citekey can differ from the one the resolver made when the tiers were proposed)."""
+    t = tiers(ck)
+    if t is not None: return t
+    _, e = entry_for_run(run, paper_folder)
+    return {q: v['tier'] for q, v in e['questions'].items()} if e and e.get('confirmed_by') else None
+
+
+def entry_for_run(run, paper_folder):
+    """(citekey, entry) of a run's paper in que_tiers.json, or (None, None)."""
+    for ck, e in load().items():
+        if e.get('run') == run and e.get('paper_folder') == paper_folder: return ck, e
+    return None, None
 
 
 def scope(nodes, tier_by_id):
@@ -44,6 +59,39 @@ def scope(nodes, tier_by_id):
     kept |= {i for i, n in nodes.items() if n['type'] == 'CLM' and (set(n.get('answers_QUE') or []) & prim or set(n.get('supports') or []) & kept_e)}
     kept |= {i for i, n in nodes.items() if n['type'] == 'CVT' and set(n.get('applies_to') or []) & kept_e}
     return kept, set(nodes) - kept
+
+
+RANK = {'primary': 0, 'secondary': 1, 'tertiary': 2}
+
+
+def _questions_of(i, nodes, seen=None):
+    """The question ids a node connects to: a question is its own; EVD through answers_QUE and through the evidence it supports; CLM through answers_QUE and the evidence it is supported by; CVT through the evidence it applies to."""
+    seen = seen or set()
+    if i in seen or i not in nodes: return set()
+    seen.add(i); n = nodes[i]; t = n['type']
+    if t == 'QUE': return {i}
+    out = set(n.get('answers_QUE') or [])
+    if t == 'EVD':
+        for e in n.get('supports_EVD') or []: out |= _questions_of(e, nodes, seen)
+    elif t == 'CLM':
+        for e in n.get('supports') or []: out |= _questions_of(e, nodes, seen)
+    elif t == 'CVT':
+        for e in n.get('applies_to') or []: out |= _questions_of(e, nodes, seen)
+    return out
+
+
+def explain(nodes, tier_by_id, confirmed=True):
+    """{node id: (tier, on LIVES)} for the review sheet. tier: for a QUE its own tier, for an EVD, CLM or CVT the best tier among the questions it connects to ('none' when it connects to no question). on LIVES: 'yes', or 'no: ...' with the reason;
+    '(proposed, not yet confirmed)' is added while a person has not confirmed the tiers. Without tiers: ('not tiered yet', 'not decided')."""
+    if tier_by_id is None: return {i: ('not tiered yet', 'not decided') for i in nodes}
+    kept, out = scope(nodes, tier_by_id); sfx = '' if confirmed else ' (proposed, not yet confirmed)'; res = {}
+    for i, n in nodes.items():
+        qs = sorted(q for q in _questions_of(i, nodes) if q in tier_by_id)
+        best = min((tier_by_id[q] for q in qs), key=lambda t: RANK.get(t, 3), default='none')
+        if i in kept: res[i] = (best, 'yes' + sfx)
+        elif not qs: res[i] = ('none', 'no: connects to no question' + sfx)
+        else: res[i] = (best, f"no: connects only to {best} question(s) {', '.join(qs)}" + sfx if n['type'] != 'QUE' else f'no: tier {best}' + sfx)
+    return res
 
 
 def filter_body(text, left_out):
@@ -67,7 +115,7 @@ def _paper_nodes(run, paper):
 
 def status(run, paper, ck):
     t = tiers(ck)
-    if t is None: raise SystemExit(f'no question tiers for {ck} in {FILE}: run que_tier.py {run} {paper} {ck}, check the proposal, and have a human confirm it')
+    if t is None: raise SystemExit(f'no question tiers for {ck} in {FILE}: run que_tier.py propose {run}, then que_tier.py review {run}')
     nodes = _paper_nodes(run, paper); kept, out = scope(nodes, t)
     for typ in ('QUE', 'EVD', 'CLM', 'CVT'):
         ids = sorted(i for i, n in nodes.items() if n['type'] == typ)
