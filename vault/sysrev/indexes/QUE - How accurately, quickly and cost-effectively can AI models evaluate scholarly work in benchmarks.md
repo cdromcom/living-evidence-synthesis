@@ -54,7 +54,9 @@ In benchmarking experiments, how accurately, quickly, and cost-effectively can L
 ### tyserAIDrivenReviewSystems2024
 
 - [[sysrev/dgraph/questions/QUE - How closely do LLM review scores match human review scores|QUE - How closely do LLM review scores match human review scores]]
+- [[sysrev/dgraph/questions/QUE - How closely do LLMs agree with human evaluators when ranking peer reviews|QUE - How closely do LLMs agree with human evaluators when ranking peer reviews]]
 - [[sysrev/dgraph/questions/QUE - How well can LLMs identify errors in research reports|QUE - How well can LLMs identify errors in research reports]]
+- [[sysrev/dgraph/questions/QUE - How well can LLMs predict which of two LLM-generated reviews people will prefer|QUE - How well can LLMs predict which of two LLM-generated reviews people will prefer]]
 - [[sysrev/dgraph/questions/QUE - How well can LLMs review research reports|QUE - How well can LLMs review research reports]]
 
 ### woelfleBenchmarkingHumanAICollaboration2024

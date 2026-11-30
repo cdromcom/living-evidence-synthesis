@@ -3,13 +3,13 @@ NodeFormality: draft
 human_reviewed: no
 status: "test, not validated"
 aliases:
-  - "QUE - How well can LLMs predict which of two LLM-generated reviews people will prefer?"
+  - "QUE - How closely do LLMs agree with human evaluators when ranking peer reviews?"
 overarchingRQ: "[[sysrev/indexes/QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks|Overarching RQ - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?]]"
-created: 2026-11-29
-updated: 2026-11-29
-nodeID: 01a22516-32cf-745a-89cf-3d8a5629dc5b
-draftID: Q-Q3
-title: "How well can LLMs predict which of two LLM-generated reviews people will prefer?"
+created: 2026-11-30
+updated: 2026-11-30
+nodeID: 01a22516-32bd-7fe3-980b-052eca13e46e
+draftID: Q-Q2
+title: "How closely do LLMs agree with human evaluators when ranking peer reviews?"
 source: "[[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024|Tyser et al. 2024]]"
 citekey: tyserAIDrivenReviewSystems2024
 run_id: 2026-11-27_batch04
@@ -25,7 +25,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 ## Question
 
-How well can LLMs predict which of two LLM-generated reviews people will prefer?
+How closely do LLMs agree with human evaluators when ranking peer reviews?
 
 ### Overarching Question
 
@@ -43,16 +43,28 @@ How well can LLMs predict which of two LLM-generated reviews people will prefer?
 
 > [!info] Quotes
 >
-> "In addition to evaluating human and LLM preferences among LLM reviews, we fine-tune an LLM to predict human preferences, predicting which reviews humans will prefer in a head-to-head battle between LLMs." (Tyser et al., 2024, p. 1, Abstract)
+> "Gathering human preference may be time-consuming; therefore, we also use an LLM to automatically evaluate reviews to increase sample efficiency while reducing bias." (Tyser et al., 2024, p. 1, Abstract)
 
 > [!grounding]- Grounding screenshot: quote, p. 1
 > **Caption:** The quote from Tyser et al., 2024, p. 1, Abstract, highlighted on the page.
 >
-> ![[tyserAIDrivenReviewSystems2024-que-Q-Q3-quote.png]]
+> ![[tyserAIDrivenReviewSystems2024-que-Q-Q2-quote.png]]
 
 ## Supported By
 
 > [!info] Claims that answer this question, with the evidence under each claim (drafted from the paper; verify before citing)
+
+- [[sysrev/dgraph/claims/CLM - LLM reviews align well with human reviews in blind human evaluation|CLM C-C1a - LLM reviews align well with human reviews in blind human evaluation.]]
+    - [[sysrev/dgraph/evidence/EVD - Experts ranked GPT-4 Turbo first overall|EVD E-F1 · Experts ranked GPT-4 Turbo first overall]]
+
+- [[sysrev/dgraph/claims/CLM - LLM reviews align well with human reviews in automated LLM comparison|CLM C-C1b - LLM reviews align well with human reviews in automated LLM comparison.]]
+    - [[sysrev/dgraph/evidence/EVD - The model judge matched the top ranks|EVD E-F3 · The model judge matched the top ranks]]
+    - [[sysrev/dgraph/evidence/EVD - Judges differed on which reviews explained scores better|EVD E-F9 · Judges differed on which reviews explained scores better]]
+    - [[sysrev/dgraph/evidence/EVD - Both judges rated model revision guidance higher|EVD E-F10 · Both judges rated model revision guidance higher]]
+    - [[sysrev/dgraph/evidence/EVD - Judges differed on which reviews were more specific|EVD E-F11 · Judges differed on which reviews were more specific]]
+    - [[sysrev/dgraph/evidence/EVD - The model found more shared points with humans|EVD E-F15 · The model found more shared points with humans]]
+
+- [[sysrev/dgraph/evidence/EVD - The model judge also preferred human reviews head-to-head|EVD E-F4 · The model judge also preferred human reviews head-to-head]]
 
 ## Refuted By
 

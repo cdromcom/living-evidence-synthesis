@@ -11,7 +11,7 @@ answers_QUE:
   - "[[sysrev/dgraph/questions/QUE - How well can LLMs review research reports|QUE Q-Q6 - How well can LLMs review research reports]]"
 supports_EVD:
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-11-30
 nodeID: 01a22515-fe81-7e25-a704-ff8c2c698867
 draftID: E-F15
 title: "The model found more shared points with humans"

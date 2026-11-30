@@ -10,7 +10,7 @@ appliesTo:
   - "[[sysrev/dgraph/evidence/EVD - Overclaiming drew larger penalties than technical errors|EVD E-F13 · Overclaiming drew larger penalties than technical errors]]"
   - "[[sysrev/dgraph/evidence/EVD - The model spotted a flipped inequality|EVD E-F14 · The model spotted a flipped inequality]]"
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-11-30
 nodeID: 01a22516-7919-7a83-ac7c-61de22200f7b
 draftID: V-V4
 title: "Error detection varied by report"

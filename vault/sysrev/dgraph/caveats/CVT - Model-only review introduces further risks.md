@@ -12,7 +12,7 @@ appliesTo:
   - "[[sysrev/dgraph/evidence/EVD - Judges differed on which reviews were more specific|EVD E-F11 · Judges differed on which reviews were more specific]]"
   - "[[sysrev/dgraph/evidence/EVD - The model found more shared points with humans|EVD E-F15 · The model found more shared points with humans]]"
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-11-30
 nodeID: 01a22516-8a6a-7843-8e4e-405b7373ac75
 draftID: V-V7
 title: "Model-only review introduces further risks"

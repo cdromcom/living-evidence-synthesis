@@ -10,7 +10,7 @@ answers_QUE:
   - "[[sysrev/dgraph/questions/QUE - How closely do LLM review scores match human review scores|QUE Q-Q5 - How closely do LLM review scores match human review scores]]"
 supports_EVD:
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-11-30
 nodeID: 01a22515-ca77-76c0-9c6b-2f5d280d8150
 draftID: E-F7
 title: "Model recommendations were lower, but confidence higher"

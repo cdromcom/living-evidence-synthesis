@@ -11,7 +11,7 @@ answers_QUE:
   - "[[sysrev/dgraph/questions/QUE - How well can LLMs review research reports|QUE Q-Q6 - How well can LLMs review research reports]]"
 supports_EVD:
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-11-30
 nodeID: 01a22515-b000-75c4-b291-48b9760350fc
 draftID: E-F1
 title: "Experts ranked GPT-4 Turbo first overall"

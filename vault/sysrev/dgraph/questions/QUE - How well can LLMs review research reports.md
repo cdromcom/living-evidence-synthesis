@@ -6,7 +6,7 @@ aliases:
   - "QUE - How well can LLMs review research reports?"
 overarchingRQ: "[[sysrev/indexes/QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks|Overarching RQ - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?]]"
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-11-30
 nodeID: 01a226a8-5f52-78f4-bc6b-0125fadb09d0
 draftID: Q-Q6
 title: "How well can LLMs review research reports?"

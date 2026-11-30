@@ -48,7 +48,7 @@
   "tools_usd_batch_price": 0.0035,
   "seconds_submit_to_answer": null
  },
- "date_utc": "2026-11-30T07:03:03+00:00",
+ "date_utc": "2026-11-30T07:50:09+00:00",
  "summary": {
   "flags_for_human_examination": 39,
   "numbers": {
@@ -64,7 +64,7 @@
   "nodes_not_linked": [],
   "tables": [
    {
-    "line": 36,
+    "line": 38,
     "status": "checked",
     "matched": 10,
     "cells": 10
@@ -104,6 +104,8 @@
    "E-F8",
    "E-F9",
    "Q-Q1",
+   "Q-Q2",
+   "Q-Q3",
    "Q-Q4",
    "Q-Q5",
    "Q-Q6",
@@ -119,8 +121,6 @@
    "C-C4",
    "E-F17",
    "E-F18",
-   "Q-Q2",
-   "Q-Q3",
    "Q-Q7",
    "V-V6"
   ],
@@ -358,6 +358,8 @@
     "E-F8",
     "E-F9",
     "Q-Q1",
+    "Q-Q2",
+    "Q-Q3",
     "Q-Q4",
     "Q-Q5",
     "Q-Q6",
@@ -1373,7 +1375,7 @@
   },
   "tables": [
    {
-    "line": 36,
+    "line": 38,
     "status": "checked",
     "table": "3",
     "pdf_page": 10,
@@ -1639,6 +1641,18 @@
     "target": "sysrev/dgraph/questions/QUE - How do LLM-generated peer reviews compare to human-generated peer reviews in quality",
     "label": "QUE Q-Q1 - How do LLM-generated peer reviews compare to human-generated peer reviews in quality",
     "prose": "How does the quality of model-written peer reviews compare with that of human-written reviews?"
+   },
+   "Q-Q2": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How closely do LLMs agree with human evaluators when ranking peer reviews",
+    "label": "QUE Q-Q2 - How closely do LLMs agree with human evaluators when ranking peer reviews",
+    "prose": "How closely do model judges and human judges agree when they rank peer reviews?"
+   },
+   "Q-Q3": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How well can LLMs predict which of two LLM-generated reviews people will prefer",
+    "label": "QUE Q-Q3 - How well can LLMs predict which of two LLM-generated reviews people will prefer",
+    "prose": "How well can a model predict which of two model-written reviews people will prefer?"
    },
    "Q-Q4": {
     "type": "QUE",
@@ -2106,7 +2120,7 @@
  "timing_seconds": {
   "src_write_wait": 0.0,
   "src_judge_wait": 0.0,
-  "src_local": 24.7,
-  "src_paper": 24.7
+  "src_local": 24.9,
+  "src_paper": 24.9
  }
 }

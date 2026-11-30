@@ -106,14 +106,14 @@
     "answers_RQ": "P, I, O"
    },
    "Q-Q2": {
-    "tier": "secondary",
-    "reason": "evaluates the judge of review quality",
-    "supports_QUE": "supports Q-Q1"
+    "tier": "primary",
+    "reason": "how closely an LLM judge agrees with human evaluators when ranking peer reviews (a scholarly-evaluation task by an AI system, so primary; set by JP, 2026-11-30, replacing the earlier proposal \"secondary, evaluates the judge\")",
+    "answers_RQ": "P, I, O"
    },
    "Q-Q3": {
-    "tier": "secondary",
-    "reason": "evaluates the judge of review quality",
-    "supports_QUE": "supports Q-Q1"
+    "tier": "primary",
+    "reason": "how well an LLM predicts which of two LLM-generated reviews people prefer (a scholarly-evaluation task by an AI system, so primary; set by JP, 2026-11-30, replacing the earlier proposal \"secondary, evaluates the judge\")",
+    "answers_RQ": "P, I, O"
    },
    "Q-Q4": {
     "tier": "primary",
