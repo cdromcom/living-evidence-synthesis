@@ -1,14 +1,25 @@
 #!/bin/bash
-# One cycle of the daily candidate update (JP, 2026-11-30): a headless Claude Code session searches Elicit, the local script screens the new papers with the three embedding models and a majority vote, and the rows are appended to the screening Google Sheet.
-# Run by launchd at 9, 10, 11 and 12 o'clock (pipeline/config/edu.lives.daily-candidates.plist); can be run by hand. Log: ~/.cache/lives-bench/screening/daily/run.log
-# Stops by itself after LIVES_DAILY_UNTIL (default 2026-12-02: the Elicit plan period ends 2026-12-03); set the variable, or edit this line, to go on.
+# One cycle of the candidate update (JP, 2026-11-30): a headless Claude Code session searches Elicit and Undermind, the local script screens the new papers with the three embedding models and a majority vote, and one color-coded tab per update goes to the screening Google Sheet.
+# Runs every Monday at 18:30 (launchd, pipeline/config/edu.lives.candidate-update.plist) and once on 2026-11-30 at 14:00 (edu.lives.candidate-update-once.plist, then removed). Never at other times. Log: ~/.cache/lives-bench/screening/daily/run.log
+#   bash daily_candidates_run.sh [--once]
 export PATH="/Users/ppatel/.local/bin:/Library/Frameworks/Python.framework/Versions/3.14/bin:/usr/local/bin:/usr/bin:/bin"
-DIR="$HOME/.cache/lives-bench/screening/daily"; mkdir -p "$DIR"; LOG="$DIR/run.log"
-UNTIL="${LIVES_DAILY_UNTIL:-2026-12-02}"
-if [[ "$(date +%Y-%m-%d)" > "$UNTIL" ]]; then echo "$(date '+%F %T') skipped: after $UNTIL" >> "$LOG"; exit 0; fi
+DIR="${LIVES_CANDIDATE_DIR:-$HOME/.cache/lives-bench/screening/daily}"; mkdir -p "$DIR"; LOG="$DIR/run.log"
 SCRIPTS="/Users/ppatel/Documents/living-synthesis/pipeline/scripts"; PROMPT="/Users/ppatel/Documents/living-synthesis/pipeline/prompts/daily-candidates-v1.md"
-echo "$(date '+%F %T') start" >> "$LOG"
-cd /tmp && timeout 1500 claude -p "$(cat "$PROMPT")" --model claude-sonnet-5-5 --max-turns 40 \
-  --allowedTools "Bash(python3 $SCRIPTS/daily_candidates.py:*)" "Read" "Edit(/tmp/lives_elicit_result.json)" "mcp__claude_ai_Elicit__search_papers" "mcp__claude_ai_Google_Sheets__append_values" "mcp__claude_ai_Google_Sheets__get_values" \
-  >> "$LOG" 2>&1
+TITLE="${LIVES_TAB_TITLE:-Candidates $(date +%Y-%m-%d)}"; [[ "$1" == "--once" ]] && TITLE="Candidates $(date +%Y-%m-%d) 2pm"
+# Today (2026-11-30) the extra run replaces the 18:30 run: the weekly job skips this one date.
+if [[ "$(date +%F)" == "2026-11-30" && "$1" != "--once" ]]; then echo "$(date '+%F %T') skipped: the extra run of 2026-11-30 replaces the 18:30 run" >> "$LOG"; exit 0; fi
+echo "$(date '+%F %T') start ($TITLE)" >> "$LOG"
+# The cycle can be resumed (rows not sent stay in the state), so a session that stops early is started again: up to 3 attempts, the last one with Opus 5.5 (a Sonnet 5.5 session was once stopped by a safeguard message in the middle of a cycle).
+for ATTEMPT in 1 2 3; do
+  MODEL="claude-sonnet-5-5"; [[ $ATTEMPT == 3 ]] && MODEL="claude-opus-5-5"
+  echo "$(date '+%F %T') attempt $ATTEMPT ($MODEL)" >> "$LOG"
+  cd /tmp && timeout 2400 claude -p "Tab title: $TITLE
+$(cat "$PROMPT")" --model $MODEL --max-turns 80 \
+    --allowedTools "Bash(python3 $SCRIPTS/daily_candidates.py:*)" "Read" "Edit(/tmp/lives_*)" "mcp__claude_ai_Elicit__search_papers" "mcp__claude_ai_Undermind__search_papers" "mcp__claude_ai_Undermind__inspect_deep_searches" "mcp__claude_ai_Undermind__get_paper_info" "mcp__claude_ai_Google_Drive__create_file" "mcp__claude_ai_Google_Drive__trash_file" "mcp__claude_ai_Google_Sheets__get_spreadsheet" "mcp__claude_ai_Google_Sheets__get_values" "mcp__claude_ai_Google_Sheets__update_values" "mcp__claude_ai_Google_Sheets__update_spreadsheet" "mcp__claude_ai_Google_Sheets__append_values" "mcp__claude_ai_Google_Sheets__copy_sheet_to_another_spreadsheet" \
+    >> "$LOG" 2>&1
+  LEFT=$(python3 "$SCRIPTS/daily_candidates.py" unsent 2>/dev/null)
+  [[ "$LEFT" == "[]" ]] && break
+  echo "$(date '+%F %T') rows not sent yet: $LEFT" >> "$LOG"
+done
 echo "$(date '+%F %T') end (exit $?)" >> "$LOG"
+if [[ "$1" == "--once" ]]; then launchctl bootout "gui/$(id -u)/edu.lives.candidate-update-once" 2>/dev/null; rm -f "$HOME/Library/LaunchAgents/edu.lives.candidate-update-once.plist"; fi

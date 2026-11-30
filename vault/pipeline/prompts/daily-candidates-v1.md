@@ -1,20 +1,27 @@
-You run one cycle of the daily candidate update for the LIVES screening Google Sheet. Do the steps in order. Do not ask questions. Do not read the Elicit result file (it is large); a script reads it.
+You run one cycle of the candidate update for the LIVES screening Google Sheet. Do the steps in order. Do not ask questions. Do not read the search result files (they are large); a script reads them.
 
 Fixed values:
-- Scripts: python3 /Users/ppatel/Documents/living-synthesis/pipeline/scripts/daily_candidates.py (call it as `python3 <that path> <command> ...`).
-- Sheet id: 1-HYOPTTPEb67lKQMMCco2hplE_DNNLs4_XGpRq1JChs. Tabs: 'Daily candidates' and 'Daily excluded' (columns A to T) and 'Daily log' (columns A to H).
+- Script: python3 /Users/ppatel/Documents/living-synthesis/pipeline/scripts/daily_candidates.py (call it as `python3 <that path> <command> ...`).
+- Screening sheet id: 1-HYOPTTPEb67lKQMMCco2hplE_DNNLs4_XGpRq1JChs. Tabs: Analysis, Update log, and one tab per update named "Candidates ...".
+- Drive folder for temporary files: 1JIYLmi3m9tcUzfW-VrUIxqsW0HX9q7Ni.
+- The tab title for this cycle is given on the first line of your instructions ("Tab title: ...").
 
 Steps:
-1. Run `unsent`. It prints a JSON list of rows files that an earlier cycle made but did not manage to append. Keep the list.
-2. Run `query`. It prints JSON with slot, id, query, filters and maxResults.
-3. Call the Elicit tool search_papers with exactly that query, filters and maxResults (corpus elicit, semantic search). The result is large, so it is normally saved to a file: the answer says "Output has been saved to <path>". Note that path. If the result comes back inline instead, write it unchanged to /tmp/lives_elicit_result.json with the Write tool and use that path. If the call fails (quota, error), note the error, skip steps 4 to 6 for the new search, and go to step 7 with the unsent files only.
-4. Run `ingest <path> --slot <slot> --query-id <id>`. It prints JSON with rows_file, stamp, daily_rows, excluded_rows, in_result, already_seen, new, include, maybe and exclude.
-5. For each rows file, the unsent ones first and then the new one: Read it (valid JSON, one row per line: "daily" and "excluded" are arrays of rows, each row an array of 20 values). Then:
-   a. If "daily" has rows: call the Google Sheets tool append_values on range 'Daily candidates'!A1 with values = the daily rows, exactly as in the file.
-   b. If "excluded" has rows: call append_values on 'Daily excluded'!A1 with values = the excluded rows, exactly as in the file.
-   c. Call append_values on 'Daily log'!A1 with one row: [stamp, slot, query id, papers_in_result, already_seen, new, "include X / maybe Y / exclude Z", "<number of daily rows> + <number of excluded rows>"].
-   d. Check what was appended: call get_values on 'Daily candidates'!F2:F3000 (the titles) and make sure that every title of this file's "daily" rows is there (and, for the excluded rows, every title in 'Daily excluded'!F2:F3000). Do not compare anything else.
-   e. Only when a to d all succeeded, run `confirm <stamp>`.
-   Copy values exactly; never shorten or reword a cell. If a file has many rows, append them in several calls of at most 40 rows each.
-6. If a step fails, do not retry more than once, do not run `confirm`, and say what failed.
-7. Finish with three short lines: how many new papers were found and appended, the include, maybe and exclude counts, and any problem.
+1. Run `unsent` (rows files that an earlier cycle made but did not manage to send; they are sent together with this cycle's).
+2. Run `plan`. It prints JSON: "elicit" (four searches) and "undermind" (workspace_id, searches, pages, follow_deep_searches, since).
+3. Elicit: for each of the four searches call the Elicit tool search_papers with exactly its query, filters and maxResults (corpus elicit, semantic). The result is large and is saved to a file: the answer says "Output has been saved to <path>". Then run `ingest <path> --query-id <id> --source elicit`. If a call fails (quota or error), note it and go on with the next one.
+4. Undermind: for each search in undermind.searches and each offset in undermind.pages call the Undermind tool search_papers with workspace_id, the search's sample_abstract, search_type semantic, detail_level full, limit 50, offset (0, then 50) and published_from. The result is saved to a file the same way; if it comes back inline, write it unchanged to /tmp/lives_um_<n>.txt with the Edit tool and use that path. Run `ingest <path> --query-id <id>-p<offset> --source undermind`.
+5. Undermind monitored searches: for each name in undermind.follow_deep_searches call inspect_deep_searches with workspace_id, names=[name], papers_only true, detail_level full, limit 50 and since = undermind.since (a date). Save/ingest as above with `--query-id deep:<name> --source undermind`. If it returns no papers, skip it.
+6. DOIs: each ingest prints JSON with need_doi_keys. For every ingest whose list is not empty call get_paper_info with workspace_id, those cite_keys (at most 50 per call), detail_level cite_key_only and show_doi true. Write the answer text unchanged to /tmp/lives_dois_<stamp>.txt (Edit tool) unless it was saved to a file, then run `adddois <stamp> <file>`.
+7. Run `package --title "<the tab title>"`. It prints JSON: xlsx, sha256, tab_title, rows, counts, analysis_row, log_row, stamps.
+8. If rows is 0, only add the log row (step 10) and finish. Otherwise upload and copy the tab, with no retyping of any paper data:
+   a. Drive create_file with title "tmp candidate update (delete me)", parentId = the Drive folder, contentMimeType application/vnd.openxmlformats-officedocument.spreadsheetml.sheet and base64Content = "sha256:<sha256>:<xlsx path>" (the file reference, exactly). Note the id of the new file.
+   b. Sheets get_spreadsheet on that id with fields ["sheets.properties.sheetId","sheets.properties.title"]. Note the sheetId.
+   c. Sheets copy_sheet_to_another_spreadsheet (spreadsheetId = the temporary id, sheetId, destinationSpreadsheetId = the screening sheet). Note the new sheetId in the answer.
+   d. Sheets update_spreadsheet on the screening sheet: updateSheetProperties with that sheetId, title = tab_title, index 6 (fields "title,index").
+   e. Sheets get_values on 'Analysis'!A48:A300 and count the non-empty cells n; call update_values on 'Analysis'!A<48+n>:I<48+n> with one row: analysis_row exactly as printed.
+   f. Drive trash_file on the temporary file.
+9. Check: Sheets get_spreadsheet on the screening sheet with fields ["sheets.properties.title"] and make sure that the tab with the tab title exists once. Only then run `confirm-all`.
+10. Sheets append_values on 'Update log'!A1 with one row: log_row exactly as printed.
+11. If a step fails, retry it once; if it still fails, do not run `confirm-all` and say what failed.
+12. Finish with three short lines: how many new papers were found and in which tab, the include, maybe and exclude counts, and any problem.
