@@ -883,7 +883,8 @@
      "Q-Q1": "It measures context identification, not error detection, so it answers a narrower question.",
      "Q-Q2": "It measures context identification, not inaccuracy detection, so it answers a narrower question.",
      "Q-Q3": "It covers only the first step of screening, not the screening itself."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -957,7 +958,8 @@
      "Q-Q1": "It measures context identification, not error detection.",
      "Q-Q2": "It measures context identification, not inaccuracy detection.",
      "Q-Q3": "It covers only a sub-step of screening."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1026,7 +1028,8 @@
      "Q-Q1": "It measures evidence retrieval, not error classification.",
      "Q-Q2": "It measures evidence retrieval, not inaccuracy detection.",
      "Q-Q3": "It covers only the retrieval stage of screening."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1100,7 +1103,8 @@
      "Q-Q1": "MultiVerS classified citations as accurate, not accurate or irrelevant with F1 around 0.59, which directly measures error detection.",
      "Q-Q2": "It was run over a 3063-citation corpus, and its performance on the not-accurate class was low.",
      "Q-Q3": "It shows a screening model with retrieved sentences gaining little over title and abstract."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1174,7 +1178,8 @@
      "Q-Q1": "Adding training annotations to the retrieved sentences left MultiVerS at about 0.58 F1 against human labels, a direct measure of error detection.",
      "Q-Q2": "Varying top 5, 10 and 20 across the corpus shows that detection of inaccurate citations stayed weak at scale.",
      "Q-Q3": "It compares retrieval-depth settings for screening and shows none helps much."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1243,7 +1248,8 @@
      "Q-Q1": "GPT-4 with 4-shot prompting reached 0.65 F1 on three-way citation accuracy, but only 0.09 on not accurate.",
      "Q-Q2": "It was run on the 3063-citation corpus, showing a large language model can scale but misses most inaccurate citations.",
      "Q-Q3": "It gives the best screening result among the models tested, which is still weak on errors."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1312,7 +1318,8 @@
      "Q-Q1": "GPT-3.5-turbo reached 0.57 F1 and only 0.05 on not accurate, showing it detects errors poorly.",
      "Q-Q2": "Run over the 3063-citation corpus, it shows a cheaper language model fails to flag inaccurate citations at scale.",
      "Q-Q3": "It is a screening-model comparison point that did not differ significantly from MultiVerS."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1398,7 +1405,8 @@
      "E-F5": "The oracle bound shows how far the retrieval-plus-annotation settings in F5 fall short of perfect evidence.",
      "E-F6": "The oracle result gives a ceiling for GPT-4 with retrieved sentences in F6.",
      "E-F7": "The oracle result gives a ceiling for GPT-3.5-turbo with retrieved sentences in F7."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -1477,7 +1485,8 @@
      "Q-Q3": "It identifies the retriever as a bottleneck for screening models.",
      "E-F3": "It shows that evidence found by the retriever drives accuracy, which gives meaning to the retrieval recall in F3.",
      "E-F4": "It explains why top-20 retrieval in F4 produced limited accuracy: the gold evidence is often not retrieved."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -1556,7 +1565,8 @@
      "E-F5": "Fair agreement on accuracy labels bounds the reliability of the F1 scores in F5.",
      "E-F6": "Fair agreement on accuracy labels bounds the reliability of the GPT-4 scores in F6.",
      "E-F7": "Fair agreement on accuracy labels bounds the reliability of the GPT-3.5-turbo scores in F7."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -1629,7 +1639,8 @@
      "E-F5": "The human label distribution provides the ground truth against which MultiVerS variants in F5 are scored.",
      "E-F6": "The human label distribution provides the ground truth against which GPT-4 in F6 is scored.",
      "E-F7": "The human label distribution provides the ground truth against which GPT-3.5-turbo in F7 is scored."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -1976,7 +1987,8 @@
      "E-F10": "The caveat explains the low kappa values, which reflect annotators lacking topic expertise.",
      "E-F11": "Error counts rest on labels with only fair agreement, so they may be over- or under-counted.",
      "E-F12": "Error-type counts rest on labels with only fair agreement."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2022,7 +2034,8 @@
      "E-F6": "Perfunctory citations were treated like important ones in the GPT-4 score.",
      "E-F7": "Perfunctory citations were treated like important ones in the GPT-3.5-turbo score.",
      "E-F11": "The error rate counts all citations equally, whether or not they mattered to the citing report."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2072,7 +2085,8 @@
      "E-F7": "Excluding non-text evidence limits what the GPT-3.5-turbo result shows.",
      "E-F11": "The error counts come from citations whose evidence is in text, leaving out a common case.",
      "E-F13": "The counts of citation and evidence sentences exclude evidence in tables, figures and supplements."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2116,7 +2130,8 @@
      "E-F5": "The three-way scoring hides how the models handle fine-grained error types.",
      "E-F6": "The three-way scoring hides how GPT-4 handles fine-grained error types.",
      "E-F7": "The three-way scoring hides how GPT-3.5-turbo handles fine-grained error types."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2156,7 +2171,8 @@
     "link_reasons": {
      "E-F6": "GPT-4 was tried with only five sentences and near-identical prompts, so better prompting might do better.",
      "E-F7": "GPT-3.5-turbo was tried with only five sentences and near-identical prompts, so its low scores may reflect weak prompting."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2209,7 +2225,8 @@
      "E-F6": "Misses in retrieval limit the evidence GPT-4 sees in this result.",
      "E-F7": "Misses in retrieval limit the evidence GPT-3.5-turbo sees in this result.",
      "E-F9": "The retriever missing nearly half the gold evidence explains the accuracy gap between hits and misses."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2268,7 +2285,8 @@
     "link_doubts": {
      "E-F3": "The retrieval gains are tiny (0.55 vs 0.53) and concern evidence retrieval, not classification.",
      "E-F9": "It is about retrieval of gold evidence, not about giving citation context, so the link is indirect."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol (rewritten by Claude Sonnet 5.5 at JP's request)",
    "how": "claim rewrite 2026-11-28, approved by JP; not rechecked by the decision models",
@@ -2315,7 +2333,8 @@
      "E-F5": "MultiVerS variants stayed at about 0.58 F1 against human labels.",
      "E-F6": "Even the best model, GPT-4, found only 9% on not accurate.",
      "E-F7": "GPT-3.5-turbo found only 5% on not accurate."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol (rewritten by Claude Sonnet 5.5 at JP's request)",
    "how": "claim rewrite 2026-11-28, approved by JP; not rechecked by the decision models",

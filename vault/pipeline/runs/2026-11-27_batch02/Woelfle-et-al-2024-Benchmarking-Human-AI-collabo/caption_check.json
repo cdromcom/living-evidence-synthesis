@@ -1,0 +1,114 @@
+{
+ "items": [
+  {
+   "label": "Table 1",
+   "kind": "table",
+   "num": "1",
+   "caption": "LLMs used: name, context length, timeframe of queries and API used, median cost and response time per publication.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Woelfle-et-al-2024-Benchmarking-Human-AI-collabo/caption_crops/table1.png",
+   "page": 3,
+   "body": "Table 1. LLMs used: name, context length, timeframe of queries and API used, median cost and response time per publication. Company: LLM name (exact version identiﬁer) Context length, n tokens (words) Time of queries and API used Median cost (IQR) and response time per publication Anthropic: Claude-3-Opus (claude-3-opus-20240229) 200k (|150k) April 2024 via Anthropic $ 0.40 (0.14-0.78) |1-2 mins Anthropic: Claude-2 (claude-2.0) 100k (|75k) September 2023 via OpenRouter $ 0.19 (0.09-0.81) |1 minute OpenAI: GPT-4 (gpt-4-32k-0613) 32k (|24k) September 2023 via OpenRouter $ 1.15 (0.65-1.98) |2 mins OpenAI: GPT-3.5 (gpt-3.5-turbo-16k-0613) 16k (|12k) August 7, 2023 via OpenAI $ 0.06 (0.03-0.10) |10 s Mistral AI: Mixtral-8x22B (Mixtral-8x22b-instruct-v0.1) 64k (|48k) April 2024 via OpenRouter $ 0.012 (0.010-0.017) | 1-2 mins API, application programming interface; LLM, large language model.",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 1",
+   "kind": "figure",
+   "num": "1",
+   "caption": "Schematic overview of the main outcome accuracy (agreement with human consensus, in blue) for a hypothetical tool with 4 items in a single publication. (1) Two human raters independently rate each item and agree on a consensus. (2) Three individual LLMs independently rate each item and are compared to human consensus. (3) They are combined using a consistency approach, using either all responses consistent in at least 2 out of 3 LLMs or all 3/3 LLMs. The proportion of inconsistent ratings is the deferring fraction and agreement is only calculated on the consis- tent ones. (4) A human rater is combined with an LLM: only items consistent between human and LLM are compared to human consensus and the remaining ones are deferred. LLM, large language model.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Woelfle-et-al-2024-Benchmarking-Human-AI-collabo/caption_crops/figure1.png",
+   "page": 3,
+   "body": "Figure 1. Schematic overview of the main outcome accuracy (agreement with human consensus, in blue) for a hypothetical tool with 4 items in a single publication. (1) Two human raters independently rate each item and agree on a consensus. (2) Three individual LLMs independently rate each item and are compared to human consensus. (3) They are combined using a consistency approach, using either all responses consistent in at least 2 out of 3 LLMs or all 3/3 LLMs. The proportion of inconsistent ratings is the deferring fraction and agreement is only calculated on the consis- tent ones. (4) A human rater is combined with an LLM: only items consistent between human and LLM are compared to human consensus and the remaining ones are deferred. LLM, large language model.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 2",
+   "kind": "figure",
+   "num": "2",
+   "caption": "Confusion matrices for ‘‘agreement’’ (blue) and ‘‘disagreement’’ (red) with human consensus for the three tools (in rows). For 3) and 4), ‘‘deferred’’ (gray) refers to the proportion of responses inconsistent between LLMs or between human and LLM, which are thus considered unclear and deferred to a (second) human rater. Accuracy is only calculated for consistent responses, which thus represent a hypothetical workload reduc- tion. AMSTAR, A MeaSurement Tool to Assess systematic Reviews; PRECIS-2, PRagmatic-Explanatory Continuum Indicator Summary-2; LLM, large language model; PRISMA, Preferred Reporting Items for Systematic reviews and Meta-Analyses.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Woelfle-et-al-2024-Benchmarking-Human-AI-collabo/caption_crops/figure2.png",
+   "page": 4,
+   "body": "Figure 2. Confusion matrices for ‘‘agreement’’ (blue) and ‘‘disagreement’’ (red) with human consensus for the three tools (in rows). For 3) and 4), ‘‘deferred’’ (gray) refers to the proportion of responses inconsistent between LLMs or between human and LLM, which are thus considered unclear and deferred to a (second) human rater. Accuracy is only calculated for consistent responses, which thus represent a hypothetical workload reduc- tion. AMSTAR, A MeaSurement Tool to Assess systematic Reviews; PRECIS-2, PRagmatic-Explanatory Continuum Indicator Summary-2; LLM, large language model; PRISMA, Preferred Reporting Items for Systematic reviews and Meta-Analyses.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 3",
+   "kind": "figure",
+   "num": "3",
+   "caption": "Combined LLMs through consistency approach. Combining all 12 LLM ratings per tool and using only the responses that are consistent among 5-9 out of nine ratings led to increasing performances for all 3 tools measured by accuracy. This comes at the cost of an increasing ‘‘defer- ring fraction’’, comprising the inconsistent responses. Combining LLMs thus allows an estimation of uncertainty.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Woelfle-et-al-2024-Benchmarking-Human-AI-collabo/caption_crops/figure3.png",
+   "page": 4,
+   "body": "Figure 3. Combined LLMs through consistency approach. Combining all 12 LLM ratings per tool and using only the responses that are consistent among 5-9 out of nine ratings led to increasing performances for all 3 tools measured by accuracy. This comes at the cost of an increasing ‘‘defer- ring fraction’’, comprising the inconsistent responses. Combining LLMs thus allows an estimation of uncertainty.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 3,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 2,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 2",
+   "kind": "table",
+   "num": "2",
+   "caption": "Comparison of agreement between human consensus and (1) individual human rater 1; and (2) individual LLMs (Claude-3-Opus, Claude-2, GPT-4, GPT-3.5, Mixtral-8x22B) and their reliability",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Woelfle-et-al-2024-Benchmarking-Human-AI-collabo/caption_crops/table2.png",
+   "page": 5,
+   "body": "Table 2. Comparison of agreement between human consensus and (1) individual human rater 1; and (2) individual LLMs (Claude-3-Opus, Claude-2, GPT-4, GPT-3.5, Mixtral-8x22B) and their reliability Rater Agreement with human consensus Reliability Cohen’s kappa (95% CI) Agreement (%, 95% CI) Cohen’s kappa (95% CI) Agreement (%, 95% CI) PRISMA (27 items \u0003 112 publications 5 up to 3024 ratings) (1) Human Rater 1 0.81 (0.78e0.83) 2686/3024 (89%, 87%e90%) 0.84 (0.80e0.88)a 2384/2619 (91%, 89%e93%)a (2) Claude-3-Opus 0.51 (0.47e0.55)b 2073/2943 (70%, 68%e72%)b 0.68 (0.64-0.71)b 2318/2889 (80%, 78%-82%)b (2) Claude-2 0.51 (0.47e0.55) 2116/3024 (70%, 68%e72%) 0.83 (0.80e0.85) 2695/3024 (89%, 87%e91%) (2) GPT-4 0.45 (0.42e0.48)b 2018/2943 (69%, 66%e71%)b 0.80 (0.72e0.86)c 677/756 (90%, 85%e93%)c (2) GPT-3.5 0.40 (0.37e0.44)b 1868/2943 (63%, 62%e66%)b 0.90 (0.87e0.93)b 2762/2943 (94%, 92%e96%)b (2) Mixtral-8x22B 0.42 (0.37e0.47)b 1922/2997 (64%, 61%e67%)b 0.46 (0.40e0.52)b 1997/2997 (67%, 63%e70%)b AMSTAR (11 items \u0003 112 publications 5 up to 1232 ratings) (1) Human Rater 1 0.80 (0.76e0.83) 1096/1232 (89%, 87%e91%) 0.77 (0.72e0.82)a 936/1067 (88%, 85%e90%)a (2) Claude-3-Opus 0.56 (0.52e0.60)b 888/1199 (74%, 72%e76%)b 0.68 (0.63e0.72)b 947/1177 (80%, 78%e83%)b (2) Claude-2 0.39 (0.34e0.43) 777/1232 (63%, 60%e66%) 0.91 (0.87e0.94) 1163/1232 (94%, 92%e96%) (2) GPT-4 0.45 (0.40e0.51)b 836/1199 (70%, 67%e73%)b 0.79 (0.68e0.87)c 274/308 (89%, 83%e94%)c (2) GPT-3.5 0.27 (0.22e0.32) 652/1232 (53%, ",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 3",
+   "kind": "table",
+   "num": "3",
+   "caption": "Comparison of agreement between human consensus and (3) combined LLMs (consistent in 5 to 9 of 9 LLM ratings), (4) human-AI collaboration for each of the 3 tools. The conﬁdence intervals of bold cells are not overlapping with those of the human rater alone (compare Table 1)",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Woelfle-et-al-2024-Benchmarking-Human-AI-collabo/caption_crops/table3.png",
+   "page": 7,
+   "body": "Table 3. Comparison of agreement between human consensus and (3) combined LLMs (consistent in 5 to 9 of 9 LLM ratings), (4) human-AI collaboration for each of the 3 tools. The conﬁdence intervals of bold cells are not overlapping with those of the human rater alone (compare Table 1) Rater Cohen’s kappa (95% CI) Agreement (%, 95% CI) Deferring fraction (%, 95% CI) PRISMA (27 items \u0003 112 publications 5 up to 3024 ratings) (3) Combined LLMs (consistent in 9/9) 0.77 (0.72e0.81) 679/776 (88%, 85%e90%) 2248/3024 (74%, 72%e77%) (3) Combined LLMs (consistent in 8/9) 0.76 (0.72e0.79) 1216/1416 (86%, 84%e88%) 1608/3024 (53%, 50%e56%) (3) Combined LLMs (consistent in 7/9) 0.71 (0.68e0.74) 1627/1958 (83%, 81%e85%) 1066/3024 (35%, 33%e38%) (3) Combined LLMs (consistent in 6/9) 0.65 (0.62e0.68) 1941/2449 (79%, 78%e81%) 575/3024 (19%, 17%e21%) (3) Combined LLMs (consistent in 5/9) 0.59 (0.55e0.62) 2180/2899 (75%, 73%e77%) 125/3024 (4%, 3%e5%) (4) Human Rater 1 & Claude-3-Opus 0.90 (0.88e0.93)a 1878/1989 (94%, 93%e96%)a 954/2943 (32%, 30%e34%)a (4) Human Rater 1 & Claude-2 0.92 (0.90e0.94) 1883/1970 (96%, 94%e97%) 1054/3024 (35%, 33%e37%) (4) Human Rater 1 & GPT-4 0.81 (0.78-0.83)a 1955/2194 (89%, 87%-91%)a 749/2943 (25%, 23%-28%)a (4) Human Rater 1 & GPT-3.5 0.91 (0.88e0.94)a 1653/1740 (95%, 93%e97%)a 1203/2943 (41%, 39%e43%)a (4) Human Rater 1 & Mixtral-8x22B 0.92 (0.89e0.94)a 1715/1801 (95%, 94%e97%)a 1196/2997 (40%, 37%e44%)a AMSTAR (11 items \u0003 112 publications 5 up to 1232 ratings) (3) ",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 2,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 2,
+   "decision": "matches"
+  }
+ ],
+ "untestable": [],
+ "summary": {
+  "items": 6,
+  "tested": 6,
+  "matches": 6,
+  "flagged": [],
+  "no_crop": []
+ }
+}

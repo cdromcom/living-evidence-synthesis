@@ -1,0 +1,72 @@
+[
+ {
+  "label": "Figure 18",
+  "page": 20,
+  "caption": "Example of introducing related work errors or shortcomings: Deleting related work.",
+  "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/figure18.png",
+  "embedding_votes": 1,
+  "verdict": "matches",
+  "best_label": "Figure 18",
+  "reason": "The page shows the Related Work section highlighted in orange with its citations boxed, which fits an example of deleting related work."
+ },
+ {
+  "label": "Figure 19",
+  "page": 21,
+  "caption": "Example of introducing baseline errors or shortcomings: Deleting baseline comparison.",
+  "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/figure19.png",
+  "embedding_votes": 1,
+  "verdict": "matches",
+  "best_label": "Figure 19",
+  "reason": "Table 3 (baseline comparison of models on SST and SNLI) is highlighted in orange, which fits an example of deleting baseline comparison."
+ },
+ {
+  "label": "Figure 20",
+  "page": 22,
+  "caption": "Example of introducing citation errors or shortcomings: Deleting citations.",
+  "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/figure20.png",
+  "embedding_votes": 1,
+  "verdict": "matches",
+  "best_label": "Figure 20",
+  "reason": "The first page has some citations highlighted in orange (Silver et al., Berner et al., Wang et al. 2018, and others), which fits an example of deleting citations."
+ },
+ {
+  "label": "Figure 21",
+  "page": 23,
+  "caption": "Example of introducing technical errors or shortcomings: Equations 7, 8, and 11 are modified by removing the square roots and flipping the inequality sign. Original paper.",
+  "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/figure21.png",
+  "embedding_votes": 1,
+  "verdict": "matches",
+  "best_label": "Figure 21",
+  "reason": "The page shows Equations 7, 8 and 11 highlighted in blue, with the square roots and inequality sign. The caption names exactly these equations and calls it the original paper."
+ },
+ {
+  "label": "Figure 26",
+  "page": 28,
+  "caption": "Example of introducing over-claiming errors or shortcomings: Modified paper.",
+  "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/figure26.png",
+  "embedding_votes": 1,
+  "verdict": "matches",
+  "best_label": "Figure 26",
+  "reason": "The page has an over-claiming passage highlighted in blue ('state-of-the-art algorithm... most accurate confidence scores') and other exaggerated wording such as 'unparalleled and sole metric', which fits a modified paper with over-claiming."
+ },
+ {
+  "label": "Figure 28",
+  "page": 30,
+  "caption": "LLM editorial process: Using the GPT-4 to play different roles as described in Table 8 and simulating of the human editorial process given corresponding prompts described in Table 9 and the Appendix.",
+  "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/figure28.png",
+  "embedding_votes": 1,
+  "verdict": "matches",
+  "best_label": "Figure 28",
+  "reason": "The diagram shows GPT-4 nodes in the roles PC, SAC, AC and reviewers, with paper, review, rebuttal, meta review, decision and notification arrows. This is the simulated editorial process."
+ },
+ {
+  "label": "Figure 29",
+  "page": 32,
+  "caption": "Meta prompt for editorial review process.",
+  "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch04/Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua/caption_crops/figure29.png",
+  "embedding_votes": 0,
+  "verdict": "matches",
+  "best_label": "Figure 29",
+  "reason": "The image is a prompt box that starts 'You are a meta expert' and covers the Authors, Reviewers, AC, SAC and PC roles in editorial review, ending with a review score format."
+ }
+]

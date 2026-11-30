@@ -282,6 +282,11 @@
    "effort": "high",
    "_about": "Backfills one-line reasons for the links between nodes of runs drafted before draft-nodes-v6 and flags links that look wrong (link_reasons.py, prompt link-reasons-v1). New drafts get their reasons from the drafter itself (draft-nodes-v6). Batch API only (JP, 2026-11-30)."
   },
+  "caption_verify": {
+   "model": "claude-sonnet-5-5",
+   "effort": "medium",
+   "_about": "Looks at the table and figure crops that the embedding ensemble flagged (caption_match.py) and says whether each crop goes with its caption (prompt caption-verify-v1). Batch API only (JP, 2026-11-30)."
+  },
   "question_merge": {
    "model": "claude-sonnet-5-5",
    "effort": "medium"

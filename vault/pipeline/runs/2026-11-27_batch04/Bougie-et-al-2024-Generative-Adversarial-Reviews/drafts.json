@@ -1193,7 +1193,8 @@
     },
     "link_doubts": {
      "Q-Q5": "Pairwise win rate measures relative quality, not consistency between LLM and human reviews."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1267,7 +1268,8 @@
     },
     "link_doubts": {
      "Q-Q5": "A Bradley-Terry quality ranking does not measure consistency with human reviews."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1339,7 +1341,8 @@
     },
     "link_doubts": {
      "Q-Q5": "This is a preference ranking of quality, not a consistency measure."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1411,7 +1414,8 @@
     },
     "link_doubts": {
      "Q-Q5": "F1 for acceptance prediction is accuracy, not consistency with human reviews."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1480,7 +1484,8 @@
     },
     "link_doubts": {
      "Q-Q5": "Accuracy metrics do not measure consistency of reviews."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1547,7 +1552,8 @@
     },
     "link_doubts": {
      "Q-Q5": "Accuracy metrics do not measure consistency of reviews."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1616,7 +1622,8 @@
     },
     "link_doubts": {
      "Q-Q5": "Accuracy metrics do not measure consistency of reviews."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1681,7 +1688,8 @@
     },
     "link_doubts": {
      "Q-Q2": "The table measures accuracy by persona expertise, not fairness of peer review."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1747,7 +1755,8 @@
      "Q-Q1": "Higher score correlations with humans than the AI baselines show GAR can score reports along review criteria.",
      "Q-Q3": "Correlation with human criterion scores compares LLM reviews directly with human reviews.",
      "Q-Q5": "Pearson correlation with human scores measures how consistent LLM scores are with human scores."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1819,7 +1828,8 @@
     },
     "link_doubts": {
      "Q-Q5": "Human-likeness is a style rating, not consistency of review content with human reviews."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1890,7 +1900,8 @@
      "Q-Q1": "The topic frequency profile shows which review aspects GAR covers, including its weakness on novelty.",
      "Q-Q3": "Log frequency ratios compare which aspects LLM and human reviewers raise.",
      "Q-Q5": "Frequency ratios against humans measure how closely GAR's review content matches human review content."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single author draft (no critique or vote)",
@@ -1956,7 +1967,8 @@
      "E-F5": "The persona ablation on NeurIPS 2023 shows where the GAR> gain comes from.",
      "E-F6": "The persona ablation on ICLR 2022 shows where the gain comes from, apart from the tie with random.",
      "E-F7": "The persona ablation on ICLR 2023 shows where the gain comes from."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2021,7 +2033,8 @@
      "E-F5": "The NeurIPS 2023 drop without memory shows memory helps the GAR> result.",
      "E-F6": "The ICLR 2022 drop without memory shows memory helps the GAR> result.",
      "E-F7": "The ICLR 2023 drop without memory shows memory helps the GAR> result."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2088,7 +2101,8 @@
      "E-F5": "The memory-format comparison on NeurIPS 2023 explains part of GAR>'s result.",
      "E-F6": "The memory-format comparison on ICLR 2022 explains part of GAR>'s result.",
      "E-F7": "The memory-format comparison on ICLR 2023 explains part of GAR>'s result."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2161,7 +2175,8 @@
      "E-F1": "A rating distribution does not bear on pairwise review-quality win rates.",
      "E-F2": "A rating distribution does not bear on Bradley-Terry review quality.",
      "E-F3": "A rating distribution does not bear on expert preference between reviews."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2222,7 +2237,8 @@
     "page": 16,
     "link_reasons": {
      "E-F14": "Human-likeness scores across backbone models show how GAR's human-like writing depends on the LLM used."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2291,7 +2307,8 @@
      "E-F5": "GPT-4o's NeurIPS 2023 results sit alongside the main GAR> results.",
      "E-F6": "GPT-4o's ICLR 2022 results sit alongside the main GAR> results.",
      "E-F7": "GPT-4o's ICLR 2023 results sit alongside the main GAR> results."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2359,7 +2376,8 @@
     "link_doubts": {
      "E-F16": "Compute cost does not support a human-likeness comparison.",
      "E-F17": "Compute cost does not support an accuracy comparison."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2600,7 +2618,8 @@
      "E-F3": "Expert preference for GAR backs the human-like feedback claim.",
      "E-F4": "GAR> beating baselines on acceptance F1 backs the publication-standards claim.",
      "E-F14": "High human-likeness ratings back the claim of human-like feedback."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2653,7 +2672,8 @@
     },
     "link_doubts": {
      "Q-Q5": "The claim concerns overall quality and accuracy, not consistency of reviews with human reviews."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2701,7 +2721,8 @@
      "E-F16": "Lower human-likeness for open-weight models supports their lower quality.",
      "E-F17": "Lower acceptance F1 for open-weight models supports their lower quality.",
      "E-F18": "Single-GPU run times of about 20 minutes support the cost-effectiveness part of the claim."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2761,7 +2782,8 @@
      "E-F6": "ICLR 2022 results support the acceptance-prediction claim.",
      "E-F7": "ICLR 2023 results support the acceptance-prediction claim.",
      "E-F14": "High human-likeness supports the claim of useful human-like early feedback."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2807,7 +2829,8 @@
      "E-F3": "The same novelty limit qualifies the expert preference for GAR.",
      "E-F13": "Weaker novelty judgment bears on the contribution correlation in particular.",
      "E-F15": "GAR mentions novelty less than humans, which fits the limited novelty module."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2857,7 +2880,8 @@
      "E-F5": "Bias could affect NeurIPS 2023 predictions.",
      "E-F6": "Bias could affect ICLR 2022 predictions.",
      "E-F7": "Bias could affect ICLR 2023 predictions."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2905,7 +2929,8 @@
      "E-F7": "ICLR 2023 papers may be known to the models, inflating results.",
      "E-F13": "Familiarity with the reports could inflate agreement with human scores.",
      "E-F17": "GPT-4o's best accuracy could partly reflect exposure to the benchmark papers."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2951,7 +2976,8 @@
      "E-F6": "A narrow initial memory could limit ICLR 2022 accuracy.",
      "E-F7": "A narrow initial memory could limit ICLR 2023 accuracy.",
      "E-F9": "The memory ablation shows memory matters, so its limited initial size is a real constraint."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -2997,7 +3023,8 @@
      "E-F3": "Expert preference for GAR is no reason to drop human oversight.",
      "E-F4": "Good acceptance prediction should be used as supplementary input only.",
      "E-F14": "Human-like style does not remove the need for human oversight."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -3037,7 +3064,8 @@
     "link_reasons": {
      "E-F13": "The lower contribution correlation shows where GAR's agreement with humans is weakest.",
      "E-F15": "GAR's under-representation of novelty fits the limited context for judging novelty."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single draft (not debated)",
@@ -3081,7 +3109,8 @@
      "E-F5": "The human baseline is from a different experiment than NeurIPS 2023.",
      "E-F6": "The human baseline is not measured on ICLR 2022.",
      "E-F7": "The human baseline is not measured on ICLR 2023."
-    }
+    },
+    "link_checked": true
    },
    "author": "sol",
    "how": "single draft (not debated)",

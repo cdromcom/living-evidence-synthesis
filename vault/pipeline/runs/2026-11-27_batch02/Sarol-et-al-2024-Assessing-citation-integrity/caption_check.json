@@ -1,0 +1,93 @@
+{
+ "items": [
+  {
+   "label": "Figure 1",
+   "kind": "figure",
+   "num": "1",
+   "caption": "High-level illustration of the steps in the citation accuracy classification pipeline. Context rectangles represent citation context (in citing paper) and Evidence rectangles represent evidence segments (in reference paper).",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/caption_crops/figure1.png",
+   "page": 3,
+   "body": "Figure 1. High-level illustration of the steps in the citation accuracy classification pipeline. Context rectangles represent citation context (in citing paper) and Evidence rectangles represent evidence segments (in reference paper).",
+   "method": "images and drawings next to the caption",
+   "decision": "not tested (only one figure)"
+  },
+  {
+   "label": "Table 2",
+   "kind": "table",
+   "num": "2",
+   "caption": "Model performance for citation context classification.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/caption_crops/table2.png",
+   "page": 5,
+   "body": "Table 2. Model performance for citation context classification. Model Precision Recall F1 score Baseline (citance) 1.00 0.90 0.94 Fine-tuned BERT model 0.97 0.90 0.93",
+   "method": "text blocks after the caption (no table box found), plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 1",
+   "kind": "table",
+   "num": "1",
+   "caption": "Distribution of citation accuracy labels.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/caption_crops/table1.png",
+   "page": 5,
+   "body": "Table 1. Distribution of citation accuracy labels. Label Total Percentage ACCURATE 1863 60.82 MAJOR 552 18.02 CONTRADICT 92 3.00 NOT_SUBSTANTIATE 243 7.93 IRRELEVANT 217 7.08 MINOR 648 21.16 MISQUOTE 38 1.24 OVERSIMPLIFY 111 3.62 INDIRECT 82 2.68 ETIQUETTE 417 13.61 Total errors 1200 39.18 Total 3063 100 Fine-grained error categories appear under their high-level groupings (MAJOR and MINOR errors), which are shown in bold.",
+   "method": "text blocks after the caption (no table box found), plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 3",
+   "kind": "table",
+   "num": "3",
+   "caption": "Recall@k and MRR for evidence sentence retrieval using BM25 þ MonoT5 reranker.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/caption_crops/table3.png",
+   "page": 6,
+   "body": "Table 3. Recall@k and MRR for evidence sentence retrieval using BM25 þ MonoT5 reranker. Metric Ground truth context Citance Full context Recall@1 0.09 0.09 0.10 Recall@5 0.29 0.28 0.31 Recall@10 0.41 0.40 0.44 Recall@20 0.54 0.53 0.55 MRR 0.31 0.32 0.33 Columns correspond to different queries used for sentence retrieval.",
+   "method": "text blocks after the caption (no table box found), plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 4",
+   "kind": "table",
+   "num": "4",
+   "caption": "Citation accuracy classification with citance as context and various evidence sentence retrieval strategies.",
+   "crop": "~/Documents/living-synthesis/pipeline/runs/2026-11-27_batch02/Sarol-et-al-2024-Assessing-citation-integrity/caption_crops/table4.png",
+   "page": 6,
+   "body": "Table 4. Citation accuracy classification with citance as context and various evidence sentence retrieval strategies. Evidence input Label F1 Micro/Macro-F1 MultiVerS models Titleþabstract ACC 0.69 N_ACC 0.38 0.56/0.43 IRR 0.20 Top 5 sentences ACC 0.69 N_ACC 0.43 0.58/0.50 IRR 0.37 Top 10 sentences ACC 0.67 N_ACC 0.41 0.56/0.48 IRR 0.36 Top 20 sentences ACC 0.69 N_ACC 0.43 0.59/0.52 IRR 0.42 Top 20 sentences þ annotated evidence ACC 0.69 N_ACC 0.43 0.58/0.50 IRR 0.38 Oracle (gold citation þ gold evidence) ACC 0.80 N_ACC 0.57 0.75/0.78 IRR 0.96 Oracle (gold evidence) ACC 0.79 N_ACC 0.52 0.73/0.75 IRR 0.93 In-context learning GPT-3.5-turbo ACC 0.73 N_ACC 0.05 0.57/0.38 IRR 0.34 GPT-4 ACC 0.80 N_ACC 0.09 0.65/0.45 IRR 0.48 Top-k sentences are retrieved using BM25 þ MonoT5 reranker. In-context learning uses top five sentences only. Best results are highlighted in bold. ACC: ACCURATE, N_ACC: NOT_ACCURATE, IRR: IRRELEVANT.",
+   "method": "text blocks after the caption (no table box found), plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  }
+ ],
+ "untestable": [
+  "figure"
+ ],
+ "summary": {
+  "items": 5,
+  "tested": 4,
+  "matches": 4,
+  "flagged": [],
+  "no_crop": []
+ }
+}

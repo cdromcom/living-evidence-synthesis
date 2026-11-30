@@ -211,6 +211,11 @@ def _build(a, out, thumbs, scale, quality, drop, link_dir):
         ws2 = tab('Decision-model checks (EVD)', ['Paper', 'Finding', 'Tier', 'Statement', 'Relevancy', 'Fidelity', 'Numbers found in source', 'Table cell matches', 'Score (lowest mean)', 'Spread between models', 'Why Sol looked', 'Sol vision', 'Sol reason', f'{CN.VD} (disputes only)', f'{CN.VD} reason', 'Result', 'Crop Sol looked at (image)', 'JP: is the finding right? (yes/no)', 'JP: notes', 'Liquid d1-ultra OLD: lowest question score', 'Liquid d1.2-ultra: lowest question score', 'Perplexity Decider 1.3: lowest question score', 'Baseten bison-1: lowest question score'], ck_rows, [30, 7, 10, 60, 9, 9, 9, 10, 9, 9, 30, 10, 40, 10, 40, 10, 60, 14, 30, 14, 14, 14, 14], jp_from=18, img=(17,))
         for i, cp in enumerate(ck_crops, 2): put_image(ws2, d, i, 17, cp, 440, thumbs, 'finding')
     if dr_rows: tab('Drafts (EVD, QUE, CLM, CVT)', ['Paper', 'Node', 'Type', 'Tier', 'Question tier', 'On LIVES', 'Content check (JP)', 'Winner by', 'How decided', 'Winning text', 'Chars', 'Writing rules pass', 'Numbers not on the card', 'Node-detail check', 'Fix suggested', 'Checked by', 'Decision-model score', 'Status', 'First draft: Sonnet', 'First draft: Sol', 'First draft: Neon', 'JP: best text or your own', 'JP: fidelity (yes/partly/no)', 'JP: style (good/ok/poor)', 'JP: notes'], dr_rows, [30, 8, 6, 10, 16, 28, 16, 9, 18, 70, 7, 7, 14, 10, 30, 9, 10, 18, 50, 50, 50, 40, 14, 14, 30], jp_from=22)
+    try:   # JP, 2026-11-30: the links between nodes, flagged ones first, for a human expert to review
+        import link_review as LRV, types as _ty2
+        _lrr = LRV.rows(_ty2.SimpleNamespace(m=M, dir=d))
+        if _lrr: tab('Links (review)', LRV.HEAD, [[r['run'], r['paper'], r['from'], r['from type'], r['from text'], r['link'], r['to'], r['to text'], r['reason'], r['doubt'], r['dec'].get('decision', ''), '', r['dec'].get('reason', ''), r['dec'].get('note', '')] for r in _lrr], [16, 30, 8, 8, 60, 16, 8, 60, 60, 50, 16, 14, 40, 30], jp_from=11)
+    except Exception as e_: print('Links (review) tab skipped:', type(e_).__name__, str(e_)[:80])
     # ---- EVDs whose decision-model score is below the threshold: what the models saw and what they scored, for JP to suggest changes
     import re as _re
     lowrows = []
