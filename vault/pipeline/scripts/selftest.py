@@ -326,6 +326,23 @@ check('tool grouping: the Tools list is found and numbered; a list of fewer than
 _g = ST.parse('{"groups":[{"type":"LLMs","items":[3]},{"type":"Datasets","items":[1,2]}]}', 3)
 _r = ST.rebuild(_t, _g)
 check('tool grouping: the lines come back unchanged under one sub-bullet per type, in the fixed order (LLMs before Datasets), and the rest of the section is untouched', _r.index('**LLMs.**') < _r.index('**Datasets.**') and '    - **C.** c' in _r and '    - **A.** a' in _r and _r.startswith('- **Design.** d') and _r.endswith('- **Sample.** s'), _r)
+_lo = '### 🔬 Methods\n\n- **Design.** d\n- **GPT-4o.** a model\n- **Nougat.** a converter\n- **ReviewerGPT.** a baseline\n- **Sample.** s\n- **Procedure.**\n  1. step\n\n### 📊 Evidence\n'
+_ll = ST.tool_lines(_lo); _gl = ST.parse('{"groups":[{"type":"LLMs","items":[1]},{"type":"Other","items":[2,3]}]}', 3); _rl = ST.rebuild(_lo, _gl)
+import content_verify as CV
+with _tf.TemporaryDirectory() as _d3:
+    _p3 = Path(_d3); (_p3 / 'P1' / 'quote_crops').mkdir(parents=True); (_p3 / 'P1' / 'quote_crops' / 'F1_s1.png').write_bytes(b'x')
+    _fin = {'E-F1': {'node': {'id': 'E-F1', 'type': 'EVD', 'source_id': 'F1', 'statement': 'Model A scored 71.4%', 'quote': 'Model A scored 71.4%', 'page': '5', 'answers_QUE': ['Q-Q1']}, 'status': 'drafted'},
+            'Q-Q1': {'node': {'id': 'Q-Q1', 'type': 'QUE', 'source_id': 'Q1', 'title': 'How well does A do?', 'original_wording': 'q'}, 'status': 'drafted'}, 'C-C1': {'node': {'id': 'C-C1', 'type': 'CLM', 'source_id': 'C1', 'statement': 'A is good', 'quote': 'q', 'answers_QUE': ['Q-Q1'], 'supports': ['E-F1']}, 'status': 'drafted'}}
+    (_p3 / 'P1' / 'drafts.json').write_text(json.dumps({'finals': _fin}), encoding='utf-8')
+    _M3 = _ty.SimpleNamespace(m={'run_id': 'R9', 'papers': {'P1': {}}}, dir=_p3, save=lambda: None)
+    _n3 = CV.write(_M3); _html = (_p3 / 'content_verification.html').read_text(encoding='utf-8')
+    check('content verification: the kept nodes are written to a TSV and a read-only page with the source crop beside each node', _n3 == 3 and (_p3 / 'content_verification.tsv').exists() and 'quote_crops/F1_s1.png' in _html and 'Model A scored 71.4%' in _html)
+    _ans = iter(['Dr Test', '', 'n', '', '', 'p', 'Model A scored 71.4% on task 2', 'checked the table']); _ok3 = CV.review(_M3, ask=lambda q: next(_ans), opener=lambda ps: None)
+    _d = json.loads((_p3 / 'P1' / 'drafts.json').read_text(encoding='utf-8'))['finals']
+    check('content verification: Enter accepts, n with no correction sends the node back (the stop stays closed), p with a correction replaces the text and the decision is stored with the reviewer', not _ok3 and _d['C-C1']['node']['jp_content']['decision'] == 'not accurate' and _d['C-C1']['status'] == 'needs rewrite' and _d['E-F1']['node']['statement'].endswith('on task 2') and _d['E-F1']['node']['jp_content']['by'] == 'Dr Test' and _d['Q-Q1']['node']['jp_content']['decision'] == 'accurate', str({k: v['node'].get('jp_content') for k, v in _d.items()}))
+    CV._decide(_M3, 'P1', 'C-C1', 'corrected', 'A is good on task 2', '', 'Dr Test'); _okf, _left = CV.all_verified(_M3)
+    check('content verification: a correction on the sent-back node closes the stop; a backup of drafts.json from before the first decision is kept', _okf and not _left and (_p3 / 'P1' / 'drafts.before-content-verification.json').exists())
+check('tool grouping: tools the model listed as loose Methods bullets (no Tools header, as in Bougie) are found, put under a new Tools header and grouped; Design, Sample and Procedure stay where they are', len(_ll) == 3 and '- **Tools.**\n  - **LLMs.**\n    - **GPT-4o.** a model' in _rl and _rl.index('- **Design.**') < _rl.index('- **Tools.**') < _rl.index('- **Sample.**') < _rl.index('- **Procedure.**') and ST.tool_lines('### 🔬 Methods\n- **Design.** d\n- **A.** a\n- **B.** b\n- **Sample.** s\n') == [], _rl)
 check('tool grouping: an answer that repeats, drops or invents a line number is refused', ST.parse('{"groups":[{"type":"LLMs","items":[1,1,2]}]}', 3) is None and ST.parse('{"groups":[{"type":"LLMs","items":[1,2]}]}', 3) is None and ST.parse('{"groups":[{"type":"LLMs","items":[1,2,3,4]}]}', 3) is None)
 print('review workbook: formulas and upload size (no model calls; reads the finished run 2026-11-26_batch07 and writes only to a temporary folder)')
 import os, openpyxl
