@@ -103,10 +103,16 @@ def load(dataset, cand_tab=None, seed_tab=None, use_vault=False, vault=None):
 
 
 # ---------------------------------------------------------------- embedding (runs under the embedding environment)
+def active_models():
+    """All three models, or the ones named in LIVES_SCREEN_MODELS (comma list) for a fast screen (JP, 2026-12-01: EmbeddingGemma 2 and harrier take about 0.7 s per text together, DNA-VL-STEER-2B about 0.8 s alone)."""
+    sel = os.environ.get('LIVES_SCREEN_MODELS'); names = [x.strip() for x in sel.split(',')] if sel else None
+    return [m for m in MODELS if not names or m[0] in names]
+
+
 def embed_missing(texts):
     """Makes sure every text is in the cache of every model; runs the worker under the embedding environment when something is missing."""
     hs = {sha(t): t for t in texts}; need = {}
-    for name, folder, *_ in MODELS:
+    for name, folder, *_ in active_models():
         store = W / f'emb-{folder}.npz'; cache = np.load(store, allow_pickle=True)['cache'].item() if store.exists() else {}
         miss = [h for h in hs if h not in cache]
         if miss: need[folder] = [hs[h] for h in miss]
@@ -135,7 +141,7 @@ def _worker(job):
 
 def vectors(texts):
     out = {}
-    for name, folder, *_ in MODELS:
+    for name, folder, *_ in active_models():
         c = np.load(W / f'emb-{folder}.npz', allow_pickle=True)['cache'].item(); out[name] = np.stack([c[sha(t)] for t in texts])
     return out
 
