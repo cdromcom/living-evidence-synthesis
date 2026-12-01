@@ -6,10 +6,11 @@ page_type: readme
 
 # Screening: Elicit, Undermind and database candidates (living review)
 
-Metadata only. Abstracts, labels and PDFs stay in Google Drive (not in this public repository).
+Abstracts and labels may be kept in this repository (JP, 2026-12-01). PDFs stay in Google Drive and the vault pdfs folder; they never go in the repository.
 
 ## What is here
 - `search_log.csv`: one row per source per run (hits, fetched, duplicates removed, new, include/maybe/exclude), copied from the tab Search log.
+- `candidates_2026-11-30_2pm.csv`: the candidate tab with full abstracts (the labels column is empty until JP labels it; export the labeled tab again then).
 - `update_log.csv`: one row per weekly update, copied from the tab Update log.
 - `drive_folder_index.md`: the Drive folder tree and the file names and links.
 - Strings, term lists and scripts: `pipeline/config/boolean_searches.json`, `pipeline/config/screening_queries.json`, `pipeline/scripts/boolean_search.py`, `daily_candidates.py`, `screen_papers.py`; the approved strings: `pipeline/skills/Search proposal - Boolean strings v4 (2026-12-01).md`.
