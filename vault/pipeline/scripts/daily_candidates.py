@@ -56,8 +56,12 @@ def seeds():
 
 def plan():
     q = json.loads((C.CFG / 'screening_queries.json').read_text(encoding='utf-8')); st = load_state(); since = st.get('last_update') or (datetime.now() - timedelta(days=7)).strftime('%Y-%m-%d')
-    return {'elicit': [{'id': s['id'], 'label': s['label'], 'query': s['query'], 'filters': s.get('filters') or {}, 'maxResults': q.get('max_results', 100)} for s in q['slots']],
-            'undermind': {'workspace_id': q['undermind']['workspace_id'], 'searches': [{'id': s['id'], 'label': s['label'], 'sample_abstract': s['sample_abstract'], 'published_from': s.get('published_from', '2023')} for s in q['undermind']['slots']],
+    el = [{'id': s['id'], 'label': s['label'], 'query': s['query'], 'filters': s.get('filters') or {}, 'maxResults': q.get('max_results', 100)} for s in q['slots']]
+    ext = not st.get('ext_2020_22_done')   # one-off extension: the same searches for 2020 to 2022 only (the earlier searches began at 2023)
+    if ext:
+        el += [{**e, 'id': e['id'] + '-2020-22', 'filters': {**e['filters'], 'minYear': 2020, 'maxYear': 2022}} for e in el]; st['ext_pending'] = True; save_state(st)
+    return {'extension_2020_22': ext, 'elicit': el,
+            'undermind': {'workspace_id': q['undermind']['workspace_id'], 'searches': [{'id': s['id'], 'label': s['label'], 'sample_abstract': s['sample_abstract'], 'published_from': s.get('published_from', '2020')} for s in q['undermind']['slots']] + ([{'id': s['id'] + '-2020-22', 'label': s['label'] + ' (2020 to 2022 only)', 'sample_abstract': s['sample_abstract'], 'published_from': '2020', 'published_until': '2022'} for s in q['undermind']['slots']] if ext else []),
                           'pages': q['undermind'].get('pages', [0, 50]), 'follow_deep_searches': q['undermind'].get('follow_deep_searches', []), 'since': since}}
 
 
@@ -162,19 +166,35 @@ def adddois(stamp, file):
 
 
 # ---------------------------------------------------------------- the workbook of one update
-def package(title=None):
+def dedupe_rows(rows):
+    """Keeps the first row of each paper: same DOI, same normalized title, or a title that matches by at least 92%. Returns (kept rows, rows for the Duplicates tab)."""
+    kept = []; dups = []; by_doi = {}; by_title = {}; titles = []
+    for r in rows:
+        d = CR.norm_doi(r[12]); t = CR.norm_title(r[5]); first = None; why = ''
+        if d and d in by_doi: first, why = by_doi[d], 'same DOI'
+        elif t in by_title: first, why = by_title[t], 'same title'
+        elif t and titles:
+            m = RF.process.extractOne(t, titles, scorer=RF.fuzz.ratio, score_cutoff=92)
+            if m: first, why = by_title[m[0]], f'similar title ({m[1]:.0f}% match: a preprint and its published version, or a retitled copy)'
+        if first is not None:
+            dups.append([r[0], r[2], r[5], d, why, first[0], first[2] + ': ' + first[5][:80]]); continue
+        kept.append(r)
+        if d: by_doi[d] = r
+        if t: by_title[t] = r; titles.append(t)
+    return kept, dups
+
+
+def package(title=None, since=None):
     from openpyxl import Workbook
     from openpyxl.comments import Comment
     from openpyxl.styles import PatternFill, Font, Alignment
     from openpyxl.worksheet.datavalidation import DataValidation
     st = load_state(); stamps = list(st['unsent']); rows = []; summ = []; dup_rows = []
+    if since: stamps = sorted(f.stem[5:] for f in DIR.glob('rows_*.json') if f.stem[5:] >= since)   # rebuild a tab from earlier rows files (no state change)
     for s in stamps:
         d = json.loads((DIR / f'rows_{s}.json').read_text(encoding='utf-8')); rows += d['rows']; summ.append(d['summary']); dup_rows += d.get('dups', [])
-    now = datetime.now(); title = title or f'Candidates {now.strftime("%Y-%m-%d")}'; seen_t = set(); uniq = []
-    for r in rows:
-        k = CR.norm_doi(r[12]) or CR.norm_title(r[5])
-        if k not in seen_t: seen_t.add(k); uniq.append(r)
-    rows = uniq; rows.sort(key=lambda r: (ORDER[r[3]], -r[7]))
+    now = datetime.now(); title = title or f'Candidates {now.strftime("%Y-%m-%d")}'; rows, more = dedupe_rows(rows); dup_rows += more
+    rows.sort(key=lambda r: (ORDER[r[3]], -r[7]))
     wb = Workbook(); ws = wb.active; ws.title = title; ws.append(HEAD)
     for k, h in enumerate(HEAD, 1):
         c = ws.cell(1, k); c.font = Font(bold=True); c.alignment = Alignment(wrap_text=True, vertical='top'); c.comment = Comment(NOTES[h], 'candidate update')
@@ -208,7 +228,9 @@ def package(title=None):
 
 
 def confirm_all():
-    st = load_state(); n = len(st['unsent']); st['unsent'] = []; st['last_update'] = datetime.now().strftime('%Y-%m-%d'); save_state(st); print(f'{n} rows file(s) confirmed')
+    st = load_state(); n = len(st['unsent']); st['unsent'] = []
+    if st.pop('ext_pending', False): st['ext_2020_22_done'] = True
+    st['last_update'] = datetime.now().strftime('%Y-%m-%d'); save_state(st); print(f'{n} rows file(s) confirmed')
 
 
 def main(a):
@@ -219,7 +241,7 @@ def main(a):
     elif a[0] == 'init': init(a[1])
     elif a[0] == 'ingest': ingest(a[1], opt('--query-id') or '', opt('--source'))
     elif a[0] == 'adddois': adddois(a[1], a[2])
-    elif a[0] == 'package': package(opt('--title'))
+    elif a[0] == 'package': package(opt('--title'), opt('--since'))
     elif a[0] == 'confirm-all': confirm_all()
     elif a[0] == 'unsent': print(json.dumps([str(DIR / f'rows_{s}.json') for s in load_state()['unsent']]))
     else: st = load_state(); print(json.dumps({'seen': len(st['seen']), 'unsent': st['unsent'], 'last_update': st.get('last_update'), 'runs': st['runs'][-8:]}, indent=1))

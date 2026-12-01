@@ -10066,3 +10066,9 @@ New: `provenance/live_links.py`, `provenance/ai_writing.py`, `provenance/github_
 - `daily_candidates.py`: titles that match an earlier title by at least 92% (rapidfuzz) count as duplicates (a preprint and its published version, or a retitled copy); every dropped record goes to a tab "Duplicates <date>" with the reason; the Update log row gives results per source and duplicates removed. Added the research question of the protocol as an Undermind search (rq-protocol-prompt). selftest: 157 passed, 0 failed.
 - Drive: new folder "00 Protocol and search" (Search strategies; Elicit exports 2026-11-24 with the CSV and RIS files from sysrevMA; Undermind exports; Database exports); folder 03 renamed "03 Appraisal (AI raters and quality signals)"; the screening workbook moved to "01 Screening" and renamed; its ABOUT tab now has a README, PRISMA 2020 (with living-review rows) and TRIPOD-LLM sections.
 
+## 2026-11-30 (late): 2020 start year, deduplicated first tab, PDFs
+- All Elicit and Undermind searches now start at 2020; the first update after 2026-12-01 also runs a one-time 2020-to-2022 extension (state flag `ext_2020_22_done`). `package --since STAMP` rebuilds a tab from earlier rows files.
+- The tab "Candidates 2026-11-30 2pm" was rebuilt with the fuzzy duplicate check: 529 rows (3 duplicates found: Elicit versus Elicit and Undermind versus Undermind pairs; the tab "Duplicates 2026-11-30 2pm" lists them). Elicit and Undermind overlap had already been removed at ingest by DOI and title. No human labels existed in the old tab.
+- New `fetch_pdfs.py` (tested on 4 DOIs: 3 open copies downloaded, 1 needs a manual download), `reminder_once.sh`, `.env` patterns in the vault .gitignore. 87 distinct PDFs of the two Elicit bundles (83 appear in both) are being uploaded to Drive folder 00 Protocol and search / PDFs.
+- selftest: 157 passed, 0 failed.
+
