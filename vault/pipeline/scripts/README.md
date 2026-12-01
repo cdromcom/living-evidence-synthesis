@@ -81,3 +81,6 @@ Dependencies: `fitz` (PyMuPDF), `pdftoppm` (poppler-utils, optional).
 ## Added 2026-11-28 and 2026-11-28 (Quality Signals table)
 - `provenance/live_links.py` (code, data and registration links answer), `provenance/ai_writing.py` (Pangram, once per paper), `provenance/github_data_checker.py` (data on GitHub, GitLab or Codeberg, six criteria), `provenance/quotes.py` (grounding quotes for scripted rows), `signals_table_to_gsheet.py` (the 12-tab pilot workbook).
 - `provenance/data_checker.py` now checks Zenodo, OSF, Hugging Face, Dryad, Figshare, Dataverse, OpenNeuro, Mendeley Data and Kaggle.
+- `fetch_pdfs.py get LIST | adopt FOLDER | status`: gets open-access PDFs for the papers in a CSV or DOI list (arXiv, OpenAlex, Europe PMC, Unpaywall if configured), names them like the vault pdfs, makes a clickable page for the ones that need a manual download, and adopts hand-downloaded PDFs after a y/n for each match. API keys come from a .env file (never printed; .env is in .gitignore).
+- `reminder_once.sh LABEL MESSAGE`: a one-time macOS notification from launchd; removes its own job.
+
