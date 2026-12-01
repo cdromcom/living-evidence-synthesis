@@ -17,6 +17,16 @@ Everything below is open. Items with a sheet link need your decisions there; I r
 5. **PDFs**: export the labeled tab as CSV and run `python3 pipeline/scripts/fetch_pdfs.py get <file.csv>`; open pdfs_to_get_by_hand.html for the papers without an open copy; then `fetch_pdfs.py adopt ~/Downloads` (asks y/n for each match). The PDFs end up in ~/Documents/sysrevMA/pdfs-staging for import into the vault folder pdfs.
 6. **Boolean database searches**: approve or change the strings (proposal from 2026-11-30); then they go into the weekly job (PubMed, Europe PMC, arXiv, ACL Anthology, OpenAlex, The Lens) and Scopus, Web of Science and Dimensions are exported by hand.
 
+## 0b. Reminders set for 2026-12-01 (Tuesday) (added 2026-12-01)
+- 00:05: **test the recall** of the Boolean strings against the 27 seed papers (v4 strings; ask Claude to run it; the agent's test of 2026-11-30 found 24 of 27 with the five automatic sources and v3 strings).
+- 12:00: **label more** of the screening sheet (tabs Candidates 2026-11-30 2pm and Precision sample 2026-12-01) and **run the precision calculation with Claude** (the tab computes precision with a 95% interval once you label the sample).
+- 12:00: **ScholarData.io API**: try it to get FUJI and FAIR scores for each dataset in the final deduplicated corpus (check its documentation and your access first; I have not verified that the API exists or what it covers).
+- 12:00: **citation chasing**: planned only (pipeline/skills/Spec - citation chasing.md); you said we can use OpenAlex tomorrow and that you expect the Semantic Scholar key by then.
+
+## 0c. Added 2026-12-01 late
+- 08:30 tomorrow: write LOG-Screening.md (searches, dedup numbers, AI screening vs human screening, failures); redo arXiv as one short PICOST query at a time (not implemented yet).
+- The queue screen resumes by itself at 23:30 and 03:00 if the Mac is awake and plugged in (screen_resume.sh).
+
 ## 1. Decisions waiting for you (Google Sheets, folder "02 Pipeline review sheets")
 
 - [ ] **Claims review** (Tyser C-C2 and C-C4 are marked "Discuss"; everything else is applied). https://docs.google.com/spreadsheets/d/1OxkHASokdtQjYXg5mQV3jGec-bWcw8IqtjZWRBPRN5g/edit

@@ -13,7 +13,7 @@
 Scoring (screen_papers.py): each model's similarity to the nearest seed paper of the vault, thresholds from the seeds, 2 of 3 votes = include, 1 = maybe, 0 = exclude. Papers already seen (same DOI or same normalized title) are dropped.
 The tab has every decision (include, maybe, exclude), the full abstract, and the yellow columns JP: relevant? (yes/no) and JP: note; every header has a hover note. The Analysis tab (section E) counts the labels of every candidate tab.
 State: ~/.cache/lives-bench/screening/daily/ (state.json, rows_*.json, cycle_*.xlsx, log.txt). Nothing here changes the vault."""
-import csv, hashlib, json, os, re, sys
+import contextlib, csv, fcntl, hashlib, json, os, re, sys
 from datetime import datetime, timedelta
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -33,6 +33,16 @@ NOTES = {'Date added': 'The day this paper first appeared in a search of the can
 for _m in MODELS: NOTES[f'{_m} votes similar'] = f"yes when {_m}'s similarity to the nearest seed paper reached its threshold."
 FILL = {'include': 'C6EFCE', 'maybe': 'E7E6E6', 'exclude': 'F8CBCB'}   # light green, light gray, light red
 ORDER = {'include': 0, 'maybe': 1, 'exclude': 2}
+
+
+@contextlib.contextmanager
+def locked():
+    """One writer at a time for the state and the queue (the three-model screen runs for hours while new searches may be queued)."""
+    DIR.mkdir(parents=True, exist_ok=True)
+    with open(DIR / '.state.lock', 'w') as f:
+        fcntl.flock(f, fcntl.LOCK_EX)
+        try: yield
+        finally: fcntl.flock(f, fcntl.LOCK_UN)
 
 
 def load_state():
@@ -125,13 +135,17 @@ def score_rows(new, src, query_id, now):
             if isinstance(au, list): au = ', '.join(au)
             au = re.sub(r"^\[|\]$|'", '', str(au)); doi = CR.norm_doi(p.get('doi') or '')
             url = (f'https://doi.org/{doi}' if doi else '') or next(iter(re.findall(r'https?://[^\s\',\]]+', str(p.get('urls') or ''))), '') or str(p.get('fullTextUrl') or '').replace('None', '')
-            row = [now.strftime('%Y-%m-%d'), now.strftime('%H:%M'), f'{src.capitalize()}: {query_id}', r['decision'], r['votes'], p['title'].strip(), str(p.get('year') or ''), round(r['score'], 3)] + ['yes' if r['sims'][n] >= th[n] else 'no' for n in MODELS] + [sd[nn]['title'][:100], doi, str(p.get('venue') or '').replace('None', ''), url, au, ('' if (p.get('abstract') or '') == 'None' else (p.get('abstract') or '')), p.get('source_id') or '', '', '']
+            row = [now.strftime('%Y-%m-%d'), now.strftime('%H:%M'), f'{src.capitalize()}: {query_id}', r['decision'], r['votes'], p['title'].strip(), str(p.get('year') or ''), round(r['score'], 3)] + [('not run' if n not in r['sims'] else ('yes' if r['sims'][n] >= th[n] else 'no')) for n in MODELS] + [sd[nn]['title'][:100], doi, str(p.get('venue') or '').replace('None', ''), url, au, ('' if (p.get('abstract') or '') == 'None' else (p.get('abstract') or '')), p.get('source_id') or '', '', '']
             rows.append(row)
             if src == 'undermind' and not doi and p.get('source_id'): need.append(p['source_id'])
     return rows, cnt, need
 
 
 def ingest(result, query_id='', source=None, defer=False):
+    with locked(): return _ingest(result, query_id, source, defer)
+
+
+def _ingest(result, query_id='', source=None, defer=False):
     src, ps = read_result(result); src = source or src; st = load_state(); now = datetime.now(); stamp = now.strftime('%Y%m%d_%H%M%S'); new = []; dup = 0
     while (DIR / f'rows_{stamp}.json').exists() or stamp in st['unsent']: stamp = (datetime.strptime(stamp, '%Y%m%d_%H%M%S') + timedelta(seconds=1)).strftime('%Y%m%d_%H%M%S')   # one file per ingest, even within the same second
     dups = []; titles = [k[6:] for k in st['seen'] if k.startswith('title:')]; day = now.strftime('%Y-%m-%d'); label = f"{(source or src).capitalize()}: {query_id}"
@@ -160,19 +174,39 @@ def ingest(result, query_id='', source=None, defer=False):
 
 
 def screen_pending(n=1000):
-    """Screens up to n deferred papers (written by ingest with defer=True) and writes rows files; resumable, run again until nothing is left."""
-    pf = DIR / 'pending.jsonl'
-    if not pf.exists(): print('nothing pending'); return 0
-    lines = [json.loads(l) for l in pf.read_text(encoding='utf-8').splitlines() if l.strip()]; take, rest = lines[:n], lines[n:]
-    st = load_state(); now = datetime.now(); done = 0; groups = {}
+    """Screens up to n deferred papers (written by ingest with defer=True) and writes rows files; resumable, run again until nothing is left. The papers being screened wait in pending.inflight.jsonl, so a crash loses nothing and new searches can queue meanwhile."""
+    pf = DIR / 'pending.jsonl'; inf = DIR / 'pending.inflight.jsonl'
+    with locked():
+        old = [json.loads(l) for l in inf.read_text(encoding='utf-8').splitlines() if l.strip()] if inf.exists() else []
+        lines = [json.loads(l) for l in pf.read_text(encoding='utf-8').splitlines() if l.strip()] if pf.exists() else []
+        take = (old + lines)[:max(n, len(old))]; rest = (old + lines)[len(take):]
+        if not take: print(json.dumps({'screened': 0, 'pending_left': 0})); return 0
+        inf.write_text(''.join(json.dumps(x, ensure_ascii=False) + '\n' for x in take), encoding='utf-8'); pf.write_text(''.join(json.dumps(x, ensure_ascii=False) + '\n' for x in rest), encoding='utf-8')
+    now = datetime.now(); groups = {}; done = 0; stamps = []
     for x in take: groups.setdefault((x['src'], x['query']), []).append(x['paper'])
     for (src, query_id), ps in groups.items():
         rows, cnt, need = score_rows(ps, src, query_id, now); stamp = now.strftime('%Y%m%d_%H%M%S')
-        while (DIR / f'rows_{stamp}.json').exists() or stamp in st['unsent']: stamp = (datetime.strptime(stamp, '%Y%m%d_%H%M%S') + timedelta(seconds=1)).strftime('%Y%m%d_%H%M%S')
+        while (DIR / f'rows_{stamp}.json').exists() or stamp in stamps: stamp = (datetime.strptime(stamp, '%Y%m%d_%H%M%S') + timedelta(seconds=1)).strftime('%Y%m%d_%H%M%S')
         out = DIR / f'rows_{stamp}.json'; write_rows(out, stamp, HEAD, rows, {'source': src, 'query': query_id, 'papers_in_result': 0, 'already_seen': 0, 'new': 0, 'screened': len(ps), **cnt}, need, [])
-        st['unsent'].append(stamp); done += len(ps)
+        stamps.append(stamp); done += len(ps)
         with open(DIR / 'log.txt', 'a', encoding='utf-8') as f: f.write(f"{now.isoformat(timespec='seconds')} {src} {query_id}: screened {len(ps)} deferred (include {cnt['include']}, maybe {cnt['maybe']}, exclude {cnt['exclude']}); {out.name}\n")
-    pf.write_text(''.join(json.dumps(x, ensure_ascii=False) + '\n' for x in rest), encoding='utf-8'); save_state(st); print(json.dumps({'screened': done, 'pending_left': len(rest)})); return len(rest)
+    with locked():
+        st = load_state(); st['unsent'] += stamps; save_state(st); inf.unlink(missing_ok=True)
+        left = sum(1 for l in pf.read_text(encoding='utf-8').splitlines() if l.strip()) if pf.exists() else 0
+    print(json.dumps({'screened': done, 'pending_left': left})); return left
+
+
+def rescore_two_model():
+    """Rows files that were screened with fewer than three models (a 'not run' vote) are screened again with all three models, in place."""
+    n = 0
+    for f in sorted(DIR.glob('rows_*.json')):
+        d = json.loads(f.read_text(encoding='utf-8'))
+        if not d['summary'].get('screened') or not any('not run' in r[8:11] for r in d['rows']): continue
+        ps = [{'title': r[5], 'abstract': r[16], 'doi': r[12], 'authors': r[15], 'year': r[6], 'venue': r[13], 'urls': r[14], 'source_id': r[17]} for r in d['rows']]
+        src, q = d['summary']['source'], d['summary']['query']; rows, cnt, need = score_rows(ps, src, q, datetime.strptime(f.stem[5:], '%Y%m%d_%H%M%S'))
+        for new, old in zip(rows, d['rows']): new[0], new[1] = old[0], old[1]; new[2] = old[2]; new[-2:] = old[-2:]
+        write_rows(f, d['stamp'], d['head'], rows, {**d['summary'], **cnt}, need, d.get('dups')); n += 1; print(f'{f.name}: rescored {len(rows)} rows with three models', flush=True)
+    return n
 
 
 def adddois(stamp, file):
@@ -274,12 +308,13 @@ def confirm_all():
 
 
 def main(a):
-    cmds = ('plan', 'init', 'ingest', 'screen-pending', 'adddois', 'package', 'confirm-all', 'unsent', 'status')
+    cmds = ('plan', 'init', 'ingest', 'screen-pending', 'rescore', 'adddois', 'package', 'confirm-all', 'unsent', 'status')
     if not a or a[0] not in cmds: print(__doc__); return
     opt = lambda k: (a[a.index(k) + 1] if k in a else None)
     if a[0] == 'plan': print(json.dumps(plan(), ensure_ascii=False))
     elif a[0] == 'init': init(a[1])
     elif a[0] == 'ingest': ingest(a[1], opt('--query-id') or '', opt('--source'))
+    elif a[0] == 'rescore': rescore_two_model()
     elif a[0] == 'screen-pending': screen_pending(int(opt('--max') or 1000))
     elif a[0] == 'adddois': adddois(a[1], a[2])
     elif a[0] == 'package': package(opt('--title'), opt('--since'))

@@ -118,16 +118,20 @@ def f_arxiv(start, end, since, maxn):
     ns = {'a': 'http://www.w3.org/2005/Atom', 'o': 'http://a9.com/-/spec/opensearch/1.1/', 'x': 'http://arxiv.org/schemas/atom'}
     def go(a, st, n):
         time.sleep(3.1); u = 'https://export.arxiv.org/api/query?' + urllib.parse.urlencode({'search_query': s_arxiv(a, end), 'start': st, 'max_results': n, 'sortBy': 'submittedDate', 'sortOrder': 'descending'})
-        return ET.fromstring(http(u))
-    total = int(go(start, 0, 1).find('o:totalResults', ns).text); a = since or start; out = []; st = 0
+        return ET.fromstring(http(u, tries=3))
+    total = int(go(start, 0, 1).find('o:totalResults', ns).text); a = since or start; out = []; st = 0 if since else RESUME.get('arxiv', 0)
     while st < maxn:
-        root = go(a, st, 25); es = root.findall('a:entry', ns)
+        if time.time() > DEAD.get('arxiv', 1e18): NOTE['arxiv'] = f'partial: time budget used up at offset {st}; continues next run'; RESUME['arxiv'] = st; return total, out
+        try: root = go(a, st, 25)
+        except Exception as e: NOTE['arxiv'] = f'partial: stopped at offset {st} ({str(e)[-40:]}); continues next run'; RESUME['arxiv'] = st; return total, out
+        es = root.findall('a:entry', ns)
         for e in es:
             doi = e.findtext('x:doi', default='', namespaces=ns); aid = e.findtext('a:id', namespaces=ns).split('/abs/')[-1]
             out.append(rec(title=' '.join((e.findtext('a:title', namespaces=ns) or '').split()), abstract=' '.join((e.findtext('a:summary', namespaces=ns) or '').split()), doi=doi or f"10.48550/arxiv.{re.sub(r'v\d+$', '', aid)}",
                            authors=', '.join(x.findtext('a:name', namespaces=ns) for x in e.findall('a:author', ns)), year=(e.findtext('a:published', namespaces=ns) or '')[:4], venue='arXiv', urls=f'https://arxiv.org/abs/{aid}', elicitId='arXiv:' + aid))
         st += 25
         if len(es) < 25: break
+    RESUME.pop('arxiv', None)
     return total, out
 
 
@@ -176,18 +180,31 @@ def f_openalex(start, end, since, maxn):
     return total, out
 
 
+RESUME = {}; NOTE = {}; DEAD = {}   # offsets to resume from, notes for the log, and the time budget (seconds since epoch) per source
+BUDGET = 900
+
+
 FETCH = {'pubmed': f_pubmed, 'epmc': f_epmc, 'acl': f_acl, 'arxiv': f_arxiv, 'openalex': f_openalex}
 
 
 # ------------------------------------------------------------------ run
 def run(sources, full=False, maxn=10 ** 9):
-    FP.load_env(); st = DC.load_state(); end = date.today().strftime('%Y-%m-%d'); start = CFG['start_date']; B = st.setdefault('boolean', {'last_run': {}, 'log': []}); rows_log = []
+    """Fetches all sources at the same time (each with its own time budget, so one slow or failing source never holds up the others), then deduplicates and queues them one after the other."""
+    from concurrent.futures import ThreadPoolExecutor
+    FP.load_env(); st = DC.load_state(); end = date.today().strftime('%Y-%m-%d'); start = CFG['start_date']; B = st.setdefault('boolean', {'last_run': {}, 'log': []}); RESUME.update(B.get('resume', {})); rows_log = []
+    plan = {}
     for s in sources:
-        last = B['last_run'].get(s); since = None if (full or not last or s == 'acl') else (datetime.strptime(last, '%Y-%m-%d') - timedelta(days=14)).strftime('%Y-%m-%d')
-        t0 = time.time(); note = ''
-        try: total, recs = FETCH[s](start, end, since, maxn)
-        except Exception as e: total, recs, note = '', [], f'failed: {str(e)[:120]}'
-        if recs and len(recs) < 10 ** 9 and maxn < 10 ** 9: note = f'limited to the first {maxn}'
+        last = B['last_run'].get(s); plan[s] = None if (full or not last or s == 'acl') else (datetime.strptime(last, '%Y-%m-%d') - timedelta(days=14)).strftime('%Y-%m-%d')
+        DEAD[s] = time.time() + BUDGET
+    def job(s):
+        t0 = time.time()
+        try: total, recs = FETCH[s](start, end, plan[s], maxn); err = ''
+        except Exception as e: total, recs, err = '', [], f'failed: {str(e)[:120]}'
+        return s, total, recs, err, time.time() - t0
+    with ThreadPoolExecutor(max_workers=len(sources)) as ex: results = list(ex.map(job, sources))
+    for s, total, recs, err, secs in results:
+        note = err or NOTE.get(s, ''); since = plan[s]
+        if recs and maxn < 10 ** 9: note = f'limited to the first {maxn}'
         noabs = sum(1 for r in recs if not r['abstract'])
         agg = {'in_result': 0, 'already_seen': 0, 'new': 0, 'include': 0, 'maybe': 0, 'exclude': 0}
         for i in range(0, len(recs), 3000):
@@ -195,12 +212,25 @@ def run(sources, full=False, maxn=10 ** 9):
             buf = io.StringIO()
             with contextlib.redirect_stdout(buf): DC.ingest(str(tmp), f'boolean {CFG["version"]}', s, defer=True)
             o = json.loads([l for l in buf.getvalue().splitlines() if l.startswith('{')][-1]); [agg.__setitem__(k, agg[k] + o.get(k, 0)) for k in agg]; tmp.unlink()
-            print(f'  {s}: {i + len(recs[i:i + 3000])}/{len(recs)} deduplicated', flush=True)
-        B['last_run'][s] = end if not note.startswith('failed') else B['last_run'].get(s)
+        if not err: B['last_run'][s] = end if not note.startswith('partial') else B['last_run'].get(s)
         row = [end, LABEL[s], f"Boolean {CFG['version']}", f'{start} to {end}' + (f' (new since {since})' if since else ''), total, len(recs), noabs, agg['already_seen'], agg['new'], agg['include'], agg['maybe'], agg['exclude'], note]
-        rows_log.append(row); B['log'].append(row); st2 = DC.load_state(); st2['boolean'] = B; DC.save_state(st2)
-        print(f'{LABEL[s]}: hits {total}, fetched {len(recs)}, duplicates {agg["already_seen"]}, new {agg["new"]} (include {agg["include"]}, maybe {agg["maybe"]}, exclude {agg["exclude"]}) {note} [{time.time() - t0:.0f}s]', flush=True)
+        rows_log.append(row); B['log'].append(row)
+        print(f'{LABEL[s]}: hits {total}, fetched {len(recs)}, duplicates {agg["already_seen"]}, new {agg["new"]} {note} [{secs:.0f}s]', flush=True)
+    with DC.locked():
+        st2 = DC.load_state(); B2 = st2.get('boolean', {'last_run': {}, 'log': []}); B2['last_run'].update(B['last_run']); B2['log'] = B2.get('log', []) + rows_log; B2['resume'] = dict(RESUME); st2['boolean'] = B2; DC.save_state(st2)
     return rows_log
+
+
+def s_semanticscholar():
+    """Semantic Scholar bulk search syntax (from memory, untested): + = AND, | = OR, quotes = phrase, * = suffix wildcard; add the parameters year=2020- and fields=title,abstract,externalIds,year,venue,authors."""
+    f = lambda L: '(' + ' | '.join(q(t) for t in L) + ')'
+    return f"{f(CFG['c1'])} + {f(CFG['c2'])} + {f(CFG['c4'])}"
+
+
+def s_osf():
+    """OSF Preprints (PsyArXiv, MetaArXiv, SocArXiv and others) search box (untested): plain Boolean text with quoted phrases; restrict Provider to PsyArXiv or MetaArXiv and the date to 2020-01-01 onward in the filters."""
+    ex = lambda L: ' OR '.join(q(x) for t in L for x in expand(t))
+    return f"({ex(CFG['c1'])}) AND ({ex(CFG['c2'])}) AND ({ex(CFG['c4'])})"
 
 
 def sample(per_source=40, title=None):
@@ -245,7 +275,7 @@ def main(a):
     opt = lambda k, d=None: (a[a.index(k) + 1] if k in a else d); src = opt('--sources', ','.join(ORDER)).split(',')
     if a[0] == 'strings':
         e = date.today().strftime('%Y-%m-%d'); s0 = CFG['start_date']
-        for k, v in (('PubMed', s_pubmed()), ('Europe PMC', s_epmc(s0, e)), ('arXiv', s_arxiv(s0, e)), ('OpenAlex', s_openalex(s0, e))): print(f'## {k}\n{v}\n')
+        for k, v in (('PubMed', s_pubmed()), ('Europe PMC', s_epmc(s0, e)), ('arXiv', s_arxiv(s0, e)), ('OpenAlex', s_openalex(s0, e)), ('Semantic Scholar (bulk search; manual, untested)', s_semanticscholar()), ('OSF Preprints: PsyArXiv, MetaArXiv (manual, untested)', s_osf())): print(f'## {k}\n{v}\n')
     elif a[0] == 'counts':
         FP.load_env(); e = date.today().strftime('%Y-%m-%d')
         for s in src:
