@@ -9,7 +9,7 @@
                                                  and moved to DIR after you answer y or n for each match. Nothing is moved without your yes.
   python3 fetch_pdfs.py status                   counts from pdf_status.csv
 
-Keys: read from a .env file (pipeline/.env, the vault's .env, or ~/.env), never printed: OPENALEX_API_KEY (optional), UNPAYWALL_EMAIL (optional; your own email, sent to Unpaywall only if you set it), LENS_API_KEY (used by the database searches).
+Keys: read from the .env file ~/.config/lives-ai-raters/.env (also pipeline/.env, the vault's .env or ~/.env), never printed: OPENALEX_API_KEY (optional), UNPAYWALL_EMAIL (optional; your own email, sent to Unpaywall only if you set it), LENS_API_KEY (used by the database searches).
 The PDFs in DIR are what you import into the Obsidian vault folder pdfs."""
 import csv, html, json, os, re, shutil, sys, time, urllib.parse, urllib.request
 from pathlib import Path
@@ -18,7 +18,7 @@ DEF_OUT = Path.home() / 'Documents/sysrevMA/pdfs-staging'
 
 
 def load_env():
-    for p in (HERE.parent / '.env', HERE.parents[1] / '.env', Path.home() / '.env'):
+    for p in (Path.home() / '.config/lives-ai-raters/.env', HERE.parent / '.env', HERE.parents[1] / '.env', Path.home() / '.env'):
         if p.exists():
             for line in p.read_text(encoding='utf-8', errors='ignore').splitlines():
                 m = re.match(r'\s*(?:export\s+)?([A-Z0-9_]+)\s*=\s*(.*?)\s*$', line)

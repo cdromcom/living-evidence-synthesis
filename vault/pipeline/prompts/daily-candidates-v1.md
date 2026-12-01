@@ -2,7 +2,7 @@ You run one cycle of the candidate update for the LIVES screening Google Sheet. 
 
 Fixed values:
 - Script: python3 /Users/ppatel/Documents/living-synthesis/pipeline/scripts/daily_candidates.py (call it as `python3 <that path> <command> ...`).
-- Screening sheet id: 1-HYOPTTPEb67lKQMMCco2hplE_DNNLs4_XGpRq1JChs. Tabs: ABOUT, Analysis, Update log, and per update one tab "Candidates ..." and, when duplicates were removed, one tab "Duplicates ...".
+- Screening sheet id: 1-HYOPTTPEb67lKQMMCco2hplE_DNNLs4_XGpRq1JChs. Tabs: ABOUT, Analysis, Update log, Search log, and per update one tab "Candidates ..." and, when duplicates were removed, one tab "Duplicates ...".
 - Drive folder for temporary files: 1jpTOPIWIQm6zEiX-NclrYlrFS2xsp8c- (the 01 Screening folder).
 - The tab title for this cycle is given on the first line of your instructions ("Tab title: ...").
 
@@ -20,7 +20,8 @@ Steps:
    c. Sheets copy_sheet_to_another_spreadsheet (spreadsheetId = the temporary id, sheetId, destinationSpreadsheetId = the screening sheet) once for the candidate tab and, when dup_tab_title is not empty, once for the duplicates tab. Note each new sheetId in the answers.
    d. Sheets update_spreadsheet on the screening sheet: updateSheetProperties for each copied tab with title = tab_title (index 7) and dup_tab_title (index 8) (fields "title,index").
    e. Sheets get_values on 'Analysis'!A48:A300 and count the non-empty cells n; call update_values on 'Analysis'!A<48+n>:I<48+n> with one row: analysis_row exactly as printed.
-   f. Drive trash_file on the temporary file.
+   f. Sheets append_values on 'Search log'!A1 (valueInputOption USER_ENTERED) with the rows of search_rows exactly as printed (one row per source; this tab is the one place that records every search of every update).
+   g. Drive trash_file on the temporary file.
 9. Check: Sheets get_spreadsheet on the screening sheet with fields ["sheets.properties.title"] and make sure that the tab with the tab title exists once. Only then run `confirm-all`.
 10. Sheets append_values on 'Update log'!A1 with one row: log_row exactly as printed.
 11. If a step fails, retry it once; if it still fails, do not run `confirm-all` and say what failed.

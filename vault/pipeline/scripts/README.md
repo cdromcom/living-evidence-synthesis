@@ -83,4 +83,6 @@ Dependencies: `fitz` (PyMuPDF), `pdftoppm` (poppler-utils, optional).
 - `provenance/data_checker.py` now checks Zenodo, OSF, Hugging Face, Dryad, Figshare, Dataverse, OpenNeuro, Mendeley Data and Kaggle.
 - `fetch_pdfs.py get LIST | adopt FOLDER | status`: gets open-access PDFs for the papers in a CSV or DOI list (arXiv, OpenAlex, Europe PMC, Unpaywall if configured), names them like the vault pdfs, makes a clickable page for the ones that need a manual download, and adopts hand-downloaded PDFs after a y/n for each match. API keys come from a .env file (never printed; .env is in .gitignore).
 - `reminder_once.sh LABEL MESSAGE`: a one-time macOS notification from launchd; removes its own job.
+- `boolean_search.py run | counts | strings | status`: weekly Boolean searches of PubMed, Europe PMC, ACL Anthology, arXiv and OpenAlex (2020 to the run date, English); dedup and queue; `daily_candidates.py screen-pending --max N` screens the queue with the three models.
+- `shrink_pdf.py FILE ...`: makes PDFs fit the Drive connector limit (about 7 MB): lossless clean-up, image resampling, or splitting into parts; originals untouched.
 

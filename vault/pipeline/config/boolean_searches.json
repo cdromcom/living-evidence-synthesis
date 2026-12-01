@@ -1,0 +1,203 @@
+{
+ "_about": "Boolean database searches (v4, 2026-12-01; strings approved by JP: 'I cautiously accept these long strings'). Concept 1 technology, concept 2 evaluation task, concept 4 benchmark against a reference; concept 3 (report type) is left out because it lowers recall. Each source builds its own syntax from these lists in boolean_search.py. All searches: 2020-01-01 to the day of the run, English only.",
+ "version": "v4",
+ "c1": [
+  "large language model*",
+  "LLM*",
+  "GPT*",
+  "ChatGPT",
+  "generative AI",
+  "pretrained language model*",
+  "pre-trained language model*",
+  "BERT",
+  "SciBERT",
+  "natural language processing",
+  "NLP",
+  "AI agent*",
+  "language model*",
+  "generative artificial intelligence",
+  "chatbot*",
+  "Claude",
+  "Gemini",
+  "Llama",
+  "multi-agent",
+  "reasoning model*",
+  "AI-assisted",
+  "AI-generated"
+ ],
+ "c2": [
+  "peer review",
+  "meta-review",
+  "critical appraisal",
+  "risk of bias",
+  "quality assessment",
+  "reporting guideline*",
+  "CONSORT",
+  "PRISMA",
+  "STROBE",
+  "QUADAS",
+  "ROBINS",
+  "AMSTAR",
+  "error detection",
+  "citation accuracy",
+  "novelty",
+  "reproducib*",
+  "replicab*",
+  "confounder*",
+  "manuscript review",
+  "paper review*",
+  "review generation",
+  "automated review*",
+  "reporting quality",
+  "reporting completeness",
+  "reporting standard*",
+  "ROBINS-I",
+  "institutional review board*",
+  "ethics committee*",
+  "ethical concerns",
+  "citation integrity",
+  "reference error*",
+  "research quality",
+  "evidence appraisal",
+  "scientific paper*",
+  "research paper*",
+  "scientific manuscript*",
+  "limitations of research",
+  "scientific claim*",
+  "verification of scientific",
+  "research evaluation",
+  "research assessment",
+  "quality score*",
+  "paper submission*",
+  "paper weakness*",
+  "review critique",
+  "experiment design",
+  "research idea*",
+  "causal inference",
+  "causal link*",
+  "confounder identification"
+ ],
+ "c4": [
+  "benchmark*",
+  "human expert*",
+  "human reviewer*",
+  "human rater*",
+  "agreement",
+  "accuracy",
+  "kappa",
+  "F1",
+  "sensitivity",
+  "specificity",
+  "human evaluat*",
+  "concordance",
+  "inter-rater",
+  "ground truth",
+  "gold standard",
+  "reference standard",
+  "outperform*",
+  "compar*",
+  "evaluat*",
+  "correlat*",
+  "human score*",
+  "human judg*"
+ ],
+ "mesh1": [
+  "Natural Language Processing",
+  "Large Language Models"
+ ],
+ "mesh2": [
+  "Peer Review, Research",
+  "Guideline Adherence"
+ ],
+ "arxiv_categories": [
+  "cs.CL",
+  "cs.AI",
+  "cs.DL",
+  "cs.LG",
+  "cs.HC",
+  "cs.IR",
+  "econ.EM",
+  "stat.ME",
+  "stat.AP"
+ ],
+ "openalex_drop_c2": [
+  "novelty",
+  "reproducib*",
+  "replicab*",
+  "quality assessment",
+  "error detection",
+  "citation accuracy",
+  "reporting standard*"
+ ],
+ "wildcards": {
+  "LLM*": [
+   "LLM",
+   "LLMs"
+  ],
+  "GPT*": [
+   "GPT"
+  ],
+  "chatbot*": [
+   "chatbot",
+   "chatbots"
+  ],
+  "reproducib*": [
+   "reproducibility",
+   "reproducible"
+  ],
+  "replicab*": [
+   "replicability",
+   "replicable"
+  ],
+  "confounder*": [
+   "confounder",
+   "confounders"
+  ],
+  "benchmark*": [
+   "benchmark",
+   "benchmarks",
+   "benchmarking"
+  ],
+  "outperform*": [
+   "outperform",
+   "outperformed",
+   "outperforms"
+  ],
+  "compar*": [
+   "compare",
+   "compared",
+   "comparison",
+   "comparisons"
+  ],
+  "evaluat*": [
+   "evaluate",
+   "evaluated",
+   "evaluation",
+   "evaluations"
+  ],
+  "correlat*": [
+   "correlation",
+   "correlations",
+   "correlated"
+  ],
+  "human evaluat*": [
+   "human evaluation",
+   "human evaluations"
+  ],
+  "human judg*": [
+   "human judgment",
+   "human judgement",
+   "human judgments",
+   "human judgements"
+  ],
+  "human score*": [
+   "human score",
+   "human scores"
+  ],
+  "quality score*": [
+   "quality score",
+   "quality scores"
+  ]
+ },
+ "start_date": "2020-01-01"
+}

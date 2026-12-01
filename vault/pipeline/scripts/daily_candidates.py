@@ -115,7 +115,23 @@ def write_rows(out, stamp, head, rows, summary, need_doi=None, dups=None):
     Path(out).write_text('{"stamp": ' + j(stamp) + ', "summary": ' + j(summary) + ', "head": ' + j(head) + ', "need_doi": ' + j(need_doi or []) + ', "dups": ' + j(dups or []) + ',\n"rows": [\n' + ',\n'.join(j(r) for r in rows) + '\n]}\n', encoding='utf-8')
 
 
-def ingest(result, query_id='', source=None):
+def score_rows(new, src, query_id, now):
+    """Screens papers with the three models; returns (rows, counts, cite keys that need a DOI)."""
+    sd = seeds(); rows = []; cnt = {'include': 0, 'maybe': 0, 'exclude': 0}; need = []
+    if new:
+        texts = [SP.text_of(p['title'], p.get('abstract') or '') for p in new]; res, th, _ = SP.score(texts, [SP.text_of(s['title'], s['abstract']) for s in sd])
+        for p, r in zip(new, res):
+            nn = max(set(r['nearest'].values()), key=list(r['nearest'].values()).count); cnt[r['decision']] += 1; au = p.get('authors') or ''
+            if isinstance(au, list): au = ', '.join(au)
+            au = re.sub(r"^\[|\]$|'", '', str(au)); doi = CR.norm_doi(p.get('doi') or '')
+            url = (f'https://doi.org/{doi}' if doi else '') or next(iter(re.findall(r'https?://[^\s\',\]]+', str(p.get('urls') or ''))), '') or str(p.get('fullTextUrl') or '').replace('None', '')
+            row = [now.strftime('%Y-%m-%d'), now.strftime('%H:%M'), f'{src.capitalize()}: {query_id}', r['decision'], r['votes'], p['title'].strip(), str(p.get('year') or ''), round(r['score'], 3)] + ['yes' if r['sims'][n] >= th[n] else 'no' for n in MODELS] + [sd[nn]['title'][:100], doi, str(p.get('venue') or '').replace('None', ''), url, au, ('' if (p.get('abstract') or '') == 'None' else (p.get('abstract') or '')), p.get('source_id') or '', '', '']
+            rows.append(row)
+            if src == 'undermind' and not doi and p.get('source_id'): need.append(p['source_id'])
+    return rows, cnt, need
+
+
+def ingest(result, query_id='', source=None, defer=False):
     src, ps = read_result(result); src = source or src; st = load_state(); now = datetime.now(); stamp = now.strftime('%Y%m%d_%H%M%S'); new = []; dup = 0
     while (DIR / f'rows_{stamp}.json').exists() or stamp in st['unsent']: stamp = (datetime.strptime(stamp, '%Y%m%d_%H%M%S') + timedelta(seconds=1)).strftime('%Y%m%d_%H%M%S')   # one file per ingest, even within the same second
     dups = []; titles = [k[6:] for k in st['seen'] if k.startswith('title:')]; day = now.strftime('%Y-%m-%d'); label = f"{(source or src).capitalize()}: {query_id}"
@@ -131,22 +147,32 @@ def ingest(result, query_id='', source=None):
         new.append(p)
         for k in ks: st['seen'][k] = day
         if ks and ks[-1].startswith('title:'): titles.append(ks[-1][6:])
-    sd = seeds(); rows = []; cnt = {'include': 0, 'maybe': 0, 'exclude': 0}; need = []
-    if new:
-        texts = [SP.text_of(p['title'], p.get('abstract') or '') for p in new]; res, th, _ = SP.score(texts, [SP.text_of(s['title'], s['abstract']) for s in sd])
-        for p, r in zip(new, res):
-            nn = max(set(r['nearest'].values()), key=list(r['nearest'].values()).count); cnt[r['decision']] += 1; au = p.get('authors') or ''
-            if isinstance(au, list): au = ', '.join(au)
-            au = re.sub(r"^\[|\]$|'", '', str(au)); doi = CR.norm_doi(p.get('doi') or '')
-            url = (f'https://doi.org/{doi}' if doi else '') or next(iter(re.findall(r'https?://[^\s\',\]]+', str(p.get('urls') or ''))), '') or str(p.get('fullTextUrl') or '').replace('None', '')
-            row = [now.strftime('%Y-%m-%d'), now.strftime('%H:%M'), f'{src.capitalize()}: {query_id}', r['decision'], r['votes'], p['title'].strip(), str(p.get('year') or ''), round(r['score'], 3)] + ['yes' if r['sims'][n] >= th[n] else 'no' for n in MODELS] + [sd[nn]['title'][:100], doi, str(p.get('venue') or '').replace('None', ''), url, au, ('' if (p.get('abstract') or '') == 'None' else (p.get('abstract') or '')), p.get('source_id') or '', '', '']
-            rows.append(row)
-            if src == 'undermind' and not doi and p.get('source_id'): need.append(p['source_id'])
+    if defer:
+        rows, cnt, need = [], {'include': 0, 'maybe': 0, 'exclude': 0}, []
+        with open(DIR / 'pending.jsonl', 'a', encoding='utf-8') as pf:
+            for p in new: pf.write(json.dumps({'src': src, 'query': query_id, 'paper': p}, ensure_ascii=False) + '\n')
+    else: rows, cnt, need = score_rows(new, src, query_id, now)
     DIR.mkdir(parents=True, exist_ok=True); out = DIR / f'rows_{stamp}.json'
-    write_rows(out, stamp, HEAD, rows, {'source': src, 'query': query_id, 'papers_in_result': len(ps), 'already_seen': dup, 'new': len(new), **cnt}, need, dups)
+    write_rows(out, stamp, HEAD, rows, {'source': src, 'query': query_id, 'papers_in_result': len(ps), 'already_seen': dup, 'new': len(new), **cnt, **({'deferred': len(new)} if defer else {})}, need, dups)
     st['unsent'].append(stamp); st['runs'].append({'stamp': stamp, 'source': src, 'query': query_id, 'in_result': len(ps), 'new': len(new), **cnt}); save_state(st)
     with open(DIR / 'log.txt', 'a', encoding='utf-8') as f: f.write(f"{now.isoformat(timespec='seconds')} {src} {query_id}: {len(ps)} in result, {dup} seen, {len(new)} new (include {cnt['include']}, maybe {cnt['maybe']}, exclude {cnt['exclude']}); {out.name}\n")
     print(json.dumps({'rows_file': str(out), 'stamp': stamp, 'source': src, 'in_result': len(ps), 'already_seen': dup, 'new': len(new), 'need_doi_keys': need, **cnt}))
+
+
+def screen_pending(n=1000):
+    """Screens up to n deferred papers (written by ingest with defer=True) and writes rows files; resumable, run again until nothing is left."""
+    pf = DIR / 'pending.jsonl'
+    if not pf.exists(): print('nothing pending'); return 0
+    lines = [json.loads(l) for l in pf.read_text(encoding='utf-8').splitlines() if l.strip()]; take, rest = lines[:n], lines[n:]
+    st = load_state(); now = datetime.now(); done = 0; groups = {}
+    for x in take: groups.setdefault((x['src'], x['query']), []).append(x['paper'])
+    for (src, query_id), ps in groups.items():
+        rows, cnt, need = score_rows(ps, src, query_id, now); stamp = now.strftime('%Y%m%d_%H%M%S')
+        while (DIR / f'rows_{stamp}.json').exists() or stamp in st['unsent']: stamp = (datetime.strptime(stamp, '%Y%m%d_%H%M%S') + timedelta(seconds=1)).strftime('%Y%m%d_%H%M%S')
+        out = DIR / f'rows_{stamp}.json'; write_rows(out, stamp, HEAD, rows, {'source': src, 'query': query_id, 'papers_in_result': 0, 'already_seen': 0, 'new': 0, 'screened': len(ps), **cnt}, need, [])
+        st['unsent'].append(stamp); done += len(ps)
+        with open(DIR / 'log.txt', 'a', encoding='utf-8') as f: f.write(f"{now.isoformat(timespec='seconds')} {src} {query_id}: screened {len(ps)} deferred (include {cnt['include']}, maybe {cnt['maybe']}, exclude {cnt['exclude']}); {out.name}\n")
+    pf.write_text(''.join(json.dumps(x, ensure_ascii=False) + '\n' for x in rest), encoding='utf-8'); save_state(st); print(json.dumps({'screened': done, 'pending_left': len(rest)})); return len(rest)
 
 
 def adddois(stamp, file):
@@ -223,23 +249,38 @@ def package(title=None, since=None):
     c = {k: sum(s.get(k, 0) for s in summ) for k in ('papers_in_result', 'already_seen', 'new', 'include', 'maybe', 'exclude')}
     per = {}
     for s_ in summ: per[s_['source']] = per.get(s_['source'], 0) + s_.get('papers_in_result', 0)
+    # one place for every search of every update (PRISMA numbers): one row per source and update
+    B = st.get('boolean', {}); _mk = DIR / 'search_log_sent.txt'; sent = max(B.get('log_sent', 0), int(_mk.read_text() or 0) if _mk.exists() else 0); brows = [list(r) for r in B.get('log', [])[sent:]]; scr = {}
+    for s_ in summ:
+        if s_.get('screened'):
+            z = scr.setdefault(s_['source'], [0, 0, 0]); z[0] += s_.get('include', 0); z[1] += s_.get('maybe', 0); z[2] += s_.get('exclude', 0)
+    for r in brows:
+        z = scr.get({'PubMed': 'pubmed', 'Europe PMC': 'epmc', 'ACL Anthology': 'acl', 'arXiv': 'arxiv', 'OpenAlex': 'openalex'}.get(r[1], ''), [0, 0, 0]); r[9], r[10], r[11] = r[9] + z[0], r[10] + z[1], r[11] + z[2]
+    ai = {}
+    for s_ in summ:
+        if s_.get('screened') or s_['source'] not in ('elicit', 'undermind'): continue
+        z = ai.setdefault(s_['source'], [0, 0, 0, 0, 0, 0]); z[0] += s_.get('papers_in_result', 0); z[1] += s_.get('already_seen', 0); z[2] += s_.get('new', 0); z[3] += s_.get('include', 0); z[4] += s_.get('maybe', 0); z[5] += s_.get('exclude', 0)
+    day = now.strftime('%Y-%m-%d'); search_rows = [[day, k.capitalize(), 'AI search (see config/screening_queries.json)', 'from 2020-01-01 (searches take the top results)', '', v[0], '', v[1], v[2], v[3], v[4], v[5], ''] for k, v in ai.items()] + brows
     logrow = [now.strftime('%Y-%m-%d %H:%M'), title, len(stamps), c['papers_in_result'], c['already_seen'], c['new'], f"include {c['include']} / maybe {c['maybe']} / exclude {c['exclude']}", f"Elicit {per.get('elicit', 0)} results, Undermind {per.get('undermind', 0)} results; duplicates removed {c['already_seen']}; searches: " + ', '.join(dict.fromkeys(f"{s['source']} {s['query']}" for s in summ))]
-    print(json.dumps({'xlsx': str(out), 'sha256': sha, 'tab_title': title, 'dup_tab_title': dup_title if dup_rows else '', 'duplicates': len(dup_rows), 'rows': len(rows), 'counts': c, 'analysis_row': arow, 'log_row': logrow, 'stamps': stamps}, ensure_ascii=False))
+    print(json.dumps({'xlsx': str(out), 'sha256': sha, 'tab_title': title, 'dup_tab_title': dup_title if dup_rows else '', 'duplicates': len(dup_rows), 'rows': len(rows), 'counts': c, 'analysis_row': arow, 'log_row': logrow, 'search_rows': search_rows, 'stamps': stamps}, ensure_ascii=False))
 
 
 def confirm_all():
     st = load_state(); n = len(st['unsent']); st['unsent'] = []
+    B = st.get('boolean'); 
+    if B: B['log_sent'] = len(B.get('log', [])); (DIR / 'search_log_sent.txt').write_text(str(B['log_sent']))
     if st.pop('ext_pending', False): st['ext_2020_22_done'] = True
     st['last_update'] = datetime.now().strftime('%Y-%m-%d'); save_state(st); print(f'{n} rows file(s) confirmed')
 
 
 def main(a):
-    cmds = ('plan', 'init', 'ingest', 'adddois', 'package', 'confirm-all', 'unsent', 'status')
+    cmds = ('plan', 'init', 'ingest', 'screen-pending', 'adddois', 'package', 'confirm-all', 'unsent', 'status')
     if not a or a[0] not in cmds: print(__doc__); return
     opt = lambda k: (a[a.index(k) + 1] if k in a else None)
     if a[0] == 'plan': print(json.dumps(plan(), ensure_ascii=False))
     elif a[0] == 'init': init(a[1])
     elif a[0] == 'ingest': ingest(a[1], opt('--query-id') or '', opt('--source'))
+    elif a[0] == 'screen-pending': screen_pending(int(opt('--max') or 1000))
     elif a[0] == 'adddois': adddois(a[1], a[2])
     elif a[0] == 'package': package(opt('--title'), opt('--since'))
     elif a[0] == 'confirm-all': confirm_all()

@@ -1,0 +1,51 @@
+---
+author: Claude Sonnet 5.5, for JP
+created: 2026-12-01
+page_type: spec
+status: plan only, not run (JP, 2026-12-01: "Just plan this citation chasing process, but DON'T execute it")
+---
+
+# Citation chasing for the living review: plan
+
+**Goal.** Use every relevant paper (not only 10) as a starting point; collect the papers it cites (backward) and the papers that cite it (forward); deduplicate against everything already found; screen; repeat on the new relevant papers. PRISMA 2020 reports this as "other methods" (citation searching), with its own flow numbers.
+
+## Tools that are free and not limited to 10 papers
+Checked today (web search): citationchaser, OpenCitations. The rest is from memory and must be tested before use.
+
+| Tool | Gives | Access | Notes |
+|---|---|---|---|
+| OpenAlex API | `referenced_works` of each paper (backward); filter `cites:W1\|W2\|...` (forward); `openalex:W1\|W2\|...` and `doi:a\|b\|...` filters fetch records in batches of up to 50 | free; an API key raises the daily budget (the key goes in ~/.config/lives-ai-raters/.env) | broadest coverage including preprints; best main engine |
+| Semantic Scholar Graph API | references and citations of a paper with pagination; a batch endpoint for many papers | free; a key is advised (keyless calls returned 429 in the 2026-11-30 test) | second opinion; includes arXiv ids |
+| OpenCitations Index (v2) | citations and references by DOI | open data, [api.opencitations.net/index/v2](https://api.opencitations.net/index); a token is optional | one DOI per call, pace about 0.4 s per call; DOI-based only |
+| Crossref REST API | reference lists deposited by publishers (backward only) | free | many records have no reference list |
+| Europe PMC | citations and references of PubMed and PMC items | free | biomedical only |
+| NIH iCite / PubMed elink | forward citations by PMID | free | PubMed only |
+| The Lens API | reference and citation data | JP has a token | what [citationchaser](https://cran.r-project.org/web/packages/citationchaser/index.html) (open-source R package, forward and backward chasing through the Lens API) uses; no article-count limit was found in its documentation, the Lens plan limits are not checked |
+| Undermind `search_papers` (citations, references) | semantic ranking of papers citing or cited by up to 10 seeds per call | in the connector | a complement for a few key papers, not the main engine |
+
+Open-source helpers (from memory, check before use): pyalex (OpenAlex client for Python), semanticscholar (Python client), habanero (Crossref client), ASReview Lab (active-learning screening, relevant for the classifier step).
+
+## Process (one round)
+1. **Seeds.** Every paper you labeled yes in the candidate tabs, plus the 28 seed papers and the studies already in the vault. Each round only chases papers not chased before (the state keeps a list of chased DOIs).
+2. **Resolve identifiers.** DOI to OpenAlex id in batches of 50 (and to a Semantic Scholar id in batches). Papers without a DOI are matched by title.
+3. **Backward.** OpenAlex returns `referenced_works` with each seed; fetch those records in batches of 50. Cross-check with Semantic Scholar and OpenCitations references; keep the union.
+4. **Forward.** OpenAlex `cites:` filter in batches of 50 seeds with cursor paging (for seeds with many citers, one seed per call); cross-check with Semantic Scholar citations and OpenCitations.
+5. **Merge and count.** One record per paper. Columns: found via (backward, forward), which seeds, and how many seeds link to it (cited by N seeds, cites N seeds). A paper linked to several relevant seeds is ranked higher, because that is the strongest hint of relevance.
+6. **Limits.** 2020-01-01 to the run date, English, journal articles, preprints, conference papers and reports. Retracted papers are kept and flagged.
+7. **Deduplicate.** The same machinery as the other searches: DOI, normalized title, title match of 92% or more, against everything seen so far (Elicit, Undermind, Boolean searches, earlier citation rounds). Duplicates are counted per source for the flow diagram.
+8. **Screen.** The three-model screen (queued, slow on this computer), then your classifier if you have approved it. Result tab: "Citations <date>, round N", colored like the other candidate tabs, with the new columns from step 5.
+9. **Label.** You say yes or no (human-AI together: Claude proposes the order, you decide). Yes papers become seeds for round N+1.
+10. **Stop** when a round yields no new yes papers (suggested rule; confirm with the co-reviewer).
+11. **Log.** One row per round in the tab Search log: seeds chased, backward and forward records found per tool, duplicates removed, new records, labeled yes.
+
+## Living updates
+Forward chasing is re-run weekly for the yes papers only (new citers appear over time), using the creation date filter so that only new records are fetched; backward chasing is needed once per paper.
+
+## Size and cost (estimate, not measured)
+100 yes papers with about 40 references and about 50 citers each give about 9,000 records before deduplication. That is a few hundred API calls: small for OpenAlex with a key. The three-model screen of those records takes hours on this computer (about 2 s per record for the three models), so it is queued like the Boolean results.
+
+## Risks
+Reference lists are missing for some papers and coverage differs between tools (hence the cross-checks); preprint and published versions have different DOIs (title matching handles most); citation counts grow over time; keyless OpenAlex has a very small daily budget; OpenCitations is DOI-only.
+
+## Not done
+Nothing in this plan has been run. No script exists yet. It starts when you say so, after you have labeled the first tabs.

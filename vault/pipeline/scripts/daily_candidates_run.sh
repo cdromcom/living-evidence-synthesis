@@ -9,6 +9,10 @@ TITLE="${LIVES_TAB_TITLE:-Candidates $(date +%Y-%m-%d)}"; [[ "$1" == "--once" ]]
 # The weekly job runs on Tuesdays at 14:00, starting 2026-12-08 (JP, 2026-11-30): the Tuesday of 2026-12-01 is skipped.
 if [[ "$(date +%F)" < "2026-12-08" && "$1" != "--once" ]]; then echo "$(date '+%F %T') skipped: the weekly updates start on 2026-12-08" >> "$LOG"; exit 0; fi
 echo "$(date '+%F %T') start ($TITLE)" >> "$LOG"
+# Boolean database searches (PubMed, Europe PMC, ACL Anthology, arXiv, OpenAlex): no Claude session needed. New records are deduplicated and queued, then screened by the three models (the screen
+# is slow on this computer, so what is not screened yet waits for the next week).
+cd "$SCRIPTS" && timeout 3000 python3 boolean_search.py run >> "$LOG" 2>&1
+cd "$SCRIPTS" && timeout 7200 python3 daily_candidates.py screen-pending --max 2000 >> "$LOG" 2>&1
 # The cycle can be resumed (rows not sent stay in the state), so a session that stops early is started again: up to 3 attempts, the last one with Opus 5.5 (a Sonnet 5.5 session was once stopped by a safeguard message in the middle of a cycle).
 for ATTEMPT in 1 2 3; do
   MODEL="claude-sonnet-5-5"; [[ $ATTEMPT == 3 ]] && MODEL="claude-opus-5-5"
