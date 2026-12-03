@@ -9,9 +9,9 @@ page_type: todo
 
 Everything below is open. Items with a sheet link need your decisions there; I read the sheets when you say you are done. Repo: https://github.com/cdromcom/living-evidence-synthesis (the repo TODO.md has the older list).
 
-## 0. Tuesday 2026-12-01 (reminder at 18:00) and the next days
+## 0. Tuesday 2026-12-01 and Wednesday 2026-12-02 (reminder at 16:45 on 12-02) and the next days
 1. **Label the screening sheet** (within 24 hours): tab "Candidates 2026-11-30 2pm" in the workbook "LIVES - Screening - 2026-11-30 ..." in Drive folder 01 Screening. Fill the yellow column "JP: relevant? (yes/no)": the green rows from the top, a sample of gray rows, and all 7 red rows. Add known irrelevant papers to the tab Negatives.
-2. **Small classifier on the three similarity scores**: it runs only when you tell Claude to start it (the 18:00 reminder does not start anything; labeling comes first). Plan and good practice: (a) inputs are the three similarities to the nearest seed, the mean of the top 3 seeds for each model, and the margin; (b) logistic regression first (few inputs, readable, calibrated); gradient boosting only if it clearly helps; (c) your yes/no labels are the outcome; the 28 seeds count as yes, but they are not used to set the threshold; (d) 5-fold cross-validation repeated, stratified by yes/no; report recall, specificity, precision, F1 with 95% confidence intervals (Wilson); (e) choose the threshold on held-out data so that recall is at least 0.99, then report how many papers you would still have to read; (f) check calibration; (g) never tune on the rows you evaluate on; (h) rows labeled "no" that were green are the most useful training rows; (i) re-fit and re-check after every new batch of labels, and keep the 3-model vote as the fallback.
+2. **Small classifier on the three similarity scores**: it runs only when you tell Claude to start it (the 16:45 reminder does not start anything; labeling comes first). Plan and good practice: (a) inputs are the three similarities to the nearest seed, the mean of the top 3 seeds for each model, and the margin; (b) logistic regression first (few inputs, readable, calibrated); gradient boosting only if it clearly helps; (c) your yes/no labels are the outcome; the 28 seeds count as yes, but they are not used to set the threshold; (d) 5-fold cross-validation repeated, stratified by yes/no; report recall, specificity, precision, F1 with 95% confidence intervals (Wilson); (e) choose the threshold on held-out data so that recall is at least 0.99, then report how many papers you would still have to read; (f) check calibration; (g) never tune on the rows you evaluate on; (h) rows labeled "no" that were green are the most useful training rows; (i) re-fit and re-check after every new batch of labels, and keep the 3-model vote as the fallback.
 3. **Citation chasing** (human-AI together): planned only, not run. The plan is in pipeline/skills/Spec - citation chasing.md; it starts when you say so, after step 1.
 4. **API keys** in a `.env` file (never in git; `.env` is in .gitignore): OPENALEX_API_KEY, LENS_API_KEY (The Lens), optional NCBI_API_KEY, SCOPUS_API_KEY, UNPAYWALL_EMAIL (your own email, only if you want Unpaywall used). Put it in pipeline/.env or ~/.env. Do not paste keys into chat.
 5. **PDFs**: export the labeled tab as CSV and run `python3 pipeline/scripts/fetch_pdfs.py get <file.csv>`; open pdfs_to_get_by_hand.html for the papers without an open copy; then `fetch_pdfs.py adopt ~/Downloads` (asks y/n for each match). The PDFs end up in ~/Documents/sysrevMA/pdfs-staging for import into the vault folder pdfs.
@@ -26,6 +26,12 @@ Everything below is open. Items with a sheet link need your decisions there; I r
 ## 0c. Added 2026-12-01 late
 - 08:30 tomorrow: write LOG-Screening.md (searches, dedup numbers, AI screening vs human screening, failures); redo arXiv as one short PICOST query at a time (not implemented yet).
 - The queue screen resumes by itself at 23:30 and 03:00 if the Mac is awake and plugged in (screen_resume.sh).
+
+## 0d. Apply the arXiv process to the older runs and tabs (added 2026-12-02; daily reminder at 09:00 until you ask Claude to remove it)
+Reminder job: ~/Library/LaunchAgents/edu.lives.reminder-daily-apply-arxiv-process.plist (it does not remove itself).
+- Tabs to redo: Candidates Elicit 11-24, Candidates Elicit and Undermind 11-30 2pm, Candidates Europe PMC, Candidates Zotero pool, and the DB tabs.
+- Steps: (1) three-model embedding with the 27 SRC-page seeds (TL;DR, question, methods; run with LIVES_SEED_MODE=src), no text caps; 13,204 of 38,328 older texts were cut at 2,000 characters before, estimated 6 to 9 hours of re-embedding; (2) Haiku 5.5 batch screen on the full title and abstract (llm_abstract_screen.py, about $2.12 for all 38,328, estimate); (3) rerank, replace each tab only after checking your labels in S:T, update Search log, Analysis and ABOUT.
+- The arXiv tab is the template. The weekly job on 2026-12-08 still defaults to title-only seeds unless LIVES_SEED_MODE=src is set.
 
 ## 1. Decisions waiting for you (Google Sheets, folder "02 Pipeline review sheets")
 
@@ -93,3 +99,13 @@ Add as primary or secondary questions in the next extraction prompt, in this ord
 - Specs and templates: `pipeline/skills/Skill.md`, `Skill-templates.md`, `Spec - EVD tiers.md`, `Spec - QUE tiers.md`; templates in `pipeline/templates/`.
 - Run folders (not in the repo): `pipeline/runs/2026-11-27_batch02` (Woelfle, Sarol, Bougie) and `2026-11-27_batch04` (Tyser). Backups of drafts: `drafts.before-*.json` in each paper folder.
 - Drive: "SysRev LLMApp (LIVES)" with subfolders 01 to 06 and 99 Archive; claim quote screenshots in `06 Screenshots/<run>/<paper>/claims/`.
+
+## Screening sheet rules (2026-12-02)
+- Open items are listed in `pipeline/docs/screening/LOG-sheet-rules-2026-12-02.md` (533 vs 529 rows, Search log counts, Seed papers 28/27/29, Analysis section D vs G headline, weekly job and AI-tells script not yet run with the new code).
+
+## Daily pipeline-flow reminder (set 2026-12-02)
+- [ ] End of each day: Claude reminds JP to think about the flow of data across the pipeline (sources, screening tabs, Analysis, vault, repo) and lists that day's manual edits that are not scripted yet.
+- [ ] Start of each day: Claude lists unscripted manual steps from this file and proposes scripting them so the pipeline runs end to end.
+- [ ] Later: run the weekly job end to end with the new steps (2026-12-08 14:00) and check that dropdowns, seed labels and fills survive the Drive upload and sheet copy.
+- [ ] Compare `ai_tells_screen.py` output with the AI-tells scores already in columns S and T of the Elicit tab (same 140 rows), then run a control on abstracts from before November 2022.
+- [ ] Decide whether Analysis section D should show the section G (year gate, Option A) values.

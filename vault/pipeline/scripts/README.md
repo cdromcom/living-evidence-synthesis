@@ -85,4 +85,5 @@ Dependencies: `fitz` (PyMuPDF), `pdftoppm` (poppler-utils, optional).
 - `reminder_once.sh LABEL MESSAGE`: a one-time macOS notification from launchd; removes its own job.
 - `boolean_search.py run | counts | strings | status`: weekly Boolean searches of PubMed, Europe PMC, ACL Anthology, arXiv and OpenAlex (2020 to the run date, English); dedup and queue; `daily_candidates.py screen-pending --max N` screens the queue with the three models.
 - `shrink_pdf.py FILE ...`: makes PDFs fit the Drive connector limit (about 7 MB): lossless clean-up, image resampling, or splitting into parts; originals untouched.
-
+- `screen_rules.py check FILE.xlsx | section-g TAB LAST_ROW START_ROW`: sheet rules for candidate tabs (year gate from 2023, seed papers marked "Not Applicable - seed paper", dropdowns, blank-row check, Analysis section G formulas with Option A); used by `candidate_tab_ranked.py` and `daily_candidates.py package`; tests in `tests/test_screen_rules.py`. See `docs/screening/README.md`.
+- `ai_tells_screen.py build | smoke | submit | wait | tsv`: optional count of AI-writing tells in abstracts (batch API, prompt `prompts/ai-tells-v1.md`); pattern counts only; not run against the API yet.

@@ -394,7 +394,7 @@ with _tf.TemporaryDirectory() as _d7:
     with _cx.redirect_stdout(_buf): DC.package('Candidates test')
     _pk = json.loads(_buf.getvalue()); import openpyxl as _ox; _wb = _ox.load_workbook(_pk['xlsx']); _w = _wb['Candidates test']; _fills = {r[3].value: r[3].fill.fgColor.rgb[-6:] for r in _w.iter_rows(min_row=2)}
     check('candidate update: one tab for the update, every decision in it, colored light green (include), light gray (maybe) and light red (exclude, checked on the color table); header notes, yes/no list and a filter are set', _pk['rows'] == 5 and _pk['duplicates'] == 3 and _pk['dup_tab_title'] and  _fills.get('include') == 'C6EFCE' and _fills.get('maybe') == 'E7E6E6' and DC.FILL['exclude'] == 'F8CBCB' and _w['D1'].comment and _w.auto_filter.ref and len(_pk['analysis_row']) == 9 and len(_pk['sha256']) == 64, str(_fills))
-    DC.confirm_all(); check('candidate update: confirming sends nothing again and keeps the date of the last update', DC.load_state()['unsent'] == [] and DC.load_state()['last_update'])
+    DC.confirm_all(); check('candidate update: confirming sends nothing again and keeps the date of the last update', DC.load_state()['waiting_for_tab'] == [] and DC.load_state()['last_update'])
     DC.DIR, DC.STATE, DC.seeds, DC.SP.score = _o
 check('candidate update: the plan has the four Elicit searches and the Undermind searches with the date to follow monitored searches from', len(DC.plan()['elicit']) in (4, 8) and len(DC.plan()['undermind']['searches']) in (5, 10) and DC.plan()['undermind']['since'])
 check('tool grouping: the Tools list is found and numbered; a list of fewer than three lines is left alone', len(_l) == 3 and ST.tool_lines('- **Tools.**\n  - **A.** a\n  - **B.** b\n') == [])

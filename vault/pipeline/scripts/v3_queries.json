@@ -1,0 +1,46 @@
+{
+ "1 Peer review, meta-review and reviewer reports": [
+  "(all:\"large language model\" OR all:LLM OR all:\"GPT-4\" OR all:ChatGPT OR all:\"language model\" OR all:\"generative AI\" OR all:\"AI-assisted\" OR all:\"multi-agent\" OR all:agentic OR all:Claude OR all:Gemini OR all:Llama OR all:DeepSeek OR all:\"artificial intelligence\" OR all:\"AI-generated\") AND (all:\"peer review\" OR all:\"paper review\" OR all:\"manuscript review\" OR all:\"review generation\" OR all:\"meta-review\" OR all:\"AI reviewer\" OR all:\"automated review\" OR all:OpenReview OR all:\"ICLR reviews\" OR all:\"NeurIPS reviews\" OR all:reviewer OR all:referee OR all:\"feedback on research papers\" OR all:\"reviewer feedback\") AND (cat:cs.CL OR cat:cs.AI OR cat:cs.DL OR cat:cs.LG OR cat:cs.CY OR cat:cs.HC OR cat:cs.IR OR cat:cs.MA) AND submittedDate:[20230101 TO <run date>]",
+  false
+ ],
+ "2 Risk of bias and critical appraisal": [
+  "(all:\"large language model\" OR all:LLM OR all:\"GPT-4\" OR all:ChatGPT OR all:\"language model\" OR all:\"generative AI\" OR all:\"AI-assisted\" OR all:\"multi-agent\" OR all:agentic OR all:Claude OR all:Gemini OR all:Llama OR all:DeepSeek OR all:\"artificial intelligence\" OR all:\"AI-generated\") AND (all:\"risk of bias\" OR all:\"critical appraisal\" OR all:\"quality assessment\" OR all:\"methodological quality\" OR all:ROBINS OR all:AMSTAR OR all:QUADAS OR all:\"RoB 2\" OR all:\"evidence appraisal\") AND (cat:cs.CL OR cat:cs.AI OR cat:cs.DL OR cat:cs.LG OR cat:cs.CY OR cat:cs.HC OR cat:cs.IR OR cat:cs.MA) AND submittedDate:[20230101 TO <run date>]",
+  false
+ ],
+ "3 Reporting guidelines and checklists": [
+  "(all:\"large language model\" OR all:LLM OR all:\"GPT-4\" OR all:ChatGPT OR all:\"language model\" OR all:\"generative AI\" OR all:\"AI-assisted\" OR all:\"multi-agent\" OR all:agentic OR all:Claude OR all:Gemini OR all:Llama OR all:DeepSeek OR all:\"artificial intelligence\" OR all:\"AI-generated\") AND (all:\"reporting guideline\" OR all:CONSORT OR all:PRISMA OR all:STROBE OR all:TRIPOD OR all:\"reporting quality\" OR all:\"reporting completeness\" OR all:\"author checklist\" OR all:\"compliance checking\" OR all:\"adherence to reporting\") AND (cat:cs.CL OR cat:cs.AI OR cat:cs.DL OR cat:cs.LG OR cat:cs.CY OR cat:cs.HC OR cat:cs.IR OR cat:cs.MA) AND submittedDate:[20230101 TO <run date>]",
+  false
+ ],
+ "4 Errors, flaws and limitations": [
+  "(all:\"large language model\" OR all:LLM OR all:\"GPT-4\" OR all:ChatGPT OR all:\"language model\" OR all:\"generative AI\" OR all:\"AI-assisted\" OR all:\"multi-agent\" OR all:agentic OR all:Claude OR all:Gemini OR all:Llama OR all:DeepSeek OR all:\"artificial intelligence\" OR all:\"AI-generated\") AND (all:\"error detection\" OR all:\"error identification\" OR all:flaws OR all:\"scientific flaws\" OR all:\"paper weakness\" OR all:\"limitations of research\" OR all:\"research limitations\" OR all:\"critical problems\" OR all:\"paper-code alignment\" OR all:\"paper errors\") AND (cat:cs.CL OR cat:cs.AI OR cat:cs.DL OR cat:cs.LG OR cat:cs.CY OR cat:cs.HC OR cat:cs.IR OR cat:cs.MA) AND submittedDate:[20230101 TO <run date>]",
+  false
+ ],
+ "5 Citations, miscitations and claim verification": [
+  "(all:\"large language model\" OR all:LLM OR all:\"GPT-4\" OR all:ChatGPT OR all:\"language model\" OR all:\"generative AI\" OR all:\"AI-assisted\" OR all:\"multi-agent\" OR all:agentic OR all:Claude OR all:Gemini OR all:Llama OR all:DeepSeek OR all:\"artificial intelligence\" OR all:\"AI-generated\") AND (all:\"citation accuracy\" OR all:\"citation integrity\" OR all:miscitation OR all:\"citation quotation\" OR all:\"reference error\" OR all:\"hallucinated reference\" OR all:\"claim verification\" OR all:\"scientific claim\" OR all:\"citation error\" OR all:\"self-citation\") AND (cat:cs.CL OR cat:cs.AI OR cat:cs.DL OR cat:cs.LG OR cat:cs.CY OR cat:cs.HC OR cat:cs.IR OR cat:cs.MA) AND submittedDate:[20230101 TO <run date>]",
+  false
+ ],
+ "6 Novelty assessment": [
+  "(all:\"large language model\" OR all:LLM OR all:\"GPT-4\" OR all:ChatGPT OR all:\"language model\" OR all:\"generative AI\" OR all:\"AI-assisted\" OR all:\"multi-agent\" OR all:agentic OR all:Claude OR all:Gemini OR all:Llama OR all:DeepSeek OR all:\"artificial intelligence\" OR all:\"AI-generated\") AND (all:\"novelty assessment\" OR all:\"novelty evaluation\" OR all:\"novelty detection\" OR all:\"novelty of research ideas\" OR all:\"paper novelty\") AND (cat:cs.CL OR cat:cs.AI OR cat:cs.DL OR cat:cs.LG OR cat:cs.CY OR cat:cs.HC OR cat:cs.IR OR cat:cs.MA) AND submittedDate:[20230101 TO <run date>]",
+  false
+ ],
+ "7 Reproducibility and replicability": [
+  "(all:\"large language model\" OR all:LLM OR all:\"GPT-4\" OR all:ChatGPT OR all:\"language model\" OR all:\"generative AI\" OR all:\"AI-assisted\" OR all:\"multi-agent\" OR all:agentic OR all:Claude OR all:Gemini OR all:Llama OR all:DeepSeek OR all:\"artificial intelligence\" OR all:\"AI-generated\") AND (all:reproducibility OR all:replicability OR all:\"replication prediction\" OR all:\"predicting replicability\") AND (all:benchmark OR all:\"human expert\" OR all:\"human reviewer\" OR all:\"human evaluation\" OR all:agreement OR all:accuracy OR all:kappa OR all:\"ground truth\" OR all:\"human-AI\" OR all:\"F1 score\" OR all:sensitivity OR all:specificity) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.DL OR cat:cs.LG OR cat:cs.CY OR cat:cs.HC OR cat:cs.IR OR cat:cs.MA) AND submittedDate:[20230101 TO <run date>]",
+  true
+ ],
+ "8 Research quality, evaluation and triage": [
+  "(all:\"large language model\" OR all:LLM OR all:\"GPT-4\" OR all:ChatGPT OR all:\"language model\" OR all:\"generative AI\" OR all:\"AI-assisted\" OR all:\"multi-agent\" OR all:agentic OR all:Claude OR all:Gemini OR all:Llama OR all:DeepSeek OR all:\"artificial intelligence\" OR all:\"AI-generated\") AND (all:\"research quality\" OR all:\"research evaluation\" OR all:\"research assessment\" OR all:\"paper evaluation\" OR all:\"quality score\" OR all:triage OR all:\"post-publication review\" OR all:\"paper quality\") AND (all:benchmark OR all:\"human expert\" OR all:\"human reviewer\" OR all:\"human evaluation\" OR all:agreement OR all:accuracy OR all:kappa OR all:\"ground truth\" OR all:\"human-AI\" OR all:\"F1 score\" OR all:sensitivity OR all:specificity) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.DL OR cat:cs.LG OR cat:cs.CY OR cat:cs.HC OR cat:cs.IR OR cat:cs.MA) AND submittedDate:[20230101 TO <run date>]",
+  true
+ ],
+ "9 Ethics review": [
+  "(all:\"large language model\" OR all:LLM OR all:\"GPT-4\" OR all:ChatGPT OR all:\"language model\" OR all:\"generative AI\" OR all:\"AI-assisted\" OR all:\"multi-agent\" OR all:agentic OR all:Claude OR all:Gemini OR all:Llama OR all:DeepSeek OR all:\"artificial intelligence\" OR all:\"AI-generated\") AND (all:\"institutional review board\" OR all:\"ethics committee\" OR all:\"ethics review\" OR all:\"ethical concerns\" OR all:\"research ethics\") AND (all:benchmark OR all:\"human expert\" OR all:\"human reviewer\" OR all:\"human evaluation\" OR all:agreement OR all:accuracy OR all:kappa OR all:\"ground truth\" OR all:\"human-AI\" OR all:\"F1 score\" OR all:sensitivity OR all:specificity) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.DL OR cat:cs.LG OR cat:cs.CY OR cat:cs.HC OR cat:cs.IR OR cat:cs.MA) AND submittedDate:[20230101 TO <run date>]",
+  true
+ ],
+ "10 Experiment design and causal reasoning": [
+  "(all:\"large language model\" OR all:LLM OR all:\"GPT-4\" OR all:ChatGPT OR all:\"language model\" OR all:\"generative AI\" OR all:\"AI-assisted\" OR all:\"multi-agent\" OR all:agentic OR all:Claude OR all:Gemini OR all:Llama OR all:DeepSeek OR all:\"artificial intelligence\" OR all:\"AI-generated\") AND (all:confounder OR all:\"experiment design\" OR all:\"causal inference\" OR all:\"research idea\" OR all:hypothesis) AND (all:benchmark OR all:\"human expert\" OR all:\"human reviewer\" OR all:\"human evaluation\" OR all:agreement OR all:accuracy OR all:kappa OR all:\"ground truth\" OR all:\"human-AI\" OR all:\"F1 score\" OR all:sensitivity OR all:specificity) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.DL OR cat:cs.LG OR cat:cs.CY OR cat:cs.HC OR cat:cs.IR OR cat:cs.MA) AND submittedDate:[20230101 TO <run date>]",
+  true
+ ],
+ "11 Trial and systematic-review appraisal": [
+  "(all:\"large language model\" OR all:LLM OR all:\"GPT-4\" OR all:ChatGPT OR all:\"language model\" OR all:\"generative AI\" OR all:\"AI-assisted\" OR all:\"multi-agent\" OR all:agentic OR all:Claude OR all:Gemini OR all:Llama OR all:DeepSeek OR all:\"artificial intelligence\" OR all:\"AI-generated\") AND (all:\"randomized controlled trial\" OR all:\"clinical trial report\" OR all:\"systematic review\" OR all:\"prediction model study\" OR all:\"diagnostic accuracy study\") AND (all:benchmark OR all:\"human expert\" OR all:\"human reviewer\" OR all:\"human evaluation\" OR all:agreement OR all:accuracy OR all:kappa OR all:\"ground truth\" OR all:\"human-AI\" OR all:\"F1 score\" OR all:sensitivity OR all:specificity) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.DL OR cat:cs.LG OR cat:cs.CY OR cat:cs.HC OR cat:cs.IR OR cat:cs.MA) AND submittedDate:[20230101 TO <run date>]",
+  true
+ ]
+}

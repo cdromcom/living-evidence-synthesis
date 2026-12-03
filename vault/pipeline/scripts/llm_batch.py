@@ -71,6 +71,8 @@ def _anthropic_params(r):
     p = {'model': r.model, 'max_tokens': r.max_tokens, 'messages': [{'role': 'user', 'content': content}]}
     if r.system: p['system'] = r.system
     if r.effort in ('high', 'medium'): p['thinking'] = {'type': 'adaptive'}
+    elif r.effort == 'between_tools': p['thinking'] = {'type': 'between_tools'}   # Sonnet 5.5 rejects 'disabled' (HTTP 400, 2026-12-02)
+    elif r.effort == 'none': p['thinking'] = {'type': 'disabled'}   # short classification answers (title screen, 2026-12-01)
     return p
 
 

@@ -5,7 +5,7 @@ import os, time
 from pathlib import Path
 import requests
 
-MODELS = {'perplexity': 'pplx-decider-v1.3', 'liquid': 'd1.2-ultra', 'baseten': 'decision-models/baseten-bison-latest'}
+MODELS = {'perplexity': 'pplx-decider-v1.3', 'liquid': 'd1.3-ultra', 'baseten': 'decision-models/baseten-bison-latest'}
 KEY_ENV = {'perplexity': 'PERPLEXITY_API_KEY', 'liquid': 'LIQUID_API_KEY', 'baseten': 'BASETEN_API_KEY'}
 PRICE_PER_M = {'perplexity': 0.02, 'liquid': 0.042, 'baseten': 0.10}   # USD per million input tokens, list prices (2026-11-23; baseten bison-1 added 2026-11-27)
 

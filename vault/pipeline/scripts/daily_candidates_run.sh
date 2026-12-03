@@ -5,7 +5,7 @@
 export PATH="/Users/ppatel/.local/bin:/Library/Frameworks/Python.framework/Versions/3.14/bin:/usr/local/bin:/usr/bin:/bin"
 DIR="${LIVES_CANDIDATE_DIR:-$HOME/.cache/lives-bench/screening/daily}"; mkdir -p "$DIR"; LOG="$DIR/run.log"
 SCRIPTS="/Users/ppatel/Documents/living-synthesis/pipeline/scripts"; PROMPT="/Users/ppatel/Documents/living-synthesis/pipeline/prompts/daily-candidates-v1.md"
-TITLE="${LIVES_TAB_TITLE:-Candidates $(date +%Y-%m-%d)}"; [[ "$1" == "--once" ]] && TITLE="Candidates $(date +%Y-%m-%d) 2pm"
+TITLE="${LIVES_TAB_TITLE:-Candidates Elicit and Undermind $(date +%Y-%m-%d)}"; [[ "$1" == "--once" ]] && TITLE="Candidates Elicit and Undermind $(date +%Y-%m-%d) 2pm"
 # The weekly job runs on Tuesdays at 14:00, starting 2026-12-08 (JP, 2026-11-30): the Tuesday of 2026-12-01 is skipped.
 if [[ "$(date +%F)" < "2026-12-08" && "$1" != "--once" ]]; then echo "$(date '+%F %T') skipped: the weekly updates start on 2026-12-08" >> "$LOG"; exit 0; fi
 echo "$(date '+%F %T') start ($TITLE)" >> "$LOG"
@@ -19,9 +19,9 @@ for ATTEMPT in 1 2 3; do
   echo "$(date '+%F %T') attempt $ATTEMPT ($MODEL)" >> "$LOG"
   cd /tmp && timeout 2400 claude -p "Tab title: $TITLE
 $(cat "$PROMPT")" --model $MODEL --max-turns 80 \
-    --allowedTools "Bash(python3 $SCRIPTS/daily_candidates.py:*)" "Read" "Edit(/tmp/lives_*)" "mcp__claude_ai_Elicit__search_papers" "mcp__claude_ai_Undermind__search_papers" "mcp__claude_ai_Undermind__inspect_deep_searches" "mcp__claude_ai_Undermind__get_paper_info" "mcp__claude_ai_Google_Drive__create_file" "mcp__claude_ai_Google_Drive__trash_file" "mcp__claude_ai_Google_Sheets__get_spreadsheet" "mcp__claude_ai_Google_Sheets__get_values" "mcp__claude_ai_Google_Sheets__update_values" "mcp__claude_ai_Google_Sheets__update_spreadsheet" "mcp__claude_ai_Google_Sheets__append_values" "mcp__claude_ai_Google_Sheets__copy_sheet_to_another_spreadsheet" \
+    --allowedTools "Bash(python3 $SCRIPTS/daily_candidates.py:*)" "Bash(python3 $SCRIPTS/screen_rules.py:*)" "Read" "Edit(/tmp/lives_*)" "mcp__claude_ai_Elicit__search_papers" "mcp__claude_ai_Undermind__search_papers" "mcp__claude_ai_Undermind__inspect_deep_searches" "mcp__claude_ai_Undermind__get_paper_info" "mcp__claude_ai_Google_Drive__create_file" "mcp__claude_ai_Google_Drive__trash_file" "mcp__claude_ai_Google_Sheets__get_spreadsheet" "mcp__claude_ai_Google_Sheets__get_values" "mcp__claude_ai_Google_Sheets__update_values" "mcp__claude_ai_Google_Sheets__update_spreadsheet" "mcp__claude_ai_Google_Sheets__append_values" "mcp__claude_ai_Google_Sheets__copy_sheet_to_another_spreadsheet" \
     >> "$LOG" 2>&1
-  LEFT=$(python3 "$SCRIPTS/daily_candidates.py" unsent 2>/dev/null)
+  LEFT=$(python3 "$SCRIPTS/daily_candidates.py" waiting-for-tab 2>/dev/null)
   [[ "$LEFT" == "[]" ]] && break
   echo "$(date '+%F %T') rows not sent yet: $LEFT" >> "$LOG"
 done
