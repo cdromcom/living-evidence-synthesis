@@ -19,7 +19,7 @@ for ATTEMPT in 1 2 3; do
   echo "$(date '+%F %T') attempt $ATTEMPT ($MODEL)" >> "$LOG"
   cd /tmp && timeout 2400 claude -p "Tab title: $TITLE
 $(cat "$PROMPT")" --model $MODEL --max-turns 80 \
-    --allowedTools "Bash(python3 $SCRIPTS/daily_candidates.py:*)" "Bash(python3 $SCRIPTS/screen_rules.py:*)" "Read" "Edit(/tmp/lives_*)" "mcp__claude_ai_Elicit__search_papers" "mcp__claude_ai_Undermind__search_papers" "mcp__claude_ai_Undermind__inspect_deep_searches" "mcp__claude_ai_Undermind__get_paper_info" "mcp__claude_ai_Google_Drive__create_file" "mcp__claude_ai_Google_Drive__trash_file" "mcp__claude_ai_Google_Sheets__get_spreadsheet" "mcp__claude_ai_Google_Sheets__get_values" "mcp__claude_ai_Google_Sheets__update_values" "mcp__claude_ai_Google_Sheets__update_spreadsheet" "mcp__claude_ai_Google_Sheets__append_values" "mcp__claude_ai_Google_Sheets__copy_sheet_to_another_spreadsheet" \
+    --allowedTools "Bash(python3 $SCRIPTS/daily_candidates.py:*)" "Bash(python3 $SCRIPTS/screen_rules.py:*)" "Read" "Edit(/tmp/lives_*)" "mcp__claude_ai_Elicit__search_papers" "mcp__claude_ai_Undermind__search_papers" "mcp__claude_ai_Undermind__inspect_deep_searches" "mcp__claude_ai_Undermind__get_paper_info" "mcp__claude_ai_Google_Drive__create_file" "mcp__claude_ai_Google_Drive__trash_file" "mcp__claude_ai_Google_Sheets__get_spreadsheet" "mcp__claude_ai_Google_Sheets__get_values" "mcp__claude_ai_Google_Sheets__update_values" "mcp__claude_ai_Google_Sheets__update_formulas" "mcp__claude_ai_Google_Sheets__update_spreadsheet" "mcp__claude_ai_Google_Sheets__append_values" "mcp__claude_ai_Google_Sheets__copy_sheet_to_another_spreadsheet" \
     >> "$LOG" 2>&1
   LEFT=$(python3 "$SCRIPTS/daily_candidates.py" waiting-for-tab 2>/dev/null)
   [[ "$LEFT" == "[]" ]] && break
