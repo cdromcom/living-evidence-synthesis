@@ -2,7 +2,7 @@
 """Boolean database searches for the living review (JP, 2026-12-01). Runs without a Claude session.
 
   python3 boolean_search.py run [--sources pubmed,epmc,acl,arxiv,openalex] [--full] [--max N]
-        For each source: count the hits of the whole search (2020-01-01 to today, English), fetch the records (the first run fetches all; later runs fetch what is new since the
+        For each source: count the hits of the whole search (from the start date in config/boolean_searches.json to today; English only for PubMed; Europe PMC has no language filter since 2026-12-01 because preprint records carry no language field and the filter dropped every preprint), fetch the records (the first run fetches all; later runs fetch what is new since the
         last run minus 14 days), drop duplicates (same DOI, same title, or a title that matches by 92% or more; against every earlier source, including Elicit and Undermind), queue the new
         records for the three-model screen (python3 daily_candidates.py screen-pending --max N does the screening, in resumable chunks). One line per source goes to the search log.
   python3 boolean_search.py counts          only the hit counts of every source (cheap)
@@ -55,7 +55,7 @@ def s_pubmed():
 def s_epmc(start, end):
     ex = lambda L: ' OR '.join(q(x) for t in L for x in expand(t))
     return (f"(TITLE_ABS:({ex(CFG['c1'])}) OR " + ' OR '.join(f'(MESH:"{m}")' for m in CFG['mesh1']) + f") AND (TITLE_ABS:({ex(CFG['c2'])}) OR " + ' OR '.join(f'(MESH:"{m}")' for m in CFG['mesh2']) +
-            f") AND TITLE_ABS:({ex(CFG['c4'])}) AND LANG:\"eng\" AND FIRST_PDATE:[{start} TO {end}]")
+            f") AND TITLE_ABS:({ex(CFG['c4'])}) AND FIRST_PDATE:[{start} TO {end}]")
 
 
 def s_arxiv(start, end):

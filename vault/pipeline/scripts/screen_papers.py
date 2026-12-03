@@ -23,7 +23,13 @@ COLS = {'title': ('title',), 'abstract': ('abstract', 'summary'), 'year': ('year
 
 
 def text_of(title, abstract=''):
-    return f"{title}. {abstract}".strip()[:2000]
+    """Title and abstract, whole (no character cut since 2026-12-02: JP, 'don't cap content characters without asking me')."""
+    return f"{title}. {abstract}".strip() if title else (abstract or '').strip()
+
+
+def seed_text(s):
+    """The text embedded for a seed: its own 'text' (TL;DR, question and methods of its SRC page) when it has one, else title and abstract."""
+    return s.get('text') or text_of(s['title'], s['abstract'])
 
 
 def sha(t):
@@ -77,7 +83,42 @@ def papers_of(rows):
     return out
 
 
+def src_seeds(vault, tldr_only=False):
+    """Seeds from the SRC pages of the vault (JP, 2026-12-02): per page the TL;DR callout, the Question(s) section and the Methods section; the YAML front matter (tags, ratings) and all other sections are left out; nothing is cut."""
+    out = []
+    files = sorted((vault / 'sysrev' / 'dgraph' / 'archive' / '2026-11-29-older-src-pages').glob('@*.md')) + sorted((vault / 'sysrev' / 'dgraph' / 'source').glob('*.md'))
+    link = lambda x: re.sub(r'\[\[(?:[^\]|]*\|)?([^\]]*)\]\]', r'\1', x)   # [[target|shown]] -> shown
+    for f in files:
+        t = f.read_text(encoding='utf-8'); m = re.match(r'---\n(.*?)\n---\n', t, re.S); fm, body = (m.group(1), t[m.end():]) if m else ('', t)
+        title = next((mm.group(1) for k in ('title', 'displayTitle', 'citekey') for mm in [re.search(r'^' + k + r':\s*"?(.*?)"?\s*$', fm, re.M)] if mm and mm.group(1)), f.stem)
+        lines = body.split('\n'); tl = []; i = next((j for j, l in enumerate(lines) if re.match(r'>\s*\[!\w+\]\s*\*\*(?:TL;DR|Summary)\*\*', l)), None)
+        if i is not None:
+            for l in lines[i + 1:]:
+                if not l.startswith('>'): break
+                tl.append(l.lstrip('> ').rstrip())
+        def sect(pat):
+            j = next((k for k, l in enumerate(lines) if re.match(r'###\s+' + pat + r'\s*$', l)), None)
+            if j is None: return ''
+            e = next((k for k in range(j + 1, len(lines)) if re.match(r'#{1,3}\s', lines[k])), len(lines)); return '\n'.join(lines[j + 1:e]).strip()
+        q, me = sect(r'(?:\u2753\s*)?Questions?'), sect(r'(?:\U0001F52C\s*)?Methods')
+        parts = {'TL;DR': ' '.join(x for x in tl if x), 'Question': link(q), 'Methods': link(me)}
+        miss = [k for k, v in parts.items() if not v]
+        if miss: raise SystemExit(f'SRC page {f.name} lacks: {miss}; ask JP')
+        out.append({'title': title, 'abstract': '', 'text': parts['TL;DR'] if tldr_only else '\n\n'.join(f'{k}: {v}' for k, v in parts.items()), 'year': '', 'doi': '', 'url': '', 'authors': f.stem, 'src_file': str(f)})
+    return out
+
+
 def vault_seeds(vault):
+    mode = os.environ.get('LIVES_SEED_MODE', 'abstract')   # default since 2026-12-02 (JP): abstracts of the 27 seed PDFs; 'titles' = the old PDF file-name titles; 'src' and 'tldr' = SRC pages
+    if mode == 'titles': return _title_seeds(vault)
+    if mode == 'abstract':   # abstracts of the 27 seed PDFs, copied into Seed papers column B of the Google workbook (JP, 2026-12-02)
+        return [{'title': x['pdf'][:-4], 'abstract': '', 'text': x['abstract'], 'year': '', 'doi': '', 'url': '', 'authors': ''} for x in json.loads((Path(__file__).resolve().parents[1] / 'config' / 'seed_abstracts.json').read_text(encoding='utf-8'))]
+    if mode == 'tldr': return src_seeds(vault, tldr_only=True)   # TL;DR callout of each SRC page only (JP, 2026-12-02)
+    if mode == 'src': return src_seeds(vault)   # SRC-page seeds (see src_seeds)
+    raise SystemExit('LIVES_SEED_MODE must be abstract, titles, tldr or src')
+
+
+def _title_seeds(vault):
     """The seed papers of the vault: the titles in the file names of sysrev/dgraph/source/pdfs ('Author - Year - Title.pdf'), else the titles of the source pages."""
     out = []; seen = set(); pdfs = vault / 'sysrev' / 'dgraph' / 'source' / 'pdfs'
     for p in sorted(pdfs.glob('*.pdf')) if pdfs.exists() else []:
@@ -133,10 +174,17 @@ def _worker(job):
         if not texts: continue
         store = W / f'emb-{folder}.npz'; cache = dict(np.load(store, allow_pickle=True)['cache'].item()) if store.exists() else {}
         kw = {'model_kwargs': {'torch_dtype': getattr(torch, dtype)}} if dtype == 'float16' else {}
-        m = SentenceTransformer(str(M / folder), **kw); m.max_seq_length = 512
-        e = m.encode(texts, batch_size=bs, normalize_embeddings=True, prompt_name=pn) if pn else m.encode(texts, batch_size=bs, normalize_embeddings=True)
-        for t, v in zip(texts, e): cache[sha(t)] = v.astype('float32')
-        np.savez(store, cache=np.array(cache, dtype=object)); print(f'  {name}: {len(texts)} text(s) embedded', flush=True); del m
+        m = SentenceTransformer(str(M / folder), **kw); cfg = json.loads((M / folder / 'config.json').read_text(encoding='utf-8')); lim = cfg.get('max_position_embeddings') or (cfg.get('text_config') or {}).get('max_position_embeddings') or 8192
+        m.max_seq_length = lim   # no cut (JP, 2026-12-02); a text longer than the model accepts stops the run so JP can decide
+        longest = max(len(m.tokenizer(t)['input_ids']) for t in texts)
+        if longest > lim: raise SystemExit(f'{name}: a text has {longest} tokens, over the model limit of {lim}; nothing was cut; ask JP')
+        print(f'  {name}: longest text {longest} tokens (limit {lim})', flush=True); bs = bs if longest <= 1024 else 1
+        for i in range(0, len(texts), 200):   # chunks of 200 texts, saved after each chunk (JP, 2026-12-02: a one-call run of 4,554 texts stalled for 1 h 40 min with no progress and nothing saved)
+            part = texts[i:i + 200]
+            e = m.encode(part, batch_size=bs, normalize_embeddings=True, prompt_name=pn) if pn else m.encode(part, batch_size=bs, normalize_embeddings=True)
+            for t, v in zip(part, e): cache[sha(t)] = v.astype('float32')
+            np.savez(store, cache=np.array(cache, dtype=object)); print(f'  {name}: {min(i + 200, len(texts))} of {len(texts)} text(s) embedded', flush=True)
+        print(f'  {name}: {len(texts)} text(s) embedded', flush=True); del m
 
 
 def vectors(texts):
@@ -284,7 +332,7 @@ def run(dataset, out_dir, cand_tab=None, seed_tab=None, use_vault=False):
     """Screens the dataset and writes out_dir/screening.xlsx; returns (candidates, results, thresholds, seeds)."""
     cands, seeds, cn, sn, negs = load(dataset, cand_tab, seed_tab, use_vault)
     if len(seeds) < 3: raise SystemExit(f'only {len(seeds)} seed paper(s) found; at least 3 are needed (a tab named "Seeds" in the dataset, or --vault-seeds)')
-    seed_texts = [text_of(s['title'], s['abstract']) for s in seeds]; cand_texts = [text_of(c['title'], c['abstract']) for c in cands]
+    seed_texts = [seed_text(s) for s in seeds]; cand_texts = [text_of(c['title'], c['abstract']) for c in cands]
     res, th, _ = score(cand_texts, seed_texts); lt = loo_table(seed_texts); loo = (sum(r['majority'] for r in lt), len(lt)); neg_res = score([text_of(x['title'], x['abstract']) for x in negs], seed_texts, th)[0] if negs else None
     out = Path(out_dir) / 'screening.xlsx'; write_xlsx(out, cands, seeds, res, th, cn, sn, loo, dataset, lt, negs, neg_res)
     cnt = collections.Counter(r['decision'] for r in res); print(f'screened {len(cands)} candidate(s) against {len(seeds)} seed(s) from {sn}: include {cnt["include"]}, maybe {cnt["maybe"]}, exclude {cnt["exclude"]}; seeds given back when left out: {loo[0]} of {loo[1]}' + (f'; {len(negs)} negative example(s) scored' if negs else '') + f'; result: {out}')
@@ -297,7 +345,7 @@ def screen_pdfs(pdfs, seeds, th):
     texts = []
     for p in pdfs:
         d = fitz.open(p); first = ' '.join((d[0].get_text() if len(d) else '').split())[:1800]; texts.append(text_of((d.metadata or {}).get('title') or Path(p).stem, first))
-    seed_texts = [text_of(s['title'], s['abstract']) for s in seeds]; res, _, _ = score(texts, seed_texts, th)
+    seed_texts = [seed_text(s) for s in seeds]; res, _, _ = score(texts, seed_texts, th)
     return res
 
 

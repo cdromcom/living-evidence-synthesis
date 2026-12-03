@@ -1,5 +1,5 @@
 {
- "_about": "Boolean database searches (v4, 2026-12-01; strings approved by JP: 'I cautiously accept these long strings'). Concept 1 technology, concept 2 evaluation task, concept 4 benchmark against a reference; concept 3 (report type) is left out because it lowers recall. Each source builds its own syntax from these lists in boolean_search.py. All searches: 2020-01-01 to the day of the run, English only.",
+ "_about": "Boolean database searches (v4, 2026-12-01; strings approved by JP: 'I cautiously accept these long strings'). Concept 1 technology, concept 2 evaluation task, concept 4 benchmark against a reference; concept 3 (report type) is left out because it lowers recall. Each source builds its own syntax from these lists in boolean_search.py. All searches: 2023-01-01 (only 2023-onward models are in scope, JP 2026-12-01) to the day of the run. PubMed is limited to English; Europe PMC has no language filter since 2026-12-01 (preprint records carry no language field).",
  "version": "v4",
  "c1": [
   "large language model*",
@@ -211,5 +211,5 @@
    "quality scores"
   ]
  },
- "start_date": "2020-01-01"
+ "start_date": "2023-01-01"
 }
