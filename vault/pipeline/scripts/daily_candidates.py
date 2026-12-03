@@ -293,12 +293,13 @@ def package(title=None, since=None):
             z = scr.setdefault(s_['source'], [0, 0, 0]); z[0] += s_.get('include', 0); z[1] += s_.get('maybe', 0); z[2] += s_.get('exclude', 0)
     for r in brows:
         z = scr.get({'PubMed': 'pubmed', 'Europe PMC': 'epmc', 'ACL Anthology': 'acl', 'arXiv': 'arxiv', 'OpenAlex': 'openalex'}.get(r[1], ''), [0, 0, 0]); r[9], r[10], r[11] = r[9] + z[0], r[10] + z[1], r[11] + z[2]
+    M = st.get('metaror') or {}; mrows = [list(r) for r in M.get('log', [])[M.get('log_sent', 0):]]   # the weekly MetaROR step (metaror_weekly.py): its rows go to the MetaROR tab, only its Search log rows and the Update log note are written here
     ai = {}
     for s_ in summ:
         if s_.get('screened') or s_['source'] not in ('elicit', 'undermind'): continue
         z = ai.setdefault(s_['source'], [0, 0, 0, 0, 0, 0]); z[0] += s_.get('papers_in_result', 0); z[1] += s_.get('already_seen', 0); z[2] += s_.get('new', 0); z[3] += s_.get('include', 0); z[4] += s_.get('maybe', 0); z[5] += s_.get('exclude', 0)
-    day = now.strftime('%Y-%m-%d'); search_rows = [[day, k.capitalize(), 'AI search (see config/screening_queries.json)', 'from 2023-01-01 (searches take the top results)', '', v[0], '', v[1], v[2], v[3], v[4], v[5], ''] for k, v in ai.items()] + brows
-    logrow = [now.strftime('%Y-%m-%d %H:%M'), title, len(stamps), c['papers_in_result'], c['already_seen'], c['new'], f"include {c['include']} / maybe {c['maybe']} / exclude {c['exclude']}", f"Elicit {per.get('elicit', 0)} results, Undermind {per.get('undermind', 0)} results; duplicates removed {c['already_seen']}; searches: " + ', '.join(dict.fromkeys(f"{s['source']} {s['query']}" for s in summ))]
+    day = now.strftime('%Y-%m-%d'); search_rows = [[day, k.capitalize(), 'AI search (see config/screening_queries.json)', 'from 2023-01-01 (searches take the top results)', '', v[0], '', v[1], v[2], v[3], v[4], v[5], ''] for k, v in ai.items()] + brows + mrows
+    logrow = [now.strftime('%Y-%m-%d %H:%M'), title, len(stamps), c['papers_in_result'], c['already_seen'], c['new'], f"include {c['include']} / maybe {c['maybe']} / exclude {c['exclude']}", f"Elicit {per.get('elicit', 0)} results, Undermind {per.get('undermind', 0)} results; duplicates removed {c['already_seen']}; searches: " + ', '.join(dict.fromkeys(f"{s['source']} {s['query']}" for s in summ)) + ''.join(f"; MetaROR {r[5]} works listed, {r[8]} new (appended to the MetaROR tab)" for r in mrows[-1:])]
     print(json.dumps({'xlsx': str(out), 'sha256': sha, 'tab_title': title, 'dup_tab_title': dup_title if dup_rows else '', 'duplicates': len(dup_rows), 'rows': len(rows), 'counts': c, 'analysis_row': arow, 'log_row': logrow, 'search_rows': search_rows, 'stamps': stamps, 'seed_rows': fin['seed_rows'], 'before_2023': fin['before_2023']}, ensure_ascii=False))
 
 
@@ -307,6 +308,7 @@ def confirm_all():
     B = st.get('boolean'); 
     if B: B['log_sent'] = len(B.get('log', [])); (DIR / 'search_log_sent.txt').write_text(str(B['log_sent']))
     if st.pop('ext_pending', False): st['ext_2020_22_done'] = True
+    if st.get('metaror'): st['metaror']['log_sent'] = len(st['metaror'].get('log', []))
     st['last_update'] = datetime.now().strftime('%Y-%m-%d'); save_state(st); print(f'{n} rows file(s) confirmed')
 
 

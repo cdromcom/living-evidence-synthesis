@@ -31,7 +31,7 @@ def norm_doi(d):
 
 def get(url, binary=False, timeout=40):
     req = urllib.request.Request(url, headers={'User-Agent': 'LIVES-pdf-fetch/1.0 (research use)'})
-    with urllib.request.urlopen(req, timeout=timeout) as r: b = r.read(60_000_000)
+    with urllib.request.urlopen(req, timeout=timeout) as r: b = r.read(150_000_000)
     return b if binary else b.decode('utf-8', 'ignore')
 
 
