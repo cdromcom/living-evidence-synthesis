@@ -22,3 +22,12 @@ Tab: Candidates Elicit 2026-11-24 (ranked), 140 data rows (rows 2 to 141), scree
 - Seed papers tab has 28 rows, the set is 27, and Seed leave-one-out has 29 rows.
 - Analysis section D still shows table C values (F1 0.80, macro 0.73, micro 0.748); section G is separate. Decide which one is the headline.
 - Not tested: the weekly job end to end with the new steps (next run 2026-12-08 14:00), whether openpyxl dropdowns and fills survive the Drive conversion and copy_sheet step, and `ai_tells_screen.py` against the API.
+
+## Lessons and loose ends added 2026-12-03
+- Count rows from the key column, not from memory: the first AI-tells pass assumed 139 data rows in the Elicit tab (the tab has 140, rows 2 to 141), so row 141 was scored late. `screen_rules.py check` prints `data_rows`; use it before any range is written.
+- Report the count the sheet shows: JP said 79 yes; the sheet had 81 (73 include, 6 maybe, 2 exclude among the yes-rated rows at that time). Read the column again before quoting a number.
+- Section G ranges are fixed to the last data row (141 for this tab). When rows are added, regenerate with `section-g` instead of editing formulas by hand.
+- The seed match uses file names of the 27 seed PDFs, which are cut at about 100 characters; a title shorter than 40 normalized characters would need an exact match.
+- The AI-tells scores in columns S and T of the Elicit tab came from four subagents and one shared rubric before `ai_tells_screen.py` existed; the script has not been compared with those scores.
+- A request on 2026-12-02 to "update Analysis tab with this newest analysis" stayed unanswered (the clarifying question was interrupted); section G was already written, section D was not changed.
+- Scratch files from this work (key tables that matched seeds by title, per-shard AI-tells outputs) were in a temporary folder and are not kept; the golden block is kept in `scripts/tests/golden_g_block_2026-12-02.json`.
