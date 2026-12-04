@@ -26,14 +26,14 @@ Checked today (web search): citationchaser, OpenCitations. The rest is from memo
 Open-source helpers (from memory, check before use): pyalex (OpenAlex client for Python), semanticscholar (Python client), habanero (Crossref client), ASReview Lab (active-learning screening, relevant for the classifier step).
 
 ## Process (one round)
-1. **Seeds.** Every paper you labeled yes in the candidate tabs, plus the 28 seed papers and the studies already in the vault. Each round only chases papers not chased before (the state keeps a list of chased DOIs).
+1. **Seeds.** Every paper you labeled yes in the candidate tabs, plus the 25 seed papers (`config/seed_abstracts.json`, Log 2026-12-04) and the studies already in the vault. Each round only chases papers not chased before (the state keeps a list of chased DOIs).
 2. **Resolve identifiers.** DOI to OpenAlex id in batches of 50 (and to a Semantic Scholar id in batches). Papers without a DOI are matched by title.
 3. **Backward.** OpenAlex returns `referenced_works` with each seed; fetch those records in batches of 50. Cross-check with Semantic Scholar and OpenCitations references; keep the union.
 4. **Forward.** OpenAlex `cites:` filter in batches of 50 seeds with cursor paging (for seeds with many citers, one seed per call); cross-check with Semantic Scholar citations and OpenCitations.
 5. **Merge and count.** One record per paper. Columns: found via (backward, forward), which seeds, and how many seeds link to it (cited by N seeds, cites N seeds). A paper linked to several relevant seeds is ranked higher, because that is the strongest hint of relevance.
-6. **Limits.** 2020-01-01 to the run date, English, journal articles, preprints, conference papers and reports. Retracted papers are kept and flagged.
+6. **Limits.** 2023-01-01 to the run date (JP, 2026-12-04; JP is not sure about the origin policy for this date), English, journal articles, preprints, conference papers and reports. Retracted papers are kept and flagged.
 7. **Deduplicate.** The same machinery as the other searches: DOI, normalized title, title match of 92% or more, against everything seen so far (Elicit, Undermind, Boolean searches, earlier citation rounds). Duplicates are counted per source for the flow diagram.
-8. **Screen.** The three-model screen (queued, slow on this computer), then your classifier if you have approved it. Result tab: "Citations <date>, round N", colored like the other candidate tabs, with the new columns from step 5.
+8. **Screen.** Title and abstract are screened by Sonnet 5.5 alone, with the final prompt `config/sonnet_screen_prompt_2026-12-03.txt` (relevance 2 or 3 passes; JP, 2026-12-04). The earlier three-embedding-model vote is retired. Result tab: "Candidates by source: Citation chasing" (one tab per source since 2026-12-04; duplicates stay in the tab with Decision "duplicate"), colored like the other candidate tabs, with the new columns from step 5.
 9. **Label.** You say yes or no (human-AI together: Claude proposes the order, you decide). Yes papers become seeds for round N+1.
 10. **Stop** when a round yields no new yes papers (suggested rule; confirm with the co-reviewer).
 11. **Log.** One row per round in the tab Search log: seeds chased, backward and forward records found per tool, duplicates removed, new records, labeled yes.
@@ -42,7 +42,7 @@ Open-source helpers (from memory, check before use): pyalex (OpenAlex client for
 Forward chasing is re-run weekly for the yes papers only (new citers appear over time), using the creation date filter so that only new records are fetched; backward chasing is needed once per paper.
 
 ## Size and cost (estimate, not measured)
-100 yes papers with about 40 references and about 50 citers each give about 9,000 records before deduplication. That is a few hundred API calls: small for OpenAlex with a key. The three-model screen of those records takes hours on this computer (about 2 s per record for the three models), so it is queued like the Boolean results.
+100 yes papers with about 40 references and about 50 citers each give about 9,000 records before deduplication. That is a few hundred API calls: small for OpenAlex with a key. The Sonnet 5.5 batch screen of those records costs about USD 0.002 per record (`docs/LOG-Screening.md` item 19: 770 records, USD 1.48), so 9,000 records are about USD 17 (my arithmetic, an estimate), and it runs in batch mode.
 
 ## Risks
 Reference lists are missing for some papers and coverage differs between tools (hence the cross-checks); preprint and published versions have different DOIs (title matching handles most); citation counts grow over time; keyless OpenAlex has a very small daily budget; OpenCitations is DOI-only.

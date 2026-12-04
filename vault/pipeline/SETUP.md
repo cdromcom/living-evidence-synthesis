@@ -20,7 +20,7 @@ PDFs are never committed to the repository. Keep them in the folders above only.
 ## 2. Software
 
 - Python 3.12 or newer, `pip install -r pipeline/requirements.txt` (PyMuPDF must be version 2.2 with `pymupdf-layout`; version 1.27 finds half as many table values).
-- Screening by embeddings needs its own virtual environment: `python3 -m venv ~/.cache/lives-bench/venv-embed` and `pip install -r pipeline/requirements-screening.txt` (a Mac with 24 GB was used).
+- Retired per JP 2026-12-04 (screening is Sonnet 5.5 alone, so this environment is not needed for screening; the embedding model for duplicate-node candidates still uses it): screening by embeddings needs its own virtual environment: `python3 -m venv ~/.cache/lives-bench/venv-embed` and `pip install -r pipeline/requirements-screening.txt` (a Mac with 24 GB was used).
 - `gh` (GitHub command line), signed in with `gh auth login`. Supplementary-file downloads from GitHub use it, because anonymous access allows 60 requests an hour.
 - `poppler` (`brew install poppler`) for `pdftoppm`.
 - Run `python3 pipeline/scripts/selftest.py` after installing. It should pass.

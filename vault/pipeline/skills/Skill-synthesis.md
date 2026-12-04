@@ -3,7 +3,7 @@ name: skill-synthesis
 description: Reference doc — cross-paper synthesis layer (EvidencePatterns, Review-Arena leaderboard), public-render pipeline (MkDocs Material), Obsidian visual treatments, and ESS Bases. Steps 11–14 of the extraction pipeline.
 parent_skill: extract-discourse-nodes
 created: 2026-04-29
-updated: 2026-05-04
+updated: 2026-12-04
 ---
 
 # Skill — Cross-paper Synthesis & Render Pipeline (Steps 11–14)
@@ -26,34 +26,9 @@ This file holds the detail for **Steps 11 through 14** of the pipeline — the l
 
 The discourse-graph layer (QUE / CLM / EVD / CVT) is paper-internal: each EVD belongs to exactly one paper, each CLM ties EVDs together within a paper. The synthesis layer is **cross-paper**: it identifies regularities that *no single paper makes alone* but that emerge when ≥2 independent EVDs from different papers point in the same direction.
 
-### EvidencePattern (EP) node format
+### EvidencePattern (EP) nodes: archived format (JP, 2026-11-25)
 
-EP files live in `sysrev/dgraph/evd-patterns/` and use the same frontmatter conventions as other discourse-graph nodes (`nodeID`, `5c/*` tags, etc.) plus:
-
-- `nodeTypeId: node_tzL95oDi6eYeRIHeY_rCh` — the discourse-graph plugin's EP type ID
-- `tags:` includes `ep/strength/<N>-papers` (count of distinct source papers in the supporting EVDs) and `ep/scope/cross-paper`
-
-Each EP file has four required sections (no others):
-
-```
-## Pattern statement
-One paragraph describing the cross-paper regularity in plain language.
-
-## What is being claimed
-1–2 paragraphs unpacking the methodological / deployment implications.
-
-## Supporting Evidence
-> [!info] EVDs from independent papers that instantiate this pattern.
-- [[EVD - ...]] — short paper-attributed annotation (@paperA)
-- [[EVD - ...]] — ... (@paperB)
-- [[EVD - ...]] — ... (@paperC)
-
-## Connected discourse-graph nodes
-- **Within-paper claims this pattern generalizes:** [[CLM - ...]], [[CLM - ...]]
-- **Adjacent pattern:** [[EP - ...]] — relationship sentence
-```
-
-**Threshold: ≥2 papers.** Don't open an EP for a single-paper finding — that already lives as a CLM. The point of an EP is the cross-paper triangulation.
+EPs are no longer written. The 21 archived EP nodes, their Base and the template `T - EP.md` are in `pipeline/misc/archive/evd-patterns-2026-11-25/` (its `README.md` lists what was removed from EVD and QUE pages). An EP file had the frontmatter of other discourse-graph nodes plus `nodeTypeId: node_tzL95oDi6eYeRIHeY_rCh` and the tags `ep/strength/<N>-papers` and `ep/scope/cross-paper`, and four sections: Pattern statement, What is being claimed, Supporting Evidence (EVDs from at least two independent papers) and Connected discourse-graph nodes. The threshold was two papers: a one-paper regularity is a CLM. `pipeline/templates/` still contains `T - Pattern.md` and `T - EP.md`; whether to archive them as well is UNVERIFIED (JP decides).
 
 ### Review-Arena leaderboard
 
@@ -65,7 +40,7 @@ One paragraph describing the cross-paper regularity in plain language.
 
 Where:
 
-- **Subtask** is a verb-first short task name with a wikilink to its QUE and a `· N EVDs` caption (the count is auto-refreshed by `count_evds_per_subtask.py`).
+- **Subtask** is a verb-first short task name with a wikilink to its QUE and a `· N EVDs` caption (the count is auto-refreshed by `python3 pipeline/scripts/count_evds_per_subtask.py`, which rewrites the Details cell of each row from the linked QUE; the script's docstring does not say which nodes it counts, and under the primary-only MVP it is UNVERIFIED whether archived nodes are skipped).
 - **AI / Human / Human-AI** cells contain the headline number from the paper, with optional `<abbr title="...">` tooltip carrying the model + technique + sample. Cells stack with `<div class="stack"><abbr>…</abbr><abbr>…</abbr></div>` when 2–3 EVDs share the same paradigm bucket.
 - **Winner** is one of `AI` / `Human` / `Human + AI` / `Tie` / `—`.
 - **Effect size** is colour-coded via inline `<span class="ls-effect-pos|neg|zero">` classes.
@@ -95,13 +70,13 @@ cd pipeline/public
 .venv/bin/mkdocs serve  -f mkdocs.yml             # live-reload dev server (default :8000)
 ```
 
-Build output goes to `../../../living-synthesis-site/` (sibling to the vault). MkDocs requires `site_dir` to be outside `docs_dir`.
+`pipeline/public/mkdocs.yml` sets `site_dir: ../../../living-synthesis-site`, which is the folder `~/Documents/living-synthesis-site` (checked 2026-12-04). That folder is now the independent Next.js app (see `Vault-structure.md`), so do not run the MkDocs build with this `site_dir`: change `site_dir` to a new output folder first. MkDocs requires `site_dir` to be outside `docs_dir`.
 
 ### Hooks (in `pipeline/public/hooks/`)
 
 Hooks run in this order (set in `mkdocs.yml`):
 
-1. **`rigor_badges.py`** — for each `sysrev/dgraph/source/@*.md` page, emits a 4-badge bar (Topic / Rigor / TRIPOD-LLM / Caveats) above the TL;DR. Reads raw `[[QUE]]` / `[[CVT]]` wikilinks, so it must run before `wikilinks.py`.
+1. **`rigor_badges.py`** — for each `sysrev/dgraph/source/@*.md` page (checked in `rigor_badges.py`, lines 220 to 221, on 2026-12-04: the hook still matches only file names that start with @, but source pages are now `<citekey>.md` without @, so it badges no page until the hook is updated), emits a 4-badge bar (Topic / Rigor / TRIPOD-LLM / Caveats) above the TL;DR. Reads raw `[[QUE]]` / `[[CVT]]` wikilinks, so it must run before `wikilinks.py`.
 2. **`leaderboard.py`** — wraps each markdown table on `sysrev/indexes/Review-Arena.md` in a `<div class="ls-leaderboard">` wrapper so `sortable.js` can find and decorate it. Page set is the `LEADERBOARD_PAGES` constant — add new pages there as new leaderboards appear.
 3. **`bases.py`** — intercepts `![[*.base]]` embeds (which Obsidian Bases owns and MkDocs doesn't natively render) and emits a Material `=== "Tab Name"` tabbed block, one tab per view in the .base file. Filter language supported: `file.name.startsWith()`, `file.name.contains()`, `file.tags.contains()`, `file.inFolder()`, `note.PROP == "X"`.
 4. **`wikilinks.py`** — converts Obsidian `[[wikilinks]]` and `![[embeds]]` into URL-encoded relative markdown links MkDocs can resolve. Crucially, **unescapes `\|`** (the markdown-table escape) before splitting target/display, so wikilinks inside table cells work.
@@ -115,7 +90,7 @@ Hooks run in this order (set in `mkdocs.yml`):
 
 ### Excludes
 
-`exclude_docs:` in `mkdocs.yml` hides `pipeline/public/.venv/`, `pipeline/public/site/`, `pipeline/public/hooks/`, `pipeline/misc/`, `pipeline/templates/`, `*.base`, `sysrev/dgraph/questions/attachments/`, `sysrev/dgraph/source/pdfs/`, `pipeline/logs/History.md`, `pipeline/logs/Log.md`, `pipeline/skills/Skill.md`. Update when adding new internal-only files.
+`exclude_docs:` in `mkdocs.yml` hides `pipeline/public/.venv/`, `pipeline/public/site/`, `pipeline/public/hooks/`, `pipeline/misc/`, `pipeline/templates/`, `*.base`, `sysrev/dgraph/questions/attachments/`, `sysrev/dgraph/source/pdfs/`, `pipeline/logs/History.md`, `pipeline/logs/Log.md`, `pipeline/skills/Skill.md`. Update when adding new internal-only files. Checked 2026-12-04: the list does not yet name `pipeline/docs/`, `pipeline/screening/` (it contains a 5.7 GB snapshot and the Google Sheets backup), `pipeline/config/`, `pipeline/scripts/`, `sysrev/dgraph/archive/`, `TODO-JP.md` or `pipeline/SETUP.md`; add them to `mkdocs.yml` before the next build (`mkdocs.yml` is not changed by this edit).
 
 ---
 
@@ -143,7 +118,7 @@ Don't modify Review-Arena.md to add sort/filter inside Obsidian without explicit
 
 ## Step 14: ESS Bases (live filterable index)
 
-`ESS.base` defines an Obsidian Bases view with **6 formulas** and **23 views**. The wrapper page `sysrev/indexes/ESS - Demo.md` embeds it via `![[ESS.base]]` so readers see the live database.
+`ESS.base` defines an Obsidian Bases view with **6 formulas** and **23 views** (re-counted in the file on 2026-12-04: 6 formulas, 23 `type:` entries; the per-category view counts below were not re-checked). The wrapper page `sysrev/indexes/ESS - Demo.md` embeds it via `![[ESS.base]]` so readers see the live database.
 
 ### Formula columns (computed at render time from tags)
 

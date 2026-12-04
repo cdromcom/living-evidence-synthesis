@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Title-only checklist screen with Claude Haiku 5.5 (batch API), for the records in the tabs DB 2023+ include and DB 2023+ maybe (JP, 2026-12-01).
+"""RETIRED per JP 2026-12-04: Haiku screening is no longer a current step; title-and-abstract screening is Sonnet 5.5 alone. The code is not deleted; where a script or the weekly update still calls it, switching that call to Sonnet 5.5 alone is not done yet (metaror_weekly.py is done).
+Title-only checklist screen with Claude Haiku 5.5 (batch API), for the records in the tabs DB 2023+ include and DB 2023+ maybe (JP, 2026-12-01).
 
   python3 llm_title_screen.py build            writes the request list (ids = Source id) to ~/.cache/lives-bench/screening/llm_title/requests.json and prints the count and the estimated cost
   python3 llm_title_screen.py smoke            20 titles through the standard (non-batch) mode: checks that the answers parse

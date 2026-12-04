@@ -24,7 +24,7 @@ done = {(r['citekey'], r['kind'], r['row'], r['provider']) for r in map(json.loa
 import threading
 from concurrent.futures import ThreadPoolExecutor
 lock = threading.Lock(); jobs = []
-for path in sorted(sc.SRC_DIR.glob('@*.md')):
+for path in sorted(sc.SRC_DIR.glob('*.md')):
     if a.only and path.stem.lstrip('@') != a.only.lstrip('@'): continue
     for r in sc.source_rows(path):
         if not r['quote'] or r['rating'] not in RATINGS: continue

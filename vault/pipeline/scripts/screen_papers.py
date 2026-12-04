@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Screens candidate papers (title and abstract) against seed papers with three local embedding models and a majority vote (JP, 2026-11-30). It runs before the first step of a run and tells JP which candidates look like the seed papers.
+"""RETIRED per JP 2026-12-04: the three-embedding-model vote is no longer a current step; title-and-abstract screening is Sonnet 5.5 alone. The code is not deleted; where a script or the weekly update still calls it, switching that call to Sonnet 5.5 alone is not done yet (metaror_weekly.py is done).
+Screens candidate papers (title and abstract) against seed papers with three local embedding models and a majority vote (JP, 2026-11-30). It runs before the first step of a run and tells JP which candidates look like the seed papers.
 
   python3 screen_papers.py DATASET [--candidates TAB] [--seeds TAB] [--vault-seeds] [--out DIR] [--pdfs FILE.pdf ...]
 

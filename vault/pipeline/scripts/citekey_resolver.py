@@ -69,8 +69,8 @@ def vault_index():
     """({doi: citekey}, {citekey: path}) of the live source pages."""
     dois, keys = {}, {}
     for d in SR.SRC_DIRS:
-        for p in d.glob('@*.md'):
-            ck = p.stem[1:]; keys[ck] = p; m = re.search(r'^doi:\s*"?([^\s"]+)', p.read_text(encoding='utf-8')[:8000], re.M)
+        for p in d.glob('*.md'):
+            ck = p.stem.lstrip('@'); keys[ck] = p; m = re.search(r'^doi:\s*"?([^\s"]+)', p.read_text(encoding='utf-8')[:8000], re.M)
             if m: dois[norm_doi(m.group(1))] = ck
     return dois, keys
 

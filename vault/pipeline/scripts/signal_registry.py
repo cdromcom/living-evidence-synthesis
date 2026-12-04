@@ -45,7 +45,7 @@ def label_for(sig):
 
 def vault_tags(citekey):
     """{tag prefix: value} from the source page's frontmatter tags (the curated values on the live site)."""
-    p = next((d / f'@{citekey}.md' for d in SRC_DIRS if (d / f'@{citekey}.md').exists()), None)
+    p = next((d / n for d in SRC_DIRS for n in (f'{citekey}.md', f'@{citekey}.md') if (d / n).exists()), None)
     if not p: return {}
     t = p.read_text(encoding='utf-8'); m = re.match(r'---\n(.*?)\n---', t, re.S)
     out = {}
@@ -69,7 +69,7 @@ def resolve_citekey(folder_name, title='', year='', doi='', authors=''):
 def vault_tripod(citekey):
     """{signal id: rating} from the curated TRIPOD-LLM table on the source page (written by older Claude models in 2026), in the new rating words."""
     import signals_common as sc, tripod_items as TI
-    p = next((d / f'@{citekey}.md' for d in SRC_DIRS if (d / f'@{citekey}.md').exists()), None)
+    p = next((d / n for d in SRC_DIRS for n in (f'{citekey}.md', f'@{citekey}.md') if (d / n).exists()), None)
     if not p: return {}
     out = {}
     for r in sc.parse_table(sc.section(p.read_text(encoding='utf-8'), 'TRIPOD-LLM reporting'), 'TRIPOD', citekey):

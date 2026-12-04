@@ -1,7 +1,7 @@
 ---
 type: tips
 author: Claude (Sonnet 5.5), for Jay Patel (JP)
-updated: 2026-11-25
+updated: 2026-12-04
 ---
 
 # Tips
@@ -19,10 +19,22 @@ Short, practical notes learned while running the pipeline. Add one entry per les
 ## Zotero
 
 - Quit Zotero completely (Cmd+Q, not only the window) before a script writes to `zotero.sqlite`. Check with `pgrep -f Zotero.app`.
+- Close open Word documents before `tidy_new_papers.py` runs (it converts through Microsoft Word, and an earlier conversion saved a document that had been left open), and read page 1 of every converted PDF.
 - Merge duplicates only after a backup; `pipeline/scripts/zotero_merge_duplicates.py` writes one automatically and trashes (never deletes) the older copies.
 
-## Screening sheet
-- To add new papers, follow "Adding new papers to the whole-library screening sheet" in `pipeline/screening/README.md`. Do not re-upload the sheet: that would replace your labels.
+## Screening sheets
+- **Two different sheets.** The whole-library screening sheet (the Zotero folder) is updated by following "Adding new papers to the whole-library screening sheet" in `pipeline/screening/README.md`; do not re-upload that sheet, because that would replace your labels. The weekly candidate tabs ("Candidates by source: <source>") in the screening workbook follow `pipeline/docs/screening/ingest-checklist.md` and `route_tab.py` instead.
+- **Count what you write.** Compare the number of cells written with the number expected (a temporary formula works). Formulas written into a filtered sheet skip the hidden rows (`docs/LOG-Screening.md`, lesson 1).
+
+## Downloads, files and the Drive limit (2026-12-04)
+- **Brave settings for `find_supp_mat.py`.** Turn off "Ask where to save each file before downloading" and allow automatic downloads for the publisher sites; a Save As window blocks the automation (`pipeline/SETUP.md`, section 5).
+- **When a download fails,** open a fresh Brave window with one tab per paper (`open -na "Brave Browser" --args --new-window URL1 URL2 ...`) and ask JP for help in the same reply that reports the failure. Do not bypass bot checks, logins or paywalls.
+- **Drive limit.** The Drive connector refuses files over about 7 MB. Run `shrink_pdf.py FILE`; it never splits a file, and when it cannot reach the limit it leaves the original and says so.
+
+## Long runs
+- **Keep the Mac awake and plugged in.** JP uses Amphetamine for this (from JP's notes; not written in a repository file), so plug in the charger before a long run. An embedding run of 4,554 texts stalled for 1 hour 43 minutes when swap was full (`docs/LOG-Screening.md`, lesson 13).
+- **Wait on a process id or a file, not on `pgrep -f`:** it matches its own command line and never ends (lesson 16). `rapidfuzz` is missing from the `venv-embed` environment, so scripts that import `daily_candidates` run with the system `python3`.
+- **Save the batch job at submit time** (`job.json`), so a failed result fetch after the laptop sleeps can be repeated without paying again (Log 2026-12-03).
 
 ## Version control for the vault (Obsidian Git)
 - The vault is the ground truth but had no history; only the GitHub copy did. Install the **Obsidian Git** plugin and initialize a repository in the vault folder (the `.gitignore` is already there).

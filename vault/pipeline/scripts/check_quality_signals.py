@@ -12,7 +12,7 @@ def tags(p):
     mm = re.search(r'^tags:\s*\n((?:\s+- .*\n?)+)', m.group(1) + '\n', re.M)
     return [x.strip()[2:].strip().strip('"\'') for x in mm.group(1).splitlines() if x.strip().startswith('- ')] if mm else []
 bad = 0
-for p in sorted((VAULT / 'sysrev/dgraph/source').glob('@*.md')):
+for p in sorted((VAULT / 'sysrev/dgraph/source').glob('*.md')):
     tg = tags(p)
     if tg is None: print(f'{p.name}: no frontmatter'); bad += 1; continue
     missing = [r for r in REQUIRED if not any(t.startswith(r + '/') for t in tg)]

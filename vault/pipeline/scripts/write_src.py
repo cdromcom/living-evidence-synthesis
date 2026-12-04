@@ -48,13 +48,13 @@ def _norm_title(t):
 def vault_citekey(doi, fallback, title=None, authors=None, year=None):
     """The vault citekey of the paper (from the DOI of an existing source page, read only), else the run's folder name."""
     if doi:
-        for f in (VAULT / 'source').glob('@*.md'):
+        for f in (VAULT / 'source').glob('*.md'):
             head = f.read_text(encoding='utf-8')[:6000]
             m = re.search(r'^doi:\s*"?([^\s"]+)', head, re.M)
             if m and m.group(1).lower() == doi.lower(): return f.stem.lstrip('@')
     if title and authors:   # a preprint without a DOI (JP, 2026-11-28; Bougie and Tyser had none, so their quality tables were left out): match the vault citekey pattern <first author surname><title words><year>
         sur = re.sub(r'[^a-z]', '', authors.split(',')[0].split()[-1].lower()); words = _norm_title(title).replace(' ', '')
-        for f in sorted((VAULT / 'source').glob('@*.md')):
+        for f in sorted((VAULT / 'source').glob('*.md')):
             st = f.stem.lstrip('@').lower(); m = re.match(rf'{sur}(.+?)(\d{{4}})[a-z]?$', st)
             if m and (not year or m.group(2) == str(year)) and len(m.group(1)) >= 6 and words.startswith(m.group(1)): return f.stem.lstrip('@')
     return fallback
