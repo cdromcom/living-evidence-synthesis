@@ -91,3 +91,4 @@ Dependencies: `fitz` (PyMuPDF), `pdftoppm` (poppler-utils, optional).
 
 ## Setup
 Read `pipeline/SETUP.md` first: folder layout, accounts, API keys, browser settings. Scripts fail partway without it.
+- `tidy_new_papers.py` (2026-12-04): Word files in the report folders become PDFs (Microsoft Word, Mac only; the Word file moves to `word-originals/`), every PDF gets the name `Author - Year - Title.pdf` from its DOI and OpenAlex, duplicates go to the Trash; `find_supp_mat.py scan` runs it first. Log: `~/.cache/lives-bench/screening/tidy_log.jsonl`.

@@ -10,6 +10,6 @@ The code applies these rules; this list says what to look at when a new tab appe
 6. Static values. G3 (correlations, area under the curve) and the note row are static numbers; recompute them after JP changes ratings.
 7. Optional: AI-writing tells. `ai_tells_screen.py` counts patterns in abstracts (prompt `prompts/ai-tells-v1.md`). It was not run against the API when written (2026-12-02), and a control on abstracts from before November 2022 is still needed before any label is read as authorship.
 
-8. Supplementary materials. After new report PDFs are in the vault: `find_supp_mat.py start` and follow the `NEXT:` lines (questions, fetch, browser automation for the rest, approve, unzip, rename, names). Details: `skills/Skill.md`, Inputs, item 4.
+8. New files: `tidy_new_papers.py` (Word to PDF, standard names, duplicates). Then supplementary materials. After new report PDFs are in the vault: `find_supp_mat.py start` and follow the `NEXT:` lines (questions, fetch, browser automation for the rest, approve, unzip, rename, names). Details: `skills/Skill.md`, Inputs, item 4.
 
 Not wired yet (decide with JP): the headline slots in Analysis section D still show the older table C values; section G is separate.

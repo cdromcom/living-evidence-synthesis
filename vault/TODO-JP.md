@@ -135,8 +135,8 @@ Add as primary or secondary questions in the next extraction prompt, in this ord
 - Question grouping is still to do.
 
 ### Lagging tasks as of 2026-12-04 night (added by Claude)
-- Browser step run 2026-12-04 night: 2 of the 10 PDFs downloaded (Bharti 2026 Co-Reviewer and Nazarovets 2026, both Springer with University of Maryland access); both have supplementary files (papers 188 and 189 in state.csv). 8 PDFs are still missing: (1) FalsiCite 2026 (SSRN, 10.2139/ssrn.7143760) and (2) PaperEval, Huang 2025 and (3) He 2026 pragmatic tagging (ScienceDirect, 10.1016/j.ipm.2025.104225 and 10.1016/j.ipm.2026.104704): both sites showed a bot check (Cloudflare on SSRN; a challenge page on ScienceDirect when a script asked for the file), which Claude cannot complete, so JP clicks the PDF link on each page; (4) Ebadulla 2025 chapter (Springer asks to buy the chapter; not covered by the University of Maryland access); (5) Sarol 2025 (10.48448/ygh3-7623 goes to underline.io, which has no paper; the published version may be "Detection and interpretability analysis of quotation errors", Emerald 10.1108/el-11-2025-0464, check with JP before swapping); (6) RefereeSim 2025 (no DOI; no copy found); (7) and (8) the two MetaROR papers (OSF gives only the authors' Word file; no PDF found).
-- Supplementary materials: papers 186 (Javaji) and 187 (Liu) need a manual look; the 8 papers above still need a scan and fetch once their PDFs are in.
+- Yes-labelled papers (14 missing at the start): 11 obtained (4 by script, 7 through the browser step, including the two MetaROR preprints as Word files converted to PDF). 3 could not be obtained and are dropped (JP, 2026-12-04): Ebadulla 2025, Sarol 2025, RefereeSim 2025. Not a lagging task.
+- Supplementary materials, 4 Dec: scan and fetch done for all new papers. Two wait for JP: PaperEval 2025 (191; click Supplementary data on the ScienceDirect page) and Javaji 2025 (186; the GitHub repository CLAIM_BENCH is 212 MB, over the 30 MB limit, so JP decides whether to download it). Marked none-found: Liu (187, the only OSF link is a cited paper) and Rajtmajer (194, supplement embedded in the manuscript).
 - MetaROR yes rows to consider when `metaror_weekly.py` runs: JP wants this source watched closely.
 - Database yes papers: 15 in total. 3 were already in the folder, 4 were downloaded tonight (Javaji, Liu, Alvarez, Collins), 8 still need a PDF (they are in the list of ten above, together with the 2 MetaROR papers). None were in the archive.
 - Task types of 29 reports were assigned by Claude from titles; JP to check. Task-type folders (symlinks) not created yet.
@@ -144,3 +144,5 @@ Add as primary or secondary questions in the next extraction prompt, in this ord
 - 23 seed papers never scanned for supplementary files.
 - Google file ids written into 4 scripts: discuss one config file.
 - Repo: the 6 gsheet CSVs over 10 MB are not pushed (see the pull request); decide whether to keep them local, compress them, or use Git LFS.
+
+- Reminder set for 2026-12-04 09:15: read the titles and abstracts of the PDFs before Friday's extraction and quality signals (a select batch of 30 to 40 new papers, then the older seed papers).

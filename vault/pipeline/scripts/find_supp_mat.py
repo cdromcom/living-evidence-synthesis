@@ -110,6 +110,7 @@ def scan_pdf(path):
 
 
 def scan(a):
+    import tidy_new_papers; tidy_new_papers.main([])   # first: Word files to PDF, standard names, duplicates (JP, 2026-12-04)
     papers = {p.name: p for p in sorted(OFFSHOOT.glob('*.pdf'))}
     if a.seeds: papers.update({p.name: p for p in sorted(SEED_DIR.glob('*.pdf')) if not re.match(r'(?i)supplement|appendix', parse_name(p)[2])})
     old_rows = [] if a.rescan else [r for r in load_state() if Path(r['pdf']).exists()]

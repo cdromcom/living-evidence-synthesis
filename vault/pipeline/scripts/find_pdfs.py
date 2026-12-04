@@ -164,7 +164,7 @@ def vault_copy(out):
     for r in load_state(out):
         if r['file'] and not (VAULT / r['file']).exists(): shutil.copy2(out / 'pdfs' / r['file'], VAULT / r['file']); n += 1
     print(n, 'PDFs copied to the vault pdfs folder')
-    print('NEXT (supplementary materials): ask JP the questions that `python3 pipeline/scripts/find_supp_mat.py start` prints (which reports, automatic download, Brave sites, large repositories); then run that command with --go.')
+    print('NEXT (new files): python3 pipeline/scripts/tidy_new_papers.py turns Word files into PDFs and gives every PDF the standard name (find_supp_mat.py scan runs it too). NEXT (supplementary materials): ask JP the questions that `python3 pipeline/scripts/find_supp_mat.py start` prints (which reports, automatic download, Brave sites, large repositories); then run that command with --go.')
 
 
 def drive_plan(a):

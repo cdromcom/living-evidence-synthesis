@@ -127,7 +127,7 @@ def cmd_adopt(folder, out):
     with open(st, 'w', newline='', encoding='utf-8') as f:
         w = csv.DictWriter(f, fieldnames=['DOI', 'Title', 'Authors', 'Year', 'status', 'source', 'file']); w.writeheader(); w.writerows(rows)
     print(f'{moved} PDFs adopted; {len(todo)} still to get.')
-    print('NEXT (supplementary materials): ask JP the questions that `python3 pipeline/scripts/find_supp_mat.py start` prints (which reports, automatic download, Brave sites, large repositories); then run that command with --go.')
+    print('NEXT (new files): python3 pipeline/scripts/tidy_new_papers.py turns Word files into PDFs and gives every PDF the standard name (find_supp_mat.py scan runs it too). NEXT (supplementary materials): ask JP the questions that `python3 pipeline/scripts/find_supp_mat.py start` prints (which reports, automatic download, Brave sites, large repositories); then run that command with --go.')
 
 
 def main(a):
