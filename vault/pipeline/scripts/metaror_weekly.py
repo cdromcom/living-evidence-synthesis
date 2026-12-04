@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """Weekly MetaROR step of the candidate update (JP, 2026-12-03): finds evaluated works on metaror.org that are not yet in the MetaROR tab, screens them like the other sources, and prepares their rows for the tab.
 
-  python3 metaror_weekly.py run [--dry]   lists the works through the public WordPress interface (robots.txt allows it), reads the page of each NEW work only (1 second apart), embeds it with the three models, rates it with Claude Haiku 5.5 and
-                                          Claude Sonnet 5.5 (final prompt; both in batch mode, job ids saved at submit time in <state folder>/metaror/work_<stamp>/jobs.json), and writes metaror_rows_<stamp>.json. --dry only counts.
+  python3 metaror_weekly.py run [--dry]   lists the works through the public WordPress interface (robots.txt allows it), reads the page of each NEW work only (1 second apart), rates it with Claude Sonnet 5.5 alone (final prompt, batch mode, job id saved at submit time in <state folder>/metaror/work_<stamp>/jobs.json; Decision = include when relevance is 2 or 3, exclude otherwise, maybe when Sonnet gave no answer), and writes metaror_rows_<stamp>.json. --dry only counts.
   python3 metaror_weekly.py rows          prints JSON for the Sheets append: the tab title, the values (columns A to AQ: A to AO as in the header, then the empty Decision before duplicate and Merged from tab; JP columns W and X blank), the source ids and the log rows
   python3 metaror_weekly.py confirm       the rows are in the tab; they count as sent
   python3 metaror_weekly.py waiting       list of rows files not yet in the tab ([] when none)
 
 New = a MetaROR wp_id (source id 'MetaROR:<wp_id>') that is not in state['metaror']['ids']. A new version of a work with the same title is a new record; column AO says 'yes' for it. The DOI and title keys of every new record are added to the
 seen list of daily_candidates.py, so Elicit, Undermind and the database searches drop the same paper later; a new record whose DOI or title is already on that list is kept and counted in the Search log note.
+Retired per JP 2026-12-04: the three-embedding vote and Haiku are no longer steps here; their columns stay in the tab header and are written blank, so the tab keeps its shape.
 Same shape as the other candidate tabs: columns A to AG as in route_tab.py (Haiku columns E to H after Margin, Sonnet columns Y to AG), then the 8 MetaROR columns AH to AO. JP's validation columns W and X are written blank and only for new rows (the Sheets step appends; it never edits existing rows).
 Idempotent: a second run on the same day finds no new work. A run that stopped in the middle (pending.json) is resumed with the same batch jobs. State: LIVES_CANDIDATE_DIR (default ~/.cache/lives-bench/screening/daily)."""
 import json, os, re, sys, time
@@ -51,19 +51,25 @@ def to_paper(r, same_title):
 
 
 def llm_answers(papers, wd):
-    """Haiku 5.5 and Sonnet 5.5 (final prompt) on every paper, batch mode. A job id is written to jobs.json the moment its batch is submitted, so a stopped run waits for the same jobs. Returns (haiku answers, sonnet answers) by source id."""
+    """Claude Sonnet 5.5 alone (final prompt), batch mode (JP, 2026-12-04; Haiku retired). The job id is written to jobs.json the moment the batch is submitted, so a stopped run waits for the same job. Returns the Sonnet answers by source id."""
     os.environ['LIVES_LLM_OUT'] = str(wd)
-    import llm_batch as L, llm_abstract_screen as AS, llm_sonnet_arxiv as S, llm_title_screen as T
+    import llm_batch as L, llm_sonnet_arxiv as S
     SYS = json.load(open(Path.home() / '.cache/lives-bench/screening/llm_elicit_labels/sonnet_no_proposals_ethics_course.json'))['system_prompt']
     S_ = {p['source_id']: (p['title'].strip(), (p.get('abstract') or '').strip()) for p in papers}; jf = wd / 'jobs.json'; jobs = json.loads(jf.read_text()) if jf.exists() else {}
-    if 'haiku' not in jobs: jobs['haiku'] = L.submit_batch(AS.reqs(S_)); jf.write_text(json.dumps(jobs), encoding='utf-8'); print('haiku batch', jobs['haiku']['id'], len(S_), time.strftime('%H:%M:%S'), flush=True)
     if 'sonnet' not in jobs: jobs['sonnet'] = L.submit_batch([L.Req(i, S.MODEL, f'Title: {t}\nAbstract: {a}', system=SYS, effort=S.EFFORT, max_tokens=700) for i, (t, a) in S_.items()]); jf.write_text(json.dumps(jobs), encoding='utf-8'); print('sonnet batch', jobs['sonnet']['id'], len(S_), time.strftime('%H:%M:%S'), flush=True)
-    out = {}
-    for name, parse in (('haiku', T.parse), ('sonnet', S.parse)):
-        job = jobs[name]
-        while L.poll_batch(job) == 'running': time.sleep(30)
-        res = L.fetch_batch(job); out[name] = {i: parse(r.text) for i, r in res.items() if r.ok and parse(r.text)}; print(name, 'answers', len(out[name]), 'of', len(S_), flush=True)
-    return out['haiku'], out['sonnet']
+    job = jobs['sonnet']
+    while L.poll_batch(job) == 'running': time.sleep(30)
+    res = L.fetch_batch(job); out = {i: S.parse(r.text) for i, r in res.items() if r.ok and S.parse(r.text)}; print('sonnet answers', len(out), 'of', len(S_), flush=True)
+    return out
+
+
+def sonnet_rows(papers, sa, now):
+    """Rows in the shape of daily_candidates.HEAD without the embedding vote (retired 2026-12-04): Decision from Sonnet's relevance, vote and similarity columns blank. Returns (rows, counts)."""
+    rows = []; cnt = {'include': 0, 'maybe': 0, 'exclude': 0}
+    for p in papers:
+        z = sa.get(p['source_id']); d = 'maybe' if not z else ('include' if z['relevance'] >= 2 else 'exclude'); cnt[d] += 1; doi = CR.norm_doi(p.get('doi') or ''); au = p.get('authors') or ''
+        rows.append([now.strftime('%Y-%m-%d'), now.strftime('%H:%M'), '', d, '', p['title'].strip(), str(p.get('year') or ''), ''] + [''] * len(DC.MODELS) + ['', doi, p.get('venue') or '', p.get('urls') or '', au, p.get('abstract') or '', p['source_id'], '', ''])
+    return rows, cnt
 
 
 def full_row(r, a, z, ex):
@@ -93,18 +99,18 @@ def run(dry=False):
     for r in recs:
         t = ntitle(r['title']); p, ex = to_paper(r, t in titles or [ntitle(x['title']) for x in recs].count(t) > 1); papers.append(p); exs.append(ex)
         if any(k in S for k in DC.keys_of(p) + DC.keys_of({'doi': r['metaror_doi'], 'title': ''})): seen_elsewhere += 1
-    rows, cnt, _ = DC.score_rows(papers, 'metaror', 'evaluated works listing of metaror.org (public WordPress interface)', now)
+    wd = W / f'work_{stamp}'; wd.mkdir(parents=True, exist_ok=True); sa = llm_answers(papers, wd); ha = {}   # Haiku retired: its columns stay blank
+    rows, cnt = sonnet_rows(papers, sa, now)
     for x in rows: x[2] = SRC.format(day); x[14] = next(p['urls'] for p in papers if p['source_id'] == x[17])
-    wd = W / f'work_{stamp}'; wd.mkdir(parents=True, exist_ok=True); ha, sa = llm_answers(papers, wd)
     full = [full_row(x, ha.get(x[17]), sa.get(x[17]), ex) for x, ex in zip(rows, exs)]; assert all(len(f) == len(HEAD) for f in full)
-    out = W / f'metaror_rows_{stamp}.json'; summ = {'source': 'metaror', 'listed': pend['listed'], 'new': len(full), **cnt, 'seen_elsewhere': seen_elsewhere, 'haiku_answers': len(ha), 'sonnet_answers': len(sa)}
+    out = W / f'metaror_rows_{stamp}.json'; summ = {'source': 'metaror', 'listed': pend['listed'], 'new': len(full), **cnt, 'seen_elsewhere': seen_elsewhere, 'sonnet_answers': len(sa)}
     out.write_text(json.dumps({'stamp': stamp, 'summary': summ, 'head': HEAD, 'rows': full}, ensure_ascii=False), encoding='utf-8')
     with DC.locked():
         st = DC.load_state(); m = mstate(st)
         for r, p in zip(recs, papers):
             m['ids'][str(r['wp_id'])] = day; m['titles'][str(r['wp_id'])] = ntitle(r['title'])
             for k in DC.keys_of(p) + DC.keys_of({'doi': r['metaror_doi'], 'title': ''}): st['seen'].setdefault(k, day)
-        m['waiting'].append(out.name); m['log'] = [r for r in m['log'] if r[0] != day] + [search_row(day, pend['listed'], len(full), pend['listed'] - len(full), cnt, f'{seen_elsewhere} of the new works already on the seen list by DOI or title (kept); Haiku answers {len(ha)}, Sonnet answers {len(sa)} of {len(full)}')]
+        m['waiting'].append(out.name); m['log'] = [r for r in m['log'] if r[0] != day] + [search_row(day, pend['listed'], len(full), pend['listed'] - len(full), cnt, f'{seen_elsewhere} of the new works already on the seen list by DOI or title (kept); Sonnet answers {len(sa)} of {len(full)}')]
         DC.save_state(st)
     PEND.unlink(); (DC.DIR / 'log.txt').open('a', encoding='utf-8').write(f"{now.isoformat(timespec='seconds')} metaror: {pend['listed']} listed, {len(full)} new (include {cnt['include']}, maybe {cnt['maybe']}, exclude {cnt['exclude']}); {out.name}\n")
     print(json.dumps({'rows_file': str(out), 'new': len(full), **cnt}))

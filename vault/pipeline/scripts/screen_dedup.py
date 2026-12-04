@@ -16,7 +16,7 @@ def seed_pdf_titles():
     return out
 def seeds():
     out = seed_pdf_titles()
-    for p in sorted((VAULT / 'sysrev/dgraph/source').glob('@*.md')):
+    for p in sorted((VAULT / 'sysrev/dgraph/source').glob('*.md')):
         t = p.read_text(encoding='utf-8'); title = (re.search(r'^title:\s*"?(.+?)"?\s*$', t, re.M) or [None, p.stem])[1]; doi = (re.search(r'^DOI:\s*"?(\S+?)"?\s*$', t, re.M) or [None, ''])[1].lower()
         out.append({'citekey': p.stem, 'title': title, 'doi': doi})
     return out

@@ -1,4 +1,5 @@
 #!/bin/bash
+# RETIRED per JP 2026-12-04: the three-embedding-model vote described below is no longer a current step; title-and-abstract screening is Sonnet 5.5 alone. The code is not deleted; where a script or the weekly update still calls it, switching that call to Sonnet 5.5 alone is not done yet (metaror_weekly.py is done).
 # One cycle of the candidate update (JP, 2026-11-30): a headless Claude Code session searches Elicit and Undermind, the local script screens the new papers with the three embedding models and a majority vote, and the new rows are added at the bottom of the tab of their source ("Candidates by source: ...") in the screening Google Sheet, with duplicates as Decision "duplicate" in the same tab.
 # Runs every Tuesday at 14:00 from 2026-12-08 (launchd, pipeline/config/edu.lives.candidate-update.plist) and once on 2026-11-30 at 14:00 (edu.lives.candidate-update-once.plist, then removed). Never at other times. Log: ~/.cache/lives-bench/screening/daily/run.log
 #   bash daily_candidates_run.sh [--once]

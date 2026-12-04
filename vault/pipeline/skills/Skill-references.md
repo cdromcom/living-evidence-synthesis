@@ -3,7 +3,7 @@ name: skill-references
 description: Reference doc — naming conventions, the 19 Key Principles, Common Pitfalls (lessons from prior phases), and the After-Extraction summary table. Load alongside Skill.md when authoring or auditing nodes.
 parent_skill: extract-discourse-nodes
 created: 2026-04-29
-updated: 2026-08-26
+updated: 2026-12-04
 ---
 
 # Skill — Naming, Principles, Pitfalls, After-Extraction
@@ -27,15 +27,15 @@ This file is a quick-reference companion to `Skill.md`. Load it when you need:
 | Type | Pattern                           | Citekey in filename? | Example                                                                           |
 | ---- | --------------------------------- | -------------------- | --------------------------------------------------------------------------------- |
 | QUE  | `QUE - [question].md`             | No                   | `QUE - How well can LLMs rank study reports relative to human experts.md`         |
-| EVD  | `EVD - [finding].md`              | No                   | `EVD - GPT-4 detected errors in 7 of 13 papers.md`                                |
+| EVD  | `EVD - <headline>.md`             | No                   | `EVD - Accurate citations outnumbered errors in the sample.md`                    |
 | CLM  | `CLM - [claim].md`                | No                   | `CLM - LLMs are overall less accurate than human experts at quality appraisal.md` |
-| CVT  | `CVT - [limitation].md`           | No (usually)         | `CVT - The small sample limits generalizability.md`                               |
+| CVT  | `CVT - <headline>.md`             | No (usually)         | `CVT - The small sample limits generalizability.md`                               |
 
-Keep each path (`vault/<folder>/<filename>`) at 150 characters or less so the repo clones on Windows. When the filename is a shortened version of the title, put the full title in the note's `title:` and `aliases:` properties, and link to the note as `[[<short filename>|<PREFIX> - <full title>]]`. An EVD's citekey lives in its `## Source` section (`[[@citekey]]`), not in its filename.
+**EVD and CVT file names are the short headline (JP, 2026-11-29)**: `title` is the headline and `aliases[0]` holds the long statement; QUE and CLM keep the statement as file name and title. Never hand-write node file names: `write_src.py` (through `node_names.set_headlines`) and then `write_nodes.py` write them (`Skill.md`, "Naming dgnodes"). Keep each path (`vault/<folder>/<filename>`) at 150 characters or less so the repo clones on Windows. When the filename is a shortened version of the title, put the full title in the note's `title:` and `aliases:` properties, and link to the note as `[[<short filename>|<PREFIX> - <full title>]]`. An EVD's citekey lives in its `## Source` section (`[[@citekey]]`), not in its filename.
 
 ### PNG naming
 
-Canonical naming for **all** quote-region crops, generated automatically by `quote_pipeline.py`:
+Legacy naming for quote-region crops from the old `quote_pipeline.py`, which is retired (`Skill.md`, Step 3: it needs `--force` and hard-codes paths). The current writers are `write_src.py` and `src_crops.py`, which put crops in `sysrev/dgraph/source/src-attachments/` (question crops in `sysrev/dgraph/questions/attachments/`) with names like `bougieGenerativeAdversarialReviews2024a-clm-C-C1-quote.png` (checked in the folder on 2026-12-04). The table below is the old pattern, kept for pages written before 2026-11-28:
 
 | Purpose | Canonical pattern |
 | --- | --- |
@@ -94,10 +94,10 @@ for png, refs in embeds.items():
 7. **Node formality starts at `draft`.** Promote to `ReadyForInternal` only after Steps 5–8 pass. Promote to `ReadyToShare` only after manual review.
 8. **The graph is what makes notes useful.** Reverse links (`## Caveats`, `## Supports Claim(s)`, `### Supporting Evidence`, `### Supporting Claims`) auto-resolve from `appliesTo` and citekey overlap. Re-running the reverse-link pass after every paper keeps the graph in sync.
 9. **Log every concrete change in `History.md`** — additions, edits, deletions of files; PNG counts; phase summaries. Future-you will need to retrace decisions.
-10. **Discourse-graph attachment invariants (Step 5b enforces).** Every CVT's `appliesTo` lists only EVDs (no CLMs). Every CLM appears in at least one QUE's nested `### Supporting Claims (with their evidence)` block. Every EVD appears in at least one CLM's `### Supporting Evidence` *and* at least one QUE's nested structure. Violations are blockers — fix or document before promoting NodeFormality.
+10. **Discourse-graph attachment invariants (Step 5b enforces).** Every CVT's `appliesTo` lists only EVDs (no CLMs). Every CLM appears in at least one QUE's nested `### Supporting Claims (with their evidence)` block. Every EVD appears in at least one CLM's `### Supporting Evidence` *and* at least one QUE's nested structure. Under the primary-questions-only MVP (`que_scope.py`, 2026-11-30) only kept nodes are checked, because left-out nodes were archived to `sysrev/dgraph/archive/`; `check_links.py` does not mention the archive folder (not re-run, so how it treats archived nodes is UNVERIFIED). Violations are blockers — fix or document before promoting NodeFormality.
 11. **Generated documents (DGRAPH.md, audit reports, etc.) carry properties + provenance.** YAML frontmatter must include `author`, `page_type`, `created`, `updated`, `generated_by` (the script or skill), and `prompt_source` (a wikilink to the originating prompt saved under `prompts/`). Notes for human readers go below the frontmatter as Obsidian callout boxes (`[!info]`, `[!tip]`, `[!caution]`, etc.) rather than free prose, so the rendered properties panel stays clean.
 12. **Every QUE / CLM / EVD / CVT carries a populated `nodeID` (UUIDv7) in its frontmatter.** This is a stable, file-rename-safe identifier for the node — used for deduplication, cross-referencing across vault renames, and any future external indexing. Generate at node-creation time with `python3 -c "import uuid; print(uuid.uuid7())"`. Never leave the `nodeID:` field blank. To backfill an empty nodeID across the whole vault: `python3` script in `History.md` Phase 22 entry.
-13. **Every EVD carries 8 inherited paper-level rigor tags in its frontmatter**, and every source (`sysrev/dgraph/source/@<citekey>.md`) carries those same 8 plus 6 more benchmarking-specific ones directly. These summarize the paper's `## Quality appraisal` (renamed from "Critical appraisal" in 2026-08; 5 original domains × 🟢/🟡/🔴, now a 10–11-row quote-grounded table — see Skill-templates.md Step 6.c) and `## TRIPOD-LLM reporting summary` (✅/⚠️/❌/➖ across 42 items, now with a verbatim-quote `Quote` column — see Step 4b) so a reader can filter EVDs by methodological rigor without opening the source page. Tag scheme:
+13. **Every EVD carries 8 inherited paper-level rigor tags in its frontmatter**, and every source (`sysrev/dgraph/source/@<citekey>.md`) carries those same 8 plus 6 more benchmarking-specific ones directly. These summarize the paper's `## Quality appraisal` (renamed from "Critical appraisal" in 2026-08; 5 original domains × 🟢/🟡/🔴, now a 10–11-row quote-grounded table — see Skill-templates.md Step 6.c) and `## TRIPOD-LLM reporting summary` (✅/⚠️/❌/➖ across the rows rated by `tripod_items.py` (40 rows on 2026-12-04; items 2 and 17 are handled separately), now with a verbatim-quote `Quote` column — see Step 4b) so a reader can filter EVDs by methodological rigor without opening the source page. Tag scheme:
     - 5 per-domain appraisal tags: `appraisal/{construct-validity,internal-validity,external-validity,statistical-rigor,reproducibility}/{low-risk,some-concerns,high-risk}`
     - 1 appraisal-summary tag: `appraisal/overall/L<n>-M<n>-H<n>` (counts of low / some-concerns / high domains)
     - 1 TRIPOD-LLM compliance bucket: `tripod-llm/compliance/{high,moderate,low}` — high ≥80% ✅ rate, moderate 60-80%, low <60% (proportion = ✅ / (✅+⚠️+❌), ➖ excluded; **scoped to Methods 5a–15 + Results 16a–18 only** — the four 2026-08-added Title/Abstract/Background/Objectives items 1–4 do not factor into this percentage)
@@ -119,7 +119,7 @@ for png, refs in embeds.items():
    For EVDs and CVTs, inherit dimensions from the parent paper (see `History.md` Phase 24 for the per-paper map). For QUEs and CLMs, classify by title keywords + papers-block union; multiple dimensions allowed when a node spans (e.g., peer-review nodes typically span credibility + clarity + creativity).
 16. **Synthesis is human work; extraction + organization is shared.** AI extracts EVDs/CLMs/CVTs from PDFs and proposes EvidencePatterns + subtask merges, but does not commit synthesis-level judgments to public artifacts (Review-Arena cells, EP truth values, merge-map decisions) without per-row human approval. The human-AI dyad is the *authoring* mode for the discourse graph; once that graph exists, synthesis layers atop it (Review-Arena cells, EP claims) are gated by humans. This was made explicit on 2026-05-04 when AI-proposed leaderboard cells were rejected; see `History.md` for the full governance note.
 17. **EvidencePatterns (archived 2026-11-25) required ≥2 papers.** A regularity supported by only one paper already lives as a CLM. EPs exist to surface *cross-paper* triangulation that no single paper makes. If you find yourself wanting to open an EP from one paper, write a CLM instead.
-18. **Every cross-paper synthesis run regenerates derived state.** When EVDs / CLMs / EPs change in a way that affects downstream artifacts, re-run the relevant scripts in order: `link_eps_to_ques.py` (EP↔QUE cross-links) → `add_tldr_callouts.py` (source-page TL;DRs) → `count_evds_per_subtask.py` (Review-Arena EVD counts) → `mkdocs build` (public site). Don't hand-edit derived sections — they get clobbered on next run.
+18. **Every cross-paper synthesis run regenerates derived state.** When EVDs / CLMs change in a way that affects downstream artifacts, re-run the relevant scripts in order (EPs are archived, so skip `link_eps_to_ques.py`): `add_tldr_callouts.py` (source-page TL;DRs) → `count_evds_per_subtask.py` (Review-Arena EVD counts) → `mkdocs build` (public site). Don't hand-edit derived sections — they get clobbered on next run.
 19. **Two render targets, two CSS pipelines** (three, counting `living-synthesis-site` — see the Skill.md build-output note; it's now independently maintained, not produced by this vault's own pipeline). Obsidian (authoring) reads `.obsidian/snippets/wide-tables.css` controlled by `cssclasses:` frontmatter. The MkDocs public site reads `pipeline/public/assets/*.css` controlled by hooks + `body:has()` selectors. Visual changes that should be visible in both views need to be replicated in both — a CSS rule in one pipeline does not propagate to the other. Note for context: `living-synthesis-site` mutes the plain ✅/⚠️/❌/➖/🟢/🟡/🔴 emoji this vault authors into single-hue shape-coded SVG icons at render time (solid dot/half-ring/ring/dash — color stays constant, shape carries the level, for colorblind-accessible and print-safe tables); author plain emoji here as always, that transform is a `living-synthesis-site`-only rendering concern, not something this vault's own markdown needs to produce.
 
 ---
@@ -132,8 +132,8 @@ Concrete mistakes that have happened before. Read this once before starting work
 
 - **Table/figure screenshots.** A page whose numbers come from a table needs a screenshot of that table, cropped to the table and caption with all rows, columns and panels. Missing a screenshot, trimming the table, or leaving the whole journal page around it each lowered the benchmark score (Missing, Partially Correct, Partially Correct).
 - **Quote screenshots.** The whole verbatim quote in a clean capture. Several pages had a screenshot of a different sentence from the same paper (a cause of Incorrect), or one cropped through the quote.
-- **Headline versus quote.** A headline EVD must be supported by the quote shown with it. Headlines that rested on a table paraphrase or on methods context were the main cause of fidelity disagreement; write the EVD from its PICOST record and quote the sentence that states the finding.
-- **Page numbers.** 90 of 313 quote and screenshot pairs showed different pages in the citation and in the screenshot filename. Cite the printed journal page; keep PDF positions out of citations.
+- **Headline versus quote.** A headline EVD must be supported by the quote shown with it. Headlines that rested on a table paraphrase or on methods context were the main cause of fidelity disagreement; write the EVD from its PIRD-T record and quote the sentence that states the finding.
+- **Page numbers.** 90 of 313 quote and screenshot pairs showed different pages in the citation and in the screenshot filename. Since 2026-12-04 (JP) the citation gives the PDF page first (`PDF p. N`, with the printed page added after it where the paper prints one), so the citation and the screenshot agree; the earlier rule to cite only the printed page is replaced.
 - **Questions.** 22 of 26 LLM-drafted QUE titles were edited by the maintainer: mirrored author wording (15 style fixes), yes/no instead of "how well" (7), compound questions that needed splitting (4), titles too specific to the sample. Use the template table and keep the original wording as a quote.
 
 ### Numbers copied from PDFs (2026-11-17 audit of all 77 EVD pages)
@@ -144,11 +144,11 @@ Concrete mistakes that have happened before. Read this once before starting work
 - **Reading a table from extracted text.** Two-column PDF text interleaves columns, so a value lands in the wrong row or column (e.g. "Always Reject" took "Random Decision"'s value from the row above). Read the rendered page image.
 - **Filling gaps with plausible detail.** Agents added things the paper never says ("double-annotated", "McNemar test", "1,000-paper subset", "21 items retained"). If the paper does not state it, do not write it.
 - **Trusting the paper's prose over its table.** Papers contradict themselves (an "average" that is one dataset's score, a "best" model that is not best in the table). Cite the table and add a `PDF check` note.
-- **Page numbers.** Journal page numbers differ from PDF page numbers, preprints have none, and an agent's page count drifts by one. Cite the page printed on the PDF page and check it.
+- **Page numbers.** Journal page numbers differ from PDF page numbers, preprints have none, and an agent's page count drifts by one. Cite the PDF page first (JP, 2026-12-04), add the printed page where one exists, and check both against the page image.
 - **Attribution.** A value from one model, rater or condition credited to a neighbour (e.g. rater 1 vs rater 2, full paper vs selected sections). Check the row label of every value.
 - **Missing comparators.** Reporting only the row that supports the headline ("MultiVerS was best") without the row that contradicts it (GPT-4 higher on micro-F1).
 - **Version drift.** Pages built from arXiv v1 while the vault holds v3; every number differs. Keep and cite the exact version.
-- **Copies drift apart.** The GSheet, PICOST and the GitHub vault behind the live site each hold their own copy; fixing one does not fix the others.
+- **Copies drift apart.** The Google Sheet, the per-finding PIRD-T JSON (`sysrev/picost/`) and the GitHub vault behind the live site each have their own copy; fixing one does not fix the others.
 
 Prevention: Skill.md Step 6b (numeric audit). Full record: `pipeline/misc/evd-validation/2026-11-17-pdf-number-audit.md`.
 
@@ -166,7 +166,7 @@ Prevention: Skill.md Step 6b (numeric audit). Full record: `pipeline/misc/evd-va
 - **Items that are typically `➖` for non-clinical NLP papers:** 13 (ethical approval, no human subjects), 14d (registration, no clinical trial), 15 (patient/public involvement), 16a–c (patient/EHR flow). Mark explicitly — don't drop the rows.
 - **Item 17 (Performance) is per-EVD, not per-paper.** The source-file row reads `(per-EVD) — See each EVD's ## Other Notes`. Each EVD then carries the EVD-specific F1 / kappa / prevalence / etc. Do NOT duplicate item-17 numbers in the source file.
 
-### Screenshot pipeline
+### Screenshot pipeline (legacy, before 2026-11-28; current crops come from `write_src.py` and `lives_run.py`, which write them to `src-attachments/`)
 
 - **Never hand-write `> ![[<citekey>-{evd|clm|cvt|que}-...png]]` quote-region embeds.** The pipeline inserts them with canonical naming. Hand-writing them creates filename mismatches when the quote text moves to a different page.
 - **When rewriting a quote**, strip any existing `> ![[<citekey>-quote-...]]` or `> ![[<citekey>-{evd|clm|cvt|que}-...]]` line that immediately follows it BEFORE running the pipeline. The pipeline will re-insert with fresh canonical naming. Page-level table/figure embeds (`-tables-pN-X.png`, `-fig...-pN-X.png`) are manually authored and must be preserved.
@@ -174,7 +174,7 @@ Prevention: Skill.md Step 6b (numeric audit). Full record: `pipeline/misc/evd-va
 - **En-dash mangling** (`Human−AI` ≠ `Human-AI`) is a known PDF-extraction issue. When choosing an opening/closing match string, avoid words containing en-dashes — pick a unique phrase a few words later. The pipeline tolerates this for short quotes but Pass-1 full-segment match will fail on long quotes that contain en-dashes.
 - **Page-number citations in source articles can be wrong.** Sometimes a paper cites `p. 33` for content that's actually on a different page or doesn't exist (e.g., the Liu & Shah 2023 case). The pipeline searches all pages if the cited page misses, but if the quote isn't anywhere in the PDF the EVD just won't get a screenshot — fix the quote text or page citation manually.
 
-### Subagent batching (when scaling across many papers)
+### Subagent batching (when scaling across many papers; the screenshot rules here apply to the legacy pipeline only)
 
 - **Watchdog timeout is 10 min of no-progress.** Watch for: many tool calls, large PDFs read in one shot, exploratory `ls`/`grep`/`Read` after the work is done. Stalled agents are killed mid-stream.
 - **Reach 10-min timeout != lost work.** Failed agents often completed most of the writes. Before re-launching, check artifact state (`grep -l "updated: <today>"`, `wc -l sysrev/dgraph/source/@<citekey>.md`) — sometimes only the source-file table needs to be finished.
@@ -235,4 +235,4 @@ Provide a summary organized by node type:
 |      |            |      |          |            |
 
 > [!NOTE] Output Message
-> State the output directory and total node count by type — e.g., "Extracted 2 QUE, 5 EVD, 4 CLM, 6 CVT nodes (10 author-stated + 2 inferred) to `Evidence/DiscourseNodes/`. 23 PNGs in `attachments/`. Reverse-link pass + verbatim audit + readability pass + formality promotion run."
+> State the output directories and the node count by type, kept and left out of the MVP (for example "4 QUE, 9 EVD, 6 CLM, 5 CVT kept; 16 nodes left out"; the numbers are examples). Nodes go to `sysrev/dgraph/<type>/` and the SRC page to `sysrev/dgraph/source/`, and only after the five stops for a person (`Skill.md`, 4d). Crops are in `sysrev/dgraph/source/src-attachments/`. Say which of reverse links, verbatim audit, readability pass and formality promotion ran.

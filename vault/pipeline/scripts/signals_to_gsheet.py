@@ -48,7 +48,7 @@ for kind, title in (('TRIPOD', 'TRIPOD-LLM'), ('QUALITY', 'Quality appraisal')):
     ws = wb.create_sheet(title); ws.append(HEAD)
     for c in ws[1]: c.font = Font(bold=True); c.alignment = Alignment(wrap_text=True, vertical='top'); c.fill = PatternFill('solid', fgColor='D9EAD2')
     n = 0
-    for path in sorted(sc.SRC_DIR.glob('@*.md')):
+    for path in sorted(sc.SRC_DIR.glob('*.md')):
         if a.only and path.stem.lstrip('@') != a.only.lstrip('@'): continue
         for r in sc.source_rows(path):
             if r['kind'] != kind: continue

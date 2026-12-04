@@ -113,7 +113,7 @@ def process_file(path: Path) -> tuple[bool, str]:
 
 
 def main():
-    files = sorted(SOURCE_DIR.glob("@*.md"))
+    files = sorted(SOURCE_DIR.glob("*.md"))
     print(f"Processing {len(files)} source files...\n")
     changed = 0
     for f in files:

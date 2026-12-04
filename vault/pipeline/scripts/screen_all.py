@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Screen the whole Zotero library against the seed papers with three local embedding models (JP, 2026-11-25). Stages (each resumes):
+"""RETIRED per JP 2026-12-04: the three-embedding-model vote is no longer a current step; title-and-abstract screening is Sonnet 5.5 alone. The code is not deleted; where a script or the weekly update still calls it, switching that call to Sonnet 5.5 alone is not done yet (metaror_weekly.py is done).
+Screen the whole Zotero library against the seed papers with three local embedding models (JP, 2026-11-25). Stages (each resumes):
   prepare   de-duplicate every item (DOI, arXiv id, normalized title; version-like titles inside a block), choose the text to embed, record whether a PDF / HTML snapshot is on disk
   embed     embed the texts and the seed papers with each model; every text is cached by hash, so a rerun only does what is missing
   analyze   relevance to the seed and Include set, task-type categories (majority of 3 models), new categories, proxy-label accuracy, outputs for the sheet

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Candidate papers for the screening sheet (JP, 2026-11-30): new papers from Elicit and Undermind are screened with the three local embedding models and a majority vote, and the new rows go to the Google Sheet at the bottom of the tab of their source ("Candidates by source: <source>") for the Human Expert to label.
+"""RETIRED per JP 2026-12-04: the three-embedding-model vote (new candidates are now screened by Sonnet 5.5 alone, as metaror_weekly.py already does) is no longer a current step; title-and-abstract screening is Sonnet 5.5 alone. The code is not deleted; where a script or the weekly update still calls it, switching that call to Sonnet 5.5 alone is not done yet (metaror_weekly.py is done).
+Candidate papers for the screening sheet (JP, 2026-11-30): new papers from Elicit and Undermind are screened with the three local embedding models and a majority vote, and the new rows go to the Google Sheet at the bottom of the tab of their source ("Candidates by source: <source>") for the Human Expert to label.
 (The name says daily because it started as a daily job; the update now runs every Monday at 18:30, and once on 2026-11-30 at 14:00.)
 
   python3 daily_candidates.py plan                         print what to search this cycle as JSON: the Elicit searches (all four slots) and the Undermind searches, with the date to follow monitored Undermind searches from

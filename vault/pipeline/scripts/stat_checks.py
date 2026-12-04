@@ -323,7 +323,7 @@ def main():
         m, n = float(a.args[1]), int(a.args[2]); d = int(a.args[3]) if len(a.args) > 3 else len(a.args[1].split('.')[1])
         print(f"mean {m} n {n}: {'consistent' if grim_ok(m, n, d) else 'NOT possible with whole-number data'}" + ('' if 10 ** d > n else ' (n is large for this many decimals, so the test cannot fail)')); return
     out = Path(a.outdir); out.mkdir(parents=True, exist_ok=True); allrows = []; EFF_BY = {}
-    for p in sorted((VAULT / 'sysrev' / 'dgraph' / 'source').glob('@*.md')):
+    for p in sorted((VAULT / 'sysrev' / 'dgraph' / 'source').glob('*.md')):
         ck = p.stem
         if a.only and ck.lstrip('@') != a.only.lstrip('@'): continue
         pdf = pp.resolve_pdf(ck)

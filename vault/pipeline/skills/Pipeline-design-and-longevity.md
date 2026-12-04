@@ -3,6 +3,7 @@ type: reflection
 title: Pipeline design and longevity
 author: Claude (Sonnet 5.5), for Jay Patel (JP)
 written: 2026-11-25
+updated: 2026-12-04
 status: living document; update it when a rule here changes
 ---
 
@@ -14,21 +15,24 @@ This page says how LIVES is put together so it can last for years, how to change
 
 Each layer changes at its own speed. Keep them separate and let changes flow downward only.
 
-1. **Data** (the vault): discourse-graph nodes in `sysrev/dgraph/`, PICOST records, screening data. Changes with every paper. Ground truth.
+1. **Data** (the vault): discourse-graph nodes in `sysrev/dgraph/`, PIRD-T records (in `sysrev/picost/`, a folder that keeps its old name), screening data. Changes with every paper. Ground truth.
 2. **Instructions**: `Skill.md` and its companions, node templates in `pipeline/templates/`, prompts in `pipeline/prompts/`. Changes when the method changes.
 3. **Configuration**: `pipeline/config/models.json` (models, prices, roles, origin policy) and `pipeline/config/pipeline.json` (limits, budgets, thresholds, ethics switches). Changes when a model, price or budget changes.
 4. **Code**: `pipeline/scripts/`. Reads layers 2 and 3, never hard-codes a model or a limit.
 5. **Apps**: the LIVES web app, the MkDocs render and the Google Sheets. Built from layer 1.
-6. **Records**: `pipeline/runs/` (call logs and manifests), `History.md`, `LOG.md`, the AI-use footers. Append only.
+6. **Records**: `pipeline/runs/` (call logs and manifests), `pipeline/logs/History.md`, `pipeline/logs/Log.md`, the AI-use footers. Append only. (`LOG.md` exists only in `pipeline/misc/evd-validation/`; `config/pipeline.json` still says "note in LOG.md" and means `logs/Log.md`.)
+7. **Weekly job and working files** (added 2026-12-04): the launchd plists in `pipeline/config/` (installed in `~/Library/LaunchAgents/`), the working folder `~/.cache/lives-bench/` (screening state, results, virtual environments) and `pipeline/SETUP.md`. The cache is not in the vault or the repository; it can be rebuilt but slowly.
 
 ## 2. How to change each thing
 
 | To change | Edit | Then |
 |---|---|---|
 | A model for one job | the role in `models.json` | `python3 pipeline/scripts/selftest.py` |
-| A model's price | its entry in `models.json` (add the source and date) | selftest; note it in `LOG.md` |
+| A model's price | its entry in `models.json` (add the source and date) | selftest; note it in `logs/Log.md` |
 | Add a provider | a route in `llm_batch.py`, an entry in `models.json` | selftest, then one cheap live call |
-| A budget or limit | `pipeline.json` and a note in `LOG.md` | selftest |
+| A budget or limit | `pipeline.json` and a note in `logs/Log.md` | selftest |
+| The search start date | `config/boolean_searches.json` (`start_date`), `config/screening_queries.json` (`minYear`, `published_from`), the Skill text and the Search log notes, all together | note the date and who set it in `logs/Log.md` (the start date is 2023-01-01 since 2026-12-04) |
+| The title-and-abstract screening model | the prompt `config/sonnet_screen_prompt_2026-12-03.txt` and the script that submits the batch (`sonnet_new_prompt_run.py`); Sonnet 5.5 alone since 2026-12-04 | one labelled-set check (recall and precision against JP's labels) before the weekly job uses it |
 | A Python package | `requirements.txt` | selftest; run one cheap live call |
 | A prompt | save a **new version file** (`picost-v4.md`), point the stage at it | never edit a used prompt: old runs and benchmarks point at it |
 | A Skill rule | the Skill file | add a line to `History.md`; update the related prompt |
@@ -43,10 +47,10 @@ Each layer changes at its own speed. Keep them separate and let changes flow dow
 2. Point the role at it.
 3. Run `selftest.py`. It checks the price, the route and the origin policy.
 4. Run one dry run (`lives_run.py ... --dry-run`) to see the new cost estimate.
-5. Run one cheap live paper before a batch. Record what happened in `LOG.md`.
+5. Run one cheap live paper before a batch. Record what happened in `logs/Log.md`.
 
 ### Fork for another review topic
-1. Replace the seed set (`pipeline/screening/shared/`) and the research questions.
+1. Replace the seed set and the research questions. Seeds live in two places: `pipeline/config/seed_abstracts.json` (25 abstracts on 2026-12-04, used for screening; a new seed paper needs its abstract added there) and the PDFs in `sysrev/dgraph/source/pdfs/seed-papers/`; `pipeline/screening/shared/` holds the task groups.
 2. Replace the category names and task types, and the quality signals if the field needs others.
 3. Keep `models.json` and `pipeline.json`, and set your own keys and caps.
 4. Rewrite the node examples in `Skill-templates.md` for your field.
@@ -68,7 +72,7 @@ Each layer changes at its own speed. Keep them separate and let changes flow dow
 - **Pin and record.** Packages are pinned. Every run's manifest stores script and prompt hashes, package versions and model ids with dates. A result can be explained years later.
 - **Freeze benchmarks.** The Stage II snapshot (inputs, prompts, models, outputs, labels) is never edited, so open models can be compared against it later (`Open-model-benchmark-spec.md`).
 - **Expect API drift.** Model names, prices and parameters change. The self-test and one live call catch most breakage. The registry holds the price source and the date, so a stale price is visible.
-- **Expect link rot.** Papers are identified by DOI and PDF hash. Supplements are saved locally.
+- **Expect link rot.** Papers are identified by DOI and PDF hash. Supplements are saved locally, next to each report, and `find_supp_mat.py` records each file's source URL in `~/.cache/lives-bench/screening/supp_mat/supp_files.csv`. PDFs and supplements are never committed, so the vault folders are the only copy; whether a backup outside git exists is UNVERIFIED, so ask JP.
 - **Keep a degraded mode.** If API money runs out, screening still runs locally and humans can extract by hand with the same templates. Open models are the long-term fallback.
 
 ## 5. Robustness across budgets
@@ -83,7 +87,7 @@ Each layer changes at its own speed. Keep them separate and let changes flow dow
 
 - **Human in the loop.** Nothing enters the vault without a person's spot check. The footer on every page names the models and the human check.
 - **Disclosure.** The GAMER answers (`AI-disclosure.md`), `model-history.md` and per-call logs say what AI did.
-- **Privacy and rights.** PDFs, local paths and keys never go to the public repository, and abstracts do not either, except the whole-library screening table that JP asked to keep in the repository (2026-11-26). Only short verbatim spans are quoted. Downloads are limited to freely available files, listed in chat, and never bypass a paywall or login. Uploaded files are deleted from provider storage at the end of a run.
+- **Privacy and rights.** PDFs, API keys and local paths never go to the public repository. Abstracts and labels may be in the repository (JP, 2026-12-04; the Google Sheets backup with abstracts is in `pipeline/screening/2026-12-04_gsheet-backup/`). Only short verbatim spans are quoted. Downloads are limited to freely available files, listed in chat, and never bypass a paywall or login. Uploaded files are deleted from provider storage at the end of a run.
 - **Model origin.** Hosted APIs only from allowed countries (the policy is in `models.json` and enforced in code). Open-weight models may run locally from any country.
 - **Fairness and uncertainty.** Report accuracy against human labels with ranges. Models are benchmarks, not authorities.
 - **Environmental cost.** Prefer local and small models where accuracy allows. Report time and cost per paper.
@@ -92,7 +96,7 @@ Each layer changes at its own speed. Keep them separate and let changes flow dow
 
 - One model registry and one limits file replaced constants scattered through scripts.
 - The origin policy is enforced in code, not only written down.
-- `selftest.py` checks 36 things offline, for free.
+- `selftest.py` checks many things offline, for free (36 on 2026-11-25; 157 passed in the Log entry of 2026-11-30, so use the latest Log line for the count).
 - Packages are pinned and the keys are listed in `.env.example`.
 - Prompts are versioned files; runs record their hashes.
 - Uploaded provider files are cleaned up automatically.
@@ -100,8 +104,8 @@ Each layer changes at its own speed. Keep them separate and let changes flow dow
 ## 8. Weak points that remain, most serious first
 
 1. **The vault has no version control.** It is the ground truth, but only the repository copy has history. During this session a bad edit damaged a script and the only good copy was the last push. Recommendation: put the vault under git (for example with the Obsidian Git plugin) or take scheduled snapshots, and push often.
-2. **No automated tests in CI.** GitHub Actions is locked by a billing issue. Until it is fixed, run `selftest.py` before every pull request.
-3. **`Skill.md` is too long.** It mixes rules, history and decisions. Split it into a short core plus modules, and move dated decisions to `History.md`.
+2. **Automated tests in CI (status UNVERIFIED).** On 2026-11-25 GitHub Actions was locked by a billing issue; the Log does not say whether that was fixed. Run `selftest.py` before every pull request either way.
+3. **`Skill.md` is too long.** It mixes rules, history and decisions (349 lines on 2026-12-04, many of them dated decision blocks). Split it into a short core plus modules, and move dated decisions to `History.md`; start with the dated blocks in the sections on screening, candidate updates and Boolean searches.
 4. **Docs repeat model names.** A model swap needs edits in several documents. Generate the model tables in `Tools-and-Models.md` from `models.json`.
 5. **Single maintainer.** Add `CONTRIBUTING.md`, a five-minute quickstart, sample data and a license note so others can start.
 6. **The web app depends on the vault format.** Add a small contract test (a fixture vault and the expected graph) so a template change cannot silently break the site.

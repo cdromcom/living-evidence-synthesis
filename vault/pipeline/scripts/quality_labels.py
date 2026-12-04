@@ -11,7 +11,7 @@ VAULT = Path(os.environ.get('LIVES_VAULT') or Path(__file__).resolve().parents[2
 REG = json.loads((VAULT / 'pipeline/templates/quality-signal-labels.json').read_text(encoding='utf-8'))['rows']
 NAMES = {n.lower(): r for r in REG for n in [r['label'], *r['aliases']]}
 ROW = re.compile(r'^(\|\s*)\*\*([^*|]+?)\*\*(\s*:)', re.M)
-def pages(): return sorted((VAULT / 'sysrev/dgraph/source').glob('@*.md'))
+def pages(): return sorted((VAULT / 'sysrev/dgraph/source').glob('*.md'))
 def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else 'list'
     if cmd == 'list':

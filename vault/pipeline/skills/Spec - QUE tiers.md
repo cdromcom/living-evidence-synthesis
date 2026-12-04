@@ -1,13 +1,14 @@
 ---
 type: template-spec
 title: QUE tiers (primary, secondary, tertiary)
-status: applied to the four pilot papers on 2026-11-30 (JP: show only primary questions in the MVP)
+status: applied to the four pilot papers on 2026-11-30 (JP: show only primary questions in the MVP); 22 questions, 18 primary and 4 secondary, in `config/que_tiers.json`
 written: 2026-11-29
+updated: 2026-12-04
 ---
 
 # QUE tiers: primary, secondary, tertiary (prototype, JP's idea of 2026-11-29)
 
-Every question taken from a paper (QUE) carries one tier. The tier says how directly the question answers part of the **overarching research question** (the page in `sysrev/indexes/`; its PICOST table is in `pipeline/provenance/overarching-rq.json`). It mirrors `Spec - EVD tiers.md`: the same three words, decided against the same fixed target.
+Every question taken from a paper (QUE) carries one tier. The tier says how directly the question answers part of the **overarching research question** (the page in `sysrev/indexes/`; its table is in `pipeline/provenance/overarching-rq.json`, which still holds the PICOST letters P, I, C, O, S, T. JP decided on 2026-12-04 that the overarching question may be written in PIRD-T and the extraction schema is PIRD-T; a side-by-side draft is in `PROPOSAL - overarching RQ in PIRD-T (for JP review).md`, and the JSON is not changed until JP approves it. The tests below keep the PICOST letters until then). It mirrors `Spec - EVD tiers.md`: the same three words, decided against the same fixed target.
 
 | Tier | Test (all must be true) | Typical question | Links up |
 |---|---|---|---|
@@ -29,7 +30,8 @@ Every question taken from a paper (QUE) carries one tier. The tier says how dire
 ## Prompt test (JP asked on 2026-11-30 whether a justification improves accuracy)
 Both prompts ask for a reason. In `que-tier-v1` the answer lists the tier first and the reason after it; in `que-tier-v2` the reason (what the question measures, which cell of the overarching question it fills, whether it explains a primary answer) is written first and the tier follows from it. Test: 22 questions of the four pilot papers, tiers confirmed by JP as the reference, Sonnet 5.5 (medium) in batch mode, two repeats of each prompt (4 batches, about $0.02 in all). v1: 19 of 22 tiers the same as JP's in both repeats (86%); v2: 21 of 22 in both repeats (95%). The primary versus not-primary decision, which decides what is shown, had the same counts. The differences are Tyser Q-Q2 and Q-Q3 (v1 called both tertiary; v2 called them primary, as JP did) and Woelfle Q-Q2 (both prompts: secondary, JP: primary). Only 22 questions from 4 papers, the same questions in both arms, and JP set the Tyser tiers after reading an earlier proposal, so this is a small test, not a measurement of accuracy. `que_tier.py` uses v2. The test ran at medium effort; since 30 Nov (JP: accuracy is paramount) the role `question_tier` runs at high effort, and the output limit was raised from 4,000 to 16,000 tokens for the extra thinking. The high-effort result has not been measured.
 
-## Proposal for the 19 questions now in the vault (not applied; for JP to confirm)
+## Proposal for the 19 questions (history; superseded 2026-11-30)
+The tiers in force are in `config/que_tiers.json`, confirmed by JP on 2026-11-30: 22 questions of the four pilot papers, 18 primary and 4 secondary (counted from the file on 2026-12-04). Tyser Q-Q2 and Q-Q3 are primary (Log 2026-11-30). The vault has 15 QUE pages. The table below is the earlier proposal, kept as history.
 
 | Question | Tier | Reason |
 |---|---|---|
@@ -53,9 +55,9 @@ Both prompts ask for a reason. In `que-tier-v1` the answer lists the tier first 
 | Tyser Q-Q3 predicting which review people prefer | secondary | same: evaluates the judge (supports Tyser Q-Q1) |
 | Tyser Q-Q7 users' ratings of LLM reviews | secondary | acceptance by users, qualifies the quality answer (supports Tyser Q-Q1) |
 
-Result: 13 primary, 6 secondary, 0 tertiary. No question is tertiary yet; the tier is kept as the place for left-overs and out-of-scope questions, and for the 23 older questions in the vault once they are rebuilt.
+History result of the proposal: 13 primary, 6 secondary, 0 tertiary. No question is tertiary yet; the tier is kept as the place for left-overs and out-of-scope questions, and for the 23 older questions in the vault once they are rebuilt.
 
 ## Open points for JP
-- **Is "judge" quality secondary?** Tyser Q-Q2 and Q-Q3 ask how well an LLM judges reviews. If judging reviews counts as evaluating scholarly work, they are primary.
+- **Is "judge" quality secondary?** Closed 2026-11-30: JP made Tyser Q-Q2 and Q-Q3 primary.
 - **Cost and speed:** no current question asks about cost or speed on its own (Woelfle's cost and run-time evidence has no question). A primary "cost and speed" question per paper type may be missing from the vault.
-- **Merged questions:** the tier of a merged question is the highest tier of its members.
+- **Merged questions:** an earlier rule said the tier of a merged question is the highest tier of its members. No "highest" logic was found in `que_tier.py`, `que_scope.py` or `question_merges.py` (other files not searched), so the rule is not implemented. Implement it or delete it; JP decides.

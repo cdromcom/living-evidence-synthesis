@@ -3,50 +3,52 @@ page_type: reference
 created: 2026-11-24
 ---
 
-# Vault structure (moved out of Skill.md on 2026-11-24)
+# Vault structure (moved out of Skill.md on 2026-11-24; tree checked against the folders on 2026-12-04)
 
-Full folder tree and file-format notes for the vault. `Skill.md` keeps a short summary.
+Full folder tree and file-format notes for the vault. `Skill.md` keeps a short summary. Update the date above and add a line to `History.md` whenever the tree changes (it changed on 2026-11-25, 2026-11-28, 2026-11-29, 2026-11-30 and 2026-12-04).
 
 ```
 living-synthesis/
-├── Welcome.md                      # Vault overview for novices (the only file at the root)
+├── Welcome.md, TODO-JP.md          # Vault overview for novices; JP's open tasks (read TODO-JP.md first when resuming)
 ├── sysrev/                         # The systematic-review content
-│   ├── questions/                  # QUE nodes (one .md per research question; attachments/ holds its crops)
-│   ├── claims/                     # CLM nodes (one .md per claim)
-│   ├── evidence/
-│   │   ├── EVD - ... .md           # EVD nodes (one .md per finding)
-│   │   └── Attachments/            # All PNGs (figure/table pages + quote crops)
-│   ├── caveats/                    # CVT nodes (one .md per limitation)
-│   ├── source/
-│   │   ├── @<citekey>.md           # Bibliographic source notes (one per paper)
-│   │   └── pdfs/                   # Original PDFs (+ Archive - superseded versions)
-│   ├── picost/                     # PICOST records (JSON, one per finding)
-│   ├── indexes/                    # dgraph.md (central nested index), DGRAPH-TABLE.md, Review-Arena.md, ESS - Demo.md, ESS.base, EvidencePattern Nodes.base
-│   ├── reference/                  # BenchmarkLLM.md, Class-Imbalance-Text-Classification.md, paraphrase_audit_<date>.tsv (latest verbatim-audit report)
-│   └── Clippings/                  # Web clipper inbox (local vault only)
-├── pipeline/                       # Meta content about how the review is built and published
-│   ├── skills/                     # Skill.md, Skill-controls.md, Skill-references.md, Skill-synthesis.md, Skill-templates.md, Tools-and-Models.md, Quality-signals-spec.md, Review-sheets-spec.md, TIPS.md
-│   ├── templates/                  # T - <NodeType>.md templates; the spec Spec - EVD tiers.md is in skills/ (primary, secondary, tertiary spec); quality-signal-labels.json (names of the Quality signal rows)
-│   ├── screening/                  # Screening runs (README, metadata-only data per run; shared/ seed papers and category names); abstracts and local paths stay out
+│   ├── dgraph/
+│   │   ├── questions/              # QUE nodes (one .md per research question; attachments/ holds its crops)
+│   │   ├── claims/                 # CLM nodes
+│   │   ├── evidence/               # EVD nodes (EVD - <headline>.md)
+│   │   ├── caveats/                # CVT nodes
+│   │   ├── source/
+│   │   │   ├── <citekey>.md        # SRC notes, one per paper (no @ in the file name)
+│   │   │   ├── src-attachments/    # table, figure and quote crops written by write_src.py
+│   │   │   ├── src-audits/         # audit files written by write_src.py
+│   │   │   └── pdfs/               # PDFs and supplementary files (gitignored; never committed)
+│   │   │       ├── seed-papers/            # seed-paper reports (with Archive - superseded versions/)
+│   │   │       ├── off-shoot-papers/       # reports found by the searches (with word-originals/)
+│   │   │       └── archived-db2023/        # reports set aside after screening; scripts skip it
+│   │   └── archive/<date>-<label>/ # older node sets with manifest.json; not read as live nodes
+│   ├── picost/                     # per-finding JSON records (EVD-nnn.json). The folder keeps the old name; the method is PIRD-T since 2026-12-04 and SCHEMA.md still describes PICOST 1.0 until it is rewritten
+│   ├── indexes/                    # dgraph.md, DGRAPH-TABLE.md, Review-Arena.md, ESS - Demo.md, ESS.base, and the page of the overarching QUE (EvidencePattern Nodes.base was archived on 2026-11-25)
+│   └── reference/                  # BenchmarkLLM.md, Class-Imbalance-Text-Classification.md, paraphrase_audit_<date>.tsv
+├── pipeline/                       # How the review is built and published
+│   ├── SETUP.md                    # setup page: read it first (folders, software, keys, browser settings)
+│   ├── requirements.txt, requirements-screening.txt
+│   ├── skills/                     # Skill.md, Skill-controls.md, Skill-references.md, Skill-synthesis.md, Skill-templates.md, Tools-and-Models.md, Quality-signals-spec.md, Review-sheets-spec.md, Pipeline-design-and-longevity.md, Vault-structure.md, Spec - citation chasing.md, Spec - EVD tiers.md, Spec - QUE tiers.md, Search proposal - Boolean strings v4 (2026-12-01).md, TIPS.md
+│   ├── config/                     # models.json, pipeline.json, que_tiers.json, seed_abstracts.json (25 seeds), screening_queries.json, boolean_searches.json, sonnet_screen_prompt_2026-12-03.txt, launchd plists
+│   ├── docs/                       # LOG-Screening.md, lives-dp-explorer.html, screening/ingest-checklist.md, search strings
+│   ├── templates/                  # T - <NodeType>.md templates; quality-signal-labels.json
+│   ├── screening/                  # README, shared/ (task groups), per-run screening data, 2026-12-04_gsheet-backup/ (CSV of the Google Sheets, abstracts included), and arxiv-metadata-oai-snapshot.json (5.7 GB; belongs in ~/.cache/lives-bench/screening/)
 │   ├── prompts/                    # Versioned prompts the pipeline sends to models (committed before use)
-│   ├── runs/                       # One folder per model run: calls.jsonl and each unedited response; batch runs of lives_run.py add manifest.json, per-paper picost.json, review.md, highlights and review.xlsx (local only; ledger.jsonl)
-│   ├── provenance/                 # AI-disclosure.md (GAMER answers), model-history.md
-│   ├── design/                     # LIVES-design-spec.md (design and development spec for the web app)
+│   ├── runs/                       # One folder per model run (local only)
+│   ├── provenance/                 # AI-disclosure.md, model-history.md, provenance scripts' stores and the citekey cache
+│   ├── design/                     # LIVES-design-spec.md
 │   ├── scripts/                    # Helper scripts (see pipeline/scripts/README.md)
-│   ├── logs/                       # History.md (chronological change log, newest first), Log.md (session-log scratch)
-│   ├── legal/                      # LICENSE-CONTENT.md
-│   ├── misc/                       # evd-validation/ (LOG.md, TODO.md, audits, stat-checks, embedding-candidates), prompt logs, skill backups
-│   │   ├── prompts/                # Originating user prompts for generated docs
-│   │   └── scripts/                # Helper scripts (older copy)
+│   ├── apps-script/                # Google Apps Script files
+│   ├── logs/                       # History.md (chronological change log, newest first), Log.md (session log)
+│   ├── legal/                      # LICENSE-CONTENT.md, PERMISSIONS.md
+│   ├── misc/                       # evd-validation/ (LOG.md, TODO.md, audits), archive/ (EP nodes, open-model benchmark), prompt logs, skill backups
 │   └── public/                     # Sidecar: public-facing MkDocs Material site (local vault only)
-│       ├── mkdocs.yml              # MkDocs config (docs_dir → vault root, site_dir → outside vault)
-│       ├── hooks/                  # Build-time Python hooks (rigor_badges, leaderboard, bases, wikilinks)
-│       ├── assets/                 # CSS + JS (extra.css, badges.css, leaderboard.css, sortable.js)
-│       ├── README.md               # Public-render quickstart
-│       └── .venv/                  # Python venv (mkdocs + plugins; not committed)
-└── .obsidian/
-    └── snippets/
-        └── wide-tables.css         # Obsidian-only CSS snippet for full-width leaderboard pages
+│       ├── mkdocs.yml, hooks/, assets/, README.md, .venv/ (not committed)
+└── .obsidian/snippets/wide-tables.css
+Outside the vault: ~/.cache/lives-bench/ (working files, screening state, virtual environments)  ~/.config/lives-ai-raters/.env (keys)
 ```
 
 > **Build output** was originally intended to live at `../living-synthesis-site/`
@@ -101,6 +103,8 @@ living-synthesis/
 > Openness/Integrity check), treat the graph view's filter as a required
 > update alongside the node-detail chips and the `/quality` table, not an
 > optional one — the three currently have to be kept in sync by hand.
+
+> **Current Pangram rule (JP, 2026-12-04; replaces the two triggers below).** Use Pangram 4.1 on all text (abstracts and full PDFs), only when JP approves it, per batch (`Skill-controls.md`). `provenance/ai_writing.py` stores the Pangram result per paper. The August 2026 notes below (this one and the notes after it) describe the `living-synthesis-site` copy and are kept as dated history; the counts (16 of 27 sources) are from 2026-08.
 
 > **New Integrity check (2026-08): AI Writing Check, with two triggers.**
 > Run an independent AI-text-detection recheck of a source's own prose via

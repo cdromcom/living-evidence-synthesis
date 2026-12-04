@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Title-and-abstract checklist screen with Claude Haiku 5.5 (batch API) for the 4,564 new arXiv records of 2026-12-02 (JP, 2026-12-02).
+"""RETIRED per JP 2026-12-04: Haiku screening is no longer a current step; title-and-abstract screening is Sonnet 5.5 alone. The code is not deleted; where a script or the weekly update still calls it, switching that call to Sonnet 5.5 alone is not done yet (metaror_weekly.py is done).
+Title-and-abstract checklist screen with Claude Haiku 5.5 (batch API) for the 4,564 new arXiv records of 2026-12-02 (JP, 2026-12-02).
 
   python3 llm_abstract_screen.py build     writes the request list to ~/.cache/lives-bench/screening/llm_abstract_arxiv/requests.json and prints the count and the estimated batch cost
   python3 llm_abstract_screen.py smoke     20 records through the standard (non-batch) mode: checks that the answers parse
