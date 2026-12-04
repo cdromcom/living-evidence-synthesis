@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
-"""Candidate papers for the screening sheet (JP, 2026-11-30): new papers from Elicit and Undermind are screened with the three local embedding models and a majority vote, and one color-coded tab per update goes to the Google Sheet for the Human Expert to label.
+"""Candidate papers for the screening sheet (JP, 2026-11-30): new papers from Elicit and Undermind are screened with the three local embedding models and a majority vote, and the new rows go to the Google Sheet at the bottom of the tab of their source ("Candidates by source: <source>") for the Human Expert to label.
 (The name says daily because it started as a daily job; the update now runs every Monday at 18:30, and once on 2026-11-30 at 14:00.)
 
   python3 daily_candidates.py plan                         print what to search this cycle as JSON: the Elicit searches (all four slots) and the Undermind searches, with the date to follow monitored Undermind searches from
   python3 daily_candidates.py init CSV                     mark the papers of an earlier candidate file (and the seed papers) as seen
   python3 daily_candidates.py ingest RESULT [--query-id ID] [--source elicit|undermind]   RESULT is a search result file (Elicit JSON {"papers": [...]}, or an Undermind text result); new papers are scored and written to rows_<stamp>.json
   python3 daily_candidates.py adddois STAMP FILE           fill DOIs and links into a rows file from an Undermind get_paper_info answer ("[Key] - DOI: ..." lines)
-  python3 daily_candidates.py package [--title TITLE]      all unsent rows files become one workbook with one color-coded tab (include light green, maybe light gray, exclude light red); prints its path, sha256, tab title and the Analysis row
+  python3 daily_candidates.py package [--title TITLE]      all rows files that are waiting for a tab (state key waiting_for_tab) become one workbook with one sheet per source tab (rows appended at the bottom of 'Candidates by source: <source>', duplicates as Decision 'duplicate'; the sheet colors them by Decision); prints its path, sha256 and the appends
   python3 daily_candidates.py confirm-all                  the packaged rows are in the sheet; they count as sent
-  python3 daily_candidates.py status | unsent
+  python3 daily_candidates.py status | waiting-for-tab
 
 Scoring (screen_papers.py): each model's similarity to the nearest seed paper of the vault, thresholds from the seeds, 2 of 3 votes = include, 1 = maybe, 0 = exclude. Papers already seen (same DOI or same normalized title) are dropped.
 The tab has every decision (include, maybe, exclude), the full abstract, and the yellow columns JP: relevant? (yes/no) and JP: note; every header has a hover note. The Analysis tab (section E) counts the labels of every candidate tab.
@@ -17,7 +17,7 @@ import contextlib, csv, fcntl, hashlib, json, os, re, sys
 from datetime import datetime, timedelta
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import screen_papers as SP, citekey_resolver as CR, config as C
+import screen_papers as SP, citekey_resolver as CR, config as C, screen_rules as SR
 from rapidfuzz import process as _rfp, fuzz as _rff
 class RF: process = _rfp; fuzz = _rff
 
@@ -46,7 +46,9 @@ def locked():
 
 
 def load_state():
-    return json.loads(STATE.read_text(encoding='utf-8')) if STATE.exists() else {'seen': {}, 'unsent': [], 'runs': [], 'last_update': None}
+    st = json.loads(STATE.read_text(encoding='utf-8')) if STATE.exists() else {'seen': {}, 'waiting_for_tab': [], 'runs': [], 'last_update': None}
+    if 'unsent' in st: st['waiting_for_tab'] = st.pop('unsent') + st.get('waiting_for_tab', [])   # old name of the list (renamed 2026-12-01)
+    return st
 
 
 def save_state(s):
@@ -67,11 +69,11 @@ def seeds():
 def plan():
     q = json.loads((C.CFG / 'screening_queries.json').read_text(encoding='utf-8')); st = load_state(); since = st.get('last_update') or (datetime.now() - timedelta(days=7)).strftime('%Y-%m-%d')
     el = [{'id': s['id'], 'label': s['label'], 'query': s['query'], 'filters': s.get('filters') or {}, 'maxResults': q.get('max_results', 100)} for s in q['slots']]
-    ext = not st.get('ext_2020_22_done')   # one-off extension: the same searches for 2020 to 2022 only (the earlier searches began at 2023)
+    ext = False   # 2020-22 extension dropped 2026-12-01 (JP: only 2023-onward models are in scope)
     if ext:
         el += [{**e, 'id': e['id'] + '-2020-22', 'filters': {**e['filters'], 'minYear': 2020, 'maxYear': 2022}} for e in el]; st['ext_pending'] = True; save_state(st)
     return {'extension_2020_22': ext, 'elicit': el,
-            'undermind': {'workspace_id': q['undermind']['workspace_id'], 'searches': [{'id': s['id'], 'label': s['label'], 'sample_abstract': s['sample_abstract'], 'published_from': s.get('published_from', '2020')} for s in q['undermind']['slots']] + ([{'id': s['id'] + '-2020-22', 'label': s['label'] + ' (2020 to 2022 only)', 'sample_abstract': s['sample_abstract'], 'published_from': '2020', 'published_until': '2022'} for s in q['undermind']['slots']] if ext else []),
+            'undermind': {'workspace_id': q['undermind']['workspace_id'], 'searches': [{'id': s['id'], 'label': s['label'], 'sample_abstract': s['sample_abstract'], 'published_from': s.get('published_from', '2023')} for s in q['undermind']['slots']] + ([{'id': s['id'] + '-2020-22', 'label': s['label'] + ' (2020 to 2022 only)', 'sample_abstract': s['sample_abstract'], 'published_from': '2020', 'published_until': '2022'} for s in q['undermind']['slots']] if ext else []),
                           'pages': q['undermind'].get('pages', [0, 50]), 'follow_deep_searches': q['undermind'].get('follow_deep_searches', []), 'since': since}}
 
 
@@ -129,7 +131,7 @@ def score_rows(new, src, query_id, now):
     """Screens papers with the three models; returns (rows, counts, cite keys that need a DOI)."""
     sd = seeds(); rows = []; cnt = {'include': 0, 'maybe': 0, 'exclude': 0}; need = []
     if new:
-        texts = [SP.text_of(p['title'], p.get('abstract') or '') for p in new]; res, th, _ = SP.score(texts, [SP.text_of(s['title'], s['abstract']) for s in sd])
+        texts = [SP.text_of(p['title'], p.get('abstract') or '') for p in new]; res, th, _ = SP.score(texts, [SP.seed_text(s) for s in sd])
         for p, r in zip(new, res):
             nn = max(set(r['nearest'].values()), key=list(r['nearest'].values()).count); cnt[r['decision']] += 1; au = p.get('authors') or ''
             if isinstance(au, list): au = ', '.join(au)
@@ -147,7 +149,7 @@ def ingest(result, query_id='', source=None, defer=False):
 
 def _ingest(result, query_id='', source=None, defer=False):
     src, ps = read_result(result); src = source or src; st = load_state(); now = datetime.now(); stamp = now.strftime('%Y%m%d_%H%M%S'); new = []; dup = 0
-    while (DIR / f'rows_{stamp}.json').exists() or stamp in st['unsent']: stamp = (datetime.strptime(stamp, '%Y%m%d_%H%M%S') + timedelta(seconds=1)).strftime('%Y%m%d_%H%M%S')   # one file per ingest, even within the same second
+    while (DIR / f'rows_{stamp}.json').exists() or stamp in st['waiting_for_tab']: stamp = (datetime.strptime(stamp, '%Y%m%d_%H%M%S') + timedelta(seconds=1)).strftime('%Y%m%d_%H%M%S')   # one file per ingest, even within the same second
     dups = []; titles = [k[6:] for k in st['seen'] if k.startswith('title:')]; day = now.strftime('%Y-%m-%d'); label = f"{(source or src).capitalize()}: {query_id}"
     for p in ps:
         if not (p.get('title') or '').strip(): continue
@@ -168,7 +170,7 @@ def _ingest(result, query_id='', source=None, defer=False):
     else: rows, cnt, need = score_rows(new, src, query_id, now)
     DIR.mkdir(parents=True, exist_ok=True); out = DIR / f'rows_{stamp}.json'
     write_rows(out, stamp, HEAD, rows, {'source': src, 'query': query_id, 'papers_in_result': len(ps), 'already_seen': dup, 'new': len(new), **cnt, **({'deferred': len(new)} if defer else {})}, need, dups)
-    st['unsent'].append(stamp); st['runs'].append({'stamp': stamp, 'source': src, 'query': query_id, 'in_result': len(ps), 'new': len(new), **cnt}); save_state(st)
+    st['waiting_for_tab'].append(stamp); st['runs'].append({'stamp': stamp, 'source': src, 'query': query_id, 'in_result': len(ps), 'new': len(new), **cnt}); save_state(st)
     with open(DIR / 'log.txt', 'a', encoding='utf-8') as f: f.write(f"{now.isoformat(timespec='seconds')} {src} {query_id}: {len(ps)} in result, {dup} seen, {len(new)} new (include {cnt['include']}, maybe {cnt['maybe']}, exclude {cnt['exclude']}); {out.name}\n")
     print(json.dumps({'rows_file': str(out), 'stamp': stamp, 'source': src, 'in_result': len(ps), 'already_seen': dup, 'new': len(new), 'need_doi_keys': need, **cnt}))
 
@@ -191,15 +193,16 @@ def screen_pending(n=1000):
         stamps.append(stamp); done += len(ps)
         with open(DIR / 'log.txt', 'a', encoding='utf-8') as f: f.write(f"{now.isoformat(timespec='seconds')} {src} {query_id}: screened {len(ps)} deferred (include {cnt['include']}, maybe {cnt['maybe']}, exclude {cnt['exclude']}); {out.name}\n")
     with locked():
-        st = load_state(); st['unsent'] += stamps; save_state(st); inf.unlink(missing_ok=True)
+        st = load_state(); st['waiting_for_tab'] += stamps; save_state(st); inf.unlink(missing_ok=True)
         left = sum(1 for l in pf.read_text(encoding='utf-8').splitlines() if l.strip()) if pf.exists() else 0
     print(json.dumps({'screened': done, 'pending_left': left})); return left
 
 
-def rescore_two_model():
-    """Rows files that were screened with fewer than three models (a 'not run' vote) are screened again with all three models, in place."""
+def rescore_two_model(only=None):
+    """Rows files that were screened with fewer than three models (a 'not run' vote) are screened again with all three models, in place. `only` (file names) limits it to those files."""
     n = 0
     for f in sorted(DIR.glob('rows_*.json')):
+        if only and f.name not in only: continue
         d = json.loads(f.read_text(encoding='utf-8'))
         if not d['summary'].get('screened') or not any('not run' in r[8:11] for r in d['rows']): continue
         ps = [{'title': r[5], 'abstract': r[16], 'doi': r[12], 'authors': r[15], 'year': r[6], 'venue': r[13], 'urls': r[14], 'source_id': r[17]} for r in d['rows']]
@@ -244,42 +247,52 @@ def dedupe_rows(rows):
     return kept, dups
 
 
+SOURCE_TAB = {'elicit': 'Elicit and Undermind', 'undermind': 'Elicit and Undermind', 'pubmed': 'PubMed', 'epmc': 'Europe PMC', 'arxiv': 'arXiv', 'acl': 'databases 2023+', 'openalex': 'databases 2023+'}
+TAB_PREFIX = 'Candidates by source: '   # since 2026-12-04 one tab per source holds every update; the weekly rows are added at the bottom (JP)
+HEADS = json.loads((Path(__file__).resolve().parent.parent / 'config/candidates-by-source-heads.json').read_text(encoding='utf-8'))
+DUP_HEAD = ['Date added', 'Source and search', 'Title', 'DOI', 'Why it is a duplicate', 'First seen', 'Matched record (title start or DOI)']
+col_letter = lambda i: (chr(64 + i // 26) if i >= 26 else '') + chr(65 + i % 26)
+
+
+def tab_rows(tab, cand, dups, merged_from, seed_hit):
+    """Rows of one source tab in the column layout of that tab (names in config/candidates-by-source-heads.json). Candidate rows keep their Decision; duplicates get Decision 'duplicate' (colored dark gray by the sheet's rule);
+    seed papers get the seed label in Decision and in the JP column. Columns the weekly rows do not have (Haiku, Sonnet, ...) stay blank."""
+    H = HEADS[tab]; ix = {h: i for i, h in enumerate(H)}; jp = next(i for i, h in enumerate(H) if h.startswith('JP: relevant')); out = []
+    for n, r in enumerate(cand):
+        o = [''] * len(H)
+        for h, v in zip(HEAD, r):
+            if h in ix: o[ix[h]] = v
+        if n in seed_hit: o[ix['Decision']] = o[jp] = SR.SEED_LABEL
+        o[ix['Merged from tab']] = merged_from; out.append(o)
+    for r in dups:
+        o = [''] * len(H)
+        for h, v in zip(DUP_HEAD, r):
+            if h in ix: o[ix[h]] = v
+        o[ix['Decision']] = 'duplicate'; o[ix['Merged from tab']] = merged_from; out.append(o)
+    return out
+
+
 def package(title=None, since=None):
+    """Builds one workbook with one sheet (t1, t2, ...) per source tab that has new rows (header = that tab's header, candidates first, then duplicates with Decision 'duplicate'). With 0 new rows no workbook is made."""
     from openpyxl import Workbook
-    from openpyxl.comments import Comment
-    from openpyxl.styles import PatternFill, Font, Alignment
-    from openpyxl.worksheet.datavalidation import DataValidation
-    st = load_state(); stamps = list(st['unsent']); rows = []; summ = []; dup_rows = []
-    if since: stamps = sorted(f.stem[5:] for f in DIR.glob('rows_*.json') if f.stem[5:] >= since)   # rebuild a tab from earlier rows files (no state change)
+    st = load_state(); stamps = list(st['waiting_for_tab']); summ = []; groups = {}
+    if since: stamps = sorted(f.stem[5:] for f in DIR.glob('rows_*.json') if f.stem[5:] >= since)   # rebuild from earlier rows files (no state change)
     for s in stamps:
-        d = json.loads((DIR / f'rows_{s}.json').read_text(encoding='utf-8')); rows += d['rows']; summ.append(d['summary']); dup_rows += d.get('dups', [])
-    now = datetime.now(); title = title or f'Candidates {now.strftime("%Y-%m-%d")}'; rows, more = dedupe_rows(rows); dup_rows += more
-    rows.sort(key=lambda r: (ORDER[r[3]], -r[7]))
-    wb = Workbook(); ws = wb.active; ws.title = title; ws.append(HEAD)
-    for k, h in enumerate(HEAD, 1):
-        c = ws.cell(1, k); c.font = Font(bold=True); c.alignment = Alignment(wrap_text=True, vertical='top'); c.comment = Comment(NOTES[h], 'candidate update')
-        if h.startswith('JP:'): c.fill = PatternFill('solid', fgColor='FFF2CC')
-    for r in rows:
-        ws.append(r); fill = PatternFill('solid', fgColor=FILL[r[3]])
-        for k in range(1, len(HEAD) - 1): ws.cell(ws.max_row, k).fill = fill
-    for k, w in enumerate([11, 7, 22, 9, 8, 60, 7, 10, 10, 10, 10, 40, 24, 24, 34, 40, 90, 14, 14, 30], 1): ws.column_dimensions[ws.cell(1, k).column_letter].width = w
-    ws.freeze_panes = 'A2'; ws.auto_filter.ref = f'A1:T{max(len(rows) + 1, 2)}'
-    dv = DataValidation(type='list', formula1='"yes,no"', allow_blank=True); ws.add_data_validation(dv); dv.add(f'S2:S{max(len(rows) + 1, 2) + 2000}')
-    dup_title = title.replace('Candidates', 'Duplicates', 1) if title.startswith('Candidates') else 'Duplicates ' + title
-    if dup_rows:
-        wd = wb.create_sheet(dup_title); dh = ['Date', 'Source and search', 'Title', 'DOI', 'Why it is a duplicate', 'First seen', 'Matched record (title start or DOI)']
-        dn = ['The day the record was returned by a search.', 'Where this copy came from (Elicit or Undermind) and which search.', 'Title of the returned record.', 'DOI of the returned record (blank when none).',
-              'Same DOI, same title, or a title that matches an earlier title by at least 92% (a preprint and its published version, or a retitled copy). The first copy is kept; nothing else is deleted.', 'The day the kept (first) copy was found.', 'The kept record: the start of its normalized title, or its DOI.']
-        wd.append(dh)
-        for k, h in enumerate(dh, 1): c = wd.cell(1, k); c.font = Font(bold=True); c.comment = Comment(dn[k - 1], 'candidate update')
-        for r in dup_rows: wd.append(r)
-        for k, w in enumerate([11, 24, 70, 26, 40, 11, 50], 1): wd.column_dimensions[wd.cell(1, k).column_letter].width = w
-        wd.freeze_panes = 'A2'
-    out = DIR / f'cycle_{now.strftime("%Y%m%d_%H%M%S")}.xlsx'; wb.save(out); sha = hashlib.sha256(out.read_bytes()).hexdigest()
-    T = f'INDIRECT("\'"&INDEX($A:$A,ROW())&"\'!$%s$2:$%s$2000")'; L = T % ('S', 'S'); D = T % ('D', 'D')
-    cnt = lambda lab, dec: f'COUNTIFS({L},"{lab}",{D},"{dec}")'
-    arow = [title, '=' + cnt('yes', 'include'), '=' + cnt('yes', 'maybe') + '+' + cnt('yes', 'exclude'), '=' + cnt('no', 'include'), '=' + cnt('no', 'maybe') + '+' + cnt('no', 'exclude'),
-            '=' + cnt('yes', 'include') + '+' + cnt('yes', 'maybe'), '=' + cnt('yes', 'exclude'), '=' + cnt('no', 'include') + '+' + cnt('no', 'maybe'), '=' + cnt('no', 'exclude')]
+        d = json.loads((DIR / f'rows_{s}.json').read_text(encoding='utf-8')); summ.append(d['summary']); g = groups.setdefault(SOURCE_TAB[d['summary']['source']], {'rows': [], 'dups': []}); g['rows'] += d['rows']; g['dups'] += d.get('dups', [])
+    now = datetime.now(); title = title or f'Candidates {now.strftime("%Y-%m-%d")}'; seed_t = SR.seed_titles(seeds()); appends = []; rows_n = 0; dup_n = 0; seed_rows = []; before_2023 = 0
+    wb = Workbook(); wb.remove(wb.active)
+    for k, (tab_, g) in enumerate(sorted(groups.items()), 1):
+        tab = TAB_PREFIX + tab_; rows, more = dedupe_rows(g['rows']); dups = g['dups'] + more
+        if not rows and not dups: continue
+        rows.sort(key=lambda r: (ORDER[r[3]], -r[7])); hit = set(SR.seed_matches([r[5] for r in rows], seed_t)); seed_rows += [(tab, r[5]) for i, r in enumerate(rows) if i in hit]
+        before_2023 += sum(1 for r in rows if not SR.year_ok(r[6])); out = tab_rows(tab, rows, dups, title, hit); H = HEADS[tab]
+        ws = wb.create_sheet(f't{k}'); ws.append(H)
+        for o in out: ws.append(o)
+        rows_n += len(rows); dup_n += len(dups)
+        appends.append({'tab': tab, 'temp_sheet': f't{k}', 'candidate_rows': len(rows), 'duplicate_rows': len(dups), 'rows': len(out), 'columns': len(H), 'title_col': col_letter(H.index('Title')), 'source_id_col': col_letter(H.index('Source id')),
+                        'decision_col': col_letter(H.index('Decision')), 'jp_col': col_letter(next(i for i, h in enumerate(H) if h.startswith('JP: relevant'))), 'source_ids': [r[17] for r in rows]})
+    out = sha = None
+    if appends: out = DIR / f'cycle_{now.strftime("%Y%m%d_%H%M%S")}.xlsx'; wb.save(out); sha = hashlib.sha256(out.read_bytes()).hexdigest()
     c = {k: sum(s.get(k, 0) for s in summ) for k in ('papers_in_result', 'already_seen', 'new', 'include', 'maybe', 'exclude')}
     per = {}
     for s_ in summ: per[s_['source']] = per.get(s_['source'], 0) + s_.get('papers_in_result', 0)
@@ -290,37 +303,39 @@ def package(title=None, since=None):
             z = scr.setdefault(s_['source'], [0, 0, 0]); z[0] += s_.get('include', 0); z[1] += s_.get('maybe', 0); z[2] += s_.get('exclude', 0)
     for r in brows:
         z = scr.get({'PubMed': 'pubmed', 'Europe PMC': 'epmc', 'ACL Anthology': 'acl', 'arXiv': 'arxiv', 'OpenAlex': 'openalex'}.get(r[1], ''), [0, 0, 0]); r[9], r[10], r[11] = r[9] + z[0], r[10] + z[1], r[11] + z[2]
+    M = st.get('metaror') or {}; mrows = [list(r) for r in M.get('log', [])[M.get('log_sent', 0):]]   # the weekly MetaROR step (metaror_weekly.py): its rows go to the MetaROR tab, only its Search log rows and the Update log note are written here
     ai = {}
     for s_ in summ:
         if s_.get('screened') or s_['source'] not in ('elicit', 'undermind'): continue
         z = ai.setdefault(s_['source'], [0, 0, 0, 0, 0, 0]); z[0] += s_.get('papers_in_result', 0); z[1] += s_.get('already_seen', 0); z[2] += s_.get('new', 0); z[3] += s_.get('include', 0); z[4] += s_.get('maybe', 0); z[5] += s_.get('exclude', 0)
-    day = now.strftime('%Y-%m-%d'); search_rows = [[day, k.capitalize(), 'AI search (see config/screening_queries.json)', 'from 2020-01-01 (searches take the top results)', '', v[0], '', v[1], v[2], v[3], v[4], v[5], ''] for k, v in ai.items()] + brows
-    logrow = [now.strftime('%Y-%m-%d %H:%M'), title, len(stamps), c['papers_in_result'], c['already_seen'], c['new'], f"include {c['include']} / maybe {c['maybe']} / exclude {c['exclude']}", f"Elicit {per.get('elicit', 0)} results, Undermind {per.get('undermind', 0)} results; duplicates removed {c['already_seen']}; searches: " + ', '.join(dict.fromkeys(f"{s['source']} {s['query']}" for s in summ))]
-    print(json.dumps({'xlsx': str(out), 'sha256': sha, 'tab_title': title, 'dup_tab_title': dup_title if dup_rows else '', 'duplicates': len(dup_rows), 'rows': len(rows), 'counts': c, 'analysis_row': arow, 'log_row': logrow, 'search_rows': search_rows, 'stamps': stamps}, ensure_ascii=False))
+    day = now.strftime('%Y-%m-%d'); search_rows = [[day, k.capitalize(), 'AI search (see config/screening_queries.json)', 'from 2023-01-01 (searches take the top results)', '', v[0], '', v[1], v[2], v[3], v[4], v[5], ''] for k, v in ai.items()] + brows + mrows
+    logrow = [now.strftime('%Y-%m-%d %H:%M'), ', '.join(a['tab'] for a in appends) or 'no new rows', len(stamps), c['papers_in_result'], c['already_seen'], c['new'], f"include {c['include']} / maybe {c['maybe']} / exclude {c['exclude']}", f"Elicit {per.get('elicit', 0)} results, Undermind {per.get('undermind', 0)} results; duplicates removed {c['already_seen']}; searches: " + ', '.join(dict.fromkeys(f"{s['source']} {s['query']}" for s in summ)) + ''.join(f"; MetaROR {r[5]} works listed, {r[8]} new (appended to the MetaROR tab)" for r in mrows[-1:])]
+    print(json.dumps({'xlsx': str(out) if out else '', 'sha256': sha or '', 'update_label': title, 'appends': appends, 'rows': rows_n, 'duplicates': dup_n, 'counts': c, 'log_row': logrow, 'search_rows': search_rows, 'stamps': stamps, 'seed_rows': seed_rows, 'before_2023': before_2023}, ensure_ascii=False))
 
 
 def confirm_all():
-    st = load_state(); n = len(st['unsent']); st['unsent'] = []
+    st = load_state(); n = len(st['waiting_for_tab']); st['waiting_for_tab'] = []
     B = st.get('boolean'); 
     if B: B['log_sent'] = len(B.get('log', [])); (DIR / 'search_log_sent.txt').write_text(str(B['log_sent']))
     if st.pop('ext_pending', False): st['ext_2020_22_done'] = True
+    if st.get('metaror'): st['metaror']['log_sent'] = len(st['metaror'].get('log', []))
     st['last_update'] = datetime.now().strftime('%Y-%m-%d'); save_state(st); print(f'{n} rows file(s) confirmed')
 
 
 def main(a):
-    cmds = ('plan', 'init', 'ingest', 'screen-pending', 'rescore', 'adddois', 'package', 'confirm-all', 'unsent', 'status')
+    cmds = ('plan', 'init', 'ingest', 'screen-pending', 'rescore', 'adddois', 'package', 'confirm-all', 'waiting-for-tab', 'status')
     if not a or a[0] not in cmds: print(__doc__); return
     opt = lambda k: (a[a.index(k) + 1] if k in a else None)
     if a[0] == 'plan': print(json.dumps(plan(), ensure_ascii=False))
     elif a[0] == 'init': init(a[1])
     elif a[0] == 'ingest': ingest(a[1], opt('--query-id') or '', opt('--source'))
-    elif a[0] == 'rescore': rescore_two_model()
+    elif a[0] == 'rescore': rescore_two_model(a[1:] or None)
     elif a[0] == 'screen-pending': screen_pending(int(opt('--max') or 1000))
     elif a[0] == 'adddois': adddois(a[1], a[2])
     elif a[0] == 'package': package(opt('--title'), opt('--since'))
     elif a[0] == 'confirm-all': confirm_all()
-    elif a[0] == 'unsent': print(json.dumps([str(DIR / f'rows_{s}.json') for s in load_state()['unsent']]))
-    else: st = load_state(); print(json.dumps({'seen': len(st['seen']), 'unsent': st['unsent'], 'last_update': st.get('last_update'), 'runs': st['runs'][-8:]}, indent=1))
+    elif a[0] == 'waiting-for-tab': print(json.dumps([str(DIR / f'rows_{s}.json') for s in load_state()['waiting_for_tab']]))
+    else: st = load_state(); print(json.dumps({'seen': len(st['seen']), 'waiting_for_tab': st['waiting_for_tab'], 'last_update': st.get('last_update'), 'runs': st['runs'][-8:]}, indent=1))
 
 
 if __name__ == '__main__':
