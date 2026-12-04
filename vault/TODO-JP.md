@@ -136,7 +136,7 @@ Add as primary or secondary questions in the next extraction prompt, in this ord
 
 ### Lagging tasks as of 2026-12-04 night (added by Claude)
 - Yes-labelled papers (14 missing at the start): 11 obtained (4 by script, 7 through the browser step, including the two MetaROR preprints as Word files converted to PDF). 3 could not be obtained and are dropped (JP, 2026-12-04): Ebadulla 2025, Sarol 2025, RefereeSim 2025. Not a lagging task.
-- Supplementary materials, 4 Dec: scan and fetch done for all new papers. Two wait for JP: PaperEval 2025 (191; click Supplementary data on the ScienceDirect page) and Javaji 2025 (186; the GitHub repository CLAIM_BENCH is 212 MB, over the 30 MB limit, so JP decides whether to download it). Marked none-found: Liu (187, the only OSF link is a cited paper) and Rajtmajer (194, supplement embedded in the manuscript).
+- Supplementary materials, 4 Dec: scan and fetch done for all new papers; nothing waits for JP. Javaji 2025 (186): JP cloned the GitHub repository CLAIM_BENCH (218 MB zip, 4,021 files after unzipping; the zip is in the Trash). PaperEval 2025 (191): JP's download was the main PDF again, so it was marked none-found. Marked none-found: Liu (187, the only OSF link is a cited paper) and Rajtmajer (194, supplement embedded in the manuscript).
 - MetaROR yes rows to consider when `metaror_weekly.py` runs: JP wants this source watched closely.
 - Database yes papers: 15 in total. 3 were already in the folder, 4 were downloaded tonight (Javaji, Liu, Alvarez, Collins), 8 still need a PDF (they are in the list of ten above, together with the 2 MetaROR papers). None were in the archive.
 - Task types of 29 reports were assigned by Claude from titles; JP to check. Task-type folders (symlinks) not created yet.
