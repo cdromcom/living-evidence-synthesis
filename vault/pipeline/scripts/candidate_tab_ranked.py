@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Ranked candidate tab for one search source, in the layout and style of the first Elicit tab, Candidates Elicit 2026-11-24 (ranked) (JP, 2026-12-01).
+"""RETIRED per JP 2026-12-04: the three-embedding-model vote, Haiku and Sonnet as the decider are retired; Perplexity pplx-decider-v1.3 decides (relevance 2 or 3 include, 1 maybe, 0 exclude, no answer after one retry = ERROR) and Sonnet 5.5 is consulted in its own columns. The one screening function is screen_core.screen (prompt config/screen_prompt_2026-12-04.txt). This is a one-off script of an earlier cycle (embedding or Haiku based); the live sources (Elicit, Undermind, Boolean searches, arXiv, preprint servers, PubMed, MetaROR, NBER) call it. The code in this file is not deleted and is not part of a run.
+Ranked candidate tab for one search source, in the layout and style of the first Elicit tab, Candidates Elicit 2026-11-24 (ranked) (JP, 2026-12-01).
 
   python3 candidate_tab_ranked.py epmc "Candidates Europe PMC incl. preprints 2026-12-01" --since 20261201_223000 [--out FILE]
 

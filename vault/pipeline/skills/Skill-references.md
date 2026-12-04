@@ -132,7 +132,7 @@ Concrete mistakes that have happened before. Read this once before starting work
 
 - **Table/figure screenshots.** A page whose numbers come from a table needs a screenshot of that table, cropped to the table and caption with all rows, columns and panels. Missing a screenshot, trimming the table, or leaving the whole journal page around it each lowered the benchmark score (Missing, Partially Correct, Partially Correct).
 - **Quote screenshots.** The whole verbatim quote in a clean capture. Several pages had a screenshot of a different sentence from the same paper (a cause of Incorrect), or one cropped through the quote.
-- **Headline versus quote.** A headline EVD must be supported by the quote shown with it. Headlines that rested on a table paraphrase or on methods context were the main cause of fidelity disagreement; write the EVD from its PIRD-T record and quote the sentence that states the finding.
+- **Headline versus quote.** A headline EVD must be supported by the quote shown with it. Headlines that rested on a table paraphrase or on methods context were the main cause of fidelity disagreement; write the EVD from its PIRD-OT record and quote the sentence that states the finding.
 - **Page numbers.** 90 of 313 quote and screenshot pairs showed different pages in the citation and in the screenshot filename. Since 2026-12-04 (JP) the citation gives the PDF page first (`PDF p. N`, with the printed page added after it where the paper prints one), so the citation and the screenshot agree; the earlier rule to cite only the printed page is replaced.
 - **Questions.** 22 of 26 LLM-drafted QUE titles were edited by the maintainer: mirrored author wording (15 style fixes), yes/no instead of "how well" (7), compound questions that needed splitting (4), titles too specific to the sample. Use the template table and keep the original wording as a quote.
 
@@ -148,7 +148,7 @@ Concrete mistakes that have happened before. Read this once before starting work
 - **Attribution.** A value from one model, rater or condition credited to a neighbour (e.g. rater 1 vs rater 2, full paper vs selected sections). Check the row label of every value.
 - **Missing comparators.** Reporting only the row that supports the headline ("MultiVerS was best") without the row that contradicts it (GPT-4 higher on micro-F1).
 - **Version drift.** Pages built from arXiv v1 while the vault holds v3; every number differs. Keep and cite the exact version.
-- **Copies drift apart.** The Google Sheet, the per-finding PIRD-T JSON (`sysrev/picost/`) and the GitHub vault behind the live site each have their own copy; fixing one does not fix the others.
+- **Copies drift apart.** The Google Sheet, the per-finding PIRD-OT JSON (`sysrev/picost/`) and the GitHub vault behind the live site each have their own copy; fixing one does not fix the others.
 
 Prevention: Skill.md Step 6b (numeric audit). Full record: `pipeline/misc/evd-validation/2026-11-17-pdf-number-audit.md`.
 

@@ -26,6 +26,10 @@ Short, practical notes learned while running the pipeline. Add one entry per les
 - **Two different sheets.** The whole-library screening sheet (the Zotero folder) is updated by following "Adding new papers to the whole-library screening sheet" in `pipeline/screening/README.md`; do not re-upload that sheet, because that would replace your labels. The weekly candidate tabs ("Candidates by source: <source>") in the screening workbook follow `pipeline/docs/screening/ingest-checklist.md` and `route_tab.py` instead.
 - **Count what you write.** Compare the number of cells written with the number expected (a temporary formula works). Formulas written into a filtered sheet skip the hidden rows (`docs/LOG-Screening.md`, lesson 1).
 
+- **One prompt for every source (JP, 2026-12-04).** Screening uses `config/screen_prompt_2026-12-04.txt` for every tab. A script refuses to submit unless the prompt's sha8 (first 8 hex characters of its sha256, `shasum -a 256 FILE | cut -c1-8`) matches `config/screen_prompt_approved.json`; edit the prompt only after JP approves it, then record the new sha8. The guard file was still being written on 2026-12-04 (UNVERIFIED).
+- **Perplexity decides, Sonnet 5.5 is a second opinion (JP, 2026-12-04).** A tab shows the Perplexity relevance in its own column; Sonnet's answers are in separate columns and never set the Decision. A row with no answer after one retry gets ERROR; look at those rows first.
+- **NBER requests.** One request per second at most, a descriptive User-Agent, Tuesdays only (JP's approval of 2026-12-04). Use `nber_weekly.py run --dry` before a real run.
+
 ## Downloads, files and the Drive limit (2026-12-04)
 - **Brave settings for `find_supp_mat.py`.** Turn off "Ask where to save each file before downloading" and allow automatic downloads for the publisher sites; a Save As window blocks the automation (`pipeline/SETUP.md`, section 5).
 - **When a download fails,** open a fresh Brave window with one tab per paper (`open -na "Brave Browser" --args --new-window URL1 URL2 ...`) and ask JP for help in the same reply that reports the failure. Do not bypass bot checks, logins or paywalls.

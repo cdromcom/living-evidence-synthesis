@@ -12,6 +12,7 @@ Scripts build paths from your home folder (`Path.home()`), so you can use any us
 | `~/Documents/living-synthesis/sysrev/dgraph/source/pdfs/seed-papers/` | Study report PDFs for the seed papers. |
 | `~/Documents/living-synthesis/sysrev/dgraph/source/pdfs/off-shoot-papers/` | Study report PDFs for papers found by the searches. A folder `<report name> - Supplementary` beside a report holds its supplementary files. |
 | `~/Documents/living-synthesis/sysrev/dgraph/source/pdfs/archived-db2023/` | Reports set aside after screening. Scripts skip this folder. |
+| `~/Documents/living-synthesis/sysrev/dgraph/source/pdfs/archived-excluded-2026-12-04/` | Six reports on proposals and ethics review that JP archived on 2026-12-04 (Ding, Fukataki, Mike, Sandstrom and Thelwall, Tran and Nguyen, Williams). |
 | `~/.cache/lives-bench/` | Working files that are not committed: `screening/` (lists, state, results), `models/`, and the virtual environments `venv-embed`, `venv-howfairis`, `venv-tables`. Safe to rebuild, slow to rebuild. |
 | `~/.config/lives-ai-raters/.env` | API keys, one `NAME=value` per line. Never commit this file. |
 
@@ -20,7 +21,7 @@ PDFs are never committed to the repository. Keep them in the folders above only.
 ## 2. Software
 
 - Python 3.12 or newer, `pip install -r pipeline/requirements.txt` (PyMuPDF must be version 2.2 with `pymupdf-layout`; version 1.27 finds half as many table values).
-- Retired per JP 2026-12-04 (screening is Sonnet 5.5 alone, so this environment is not needed for screening; the embedding model for duplicate-node candidates still uses it): screening by embeddings needs its own virtual environment: `python3 -m venv ~/.cache/lives-bench/venv-embed` and `pip install -r pipeline/requirements-screening.txt` (a Mac with 24 GB was used).
+- Retired per JP 2026-12-04 (screening is decided by Perplexity Decider 1.3 through an API, with Sonnet 5.5 as a second opinion, so this environment is not needed for screening; the embedding model for duplicate-node candidates still uses it): screening by embeddings needs its own virtual environment: `python3 -m venv ~/.cache/lives-bench/venv-embed` and `pip install -r pipeline/requirements-screening.txt` (a Mac with 24 GB was used).
 - `gh` (GitHub command line), signed in with `gh auth login`. Supplementary-file downloads from GitHub use it, because anonymous access allows 60 requests an hour.
 - `poppler` (`brew install poppler`) for `pdftoppm`.
 - Run `python3 pipeline/scripts/selftest.py` after installing. It should pass.
@@ -32,10 +33,12 @@ Put these in `~/.config/lives-ai-raters/.env`. Only the first block is needed fo
 | Key | Used for |
 | --- | --- |
 | `OPENALEX_API_KEY`, `UNPAYWALL_EMAIL`, `ARXIV_CONTACT`, `SEMANTIC_SCHOLAR_API_KEY` | Finding papers, open-access PDFs, citation data. The two contact values are your own email address, sent to those services. |
-| `ANTHROPIC_API_KEY` | Screening and extraction with Claude. The pipeline uses the batch interface only. |
+| `ANTHROPIC_API_KEY` | Extraction with Claude and the Sonnet 5.5 second opinion in screening. The pipeline uses the batch interface only. |
 | `OPENAI_API_KEY`, `GEMINI_API_KEY`, `PERPLEXITY_API_KEY`, `LIQUID_API_KEY`, `BASETEN_API_KEY`, `SUBQ_API_KEY`, `TYPESAFE_API_KEY`, `TINKER_API_KEY` | Second and third raters and the decision models. |
 | `PANGRAM_API_KEY` | AI-generated text check. |
 | `SERP_API_Key`, `SCHOLARDATA_API_URL` | Optional search helpers. |
+
+`PERPLEXITY_API_KEY` is also needed for screening: Perplexity Decider 1.3 decides every candidate (JP, 2026-12-04). The NBER weekly step needs no key (public listing, one request per second; JP approved it on 2026-12-04).
 
 Other accounts: Elicit and Undermind (weekly candidate searches), Google (Drive and Sheets for the review sheets), GitHub (this repository), Zotero (optional, `~/Zotero`).
 

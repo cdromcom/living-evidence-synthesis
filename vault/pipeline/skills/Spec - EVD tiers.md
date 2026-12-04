@@ -21,7 +21,7 @@ Every EVD is tied to the question (QUE) taken from its own paper (`answers_QUE`)
 2. A secondary EVD must list the primary EVD(s) it supports (`supports`). A secondary EVD with no primary parent is a sign the primary finding was missed or the tier is wrong.
 3. One finding per EVD in every tier. Do not fold a secondary finding into the primary EVD's statement.
 4. A paper may have no primary EVD for a given RQ (it answers a different question): then its findings are secondary or tertiary for this RQ, and the paper may belong to another QUE.
-5. There is no cap on findings. The extraction lists every finding the paper reports and does not drop findings silently (`prompts/picost-v7.md`: "There is no limit on how many findings you list"). No script uses an `omitted` list. Since 2026-12-04 each finding is written in the PIRD-T slots (Population, Index test, Reference test, Diagnosis of interest, Timeframe) plus `measure`, which replace the PICOST slots.
+5. There is no cap on findings. The extraction lists every finding the paper reports and does not drop findings silently (`prompts/picost-v7.md`: "There is no limit on how many findings you list"). No script uses an `omitted` list. Since 2026-12-04 each finding is written in the PIRD-OT slots (Population, Index test, Reference test, Diagnosis of interest, Timeframe, one value each) plus a list of metrics (outcome, measure, value, unit), which replace the PICOST slots.
 6. The EVD statement style, the 247-character limit, locators and quotes are the same in every tier (`Skill-templates.md`).
 
 ## Frontmatter fields added to the EVD template

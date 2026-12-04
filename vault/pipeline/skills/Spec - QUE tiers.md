@@ -8,7 +8,7 @@ updated: 2026-12-04
 
 # QUE tiers: primary, secondary, tertiary (prototype, JP's idea of 2026-11-29)
 
-Every question taken from a paper (QUE) carries one tier. The tier says how directly the question answers part of the **overarching research question** (the page in `sysrev/indexes/`; its table is in `pipeline/provenance/overarching-rq.json`, which still holds the PICOST letters P, I, C, O, S, T. JP decided on 2026-12-04 that the overarching question may be written in PIRD-T and the extraction schema is PIRD-T; a side-by-side draft is in `PROPOSAL - overarching RQ in PIRD-T (for JP review).md`, and the JSON is not changed until JP approves it. The tests below keep the PICOST letters until then). It mirrors `Spec - EVD tiers.md`: the same three words, decided against the same fixed target.
+Every question taken from a paper (QUE) carries one tier. The tier says how directly the question answers part of the **overarching research question** (the page in `sysrev/indexes/`; its table is in `pipeline/provenance/overarching-rq.json`, which still holds the PICOST letters P, I, C, O, S, T. JP decided on 2026-12-04 that the overarching question may be written in PIRD-OT and the extraction schema is PIRD-OT; a side-by-side draft is in `PROPOSAL - overarching RQ in PIRD-OT (for JP review).md`, and the JSON is not changed until JP approves it. The tests below keep the PICOST letters until then). It mirrors `Spec - EVD tiers.md`: the same three words, decided against the same fixed target.
 
 | Tier | Test (all must be true) | Typical question | Links up |
 |---|---|---|---|

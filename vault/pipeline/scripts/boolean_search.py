@@ -4,14 +4,14 @@
   python3 boolean_search.py run [--sources pubmed,epmc,acl,arxiv,openalex] [--full] [--max N]
         For each source: count the hits of the whole search (from the start date in config/boolean_searches.json to today; English only for PubMed; Europe PMC has no language filter since 2026-12-01 because preprint records carry no language field and the filter dropped every preprint), fetch the records (the first run fetches all; later runs fetch what is new since the
         last run minus 14 days), drop duplicates (same DOI, same title, or a title that matches by 92% or more; against every earlier source, including Elicit and Undermind), queue the new
-        records for the three-model screen (python3 daily_candidates.py screen-pending --max N does the screening, in resumable chunks). One line per source goes to the search log.
+        records for the screen (python3 daily_candidates.py screen-pending --max N does the screening through screen_core.screen, in resumable chunks: Perplexity Decider 1.3 decides, relevance 2 or 3 include, 1 maybe, 0 exclude, no answer after one retry ERROR; Sonnet 5.5 is consulted in its own columns; the embedding vote is retired). One line per source goes to the search log.
   python3 boolean_search.py counts          only the hit counts of every source (cheap)
   python3 boolean_search.py strings         print the search string of every source
   python3 boolean_search.py status          the search log so far
   python3 boolean_search.py sample [--per-source 40]   a tab of random queued records of each source for you to label yes or no; it computes the precision of each search with a 95% interval
 
 Strings: config/boolean_searches.json (term lists; each source builds its own syntax). Keys (optional): .env file with NCBI_API_KEY, OPENALEX_API_KEY (the sources work without them but slower or limited).
-Every record of every source goes through the same dedup and screen as the Elicit and Undermind records (daily_candidates.ingest)."""
+Every record of every source goes through the same dedup and screen as the Elicit and Undermind records (daily_candidates.ingest, then screen-pending: screen_core.screen)."""
 import contextlib, gzip, io, json, os, re, sys, time, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import date, datetime, timedelta

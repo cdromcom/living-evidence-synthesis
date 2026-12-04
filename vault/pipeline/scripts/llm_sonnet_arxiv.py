@@ -1,31 +1,22 @@
 #!/usr/bin/env python3
-"""Claude Sonnet 5.5 reads the title and full abstract of the 493 arXiv records with decision include or maybe (2026-12-02) plus the 27 seed abstracts (known eligible, a check), and gives its own judgments (JP, 2026-12-02).
+"""CONSULTED SECOND OPINION (JP, 2026-12-04: Perplexity Decider 1.3 decides through screen_core.screen; Sonnet 5.5 never sets the Decision). Claude Sonnet 5.5 reads the title and full abstract of the 493 arXiv records with decision include or maybe (2026-12-02) plus the 27 seed abstracts (known eligible, a check), and gives its own judgments (JP, 2026-12-02).
 
   python3 llm_sonnet_arxiv.py build | smoke | submit | wait
-Sonnet does not see Haiku's answers (independent read); agreement with Haiku is computed afterwards. Outputs in ~/.cache/lives-bench/screening/llm_sonnet_arxiv/."""
+The prompt is the one shared file config/screen_prompt_2026-12-04.txt (screen_core.PROMPT_FILE). Sonnet does not see Haiku's answers (independent read; Haiku is retired). Outputs in ~/.cache/lives-bench/screening/llm_sonnet_arxiv/."""
 import json, os, sys, time
 from pathlib import Path
 import llm_batch as L
 import llm_title_screen as T
+import screen_core as SCR
 
-MODEL = 'claude-sonnet-5-5'
+MODEL = SCR.MODEL
 OUT = Path(os.environ.get('LIVES_LLM_OUT') or Path.home() / '.cache/lives-bench/screening/llm_sonnet_arxiv'); OUT.mkdir(parents=True, exist_ok=True)   # LIVES_LLM_OUT and LIVES_ABS_ROWS: see llm_abstract_screen.py
 DAILY = Path.home() / '.cache/lives-bench/screening/daily'
 ROWSETS = [DAILY / n for n in os.environ['LIVES_ABS_ROWS'].split(',')] if os.environ.get('LIVES_ABS_ROWS') else [DAILY / 'rows_20261202_032248.json']
 SEEDS = Path(__file__).resolve().parents[1] / 'config' / 'seed_abstracts.json'
-EFFORT = 'between_tools'
-SYSTEM = """You screen papers for a systematic review. Review question: experiments that benchmark AI-assisted research evaluation. Eligible papers study AI systems (large language models, fine-tuned or pretrained language models from 2023 onward, agents) that evaluate research outputs (abstracts, preprints, manuscripts, published papers, peer review, citations or references, research proposals, ethics review materials, course reports, informal benchmarks), and compare them with human experts or another reference standard using quantitative agreement or accuracy measures.
-You see the title and the abstract only. Judge from them; use unclear when they do not say. Reply with one JSON object only, with these keys:
-relevance: 0 = clearly not eligible, 1 = unlikely, 2 = possible, 3 = likely eligible.
-ai: does the paper study or use an AI system, language model or agent? yes, no or unclear.
-research_objects: does the AI evaluate, review, screen, score, check or assess research outputs or scholarly documents (not patient care, student essays, chatbot answers or general text)? yes, no or unclear.
-benchmark: does the paper compare with human experts or a reference standard, or report a benchmark, agreement or accuracy? yes, no or unclear.
-study_type: one of "evaluation experiment" (an AI evaluator compared with humans or a reference standard), "tool or method" (a new system, with or without an evaluation), "benchmark dataset", "survey or review", "opinion or position", "other".
-output_evaluated: what kind of research output the AI evaluates (for example "manuscript", "abstract", "peer review", "citation", "research idea", "protocol", "none").
-quantitative_agreement: does the abstract report a quantitative agreement or accuracy measure against humans or a reference standard? yes, no or unclear.
-reason: one sentence of at most 25 words that says why you chose the relevance.
-Example: {"relevance":2,"ai":"yes","research_objects":"yes","benchmark":"unclear","study_type":"tool or method","output_evaluated":"manuscript","quantitative_agreement":"no","reason":"Builds a reviewer agent for manuscripts but the abstract reports no human comparison."}"""
-KEYS = ['relevance', 'ai', 'research_objects', 'benchmark', 'study_type', 'output_evaluated', 'quantitative_agreement', 'reason']
+EFFORT = SCR.EFFORT
+SYSTEM = SCR.PROMPT_FILE.read_text(encoding='utf-8').strip()   # the ONE prompt file (config/screen_prompt_2026-12-04.txt); the older hard-coded prompt was removed 2026-12-04; submitting needs the sha8 in config/screen_prompt_approved.json (SCR.prompt_text)
+KEYS = SCR.KEYS
 
 
 def records():
@@ -39,13 +30,10 @@ def records():
     return S
 
 
-def reqs(S): return [L.Req(i, MODEL, f'Title: {t}\nAbstract: {a}', system=SYSTEM, effort=EFFORT, max_tokens=700) for i, (t, a) in S.items()]
+def reqs(S): SYS = SCR.prompt_text(); return [L.Req(i, MODEL, f'Title: {t}\nAbstract: {a}', system=SYS, effort=EFFORT, max_tokens=700) for i, (t, a) in S.items()]   # the guard: refused unless the prompt's sha8 is approved
 
 
-def parse(text):
-    try:
-        a = json.loads(text[text.index('{'):text.rindex('}') + 1]); return {k: a.get(k) for k in KEYS} if a.get('relevance') in (0, 1, 2, 3) else None
-    except Exception: return None
+parse = SCR.parse
 
 
 if __name__ == '__main__':

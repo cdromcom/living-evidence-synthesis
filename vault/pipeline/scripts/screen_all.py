@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""RETIRED per JP 2026-12-04: the three-embedding-model vote is no longer a current step; title-and-abstract screening is Sonnet 5.5 alone. The code is not deleted; where a script or the weekly update still calls it, switching that call to Sonnet 5.5 alone is not done yet (metaror_weekly.py is done).
+"""RETIRED per JP 2026-12-04: the three-embedding-model vote, Haiku and Sonnet as the decider are retired; Perplexity pplx-decider-v1.3 decides (relevance 2 or 3 include, 1 maybe, 0 exclude, no answer after one retry = ERROR) and Sonnet 5.5 is consulted in its own columns. The one screening function is screen_core.screen (prompt config/screen_prompt_2026-12-04.txt); every live source (Elicit, Undermind, Boolean searches, arXiv, preprint servers, PubMed, MetaROR, NBER) call it. The code in this file is not deleted and is not part of a run.
 Screen the whole Zotero library against the seed papers with three local embedding models (JP, 2026-11-25). Stages (each resumes):
   prepare   de-duplicate every item (DOI, arXiv id, normalized title; version-like titles inside a block), choose the text to embed, record whether a PDF / HTML snapshot is on disk
   embed     embed the texts and the seed papers with each model; every text is cached by hash, so a rerun only does what is missing

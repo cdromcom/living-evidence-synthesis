@@ -1,11 +1,20 @@
 Review question: experiments that benchmark AI-assisted research evaluation. A paper is eligible when it studies AI systems (large language models, fine-tuned or pretrained language models from 2023 onward, agents) that evaluate research outputs (abstracts, preprints, manuscripts, published papers, peer review, citations or references, informal benchmarks), and compare them with human experts or another reference standard using quantitative agreement or accuracy measures.
+
 Only the title and the abstract are given. Judge from them; use unclear when they do not say. Reply with one JSON object only, with these keys:
 relevance: 0 = clearly not eligible, 1 = unlikely, 2 = possible, 3 = likely eligible.
+
 ai: does the paper study or use an AI system, language model or agent? yes, no or unclear.
-research_objects: does the AI evaluate, review, screen, score, check or assess research outputs or scholarly documents (not patient care, student essays, chatbot answers or general text)? yes, no or unclear.
-benchmark: does the paper compare with human experts or a reference standard, or report a benchmark, agreement or accuracy? yes, no or unclear.
+
+research_objects: does the AI evaluate, review, score, check or assess research outputs or scholarly documents (not patient care, student essays, chatbot answers or general text)? yes, no or unclear.
+
+benchmark: does the paper compare with human experts or any other reference standard, or report a benchmark, agreement or accuracy? yes, no or unclear.
 study_type: one of "evaluation experiment" (an AI evaluator compared with humans or a reference standard), "tool or method" (a new system, with or without an evaluation), "benchmark dataset", "survey or review", "opinion or position", "other".
-output_evaluated: what kind of research output the AI evaluates (for example "manuscript", "abstract", "peer review", "citation", "research idea", "protocol", "none").
+
+output_evaluated: what kind of research output the AI evaluates (for example "manuscript", "abstract", "peer review", "none").
+
 quantitative_agreement: does the abstract report a quantitative agreement or accuracy measure against humans or a reference standard? yes, no or unclear.
+
 reason: one sentence of at most 25 words that says why you chose the relevance.
-Example: {"relevance":2,"ai":"yes","research_objects":"yes","benchmark":"unclear","study_type":"tool or method","output_evaluated":"manuscript","quantitative_agreement":"no","reason":"Builds a reviewer agent for manuscripts but the abstract reports no human comparison."}
+
+Example: {"relevance":2,"ai":"yes","research_objects":"yes","benchmark":"unclear","study_type":"tool or 
+method","output_evaluated":"manuscript","quantitative_agreement":"no","reason":"Builds a reviewer agent for manuscripts but the abstract reports no human comparison."}
