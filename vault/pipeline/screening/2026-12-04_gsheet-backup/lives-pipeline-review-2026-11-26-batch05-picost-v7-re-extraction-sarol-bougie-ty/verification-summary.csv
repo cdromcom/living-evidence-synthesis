@@ -1,0 +1,8 @@
+Verifier,Items scored (not abstained),Share judged correct,Mean score,Agreement with the majority vote,Items with JP ground truth,Accuracy vs JP,"Precision vs JP (of items it passed, how many JP calls correct)","Recall vs JP (of items JP calls correct, how many it passed)","Specificity vs JP (of items JP calls wrong, how many it failed)"
+Sonnet 5.5 (foundation model),587,0.9131175468,0.8474212034,0.9557069847,0
+Perplexity Decider 1.3 (decision model),723,0.7966804979,0.7822379532,0.9622093023,0
+"Liquid d1.2-ultra, text (decision model)",713,0.8415147265,0.7716976862,0.9837758112,0
+"Liquid d1-ultra OLD, text (decision model, replaced)",606,0.7937293729,0.7605388522,0.908777969,0
+"Liquid d1.2-ultra, reading screenshots (digit and other screenshot checks)",337,0.8130563798,0.7464179811,0.868902439,0
+Majority vote of the voting models,688,0.8531976744,,1,0
+Mean score of the voting models (pass at 0.5 or more),723,0.8395573997,0.7965062241,0.9738372093,0

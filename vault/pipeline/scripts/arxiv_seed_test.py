@@ -4,7 +4,7 @@
   ARXIV_CONTACT=<your address> python3 arxiv_seed_test.py --smoke     one request (all:kappa), to see whether arXiv answers
   python3 arxiv_seed_test.py [--queries FILE] [--out FILE]
 
-For each of the 27 seed papers (PDF file names in sysrev/dgraph/source/pdfs, without the Supp Mat file):
+For each of the 27 seed papers (PDF file names in sysrev/dgraph/source/pdfs/seed-papers, without the Supp Mat file):
   1. looks the seed up on arXiv by title (is it on arXiv at all, and what is its id and submission date?);
   2. for each of the 11 queries, runs  (query) AND ti:"seed title"  and records whether the seed comes back.
      So "found" means that arXiv itself matches the seed against the query's terms, categories and date limit.
@@ -24,7 +24,7 @@ NS = {'a': 'http://www.w3.org/2005/Atom', 'o': 'http://a9.com/-/spec/opensearch/
 
 def seed_titles():
     out = []
-    for p in sorted((VAULT / 'sysrev/dgraph/source/pdfs').glob('*.pdf')):
+    for p in sorted((VAULT / 'sysrev/dgraph/source/pdfs/seed-papers').glob('*.pdf')):
         t = p.stem
         if 'supp' in t.lower() and 'mat' in t.lower(): continue
         t = re.sub(r'^.*? et al[._ ]*\d{4}[ _-]*(-\s*)?', '', t) if re.match(r'^.*? et al', t) else t

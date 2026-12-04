@@ -33,6 +33,14 @@ Reminder job: ~/Library/LaunchAgents/edu.lives.reminder-daily-apply-arxiv-proces
 - Steps: (1) three-model embedding with the 27 SRC-page seeds (TL;DR, question, methods; run with LIVES_SEED_MODE=src), no text caps; 13,204 of 38,328 older texts were cut at 2,000 characters before, estimated 6 to 9 hours of re-embedding; (2) Haiku 5.5 batch screen on the full title and abstract (llm_abstract_screen.py, about $2.12 for all 38,328, estimate); (3) rerank, replace each tab only after checking your labels in S:T, update Search log, Analysis and ABOUT.
 - The arXiv tab is the template. The weekly job on 2026-12-08 still defaults to title-only seeds unless LIVES_SEED_MODE=src is set.
 
+## 0e. Trash these Drive files (added 2026-12-03; reminder 2026-12-04 09:00)
+The Drive connector cannot trash files it did not create, so you have to:
+- rerun_helper_2026-12-03.xlsx (id 1Jxwi3P0CefzV1lD5DFMcI8ooHXSRS6I-) and its Google Sheets copy (id 1xvsfR4OtmBXbPbQypP5_L-u2wAP_K3l71xFr63ou--Y), both in 01 Screening
+- sonnet_helper.xlsx (id 1c5kBMtA527QfEmwAlIB-BOmRUpRvedC0) and its Google Sheets copy (id 1QR5rR2JzBLa-2gom77y6v3iwsCnIr-rXg-zsIn0c7bg)
+- dbinc_helper_2026-12-03.xlsx (id 1eDAx5A9yCqMOw0rMj8uFxBr3gDbEoheS) and its Google Sheets copy (id 1X-hcwkc4E5lNMdp2l2GJ3j5P7KiKnyp2UE1DE_1z2Xg), both in 01 Screening
+- venues_records_helper_2026-12-03.xlsx (id 1mBh18_plTtfYZkYMq0tKdj6oOGRoPatQ) and its Google Sheets copy (id 1qr6YUgwxM8aCbCJasLnY7WInhE5FxXmRmEdtRQYIS1c), both in 01 Screening
+- the three PDF folders named 'PDFs arXiv include rows...', 'PDFs preprint servers include rows...', 'PDFs Elicit include rows...' once the renamed PDFs are uploaded (the first upload used vague 'Unknown et al.' names)
+
 ## 1. Decisions waiting for you (Google Sheets, folder "02 Pipeline review sheets")
 
 - [ ] **Claims review** (Tyser C-C2 and C-C4 are marked "Discuss"; everything else is applied). https://docs.google.com/spreadsheets/d/1OxkHASokdtQjYXg5mQV3jGec-bWcw8IqtjZWRBPRN5g/edit
@@ -98,7 +106,7 @@ Add as primary or secondary questions in the next extraction prompt, in this ord
 - Log of today's work: `pipeline/misc/evd-validation/LOG.md` (sections dated 2026-11-29).
 - Specs and templates: `pipeline/skills/Skill.md`, `Skill-templates.md`, `Spec - EVD tiers.md`, `Spec - QUE tiers.md`; templates in `pipeline/templates/`.
 - Run folders (not in the repo): `pipeline/runs/2026-11-27_batch02` (Woelfle, Sarol, Bougie) and `2026-11-27_batch04` (Tyser). Backups of drafts: `drafts.before-*.json` in each paper folder.
-- Drive: "SysRev LLMApp (LIVES)" with subfolders 01 to 06 and 99 Archive; claim quote screenshots in `06 Screenshots/<run>/<paper>/claims/`.
+- Drive: "SysRev LLMApp (LIVES)" with subfolders 01 - Search and Screening, 02 - Extraction review sheets, 03 - Appraisal ratings, 04 - AI-assisted Appraisal benchmarking, 05 - Screenshots by run, and Z - Archive (reorganized 2026-12-04); claim quote screenshots in `05 - Screenshots by run/<run>/<paper>/claims/`.
 
 ## Screening sheet rules (2026-12-02)
 - Open items are listed in `pipeline/docs/screening/LOG-sheet-rules-2026-12-02.md` (533 vs 529 rows, Search log counts, Seed papers 28/27/29, Analysis section D vs G headline, weekly job and AI-tells script not yet run with the new code).
@@ -109,3 +117,30 @@ Add as primary or secondary questions in the next extraction prompt, in this ord
 - [ ] Later: run the weekly job end to end with the new steps (2026-12-08 14:00) and check that dropdowns, seed labels and fills survive the Drive upload and sheet copy.
 - [ ] Compare `ai_tells_screen.py` output with the AI-tells scores already in columns S and T of the Elicit tab (same 140 rows), then run a control on abstracts from before November 2022.
 - [ ] Decide whether Analysis section D should show the section G (year gate, Option A) values.
+
+## 0f. Drive reorganization of 2026-12-04 (done by Claude; check and tell me what to change)
+- New layout under "SysRev LLMApp (LIVES)": 01 - Search and Screening (workbook, Search strategies, Search exports, Candidate PDFs), 02 - Extraction review sheets, 03 - Appraisal ratings, 04 - AI-assisted Appraisal benchmarking, 05 - Screenshots by run, Z - Archive (vault review, older runs and raters, superseded screening sheets, three old PDF folders marked "To trash").
+- Duplicate files you can trash in 01: route_tab_routes (sheet id 1qMIioY3SeYPZMA6hw3M8rD1hbffZL2wWoK29NjnMflA) and route_tab_routes.xlsx (id 1lqnszhSDiTTDRW4JSZa7O6HtRbxeL_su); both match the preprint-servers tab in the workbook (same headers, first row and 4,248 data rows; JP columns empty in both). The connector cannot move or trash them.
+- Not changed: SysRevLLM-App (Human-AI Workflow) is in a Shared Drive (id 0ANLBTTRgIxhnUk9PVA) and the connector has no edit or move rights there.
+
+## 2026-12-04: tab merge by source, items for JP
+- Trash these helper files in Drive (SysRev LLMApp folder; the connector cannot trash them): lives-helper-candidates-by-source-rest-2026-12-04 (xlsx id 1joraf8rqVgwlHQtjvlu8XeKDpTcmcL1Z, sheet 1mvRuPDpAWYjlTp_RocUFP8oSm4PyqpYmPwrSP6-QgnE), lives-helper-candidates-by-source-databases-2026-12-04 (xlsx 12xR3mJnmxjD-1NuGqmsC_bcpV7mhHXMa, sheet 15uYSdlCvxkSbxllp7gQfVIVzoCZu4oNG0SgJSfZxaS4), lives-helper-candidates-by-source-databases-v2-2026-12-04 (xlsx 1Rt337LMBRYYmFnPezZU78-DrI72XsZvj, sheet 137tS4Fb0CN8yZHJHLkql_WtRM1j2SkLDojj6RSHocxI).
+- Review and merge PR 88 (weekly update appends to the merged tabs). The append steps have not run against the live sheet yet.
+- Backups of the 15 deleted tabs: ~/.cache/lives-bench/screening/merge_backup_2026-12-04/
+
+## 2026-12-04: items added in the evening
+- Cost of extracting and rating the 183 off-shoot papers: Claude's estimate from medians is about $146; JP's estimate is $549, from the $3 per paper figure in the LIVES-DP artifact. On 2026-12-05, prefilter the papers and run small batches to see which is closer.
+- Archive: the 97 database 2023+ papers that JP labelled no (10) or left blank (87) were moved with their supplement folders to `sysrev/dgraph/source/pdfs/archived-db2023/` (log: `~/.cache/lives-bench/screening/supp_mat/archive_db2023_log.json`). The 3 JP-yes papers (Du 2024, Mostafa 2026, Pataranutaporn 2025) stay in `off-shoot-papers/`.
+- Google file ids are written into 4 scripts and the weekly prompt. Discuss with Claude how to move them into one config file (see `pipeline/SETUP.md`, section 4).
+- Question grouping is still to do.
+
+### Lagging tasks as of 2026-12-04 night (added by Claude)
+- Ten yes-labelled papers still have no PDF, because free sources and Scholar found none and a browser step is needed (needs the laptop awake, about 30 minutes): MetaROR "Innovations in machine assessment of replicability" (10.31222/osf.io/bdmte_v1) and "Automated analysis of reviewer feedback to understand funding evaluation" (10.31222/osf.io/6kx3w_v1) (OSF gives only the authors' Word file; try the MetaROR page or Europe PMC preprint PPR1173436); Sarol 2025 (10.48448/ygh3-7623); RefereeSim 2025 (no DOI); Co-Reviewer 2026 (10.1007/s11192-026-05557-6); FalsiCite 2026 (10.2139/ssrn.7143760); Nazarovets 2026 (10.1007/s10805-026-09761-0); He 2026 (10.1016/j.ipm.2026.104704); PaperEval, Huang 2025 (10.1016/j.ipm.2025.104225); Ebadulla 2025 (10.1007/978-3-031-96196-0_7). Their web pages are listed in `/private/tmp/claude-501/-Users-ppatel/cd57cdae-0add-4dd1-a5df-51fae6fcddf8/scratchpad/yes14_out/manual.csv` (temporary; will be lost after a reboot).
+- Supplementary materials: papers 186 (Javaji) and 187 (Liu) need a manual look; the 10 papers above still need a scan and fetch once their PDFs are in.
+- MetaROR yes rows to consider when `metaror_weekly.py` runs: JP wants this source watched closely.
+- Database yes papers: 15 in total. 3 were already in the folder, 4 were downloaded tonight (Javaji, Liu, Alvarez, Collins), 8 still need a PDF (they are in the list of ten above, together with the 2 MetaROR papers). None were in the archive.
+- Task types of 29 reports were assigned by Claude from titles; JP to check. Task-type folders (symlinks) not created yet.
+- 7 `names` flags from the supplementary rename check, 5 possible duplicate archives not deleted.
+- 23 seed papers never scanned for supplementary files.
+- Google file ids written into 4 scripts: discuss one config file.
+- Repo: the 6 gsheet CSVs over 10 MB are not pushed (see the pull request); decide whether to keep them local, compress them, or use Git LFS.

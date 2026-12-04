@@ -1,0 +1,636 @@
+Time (UTC),Paper,Step,Model,Effort,Tokens in,Tokens out (incl. thinking),Cost USD (list price; batch is half),Notes
+2026-11-28 01:23:30,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,picost,Gemini 4 Neon,high,25403.0,61506.0,0.9988,mode=batch; cost_usd=0.4994; finish=STOP; err=
+2026-11-28 01:23:30,Sarol-et-al-2024-Assessing-citation-integrity,picost,Gemini 4 Neon,high,21157.0,33071.0,0.55954,mode=batch; cost_usd=0.2798; finish=STOP; err=
+2026-11-28 01:23:30,Bougie-et-al-2024-Generative-Adversarial-Reviews,picost,Gemini 4 Neon,high,41962.0,65000.0,1.10089,mode=batch; cost_usd=0.5504; finish=MAX_TOKENS; err=finishReason MAX_TOKENS
+2026-11-28 01:23:30,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,picost,Gemini 4 Neon,high,48456.0,46342.0,0.8405,mode=batch; cost_usd=0.4202; finish=STOP; err=
+2026-11-28 01:30:48,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,616.0,121.0,0.00244,mode=standard; cost_usd=0.0024; finish=completed; err=
+2026-11-28 01:30:48,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,628.0,128.0,0.00254,mode=standard; cost_usd=0.0025; finish=completed; err=
+2026-11-28 01:30:48,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,612.0,98.0,0.0022,mode=standard; cost_usd=0.0022; finish=completed; err=
+2026-11-28 01:30:48,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,622.0,170.0,0.00294,mode=standard; cost_usd=0.0029; finish=completed; err=
+2026-11-28 01:30:48,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,626.0,121.0,0.00246,mode=standard; cost_usd=0.0025; finish=completed; err=
+2026-11-28 01:30:48,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,630.0,129.0,0.00255,mode=standard; cost_usd=0.0026; finish=completed; err=
+2026-11-28 01:30:48,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,616.0,127.0,0.0025,mode=standard; cost_usd=0.0025; finish=completed; err=
+2026-11-28 01:30:48,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,620.0,127.0,0.00251,mode=standard; cost_usd=0.0025; finish=completed; err=
+2026-11-28 01:30:48,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,610.0,120.0,0.00242,mode=standard; cost_usd=0.0024; finish=completed; err=
+2026-11-28 01:30:48,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,614.0,120.0,0.00243,mode=standard; cost_usd=0.0024; finish=completed; err=
+2026-11-28 01:30:48,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,614.0,124.0,0.00247,mode=standard; cost_usd=0.0025; finish=completed; err=
+2026-11-28 01:30:48,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,620.0,123.0,0.00247,mode=standard; cost_usd=0.0025; finish=completed; err=
+2026-11-28 01:30:48,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,612.0,115.0,0.00237,mode=standard; cost_usd=0.0024; finish=completed; err=
+2026-11-28 01:30:48,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,614.0,125.0,0.00248,mode=standard; cost_usd=0.0025; finish=completed; err=
+2026-11-28 01:30:48,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,612.0,122.0,0.00244,mode=standard; cost_usd=0.0024; finish=completed; err=
+2026-11-28 01:30:48,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,612.0,114.0,0.00236,mode=standard; cost_usd=0.0024; finish=completed; err=
+2026-11-28 01:30:48,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,620.0,127.0,0.00251,mode=standard; cost_usd=0.0025; finish=completed; err=
+2026-11-28 01:30:48,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,620.0,125.0,0.00249,mode=standard; cost_usd=0.0025; finish=completed; err=
+2026-11-28 01:30:48,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,711.0,102.0,0.00244,mode=standard; cost_usd=0.0024; finish=completed; err=
+2026-11-28 01:30:48,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,633.0,106.0,0.00233,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 01:30:48,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,751.0,161.0,0.00311,mode=standard; cost_usd=0.0031; finish=completed; err=
+2026-11-28 01:30:48,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,747.0,156.0,0.00305,mode=standard; cost_usd=0.0031; finish=completed; err=
+2026-11-28 01:30:48,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,757.0,121.0,0.00272,mode=standard; cost_usd=0.0027; finish=completed; err=
+2026-11-28 01:30:48,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,751.0,156.0,0.00306,mode=standard; cost_usd=0.0031; finish=completed; err=
+2026-11-28 01:30:48,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,739.0,143.0,0.00291,mode=standard; cost_usd=0.0029; finish=completed; err=
+2026-11-28 01:30:48,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,747.0,156.0,0.00305,mode=standard; cost_usd=0.0031; finish=completed; err=
+2026-11-28 01:30:48,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,741.0,153.0,0.00301,mode=standard; cost_usd=0.0030; finish=completed; err=
+2026-11-28 01:30:48,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,749.0,163.0,0.00313,mode=standard; cost_usd=0.0031; finish=completed; err=
+2026-11-28 01:30:48,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,750.0,144.0,0.00294,mode=standard; cost_usd=0.0029; finish=completed; err=
+2026-11-28 01:30:48,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,837.0,183.0,0.0035,mode=standard; cost_usd=0.0035; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,756.0,151.0,0.00302,mode=standard; cost_usd=0.0030; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,741.0,159.0,0.00307,mode=standard; cost_usd=0.0031; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,750.0,146.0,0.00296,mode=standard; cost_usd=0.0030; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,660.0,102.0,0.00234,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,752.0,149.0,0.00299,mode=standard; cost_usd=0.0030; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,741.0,164.0,0.00312,mode=standard; cost_usd=0.0031; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,766.0,153.0,0.00306,mode=standard; cost_usd=0.0031; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,642.0,94.0,0.00222,mode=standard; cost_usd=0.0022; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,613.0,80.0,0.00203,mode=standard; cost_usd=0.0020; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,693.0,106.0,0.00245,mode=standard; cost_usd=0.0024; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,593.0,108.0,0.00227,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,725.0,108.0,0.00253,mode=standard; cost_usd=0.0025; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,780.0,159.0,0.00315,mode=standard; cost_usd=0.0032; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,784.0,165.0,0.00322,mode=standard; cost_usd=0.0032; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,673.0,96.0,0.00231,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,761.0,195.0,0.00347,mode=standard; cost_usd=0.0035; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,772.0,162.0,0.00316,mode=standard; cost_usd=0.0032; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,683.0,102.0,0.00239,mode=standard; cost_usd=0.0024; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,770.0,161.0,0.00315,mode=standard; cost_usd=0.0032; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,767.0,192.0,0.00345,mode=standard; cost_usd=0.0035; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,670.0,98.0,0.00232,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,650.0,105.0,0.00235,mode=standard; cost_usd=0.0024; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,801.0,148.0,0.00308,mode=standard; cost_usd=0.0031; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,708.0,128.0,0.0027,mode=standard; cost_usd=0.0027; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,645.0,85.0,0.00214,mode=standard; cost_usd=0.0021; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,674.0,95.0,0.0023,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,776.0,120.0,0.00275,mode=standard; cost_usd=0.0028; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,864.0,155.0,0.00328,mode=standard; cost_usd=0.0033; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,689.0,90.0,0.00228,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,684.0,89.0,0.00226,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,1020.0,160.0,0.00364,mode=standard; cost_usd=0.0036; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,1020.0,160.0,0.00364,mode=standard; cost_usd=0.0036; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,765.0,115.0,0.00268,mode=standard; cost_usd=0.0027; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,765.0,115.0,0.00268,mode=standard; cost_usd=0.0027; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,765.0,115.0,0.00268,mode=standard; cost_usd=0.0027; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,633.0,76.0,0.00203,mode=standard; cost_usd=0.0020; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,633.0,76.0,0.00203,mode=standard; cost_usd=0.0020; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,2167.0,127.0,0.0056,mode=standard; cost_usd=0.0056; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,812.0,137.0,0.00299,mode=standard; cost_usd=0.0030; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,589.0,67.0,0.00185,mode=standard; cost_usd=0.0018; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,649.0,87.0,0.00217,mode=standard; cost_usd=0.0022; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,2807.0,166.0,0.00727,mode=standard; cost_usd=0.0073; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,770.0,144.0,0.00298,mode=standard; cost_usd=0.0030; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,639.0,83.0,0.00211,mode=standard; cost_usd=0.0021; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,694.0,96.0,0.00235,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,656.0,74.0,0.00205,mode=standard; cost_usd=0.0021; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,762.0,129.0,0.00281,mode=standard; cost_usd=0.0028; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,675.0,97.0,0.00232,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,752.0,120.0,0.0027,mode=standard; cost_usd=0.0027; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,640.0,80.0,0.00208,mode=standard; cost_usd=0.0021; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,748.0,127.0,0.00277,mode=standard; cost_usd=0.0028; finish=completed; err=
+2026-11-28 01:30:49,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,quote_check,GPT-6.2 Sol,low,698.0,95.0,0.00235,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,568.0,70.0,0.00184,mode=standard; cost_usd=0.0018; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,570.0,71.0,0.00185,mode=standard; cost_usd=0.0019; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,629.0,76.0,0.00202,mode=standard; cost_usd=0.0020; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,653.0,116.0,0.00247,mode=standard; cost_usd=0.0025; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,568.0,70.0,0.00184,mode=standard; cost_usd=0.0018; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,558.0,68.0,0.0018,mode=standard; cost_usd=0.0018; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,558.0,68.0,0.0018,mode=standard; cost_usd=0.0018; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,558.0,68.0,0.0018,mode=standard; cost_usd=0.0018; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,558.0,68.0,0.0018,mode=standard; cost_usd=0.0018; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,556.0,67.0,0.00178,mode=standard; cost_usd=0.0018; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,631.0,75.0,0.00201,mode=standard; cost_usd=0.0020; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,679.0,126.0,0.00262,mode=standard; cost_usd=0.0026; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,589.0,67.0,0.00185,mode=standard; cost_usd=0.0018; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,609.0,96.0,0.00218,mode=standard; cost_usd=0.0022; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,611.0,82.0,0.00204,mode=standard; cost_usd=0.0020; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,611.0,84.0,0.00206,mode=standard; cost_usd=0.0021; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,611.0,82.0,0.00204,mode=standard; cost_usd=0.0020; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,617.0,90.0,0.00213,mode=standard; cost_usd=0.0021; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,609.0,81.0,0.00203,mode=standard; cost_usd=0.0020; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,606.0,105.0,0.00226,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,704.0,143.0,0.00284,mode=standard; cost_usd=0.0028; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,617.0,85.0,0.00208,mode=standard; cost_usd=0.0021; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,631.0,73.0,0.00199,mode=standard; cost_usd=0.0020; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,613.0,83.0,0.00206,mode=standard; cost_usd=0.0021; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,619.0,91.0,0.00215,mode=standard; cost_usd=0.0021; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,678.0,85.0,0.00221,mode=standard; cost_usd=0.0022; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,683.0,92.0,0.00229,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,661.0,102.0,0.00234,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,670.0,99.0,0.00233,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,730.0,118.0,0.00264,mode=standard; cost_usd=0.0026; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,554.0,63.0,0.00174,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,550.0,61.0,0.00171,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,550.0,61.0,0.00171,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,552.0,62.0,0.00172,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,540.0,59.0,0.00167,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,548.0,63.0,0.00173,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,548.0,63.0,0.00173,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,548.0,63.0,0.00173,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,544.0,61.0,0.0017,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,550.0,64.0,0.00174,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,544.0,61.0,0.0017,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,550.0,64.0,0.00174,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,653.0,86.0,0.00217,mode=standard; cost_usd=0.0022; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,693.0,91.0,0.0023,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,615.0,83.0,0.00206,mode=standard; cost_usd=0.0021; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,637.0,79.0,0.00206,mode=standard; cost_usd=0.0021; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,645.0,98.0,0.00227,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,2548.0,110.0,0.0062,mode=standard; cost_usd=0.0062; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,656.0,93.0,0.00224,mode=standard; cost_usd=0.0022; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,740.0,74.0,0.00222,mode=standard; cost_usd=0.0022; finish=completed; err=
+2026-11-28 01:30:49,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,647.0,83.0,0.00212,mode=standard; cost_usd=0.0021; finish=completed; err=
+2026-11-28 01:30:50,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,637.0,82.0,0.00209,mode=standard; cost_usd=0.0021; finish=completed; err=
+2026-11-28 01:30:50,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,742.0,144.0,0.00292,mode=standard; cost_usd=0.0029; finish=completed; err=
+2026-11-28 01:30:50,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,680.0,89.0,0.00225,mode=standard; cost_usd=0.0022; finish=completed; err=
+2026-11-28 01:30:50,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,683.0,93.0,0.0023,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 01:30:50,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,728.0,103.0,0.00249,mode=standard; cost_usd=0.0025; finish=completed; err=
+2026-11-28 01:30:50,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,702.0,103.0,0.00243,mode=standard; cost_usd=0.0024; finish=completed; err=
+2026-11-28 01:30:50,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,655.0,87.0,0.00218,mode=standard; cost_usd=0.0022; finish=completed; err=
+2026-11-28 01:30:50,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,635.0,77.0,0.00204,mode=standard; cost_usd=0.0020; finish=completed; err=
+2026-11-28 01:30:50,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,705.0,103.0,0.00244,mode=standard; cost_usd=0.0024; finish=completed; err=
+2026-11-28 01:30:50,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,675.0,82.0,0.00217,mode=standard; cost_usd=0.0022; finish=completed; err=
+2026-11-28 01:30:50,Sarol-et-al-2024-Assessing-citation-integrity,quote_check,GPT-6.2 Sol,low,3228.0,88.0,0.00734,mode=standard; cost_usd=0.0073; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,645.0,82.0,0.00211,mode=standard; cost_usd=0.0021; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,558.0,71.0,0.00183,mode=standard; cost_usd=0.0018; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,534.0,59.0,0.00166,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,538.0,61.0,0.00169,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,542.0,63.0,0.00171,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,544.0,64.0,0.00173,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,587.0,66.0,0.00183,mode=standard; cost_usd=0.0018; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,649.0,85.0,0.00215,mode=standard; cost_usd=0.0021; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,635.0,77.0,0.00204,mode=standard; cost_usd=0.0020; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,558.0,71.0,0.00183,mode=standard; cost_usd=0.0018; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,534.0,45.0,0.00152,mode=standard; cost_usd=0.0015; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,542.0,63.0,0.00171,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,544.0,64.0,0.00173,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,538.0,61.0,0.00169,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,653.0,86.0,0.00217,mode=standard; cost_usd=0.0022; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,651.0,75.0,0.00205,mode=standard; cost_usd=0.0021; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,851.0,105.0,0.00275,mode=standard; cost_usd=0.0028; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,740.0,74.0,0.00222,mode=standard; cost_usd=0.0022; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,782.0,95.0,0.00251,mode=standard; cost_usd=0.0025; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,833.0,96.0,0.00263,mode=standard; cost_usd=0.0026; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,774.0,91.0,0.00246,mode=standard; cost_usd=0.0025; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,792.0,100.0,0.00258,mode=standard; cost_usd=0.0026; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,730.0,69.0,0.00215,mode=standard; cost_usd=0.0022; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,744.0,76.0,0.00225,mode=standard; cost_usd=0.0022; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,724.0,94.0,0.00239,mode=standard; cost_usd=0.0024; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,732.0,98.0,0.00244,mode=standard; cost_usd=0.0024; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,726.0,95.0,0.0024,mode=standard; cost_usd=0.0024; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,762.0,85.0,0.00237,mode=standard; cost_usd=0.0024; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,756.0,82.0,0.00233,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,762.0,85.0,0.00237,mode=standard; cost_usd=0.0024; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,756.0,82.0,0.00233,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,754.0,81.0,0.00232,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,756.0,83.0,0.00234,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,768.0,88.0,0.00242,mode=standard; cost_usd=0.0024; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,961.0,161.0,0.00353,mode=standard; cost_usd=0.0035; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,689.0,82.0,0.0022,mode=standard; cost_usd=0.0022; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,774.0,91.0,0.00246,mode=standard; cost_usd=0.0025; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,798.0,103.0,0.00263,mode=standard; cost_usd=0.0026; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,750.0,79.0,0.00229,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,768.0,88.0,0.00242,mode=standard; cost_usd=0.0024; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,639.0,72.0,0.002,mode=standard; cost_usd=0.0020; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,821.0,90.0,0.00254,mode=standard; cost_usd=0.0025; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,619.0,71.0,0.00195,mode=standard; cost_usd=0.0019; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,538.0,61.0,0.00169,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,538.0,61.0,0.00169,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,540.0,62.0,0.0017,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,540.0,62.0,0.0017,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,686.0,93.0,0.0023,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,590.0,74.0,0.00192,mode=standard; cost_usd=0.0019; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,628.0,87.0,0.00213,mode=standard; cost_usd=0.0021; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,655.0,95.0,0.00226,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,738.0,120.0,0.00268,mode=standard; cost_usd=0.0027; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,798.0,129.0,0.00289,mode=standard; cost_usd=0.0029; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,717.0,114.0,0.00257,mode=standard; cost_usd=0.0026; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,541.0,62.0,0.0017,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,660.0,75.0,0.00207,mode=standard; cost_usd=0.0021; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,623.0,74.0,0.00199,mode=standard; cost_usd=0.0020; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,691.0,96.0,0.00234,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,629.0,74.0,0.002,mode=standard; cost_usd=0.0020; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,799.0,79.0,0.00239,mode=standard; cost_usd=0.0024; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,680.0,89.0,0.00225,mode=standard; cost_usd=0.0022; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,654.0,78.0,0.00209,mode=standard; cost_usd=0.0021; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,736.0,115.0,0.00262,mode=standard; cost_usd=0.0026; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,815.0,87.0,0.0025,mode=standard; cost_usd=0.0025; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,738.0,73.0,0.00221,mode=standard; cost_usd=0.0022; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,828.0,98.0,0.00264,mode=standard; cost_usd=0.0026; finish=completed; err=
+2026-11-28 01:30:50,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,845.0,102.0,0.00271,mode=standard; cost_usd=0.0027; finish=completed; err=
+2026-11-28 01:39:38,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,recheck,GPT-6.2 Sol,high,28019.0,17366.0,0.2297,mode=batch; cost_usd=0.1148; finish=completed; err=
+2026-11-28 01:39:38,Sarol-et-al-2024-Assessing-citation-integrity,recheck,GPT-6.2 Sol,high,16497.0,12191.0,0.1549,mode=batch; cost_usd=0.0775; finish=completed; err=
+2026-11-28 01:39:38,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,recheck,GPT-6.2 Sol,high,68608.0,14086.0,0.27808,mode=batch; cost_usd=0.1390; finish=completed; err=
+2026-11-28 01:50:57,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,adjudicate,Claude Sonnet 5.5,high,90493.0,6649.0,0.24748,mode=batch; cost_usd=0.1237; finish=end_turn; err=
+2026-11-28 01:50:57,Sarol-et-al-2024-Assessing-citation-integrity,adjudicate,Claude Sonnet 5.5,high,53305.0,4058.0,0.14719,mode=batch; cost_usd=0.0736; finish=end_turn; err=
+2026-11-28 01:50:57,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,adjudicate,Claude Sonnet 5.5,high,74929.0,13000.0,0.27986,mode=batch; cost_usd=0.1399; finish=max_tokens; err=
+2026-11-28 01:52:08,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,checks_vision,GPT-6.2 Sol,medium,1769.0,138.0,0.00492,mode=standard; cost_usd=0.0049; finish=completed; err=
+2026-11-28 01:52:08,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,checks_vision,GPT-6.2 Sol,medium,1749.0,141.0,0.00491,mode=standard; cost_usd=0.0049; finish=completed; err=
+2026-11-28 01:52:08,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,checks_vision,GPT-6.2 Sol,medium,1767.0,141.0,0.00494,mode=standard; cost_usd=0.0049; finish=completed; err=
+2026-11-28 01:52:08,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,checks_vision,GPT-6.2 Sol,medium,1628.0,127.0,0.00453,mode=standard; cost_usd=0.0045; finish=completed; err=
+2026-11-28 01:52:08,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,checks_vision,GPT-6.2 Sol,medium,2376.0,132.0,0.00607,mode=standard; cost_usd=0.0061; finish=completed; err=
+2026-11-28 01:52:08,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,checks_vision,GPT-6.2 Sol,medium,1648.0,121.0,0.00451,mode=standard; cost_usd=0.0045; finish=completed; err=
+2026-11-28 01:52:08,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,checks_vision,GPT-6.2 Sol,medium,1620.0,144.0,0.00468,mode=standard; cost_usd=0.0047; finish=completed; err=
+2026-11-28 01:52:08,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,checks_vision,GPT-6.2 Sol,medium,1845.0,227.0,0.00596,mode=standard; cost_usd=0.0060; finish=completed; err=
+2026-11-28 01:52:08,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,checks_vision,GPT-6.2 Sol,medium,1878.0,159.0,0.00535,mode=standard; cost_usd=0.0053; finish=completed; err=
+2026-11-28 01:52:08,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,checks_vision,GPT-6.2 Sol,medium,1843.0,234.0,0.00603,mode=standard; cost_usd=0.0060; finish=completed; err=
+2026-11-28 01:52:08,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,checks_vision,GPT-6.2 Sol,medium,1536.0,145.0,0.00452,mode=standard; cost_usd=0.0045; finish=completed; err=
+2026-11-28 01:52:08,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,checks_vision,GPT-6.2 Sol,medium,1422.0,131.0,0.00415,mode=standard; cost_usd=0.0042; finish=completed; err=
+2026-11-28 01:52:08,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,checks_vision,GPT-6.2 Sol,medium,1755.0,194.0,0.00545,mode=standard; cost_usd=0.0054; finish=completed; err=
+2026-11-28 01:52:08,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,checks_vision,GPT-6.2 Sol,medium,1755.0,154.0,0.00505,mode=standard; cost_usd=0.0050; finish=completed; err=
+2026-11-28 01:52:08,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,checks_vision,GPT-6.2 Sol,medium,1684.0,202.0,0.00539,mode=standard; cost_usd=0.0054; finish=completed; err=
+2026-11-28 01:52:08,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,checks_vision,GPT-6.2 Sol,medium,1715.0,195.0,0.00538,mode=standard; cost_usd=0.0054; finish=completed; err=
+2026-11-28 01:52:08,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,checks_vision,GPT-6.2 Sol,medium,2029.0,139.0,0.00545,mode=standard; cost_usd=0.0054; finish=completed; err=
+2026-11-28 01:52:08,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,checks_vision,GPT-6.2 Sol,medium,1961.0,126.0,0.00518,mode=standard; cost_usd=0.0052; finish=completed; err=
+2026-11-28 01:52:08,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,checks_vision,GPT-6.2 Sol,medium,858.0,114.0,0.00286,mode=standard; cost_usd=0.0029; finish=completed; err=
+2026-11-28 01:52:08,Sarol-et-al-2024-Assessing-citation-integrity,checks_vision,GPT-6.2 Sol,medium,2480.0,107.0,0.00603,mode=standard; cost_usd=0.0060; finish=completed; err=
+2026-11-28 01:52:08,Sarol-et-al-2024-Assessing-citation-integrity,checks_vision,GPT-6.2 Sol,medium,1083.0,116.0,0.00333,mode=standard; cost_usd=0.0033; finish=completed; err=
+2026-11-28 01:52:08,Sarol-et-al-2024-Assessing-citation-integrity,checks_vision,GPT-6.2 Sol,medium,1634.0,228.0,0.00555,mode=standard; cost_usd=0.0055; finish=completed; err=
+2026-11-28 01:52:08,Sarol-et-al-2024-Assessing-citation-integrity,checks_vision,GPT-6.2 Sol,medium,2056.0,132.0,0.00543,mode=standard; cost_usd=0.0054; finish=completed; err=
+2026-11-28 01:52:09,Sarol-et-al-2024-Assessing-citation-integrity,checks_vision,GPT-6.2 Sol,medium,1778.0,109.0,0.00465,mode=standard; cost_usd=0.0046; finish=completed; err=
+2026-11-28 01:52:09,Sarol-et-al-2024-Assessing-citation-integrity,checks_vision,GPT-6.2 Sol,medium,2247.0,177.0,0.00626,mode=standard; cost_usd=0.0063; finish=completed; err=
+2026-11-28 01:52:09,Sarol-et-al-2024-Assessing-citation-integrity,checks_vision,GPT-6.2 Sol,medium,2247.0,137.0,0.00586,mode=standard; cost_usd=0.0059; finish=completed; err=
+2026-11-28 01:52:09,Sarol-et-al-2024-Assessing-citation-integrity,checks_vision,GPT-6.2 Sol,medium,1670.0,173.0,0.00507,mode=standard; cost_usd=0.0051; finish=completed; err=
+2026-11-28 01:52:09,Sarol-et-al-2024-Assessing-citation-integrity,checks_vision,GPT-6.2 Sol,medium,1115.0,97.0,0.0032,mode=standard; cost_usd=0.0032; finish=completed; err=
+2026-11-28 01:52:09,Sarol-et-al-2024-Assessing-citation-integrity,checks_vision,GPT-6.2 Sol,medium,1610.0,123.0,0.00445,mode=standard; cost_usd=0.0044; finish=completed; err=
+2026-11-28 01:52:09,Sarol-et-al-2024-Assessing-citation-integrity,checks_vision,GPT-6.2 Sol,medium,1593.0,126.0,0.00445,mode=standard; cost_usd=0.0044; finish=completed; err=
+2026-11-28 01:52:09,Sarol-et-al-2024-Assessing-citation-integrity,checks_vision,GPT-6.2 Sol,medium,1529.0,108.0,0.00414,mode=standard; cost_usd=0.0041; finish=completed; err=
+2026-11-28 01:52:09,Sarol-et-al-2024-Assessing-citation-integrity,checks_vision,GPT-6.2 Sol,medium,1670.0,107.0,0.00441,mode=standard; cost_usd=0.0044; finish=completed; err=
+2026-11-28 01:52:09,Sarol-et-al-2024-Assessing-citation-integrity,checks_vision,GPT-6.2 Sol,medium,874.0,166.0,0.00341,mode=standard; cost_usd=0.0034; finish=completed; err=
+2026-11-28 01:52:09,Sarol-et-al-2024-Assessing-citation-integrity,checks_vision,GPT-6.2 Sol,medium,2815.0,136.0,0.00699,mode=standard; cost_usd=0.0070; finish=completed; err=
+2026-11-28 01:52:23,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,checks_opus,Claude Sonnet 5.5,medium,1976.0,777.0,0.01172,mode=standard; cost_usd=0.0117; finish=end_turn; err=
+2026-11-28 01:52:23,Sarol-et-al-2024-Assessing-citation-integrity,checks_opus,Claude Sonnet 5.5,medium,1820.0,747.0,0.01111,mode=standard; cost_usd=0.0111; finish=end_turn; err=
+2026-11-28 01:52:23,Sarol-et-al-2024-Assessing-citation-integrity,checks_opus,Claude Sonnet 5.5,medium,1540.0,556.0,0.00864,mode=standard; cost_usd=0.0086; finish=end_turn; err=
+2026-11-28 01:52:23,Sarol-et-al-2024-Assessing-citation-integrity,checks_opus,Claude Sonnet 5.5,medium,1502.0,1046.0,0.01346,mode=standard; cost_usd=0.0135; finish=end_turn; err=
+2026-11-28 01:52:23,Sarol-et-al-2024-Assessing-citation-integrity,checks_opus,Claude Sonnet 5.5,medium,1734.0,784.0,0.01131,mode=standard; cost_usd=0.0113; finish=end_turn; err=
+2026-11-28 01:52:23,Sarol-et-al-2024-Assessing-citation-integrity,checks_opus,Claude Sonnet 5.5,medium,1187.0,736.0,0.00973,mode=standard; cost_usd=0.0097; finish=end_turn; err=
+2026-11-28 01:52:23,Sarol-et-al-2024-Assessing-citation-integrity,checks_opus,Claude Sonnet 5.5,medium,3005.0,813.0,0.01414,mode=standard; cost_usd=0.0141; finish=end_turn; err=
+2026-11-28 01:57:13,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,draft_r0,GPT-6.2 Sol,medium,39785.0,2586.0,0.10543,mode=batch; cost_usd=0.0527; finish=completed; err=
+2026-11-28 01:57:13,Sarol-et-al-2024-Assessing-citation-integrity,draft_r0,GPT-6.2 Sol,medium,17905.0,2201.0,0.05782,mode=batch; cost_usd=0.0289; finish=completed; err=
+2026-11-28 01:57:13,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,draft_r0,GPT-6.2 Sol,medium,33234.0,5108.0,0.11755,mode=batch; cost_usd=0.0588; finish=completed; err=
+2026-11-28 01:57:13,Sarol-et-al-2024-Assessing-citation-integrity,draft_r0,GPT-6.2 Sol,medium,23060.0,4239.0,0.08851,mode=batch; cost_usd=0.0443; finish=completed; err=
+2026-11-28 02:00:03,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,draft_check,Gemini 4 Neon,medium,85269.0,14711.0,0.47647,mode=batch; cost_usd=0.2382; finish=STOP; err=
+2026-11-28 02:00:03,Sarol-et-al-2024-Assessing-citation-integrity,draft_check,Gemini 4 Neon,medium,47485.0,12678.0,0.33263,mode=batch; cost_usd=0.1663; finish=STOP; err=
+2026-11-28 02:00:39,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,draft_rework,Gemini 4 Neon,medium,4376.0,3771.0,0.06969,mode=standard; cost_usd=0.0697; finish=STOP; err=
+2026-11-28 02:00:39,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,draft_rework,Gemini 4 Neon,medium,7118.0,3779.0,0.07804,mode=standard; cost_usd=0.0780; finish=STOP; err=
+2026-11-28 02:00:39,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,draft_rework,Gemini 4 Neon,medium,6171.0,2987.0,0.06332,mode=standard; cost_usd=0.0633; finish=STOP; err=
+2026-11-28 02:00:39,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,draft_rework,Gemini 4 Neon,medium,3330.0,3140.0,0.05709,mode=standard; cost_usd=0.0571; finish=STOP; err=
+2026-11-28 02:07:37,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,qs,Gemini 4 Neon,high,24703.0,22116.0,0.40585,mode=batch; cost_usd=0.2029; finish=STOP; err=
+2026-11-28 02:07:37,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,qs,Gemini 4 Neon,high,26712.0,34768.0,0.60166,mode=batch; cost_usd=0.3008; finish=STOP; err=
+2026-11-28 02:07:37,Sarol-et-al-2024-Assessing-citation-integrity,qs,Gemini 4 Neon,high,20457.0,25495.0,0.4438,mode=batch; cost_usd=0.2219; finish=STOP; err=
+2026-11-28 02:07:37,Sarol-et-al-2024-Assessing-citation-integrity,qs,Gemini 4 Neon,high,22466.0,24180.0,0.4301,mode=batch; cost_usd=0.2150; finish=STOP; err=
+2026-11-28 02:10:48,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,qs_fallback,GPT-6.2 Sol,high,27673.0,408.0,0.05943,mode=batch; cost_usd=0.0297; finish=completed; err=
+2026-11-28 02:10:48,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,qs_fallback,GPT-6.2 Sol,high,27878.0,1116.0,0.06692,mode=batch; cost_usd=0.0335; finish=completed; err=
+2026-11-28 02:10:48,Sarol-et-al-2024-Assessing-citation-integrity,qs_fallback,GPT-6.2 Sol,high,16259.0,571.0,0.03823,mode=batch; cost_usd=0.0191; finish=completed; err=
+2026-11-28 02:10:48,Sarol-et-al-2024-Assessing-citation-integrity,qs_fallback,GPT-6.2 Sol,high,16298.0,994.0,0.04254,mode=batch; cost_usd=0.0213; finish=completed; err=
+2026-11-28 02:12:45,g::Woelfle-et-al-2024-Benchmarking-Human-AI-collabo|F3,verify_sonnet,GPT-6.2 Sol,medium,5447.0,167.0,0.01256,mode=standard; cost_usd=0.0126; finish=completed; err=
+2026-11-28 02:12:45,g::Woelfle-et-al-2024-Benchmarking-Human-AI-collabo|F11,verify_sonnet,GPT-6.2 Sol,medium,5351.0,118.0,0.01188,mode=standard; cost_usd=0.0119; finish=completed; err=
+2026-11-28 02:12:45,g::Woelfle-et-al-2024-Benchmarking-Human-AI-collabo|F12,verify_sonnet,GPT-6.2 Sol,medium,5600.0,259.0,0.01379,mode=standard; cost_usd=0.0138; finish=completed; err=
+2026-11-28 02:12:45,g::Woelfle-et-al-2024-Benchmarking-Human-AI-collabo|F16,verify_sonnet,GPT-6.2 Sol,medium,4348.0,146.0,0.01016,mode=standard; cost_usd=0.0102; finish=completed; err=
+2026-11-28 02:12:45,g::Woelfle-et-al-2024-Benchmarking-Human-AI-collabo|F19,verify_sonnet,GPT-6.2 Sol,medium,4247.0,117.0,0.00966,mode=standard; cost_usd=0.0097; finish=completed; err=
+2026-11-28 02:12:45,g::Sarol-et-al-2024-Assessing-citation-integrity|F1,verify_sonnet,GPT-6.2 Sol,medium,3517.0,284.0,0.00987,mode=standard; cost_usd=0.0099; finish=completed; err=
+2026-11-28 02:12:45,g::Sarol-et-al-2024-Assessing-citation-integrity|F3,verify_sonnet,GPT-6.2 Sol,medium,4321.0,192.0,0.01056,mode=standard; cost_usd=0.0106; finish=completed; err=
+2026-11-28 02:12:45,g::Sarol-et-al-2024-Assessing-citation-integrity|F4,verify_sonnet,GPT-6.2 Sol,medium,4401.0,246.0,0.01126,mode=standard; cost_usd=0.0113; finish=completed; err=
+2026-11-28 02:12:45,g::Sarol-et-al-2024-Assessing-citation-integrity|F11,verify_sonnet,GPT-6.2 Sol,medium,3500.0,167.0,0.00867,mode=standard; cost_usd=0.0087; finish=completed; err=
+2026-11-28 02:12:45,g::Sarol-et-al-2024-Assessing-citation-integrity|F13,verify_sonnet,GPT-6.2 Sol,medium,3651.0,171.0,0.00901,mode=standard; cost_usd=0.0090; finish=completed; err=
+2026-11-28 02:12:45,v0187,verify_sonnet,GPT-6.2 Sol,medium,465.0,48.0,0.00141,mode=standard; cost_usd=0.0014; finish=completed; err=
+2026-11-28 02:12:45,v0191,verify_sonnet,GPT-6.2 Sol,medium,524.0,30.0,0.00135,mode=standard; cost_usd=0.0013; finish=completed; err=
+2026-11-28 02:12:45,v0195,verify_sonnet,GPT-6.2 Sol,medium,475.0,58.0,0.00153,mode=standard; cost_usd=0.0015; finish=completed; err=
+2026-11-28 02:12:45,v0207,verify_sonnet,GPT-6.2 Sol,medium,505.0,43.0,0.00144,mode=standard; cost_usd=0.0014; finish=completed; err=
+2026-11-28 02:12:45,v0218,verify_sonnet,GPT-6.2 Sol,medium,639.0,41.0,0.00169,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 02:12:45,v0230,verify_sonnet,GPT-6.2 Sol,medium,587.0,33.0,0.0015,mode=standard; cost_usd=0.0015; finish=completed; err=
+2026-11-28 02:12:45,v0232,verify_sonnet,GPT-6.2 Sol,medium,675.0,151.0,0.00286,mode=standard; cost_usd=0.0029; finish=completed; err=
+2026-11-28 02:12:45,v0243,verify_sonnet,GPT-6.2 Sol,medium,743.0,43.0,0.00192,mode=standard; cost_usd=0.0019; finish=completed; err=
+2026-11-28 02:12:45,v0244,verify_sonnet,GPT-6.2 Sol,medium,757.0,41.0,0.00192,mode=standard; cost_usd=0.0019; finish=completed; err=
+2026-11-28 02:12:45,v0246,verify_sonnet,GPT-6.2 Sol,medium,681.0,43.0,0.00179,mode=standard; cost_usd=0.0018; finish=completed; err=
+2026-11-28 02:12:45,v0253,verify_sonnet,GPT-6.2 Sol,medium,630.0,41.0,0.00167,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 02:12:45,v0258,verify_sonnet,GPT-6.2 Sol,medium,620.0,105.0,0.00229,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 02:12:45,v0261,verify_sonnet,GPT-6.2 Sol,medium,689.0,32.0,0.0017,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 02:12:45,v0413,verify_sonnet,GPT-6.2 Sol,medium,463.0,58.0,0.00151,mode=standard; cost_usd=0.0015; finish=completed; err=
+2026-11-28 02:12:45,v0415,verify_sonnet,GPT-6.2 Sol,medium,479.0,45.0,0.00141,mode=standard; cost_usd=0.0014; finish=completed; err=
+2026-11-28 02:12:45,v0417,verify_sonnet,GPT-6.2 Sol,medium,468.0,45.0,0.00139,mode=standard; cost_usd=0.0014; finish=completed; err=
+2026-11-28 02:12:45,v0425,verify_sonnet,GPT-6.2 Sol,medium,476.0,38.0,0.00133,mode=standard; cost_usd=0.0013; finish=completed; err=
+2026-11-28 02:12:45,v0433,verify_sonnet,GPT-6.2 Sol,medium,482.0,42.0,0.00138,mode=standard; cost_usd=0.0014; finish=completed; err=
+2026-11-28 02:12:45,v0438,verify_sonnet,GPT-6.2 Sol,medium,647.0,38.0,0.00167,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 02:12:45,v0445,verify_sonnet,GPT-6.2 Sol,medium,570.0,41.0,0.00155,mode=standard; cost_usd=0.0015; finish=completed; err=
+2026-11-28 02:12:45,v0447,verify_sonnet,GPT-6.2 Sol,medium,579.0,44.0,0.0016,mode=standard; cost_usd=0.0016; finish=completed; err=
+2026-11-28 02:12:45,v0449,verify_sonnet,GPT-6.2 Sol,medium,418.0,128.0,0.00212,mode=standard; cost_usd=0.0021; finish=completed; err=
+2026-11-28 02:12:45,v0480,verify_sonnet,GPT-6.2 Sol,medium,703.0,57.0,0.00198,mode=standard; cost_usd=0.0020; finish=completed; err=
+2026-11-28 02:12:45,v0482,verify_sonnet,GPT-6.2 Sol,medium,640.0,40.0,0.00168,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 02:12:45,v0487,verify_sonnet,GPT-6.2 Sol,medium,748.0,42.0,0.00192,mode=standard; cost_usd=0.0019; finish=completed; err=
+2026-11-28 06:34:28,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,src_write,GPT-6.2 Sol,medium,59483.0,4764.0,0.16661,mode=batch; cost_usd=0.0833; finish=completed; err=; added after the run finishe
+2026-11-28 06:34:45,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,src_write,GPT-6.2 Sol,medium,59483.0,4764.0,0.16661,mode=batch; cost_usd=0.0833; finish=completed; err=; added after the run finishe
+2026-11-28 06:38:00,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,src_judge,Gemini 4 Neon,medium,36124.0,9936.0,0.25741,mode=batch; cost_usd=0.1287; finish=STOP; err=; added after the run finished by 
+2026-11-28 06:38:13,Woelfle-et-al-2024-Benchmarking-Human-AI-collabo,src_judge,Gemini 4 Neon,medium,36124.0,9936.0,0.25741,mode=batch; cost_usd=0.1287; finish=STOP; err=; added after the run finished by 
+2026-11-28 06:38:57,Sarol-et-al-2024-Assessing-citation-integrity,src_write,GPT-6.2 Sol,medium,35827.0,4095.0,0.1126,mode=batch; cost_usd=0.0563; finish=completed; err=; added after the run finishe
+2026-11-28 06:38:57,Sarol-et-al-2024-Assessing-citation-integrity,src_write,GPT-6.2 Sol,medium,35827.0,4103.0,0.11268,mode=batch; cost_usd=0.0563; finish=completed; err=; added after the run finishe
+2026-11-28 06:42:11,Sarol-et-al-2024-Assessing-citation-integrity,src_judge,Gemini 4 Neon,medium,17810.0,7919.0,0.17222,mode=batch; cost_usd=0.0861; finish=STOP; err=; added after the run finished by 
+2026-11-28 06:42:31,Sarol-et-al-2024-Assessing-citation-integrity,src_judge,Gemini 4 Neon,medium,17702.0,9996.0,0.20305,mode=batch; cost_usd=0.1015; finish=STOP; err=; added after the run finished by 
+2026-11-28 07:20:21,Bougie-et-al-2024-Generative-Adversarial-Reviews,picost,Gemini 4 Neon,high,41962.0,58029.0,0.99632,mode=batch; cost_usd=0.4982; finish=STOP; err=
+2026-11-28 07:31:01,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,698.0,82.0,0.00222,mode=standard; cost_usd=0.0022; finish=completed; err=
+2026-11-28 07:31:01,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,613.0,74.0,0.00197,mode=standard; cost_usd=0.0020; finish=completed; err=
+2026-11-28 07:31:01,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,748.0,87.0,0.00237,mode=standard; cost_usd=0.0024; finish=completed; err=
+2026-11-28 07:31:01,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,538.0,61.0,0.00169,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 07:31:01,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,694.0,80.0,0.00219,mode=standard; cost_usd=0.0022; finish=completed; err=
+2026-11-28 07:31:01,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,666.0,66.0,0.00199,mode=standard; cost_usd=0.0020; finish=completed; err=
+2026-11-28 07:31:01,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,686.0,79.0,0.00216,mode=standard; cost_usd=0.0022; finish=completed; err=
+2026-11-28 07:31:01,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,683.0,76.0,0.00213,mode=standard; cost_usd=0.0021; finish=completed; err=
+2026-11-28 07:31:01,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,540.0,62.0,0.0017,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 07:31:01,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,538.0,61.0,0.00169,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 07:31:01,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,536.0,60.0,0.00167,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 07:31:01,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,536.0,60.0,0.00167,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 07:31:01,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,709.0,89.0,0.00231,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 07:31:01,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,786.0,109.0,0.00266,mode=standard; cost_usd=0.0027; finish=completed; err=
+2026-11-28 07:31:01,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,768.0,148.0,0.00302,mode=standard; cost_usd=0.0030; finish=completed; err=
+2026-11-28 07:31:01,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,689.0,91.0,0.00229,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 07:31:01,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,640.0,79.0,0.00207,mode=standard; cost_usd=0.0021; finish=completed; err=
+2026-11-28 07:31:01,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,710.0,111.0,0.00253,mode=standard; cost_usd=0.0025; finish=completed; err=
+2026-11-28 07:31:01,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,692.0,102.0,0.0024,mode=standard; cost_usd=0.0024; finish=completed; err=
+2026-11-28 07:31:01,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,693.0,128.0,0.00267,mode=standard; cost_usd=0.0027; finish=completed; err=
+2026-11-28 07:31:01,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,686.0,76.0,0.00213,mode=standard; cost_usd=0.0021; finish=completed; err=
+2026-11-28 07:31:01,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,692.0,102.0,0.0024,mode=standard; cost_usd=0.0024; finish=completed; err=
+2026-11-28 07:31:01,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,693.0,130.0,0.00269,mode=standard; cost_usd=0.0027; finish=completed; err=
+2026-11-28 07:31:01,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,706.0,109.0,0.0025,mode=standard; cost_usd=0.0025; finish=completed; err=
+2026-11-28 07:31:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,694.0,103.0,0.00242,mode=standard; cost_usd=0.0024; finish=completed; err=
+2026-11-28 07:31:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,696.0,104.0,0.00243,mode=standard; cost_usd=0.0024; finish=completed; err=
+2026-11-28 07:31:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,693.0,126.0,0.00265,mode=standard; cost_usd=0.0026; finish=completed; err=
+2026-11-28 07:31:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,700.0,132.0,0.00272,mode=standard; cost_usd=0.0027; finish=completed; err=
+2026-11-28 07:31:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,702.0,135.0,0.00275,mode=standard; cost_usd=0.0028; finish=completed; err=
+2026-11-28 07:31:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,701.0,130.0,0.0027,mode=standard; cost_usd=0.0027; finish=completed; err=
+2026-11-28 07:31:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,724.0,95.0,0.0024,mode=standard; cost_usd=0.0024; finish=completed; err=
+2026-11-28 07:31:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,702.0,107.0,0.00247,mode=standard; cost_usd=0.0025; finish=completed; err=
+2026-11-28 07:31:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,702.0,132.0,0.00272,mode=standard; cost_usd=0.0027; finish=completed; err=
+2026-11-28 07:31:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,693.0,133.0,0.00272,mode=standard; cost_usd=0.0027; finish=completed; err=
+2026-11-28 07:31:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,696.0,127.0,0.00266,mode=standard; cost_usd=0.0027; finish=completed; err=
+2026-11-28 07:31:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,701.0,125.0,0.00265,mode=standard; cost_usd=0.0027; finish=completed; err=
+2026-11-28 07:31:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,699.0,123.0,0.00263,mode=standard; cost_usd=0.0026; finish=completed; err=
+2026-11-28 07:31:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,682.0,74.0,0.0021,mode=standard; cost_usd=0.0021; finish=completed; err=
+2026-11-28 07:31:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,673.0,71.0,0.00206,mode=standard; cost_usd=0.0021; finish=completed; err=
+2026-11-28 07:31:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,722.0,94.0,0.00238,mode=standard; cost_usd=0.0024; finish=completed; err=
+2026-11-28 07:31:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,699.0,130.0,0.0027,mode=standard; cost_usd=0.0027; finish=completed; err=
+2026-11-28 07:31:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,697.0,131.0,0.0027,mode=standard; cost_usd=0.0027; finish=completed; err=
+2026-11-28 07:31:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,697.0,129.0,0.00268,mode=standard; cost_usd=0.0027; finish=completed; err=
+2026-11-28 07:31:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,693.0,125.0,0.00264,mode=standard; cost_usd=0.0026; finish=completed; err=
+2026-11-28 07:31:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,768.0,98.0,0.00252,mode=standard; cost_usd=0.0025; finish=completed; err=
+2026-11-28 07:31:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,699.0,84.0,0.00224,mode=standard; cost_usd=0.0022; finish=completed; err=
+2026-11-28 07:31:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,565.0,65.0,0.00178,mode=standard; cost_usd=0.0018; finish=completed; err=
+2026-11-28 07:31:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,688.0,92.0,0.0023,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 07:31:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,601.0,84.0,0.00204,mode=standard; cost_usd=0.0020; finish=completed; err=
+2026-11-28 07:31:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,596.0,84.0,0.00203,mode=standard; cost_usd=0.0020; finish=completed; err=
+2026-11-28 07:31:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,594.0,83.0,0.00202,mode=standard; cost_usd=0.0020; finish=completed; err=
+2026-11-28 07:31:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,592.0,82.0,0.002,mode=standard; cost_usd=0.0020; finish=completed; err=
+2026-11-28 07:31:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,696.0,81.0,0.0022,mode=standard; cost_usd=0.0022; finish=completed; err=
+2026-11-28 07:31:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,770.0,99.0,0.00253,mode=standard; cost_usd=0.0025; finish=completed; err=
+2026-11-28 07:31:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,765.0,98.0,0.00251,mode=standard; cost_usd=0.0025; finish=completed; err=
+2026-11-28 07:31:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,724.0,96.0,0.00241,mode=standard; cost_usd=0.0024; finish=completed; err=
+2026-11-28 07:31:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,778.0,103.0,0.00259,mode=standard; cost_usd=0.0026; finish=completed; err=
+2026-11-28 07:31:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,772.0,104.0,0.00258,mode=standard; cost_usd=0.0026; finish=completed; err=
+2026-11-28 07:31:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,794.0,113.0,0.00272,mode=standard; cost_usd=0.0027; finish=completed; err=
+2026-11-28 07:31:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,602.0,84.0,0.00204,mode=standard; cost_usd=0.0020; finish=completed; err=
+2026-11-28 07:31:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,610.0,88.0,0.0021,mode=standard; cost_usd=0.0021; finish=completed; err=
+2026-11-28 07:31:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,614.0,90.0,0.00213,mode=standard; cost_usd=0.0021; finish=completed; err=
+2026-11-28 07:31:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,614.0,90.0,0.00213,mode=standard; cost_usd=0.0021; finish=completed; err=
+2026-11-28 07:31:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,604.0,85.0,0.00206,mode=standard; cost_usd=0.0021; finish=completed; err=
+2026-11-28 07:31:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,710.0,111.0,0.00253,mode=standard; cost_usd=0.0025; finish=completed; err=
+2026-11-28 07:31:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,711.0,136.0,0.00278,mode=standard; cost_usd=0.0028; finish=completed; err=
+2026-11-28 07:31:03,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,722.0,144.0,0.00288,mode=standard; cost_usd=0.0029; finish=completed; err=
+2026-11-28 07:31:03,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,712.0,89.0,0.00231,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 07:31:03,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,692.0,79.0,0.00217,mode=standard; cost_usd=0.0022; finish=completed; err=
+2026-11-28 07:31:03,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,756.0,91.0,0.00242,mode=standard; cost_usd=0.0024; finish=completed; err=
+2026-11-28 07:31:03,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,692.0,79.0,0.00217,mode=standard; cost_usd=0.0022; finish=completed; err=
+2026-11-28 07:31:03,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,541.0,62.0,0.0017,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 07:31:03,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,694.0,80.0,0.00219,mode=standard; cost_usd=0.0022; finish=completed; err=
+2026-11-28 07:31:03,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,692.0,80.0,0.00218,mode=standard; cost_usd=0.0022; finish=completed; err=
+2026-11-28 07:31:03,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,684.0,76.0,0.00213,mode=standard; cost_usd=0.0021; finish=completed; err=
+2026-11-28 07:31:03,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,827.0,111.0,0.00276,mode=standard; cost_usd=0.0028; finish=completed; err=
+2026-11-28 07:31:03,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,827.0,111.0,0.00276,mode=standard; cost_usd=0.0028; finish=completed; err=
+2026-11-28 07:31:03,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,674.0,80.0,0.00215,mode=standard; cost_usd=0.0021; finish=completed; err=
+2026-11-28 07:31:03,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,705.0,74.0,0.00215,mode=standard; cost_usd=0.0022; finish=completed; err=
+2026-11-28 07:31:03,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,748.0,87.0,0.00237,mode=standard; cost_usd=0.0024; finish=completed; err=
+2026-11-28 07:31:03,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,768.0,97.0,0.00251,mode=standard; cost_usd=0.0025; finish=completed; err=
+2026-11-28 07:31:03,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,762.0,94.0,0.00246,mode=standard; cost_usd=0.0025; finish=completed; err=
+2026-11-28 07:31:03,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,718.0,72.0,0.00216,mode=standard; cost_usd=0.0022; finish=completed; err=
+2026-11-28 07:31:03,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,668.0,69.0,0.00203,mode=standard; cost_usd=0.0020; finish=completed; err=
+2026-11-28 07:31:03,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,768.0,98.0,0.00252,mode=standard; cost_usd=0.0025; finish=completed; err=
+2026-11-28 07:31:03,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,688.0,91.0,0.00229,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 07:31:03,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,732.0,79.0,0.00225,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 07:31:03,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,742.0,84.0,0.00232,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 07:31:03,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,680.0,73.0,0.00209,mode=standard; cost_usd=0.0021; finish=completed; err=
+2026-11-28 07:31:03,Bougie-et-al-2024-Generative-Adversarial-Reviews,quote_check,GPT-6.2 Sol,low,720.0,73.0,0.00217,mode=standard; cost_usd=0.0022; finish=completed; err=
+2026-11-28 07:31:03,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,645.0,82.0,0.00211,mode=standard; cost_usd=0.0021; finish=completed; err=
+2026-11-28 07:31:03,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,558.0,71.0,0.00183,mode=standard; cost_usd=0.0018; finish=completed; err=
+2026-11-28 07:31:03,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,534.0,59.0,0.00166,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 07:31:03,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,538.0,61.0,0.00169,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 07:31:03,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,542.0,63.0,0.00171,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 07:31:03,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,544.0,64.0,0.00173,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 07:31:03,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,587.0,66.0,0.00183,mode=standard; cost_usd=0.0018; finish=completed; err=
+2026-11-28 07:31:03,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,649.0,85.0,0.00215,mode=standard; cost_usd=0.0021; finish=completed; err=
+2026-11-28 07:31:03,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,635.0,77.0,0.00204,mode=standard; cost_usd=0.0020; finish=completed; err=
+2026-11-28 07:31:03,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,558.0,71.0,0.00183,mode=standard; cost_usd=0.0018; finish=completed; err=
+2026-11-28 07:31:03,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,534.0,59.0,0.00166,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 07:31:03,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,542.0,63.0,0.00171,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 07:31:03,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,544.0,64.0,0.00173,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 07:31:03,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,538.0,61.0,0.00169,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 07:31:03,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,653.0,86.0,0.00217,mode=standard; cost_usd=0.0022; finish=completed; err=
+2026-11-28 07:31:03,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,651.0,75.0,0.00205,mode=standard; cost_usd=0.0021; finish=completed; err=
+2026-11-28 07:31:03,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,851.0,105.0,0.00275,mode=standard; cost_usd=0.0028; finish=completed; err=
+2026-11-28 07:31:03,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,740.0,74.0,0.00222,mode=standard; cost_usd=0.0022; finish=completed; err=
+2026-11-28 07:31:03,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,782.0,95.0,0.00251,mode=standard; cost_usd=0.0025; finish=completed; err=
+2026-11-28 07:31:03,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,833.0,96.0,0.00263,mode=standard; cost_usd=0.0026; finish=completed; err=
+2026-11-28 07:31:03,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,774.0,91.0,0.00246,mode=standard; cost_usd=0.0025; finish=completed; err=
+2026-11-28 07:31:03,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,792.0,100.0,0.00258,mode=standard; cost_usd=0.0026; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,730.0,69.0,0.00215,mode=standard; cost_usd=0.0022; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,744.0,76.0,0.00225,mode=standard; cost_usd=0.0022; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,724.0,94.0,0.00239,mode=standard; cost_usd=0.0024; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,732.0,98.0,0.00244,mode=standard; cost_usd=0.0024; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,726.0,95.0,0.0024,mode=standard; cost_usd=0.0024; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,762.0,85.0,0.00237,mode=standard; cost_usd=0.0024; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,756.0,82.0,0.00233,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,762.0,85.0,0.00237,mode=standard; cost_usd=0.0024; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,756.0,82.0,0.00233,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,754.0,81.0,0.00232,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,756.0,83.0,0.00234,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,768.0,88.0,0.00242,mode=standard; cost_usd=0.0024; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,961.0,161.0,0.00353,mode=standard; cost_usd=0.0035; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,689.0,82.0,0.0022,mode=standard; cost_usd=0.0022; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,774.0,91.0,0.00246,mode=standard; cost_usd=0.0025; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,798.0,103.0,0.00263,mode=standard; cost_usd=0.0026; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,750.0,79.0,0.00229,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,768.0,88.0,0.00242,mode=standard; cost_usd=0.0024; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,639.0,72.0,0.002,mode=standard; cost_usd=0.0020; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,821.0,90.0,0.00254,mode=standard; cost_usd=0.0025; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,619.0,71.0,0.00195,mode=standard; cost_usd=0.0019; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,538.0,61.0,0.00169,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,538.0,61.0,0.00169,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,540.0,62.0,0.0017,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,540.0,62.0,0.0017,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,686.0,93.0,0.0023,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,590.0,74.0,0.00192,mode=standard; cost_usd=0.0019; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,628.0,87.0,0.00213,mode=standard; cost_usd=0.0021; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,655.0,95.0,0.00226,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,738.0,120.0,0.00268,mode=standard; cost_usd=0.0027; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,798.0,129.0,0.00289,mode=standard; cost_usd=0.0029; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,717.0,114.0,0.00257,mode=standard; cost_usd=0.0026; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,541.0,62.0,0.0017,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,660.0,75.0,0.00207,mode=standard; cost_usd=0.0021; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,623.0,74.0,0.00199,mode=standard; cost_usd=0.0020; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,691.0,96.0,0.00234,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,629.0,74.0,0.002,mode=standard; cost_usd=0.0020; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,799.0,79.0,0.00239,mode=standard; cost_usd=0.0024; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,680.0,89.0,0.00225,mode=standard; cost_usd=0.0022; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,654.0,78.0,0.00209,mode=standard; cost_usd=0.0021; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,736.0,115.0,0.00262,mode=standard; cost_usd=0.0026; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,815.0,87.0,0.0025,mode=standard; cost_usd=0.0025; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,738.0,73.0,0.00221,mode=standard; cost_usd=0.0022; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,828.0,98.0,0.00264,mode=standard; cost_usd=0.0026; finish=completed; err=
+2026-11-28 07:31:04,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,quote_check,GPT-6.2 Sol,low,845.0,102.0,0.00271,mode=standard; cost_usd=0.0027; finish=completed; err=
+2026-11-28 07:37:28,Bougie-et-al-2024-Generative-Adversarial-Reviews,recheck,GPT-6.2 Sol,high,29607.0,26595.0,0.32516,mode=batch; cost_usd=0.1626; finish=completed; err=
+2026-11-28 07:40:32,Bougie-et-al-2024-Generative-Adversarial-Reviews,adjudicate,Claude Sonnet 5.5,high,112321.0,10014.0,0.32478,mode=batch; cost_usd=0.1624; finish=end_turn; err=
+2026-11-28 07:40:32,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,adjudicate,Claude Sonnet 5.5,high,74929.0,15424.0,0.3041,mode=batch; cost_usd=0.1520; finish=end_turn; err=
+2026-11-28 07:40:54,Bougie-et-al-2024-Generative-Adversarial-Reviews,checks_vision,GPT-6.2 Sol,medium,1659.0,170.0,0.00502,mode=standard; cost_usd=0.0050; finish=completed; err=
+2026-11-28 07:40:54,Bougie-et-al-2024-Generative-Adversarial-Reviews,checks_vision,GPT-6.2 Sol,medium,2361.0,123.0,0.00595,mode=standard; cost_usd=0.0060; finish=completed; err=
+2026-11-28 07:40:54,Bougie-et-al-2024-Generative-Adversarial-Reviews,checks_vision,GPT-6.2 Sol,medium,2496.0,216.0,0.00715,mode=standard; cost_usd=0.0072; finish=completed; err=
+2026-11-28 07:40:54,Bougie-et-al-2024-Generative-Adversarial-Reviews,checks_vision,GPT-6.2 Sol,medium,2774.0,201.0,0.00756,mode=standard; cost_usd=0.0076; finish=completed; err=
+2026-11-28 07:40:54,Bougie-et-al-2024-Generative-Adversarial-Reviews,checks_vision,GPT-6.2 Sol,medium,1841.0,122.0,0.0049,mode=standard; cost_usd=0.0049; finish=completed; err=
+2026-11-28 07:40:54,Bougie-et-al-2024-Generative-Adversarial-Reviews,checks_vision,GPT-6.2 Sol,medium,2077.0,105.0,0.0052,mode=standard; cost_usd=0.0052; finish=completed; err=
+2026-11-28 07:40:54,Bougie-et-al-2024-Generative-Adversarial-Reviews,checks_vision,GPT-6.2 Sol,medium,1778.0,194.0,0.0055,mode=standard; cost_usd=0.0055; finish=completed; err=
+2026-11-28 07:40:54,Bougie-et-al-2024-Generative-Adversarial-Reviews,checks_vision,GPT-6.2 Sol,medium,2123.0,106.0,0.00531,mode=standard; cost_usd=0.0053; finish=completed; err=
+2026-11-28 07:40:54,Bougie-et-al-2024-Generative-Adversarial-Reviews,checks_vision,GPT-6.2 Sol,medium,1758.0,187.0,0.00539,mode=standard; cost_usd=0.0054; finish=completed; err=
+2026-11-28 07:40:54,Bougie-et-al-2024-Generative-Adversarial-Reviews,checks_vision,GPT-6.2 Sol,medium,1324.0,132.0,0.00397,mode=standard; cost_usd=0.0040; finish=completed; err=
+2026-11-28 07:40:54,Bougie-et-al-2024-Generative-Adversarial-Reviews,checks_vision,GPT-6.2 Sol,medium,2299.0,115.0,0.00575,mode=standard; cost_usd=0.0057; finish=completed; err=
+2026-11-28 07:40:54,Bougie-et-al-2024-Generative-Adversarial-Reviews,checks_vision,GPT-6.2 Sol,medium,1491.0,111.0,0.00409,mode=standard; cost_usd=0.0041; finish=completed; err=
+2026-11-28 07:40:54,Bougie-et-al-2024-Generative-Adversarial-Reviews,checks_vision,GPT-6.2 Sol,medium,1855.0,128.0,0.00499,mode=standard; cost_usd=0.0050; finish=completed; err=
+2026-11-28 07:40:54,Bougie-et-al-2024-Generative-Adversarial-Reviews,checks_vision,GPT-6.2 Sol,medium,1091.0,127.0,0.00345,mode=standard; cost_usd=0.0035; finish=completed; err=
+2026-11-28 07:40:54,Bougie-et-al-2024-Generative-Adversarial-Reviews,checks_vision,GPT-6.2 Sol,medium,1159.0,139.0,0.00371,mode=standard; cost_usd=0.0037; finish=completed; err=
+2026-11-28 07:40:54,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,checks_vision,GPT-6.2 Sol,medium,1620.0,129.0,0.00453,mode=standard; cost_usd=0.0045; finish=completed; err=
+2026-11-28 07:40:54,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,checks_vision,GPT-6.2 Sol,medium,1858.0,130.0,0.00502,mode=standard; cost_usd=0.0050; finish=completed; err=
+2026-11-28 07:40:54,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,checks_vision,GPT-6.2 Sol,medium,1444.0,116.0,0.00405,mode=standard; cost_usd=0.0040; finish=completed; err=
+2026-11-28 07:40:54,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,checks_vision,GPT-6.2 Sol,medium,1734.0,323.0,0.0067,mode=standard; cost_usd=0.0067; finish=completed; err=
+2026-11-28 07:40:55,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,checks_vision,GPT-6.2 Sol,medium,1683.0,152.0,0.00489,mode=standard; cost_usd=0.0049; finish=completed; err=
+2026-11-28 07:40:55,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,checks_vision,GPT-6.2 Sol,medium,1319.0,137.0,0.00401,mode=standard; cost_usd=0.0040; finish=completed; err=
+2026-11-28 07:40:55,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,checks_vision,GPT-6.2 Sol,medium,1314.0,151.0,0.00414,mode=standard; cost_usd=0.0041; finish=completed; err=
+2026-11-28 07:40:55,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,checks_vision,GPT-6.2 Sol,medium,1493.0,118.0,0.00417,mode=standard; cost_usd=0.0042; finish=completed; err=
+2026-11-28 07:40:55,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,checks_vision,GPT-6.2 Sol,medium,1367.0,122.0,0.00395,mode=standard; cost_usd=0.0040; finish=completed; err=
+2026-11-28 07:40:55,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,checks_vision,GPT-6.2 Sol,medium,1288.0,139.0,0.00397,mode=standard; cost_usd=0.0040; finish=completed; err=
+2026-11-28 07:40:55,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,checks_vision,GPT-6.2 Sol,medium,2651.0,128.0,0.00658,mode=standard; cost_usd=0.0066; finish=completed; err=
+2026-11-28 07:40:55,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,checks_vision,GPT-6.2 Sol,medium,1598.0,118.0,0.00438,mode=standard; cost_usd=0.0044; finish=completed; err=
+2026-11-28 07:41:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,checks_opus,Claude Sonnet 5.5,medium,1759.0,850.0,0.01202,mode=standard; cost_usd=0.0120; finish=end_turn; err=
+2026-11-28 07:41:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,checks_opus,Claude Sonnet 5.5,medium,1755.0,1016.0,0.01367,mode=standard; cost_usd=0.0137; finish=end_turn; err=
+2026-11-28 07:41:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,checks_opus,Claude Sonnet 5.5,medium,2002.0,691.0,0.01091,mode=standard; cost_usd=0.0109; finish=end_turn; err=
+2026-11-28 07:41:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,checks_opus,Claude Sonnet 5.5,medium,1547.0,713.0,0.01022,mode=standard; cost_usd=0.0102; finish=end_turn; err=
+2026-11-28 07:41:02,Bougie-et-al-2024-Generative-Adversarial-Reviews,checks_opus,Claude Sonnet 5.5,medium,1409.0,903.0,0.01185,mode=standard; cost_usd=0.0118; finish=end_turn; err=
+2026-11-28 07:41:02,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,checks_opus,Claude Sonnet 5.5,medium,1632.0,928.0,0.01254,mode=standard; cost_usd=0.0125; finish=end_turn; err=
+2026-11-28 07:43:27,Bougie-et-al-2024-Generative-Adversarial-Reviews,draft_r0,GPT-6.2 Sol,medium,32533.0,2100.0,0.08607,mode=batch; cost_usd=0.0430; finish=completed; err=
+2026-11-28 07:43:27,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,draft_r0,GPT-6.2 Sol,medium,34879.0,2719.0,0.09695,mode=batch; cost_usd=0.0485; finish=completed; err=
+2026-11-28 07:43:27,Bougie-et-al-2024-Generative-Adversarial-Reviews,draft_r0,GPT-6.2 Sol,medium,29849.0,3863.0,0.09833,mode=batch; cost_usd=0.0492; finish=completed; err=
+2026-11-28 07:43:27,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,draft_r0,GPT-6.2 Sol,medium,11702.0,3565.0,0.05905,mode=batch; cost_usd=0.0295; finish=completed; err=
+2026-11-28 07:46:52,Bougie-et-al-2024-Generative-Adversarial-Reviews,draft_check,Gemini 4 Neon,medium,72661.0,15956.0,0.45732,mode=batch; cost_usd=0.2287; finish=MAX_TOKENS; err=finishReason MAX_TOKENS
+2026-11-28 07:46:52,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,draft_check,Gemini 4 Neon,medium,53821.0,12134.0,0.34347,mode=batch; cost_usd=0.1717; finish=STOP; err=
+2026-11-28 07:49:59,Bougie-et-al-2024-Generative-Adversarial-Reviews,draft_check_cut1,Gemini 4 Neon,low,72661.0,11119.0,0.38477,mode=batch; cost_usd=0.1924; finish=STOP; err=
+2026-11-28 07:50:32,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,draft_rework,Gemini 4 Neon,medium,7768.0,2794.0,0.06521,mode=standard; cost_usd=0.0652; finish=STOP; err=
+2026-11-28 07:50:32,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,draft_rework,Gemini 4 Neon,medium,2393.0,3548.0,0.0604,mode=standard; cost_usd=0.0604; finish=STOP; err=
+2026-11-28 07:57:23,Bougie-et-al-2024-Generative-Adversarial-Reviews,qs,Gemini 4 Neon,medium,41039.0,14338.0,0.33819,mode=batch; cost_usd=0.1691; finish=STOP; err=
+2026-11-28 07:57:23,Bougie-et-al-2024-Generative-Adversarial-Reviews,qs,Gemini 4 Neon,medium,43271.0,15631.0,0.36428,mode=batch; cost_usd=0.1821; finish=STOP; err=
+2026-11-28 07:57:23,Bougie-et-al-2024-Generative-Adversarial-Reviews,qs,Claude Opus 5.5,medium,81120.0,5493.0,0.43434,mode=batch; cost_usd=0.2172; finish=end_turn; err=
+2026-11-28 07:57:23,Bougie-et-al-2024-Generative-Adversarial-Reviews,qs,Claude Opus 5.5,medium,84593.0,9775.0,0.53387,mode=batch; cost_usd=0.2669; finish=end_turn; err=
+2026-11-28 07:57:23,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,qs,Gemini 4 Neon,medium,47533.0,12069.0,0.32363,mode=batch; cost_usd=0.1618; finish=STOP; err=
+2026-11-28 07:57:23,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,qs,Gemini 4 Neon,medium,49765.0,16747.0,0.4005,mode=batch; cost_usd=0.2003; finish=STOP; err=
+2026-11-28 07:57:23,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,qs,Claude Opus 5.5,medium,101705.0,4501.0,0.49684,mode=batch; cost_usd=0.2484; finish=end_turn; err=
+2026-11-28 07:57:23,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,qs,Claude Opus 5.5,medium,105178.0,9687.0,0.61445,mode=batch; cost_usd=0.3072; finish=end_turn; err=
+2026-11-28 08:00:09,Bougie-et-al-2024-Generative-Adversarial-Reviews,qs_adjudicate,GPT-6.2 Sol,medium,47799.0,1582.0,0.11142,mode=batch; cost_usd=0.0557; finish=completed; err=
+2026-11-28 08:00:09,Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua,qs_adjudicate,GPT-6.2 Sol,medium,69920.0,1601.0,0.15585,mode=batch; cost_usd=0.0779; finish=completed; err=
+2026-11-28 11:43:55,g::Bougie-et-al-2024-Generative-Adversarial-Reviews|F1,verify_sonnet,GPT-6.2 Sol,medium,4012.0,236.0,0.01038,mode=standard; cost_usd=0.0104; finish=completed; err=
+2026-11-28 11:43:55,g::Bougie-et-al-2024-Generative-Adversarial-Reviews|F5,verify_sonnet,GPT-6.2 Sol,medium,4142.0,195.0,0.01023,mode=standard; cost_usd=0.0102; finish=completed; err=
+2026-11-28 11:43:55,g::Bougie-et-al-2024-Generative-Adversarial-Reviews|F9,verify_sonnet,GPT-6.2 Sol,medium,4141.0,149.0,0.00977,mode=standard; cost_usd=0.0098; finish=completed; err=
+2026-11-28 11:43:55,g::Bougie-et-al-2024-Generative-Adversarial-Reviews|F10,verify_sonnet,GPT-6.2 Sol,medium,5068.0,96.0,0.0111,mode=standard; cost_usd=0.0111; finish=completed; err=
+2026-11-28 11:43:55,g::Bougie-et-al-2024-Generative-Adversarial-Reviews|F12,verify_sonnet,GPT-6.2 Sol,medium,5138.0,140.0,0.01168,mode=standard; cost_usd=0.0117; finish=completed; err=
+2026-11-28 11:43:55,g::Bougie-et-al-2024-Generative-Adversarial-Reviews|F14,verify_sonnet,GPT-6.2 Sol,medium,3237.0,242.0,0.00889,mode=standard; cost_usd=0.0089; finish=completed; err=
+2026-11-28 11:43:55,g::Bougie-et-al-2024-Generative-Adversarial-Reviews|F15,verify_sonnet,GPT-6.2 Sol,medium,3857.0,131.0,0.00902,mode=standard; cost_usd=0.0090; finish=completed; err=
+2026-11-28 11:43:55,g::Bougie-et-al-2024-Generative-Adversarial-Reviews|F16,verify_sonnet,GPT-6.2 Sol,medium,3396.0,119.0,0.00798,mode=standard; cost_usd=0.0080; finish=completed; err=
+2026-11-28 11:43:55,g::Bougie-et-al-2024-Generative-Adversarial-Reviews|F17,verify_sonnet,GPT-6.2 Sol,medium,3355.0,196.0,0.00867,mode=standard; cost_usd=0.0087; finish=completed; err=
+2026-11-28 11:43:55,g::Bougie-et-al-2024-Generative-Adversarial-Reviews|F18,verify_sonnet,GPT-6.2 Sol,medium,4074.0,214.0,0.01029,mode=standard; cost_usd=0.0103; finish=completed; err=
+2026-11-28 11:43:55,g::Bougie-et-al-2024-Generative-Adversarial-Reviews|F20,verify_sonnet,GPT-6.2 Sol,medium,4397.0,185.0,0.01064,mode=standard; cost_usd=0.0106; finish=completed; err=
+2026-11-28 11:43:55,g::Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua|F3,verify_sonnet,GPT-6.2 Sol,medium,2261.0,182.0,0.00634,mode=standard; cost_usd=0.0063; finish=completed; err=
+2026-11-28 11:43:55,g::Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua|F4,verify_sonnet,GPT-6.2 Sol,medium,2250.0,171.0,0.00621,mode=standard; cost_usd=0.0062; finish=completed; err=
+2026-11-28 11:43:55,g::Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua|F6,verify_sonnet,GPT-6.2 Sol,medium,3394.0,78.0,0.00757,mode=standard; cost_usd=0.0076; finish=completed; err=
+2026-11-28 11:43:55,g::Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua|F8,verify_sonnet,GPT-6.2 Sol,medium,2320.0,168.0,0.00632,mode=standard; cost_usd=0.0063; finish=completed; err=
+2026-11-28 11:43:55,g::Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua|F11,verify_sonnet,GPT-6.2 Sol,medium,2303.0,119.0,0.0058,mode=standard; cost_usd=0.0058; finish=completed; err=
+2026-11-28 11:43:55,g::Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua|F12,verify_sonnet,GPT-6.2 Sol,medium,2288.0,222.0,0.0068,mode=standard; cost_usd=0.0068; finish=completed; err=
+2026-11-28 11:43:55,g::Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua|F14,verify_sonnet,GPT-6.2 Sol,medium,1836.0,154.0,0.00521,mode=standard; cost_usd=0.0052; finish=completed; err=
+2026-11-28 11:43:55,g::Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua|F15,verify_sonnet,GPT-6.2 Sol,medium,2718.0,225.0,0.00769,mode=standard; cost_usd=0.0077; finish=completed; err=
+2026-11-28 11:43:55,g::Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua|F16,verify_sonnet,GPT-6.2 Sol,medium,1922.0,144.0,0.00528,mode=standard; cost_usd=0.0053; finish=completed; err=
+2026-11-28 11:43:55,v0206,verify_sonnet,GPT-6.2 Sol,medium,467.0,54.0,0.00147,mode=standard; cost_usd=0.0015; finish=completed; err=
+2026-11-28 11:43:55,v0212,verify_sonnet,GPT-6.2 Sol,medium,444.0,48.0,0.00137,mode=standard; cost_usd=0.0014; finish=completed; err=
+2026-11-28 11:43:55,v0224,verify_sonnet,GPT-6.2 Sol,medium,442.0,37.0,0.00125,mode=standard; cost_usd=0.0013; finish=completed; err=
+2026-11-28 11:43:55,v0226,verify_sonnet,GPT-6.2 Sol,medium,433.0,45.0,0.00132,mode=standard; cost_usd=0.0013; finish=completed; err=
+2026-11-28 11:43:55,v0227,verify_sonnet,GPT-6.2 Sol,medium,646.0,45.0,0.00174,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 11:43:55,v0229,verify_sonnet,GPT-6.2 Sol,medium,726.0,50.0,0.00195,mode=standard; cost_usd=0.0020; finish=completed; err=
+2026-11-28 11:43:55,v0236,verify_sonnet,GPT-6.2 Sol,medium,655.0,53.0,0.00184,mode=standard; cost_usd=0.0018; finish=completed; err=
+2026-11-28 11:43:55,v0238,verify_sonnet,GPT-6.2 Sol,medium,618.0,39.0,0.00163,mode=standard; cost_usd=0.0016; finish=completed; err=
+2026-11-28 11:43:55,v0239,verify_sonnet,GPT-6.2 Sol,medium,643.0,35.0,0.00164,mode=standard; cost_usd=0.0016; finish=completed; err=
+2026-11-28 11:43:55,v0240,verify_sonnet,GPT-6.2 Sol,medium,604.0,43.0,0.00164,mode=standard; cost_usd=0.0016; finish=completed; err=
+2026-11-28 11:43:55,v0241,verify_sonnet,GPT-6.2 Sol,medium,685.0,44.0,0.00181,mode=standard; cost_usd=0.0018; finish=completed; err=
+2026-11-28 11:43:55,v0250,verify_sonnet,GPT-6.2 Sol,medium,770.0,53.0,0.00207,mode=standard; cost_usd=0.0021; finish=completed; err=
+2026-11-28 11:43:55,v0255,verify_sonnet,GPT-6.2 Sol,medium,678.0,45.0,0.00181,mode=standard; cost_usd=0.0018; finish=completed; err=
+2026-11-28 11:43:55,v0256,verify_sonnet,GPT-6.2 Sol,medium,809.0,45.0,0.00207,mode=standard; cost_usd=0.0021; finish=completed; err=
+2026-11-28 11:43:55,v0258,verify_sonnet,GPT-6.2 Sol,medium,882.0,45.0,0.00221,mode=standard; cost_usd=0.0022; finish=completed; err=
+2026-11-28 11:43:55,v0259,verify_sonnet,GPT-6.2 Sol,medium,696.0,43.0,0.00182,mode=standard; cost_usd=0.0018; finish=completed; err=
+2026-11-28 11:43:55,v0260,verify_sonnet,GPT-6.2 Sol,medium,725.0,37.0,0.00182,mode=standard; cost_usd=0.0018; finish=completed; err=
+2026-11-28 11:43:55,v0261,verify_sonnet,GPT-6.2 Sol,medium,680.0,30.0,0.00166,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 11:43:55,v0266,verify_sonnet,GPT-6.2 Sol,medium,743.0,41.0,0.0019,mode=standard; cost_usd=0.0019; finish=completed; err=
+2026-11-28 11:43:55,v0270,verify_sonnet,GPT-6.2 Sol,medium,646.0,49.0,0.00178,mode=standard; cost_usd=0.0018; finish=completed; err=
+2026-11-28 11:43:55,v0272,verify_sonnet,GPT-6.2 Sol,medium,645.0,57.0,0.00186,mode=standard; cost_usd=0.0019; finish=completed; err=
+2026-11-28 11:43:55,v0275,verify_sonnet,GPT-6.2 Sol,medium,665.0,31.0,0.00164,mode=standard; cost_usd=0.0016; finish=completed; err=
+2026-11-28 11:43:55,v0279,verify_sonnet,GPT-6.2 Sol,medium,630.0,37.0,0.00163,mode=standard; cost_usd=0.0016; finish=completed; err=
+2026-11-28 11:43:55,v0280,verify_sonnet,GPT-6.2 Sol,medium,656.0,43.0,0.00174,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 11:43:56,v0281,verify_sonnet,GPT-6.2 Sol,medium,578.0,37.0,0.00153,mode=standard; cost_usd=0.0015; finish=completed; err=
+2026-11-28 11:43:56,v0282,verify_sonnet,GPT-6.2 Sol,medium,563.0,50.0,0.00163,mode=standard; cost_usd=0.0016; finish=completed; err=
+2026-11-28 11:43:56,v0283,verify_sonnet,GPT-6.2 Sol,medium,632.0,34.0,0.0016,mode=standard; cost_usd=0.0016; finish=completed; err=
+2026-11-28 11:43:56,v0284,verify_sonnet,GPT-6.2 Sol,medium,636.0,49.0,0.00176,mode=standard; cost_usd=0.0018; finish=completed; err=
+2026-11-28 11:43:56,v0291,verify_sonnet,GPT-6.2 Sol,medium,686.0,50.0,0.00187,mode=standard; cost_usd=0.0019; finish=completed; err=
+2026-11-28 11:43:56,v0293,verify_sonnet,GPT-6.2 Sol,medium,673.0,42.0,0.00177,mode=standard; cost_usd=0.0018; finish=completed; err=
+2026-11-28 11:43:56,v0298,verify_sonnet,GPT-6.2 Sol,medium,678.0,52.0,0.00188,mode=standard; cost_usd=0.0019; finish=completed; err=
+2026-11-28 11:43:56,v0299,verify_sonnet,GPT-6.2 Sol,medium,676.0,44.0,0.00179,mode=standard; cost_usd=0.0018; finish=completed; err=
+2026-11-28 11:43:56,v0303,verify_sonnet,GPT-6.2 Sol,medium,721.0,39.0,0.00183,mode=standard; cost_usd=0.0018; finish=completed; err=
+2026-11-28 11:43:56,v0304,verify_sonnet,GPT-6.2 Sol,medium,680.0,30.0,0.00166,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 11:43:56,v0306,verify_sonnet,GPT-6.2 Sol,medium,658.0,37.0,0.00169,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 11:43:56,v0308,verify_sonnet,GPT-6.2 Sol,medium,743.0,41.0,0.0019,mode=standard; cost_usd=0.0019; finish=completed; err=
+2026-11-28 11:43:56,v0309,verify_sonnet,GPT-6.2 Sol,medium,706.0,37.0,0.00178,mode=standard; cost_usd=0.0018; finish=completed; err=
+2026-11-28 11:43:56,v0310,verify_sonnet,GPT-6.2 Sol,medium,663.0,38.0,0.00171,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 11:43:56,v0313,verify_sonnet,GPT-6.2 Sol,medium,669.0,45.0,0.00179,mode=standard; cost_usd=0.0018; finish=completed; err=
+2026-11-28 11:43:56,v0319,verify_sonnet,Gemini 4 Neon,medium,1599.0,543.0,0.01294,mode=standard; cost_usd=0.0129; finish=STOP; err=
+2026-11-28 11:43:56,v0320,verify_sonnet,Gemini 4 Neon,medium,1595.0,505.0,0.01236,mode=standard; cost_usd=0.0124; finish=STOP; err=
+2026-11-28 11:43:56,v0482,verify_sonnet,GPT-6.2 Sol,medium,576.0,51.0,0.00166,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 11:43:56,v0484,verify_sonnet,GPT-6.2 Sol,medium,538.0,58.0,0.00166,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 11:43:56,v0490,verify_sonnet,GPT-6.2 Sol,medium,443.0,38.0,0.00127,mode=standard; cost_usd=0.0013; finish=completed; err=
+2026-11-28 11:43:56,v0494,verify_sonnet,GPT-6.2 Sol,medium,441.0,37.0,0.00125,mode=standard; cost_usd=0.0013; finish=completed; err=
+2026-11-28 11:43:56,v0496,verify_sonnet,GPT-6.2 Sol,medium,446.0,40.0,0.00129,mode=standard; cost_usd=0.0013; finish=completed; err=
+2026-11-28 11:43:56,v0502,verify_sonnet,GPT-6.2 Sol,medium,477.0,30.0,0.00125,mode=standard; cost_usd=0.0013; finish=completed; err=
+2026-11-28 11:43:56,v0510,verify_sonnet,GPT-6.2 Sol,medium,472.0,44.0,0.00138,mode=standard; cost_usd=0.0014; finish=completed; err=
+2026-11-28 11:43:56,v0511,verify_sonnet,GPT-6.2 Sol,medium,630.0,49.0,0.00175,mode=standard; cost_usd=0.0018; finish=completed; err=
+2026-11-28 11:43:56,v0513,verify_sonnet,GPT-6.2 Sol,medium,701.0,58.0,0.00198,mode=standard; cost_usd=0.0020; finish=completed; err=
+2026-11-28 11:43:56,v0516,verify_sonnet,GPT-6.2 Sol,medium,645.0,48.0,0.00177,mode=standard; cost_usd=0.0018; finish=completed; err=
+2026-11-28 11:43:56,v0526,verify_sonnet,GPT-6.2 Sol,medium,662.0,83.0,0.00215,mode=standard; cost_usd=0.0022; finish=completed; err=
+2026-11-28 11:43:56,v0529,verify_sonnet,GPT-6.2 Sol,medium,747.0,42.0,0.00191,mode=standard; cost_usd=0.0019; finish=completed; err=
+2026-11-28 11:43:56,v0530,verify_sonnet,GPT-6.2 Sol,medium,734.0,40.0,0.00187,mode=standard; cost_usd=0.0019; finish=completed; err=
+2026-11-28 11:43:56,v0535,verify_sonnet,GPT-6.2 Sol,medium,737.0,57.0,0.00204,mode=standard; cost_usd=0.0020; finish=completed; err=
+2026-11-28 11:43:56,v0541,verify_sonnet,GPT-6.2 Sol,medium,737.0,50.0,0.00197,mode=standard; cost_usd=0.0020; finish=completed; err=
+2026-11-28 11:43:56,v0542,verify_sonnet,GPT-6.2 Sol,medium,608.0,30.0,0.00152,mode=standard; cost_usd=0.0015; finish=completed; err=
+2026-11-28 11:43:56,v0550,verify_sonnet,GPT-6.2 Sol,medium,603.0,44.0,0.00165,mode=standard; cost_usd=0.0016; finish=completed; err=
+2026-11-28 11:43:56,v0551,verify_sonnet,GPT-6.2 Sol,medium,591.0,50.0,0.00168,mode=standard; cost_usd=0.0017; finish=completed; err=
+2026-11-28 11:43:56,v0552,verify_sonnet,GPT-6.2 Sol,medium,562.0,45.0,0.00157,mode=standard; cost_usd=0.0016; finish=completed; err=
+2026-11-28 11:43:56,v0553,verify_sonnet,GPT-6.2 Sol,medium,682.0,52.0,0.00188,mode=standard; cost_usd=0.0019; finish=completed; err=
+2026-11-28 11:43:56,v0558,verify_sonnet,GPT-6.2 Sol,medium,598.0,38.0,0.00158,mode=standard; cost_usd=0.0016; finish=completed; err=
+2026-11-28 11:43:56,v0562,verify_sonnet,GPT-6.2 Sol,medium,612.0,153.0,0.00275,mode=standard; cost_usd=0.0028; finish=completed; err=
+2026-11-28 11:43:56,v0565,verify_sonnet,GPT-6.2 Sol,medium,596.0,73.0,0.00192,mode=standard; cost_usd=0.0019; finish=completed; err=
+2026-11-28 11:43:56,v0568,verify_sonnet,GPT-6.2 Sol,medium,591.0,40.0,0.00158,mode=standard; cost_usd=0.0016; finish=completed; err=
+2026-11-28 11:43:56,v0575,verify_sonnet,GPT-6.2 Sol,medium,737.0,39.0,0.00186,mode=standard; cost_usd=0.0019; finish=completed; err=
+2026-11-28 11:43:56,v0578,verify_sonnet,GPT-6.2 Sol,medium,585.0,116.0,0.00233,mode=standard; cost_usd=0.0023; finish=completed; err=
+2026-11-28 11:43:56,v0582,verify_sonnet,GPT-6.2 Sol,medium,608.0,35.0,0.00157,mode=standard; cost_usd=0.0016; finish=completed; err=
+2026-11-28 11:43:56,v0589,verify_sonnet,GPT-6.2 Sol,medium,575.0,46.0,0.00161,mode=standard; cost_usd=0.0016; finish=completed; err=
+2026-11-28 11:43:56,v0590,verify_sonnet,GPT-6.2 Sol,medium,720.0,45.0,0.00189,mode=standard; cost_usd=0.0019; finish=completed; err=
+2026-11-28 11:43:56,v0595,verify_sonnet,Gemini 4 Neon,medium,1561.0,735.0,0.01571,mode=standard; cost_usd=0.0157; finish=STOP; err=
+2026-11-28 21:35:28,Bougie-et-al-2024-Generative-Adversarial-Reviews,src_write,GPT-6.2 Sol,medium,65823.0,4268.0,0.17433,mode=batch; cost_usd=0.0872; finish=completed; err=; added after the run finishe
+2026-11-28 21:38:50,Bougie-et-al-2024-Generative-Adversarial-Reviews,src_judge,Gemini 4 Neon,medium,36152.0,9592.0,0.25234,mode=batch; cost_usd=0.1262; finish=STOP; err=; added after the run finished by 
+2026-11-28 21:39:42,Sarol-et-al-2024-Assessing-citation-integrity,src_write,GPT-6.2 Sol,medium,35894.0,3529.0,0.10708,mode=batch; cost_usd=0.0535; finish=completed; err=; added after the run finishe
+2026-11-28 21:42:12,Sarol-et-al-2024-Assessing-citation-integrity,src_judge,Gemini 4 Neon,medium,17669.0,7949.0,0.17224,mode=batch; cost_usd=0.0861; finish=STOP; err=; added after the run finished by 
+2026-11-28 22:09:21,Sarol-et-al-2024-Assessing-citation-integrity,src_write,GPT-6.2 Sol,medium,35894.0,3529.0,0.10708,mode=batch; cost_usd=0.0535; finish=completed; err=; added after the run finishe
+2026-11-28 22:09:27,Sarol-et-al-2024-Assessing-citation-integrity,src_judge,Gemini 4 Neon,medium,17669.0,7949.0,0.17224,mode=batch; cost_usd=0.0861; finish=STOP; err=; added after the run finished by 
+2026-11-28 22:10:32,Sarol-et-al-2024-Assessing-citation-integrity,src_write,GPT-6.2 Sol,medium,35894.0,4068.0,0.11247,mode=batch; cost_usd=0.0562; finish=completed; err=; added after the run finishe
+2026-11-28 22:14:02,Sarol-et-al-2024-Assessing-citation-integrity,src_judge,Gemini 4 Neon,medium,17666.0,8981.0,0.18771,mode=batch; cost_usd=0.0939; finish=STOP; err=; added after the run finished by 

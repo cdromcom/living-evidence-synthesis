@@ -18,7 +18,7 @@ import fitz
 fitz.TOOLS.mupdf_display_errors(False)  # PyMuPDF
 
 VAULT = Path(os.environ.get('LIVES_VAULT') or Path(__file__).resolve().parents[2])
-PDF_DIR = VAULT / 'sysrev' / 'dgraph' / 'source' / 'pdfs'
+PDF_DIR = VAULT / 'sysrev' / 'dgraph' / 'source' / 'pdfs' / 'seed-papers'
 
 # word -> regex pattern (case-insensitive, word-boundary applied at use site)
 WORDS = {
@@ -51,19 +51,17 @@ PDFS = {
     "alharbiAutomatedAssessmentReporting2024": "Alharbi and Asiri - 2024 - Automated Assessment of Reporting Completeness in Orthodontic Research Using LLMs An Observational.pdf",
     "bougieGenerativeAdversarialReviews2024a": "Bougie et al. - 2024 - Generative Adversarial Reviews.pdf",
     "darcyMARGMultiAgentReview2024": "D'Arcy et al. - 2024 - MARG Multi-Agent Review Generation for Scientific Papers.pdf",
-    "hasanIntegratingLargeLanguage2024": "Hasan et al_2024_Integrating large language models in systematic reviews.pdf",
+    "hasanIntegratingLargeLanguage2024": "Hasan et al. - 2024 - Integrating large language models in systematic reviews a framework and case study using ROBINS-I.pdf",
     "huntington-kleinLLMsActRepositories2024": "Archive - superseded versions/Archive - Huntington-Klein and Murray - 2024.pdf",
     "idahlOpenReviewerSpecializedLarge2025": "Idahl and Ahmadi - 2025 - OpenReviewer A Specialized LLM.pdf",
-    "leucutaRiskBiasAssessment2025": "Leucuta et al. 2025 - Risk of Bias Assessment of Diagnositic Accuracy Studies.pdf",
+    "leucutaRiskBiasAssessment2025": "Leucuta et al. - 2025 - Risk of Bias Assessment of Diagnostic Accuracy Studies Using QUADAS 2 by Large Language Models.pdf",
     "liangCanLargeLanguage2024a": "Liang et al. - 2024 - Can Large Language Models Provide Useful Feedback on Research Papers A Large-Scale Empirical Analys.pdf",
     "liuReviewerGPTExploratoryStudy2023": "Liu and Shah - 2023 - ReviewerGPT An Exploratory Study on Using Large Language Models for Paper Reviewing.pdf",
     "louAAAR10AssessingAIs2025": "Lou et al. - 2025 - AAAR-1.0 Assessing AI's Potential to Assist Resea.pdf",
-    "robertsComparativeStudyChatGPT2023": "Roberts et al. 2023 - Comparative study of ChatGPT and human evaluators.pdf",
+    "robertsComparativeStudyChatGPT2023": "Roberts et al. - 2023 - Comparative study of ChatGPT and human evaluators on the assessment of medical literature according.pdf",
     "sarolAssessingCitationIntegrity2024": "Sarol et al. - 2024 - Assessing citation integrity.pdf",
     "shahidLiteratureGroundedNoveltyAssessment2025": "Archive - superseded versions/Archive - Shahid et al. - 2025.pdf",
     "sonWhenAICoScientists2025": "Son et al. - 2025 - When AI Co-Scientists Fail SPOT-a Benchmark for Automated Verification of Scientific Research.pdf",
-    "sridharanAssessingDecisionMakingCapabilities2024": "Sridharan and Sivaramakrishnan - 2024 - Assessing the Decision-Making Capabilities of AI.pdf",
-    "sridharanLeveragingArtificialIntelligence2025": "Sridharan and Sivaramakrishnan - 2024 - Leveraging artificial intelligence.pdf",
     "srinivasanEvaluatingReportingQuality2025a": "Srinivasan et al. - 2025 - Evaluating the reporting quality of 21,041 randomized controlled trial articles.pdf",
     "thelwallEvaluatingResearchQuality2024": "Archive - superseded versions/Archive - Thelwall - 2024.pdf",
     "tyserAIDrivenReviewSystems2024": "Tyser et al. - 2024 - AI-Driven Review Systems Evaluating LLMs in Scalable and Bias-Aware Academic Reviews.pdf",
@@ -73,7 +71,7 @@ PDFS = {
     "xuCanLLMsIdentify2025": "Archive - superseded versions/Archive - Xu et al. - 2025.pdf",
     "zhangDetectingReferenceErrors2024": "Zhang and Abernethy - 2024 - Detecting Reference Errors in Scientific Literature with Large Language Models.pdf",
     "zhangReviewingScientificPapers2025a": "Zhang and Abernethy - 2025 - Reviewing Scientific Papers for Critical Problems With Reasoning LLMs Baseline Approaches and Autom.pdf",
-    "zhouLLMReliableReviewer2024": "Zhou - Is LLM a Reliable Reviewer A Comprehensive Evalua.pdf",
+    "zhouLLMReliableReviewer2024": "Zhou et al. - 2024 - Is LLM a Reliable Reviewer A Comprehensive Evaluation of LLM on Automatic Paper Reviewing Tasks.pdf",
 }
 
 

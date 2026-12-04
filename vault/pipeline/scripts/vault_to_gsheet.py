@@ -19,7 +19,7 @@ Options (all optional)
     --out PATH          output .xlsx
                         (default <vault>/pipeline/misc/evd-validation/2026-11-24-vault-mirror.xlsx)
     --pdf-dir DIR       source PDF folder, used only to name each paper's PDF file
-                        (default <vault>/sysrev/dgraph/source/pdfs)
+                        (default <vault>/sysrev/dgraph/source/pdfs/seed-papers)
     --permissions PATH  PERMISSIONS.md, used only for the licence column
                         (default <vault>/pipeline/legal/PERMISSIONS.md)
     --img-base URL      prefix for screenshots
@@ -265,7 +265,7 @@ def main():
     ap.add_argument("--graph", default=str(VAULT.parent / "lib" / "graph-data.generated.json"))
     ap.add_argument("--picost", default=str(VAULT / "sysrev" / "picost"))
     ap.add_argument("--out", default=str(VAULT / "pipeline" / "misc" / "evd-validation" / "2026-11-24-vault-mirror.xlsx"))
-    ap.add_argument("--pdf-dir", default=str(VAULT / "sysrev" / "dgraph" / "source" / "pdfs"))
+    ap.add_argument("--pdf-dir", default=str(VAULT / "sysrev" / "dgraph" / "source" / "pdfs" / "seed-papers"))
     ap.add_argument("--permissions", default=str(VAULT / "pipeline" / "legal" / "PERMISSIONS.md"))
     ap.add_argument("--img-base", default="https://living-evidence-synthesis.vercel.app/vault-img/")
     ap.add_argument("--build-date", default=dt.date.today().isoformat())

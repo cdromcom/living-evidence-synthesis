@@ -119,8 +119,8 @@ def vault_seeds(vault):
 
 
 def _title_seeds(vault):
-    """The seed papers of the vault: the titles in the file names of sysrev/dgraph/source/pdfs ('Author - Year - Title.pdf'), else the titles of the source pages."""
-    out = []; seen = set(); pdfs = vault / 'sysrev' / 'dgraph' / 'source' / 'pdfs'
+    """The seed papers of the vault: the titles in the file names of sysrev/dgraph/source/pdfs/seed-papers ('Author - Year - Title.pdf'), else the titles of the source pages."""
+    out = []; seen = set(); pdfs = vault / 'sysrev' / 'dgraph' / 'source' / 'pdfs' / 'seed-papers'
     for p in sorted(pdfs.glob('*.pdf')) if pdfs.exists() else []:
         parts = p.stem.split(' - ', 2); title = (parts[2] if len(parts) == 3 else p.stem).strip()
         if 'supplement' in title.lower() or title.lower() in seen: continue

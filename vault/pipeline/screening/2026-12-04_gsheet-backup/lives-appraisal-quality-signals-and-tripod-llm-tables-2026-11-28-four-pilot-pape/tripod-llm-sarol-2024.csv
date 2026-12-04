@@ -1,0 +1,43 @@
+Item number,Item,Rating,Evidence,JP agrees (yes/no),JP note
+1,Title,⚠️,"Partly reported. ""Assessing citation integrity in biomedical publications: corpus annotation and NLP models"" PDF p. 1 [S-19]"
+2,Abstract,➖,"Assessed separately under the TRIPOD-LLM abstract extension, not scored here."
+3a,Background: context + rationale,✅,"Fully reported. ""Citation integrity errors are difficult to detect, because they require the reader, editor, or peer reviewer to be very familiar with the cited article and be able to judge whether the ..."" PDF p. 2 [S-20]"
+3b,Background: target population,✅,"Fully reported. ""While the performance of the models are not yet high for practical use, with further improvements, such models could help authors in improving their citation practices and journals in ..."" PDF p. 7 [S-21]"
+4,Objectives,✅,"Fully reported. ""In this study, we aim to address this gap by developing an annotated corpus and NLP models toward automating cita tion integrity screening."" PDF p. 2 [S-22]"
+5a,Data sources,✅,"Fully reported. ""We collected 100 highly-cited research articles available in full text from the PubMed Central Open Access Subset (PMC-OA) to form our reference article set. To ensure a di verse set of ..."" PDF p. 2 [S-23]"
+5b,Data points + distribution,✅,"Fully reported. ""A total of 3063 citation instances corresponding 3420 cita tion context sentences and 3791 evidence sentences were an notated (1.12 context and 1.24 evidence sentences per citation)."" PDF p. 5 [S-24]"
+5c,Date range of data,❌,Not reported. Neon rates this not-reported with high confidence (one rater). [S-25]
+5d,Pre-processing / quality checks,✅,"Fully reported. ""After full texts of the citing articles were retrieved from the PMC-OA subset, we employed the process used in OpCitance to locate the citation marker in the citing article. For annotation ..."" PDF p. 2 [S-26]"
+5e,Missing / imbalanced data,⚠️,"Partly reported. ""We excluded cases in which the relevant evidence was in tables/figures or in Supplementary Material, which is fairly common."" PDF p. 7 [S-27]"
+6a,LLM name + version,⚠️,"Partly reported. ""We evaluated two LLMs from OpenAI (GPT-3.5-turbo-0613 and GPT-4) for citation accuracy classification."" PDF p. 4 [S-28]"
+6b,Development process,✅,"Fully reported. ""Generative large language models (LLMs) have been shown to be competitive for various NLP tasks when the task is specified by a natural language instruction (i.e. prompt) along with a few ..."" PDF p. 4 [S-29]"
+6c,Inference settings / prompting,⚠️,"Partly reported. ""The prompt consists of a detailed task instruction along with descriptions of three classes, which is followed by four demonstrations selected from the training set (one each for ACCURATE ..."" PDF p. 5 [S-30]"
+6d,Output,⚠️,"Partly reported. ""to return a prediction (ACCURATE, NOT_ACCURATE, or IRRELEVANT) along with their reasoning for the prediction."" PDF p. 5 [S-31]"
+6e,Classification thresholds,➖,"Not applicable. ""The representation of the entire citation context and evidence sentences were then fed into a threeway classification head for citation accuracy classification."" PDF p. 4 [S-32]"
+7a,Quality metrics,✅,"Fully reported. ""We report standard evaluation metrics, precision, recall, and their harmonic mean, Fscore, for citation context identifica tion and accuracy classification tasks. For citation accuracy ..."" PDF p. 5 [S-33]"
+7b,Relevance to downstream use,✅,"Fully reported. ""On the other hand, its performance on NOT_ACCURATE class is quite poor, which makes it unsuitable for practical use as this is arguably the most im portant label."" PDF p. 7 [S-34]"
+7c,Outcome definition,✅,"Fully reported. ""We consolidated our labels into the three categories used by MultiVerS. Specifically, we mapped the ACCURATE and INDIRECT labels to Support; CONTRADICT, NOT_SUBSTANTIATE, OVERSIMPLIFY ..."" PDF p. 4 [S-35]"
+7d,Subjective interpretation,✅,"Fully reported. ""Citation er ror categories presented further challenges. For example, OVERSIMPLIFY and NOT_SUBSTANTIATE can be viewed as related categories differing in severity, but some subjectiv ity is ..."" PDF p. 6 [S-36]"
+7e,Comparison,✅,"Fully reported. ""The results for MultiVerS-based end-to-end models using various evidence sentence retrieval strategies as well as the results with GPT-based approach are presented in Table 4. Using title ..."" PDF p. 5 [S-37]"
+8a,Annotation guidelines,✅,"Fully reported. ""Initial annota tion guidelines were developed by the investigators, and they were extended and refined throughout the annotation pro cess. The guidelines, including screenshots from brat ..."" PDF p. 3 [S-38]"
+8b,Annotators + IAA,✅,"Fully reported. ""We calculated average pairwise inter-annotator agreement using Cohen’s κ for citation context, evidence sentence, and citation accuracy annotations over the first two phases of an notation ..."" PDF p. 5 [S-39]"
+8c,Annotator background,✅,"Fully reported. ""Annotators were graduate and undergraduate students in life sciences with experience in reading life sciences papers."" PDF p. 3 [S-40]"
+9a,Prompt design,✅,"Fully reported. ""XML-like tags and markdown elements are used to dif ferentiate between the different parts of the prompt. The prompt template and an example are provided in the Supplementary Material."" PDF p. 5 [S-41]"
+9b,Prompt-development data,⚠️,"Partly reported. ""The prompt consists of a detailed task instruction along with descriptions of three classes, which is followed by four demonstrations selected from the training set (one each for ACCURATE ..."" PDF p. 5 [S-42]"
+10,Summarization,➖,"Not applicable. ""We evaluated two LLMs from OpenAI (GPT-3.5-turbo-0613 and GPT-4) for citation accuracy classification."" PDF p. 4 [S-43]"
+11,Instruction tuning / alignment,➖,"Needs_human. ""We performed additional experiments (fine-tuning, binary task formulation) with GPT-3.5-turbo, which showed mixed results (the results in Supplementary Material)."" PDF p. 7 [S-44]"
+12,Compute,❌,Not reported. Neon rates this not-reported with high confidence (one rater). [S-45]
+13,Ethical approval,❌,Not reported. Neon rates this not-reported with high confidence (one rater). [S-46]
+14a,Funding,✅,"Fully reported. ""This study was supported by the Office of Research Integrity (ORI) of the US Department of Health and Human Services (HHS) (grant number: ORIIR220073)."" PDF p. 8 [S-47]"
+14b,Conflicts of interest,✅,"Fully reported. ""No competing interest is declared."" PDF p. 7 [S-48]"
+14c,Protocol,❌,Not reported. Neon rates this not-reported with high confidence (one rater). [S-49]
+14d,Registration,❌,Not reported. Neon rates this not-reported with high confidence (one rater). [S-50]
+14e,Data availability,✅,"Fully reported. ""We make the corpus and the best-performing NLP model publicly available at https://github.com/ ScienceNLP-Lab/Citation-Integrity/."" PDF p. 1 [S-51]"
+14f,Code availability,✅,"Fully reported. ""We make the corpus and the best-performing NLP model publicly available at https://github.com/ ScienceNLP-Lab/Citation-Integrity/."" PDF p. 1 [S-52]"
+15,Patient/public involvement,➖,Not applicable. Neon rates this not-applicable with medium confidence (one rater). [S-53]
+16a,Flow of data,⚠️,"Partly reported. ""A total of 3063 citation instances corresponding 3420 cita tion context sentences and 3791 evidence sentences were an notated (1.12 context and 1.24 evidence sentences per citation). The ..."" PDF p. 5 [S-54]"
+16b,Characteristics,✅,"Fully reported. ""A total of 3063 citation instances corresponding 3420 cita tion context sentences and 3791 evidence sentences were an notated (1.12 context and 1.24 evidence sentences per citation). The ..."" PDF p. 5 [S-55]"
+16c,Distribution comparison,❌,Not reported. Neon rates this not-reported with high confidence (one rater). [S-56]
+16d,N per analysis,⚠️,"Partly reported. ""We calculated average pairwise inter-annotator agreement using Cohen’s κ for citation context, evidence sentence, and citation accuracy annotations over the first two phases of an notation ..."" PDF p. 5 [S-57]"
+17,Performance,per-EVD,Reported per EVD; see each EVD node of this paper.
+18,LLM updating,❌,Not reported. Neon rates this not-reported with high confidence (one rater). [S-58]

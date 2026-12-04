@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Builds the xlsx for one route of the preprint servers (JP, 2026-12-02): a candidates sheet (rows of the ingest file, Haiku 5.5 columns, Sonnet 5.5 columns, sorted by Haiku relevance, then decision, then margin) and a duplicates sheet.
+"""Builds the xlsx for one route of the preprint servers (JP, 2026-12-02): one sheet with the candidates (rows of the ingest file, Haiku 5.5 columns, Sonnet 5.5 columns, sorted by Haiku relevance, then decision, then margin) and, since 2026-12-04, the duplicates in the same sheet.
+Layout since 2026-12-04 (tabs merged by source): TITLE is the tab "Candidates by source: <source>"; duplicates are rows with Decision "duplicate" (columns "Why it is a duplicate", "First seen", "Matched record (title start or DOI)" after the Sonnet columns), and the far-right columns are "Decision before duplicate" and "Merged from tab". Colors come from conditional formatting on Decision (include D9EAD3, maybe EFEFEF, exclude F4CCCC, duplicate 434343 with white text), not from static fills.
 
   python3 route_tab.py ROUTE "TAB TITLE" ROWS_FILE[,ROWS_FILE]      (Haiku answers: ~/.cache/lives-bench/screening/llm_abstract_<ROUTE>/answers.jsonl; Sonnet: llm_sonnet_<ROUTE>/answers.jsonl, optional)
-Prints a JSON line with the xlsx path, its sha256 and row counts. Column layout is the same as the arXiv tab: JP columns at W and X, Sonnet columns at Y to AG."""
+Prints a JSON line with the xlsx path, its sha256 and row counts (rows = candidates, dups = duplicate rows, both in the one sheet). Column layout is the same as the arXiv tab: JP columns at W and X, Sonnet columns at Y to AG."""
 import collections, hashlib, json, sys
 from pathlib import Path
 from openpyxl import Workbook
@@ -26,30 +27,30 @@ NOTES.update({HK[0]: 'Claude Haiku 5.5 (batch API) read the title and the full a
     SK[0]: 'Claude Sonnet 5.5 (batch API) read the title and the full abstract of the include and maybe records (blank for exclude records) without seeing Haiku\'s answers: 0 = clearly not eligible, 1 = unlikely, 2 = possible, 3 = likely eligible.', SK[1]: 'Sonnet answer (yes / no / unclear).', SK[2]: 'Sonnet answer (yes / no / unclear).', SK[3]: 'Sonnet answer (yes / no / unclear).',
     SK[4]: 'Sonnet: evaluation experiment, tool or method, benchmark dataset, survey or review, opinion or position, other.', SK[5]: 'Sonnet: what kind of research output the AI evaluates.', SK[6]: 'Sonnet answer (yes / no / unclear): does the abstract report a quantitative agreement or accuracy measure against humans or a reference standard?', SK[7]: 'same = Sonnet and Haiku gave the same relevance; higher / lower = Sonnet gave a higher / lower relevance (steps in brackets).', SK[8]: 'Sonnet\'s one-sentence reason.',
     'Venue': 'The server or repository (and, for Zenodo and HAL, the record type in brackets).'})
-head = H0[:8] + HK + H0[8:] + SK; new = []; miss = 0
+DH = ['Why it is a duplicate', 'First seen', 'Matched record (title start or DOI)']; EXTRA = ['Decision before duplicate', 'Merged from tab']
+head = H0[:8] + HK + H0[8:] + SK + DH + EXTRA; new = []; miss = 0
 for r in rows:
     a = ans.get(r[17]); z = SA.get(r[17])
     if not a: miss += 1; a = {'relevance': '', 'ai': '', 'research_objects': '', 'benchmark': ''}
     if z and a['relevance'] != '': dl = z['relevance'] - a['relevance']; sx = [z['relevance'], z['ai'], z['research_objects'], z['benchmark'], z['study_type'], z['output_evaluated'], z['quantitative_agreement'], 'same' if dl == 0 else (f'Sonnet higher ({dl:+d})' if dl > 0 else f'Sonnet lower ({dl:+d})'), z['reason']]
     else: sx = [''] * len(SK)
-    new.append(r[:8] + [a['relevance'], a['ai'], a['research_objects'], a['benchmark']] + r[8:] + sx)
+    new.append(r[:8] + [a['relevance'], a['ai'], a['research_objects'], a['benchmark']] + r[8:] + sx + [''] * 3 + ['', TITLE])
 new.sort(key=lambda r: (-(r[8] if r[8] != '' else -1), DC.ORDER[r[3]], -r[7]))
-wb = Workbook(); ws = wb.active; ws.title = TITLE; ws.append(head)
+new_n = len(new)
+for d in dups:   # d = [Date, Source and search, Title, DOI, Why, First seen, Matched record]
+    o = [''] * len(head); o[0], o[2], o[5], o[head.index('DOI')] = d[0], d[1], d[2], d[3]; o[3] = 'duplicate'; o[len(head) - 5:len(head) - 2] = d[4:7]; o[-1] = TITLE; new.append(o)
+wb = Workbook(); ws = wb.active; ws.title = 't1'; ws.append(head)   # xlsx sheet names cannot contain a colon: the sheet is t1, TITLE goes to the Merged from tab column
 for k, h in enumerate(head, 1):
     c = ws.cell(1, k); c.font = Font(bold=True); c.alignment = Alignment(wrap_text=True, vertical='top'); c.comment = Comment(NOTES.get(h, h), 'candidate update')
-    if h.startswith('JP:'): c.fill = PatternFill('solid', fgColor='FFF2CC')
-for r in new:
-    ws.append(r); fill = PatternFill('solid', fgColor=DC.FILL[r[3]])
-    for k in range(1, 23): ws.cell(ws.max_row, k).fill = fill
-for k, w in enumerate([11, 7, 22, 9, 8, 60, 7, 10, 10, 9, 11, 11, 10, 10, 10, 40, 24, 24, 34, 40, 90, 14, 14, 30, 10, 9, 11, 11, 18, 18, 11, 18, 70], 1): ws.column_dimensions[ws.cell(1, k).column_letter].width = w
-ws.freeze_panes = 'A2'; ws.auto_filter.ref = f'A1:AG{len(new) + 1}'
+    if h.startswith('JP:'): c.fill = PatternFill('solid', fgColor='FFF6D6')
+for r in new: ws.append(r)
+for k, w in enumerate([11, 7, 22, 9, 8, 60, 7, 10, 10, 9, 11, 11, 10, 10, 10, 40, 24, 24, 34, 40, 90, 14, 14, 30, 10, 9, 11, 11, 18, 18, 11, 18, 70, 40, 11, 50, 14, 30], 1): ws.column_dimensions[ws.cell(1, k).column_letter].width = w
+ws.freeze_panes = 'A2'; ws.auto_filter.ref = f'A1:{ws.cell(1, len(head)).column_letter}{len(new) + 1}'
+from openpyxl.formatting.rule import FormulaRule
+last = ws.cell(1, 24).column_letter   # colors cover all columns except the JP columns (W, X)
+for dec, fill, font in (('include', 'D9EAD3', None), ('maybe', 'EFEFEF', None), ('exclude', 'F4CCCC', None), ('duplicate', '434343', 'FFFFFF')):
+    f = PatternFill('solid', bgColor=fill, fgColor=fill)
+    for rng in (f'A2:V{len(new) + 2002}', f'Y2:{ws.cell(1, len(head)).column_letter}{len(new) + 2002}'): ws.conditional_formatting.add(rng, FormulaRule(formula=[f'$D2="{dec}"'], fill=f, font=Font(color=font) if font else None))
 dv = DataValidation(type='list', formula1='"yes,no"', allow_blank=True); ws.add_data_validation(dv); dv.add(f'W2:W{len(new) + 2002}')
-dt = TITLE.replace('Candidates', 'Duplicates', 1)
-dh = ['Date', 'Source and search', 'Title', 'DOI', 'Why it is a duplicate', 'First seen', 'Matched record (title start or DOI)']
-wd = wb.create_sheet(dt); wd.append(dh)
-for k, h in enumerate(dh, 1): c = wd.cell(1, k); c.font = Font(bold=True)
-for r in dups: wd.append(r)
-for k, w in enumerate([11, 24, 70, 26, 40, 11, 50], 1): wd.column_dimensions[wd.cell(1, k).column_letter].width = w
-wd.freeze_panes = 'A2'
 out = DC.DIR / f'route_tab_{route}.xlsx'; wb.save(out)
-print(json.dumps({'xlsx': str(out), 'sha256': hashlib.sha256(out.read_bytes()).hexdigest(), 'rows': len(new), 'dups': len(dups), 'without_haiku': miss, 'with_abstract': sum(1 for r in new if (r[20] or '').strip()), 'decisions': dict(collections.Counter(r[3] for r in new)), 'haiku': dict(collections.Counter(r[8] for r in new)), 'tab': TITLE, 'dup_tab': dt}))
+print(json.dumps({'xlsx': str(out), 'sha256': hashlib.sha256(out.read_bytes()).hexdigest(), 'rows': new_n, 'dups': len(dups), 'without_haiku': miss, 'with_abstract': sum(1 for r in new[:new_n] if (r[20] or '').strip()), 'decisions': dict(collections.Counter(r[3] for r in new[:new_n])), 'haiku': dict(collections.Counter(r[8] for r in new[:new_n])), 'tab': TITLE}))

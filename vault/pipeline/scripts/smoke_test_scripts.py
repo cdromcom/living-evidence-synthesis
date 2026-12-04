@@ -7,7 +7,7 @@ import argparse, hashlib, os, subprocess, sys, time
 from pathlib import Path
 ap = argparse.ArgumentParser(); ap.add_argument('--copy', required=True); ap.add_argument('--out', required=True); ap.add_argument('--only'); ap.add_argument('--graph', default='')
 a = ap.parse_args(); C = Path(a.copy).resolve(); HERE = Path(__file__).resolve().parent
-PDF = next(iter(sorted((C / 'sysrev/dgraph/source/pdfs').glob('Akyon*.pdf'))), None); CK = '@akyonEvaluatingCapabilitiesGenerative2024'
+PDF = next(iter(sorted((C / 'sysrev/dgraph/source/pdfs/seed-papers').glob('Akyon*.pdf'))), None); CK = '@akyonEvaluatingCapabilitiesGenerative2024'
 SCR = C / 'pipeline/scripts'; PROV = SCR / 'provenance'; OUT = C / '_smoke_out'; OUT.mkdir(exist_ok=True)
 (OUT / 'q.json').write_text('[{"label":"t","page":9,"opening":"we relied on the expertise","closing":"epidemiology expert doctor"}]')
 T = [('add_tldr_callouts.py', []), ('build_dgraph.py', []), ('count_evds_per_subtask.py', []), ('cvt_screenshot_pipeline.py', []), ('find_redundancies.py', []),

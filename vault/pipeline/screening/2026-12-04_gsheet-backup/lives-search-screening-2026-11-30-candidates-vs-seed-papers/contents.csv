@@ -1,0 +1,28 @@
+Group,Tab (click to open),Rows,What it holds,Status and what to do,Tab color
+Guide,ABOUT,97,"What this workbook is, the columns, the workflow and the screening rules.",Read first.,gray
+Guide,Analysis,119,"Recall, specificity, precision and F1 tables; Haiku and Sonnet tests against your labels.",Formulas and static tables; read only.,gray
+Search record,Search log,16,"One row per search run: source, query, date range, hits, duplicates.",Read only.,blue
+Search record,Update log,6,"One row per candidate update: tab, rows files, counts.",Read only.,blue
+Search record,Seed papers,28,The 27 seed papers used as the reference for the embedding models.,Read only.,blue
+Search record,Seed leave-one-out,27,"Sensitivity of the embedding models, each seed left out in turn.",Read only.,blue
+Search record,Negatives,1,Negative examples for specificity (empty so far).,Add negatives if you have them.,blue
+Search record,Precision sample 2026-12-01,150,Random sample of 150 records for a precision estimate.,Label if you want a precision estimate.,blue
+Reference candidates,Candidates Elicit 2026-11-24 (ranked),140,Elicit run of 2026-11-24 with your labels (yes/no) and notes.,Done: labelled. Used for tables G to I in Analysis.,green: labelled
+Candidates by source,Candidates by source: Elicit and Undermind,532,"All Elicit and Undermind records of 2026-11-30 (three embedding models, Haiku 5.5, Sonnet 5.5; 11 yes labels copied from the Elicit 2026-11-24 tab) and the 3 records dropped as duplicates (Decision = duplicate). Weekly updates add rows here.","Validate now: columns W and X, start with Sonnet relevance 2 or 3.",orange: validate now
+Candidates by source,Candidates by source: PubMed,1120,"PubMed Boolean v4, first 2,500 hits (include and maybe rows, both re-run 2026-12-03 with the newest workflow). Column Merged from tab names the older tab of each row.",Validate now: columns W and X.,orange: validate now
+Candidates by source,Candidates by source: Europe PMC,6384,"Europe PMC Boolean v4 without the language filter (2 models, title-only seeds) and the 5,439 records dropped as duplicates (Decision = duplicate). Decision is in column B.","Needs the new workflow (3 models, Haiku, Sonnet) before you validate.","vermilion: older workflow, re-run pending"
+Candidates by source,Candidates by source: arXiv,6054,"arXiv local snapshot search (Kaggle snapshot of 2026-11-28), newest workflow with Sonnet 5.5, and the 1,490 records dropped as duplicates (Decision = duplicate).","Validate now: columns W and X, start with Sonnet relevance 2 or 3.",orange: validate now
+Candidates by source,Candidates by source: preprint servers,4248,"OSF, Crossref preprint servers, HAL, bioRxiv, medRxiv; newest workflow with Sonnet 5.5; Seen before? in column AH.","Validate now: columns W and X, start with Sonnet relevance 2 or 3 and Seen before? = no.",orange: validate now
+Candidates by source,Candidates by source: MetaROR,82,"The 82 evaluated works on MetaROR (metaror.org), newest workflow; extra metadata in AH to AO.",Validate now: columns W and X.,orange: validate now
+Candidates by source,Candidates by source: Zotero,1248,"Your own Zotero folder (2 models, title-only seeds) and the 773 records dropped as duplicates (Decision = duplicate). Decision is in column B.",Needs the new workflow before you validate.,"vermilion: older workflow, re-run pending"
+Candidates by source,Candidates by source: databases 2023+,15941,"Database searches (PubMed, Europe PMC, ACL Anthology, OpenAlex) 2023 onward: 1,143 include rows re-run with abstracts and the newest workflow, 13,844 maybe rows (one model, older workflow), and 954 rows marked duplicate because the PubMed tab holds their re-run.",Include rows: validate columns W and X. Maybe rows need the new workflow.,"vermilion: older workflow, re-run pending"
+Reference candidates,DB includes 2020-22 (2 models),32,"Records from 2020 to 2022, outside the review date range.",Read only.,green: reference
+Venues,"Venues of include and maybe records, all sources 2026-12-03",1,"Venues of the include and maybe records of all sources (journals, conferences, servers).",Read only.,green: reference
+Venues,"Venues - each include and maybe record, 2026-12-03",17000,"One row per include or maybe record with its venue, model decisions and your labels; filter to explore.",Read only (a snapshot of 2026-12-03).,green: reference
+
+
+
+
+
+
+Duplicates,Duplicates Zotero SysRev-LLMApp pool 2026-12-02,1,Zotero records already seen.,Read only; planned to be merged into the source tab.,gray

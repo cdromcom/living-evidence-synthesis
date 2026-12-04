@@ -30,7 +30,7 @@ def main():
     # --- documents: seeds first, then one record per duplicate group (the preferred one that has a PDF on disk)
     docs = []
     for ck, s in seeds.items():
-        title = (s['pdf'] or ck).split(' - ', 2)[-1].rsplit('.pdf', 1)[0]; path = VAULT / 'sysrev/dgraph/source/pdfs' / s['pdf']
+        title = (s['pdf'] or ck).split(' - ', 2)[-1].rsplit('.pdf', 1)[0]; path = VAULT / 'sysrev/dgraph/source/pdfs/seed-papers' / s['pdf']
         docs.append({'kind': 'seed', 'id': ck, 'title': title, 'groups': s['groups'], 'text': (pdf_abstract(path) if a.text_mode == 'abstract' else pdf_text(path)), 'pdf': s['pdf']})
     byg = collections.defaultdict(list)
     for r in R: byg[r['dup_group'] or r['key']].append(r)

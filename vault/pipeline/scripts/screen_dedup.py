@@ -11,7 +11,7 @@ PRE = re.compile(r'arxiv|biorxiv|medrxiv|preprint|ssrn|openreview|research squar
 def seed_pdf_titles():
     # the seed PDF file names look like "Author et al. - 2024 - Title.pdf"; use the Title part
     out = []
-    for p in sorted((VAULT / 'sysrev/dgraph/source/pdfs').glob('*.pdf')):
+    for p in sorted((VAULT / 'sysrev/dgraph/source/pdfs/seed-papers').glob('*.pdf')):
         parts = p.stem.split(' - ', 2); out.append({'citekey': p.name, 'title': parts[2] if len(parts) == 3 else p.stem, 'doi': ''})
     return out
 def seeds():

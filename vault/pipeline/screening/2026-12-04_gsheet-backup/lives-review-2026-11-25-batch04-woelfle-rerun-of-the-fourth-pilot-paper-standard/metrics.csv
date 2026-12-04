@@ -1,0 +1,35 @@
+Area,Metric,Value,Note
+Time and cost,"First to last model call (wall clock, includes waiting for batches and any pause)",12 minutes
+Time and cost,Total spent this batch (list prices; batch mode is half),$2.84 of the $8.0 cap (earlier batches of this run: $1.76)
+Time and cost,Papers,1.0
+Time per stage,picost,"7.3 min, standard, $1.04, 1 requests"
+Time per stage,recheck,"3.1 min, standard, $0.22, 1 requests"
+Time per stage,adjudicate,"0.5 min, standard, $0.16, 1 requests"
+Time per stage,checks_vision,"0.2 min, standard, $0.09, 18 requests"
+Time per stage,checks_opus,"0.3 min, standard, $0.25, 13 requests"
+Time per stage,draft_r0,"1.7 min, standard, $0.79, 4 requests"
+Time per stage,draft_r1,"1.6 min, standard, $0.64, 3 requests"
+Time per stage,draft_vote,"0.2 min, standard, $0.21, 2 requests"
+Time per stage,draft_tie,"0.4 min, standard, $0.18, 1 requests"
+Time per stage,draft_check,"1.4 min, standard, $0.40, 2 requests"
+Time per stage,qs,"1.9 min, standard, $0.56, 2 requests"
+Time per stage,qs_adjudicate,"0.2 min, standard, $0.06, 1 requests"
+Extraction,"Questions found (all papers, repeats kept)",10.0,from the Abstract and Introduction; no cap
+Extraction,Findings (primary / secondary / tertiary),20 (10 / 10 / 0),no cap
+Extraction accuracy (PyMuPDF),Quoted spans found in the PDF text,63 of 68 (93%)
+Extraction accuracy (PyMuPDF),Findings flagged for a second look,10 of 20 (50%),"multi_page: 9, span_not_found: 5"
+"Extraction accuracy (Sol, Opus)",Sol and Neon read a different number,2 of 10 rechecked
+"Extraction accuracy (Sol, Opus)","Opus verdicts (A = Neon right, B = Sol right)",B: 2
+"Checks (decision models, Sol vision on every crop)",Outcomes,"pass: 14, cannot verify: 6",cannot verify = the crop does not show enough; a person looks
+"Checks (decision models, Sol vision on every crop)",Mean decision-model score,0.53
+Drafting,Nodes written,"EVD: 20, QUE: 10, CVT: 8, CLM: 6"
+Drafting,How the winning text was chosen,"single draft (not debated): 34, single vote or fallback: 6, Sol and Sonnet agree: 4",only primary EVDs are debated; everything else is one draft by Sonnet 5.5
+Drafting accuracy (lint and claim check),"Lint pass (length, numbers on the card, reading grade, no em dash)",42 of 44 (95%)
+Drafting accuracy (lint and claim check),Claim check overall,"pass: 29, fail: 15"
+Drafting accuracy (lint and claim check),Status,"escalate to Opus and JP: 23, pass: 21"
+Quality signals,Signals rated,25.0
+Quality signals,Neon (High) and Opus agree,20 of 25 (80%)
+Quality signals,Sol adjudicated,5.0
+Quality signals,Still no majority,0.0
+Quality signals,Quotes not found in the PDF,3 of 41
+About these numbers,Accuracy here means agreement between automatic checkers,,It is not accuracy against a person. Fill in the yellow JP columns on the other tabs and these metrics can be recomputed against your labels.

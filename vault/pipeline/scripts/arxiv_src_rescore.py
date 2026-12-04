@@ -15,7 +15,7 @@ BK = Path('/private/tmp/claude-501/-Users-ppatel/cd57cdae-0add-4dd1-a5df-51fae6f
 if not BK.exists(): shutil.copy(F, BK)
 shutil.copy(F, BK.with_name(f'rows_032248_before_{MODE}_run.json'))
 d = json.loads(F.read_text(encoding='utf-8')); H = d['head']; old = d['rows']
-sd = DC.seeds(); assert len(sd) == 27 and all(s.get('text') for s in sd), 'the seeds are not the 27 seed texts'
+sd = DC.seeds(); assert len(sd) == 25 and all(s.get('text') for s in sd), 'the seeds are not the 25 seed texts'
 print(MODE, len(sd), 'SRC seeds; chars', min(len(s['text']) for s in sd), max(len(s['text']) for s in sd), flush=True)
 ps = [{'title': r[5], 'abstract': r[16], 'doi': r[12], 'authors': r[15], 'year': r[6], 'venue': r[13], 'urls': r[14], 'source_id': r[17]} for r in old]
 src, q = d['summary']['source'], d['summary']['query']
