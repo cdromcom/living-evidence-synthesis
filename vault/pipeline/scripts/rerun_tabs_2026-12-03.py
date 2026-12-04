@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Re-runs three older tabs with the newest workflow (JP, 2026-12-03): PubMed first 2500 include, PubMed first 2500 maybe, Elicit and Undermind 2026-11-30 2pm.
+"""RETIRED per JP 2026-12-04: the embedding vote, Haiku and Sonnet as the decider are retired; Perplexity decides. The `embed` step now calls DC.score_rows, which is screen_core.screen (Perplexity Decider 1.3 sets the Decision, Sonnet 5.5 is consulted, both in the rows file), and the `llm` step is a no-op. Original text follows.
+Re-runs three older tabs with the newest workflow (JP, 2026-12-03): PubMed first 2500 include, PubMed first 2500 maybe, Elicit and Undermind 2026-11-30 2pm.
 Each record is embedded with the three models (27 seed abstracts, whole text), screened by Haiku 5.5 (relevance 0-3) and, when the new decision is include or maybe, by Sonnet 5.5 with the final prompt (batch API).
 
   python3 rerun_tabs_2026-12-03.py embed    reads the tab backups, scores the records, writes rows files rr_<key>.json in the daily folder
@@ -37,15 +38,16 @@ def embed():
     for key in (sys.argv[2].split(',') if len(sys.argv) > 2 else [k for k in TABS if k not in ('metaror', 'dbinc')]):
         t0 = time.time(); old = old_rows(key); now = datetime.now()
         papers = [{'title': r['Title'], 'abstract': r['Abstract'], 'year': r['Year'], 'doi': r['DOI'], 'venue': r.get('Venue') or '', 'authors': r.get('Authors') or '', 'source_id': r['Source id'], 'urls': r['URL']} for r in old]
-        rows, cnt, _ = DC.score_rows(papers, 'rerun', 'x', now)
+        rows, cnt, _ = DC.score_rows(papers, 'rerun', 'x', now)   # screen_core.screen since 2026-12-04 (calls the Perplexity API and submits a Sonnet batch)
         for x, o in zip(rows, old): x[0], x[1], x[2], x[12], x[14], x[18], x[19] = o['Date added'], o['Run'], o['Source and search'], o['DOI'], o['URL'], o['JP: relevant? (yes/no)'], o['JP: note']
         DC.write_rows(D / f'rr_{key}.json', f'rerun_{key}', DC.HEAD, rows, {'rerun': '2026-12-03', 'seeds': '27 abstracts, no text cut', **cnt}, [], [])
         print(key, len(rows), cnt, 'old decisions', dict(collections.Counter(o['Decision'] for o in old)), 'minutes', round((time.time() - t0) / 60, 1), flush=True)
 
 
 def llm():
+    print('retired 2026-12-04: the embed step already screened with screen_core (Perplexity decides, Sonnet 5.5 consulted); nothing to do'); return
     import llm_batch as L, llm_sonnet_arxiv as S
-    SYS = json.load(open(R / 'llm_elicit_labels/sonnet_no_proposals_ethics_course.json'))['system_prompt']; jobs = []
+    import screen_core as SCR; SYS = SCR.prompt_text(); jobs = []   # the ONE prompt file via screen_core (2026-12-04)
     for key in (sys.argv[2].split(',') if len(sys.argv) > 2 else [k for k in TABS if k not in ('metaror', 'dbinc')]):
         d = json.load(open(D / rf(key))); H = d['head']; rows = [dict(zip(H, r)) for r in d['rows']]
         ho = R / f'llm_abstract_{key}'; ho.mkdir(exist_ok=True); so = R / f'llm_sonnet_{key}'; so.mkdir(exist_ok=True)

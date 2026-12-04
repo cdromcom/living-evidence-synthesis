@@ -70,6 +70,8 @@ Platform and interface, the string exactly as run (this folder, `search-strings-
 
 ## 5. To do
 
+*Update 2026-12-04: the screening step changed after this log was written. Perplexity Decider 1.3 decides (relevance 2 or 3 include, 1 maybe, 0 exclude, ERROR after one retry) with Sonnet 5.5 as a second opinion; the embedding vote and Haiku are retired, so the two Haiku items below are superseded. Details: `skills/Skill.md`, "Screening candidate papers".*
+
 - Apply the arXiv process (abstract seeds, no caps, Haiku title-and-abstract screen) to the older tabs (TODO-JP.md section 0d; est. 6 to 9 hours of re-embedding, about USD 2.12 for Haiku on all 38,328 records).
 - Label a sample of the arXiv tab (include, maybe and a few exclude rows, including records where Sonnet and Haiku disagree) to measure Haiku and Sonnet accuracy.
 - Align the start date (2023 or 2020) across config, protocol, Search log and ABOUT.

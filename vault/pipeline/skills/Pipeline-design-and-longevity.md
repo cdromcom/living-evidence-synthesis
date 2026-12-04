@@ -15,7 +15,7 @@ This page says how LIVES is put together so it can last for years, how to change
 
 Each layer changes at its own speed. Keep them separate and let changes flow downward only.
 
-1. **Data** (the vault): discourse-graph nodes in `sysrev/dgraph/`, PIRD-T records (in `sysrev/picost/`, a folder that keeps its old name), screening data. Changes with every paper. Ground truth.
+1. **Data** (the vault): discourse-graph nodes in `sysrev/dgraph/`, PIRD-OT records (in `sysrev/picost/`, a folder that keeps its old name), screening data. Changes with every paper. Ground truth.
 2. **Instructions**: `Skill.md` and its companions, node templates in `pipeline/templates/`, prompts in `pipeline/prompts/`. Changes when the method changes.
 3. **Configuration**: `pipeline/config/models.json` (models, prices, roles, origin policy) and `pipeline/config/pipeline.json` (limits, budgets, thresholds, ethics switches). Changes when a model, price or budget changes.
 4. **Code**: `pipeline/scripts/`. Reads layers 2 and 3, never hard-codes a model or a limit.
@@ -32,7 +32,8 @@ Each layer changes at its own speed. Keep them separate and let changes flow dow
 | Add a provider | a route in `llm_batch.py`, an entry in `models.json` | selftest, then one cheap live call |
 | A budget or limit | `pipeline.json` and a note in `logs/Log.md` | selftest |
 | The search start date | `config/boolean_searches.json` (`start_date`), `config/screening_queries.json` (`minYear`, `published_from`), the Skill text and the Search log notes, all together | note the date and who set it in `logs/Log.md` (the start date is 2023-01-01 since 2026-12-04) |
-| The title-and-abstract screening model | the prompt `config/sonnet_screen_prompt_2026-12-03.txt` and the script that submits the batch (`sonnet_new_prompt_run.py`); Sonnet 5.5 alone since 2026-12-04 | one labelled-set check (recall and precision against JP's labels) before the weekly job uses it |
+| The title-and-abstract screening decider | the one shared prompt `config/screen_prompt_2026-12-04.txt` and the shared code `scripts/screen_core.py`; Perplexity `pplx-decider-v1.3` decides (relevance 2 or 3 include, 1 maybe, 0 exclude, ERROR after one retry) and Sonnet 5.5 is a second opinion in its own columns, since 2026-12-04 | JP approves a changed prompt first: put the new sha8 in `config/screen_prompt_approved.json` (scripts refuse to submit otherwise; the guard and `screen_core.py` were still being written on 2026-12-04, UNVERIFIED); then one labelled-set check (recall and precision against JP's labels) |
+| A new weekly candidate source (as NBER was added) | a script modeled on `metaror_weekly.py` that calls the shared screening code, its tab in `config/candidates-by-source-heads.json`, the Explorer step and the Skill text | JP approves the source and its request rate first (NBER: one request per second); run `--dry` before any submission |
 | A Python package | `requirements.txt` | selftest; run one cheap live call |
 | A prompt | save a **new version file** (`picost-v4.md`), point the stage at it | never edit a used prompt: old runs and benchmarks point at it |
 | A Skill rule | the Skill file | add a line to `History.md`; update the related prompt |
@@ -110,6 +111,8 @@ Each layer changes at its own speed. Keep them separate and let changes flow dow
 5. **Single maintainer.** Add `CONTRIBUTING.md`, a five-minute quickstart, sample data and a license note so others can start.
 6. **The web app depends on the vault format.** Add a small contract test (a fixture vault and the expected graph) so a template change cannot silently break the site.
 7. **Unverified numbers.** Several prices and the decision-model thresholds are first guesses. The pilot replaces them.
+
+- **The NBER weekly step depends on an endpoint that is not a documented API** (added 2026-12-04). If NBER changes or blocks `https://www.nber.org/api/v1/working_page_listing/...`, the step stops with an error and loses nothing (the next run pages back to the last known id). Its `robots.txt` and terms of use were not checked (UNVERIFIED). Cost and time per week are predictions (about $0.05, about 5 minutes), not measurements.
 
 ## 9. Ideas for the app and the repository
 

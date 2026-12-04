@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sonnet 5.5 with the 2026-12-03 prompt (JP) on the include and maybe records of the arXiv tab (all) and the preprint-servers tab (seen before = no), one batch each.
+"""CONSULTED SECOND OPINION (JP, 2026-12-04: Perplexity decides; Sonnet 5.5 is consulted and never sets the Decision). Sonnet 5.5 with the shared prompt (screen_core.PROMPT_FILE) on the include and maybe records of the arXiv tab (all) and the preprint-servers tab (seen before = no), one batch each.
 The prompt: the review-question wording without 'You screen papers', and with research proposals, ethics review materials and course reports removed from the list of research outputs (tested on JP's Elicit labels: elicit_sonnet_noethics.py).
   python3 sonnet_new_prompt_run.py     writes ~/.cache/lives-bench/screening/llm_sonnet2_{arxiv,routes}/answers.jsonl and sonnet_prompt_2026-12-03.txt"""
 import json, os, sys, time
@@ -8,8 +8,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent)); os.environ.setdefault(
 import llm_batch as L, llm_sonnet_arxiv as S
 from openpyxl import load_workbook
 R = Path.home() / '.cache/lives-bench/screening'; DAILY = R / 'daily'
-SYS = json.load(open(R / 'llm_elicit_labels/sonnet_no_proposals_ethics_course.json'))['system_prompt']
-(R / 'sonnet_prompt_2026-12-03.txt').write_text(SYS, encoding='utf-8'); (Path(__file__).resolve().parents[1] / 'config/sonnet_screen_prompt_2026-12-03.txt').write_text(SYS, encoding='utf-8')
+import screen_core as SCR
+SYS = SCR.prompt_text()   # the ONE prompt file via screen_core (2026-12-04; the cached sonnet_no_proposals_ethics_course.json is no longer read and the 2026-12-03 config prompt is no longer written)
 d = json.load(open(DAILY / 'rows_20261202_032248.json')); H = d['head']; arx = {}
 for r in d['rows']:
     x = dict(zip(H, r))

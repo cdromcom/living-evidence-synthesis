@@ -41,16 +41,20 @@ print('prompts and registries')
 import lives_run as R, lives_stages as S
 for st, pth in R.STAGE_PROMPT.items(): check(f'prompt {pth}', (V / pth).exists())
 check('picost prompt has no leftover cap placeholders (no caps on questions or findings)', '{MAX_' not in (V / R.STAGE_PROMPT['picost']).read_text())
-_pt = (V / 'pipeline/prompts/pird-t-v1.md').read_text()
-check('pird-t-v1 prompt (2026-12-04): no cap placeholders, the finding schema has P I R D T measure context and no C O S slots, the paper block has task_type and all 10 task-type labels are named', '{MAX_' not in _pt and '"P": "", "I": "", "R": "", "D": "", "T": "", "measure": "", "context": ""' in _pt and '"C": ""' not in _pt and '"task_type"' in _pt and all(x in _pt for x in ('Risk-of-bias and critical appraisal', 'Reporting-guideline adherence and misreporting', 'Review generation and recommendation', 'Score and decision prediction', 'Plagiarism and AI-generated text detection', 'Replication and reproducibility', 'Error detection', 'Claim verification and conclusion judging', 'Novelty assessment', 'Ethics and compliance review')))
+_pt = (V / 'pipeline/prompts/pird-ot-v1.md').read_text()
+check('pird-ot-v1 prompt (2026-12-04): no cap placeholders, the finding schema has P I R D T context and a metrics list (outcome, measure, value, unit, pdf_page) and no C S slots, the paper block has task_type and all 10 task-type labels are named', '{MAX_' not in _pt and '"P": "", "I": "", "R": "", "D": "", "T": "", "context": ""' in _pt and '"metrics": [{"outcome": "accuracy | consistency | time | cost", "measure": "", "value": "", "unit": "", "pdf_page": 0' in _pt and '"C": ""' not in _pt and '"task_type"' in _pt and all(x in _pt for x in ('Risk-of-bias and critical appraisal', 'Reporting-guideline adherence and misreporting', 'Review generation and recommendation', 'Score and decision prediction', 'Plagiarism and AI-generated text detection', 'Replication and reproducibility', 'Error detection', 'Claim verification and conclusion judging', 'Novelty assessment', 'Ethics and compliance review')))
 import pird_extract as PE
-_rq = PE.requests(PE.pdfs([])[:1]); check('pird_extract: one request per PDF, role extract model, the pird-t-v1 prompt as system prompt, output budget within the model limit (offline, no API)', len(_rq) == 1 and _rq[0].model == C.role_model(C.ROLES['extract']) and _rq[0].system == _pt and _rq[0].max_tokens <= C.max_output(_rq[0].model, True))
+_f = {'id': 'F1', 'tier': 'primary', 'P': 'p', 'I': 'i', 'R': 'r', 'D': 'd', 'T': 't', 'context': '', 'statement': 's', 'span_check': ['metric 2 value 9.9 not on PDF page 1'], 'metrics': [{'outcome': 'accuracy', 'measure': 'F1', 'value': '0.8', 'unit': 'proportion', 'pdf_page': 3}, {'outcome': 'cost', 'measure': 'USD', 'value': '9.9', 'unit': 'USD', 'pdf_page': 1}]}
+_f0 = {'id': 'F2', 'P': 'p', 'span_check': [], 'metrics': []}; _rows = [PE.csv_row('a', _f, 'Error detection'), PE.csv_row('a', _f0, 'Error detection')]; _cols = PE.csv_columns(_rows)
+check('pird_extract CSV (offline): P I R D T one column each, metric column groups written dynamically up to the largest number of metrics (2 here), a metric problem lands in its own metric column', all(c in _cols for c in ('P', 'I', 'R', 'D', 'T', 'metric1_outcome', 'metric1_measure', 'metric1_value', 'metric1_unit', 'metric1_page', 'metric2_page')) and 'metric3_outcome' not in _cols and _rows[0]['metric2_outcome'] == 'cost' and _rows[0]['metric2_problem'] and not _rows[0]['metric1_problem'])
+check('pird_extract span check (offline): a metric value is accepted when its digits are on the cited page and reported when they are not', PE._on_page([PE.pp.norm('F1 was 0.80 here')], '0.80', 1) and not PE._on_page([PE.pp.norm('F1 was 0.80 here')], '0.99', 1) and PE._on_page(['x'], '5', 1))
+_rq = PE.requests(PE.pdfs([])[:1]); check('pird_extract: one request per PDF, role extract model, the pird-ot-v1 prompt as system prompt, output budget within the model limit (offline, no API)', len(_rq) == 1 and _rq[0].model == C.role_model(C.ROLES['extract']) and _rq[0].system == _pt and _rq[0].max_tokens <= C.max_output(_rq[0].model, True))
 check('vision-check-v3 allows cannot_verify', 'cannot_verify' in (V / 'pipeline/prompts/vision-check-v3.md').read_text())
 check('EVD fix (errors only): a model and an effort from the config, the new prompt evd-fix-v1 exists and the old evd-rework-v3 was not overwritten', S.RW_MODEL == C.role_model(C.ROLES['evd_rework']) and S.RW_EFFORT == C.ROLES['evd_rework_effort'] and S.RW_PROMPT == 'evd-fix-v1.md' and (V / 'pipeline/prompts/evd-fix-v1.md').exists() and 'Claude Opus' in (V / 'pipeline/prompts/evd-rework-v3.md').read_text() and 'draft_rework' in C.PIPE['limits']['standard_stages'])
 g1 = R.numbers_list_gaps({'statement': 'GPT-4 scored 71.4% on 200 papers; Human Rater 1 scored 60%.', 'numbers': [{'label': 'GPT-4 accuracy', 'value': '71.4', 'unit': '%', 'table_or_figure': 'Table 2', 'pdf_page': 5, 'printed_page': '5'}, {'label': 'Human Rater 1', 'value': '60', 'unit': '%', 'table_or_figure': '', 'pdf_page': None, 'printed_page': ''}]})
 check('numbers-list check: a number in the statement with no list entry is found, a label number (Human Rater 1) and a model name digit (GPT-4) are not', g1['missing'] == ['200'] and g1['no_location'] == ['60%'])
 check('numbers-list check: 89% in the statement matches 0.89 in the list', R.numbers_list_gaps({'statement': 'Agreement was 89%.', 'numbers': [{'value': '0.89', 'table_or_figure': 'Table 1'}]}) == {'missing': [], 'no_location': []})
-check('the paper limit is 3 (4 on days JP sets it aside) and the review gate lists unreviewed batches', R.MAX_PAPERS in (3, 4) and isinstance(R.unreviewed_batches(), list))
+check('the paper limit is 5 (JP, 2026-12-04; it was 3, and 4 on days JP set it aside) and the review gate lists unreviewed batches', R.MAX_PAPERS == 5 and isinstance(R.unreviewed_batches(), list))
 check('quality signals: two raters (Neon and Opus 5.5, both medium) with a Sol adjudicator, cascade mode off, the maximum-accuracy mode off, the adjudicator prompt there', len(S.RATERS) == 2 and S.RATERS[0][1:] == ('gemini-4-neon', 'medium') and S.RATERS[1][1:] == ('claude-opus-5-5', 'medium') and S.QS_ADJ['model'] == 'gpt-6.2-sol' and not S.QS_CASCADE and not S.QS_MAX and (V / 'pipeline/prompts/adjudicate-signals-v1.md').exists())
 check('drafting: one author (Sol), no debate (no critique, vote or tiebreak), node check Neon', [x[1] for x in S.AUTHORS] == ['gpt-6.2-sol'] and not S.DEBATE and [x[1] for x in S.NODE_CHECK] == ['gemini-4-neon'])
 for n in ('draft-nodes-v4', 'draft-nodes-v5', 'draft-nodes-v6', 'critique-revise-v4', 'critique-revise-v5', 'evd-rework-v3', 'vote-v1', 'vote-v2', 'node-detail-check-v1', 'rate-signals-v1', 'rate-signals-v2', 'rate-signals-v3', 'vision-check-v3'): check(f'prompt {n}', (V / 'pipeline/prompts' / f'{n}.md').exists())
@@ -369,15 +373,28 @@ with _tf.TemporaryDirectory() as _d6:
         try: LRV.decide(_M6, 'P1', 'C-C1', 'Q-Q2', 'change', _tg, 'x')
         except ValueError: _bad6 += 1
     check('link review: a change to an id that is not a node, or to a node of the wrong type, is refused', _bad6 == 2)
-import daily_candidates as DC
+import os, daily_candidates as DC, screen_core as SC
+os.environ['LIVES_OFFLINE'] = '1'   # screen_core refuses any Perplexity or Sonnet call that is not stubbed
+import socket as _sk
+_conn_orig = _sk.socket.connect
+def _no_net(self, *a, **k): raise AssertionError('network access in the selftest')
+_sk.socket.connect = _no_net   # no network at all while the selftest runs (restored at the end)
+_unstubbed = []
+for _fn in (lambda: SC.ask_perplexity('x', 'y'), lambda: SC.sonnet_answers([{'title': 't', 'abstract': 'a'}], ['i'], '/nonexistent/none', prompt='p')):
+    try: _fn(); _unstubbed.append(False)
+    except RuntimeError as _e: _unstubbed.append('LIVES_OFFLINE' in str(_e))
+check('screen_core offline guard: an unstubbed Perplexity call or Sonnet batch call is refused before any network access, and a socket connect fails inside the selftest', _unstubbed == [True, True])
+def _fake_screen(papers, wd, L=None, workers=6):   # stands in for screen_core.screen: Perplexity relevance 3 for 'LLM', 1 for 'maybe', else 0; no Sonnet answer for 'maybe'
+    return [{'source_id': p.get('source_id') or '', 'perplexity_relevance': (3 if 'LLM' in p['title'] else 1 if 'maybe' in p['title'] else 0), 'perplexity_error': '', 'decision': SC.decision_of(3 if 'LLM' in p['title'] else 1 if 'maybe' in p['title'] else 0),
+             'sonnet': (None if 'maybe' in p['title'] else {'relevance': 2, 'ai': 'yes', 'research_objects': 'yes', 'benchmark': 'no', 'study_type': 'other', 'output_evaluated': 'none', 'quantitative_agreement': 'no', 'reason': 'x'})} for p in papers]
 with _tf.TemporaryDirectory() as _d7:
-    _o = (DC.DIR, DC.STATE, DC.seeds, DC.SP.score); DC.DIR = Path(_d7); DC.STATE = DC.DIR / 'state.json'
+    _o = (DC.DIR, DC.STATE, DC.seeds, SC.screen); DC.DIR = Path(_d7); DC.STATE = DC.DIR / 'state.json'
     DC.seeds = lambda: [{'title': 'Seed A', 'abstract': ''}, {'title': 'Seed B', 'abstract': ''}, {'title': 'Seed C', 'abstract': ''}]
-    DC.SP.score = lambda texts, seeds_, th=None: ([{'sims': {m: 0.9 for m in DC.MODELS}, 'nearest': {m: 0 for m in DC.MODELS}, 'votes': 3 if 'LLM' in t else (1 if 'maybe' in t else 0), 'decision': 'include' if 'LLM' in t else ('maybe' if 'maybe' in t else 'exclude'), 'score': 0.1 if 'LLM' in t else -0.1} for t in texts], {m: 0.5 for m in DC.MODELS}, None)
+    SC.screen = _fake_screen
     _res = DC.DIR / 'res.json'; _full = 'A long abstract. ' * 60   # 1020 characters: the full abstract is kept
     _res.write_text(json.dumps({'papers': [{'title': 'LLM peer review study', 'doi': '10.1/AAA', 'abstract': _full, 'year': '2026', 'elicitId': 'e1'}, {'title': 'Baking bread', 'doi': '', 'abstract': 'y', 'year': '2020', 'elicitId': 'e2'}, {'title': 'llm  Peer review study!', 'doi': '10.1/aaa', 'abstract': 'dup', 'elicitId': 'e3'}]}), encoding='utf-8')
     DC.ingest(str(_res), 'peer-review', 'elicit'); _rf = sorted(DC.DIR.glob('rows_*.json'))[0]; _rows = json.loads(_rf.read_text(encoding='utf-8'))
-    check('candidate update: a paper seen twice in one result is one row; every row has the 20 columns and the FULL abstract (no 500-character cut); the source is in the search column', len(_rows['rows']) == 2 and all(len(r) == len(DC.HEAD) == 20 for r in _rows['rows']) and _rows['rows'][0][16] == _full and _rows['rows'][0][2] == 'Elicit: peer-review' and _rows['summary']['new'] == 2, str(_rows['summary']))
+    check('candidate update: a paper seen twice in one result is one row; every row has the 30 columns (20 of the embedding era, the Perplexity column, 9 Sonnet columns) and the FULL abstract (no 500-character cut); the source is in the search column', len(_rows['rows']) == 2 and all(len(r) == len(DC.HEAD) == 30 for r in _rows['rows']) and _rows['rows'][0][16] == _full and _rows['rows'][0][2] == 'Elicit: peer-review' and _rows['summary']['new'] == 2, str(_rows['summary']))
     _um = DC.DIR / 'um.txt'; _um.write_text("[Smi26] Another LLM peer review paper (2026)\nJournal X, pp. 1-9\nDate: 2026-05-01\nBy A. Smith, B. Jones - 3 citations - 1.0 cit./yr\nPDF \u2713\n\nWe test LLM reviewers on 100 papers.\n[Doe25] Paper with maybe words (2025)\nPreprint\nDate: 2025-01-01\nBy C. Doe - 0 citations - 0 cit./yr\nPDF X\n\nAbstract unavailable\n[Bak20] Baking bread (2020)\nOven Journal\nDate: 2020-02-02\nBy D. Baker - 0 citations - 0 cit./yr\nPDF X\n\nFlour.\n\nPDF symbols - ok\n\nWhen presenting papers in your reply, fetch their DOIs.", encoding='utf-8')
     _k, _ps = DC.read_result(_um)
     check('candidate update: an Undermind text result is parsed into papers (cite key, title, year, venue, authors, abstract; "Abstract unavailable" becomes blank)', _k == 'undermind' and len(_ps) == 3 and _ps[0]['source_id'] == 'Smi26' and _ps[0]['authors'] == 'A. Smith, B. Jones' and _ps[0]['abstract'] == 'We test LLM reviewers on 100 papers.' and _ps[1]['abstract'] == '' and _ps[0]['venue'] == 'Journal X', str(_ps[:1]))
@@ -399,7 +416,46 @@ with _tf.TemporaryDirectory() as _d7:
     _pk = json.loads(_buf.getvalue()); import openpyxl as _ox; _wb = _ox.load_workbook(_pk['xlsx']); _w = _wb[_wb.sheetnames[0]]; _fills = {r[3].value: r[3].fill.fgColor.rgb[-6:] for _s in _wb for r in _s.iter_rows(min_row=2)}   # since 2026-12-04 package() writes one temporary sheet per source tab (t1, t2, ...), not one sheet named after the update
     check('candidate update: the workbook has one temporary sheet per source tab with every decision in it, every decision present, the color table has light green (include), light gray (maybe) and light red (exclude; the workbook cells themselves carry no fill, the sheet colors them by Decision), the append list and the log row (the header-note and filter checks of the old one-tab layout were removed 2026-12-04 because package() no longer sets them)', _pk['rows'] == 5 and _pk['duplicates'] == 3 and _pk['appends'] and set(_fills) >= {'include', 'maybe', 'exclude', 'duplicate'} and DC.FILL['include'] == 'C6EFCE' and DC.FILL['maybe'] == 'E7E6E6' and DC.FILL['exclude'] == 'F8CBCB' and len(_pk['log_row']) > 5 and len(_pk['sha256']) == 64, str(_fills))
     DC.confirm_all(); check('candidate update: confirming sends nothing again and keeps the date of the last update', DC.load_state()['waiting_for_tab'] == [] and DC.load_state()['last_update'])
-    DC.DIR, DC.STATE, DC.seeds, DC.SP.score = _o
+    DC.DIR, DC.STATE, DC.seeds, SC.screen = _o
+import datetime as _dtm, tempfile as _tf2
+_P = lambda t: {'title': t, 'abstract': 'abs', 'source_id': t[:3]}
+with _tf2.TemporaryDirectory() as _dz:
+    _ask0, _son0, _app0 = SC.ask_perplexity, SC.sonnet_answers, SC.APPROVED_FILE; _calls = []
+    SC.ask_perplexity = lambda st, pr: (_calls.append(1), {'A1': (0, None), 'B2': (3, None), 'C3': (None, 'HTTP 500 twice')}[st.split('\n')[0][7:9]])[1]   # A1 -> relevance 0, B2 -> 3, C3 -> no answer
+    SC.sonnet_answers = lambda papers, ids, wd, L=None, prompt=None: {ids[0]: {'relevance': 3, 'ai': 'yes', 'research_objects': 'yes', 'benchmark': 'yes', 'study_type': 'other', 'output_evaluated': 'none', 'quantitative_agreement': 'no', 'reason': 'x'}}   # Sonnet says 3 for the first paper only
+    try:
+        _ps = [_P('A1 Sonnet says yes, Perplexity says no'), _P('B2 Perplexity yes, Sonnet silent'), _P('C3 Perplexity silent')]
+        _r = SC.screen(_ps, _dz)
+        check('screen_core: the Decision comes from Perplexity only (Sonnet 3 + Perplexity 0 = exclude; Perplexity 3 + no Sonnet answer = include; a missing Sonnet answer is blank, not an error)', [x['decision'] for x in _r][:2] == ['exclude', 'include'] and _r[0]['sonnet']['relevance'] == 3 and _r[1]['sonnet'] is None and SC.sonnet_columns(_r[1]['sonnet']) == [''] * 9, str(_r))
+        check('screen_core: a paper Perplexity could not answer is ERROR for the Decision (no relevance), whatever Sonnet says', _r[2]['decision'] == 'ERROR' and _r[2]['perplexity_relevance'] is None and SC.decision_of(1) == 'maybe' and SC.decision_of(2) == 'include')
+        SC.APPROVED_FILE = Path(_dz) / 'approved.json'; SC.APPROVED_FILE.write_text(json.dumps({'approved': [{'sha8': '00000000', 'file': 'other.txt'}]})); _n = len(_calls); _ref = None
+        try: SC.screen(_ps, _dz)
+        except SystemExit as _e: _ref = str(_e)
+        check('screen_core guard: a prompt whose sha8 is not listed in screen_prompt_approved.json is refused before any call', _ref and _ref.startswith('REFUSED') and SC.prompt_sha8() in _ref and len(_calls) == _n)
+        SC.APPROVED_FILE = _app0; check('screen_core guard: the real approved file lists the sha8 of PROMPT_FILE (843ec70a)', SC.prompt_sha8() == '843ec70a' and SC.check_prompt_approved() == '843ec70a')
+    finally: SC.ask_perplexity, SC.sonnet_answers, SC.APPROVED_FILE = _ask0, _son0, _app0
+    import decision_models as _dm0
+    _d0 = _dm0.decide; _kw = os.environ.pop('LIVES_OFFLINE'); os.environ['PERPLEXITY_API_KEY'] = 'x'; _seq = []
+    try:
+        _dm0.decide = lambda prov, st, q, **k: (_seq.append(q['relevance']['type']), (None, 'boom'))[1]
+        _a = SC.ask_perplexity('s', 'p')
+        check('screen_core: a Perplexity call that fails is tried once more, then there is no answer (ERROR in the Decision); the question is a dict-type choice with options 0 to 3', _a == (None, 'boom') and _seq == ['choice', 'choice'])
+        _dm0.decide = lambda prov, st, q, **k: ({'answers': {'relevance': {'choice': '2'}}}, None); check('screen_core: a readable Perplexity answer is the integer choice', SC.ask_perplexity('s', 'p') == (2, None))
+    finally: _dm0.decide = _d0; os.environ['LIVES_OFFLINE'] = _kw; os.environ.pop('PERPLEXITY_API_KEY', None)
+    _o8 = (DC.DIR, DC.STATE, SC.screen); DC.DIR = Path(_dz); DC.STATE = DC.DIR / 'state.json'; SC.screen = _fake_screen
+    try:
+        _cand, _, _ = DC.score_rows([{'title': 'LLM one', 'abstract': 'a', 'source_id': 'x1', 'doi': '10.1/x'}, {'title': 'maybe two', 'abstract': 'a', 'source_id': 'x2'}], 'elicit', 'q', _dtm.datetime.now())
+        _dup = [['2026-12-08', 'Elicit: q', 'A dup', '10.1/d', 'same DOI', '2026-12-01', '10.1/d']]; _bad = []
+        for _tab in DC.HEADS:
+            _out = DC.tab_rows(_tab, _cand, _dup, 'weekly', set())
+            if not all(len(x) == len(DC.HEADS[_tab]) for x in _out) or DC.HEADS[_tab][-1] != SC.PPX: _bad.append(_tab)
+        check('every candidate tab: each written row (candidate and duplicate) is as wide as that tab header in config/candidates-by-source-heads.json, and the Perplexity column is the last column of all 9 tabs', not _bad and len(DC.HEADS) == 9, str(_bad))
+        _pi = DC.HEADS['Candidates by source: arXiv'].index(SC.PPX); _ro = DC.tab_rows('Candidates by source: arXiv', _cand, [], 'w', set())
+        check('tab rows: the Perplexity relevance lands in the Perplexity column and the Sonnet answer in its own column (Decision unchanged by it)', _ro[0][_pi] == 3 and _ro[0][DC.HEADS['Candidates by source: arXiv'].index('Sonnet 5.5 relevance (0-3)')] == 2 and _ro[1][_pi] == 1 and _ro[1][DC.HEADS['Candidates by source: arXiv'].index('Sonnet 5.5 relevance (0-3)')] == '')
+        _mk = lambda d, v: ['d', 't', 's', d] + [''] * (DC.PPX_I - 4) + [v] + [''] * 9
+        _rs = sorted([_mk('exclude', 0), _mk('include', 2), _mk('ERROR', 'ERROR'), _mk('maybe', 1), _mk('include', 3)], key=DC.sort_key)
+        check('ERROR sorting: ERROR rows come first, then include (higher Perplexity relevance first), maybe, exclude; ERROR has a fill color and an order value', [r[3] for r in _rs] == ['ERROR', 'include', 'include', 'maybe', 'exclude'] and [r[DC.PPX_I] for r in _rs][1:3] == [3, 2] and 'ERROR' in DC.FILL and DC.ORDER['ERROR'] < DC.ORDER['include'])
+    finally: DC.DIR, DC.STATE, SC.screen = _o8
 check('candidate update: the plan has the four Elicit searches and the Undermind searches with the date to follow monitored searches from', len(DC.plan()['elicit']) in (4, 8) and len(DC.plan()['undermind']['searches']) in (5, 10) and DC.plan()['undermind']['since'])
 check('tool grouping: the Tools list is found and numbered; a list of fewer than three lines is left alone', len(_l) == 3 and ST.tool_lines('- **Tools.**\n  - **A.** a\n  - **B.** b\n') == [])
 _g = ST.parse('{"groups":[{"type":"LLMs","items":[3]},{"type":"Datasets","items":[1,2]}]}', 3)
@@ -427,7 +483,9 @@ print('review workbook: formulas and upload size (no model calls; reads the fini
 import os, openpyxl
 os.environ.setdefault('LIVES_NO_PROBE', '1')
 _rd = here.parent / 'runs' / '2026-11-26_batch07'
-if _rd.exists():
+_dataless = sum(1 for _dd in (_rd, here.parent / 'provenance' / 'quality-signal-screenshots') for _x in _dd.rglob('*') if _x.is_file() and getattr(_x.lstat(), 'st_flags', 0) & 0x40000000) if _rd.exists() else 0   # macOS cloud-evicted files (dataless): PIL cannot open them
+if _dataless: print(f'  skipped: the review-workbook tests need the pictures of run 2026-11-26_batch07 and the quality-signal screenshots, but {_dataless} files of it are cloud-evicted (dataless) and cannot be read quickly; read them once (for example with the Read tool) and run the selftest again')
+elif _rd.exists():
     import run_to_gsheet as RG
     with tempfile.TemporaryDirectory() as _td:
         _o1, _s1, _sc1, _dr1 = RG.build_workbook('2026-11-26_batch07', str(Path(_td) / 'a.xlsx'), max_bytes=6_500_000)
@@ -443,6 +501,60 @@ if _rd.exists():
                 _c = openpyxl.load_workbook(_o3)['Findings (EVD candidates)']['U2'].value
                 check('review workbook: --link-images writes picture files and puts an open screenshot HYPERLINK formula in the cell', isinstance(_c, str) and _c.startswith('=HYPERLINK(') and 'open screenshot' in _c and len(list((Path(_td) / 'img').glob('*/*/*.png'))) > 50 and not list((Path(_td) / 'img').glob('*.jpg')))   # JP, 2026-11-27: the originals are copied to <paper>/<folder>/<file> at full size, never resized or re-saved as JPEG
 else: print('  skipped: the finished run 2026-11-26_batch07 is not on this machine')
+print('NBER weekly step (nber_weekly.py): fake data, no network, no API, no Sheets; state in a temporary folder')
+import types, urllib.parse, json as _nj
+from datetime import datetime
+import nber_weekly as NB, daily_candidates as _DCn
+with tempfile.TemporaryDirectory() as _nt:
+    _nd = Path(_nt); _old = (_DCn.DIR, _DCn.STATE, NB.W, NB.http_get); _DCn.DIR = _nd; _DCn.STATE = _nd / 'state.json'; NB.W = _nd / 'nber'; NB.W.mkdir()
+    try:
+        _mk = lambda w, d: {'title': f'T {w}', 'authors': ['<a href="/people/x">Ann Lee</a>'], 'displaydate': d, 'abstract': 'short', 'url': f'/papers/w{w}', 'newthisweek': w % 2 == 0}
+        _corp = [_mk(w, 'December 2026' if w >= 9990 else ('January 2023' if w >= 9971 else 'December 2022')) for w in range(10000, 9940, -1)]   # newest first, 10 per fake page: 30 papers from 2023, 30 older
+        _calls = []
+        def _fake(url):
+            _calls.append(url)
+            if '/papers/w' in url: w = url.rsplit('w', 1)[1]; return f'<meta name="citation_doi" content="10.3386/w{w}" /><meta name="citation_publication_date" content="2026/12/01" /><div class="page-header__intro-inner"><p>Full abstract of {w}.</p></div></div>'
+            pg = int(urllib.parse.parse_qs(urllib.parse.urlparse(url).query)['page'][0]); return _nj.dumps({'totalResults': 100000, 'results': _corp[(pg - 1) * 10:pg * 10]})
+        NB.http_get = _fake; ids = lambda a, b: {f'w{w}': 'x' for w in range(a, b, -1)}
+        _f1 = NB.page_listing(NB.Counter_(), '', known=ids(10000, 9990), stop_on_known=True)
+        check('NBER weekly: a first listing page with only known ids ends the paging after one request and finds nothing new', _f1 == {} and len(_calls) == 1, f'{len(_calls)} requests')
+        _calls.clear(); _f2 = NB.page_listing(NB.Counter_(), '', known=ids(9990, 9970), stop_on_known=True)
+        check('NBER weekly: new ids on page 1 are kept, and the paging ends after the next page that has only known ids', sorted(_f2) == sorted(f'w{w}' for w in range(10000, 9990, -1)) and len(_calls) == 2, f'{len(_calls)} requests, {len(_f2)} found')
+        _calls.clear(); _d = NB.page_listing(NB.Counter_(), '')
+        check('NBER date filter: papers with a display year before 2023 are dropped and the paging stops at the page that has them (4 requests, 30 kept)', len(_d) == 30 and all(int(w[1:]) >= 9971 for w in _d) and len(_calls) == 4, f'{len(_d)} kept, {len(_calls)} requests')
+        _recs = [NB.listing_to_rec(w, r) for w, r in list(_d.items())[:3]]; _calls.clear(); NB.fetch_records(_recs)
+        check('NBER page fetch: full abstract without HTML, DOI and exact date are read from the paper page, one request per paper', all(r['full_abstract'] == f"Full abstract of {r['wid'][1:]}." for r in _recs) and _recs[0]['doi'] == f"10.3386/{_recs[0]['wid']}" and _recs[0]['date'] == '2026/12/01' and len(_calls) == 3)
+        class _Res:
+            def __init__(s, t): s.ok = True; s.text = t; s.tin = s.tout = 1
+        _okjson = lambda r: _nj.dumps({'relevance': r, 'ai': 'yes', 'research_objects': 'yes', 'benchmark': 'no', 'study_type': 'other', 'output_evaluated': 'none', 'quantitative_agreement': 'no', 'reason': 'x'})
+        class _FakeL:
+            Req = __import__('llm_batch').Req
+            def __init__(s, answers): s.sub = []; s.answers = answers
+            def submit_batch(s, reqs): s.sub.append([r.id for r in reqs]); return {'id': f'fake{len(s.sub)}', 'n': len(s.sub)}
+            def poll_batch(s, job): return 'done'
+            def fetch_batch(s, job): return {i: _Res(_okjson(s.answers[i])) for i in s.sub[job['n'] - 1] if i in s.answers}
+        _wid = [r['wid'] for r in _recs]; _fk = _FakeL({f'NBER:{_wid[0]}': 3, f'NBER:{_wid[1]}': 1})   # the third paper gets no answer, also not in the retry batch
+        _pend = {'stamp': '20261204_000000', 'mode': 'keywords', 'first_run': True, 'listed_ids': _wid + ['w1'], 'recs': _recs}; _pf = NB.W / 'pending_20261204_000000.json'; _pf.write_text(_nj.dumps(_pend))
+        _ref = []; _app0 = SC.APPROVED_FILE
+        for _lst in ('missing', 'wrong'):   # the guard file is absent, or lists another sha8
+            SC.APPROVED_FILE = Path(_nt) / 'approved_test.json'
+            if _lst == 'wrong': SC.APPROVED_FILE.write_text(_nj.dumps({'approved': [{'sha8': 'deadbeef'}]}))
+            try: NB.screen_and_write(_pend, _pf, datetime.now(), L=_fk); _ref.append(False)
+            except SystemExit as _e: _ref.append('screen_prompt_approved.json' in str(_e))
+        SC.APPROVED_FILE = _app0
+        check('NBER screening refuses when the prompt sha8 is not listed in screen_prompt_approved.json (file missing or another sha8): no batch submitted, no rows file, no state change, pending file stays', _ref == [True, True] and _fk.sub == [] and _pf.exists() and not list(NB.W.glob('nber_rows_*')) and not _DCn.STATE.exists())
+        _ask1 = SC.ask_perplexity; SC.ask_perplexity = lambda st, pr: ({f'T {_recs[0]["wid"][1:]}': (3, None), f'T {_recs[1]["wid"][1:]}': (1, None)}.get(st.split('\n')[0][7:], (None, 'HTTP 500')))   # the third paper gets no Perplexity answer
+        _out = NB.screen_and_write(_pend, _pf, datetime.now(), L=_fk); SC.ask_perplexity = _ask1; _d2 = _nj.loads(_out.read_text()); _h = _d2['head']
+        _dec = [r[_h.index('Decision')] for r in _d2['rows']]
+        check('NBER ERROR handling: one retry batch for the missing answer, and a paper still without an answer gets Decision ERROR (3 include, 1 maybe)', len(_fk.sub) == 2 and _fk.sub[1] == [f'NBER:{_wid[2]}'] and _dec == ['include', 'maybe', 'ERROR'], str((_dec, _fk.sub)))
+        check('NBER rows: every row is as wide as the header; header with the two tail columns before the Perplexity column equals the tab in config/candidates-by-source-heads.json', all(len(r) == len(NB.ROWHEAD) for r in _d2['rows']) and _h[:-1] + NB.TAIL + [_h[-1]] == _DCn.HEADS['Candidates by source: NBER'] and _h[-1] == SC.PPX and _h[-4:-1] == NB.NX)
+        _r0 = _d2['rows'][0]
+        check('NBER rows: Source id NBER:wNNNNN, DOI 10.3386/wNNNNN, paper number, display date and new-this-week are filled; vote column and Haiku columns are blank', _r0[_h.index('Source id')] == f'NBER:{_wid[0]}' and _r0[_h.index('DOI')] == f'10.3386/{_wid[0]}' and _r0[_h.index('NBER paper number')] == _wid[0] and _r0[_h.index('NBER display date (month and year)')] == 'December 2026' and _r0[_h.index('Appeared in NBER new-this-week list')] in ('yes', 'no') and all(_r0[_h.index(c)] == '' for c in ['Votes (of 3)'] + NB.MW.HK))
+        _st = _DCn.load_state(); _n = _st['nber']
+        check('NBER state: candidates stored with the date, other listed papers as listed, DOI key on the seen list, one Search log row, one waiting rows file, pending file removed', _n['ids'][_wid[0]] != 'listed' and _n['ids']['w1'] == 'listed' and f'doi:10.3386/{_wid[0]}' in _st['seen'] and len(_n['log']) == 1 and len(_n['waiting']) == 1 and not _pf.exists())
+        check('NBER: PROMPT_FILE is one constant that exists and its sha256 start has 8 characters', NB.PROMPT_FILE.exists() and len(NB.prompt_sha8()) == 8)
+    finally: _DCn.DIR, _DCn.STATE, NB.W, NB.http_get = _old
+_sk.socket.connect = _conn_orig   # the network guard of this selftest ends here
 print('packages')
 for pkg in ('pymupdf', 'anthropic', 'openai', 'openpyxl', 'pillow', 'requests'):
     try: print(f'  {pkg} {md.version(pkg)}'); ok += 1

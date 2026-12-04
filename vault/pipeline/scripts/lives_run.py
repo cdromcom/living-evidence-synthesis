@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""LIVES batch runner: PDFs in, checked PICOST records out, with a hard limit of three papers per batch and a review gate (no new batch until JP has reviewed the earlier ones), a spending cap, stop rules and a run manifest (JP, 2026-11-25).
+"""LIVES batch runner: PDFs in, checked PICOST records out, with a hard limit of max_papers papers per batch (config/pipeline.json; 5 since 2026-12-04, JP) and a review gate (no new batch until JP has reviewed the earlier ones), a spending cap, stop rules and a run manifest (JP, 2026-11-25).
 
   python3 lives_run.py PDF [PDF ...] [--mode standard|batch] [--cap 5.55] [--question "..."] [--dry-run]
   python3 lives_run.py --resume RUN_ID              continue a stopped or interrupted run (a submitted batch job is picked up again, not paid twice)
 
 Stages (one request per paper, or per paper with flagged findings, per stage; the whole stage goes out as ONE batch or one parallel standard run):
-  0 screening   (RETIRED per JP 2026-12-04: the three-embedding vote is no longer a step; --screen and the prompt for a dataset remain in the code but are not part of a run; screening is Sonnet 5.5 alone) (JP, 2026-11-30) before the first step the run asks for a dataset (a .xlsx, .csv or Google Sheet with candidate papers and, in a tab named Seeds, example papers; or the vault's own papers as seeds) and screens the candidates and the given PDFs against the seeds with three local embedding models and a majority vote (screen_papers.py); JP reads the result and decides; nothing is dropped. --screen DATASET gives it without the question; --no-screen skips it
+  0 screening   (RETIRED per JP 2026-12-04: the three-embedding vote, Haiku and Sonnet as the decider are retired; --screen and the prompt for a dataset remain in the code but are not part of a run; screening is screen_core.screen, where Perplexity pplx-decider-v1.3 decides and Sonnet 5.5 is consulted) (JP, 2026-11-30) before the first step the run asks for a dataset (a .xlsx, .csv or Google Sheet with candidate papers and, in a tab named Seeds, example papers; or the vault's own papers as seeds) and screens the candidates and the given PDFs against the seeds with three local embedding models and a majority vote (screen_papers.py); JP reads the result and decides; nothing is dropped. --screen DATASET gives it without the question; --no-screen skips it
   1 picost      Gemini 4 Neon reads each PDF and returns PICOST records with locators and verbatim spans (prompts/picost-v6.md)
   2 spans       local, free: PyMuPDF finds every span, returns bounding boxes, saves highlighted pages, checks that each number is on the page; flags low-confidence,
                 multi-page, scanned and not-found items
@@ -22,7 +22,7 @@ Stages (one request per paper, or per paper with flagged findings, per stage; th
   then STOP: status awaiting_spot_check_a. A person reviews review.md; writing nodes and the decision-model gates are separate, later steps.
 
 Safety rails (constants below, not options):
-  MAX_PAPERS = 4          more PDFs are refused; PDFs already processed (same SHA-256) are refused unless --allow-repeat
+  MAX_PAPERS = 5          more PDFs are refused; PDFs already processed (same SHA-256) are refused unless --allow-repeat
   CAP = $5.55 per batch   --cap may lower it, never raise it. Before each stage the worst case (all input tokens plus the full max output) is added to the spend so far;
                           if that would pass the cap, the run stops BEFORE submitting. After each stage the actual spend is added.
   stop-the-batch rules    spend over the cap; a stage costing more than 1.5 times its expected cost; two or more papers failing a stage; more than 25% of a paper's
@@ -525,7 +525,7 @@ def main():
         if len(a.pdfs) > MAX_PAPERS: sys.exit(f'Refused: {len(a.pdfs)} PDFs. The limit is {MAX_PAPERS} papers per batch.')
         if a.cap > CAP: sys.exit(f'Refused: the cap per batch is ${CAP}; --cap can only lower it.')
         unreviewed = unreviewed_batches()
-        if unreviewed and not a.waive_review and not a.dry_run: sys.exit('Refused: JP has not reviewed these earlier batches: ' + ', '.join(unreviewed) + '. Batches of three papers need JP\'s review (spot checks A and B, the Drafts, EVD rework and Question groups tabs) before more papers are processed. When JP says the review is done, run: lives_run.py --mark-reviewed RUN [RUN ...]')
+        if unreviewed and not a.waive_review and not a.dry_run: sys.exit('Refused: JP has not reviewed these earlier batches: ' + ', '.join(unreviewed) + '. Batches of up to ' + str(MAX_PAPERS) + ' papers need JP\'s review (spot checks A and B, the Drafts, EVD rework and Question groups tabs) before more papers are processed. When JP says the review is done, run: lives_run.py --mark-reviewed RUN [RUN ...]')
         if unreviewed and a.waive_review: print('NOTE: starting although these batches are not reviewed (waived by JP: %s): %s' % (a.waive_review, ', '.join(unreviewed)))
         pdfs = [Path(p).expanduser().resolve() for p in a.pdfs]
         for p in pdfs:

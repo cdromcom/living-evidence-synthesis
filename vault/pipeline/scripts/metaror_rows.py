@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Scores the MetaROR evaluated works (records.json of metaror_scrape.py) with the three embedding models (27 seed abstracts, whole text) and writes the rows file mr_metaror.json in the daily folder (same columns as the other candidate tabs).
+"""RETIRED per JP 2026-12-04: the three-embedding-model vote, Haiku and Sonnet as the decider are retired; Perplexity pplx-decider-v1.3 decides (relevance 2 or 3 include, 1 maybe, 0 exclude, no answer after one retry = ERROR) and Sonnet 5.5 is consulted in its own columns. The one screening function is screen_core.screen (prompt config/screen_prompt_2026-12-04.txt). This is a one-off script of an earlier cycle (embedding or Haiku based); the live sources (Elicit, Undermind, Boolean searches, arXiv, preprint servers, PubMed, MetaROR, NBER) call it. The code in this file is not deleted and is not part of a run.
+Scores the MetaROR evaluated works (records.json of metaror_scrape.py) with the three embedding models (27 seed abstracts, whole text) and writes the rows file mr_metaror.json in the daily folder (same columns as the other candidate tabs).
 Extra metadata goes to ~/.cache/lives-bench/screening/metaror/extra.json {source id: [...]}."""
 import json, re, sys
 from datetime import datetime

@@ -25,14 +25,14 @@ living-synthesis/
 │   │   │       ├── off-shoot-papers/       # reports found by the searches (with word-originals/)
 │   │   │       └── archived-db2023/        # reports set aside after screening; scripts skip it
 │   │   └── archive/<date>-<label>/ # older node sets with manifest.json; not read as live nodes
-│   ├── picost/                     # per-finding JSON records (EVD-nnn.json). The folder keeps the old name; the method is PIRD-T since 2026-12-04 and SCHEMA.md still describes PICOST 1.0 until it is rewritten
+│   ├── picost/                     # per-finding JSON records (EVD-nnn.json). The folder keeps the old name; the method is PIRD-OT since 2026-12-04 and SCHEMA.md still describes PICOST 1.0 until it is rewritten
 │   ├── indexes/                    # dgraph.md, DGRAPH-TABLE.md, Review-Arena.md, ESS - Demo.md, ESS.base, and the page of the overarching QUE (EvidencePattern Nodes.base was archived on 2026-11-25)
 │   └── reference/                  # BenchmarkLLM.md, Class-Imbalance-Text-Classification.md, paraphrase_audit_<date>.tsv
 ├── pipeline/                       # How the review is built and published
 │   ├── SETUP.md                    # setup page: read it first (folders, software, keys, browser settings)
 │   ├── requirements.txt, requirements-screening.txt
 │   ├── skills/                     # Skill.md, Skill-controls.md, Skill-references.md, Skill-synthesis.md, Skill-templates.md, Tools-and-Models.md, Quality-signals-spec.md, Review-sheets-spec.md, Pipeline-design-and-longevity.md, Vault-structure.md, Spec - citation chasing.md, Spec - EVD tiers.md, Spec - QUE tiers.md, Search proposal - Boolean strings v4 (2026-12-01).md, TIPS.md
-│   ├── config/                     # models.json, pipeline.json, que_tiers.json, seed_abstracts.json (25 seeds), screening_queries.json, boolean_searches.json, sonnet_screen_prompt_2026-12-03.txt, launchd plists
+│   ├── config/                     # models.json, pipeline.json, que_tiers.json, seed_abstracts.json (25 seeds), screening_queries.json, boolean_searches.json, screen_prompt_2026-12-04.txt, screen_prompt_approved.json, launchd plists
 │   ├── docs/                       # LOG-Screening.md, lives-dp-explorer.html, screening/ingest-checklist.md, search strings
 │   ├── templates/                  # T - <NodeType>.md templates; quality-signal-labels.json
 │   ├── screening/                  # README, shared/ (task groups), per-run screening data, 2026-12-04_gsheet-backup/ (CSV of the Google Sheets, abstracts included), and arxiv-metadata-oai-snapshot.json (5.7 GB; belongs in ~/.cache/lives-bench/screening/)

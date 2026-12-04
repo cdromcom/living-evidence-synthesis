@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Few-shot Haiku 5.5 test against JP's yes/no labels on the Elicit 2026-11-24 tab, records published 2023 or later (JP, 2026-12-03).
+"""RETIRED per JP 2026-12-04: the three-embedding-model vote, Haiku and Sonnet as the decider are retired; Perplexity pplx-decider-v1.3 decides (relevance 2 or 3 include, 1 maybe, 0 exclude, no answer after one retry = ERROR) and Sonnet 5.5 is consulted in its own columns. The one screening function is screen_core.screen (prompt config/screen_prompt_2026-12-04.txt). This is a one-off script of an earlier cycle (embedding or Haiku based); the live sources (Elicit, Undermind, Boolean searches, arXiv, preprint servers, PubMed, MetaROR, NBER) call it. The code in this file is not deleted and is not part of a run.
+Few-shot Haiku 5.5 test against JP's yes/no labels on the Elicit 2026-11-24 tab, records published 2023 or later (JP, 2026-12-03).
 Each run shows Haiku 10 yes and 10 no labelled papers (title, full abstract, JP's decision) in the system prompt and scores the remaining labelled papers only.
 Two different random example sets (seeds 1 and 2); the same held-out papers are scored by zero-shot Haiku and by the three-model embedding screen (majority vote and mean margin).
   python3 elicit_fewshot_test.py     reads llm_elicit_labels/{records,years,answers}.json written by elicit_haiku_test.py; writes fewshot_results.json"""
@@ -13,7 +14,7 @@ D = A.OUT
 rec = json.load(open(D / 'records.json'))['records']; yr = json.load(open(D / 'years.json')); zero = json.load(open(D / 'answers.json'))
 pool = [d for d in rec if yr[d] >= 2023 and d in zero]; yes = [d for d in pool if rec[d]['label'] == 'yes']; no = [d for d in pool if rec[d]['label'] == 'no']
 # embedding screen (texts are cached, so this is quick): majority decision and mean margin
-rows, _, _ = DC.score_rows([{'title': rec[d]['title'], 'abstract': rec[d]['abstract'], 'doi': d, 'source_id': d} for d in pool], 'elicit', 'few-shot test', datetime.now())
+rows, _, _ = DC.score_rows_embedding_retired([{'title': rec[d]['title'], 'abstract': rec[d]['abstract'], 'doi': d, 'source_id': d} for d in pool], 'elicit', 'few-shot test', datetime.now())
 emb = {d: {'decision': r[3], 'votes': r[4], 'margin': r[7]} for d, r in zip(pool, rows)}
 FS = ("\n\nBelow are papers the human reviewer already decided. Use them to calibrate your relevance scores: relevance 3 means the reviewer would include a paper like this; "
       "0 or 1 means the reviewer would exclude it. Judge the new paper against the review question and against these decisions.\n\n")
