@@ -90,7 +90,7 @@ def prepare():
         if k % 1000 == 0: print(f'  texts {k}/{len(G)} ({time.time() - t1:.0f}s)', flush=True)
     seeds = json.load(open(VAULT / 'pipeline/screening/shared/seed-papers_task-groups.json'))
     for ck, s in seeds.items():
-        path = VAULT / 'sysrev/dgraph/source/pdfs' / s['pdf']; title = s['pdf'].split(' - ', 2)[-1].rsplit('.pdf', 1)[0]
+        path = VAULT / 'sysrev/dgraph/source/pdfs/seed-papers' / s['pdf']; title = s['pdf'].split(' - ', 2)[-1].rsplit('.pdf', 1)[0]
         docs.append({'id': ck, 'kind': 'seed', 'title': title, 'text': pdf_abstract(path), 'text_source': 'PDF (abstract section)', 'groups': s['groups'], 'pdf': s['pdf']})
     with open(W / 'docs.jsonl', 'w', encoding='utf-8') as f:
         for d in docs: f.write(json.dumps(d, ensure_ascii=False) + '\n')

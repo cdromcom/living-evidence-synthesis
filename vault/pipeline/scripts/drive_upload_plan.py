@@ -10,7 +10,7 @@ There is no faster route: Google Drive for desktop is not installed on this comp
   python3 drive_upload_plan.py merge RUN                                  write runs/<RUN>/drive_upload/linkmap.json for run_to_gsheet.py --link-map, and list files with no id, two ids or a bad id
   python3 drive_upload_plan.py verify-list RUN SHARD                      print the ids of one shard, for a verification agent to check each with get_file_metadata (title and parent must match)
 
-Each shard entry has: index, rel (<paper>/<kind>/<file>), path (absolute), base64Content ("sha256:<hex>:<absolute path>", the file reference form of create_file), parent (folder path under 06 Screenshots/<RUN>).
+Each shard entry has: index, rel (<paper>/<kind>/<file>), path (absolute), base64Content ("sha256:<hex>:<absolute path>", the file reference form of create_file), parent (folder path under 05 - Screenshots by run/<RUN>).
 Rules for the agents (also in Skill.md): always pass parentId; copy each id from the tool result into `record` without retyping; never upload a file whose index already has a result; report any failure by index.
 Order of work: plan, one agent creates the folders (folders_needed.txt) and writes folders.json, folders, N upload agents in parallel, merge, then verify only the shards where merge reported a problem plus one sampled shard."""
 import argparse, hashlib, json, sys
@@ -42,7 +42,7 @@ def plan(a):
         part = [e for e in ents if e['index'] % n == s]; (d / f'shard{s}.json').write_text(json.dumps(part, indent=1), encoding='utf-8')
     folders = sorted({e['parent'] for e in ents} | {e['parent'].split('/')[0] for e in ents})
     (d / 'folders_needed.txt').write_text('\n'.join(folders) + '\n', encoding='utf-8')
-    print(f'{len(ents)} file(s) in {n} shard(s); {len(folders)} folder(s) to create under 06 Screenshots/{a.run}/ (folders_needed.txt)')
+    print(f'{len(ents)} file(s) in {n} shard(s); {len(folders)} folder(s) to create under 05 - Screenshots by run/{a.run}/ (folders_needed.txt)')
 
 
 def shards(run):

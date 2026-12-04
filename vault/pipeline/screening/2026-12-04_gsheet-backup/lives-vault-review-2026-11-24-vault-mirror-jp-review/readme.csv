@@ -1,0 +1,15 @@
+LIVES vault mirror (JP review)
+Purpose,"A readable copy of the LIVES vault for JP to judge. The markdown vault stays the source of truth: change the vault, not this sheet, and rebuild. JP's judgments are recorded in the orange 'JP accuracy judgment' columns on the right of every tab."
+Built,2026-11-24 by scripts/vault_to_gsheet.py
+Source commit,f2721f4 (branch chore/regenerate-after-version-updates) (graph file: graph-data.generated.json)
+Row counts,"SRC 27, QUE 27, CLM 31, EP 21, EVD 77, CVT 49, PICOST 77, SCREENING 27"
+How to judge,"1. Start on EVD. For each row read the headline statement, the quote and the screenshots, then set Relevancy, Fidelity, Quote grounding, Table/Fig grounding and Numbers verified. 2. On PICOST, check P, I, C, O, S, T against the paper and set 'PICOST accurate?'. 3. On QUE set 'Wording OK?' and, for Edit or Split, type your wording. 4. On SRC, CLM, EP and CVT set the accuracy dropdown. 5. Use Notes for anything else. Rows stay in id order; use the filter arrows on row 2 to sort or filter."
+Images,"Screenshots are =IMAGE() formulas that load from https://living-evidence-synthesis.vercel.app. If a cell shows an error or an 'Allow access' prompt, click the cell and choose Allow access. Images need internet and a deployed site."
+Legend: Relevancy,"Relevant (green), Irrelevant (red), NA (grey). Is the EVD relevant to its review question?"
+Legend: Fidelity,"Met (green), Partially Met (yellow), Unmet (red), NA (grey). Does every number in the quote match the paper?"
+Legend: Grounding,"Correct (green), Partially Correct (yellow), Incorrect (red), Missing (grey), NA (grey). Does the screenshot show the quote (Quote grounding) or the table/figure (Table/Fig grounding)?"
+Legend: Yes / Needs fix / No,"Yes (green), Needs fix (yellow), No (red). Used for Numbers verified, PICOST accurate?, and the accuracy column on SRC, CLM, EP and CVT."
+Legend: Wording OK?,"OK (green), Edit (yellow), Split (blue), Drop (red). Question wording on QUE."
+Legend: JP label,"Include (green), Exclude (red). Screening decision for a paper."
+PICOST,"Legacy values imported from the 2026-11-17 PICOST tab. No page, table, row or column locators were recorded, so numbers are not yet checked against the PDFs (locators status 'legacy-not-recorded'). Benchmark # equals the EVD id number."
+SCREENING,The 27 seed papers are all Include. JP will add Include/Exclude sets of dozens more PDFs; the dropdown and colours already cover rows down to 500. The decision-model columns are empty until a model run.

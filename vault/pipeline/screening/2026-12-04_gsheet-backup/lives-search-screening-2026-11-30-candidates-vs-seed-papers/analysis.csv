@@ -1,0 +1,138 @@
+Analysis of the screening (formulas that read the other tabs; blank until the data they need exists)
+"Sensitivity needs only the seed papers and is available now. Recall, specificity, precision and the F1 scores need your labels (Candidates Elicit 2026-11-24 (ranked), column JP: relevant?) or negative examples (Negatives tab)."
+
+A. Sensitivity from the seed papers (each seed left out in turn)
+Method,Seed papers,Given back,Sensitivity
+EmbeddingGemma 2,27,25,0.93
+harrier-oss-v1-0.6b,27,24,0.89
+DNA-VL-STEER-2B,27,24,0.89
+Majority (2 of 3),27,25,0.93
+
+B. Specificity from negative examples (Negatives tab)
+Method,Negatives,Excluded,Specificity
+EmbeddingGemma 2,0,0
+harrier-oss-v1-0.6b,0,0
+DNA-VL-STEER-2B,0,0
+Majority (2 of 3),0,0
+
+
+"C. Labeled candidates (needs your labels in Candidates Elicit 2026-11-24 (ranked), column JP: relevant?)"
+Method,True positives,False negatives,False positives,True negatives,Labeled,Recall,Specificity,Precision,F1 (include class),F1 (exclude class),Macro-F1,Micro-F1
+EmbeddingGemma 2,72,4,49,10,135,0.9473684211,0.1694915254,0.5950413223,0.730964467,0.2739726027,0.5024685349,0.6074074074
+harrier-oss-v1-0.6b,35,41,9,50,135,0.4605263158,0.8474576271,0.7954545455,0.5833333333,0.6666666667,0.625,0.6296296296
+DNA-VL-STEER-2B,68,8,26,33,135,0.8947368421,0.5593220339,0.7234042553,0.8,0.66,0.73,0.7481481481
+Majority (2 of 3),68,8,26,33,135,0.8947368421,0.5593220339,0.7234042553,0.8,0.66,0.73,0.7481481481
+Lenient (1 or more of 3),74,2,49,10,135,0.9736842105,0.1694915254,0.6016260163,0.743718593,0.2816901408,0.5127043669,0.6222222222
+Strict (3 of 3),33,43,8,51,135,0.4342105263,0.8644067797,0.8048780488,0.5641025641,0.6666666667,0.6153846154,0.6222222222
+
+D. Headline slots (majority rule on the labeled candidates)
+F1 overall,0.80
+Macro-F1,0.73
+Micro-F1,0.75
+
+TODO for JP
+"1. Label the candidates in Candidates Elicit 2026-11-24 (ranked), column JP: relevant? (yes/no). Even the top 30 and bottom 30 give a first recall and precision."
+2. Add negative examples (papers that are NOT relevant) in the Negatives tab; they give specificity without labeling every candidate.
+"3. Say whether ""maybe"" (1 vote) should count as included or not; both rules are in table C (Majority and Lenient)."
+4. The seed papers are titles only when the vault is the seed source; add abstracts to the Seed papers tab (or a Seeds tab in the dataset) if you want the abstracts used.
+5. Decide a threshold rule other than the 10th percentile of the seeds if labeled data show a better trade-off.
+
+
+E. Candidate updates (needs your labels in the column JP: relevant? of each candidate tab; every update adds a tab and a row below)
+Method,True positives,False negatives,False positives,True negatives,Labeled,Recall,Specificity,Precision,F1 (include class),F1 (exclude class),Macro-F1,Micro-F1
+Majority (include = positive; maybe and exclude = negative),22,6,28,126,182,0.7857142857,0.8181818182,0.44,0.5641025641,0.8811188811,0.7226107226,0.8131868132
+Lenient (include and maybe = positive; exclude = negative),26,2,51,103,182,0.9285714286,0.6688311688,0.3376623377,0.4952380952,0.7953667954,0.6453024453,0.7087912088
+
+"Counts per candidate tab (the update adds one row for each new tab; majority rule in B to E, lenient rule in F to I)"
+Candidate tab,Majority: true positives,Majority: false negatives,Majority: false positives,Majority: true negatives,Lenient: true positives,Lenient: false negatives,Lenient: false positives,Lenient: true negatives
+Candidates by source: Elicit and Undermind,10,1,0,0,11,0,0,0
+Candidates by source: PubMed,0,0,0,0,0,0,0,0
+Candidates by source: Europe PMC,0,0,0,0,0,0,0,0
+Candidates by source: arXiv,0,0,0,0,0,0,0,0
+Candidates by source: preprint servers,0,0,0,0,0,0,0,0
+Candidates by source: MetaROR,1,1,0,80,2,0,3,77
+Candidates by source: Zotero,0,0,0,0,0,0,0,0
+Candidates by source: databases 2023+,11,4,28,46,13,2,48,26
+"F. Haiku title screen against your labels (Candidates by source: databases 2023+: your labels in column W JP: relevant?, Haiku title-screen columns AI to AL, kept from the older DB 2023+ include tab)"
+"A paper counts as yes when your label starts with yes and as no when it starts with no; unlabeled rows are left out. Only rows you labeled are counted, and they are the top of the margin order, so specificity here is for high-margin papers only. With about 14 yes labels each figure is rough."
+Haiku rule (predicted yes when),Labeled rows,"True yes (Haiku yes, you yes)","False yes (Haiku yes, you no)","Missed (Haiku no, you yes)","True no (Haiku no, you no)",Sensitivity (recall),Specificity,Precision,F1
+relevance 1 or more,89,15,51,0,23,1,0.31,0.23,0.37
+relevance 2 or more,89,15,29,0,45,1,0.61,0.34,0.51
+relevance 3,89,10,12,5,62,0.67,0.84,0.45,0.54
+research_objects = yes,89,14,24,1,50,0.93,0.68,0.37,0.53
+
+"G. Same metrics as table C, only records published on or after 2023-01-01 (Candidates Elicit 2026-11-24 (ranked); live formulas)"
+"Records with a Year before 2023 are left out of every count in G (30 of the 140 rows on 2026-12-02: 29 rated no and 1 rated yes, rank 27). Rows rated Not Applicable - seed paper in column P (5 rows: ranks 1, 2, 3, 4, 6) are also left out, because only yes and no ratings are counted; that leaves 105 labeled rows in G (75 yes, 30 no) and 135 in table C. The tab itself still lists all 140 rows. Four rows have no Year (ranks 63, 80, 127, 137); they are kept."
+Measure,Records
+Records in the tab,140
+Left out (Year before 2023),30
+"Kept (Year 2023 or later, or no Year)",110
+Kept and rated yes,75
+Kept and rated no,30
+
+Method,True positives,False negatives,False positives,True negatives,Labeled,Recall,Specificity,Precision,F1 (include class),F1 (exclude class),Macro-F1
+EmbeddingGemma 2,71,4,24,6,105,0.9466666667,0.2,0.7473684211,0.8352941176,0.3,0.5676470588
+harrier-oss-v1-0.6b,34,41,8,22,105,0.4533333333,0.7333333333,0.8095238095,0.5811965812,0.4731182796,0.5271574304
+DNA-VL-STEER-2B,67,8,17,13,105,0.8933333333,0.4333333333,0.7976190476,0.8427672956,0.5098039216,0.6762856086
+Majority (2 of 3),67,8,18,12,105,0.8933333333,0.4,0.7882352941,0.8375,0.48,0.65875
+Lenient (1 or more of 3),73,2,24,6,105,0.9733333333,0.2,0.7525773196,0.8488372093,0.3157894737,0.5823133415
+Strict (3 of 3),32,43,7,23,105,0.4266666667,0.7666666667,0.8205128205,0.5614035088,0.4791666667,0.5202850877
+
+G2. Accuracy and agreement on the same records (live formulas from table G)
+Method,Accuracy,Cohen's kappa,Phi correlation,Micro-F1 (same as accuracy),Macro-F1
+EmbeddingGemma 2,0.73,0.18,0.23,0.73,0.5676470588
+harrier-oss-v1-0.6b,0.53,0.14,0.17,0.53,0.5271574304
+DNA-VL-STEER-2B,0.76,0.36,0.37,0.76,0.6762856086
+Majority (2 of 3),0.75,0.33,0.34,0.75,0.65875
+Lenient (1 or more of 3),0.75,0.22,0.30,0.75,0.5823133415
+Strict (3 of 3),0.52,0.14,0.18,0.52,0.5202850877
+
+G3. Correlation of the ensemble scores with your yes/no ratings (static values computed 2026-12-02 on the 105 labeled records kept in G; recompute if you change ratings)
+Measure,Pearson,Spearman
+Votes (0 to 3),0.338,0.296
+Margin over thresholds,0.404,0.339
+Area under the ROC curve for margin (yes above no),0.717
+"Sensitivity (static): if ranks 127 and 137, which have no Year, were also left out (103 records), Majority (2 of 3) gives accuracy 0.748, kappa 0.282, F1 (include class) 0.837 and macro-F1 0.636."
+
+"H. Embeddings, Haiku 5.5 and Sonnet 5.5 against your labels (Candidates Elicit 2026-11-24 (ranked), records published 2023 or later; static values computed 2026-12-03 from the Elicit labels in column P)"
+"Each method decides yes or no for every record; your yes and no labels are the reference. 84 records: you rated 61 yes and 23 no (not applicable and pre-2023 records left out). Recall = share of your yes papers the method kept. Specificity = share of your no papers it dropped. Precision = share of the papers it kept that you rated yes. Haiku and Sonnet read the title and the full abstract; relevance 3+ means a rating of 3, relevance 2+ means a rating of 2 or 3. Light green = best value in the column; light orange = the Haiku figures from your note (recall 0.89, precision 0.77). The label no covers papers you judged lower quality as well as off-topic ones, which an abstract-only screen cannot see."
+Method,Records,You rated yes,You rated no,Yes papers kept (true yes),Yes papers missed,No papers wrongly kept (false yes),No papers dropped (true no),Recall (share of your yes papers kept),Specificity (share of your no papers dropped),Precision (share of kept papers you rated yes),F1,Accuracy
+Embeddings: 3-model majority (include = yes),84,61,23,49,12,10,13,0.80,0.57,0.83,0.82,0.74
+Embeddings: include or maybe = yes,84,61,23,55,6,16,7,0.90,0.30,0.77,0.83,0.74
+Haiku 5.5 title and abstract: relevance 3+ = yes,84,61,23,54,7,16,7,0.89,0.30,0.77,0.82,0.73
+Haiku 5.5 title and abstract: relevance 2+ = yes,84,61,23,57,4,22,1,0.93,0.04,0.72,0.81,0.69
+"Sonnet 5.5, first prompt (2026-12-02): relevance 3+ = yes",84,61,23,49,12,10,13,0.80,0.57,0.83,0.82,0.74
+"Sonnet 5.5, first prompt (2026-12-02): relevance 2+ = yes",84,61,23,57,4,14,9,0.93,0.39,0.80,0.86,0.79
+"Sonnet 5.5, new wording (no 'You screen papers'): relevance 3+ = yes",84,61,23,46,15,10,13,0.75,0.57,0.82,0.79,0.70
+"Sonnet 5.5, new wording: relevance 2+ = yes",84,61,23,57,4,13,10,0.93,0.43,0.81,0.87,0.80
+"Sonnet 5.5, new wording without research proposals: relevance 3+ = yes",84,61,23,49,12,10,13,0.80,0.57,0.83,0.82,0.74
+"Sonnet 5.5, new wording without research proposals: relevance 2+ = yes",84,61,23,56,5,15,8,0.92,0.35,0.79,0.85,0.76
+"Sonnet 5.5, new wording without proposals, ethics review materials and course reports (prompt used for the arXiv and preprint tabs): relevance 3+ = yes",84,61,23,48,13,10,13,0.79,0.57,0.83,0.81,0.73
+"Sonnet 5.5, same prompt as the line above: relevance 2+ = yes",84,61,23,57,4,14,9,0.93,0.39,0.80,0.86,0.79
+
+I. Few-shot tests on the same Elicit labels (records published 2023 or later; only records that were not shown as examples are scored; static values computed 2026-12-03)
+"Haiku 5.5 saw 10 yes and 10 no papers you labelled (title, abstract, your decision); two random example sets. Sonnet 5.5 saw 5 random seed papers (title and a one-sentence summary written by Haiku 5.5) as yes examples and 5 random papers you rated no (title and one-sentence summary), two random draws; the 5 no examples are not scored. Each Sonnet line compares with the same records scored by the first Sonnet prompt in table H, which scored the same or one to three records differently."
+Method (example set),Records scored,You rated yes,You rated no,Yes papers kept (true yes),Yes papers missed,No papers wrongly kept (false yes),No papers dropped (true no),Recall (share of your yes papers kept),Specificity (share of your no papers dropped),Precision (share of kept papers you rated yes),F1,Accuracy
+Haiku 5.5 without examples: relevance 3+ (Haiku set 1),63,50,13,44,6,10,3,0.88,0.23,0.82,0.85,0.75
+Haiku 5.5 with 10 yes + 10 no examples: relevance 3+ (set 1),63,50,13,38,12,6,7,0.76,0.54,0.86,0.81,0.71
+Haiku 5.5 with examples: relevance 2+ (set 1),63,50,13,44,6,11,2,0.88,0.15,0.80,0.84,0.73
+Embeddings: majority include (same 63 records),63,50,13,38,12,6,7,0.76,0.54,0.86,0.81,0.71
+Haiku 5.5 without examples: relevance 3+ (Haiku set 2),64,51,13,44,7,9,4,0.86,0.31,0.83,0.85,0.75
+Haiku 5.5 with 10 yes + 10 no examples: relevance 3+ (set 2),64,51,13,41,10,7,6,0.80,0.46,0.85,0.83,0.73
+Haiku 5.5 with examples: relevance 2+ (set 2),64,51,13,45,6,8,5,0.88,0.38,0.85,0.87,0.78
+Embeddings: majority include (same 64 records),64,51,13,42,9,6,7,0.82,0.54,0.88,0.85,0.77
+"Sonnet 5.5, new wording + 5 yes and 5 no examples: relevance 3+ (Sonnet draw 1)",79,61,18,46,15,7,11,0.75,0.61,0.87,0.81,0.72
+"Sonnet 5.5, new wording + examples: relevance 2+ (draw 1)",79,61,18,55,6,11,7,0.90,0.39,0.83,0.87,0.78
+"Sonnet 5.5, new wording + examples: relevance 3+ (draw 2)",78,60,18,47,13,8,10,0.78,0.56,0.85,0.82,0.73
+"Sonnet 5.5, new wording + examples: relevance 2+ (draw 2)",78,60,18,55,5,11,7,0.92,0.39,0.83,0.87,0.79
+
+"What tables H and I show: (1) On the labels, Haiku 5.5 at relevance 3+ keeps 89% of your yes papers at 77% precision, but drops only 30% of your no papers. (2) Sonnet 5.5 at relevance 3+ keeps 79 to 80% of the yes papers at 83% precision and drops 57% of the no papers, about the same as the embedding majority vote. (3) Examples and rewording moved results by one to three records, which is within the noise of 23 no papers. (4) The same 10 papers you rated no stay as false yes in every Sonnet variant (for example RAPID, the RoB 2.0 tools paper, MuSciClaims, and papers that score research proposals, a master's thesis and IRB or IACUC protocols): the abstract matches the eligibility description, so the reason for your no (lower quality) is not visible to the model. Prompt text: config/sonnet_screen_prompt_2026-12-03.txt in the repository."
+
+J. Sonnet 5.5 with the final prompt on the arXiv tab and the preprint-servers tab (counts of Sonnet relevance and agreement with Haiku 5.5; run 2026-12-03; static values)
+"Sonnet 5.5 read the title and the full abstract of every include or maybe row of the arXiv tab (493 rows) and of every include or maybe row of the preprint-servers tab whose Seen before? column is no (277 rows), using the prompt in config/sonnet_screen_prompt_2026-12-03.txt (research proposals, ethics review materials and course reports are not listed as research outputs). Batch mode: 770 of 770 answers, 0 failed, 975,785 input and 101,514 output tokens, batch cost USD 1.48 (arXiv 0.92, preprint servers 0.57). Both batches were submitted 2026-12-03 14:24; results were fetched about 15:55 (the first fetch failed with a network read error after the laptop slept; a second fetch worked). Relevance 2 or 3 is the rule recommended after the tests in table H. Sonnet answers are in columns Y:AG of both tabs; on the arXiv tab they replace the answers of the 2026-12-02 prompt."
+Tab (rows Sonnet screened),Rows,Sonnet relevance 0,Sonnet relevance 1,Sonnet relevance 2,Sonnet relevance 3,Relevance 2 or 3 (kept),Same rating as Haiku 5.5,Sonnet lower than Haiku,Sonnet higher than Haiku
+Candidates by source: arXiv (include and maybe),493,256,128,69,40,109,310,157.00,26.00
+"Candidates by source: preprint servers (include and maybe, seen before = no)",277,157,35,37,48,85,201,71.00,5.00
+Both tabs,770,413,163,106,88,194,511,228.00,31.00
+
+"What table J shows: (1) Sonnet keeps 194 of the 770 rows at relevance 2 or 3 (109 of 493 on the arXiv tab, 85 of 277 on the preprint-servers tab), so most embedding include and maybe rows are rated 0 or 1 by Sonnet. (2) Sonnet gives a lower rating than Haiku for 228 rows and a higher one for 31. (3) Against your Elicit labels the same prompt kept 93% of your yes papers at relevance 2 or 3 (precision 0.80, 14 of 23 no papers wrongly kept) and 79% at relevance 3 (precision 0.83, 10 of 23 wrongly kept); Sonnet has not yet been checked against your labels on these two tabs."

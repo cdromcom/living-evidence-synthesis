@@ -1,0 +1,188 @@
+"Vault data (read-only mirror; edit the markdown, not here)",,,,,,JP accuracy judgment
+ID,Question,Original wording quote(s),Papers,CLMs addressing it,Status,Wording OK?,JP edited wording,Notes
+QUE-001,Can AI platforms emulate IRB member decision-making and draft standard operating procedures for ethical review?,"""In this study, we scrutinized the ability of three AI platforms to emulate the decision-making processes of IRB members across 10 prototypical, prevalidated case scenarios. Furthermore, we explored these platforms' proficiency in crafting SOPs that address the key roles and duties of IRBs."" (Sridharan & Sivaramakrishnan, 2024, p. 84)",sridharanAssessingDecisionMakingCapabilities2024,"CLM-001: A structured protocol for integrating LLMs into systematic reviews must specify rationale, model selection, prompt engineering, human verification procedures, and reporting standards
+CLM-003: AI tools can augment IRB decision-making and improve review efficiency but cannot replace human oversight
+CLM-010: General-purpose LLMs produce overly positive peer review recommendations that do not reflect human reviewer distributions
+CLM-013: LLM review quality is comparable to human review quality when provided with sufficient contextual information
+CLM-014: LLM-based peer review agents equipped with memory and persona modules can match or exceed human reviewer quality in providing feedback and predicting paper acceptance
+CLM-025: Multiple prompts elicit more complete and nuanced LLM outputs for ethical review tasks than single prompts
+CLM-030: Specialized fine-tuning on peer review data overcomes LLM tendency toward overly favorable assessments
+CLM-031: Targeted question prompting elicits substantially better LLM performance than open-ended review generation",Reviewed
+QUE-002,Can an LLM-based RAG system reliably evaluate the novelty of scientific ideas compared to expert judgment?,"""Automated scientific idea generation systems have made remarkable progress, yet the automatic evaluation of idea novelty remains a critical and underexplored challenge. Manual evaluation of novelty through literature review is labor-intensive, prone to error due to subjectivity, and impractical at scale. To address these issues, we propose the Idea Novelty Checker, an LLM-based retrieval-augmented generation (RAG) framework that leverages a two-stage retrieve-then-rerank approach."" (Shahid et al., 2025, p. 96)",shahidLiteratureGroundedNoveltyAssessment2025,"CLM-008: Expert-annotated in-context examples significantly improve LLM novelty classification accuracy over zero-shot and prompt-optimized baselines
+CLM-018: LLMs can assess clinical trial reporting guideline adherence with acceptable accuracy approaching 90%
+CLM-020: LLMs cannot reliably identify scientific paper limitations at the level of human expert reviewers",Reviewed
+QUE-003,Can integrating LLM knowledge with human reviewer knowledge improve automated novelty prediction of academic papers?,"""our research integrates the knowledge and abilities of LLM and human experts to address the limitations of novelty assessment."" (Wu et al., 2024, p. 1452)
+""how to effectively harness the capabilities of human reviewers and LLMs to assist deep learning models in obtaining real-time assessments on novelty is a question worthy of research."" (Wu et al., 2024, p. 1453)",wuAutomatedNoveltyEvaluationa,"CLM-005: Combining human reviewer knowledge with LLM-generated method summaries improves automated novelty prediction beyond either source alone
+CLM-006: Current LLMs are not yet qualified as reliable automatic reviewers for scientific papers
+CLM-009: Facet-based LLM re-ranking is critical for identifying the most relevant papers for novelty evaluation
+CLM-014: LLM-based peer review agents equipped with memory and persona modules can match or exceed human reviewer quality in providing feedback and predicting paper acceptance
+CLM-020: LLMs cannot reliably identify scientific paper limitations at the level of human expert reviewers
+CLM-023: More capable GPT-class LLMs can detect quotation errors in scientific papers without fine-tuning but performance is imperfect and context-dependent
+CLM-024: Multi-agent LLM systems produce more specific and helpful scientific paper feedback than single-agent approaches
+CLM-029: Reasoning LLMs substantially outperform non-reasoning models at identifying critical scientific errors in papers and are viable as manuscript quality checkers",Reviewed
+QUE-004,Can LLM-based agents simulate high-quality peer review comparable to human expert reviewers?,"""GAR is designed to address two key challenges in the peer review process: (1) providing researchers with early-stage, high-quality feedback across several aspects, such as novelty, significance, technical soundness, and clarity, and (2) predicting acceptance likelihood at major conferences."" (Bougie & Watanabe, 2024, p. 2)",bougieGenerativeAdversarialReviews2024a,"CLM-001: A structured protocol for integrating LLMs into systematic reviews must specify rationale, model selection, prompt engineering, human verification procedures, and reporting standards
+CLM-003: AI tools can augment IRB decision-making and improve review efficiency but cannot replace human oversight
+CLM-010: General-purpose LLMs produce overly positive peer review recommendations that do not reflect human reviewer distributions
+CLM-013: LLM review quality is comparable to human review quality when provided with sufficient contextual information
+CLM-014: LLM-based peer review agents equipped with memory and persona modules can match or exceed human reviewer quality in providing feedback and predicting paper acceptance
+CLM-025: Multiple prompts elicit more complete and nuanced LLM outputs for ethical review tasks than single prompts
+CLM-030: Specialized fine-tuning on peer review data overcomes LLM tendency toward overly favorable assessments
+CLM-031: Targeted question prompting elicits substantially better LLM performance than open-ended review generation",Reviewed
+QUE-005,Can LLMs act as repositories of causal knowledge for selecting confounders in observational research?,"""We aim to test whether LLMs can return causal judgments about a set of potential confounders. Specifically, we examine the Coronary Drug Project (CDP), an experimental study with imperfect compliance for which expert opinion about the covariates necessary to adjust for imperfect compliance are both available to us as a ground truth, and potentially in the LLM’s training data for them to report back."" (Huntington-Klein & Murray, 2026, p. 2)",huntington-kleinLLMsActRepositories2024,CLM-021: LLMs do not yet serve as reliable repositories of causal knowledge for confounder selection,Reviewed
+QUE-006,Can LLMs detect quotation errors in scientific papers without fine-tuning?,"""this study performed a general-domain evaluation of the capability of LLMs to detect quotation errors in scientific papers."" (Zhang & Abernethy, 2024, PDF p. 2)",,"CLM-004: Citation quotation errors are subtle and currently challenging for NLP models to identify automatically
+CLM-006: Current LLMs are not yet qualified as reliable automatic reviewers for scientific papers
+CLM-007: Current LLMs fall far short of requirements for dependable AI-assisted academic error verification
+CLM-020: LLMs cannot reliably identify scientific paper limitations at the level of human expert reviewers
+CLM-023: More capable GPT-class LLMs can detect quotation errors in scientific papers without fine-tuning but performance is imperfect and context-dependent
+CLM-024: Multi-agent LLM systems produce more specific and helpful scientific paper feedback than single-agent approaches
+CLM-026: Proprietary reasoning models substantially outperform open-source models on scientific error detection
+CLM-029: Reasoning LLMs substantially outperform non-reasoning models at identifying critical scientific errors in papers and are viable as manuscript quality checkers",Reviewed
+QUE-007,Can LLMs identify critical limitations within scientific research papers?,"""RQ1: How well do LLM-based systems perform in identifying limitations within scientific research?"" (Xu et al., 2025, p. 20652)",xuCanLLMsIdentify2025,"CLM-004: Citation quotation errors are subtle and currently challenging for NLP models to identify automatically
+CLM-006: Current LLMs are not yet qualified as reliable automatic reviewers for scientific papers
+CLM-009: Facet-based LLM re-ranking is critical for identifying the most relevant papers for novelty evaluation
+CLM-020: LLMs cannot reliably identify scientific paper limitations at the level of human expert reviewers
+CLM-023: More capable GPT-class LLMs can detect quotation errors in scientific papers without fine-tuning but performance is imperfect and context-dependent
+CLM-024: Multi-agent LLM systems produce more specific and helpful scientific paper feedback than single-agent approaches
+CLM-027: RAG augmentation improves LLM limitation identification by grounding generation in domain-relevant literature
+CLM-029: Reasoning LLMs substantially outperform non-reasoning models at identifying critical scientific errors in papers and are viable as manuscript quality checkers",Reviewed
+QUE-008,Can LLMs identify errors in scientific papers?,"""Can LLMs identify errors in papers? (Section 3) A primary objective of the scientific reviewing process is to identify any shortcomings in scientific manuscripts and ensure that only robust and accurate scientific content gets published. To evaluate the LLM's efficacy in achieving this objective, we constructed 13 short papers, intentionally infusing each of them with a key error."" (Liu & Shah, 2023, p. 2)",liuReviewerGPTExploratoryStudy2023,"CLM-004: Citation quotation errors are subtle and currently challenging for NLP models to identify automatically
+CLM-006: Current LLMs are not yet qualified as reliable automatic reviewers for scientific papers
+CLM-007: Current LLMs fall far short of requirements for dependable AI-assisted academic error verification
+CLM-020: LLMs cannot reliably identify scientific paper limitations at the level of human expert reviewers
+CLM-023: More capable GPT-class LLMs can detect quotation errors in scientific papers without fine-tuning but performance is imperfect and context-dependent
+CLM-024: Multi-agent LLM systems produce more specific and helpful scientific paper feedback than single-agent approaches
+CLM-026: Proprietary reasoning models substantially outperform open-source models on scientific error detection
+CLM-029: Reasoning LLMs substantially outperform non-reasoning models at identifying critical scientific errors in papers and are viable as manuscript quality checkers",Reviewed
+QUE-009,Can LLMs identify potential ethical issues in clinical research proposals and generate informed consent documents?,"""In this context, we designed the present study to identify and compare the ability of four LLMs to recognise potential ethical issues in seven prototypical case studies. Additionally, we have evaluated the ability of these AI tools to conceive informed consent documents (ICDs) for the same case scenarios."" (Sridharan & Sivaramakrishnan, 2025, p. 126)",sridharanLeveragingArtificialIntelligence2025,"CLM-004: Citation quotation errors are subtle and currently challenging for NLP models to identify automatically
+CLM-020: LLMs cannot reliably identify scientific paper limitations at the level of human expert reviewers
+CLM-023: More capable GPT-class LLMs can detect quotation errors in scientific papers without fine-tuning but performance is imperfect and context-dependent",Reviewed
+QUE-010,Can LLMs replace or augment human raters in evidence appraisal using PRISMA AMSTAR and PRECIS-2 tools?,"""The objective was to quantify the agreement of LLMs with human consensus in appraisal of scientific reporting (Preferred Reporting Items for Systematic reviews and Meta-Analyses [PRISMA]) and methodological rigor (A MeaSurement Tool to Assess systematic Reviews [AMSTAR]) of systematic reviews and design of clinical trials (PRagmatic Explanatory Continuum Indicator Summary 2 [PRECIS-2]) and to identify areas where collaboration between humans and artificial intelligence (AI) would outperform the traditional consensus process of human raters in efficiency."" (Woelfle et al., 2024, p. 1)",woelfleBenchmarkingHumanAICollaboration2024,"CLM-003: AI tools can augment IRB decision-making and improve review efficiency but cannot replace human oversight
+CLM-011: Human-AI collaboration outperforms individual LLMs and can match or exceed human rater accuracy for evidence appraisal tasks
+CLM-012: LLM performance on structured checklist tasks varies substantially by item type with simpler factual items showing higher agreement than items requiring methodological judgment
+CLM-016: LLMs achieve moderate accuracy on structured quality appraisal tasks but cannot yet substitute for expert human judgment
+CLM-017: LLMs can achieve state-of-the-art CONSORT compliance assessment performance through zero-shot prompting at scale
+CLM-019: LLMs can help automate appraisal of medical literature for reporting standard compliance",Reviewed
+QUE-011,Can LLMs select the higher-quality paper when comparing two abstracts?,"""Can LLMs select the better of two papers? (Section 5) With the successful performance of LLMs on the aforementioned two specific tasks, we moved on to a more ambitious question of whether LLMs can select the better of two papers in a selective venue or the better of two proposals in a grant evaluation setting."" (Liu & Shah, 2023, p. 2)",liuReviewerGPTExploratoryStudy2023,"CLM-006: Current LLMs are not yet qualified as reliable automatic reviewers for scientific papers
+CLM-009: Facet-based LLM re-ranking is critical for identifying the most relevant papers for novelty evaluation
+CLM-014: LLM-based peer review agents equipped with memory and persona modules can match or exceed human reviewer quality in providing feedback and predicting paper acceptance
+CLM-020: LLMs cannot reliably identify scientific paper limitations at the level of human expert reviewers
+CLM-023: More capable GPT-class LLMs can detect quotation errors in scientific papers without fine-tuning but performance is imperfect and context-dependent
+CLM-024: Multi-agent LLM systems produce more specific and helpful scientific paper feedback than single-agent approaches
+CLM-029: Reasoning LLMs substantially outperform non-reasoning models at identifying critical scientific errors in papers and are viable as manuscript quality checkers",Reviewed
+QUE-012,Can LLMs verify author-provided checklists in submitted papers?,"""Can LLMs verify author-provided checklists? (Section 4) Many conferences and journals provide authors with a checklist of items that helps set expectations from papers and also offers a guideline to authors to meet these expectations... We investigate if LLMs can do this job of verifying whether the checklist items are accurately reported by the authors."" (Liu & Shah, 2023, p. 2)",liuReviewerGPTExploratoryStudy2023,"CLM-012: LLM performance on structured checklist tasks varies substantially by item type with simpler factual items showing higher agreement than items requiring methodological judgment
+CLM-014: LLM-based peer review agents equipped with memory and persona modules can match or exceed human reviewer quality in providing feedback and predicting paper acceptance
+CLM-017: LLMs can achieve state-of-the-art CONSORT compliance assessment performance through zero-shot prompting at scale
+CLM-019: LLMs can help automate appraisal of medical literature for reporting standard compliance
+CLM-020: LLMs cannot reliably identify scientific paper limitations at the level of human expert reviewers
+CLM-023: More capable GPT-class LLMs can detect quotation errors in scientific papers without fine-tuning but performance is imperfect and context-dependent
+CLM-024: Multi-agent LLM systems produce more specific and helpful scientific paper feedback than single-agent approaches
+CLM-029: Reasoning LLMs substantially outperform non-reasoning models at identifying critical scientific errors in papers and are viable as manuscript quality checkers",Reviewed
+QUE-013,Can multi-agent LLM systems improve the specificity and helpfulness of scientific paper feedback?,"""We study the ability of LLMs to generate feedback for scientific papers and develop MARG, a feedback generation approach using multiple LLM instances that engage in internal discussion."" (D'Arcy et al., 2024, p. 1)",darcyMARGMultiAgentReview2024,"CLM-006: Current LLMs are not yet qualified as reliable automatic reviewers for scientific papers
+CLM-009: Facet-based LLM re-ranking is critical for identifying the most relevant papers for novelty evaluation
+CLM-014: LLM-based peer review agents equipped with memory and persona modules can match or exceed human reviewer quality in providing feedback and predicting paper acceptance
+CLM-015: LLM-generated scientific feedback is paper-specific and not merely generic boilerplate
+CLM-020: LLMs cannot reliably identify scientific paper limitations at the level of human expert reviewers
+CLM-023: More capable GPT-class LLMs can detect quotation errors in scientific papers without fine-tuning but performance is imperfect and context-dependent
+CLM-024: Multi-agent LLM systems produce more specific and helpful scientific paper feedback than single-agent approaches
+CLM-029: Reasoning LLMs substantially outperform non-reasoning models at identifying critical scientific errors in papers and are viable as manuscript quality checkers",Reviewed
+QUE-014,Can NLP models automatically identify citation integrity errors in biomedical publications?,"""In this study, we aim to address this gap by developing an annotated corpus and NLP models toward automating citation integrity screening. Specifically, we make the following contributions: (i) we construct the first annotated corpus for assessing citation integrity targeting the biomedical literature; (ii) we report the first NLP models for citation integrity trained on the annotated corpus."" (Sarol et al., 2024, p. 2)",sarolAssessingCitationIntegrity2024,"CLM-004: Citation quotation errors are subtle and currently challenging for NLP models to identify automatically
+CLM-007: Current LLMs fall far short of requirements for dependable AI-assisted academic error verification
+CLM-020: LLMs cannot reliably identify scientific paper limitations at the level of human expert reviewers
+CLM-023: More capable GPT-class LLMs can detect quotation errors in scientific papers without fine-tuning but performance is imperfect and context-dependent
+CLM-026: Proprietary reasoning models substantially outperform open-source models on scientific error detection
+CLM-029: Reasoning LLMs substantially outperform non-reasoning models at identifying critical scientific errors in papers and are viable as manuscript quality checkers",Reviewed
+QUE-015,Can reasoning LLMs identify critical errors and unsoundness problems in scientific papers?,"""In this work, we consider the identification of critical errors and unsoundness problems that may invalidate the conclusions of a paper, a key sub-task in peer review, as the main goal of an LLM manuscript checker. We present an extensible framework including several baseline approaches and an automatic evaluation pipeline, which also supports other related tasks."" (Zhang & Abernethy, 2026, p. 2)",zhangReviewingScientificPapers2025a,"CLM-004: Citation quotation errors are subtle and currently challenging for NLP models to identify automatically
+CLM-007: Current LLMs fall far short of requirements for dependable AI-assisted academic error verification
+CLM-009: Facet-based LLM re-ranking is critical for identifying the most relevant papers for novelty evaluation
+CLM-020: LLMs cannot reliably identify scientific paper limitations at the level of human expert reviewers
+CLM-023: More capable GPT-class LLMs can detect quotation errors in scientific papers without fine-tuning but performance is imperfect and context-dependent
+CLM-024: Multi-agent LLM systems produce more specific and helpful scientific paper feedback than single-agent approaches
+CLM-026: Proprietary reasoning models substantially outperform open-source models on scientific error detection
+CLM-029: Reasoning LLMs substantially outperform non-reasoning models at identifying critical scientific errors in papers and are viable as manuscript quality checkers",Reviewed
+QUE-016,Can state-of-the-art LLMs reliably detect errors in published scientific manuscripts?,"""In this work, we explore a complementary application: using LLMs as verifiers to automate the academic verification of scientific manuscripts. To that end, we introduce SPOT, a dataset of 83 published papers paired with 91 errors significant enough to prompt errata or retraction, cross-validated with actual authors and human annotators."" (Son et al., 2025, p. 1)",sonWhenAICoScientists2025,"CLM-004: Citation quotation errors are subtle and currently challenging for NLP models to identify automatically
+CLM-006: Current LLMs are not yet qualified as reliable automatic reviewers for scientific papers
+CLM-007: Current LLMs fall far short of requirements for dependable AI-assisted academic error verification
+CLM-020: LLMs cannot reliably identify scientific paper limitations at the level of human expert reviewers
+CLM-023: More capable GPT-class LLMs can detect quotation errors in scientific papers without fine-tuning but performance is imperfect and context-dependent
+CLM-024: Multi-agent LLM systems produce more specific and helpful scientific paper feedback than single-agent approaches
+CLM-026: Proprietary reasoning models substantially outperform open-source models on scientific error detection
+CLM-029: Reasoning LLMs substantially outperform non-reasoning models at identifying critical scientific errors in papers and are viable as manuscript quality checkers",Reviewed
+QUE-017,Do specialized fine-tuned LLMs generate more critical and realistic peer reviews than general-purpose LLMs?,"""OpenReviewer addresses this gap, aiming to provide authors with valuable pre-submission feedback that closely mirrors the standards and expectations of human peer reviewers."" (Idahl & Ahmadi, 2025, p. 2)",idahlOpenReviewerSpecializedLarge2025,"CLM-001: A structured protocol for integrating LLMs into systematic reviews must specify rationale, model selection, prompt engineering, human verification procedures, and reporting standards
+CLM-003: AI tools can augment IRB decision-making and improve review efficiency but cannot replace human oversight
+CLM-010: General-purpose LLMs produce overly positive peer review recommendations that do not reflect human reviewer distributions
+CLM-013: LLM review quality is comparable to human review quality when provided with sufficient contextual information
+CLM-014: LLM-based peer review agents equipped with memory and persona modules can match or exceed human reviewer quality in providing feedback and predicting paper acceptance
+CLM-025: Multiple prompts elicit more complete and nuanced LLM outputs for ethical review tasks than single prompts
+CLM-030: Specialized fine-tuning on peer review data overcomes LLM tendency toward overly favorable assessments
+CLM-031: Targeted question prompting elicits substantially better LLM performance than open-ended review generation",Reviewed
+QUE-018,How accurately can LLMs assess or understand medical research papers compared to human experts?,"""This study aims to critically assess and compare the comprehension capabilities of Large Language Models (LLMs) in accurately and efficiently understanding medical research articles using the STROBE checklist."" (Akyon et al., 2024, p. 7)
+""This study aims to assess the usability of LLMs, particularly ChatGPT, in assessing the completeness of reporting in two key areas of orthodontic research: abstracts of randomized controlled trials (RCTs) and abstracts of systematic reviews."" (Alharbi & Asiri, 2024, p. 2)
+""This study evaluates GPT-4 agreement with human reviewers in assessing the risk of bias using the Risk Of Bias In Non-randomised Studies of Interventions (ROBINS-I) tool."" (Hasan et al., 2024, p. 1)
+""The aim of the study was to assess the capability of LLMs to evaluate the risk of bias in diagnostic accuracy studies, using QUADAS2, in comparison to human experts."" (Leucuta et al., 2025, p. 2)","akyonEvaluatingCapabilitiesGenerative2024
+alharbiAutomatedAssessmentReporting2024
+hasanIntegratingLargeLanguage2024
+leucutaRiskBiasAssessment2025","CLM-006: Current LLMs are not yet qualified as reliable automatic reviewers for scientific papers
+CLM-009: Facet-based LLM re-ranking is critical for identifying the most relevant papers for novelty evaluation
+CLM-014: LLM-based peer review agents equipped with memory and persona modules can match or exceed human reviewer quality in providing feedback and predicting paper acceptance
+CLM-018: LLMs can assess clinical trial reporting guideline adherence with acceptable accuracy approaching 90%
+CLM-020: LLMs cannot reliably identify scientific paper limitations at the level of human expert reviewers
+CLM-023: More capable GPT-class LLMs can detect quotation errors in scientific papers without fine-tuning but performance is imperfect and context-dependent
+CLM-024: Multi-agent LLM systems produce more specific and helpful scientific paper feedback than single-agent approaches
+CLM-029: Reasoning LLMs substantially outperform non-reasoning models at identifying critical scientific errors in papers and are viable as manuscript quality checkers",Reviewed
+QUE-019,How accurately can LLMs measure reporting guideline compliance in clinical trial reports?,"""This exploratory research aimed to answer the following research question: how accurately can an AI-LLM measure reporting guideline compliance in a sample of sports medicine clinical trial reports?"" (Wrightson et al., 2025, p. 2)",wrightsonGPTRCTsUsing2025,"CLM-012: LLM performance on structured checklist tasks varies substantially by item type with simpler factual items showing higher agreement than items requiring methodological judgment
+CLM-017: LLMs can achieve state-of-the-art CONSORT compliance assessment performance through zero-shot prompting at scale
+CLM-018: LLMs can assess clinical trial reporting guideline adherence with acceptable accuracy approaching 90%
+CLM-019: LLMs can help automate appraisal of medical literature for reporting standard compliance",Reviewed
+QUE-020,How accurately does ChatGPT score medical literature abstracts compared to human evaluators on reporting standards?,"""The objective of this study is to determine the proficiency of OpenAI's GPT model, in scoring abstracts against human evaluation as the benchmark. By determining the accuracy and efficiency of these LLMs in assessing research quality, we aim to explore their potential as valuable tools for clinicians in appraisal and evidence synthesis."" (Roberts et al., 2023, p. 1)",robertsComparativeStudyChatGPT2023,"CLM-001: A structured protocol for integrating LLMs into systematic reviews must specify rationale, model selection, prompt engineering, human verification procedures, and reporting standards
+CLM-019: LLMs can help automate appraisal of medical literature for reporting standard compliance",Reviewed
+QUE-021,How do LLM-generated academic reviews compare to human reviews in quality and alignment with reviewer preferences?,"""We evaluate the alignment of automatic paper reviews with human reviews using an arena of human preferences by pairwise comparisons... In addition to evaluating human and LLM preferences among LLM reviews, we fine-tune an LLM to predict human preferences, predicting which reviews humans will prefer in a head-to-head battle between LLMs."" (Tyser et al., 2024, p. 1)",tyserAIDrivenReviewSystems2024,"CLM-001: A structured protocol for integrating LLMs into systematic reviews must specify rationale, model selection, prompt engineering, human verification procedures, and reporting standards
+CLM-003: AI tools can augment IRB decision-making and improve review efficiency but cannot replace human oversight
+CLM-010: General-purpose LLMs produce overly positive peer review recommendations that do not reflect human reviewer distributions
+CLM-013: LLM review quality is comparable to human review quality when provided with sufficient contextual information
+CLM-014: LLM-based peer review agents equipped with memory and persona modules can match or exceed human reviewer quality in providing feedback and predicting paper acceptance
+CLM-025: Multiple prompts elicit more complete and nuanced LLM outputs for ethical review tasks than single prompts
+CLM-030: Specialized fine-tuning on peer review data overcomes LLM tendency toward overly favorable assessments
+CLM-031: Targeted question prompting elicits substantially better LLM performance than open-ended review generation",Reviewed
+QUE-022,How does LLM performance vary across specific structured tasks in systematic review and evidence appraisal workflows?,"""we propose a framework for incorporating LLMs into systematic reviews and employ GPT-4 for RoB assessment in a case study using the Cochrane Collaboration's Risk Of Bias In Non-randomised Studies of Interventions (ROBINS-I) tool"" (Hasan et al., 2024, p. 2)
+""the aim of the study was to assess the capability of LLMs to evaluate the risk of bias in diagnostic accuracy studies, using QUADAS2, in comparison to human experts"" (Leucuta et al., 2025, p. 2)
+""This study aims to assess the usability of LLMs, particularly ChatGPT, in assessing the completeness of reporting in two key areas of orthodontic research: abstracts of randomized controlled trials (RCTs) and abstracts of systematic reviews."" (Alharbi & Asiri, 2024, p. 2)","hasanIntegratingLargeLanguage2024
+leucutaRiskBiasAssessment2025
+alharbiAutomatedAssessmentReporting2024","CLM-001: A structured protocol for integrating LLMs into systematic reviews must specify rationale, model selection, prompt engineering, human verification procedures, and reporting standards
+CLM-003: AI tools can augment IRB decision-making and improve review efficiency but cannot replace human oversight
+CLM-010: General-purpose LLMs produce overly positive peer review recommendations that do not reflect human reviewer distributions
+CLM-013: LLM review quality is comparable to human review quality when provided with sufficient contextual information
+CLM-014: LLM-based peer review agents equipped with memory and persona modules can match or exceed human reviewer quality in providing feedback and predicting paper acceptance
+CLM-025: Multiple prompts elicit more complete and nuanced LLM outputs for ethical review tasks than single prompts
+CLM-030: Specialized fine-tuning on peer review data overcomes LLM tendency toward overly favorable assessments
+CLM-031: Targeted question prompting elicits substantially better LLM performance than open-ended review generation",Reviewed
+QUE-023,"How effectively can LLMs perform expert-level AI research tasks such as equation inference, experiment design, and review critique?","""How effectively can AI assist researchers in tasks that are domain-specific, expertise-demanding, and reasoning-intensive?"" (Lou et al., 2025, p. 1)",louAAAR10AssessingAIs2025,"CLM-001: A structured protocol for integrating LLMs into systematic reviews must specify rationale, model selection, prompt engineering, human verification procedures, and reporting standards
+CLM-003: AI tools can augment IRB decision-making and improve review efficiency but cannot replace human oversight
+CLM-010: General-purpose LLMs produce overly positive peer review recommendations that do not reflect human reviewer distributions
+CLM-013: LLM review quality is comparable to human review quality when provided with sufficient contextual information
+CLM-014: LLM-based peer review agents equipped with memory and persona modules can match or exceed human reviewer quality in providing feedback and predicting paper acceptance
+CLM-025: Multiple prompts elicit more complete and nuanced LLM outputs for ethical review tasks than single prompts
+CLM-030: Specialized fine-tuning on peer review data overcomes LLM tendency toward overly favorable assessments
+CLM-031: Targeted question prompting elicits substantially better LLM performance than open-ended review generation",Reviewed
+QUE-024,How has CONSORT reporting quality changed over time across medical disciplines and what LLM approaches can evaluate it at scale?,"""In this paper, we leverage LLMs to evaluate CONSORT reporting in RCT publications at scale. We first validate our approach on the CONSORT-TM dataset Kilicoglu et al. [2021] with expert review, then analyze reporting trends across 21,041 RCTs from 1966-2024."" (Srinivasan et al., 2025, p. 2)",srinivasanEvaluatingReportingQuality2025a,"CLM-017: LLMs can achieve state-of-the-art CONSORT compliance assessment performance through zero-shot prompting at scale
+CLM-018: LLMs can assess clinical trial reporting guideline adherence with acceptable accuracy approaching 90%
+CLM-019: LLMs can help automate appraisal of medical literature for reporting standard compliance
+CLM-028: RCT reporting quality has improved substantially over decades but critical methodological gaps persist across all disciplines",Reviewed
+QUE-025,How well do LLM-generated peer reviews overlap with human reviewer feedback on research papers?,"""In this work, we present the first large-scale systematic analysis characterizing the potential reliability and credibility of leveraging LLM for generating scientific feedback."" (Liang et al., 2024, p. 2)",liangCanLargeLanguage2024a,"CLM-001: A structured protocol for integrating LLMs into systematic reviews must specify rationale, model selection, prompt engineering, human verification procedures, and reporting standards
+CLM-003: AI tools can augment IRB decision-making and improve review efficiency but cannot replace human oversight
+CLM-010: General-purpose LLMs produce overly positive peer review recommendations that do not reflect human reviewer distributions
+CLM-013: LLM review quality is comparable to human review quality when provided with sufficient contextual information
+CLM-014: LLM-based peer review agents equipped with memory and persona modules can match or exceed human reviewer quality in providing feedback and predicting paper acceptance
+CLM-020: LLMs cannot reliably identify scientific paper limitations at the level of human expert reviewers
+CLM-030: Specialized fine-tuning on peer review data overcomes LLM tendency toward overly favorable assessments
+CLM-031: Targeted question prompting elicits substantially better LLM performance than open-ended review generation",Reviewed
+QUE-026,Is LLM a reliable reviewer for automatic paper reviewing tasks?,"""can LLM be a qualified and reliable automatic reviewer?"" (Zhou et al., 2024, p. 9340)",zhouLLMReliableReviewer2024,"CLM-006: Current LLMs are not yet qualified as reliable automatic reviewers for scientific papers
+CLM-009: Facet-based LLM re-ranking is critical for identifying the most relevant papers for novelty evaluation
+CLM-014: LLM-based peer review agents equipped with memory and persona modules can match or exceed human reviewer quality in providing feedback and predicting paper acceptance
+CLM-020: LLMs cannot reliably identify scientific paper limitations at the level of human expert reviewers
+CLM-022: LLMs show promise for targeted reviewing subtasks but are not yet capable of functioning as standalone peer reviewers
+CLM-023: More capable GPT-class LLMs can detect quotation errors in scientific papers without fine-tuning but performance is imperfect and context-dependent
+CLM-024: Multi-agent LLM systems produce more specific and helpful scientific paper feedback than single-agent approaches
+CLM-025: Multiple prompts elicit more complete and nuanced LLM outputs for ethical review tasks than single prompts
+CLM-029: Reasoning LLMs substantially outperform non-reasoning models at identifying critical scientific errors in papers and are viable as manuscript quality checkers",Reviewed
+QUE-027,What is the optimal input format for LLM-based research quality assessment?,"""RQ1: What is the optimal input for ChatGPT post-publication research quality assessment: full text, abstract, or title only?"" (Thelwall, 2025, p. 9)",thelwallEvaluatingResearchQuality2024,"CLM-002: Abstracts are the optimal input for LLM-based research quality assessment outperforming full text
+CLM-014: LLM-based peer review agents equipped with memory and persona modules can match or exceed human reviewer quality in providing feedback and predicting paper acceptance",Reviewed

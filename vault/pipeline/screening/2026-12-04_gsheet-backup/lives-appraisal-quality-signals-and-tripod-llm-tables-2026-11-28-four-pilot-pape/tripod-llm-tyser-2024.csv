@@ -1,0 +1,43 @@
+Item number,Item,Rating,Evidence,JP agrees (yes/no),JP note
+1,Title,✅,"Fully reported. ""AI-Driven Review Systems: Evaluating LLMs in Scalable and Bias-Aware Academic Reviews"" PDF p. 1 [S-19]"
+2,Abstract,➖,"Assessed separately under the TRIPOD-LLM abstract extension, not scored here."
+3a,Background: context + rationale,✅,"Fully reported. ""The academic community acknowledges the acute need for having foundation models assist reviewing of papers at scale (Liu and Shah 2023; Robertson 2023; Petrescu and Krishen 2022; Schulz et ..."" PDF p. 1 [S-20]"
+3b,Background: target population,✅,"Fully reported. ""Researchers and authors may upload their work to instantly receive peer-review feedback at any point in the writing process. It aims to address the inherent delays and variability in ..."" PDF p. 2 [S-21]"
+4,Objectives,✅,"Fully reported. ""Our key contributions are: 1. Three AI review systems: (i) OpenReviewer for automatic peer review with LLMs; (ii) Papers with Reviews an online paper review platform; and (iii) Reviewer ..."" PDF p. 2 [S-22]"
+5a,Data sources,⚠️,"Partly reported. ""To evaluate the quality of the LLM-generated reviews, five expert evaluators were provided with 150 papers together with two anonymous reviews for each paper. Each paper was randomly ..."" PDF p. 4 [S-23]"
+5b,Data points + distribution,⚠️,"Partly reported. ""Table 3: Number of papers collected by venue, with open reviews. Source Number of Papers ICLR 2024 7404 ICLR 2023 4955 NeurIPS 2023 12345 NeurIPS 2022 10411"" PDF p. 10 [S-24]"
+5c,Date range of data,⚠️,"Partly reported. ""Table 3: Number of papers collected by venue, with open reviews. Source Number of Papers ICLR 2024 7404 ICLR 2023 4955 NeurIPS 2023 12345 NeurIPS 2022 10411"" PDF p. 10 [S-25]"
+5d,Pre-processing / quality checks,⚠️,"Partly reported. ""We perform data augmentation, hyperparameter tuning, and bias correction. We construct multiple augmented datasets to enhance the diversity and robustness of the training process."" PDF p. 38 [S-26]"
+5e,Missing / imbalanced data,❌,Not reported. Neon rates this not-reported with high confidence (one rater). [S-27]
+6a,LLM name + version,⚠️,"Partly reported. ""Each paper was randomly assigned two reviewers from the list of five potential reviewers: Human, GPT-4 (Turbo-2024-04-09), Claude 3 Opus, Gemini Pro (Bard), and Command R+."" PDF p. 4 [S-28]"
+6b,Development process,⚠️,"Partly reported. ""We experimented with three open weight LLMs: Gemma-2-9b-it, Llama-3.1-8b, and Mistral-Nemo-Instruct-2407. We quantize these models into 4 bits. We perform data augmentation, hyperparameter ..."" PDF p. 38 [S-29]"
+6c,Inference settings / prompting,⚠️,"Partly reported. ""Inference. We optimize sequence lengths between 512 to 8192, with increments of 512, and batch size between values of 2, 4, and 8. These are applied to all three quantized models for a ..."" PDF p. 38 [S-30]"
+6d,Output,⚠️,"Partly reported. ""We use GPT-4 to extract points of summaries of human and LLM reviews. We use GPT-4 function calling to get structured responses of points and avoid spurious text."" PDF p. 6 [S-31]"
+6e,Classification thresholds,⚠️,"Partly reported. ""One paper that the LLM accepted with a score of at least 7 was rejected by the average of the human reviewers with a score of at most 3. Four papers that the LLM rejected with a score of at ..."" PDF p. 14 [S-32]"
+7a,Quality metrics,⚠️,"Partly reported. ""This work quantifies and ranks reviewers based on observed match outcomes using a win matrix, Bradley-Terry (BT) model coefficients, and logistic regression. The win matrix represents the ..."" PDF p. 4 [S-33]"
+7b,Relevance to downstream use,✅,"Fully reported. ""Our work introduces a live, dynamic source of review evaluation and utilizes human preferences as a direct metric, aiming to reflect real-world academic review evaluation more accurately ..."" PDF p. 4 [S-34]"
+7c,Outcome definition,✅,"Fully reported. ""Considering the average human review rating as ground truth, we analyze false positives and negatives. We consider the LLM’s two types of errors: accepting a paper rejected by human ..."" PDF p. 14 [S-35]"
+7d,Subjective interpretation,⚠️,"Partly reported. ""For instance, models may exhibit position bias, favoring the first option presented, or verbosity bias, where longer, more detailed responses are preferred irrespective of quality (Liu et ..."" PDF p. 5 [S-36]"
+7e,Comparison,✅,"Fully reported. ""Each paper was randomly assigned two reviewers from the list of five potential reviewers: Human, GPT-4 (Turbo-2024-04-09), Claude 3 Opus, Gemini Pro (Bard), and Command R+. The human ..."" PDF p. 4 [S-37]"
+8a,Annotation guidelines,⚠️,"Partly reported. ""The evaluation is on a scale of 0-5 (0 being the worst, five the best). For the third question, a score of 0 indicates a content-free review."" PDF p. 14 [S-38]"
+8b,Annotators + IAA,⚠️,"Partly reported. ""To evaluate the quality of the LLM-generated reviews, five expert evaluators were provided with 150 papers together with two anonymous reviews for each paper."" PDF p. 4 [S-39]"
+8c,Annotator background,⚠️,"Partly reported. ""To evaluate the quality of the LLM-generated reviews, five expert evaluators were provided with 150 papers together with two anonymous reviews for each paper."" PDF p. 4 [S-40]"
+9a,Prompt design,⚠️,"Partly reported. ""The LLM is set to play different roles: program chair (PC), senior area chair (SAC), area chair (AC), and reviewers (R). The human editorial process is simulated given corresponding prompts ..."" PDF p. 30 [S-41]"
+9b,Prompt-development data,❌,Not reported. Neon rates this not-reported with high confidence (one rater). [S-42]
+10,Summarization,❌,Not reported. Neon reported low confidence (not-reported); the fallback rater Sol rates this not-reported. [S-43]
+11,Instruction tuning / alignment,⚠️,"Partly reported. ""Our fine-tuned model is adapted to address these biases by training on a curated dataset and incorporating a series of alignment techniques."" PDF p. 5 [S-44]"
+12,Compute,❌,Not reported. Neon rates this not-reported with high confidence (one rater). [S-45]
+13,Ethical approval,❌,Not reported. Neon rates this not-reported with high confidence (one rater). [S-46]
+14a,Funding,❌,Not reported. Neon rates this not-reported with high confidence (one rater). [S-47]
+14b,Conflicts of interest,❌,Not reported. Neon rates this not-reported with high confidence (one rater). [S-48]
+14c,Protocol,❌,Not reported. Neon rates this not-reported with high confidence (one rater). [S-49]
+14d,Registration,❌,Not reported. Neon rates this not-reported with high confidence (one rater). [S-50]
+14e,Data availability,⚠️,"Partly reported. ""We review arXiv papers and make the reviews and scores publicly available online."" PDF p. 2 [S-51]"
+14f,Code availability,⚠️,"Partly reported. ""The supplementary materials consist of 20 Appendices including dataset details, user interface and feedback, prompts, example papers, review questions and scores, evaluation results, and ..."" PDF p. 2 [S-52]"
+15,Patient/public involvement,⚠️,"Partly reported. ""User feedback is used to assess the quality and trustworthiness of the automated feedback and to continually improve the system design. We collect feedback from users in Papers with Reviews."" PDF p. 7 [S-53]"
+16a,Flow of data,❌,Not reported. Neon rates this not-reported with high confidence (one rater). [S-54]
+16b,Characteristics,⚠️,"Partly reported. ""Table 3: Number of papers collected by venue, with open reviews. Source Number of Papers ICLR 2024 7404 ICLR 2023 4955 NeurIPS 2023 12345 NeurIPS 2022 10411"" PDF p. 10 [S-55]"
+16c,Distribution comparison,❌,Not reported. Neon rates this not-reported with high confidence (one rater). [S-56]
+16d,N per analysis,⚠️,"Partly reported. ""To evaluate the quality of the LLM-generated reviews, five expert evaluators were provided with 150 papers together with two anonymous reviews for each paper."" PDF p. 4 [S-57]"
+17,Performance,per-EVD,Reported per EVD; see each EVD node of this paper.
+18,LLM updating,❌,Not reported. Neon rates this not-reported with high confidence (one rater). [S-58]

@@ -117,11 +117,13 @@ def excerpt_note(keep): return '' if not keep else '\nThis PDF is an excerpt. It
 
 
 def find_supplements(pdf):
-    """Supplementary files next to a PDF: '<name> - supplement*.pdf' or '<name> - appendix*.pdf' in the same folder."""
+    """Supplementary files of a PDF: '<name> - supplement*.pdf' or '<name> - appendix*.pdf' in the same folder, and the PDFs in the folder '<name> - Supplementary'."""
     pdf = Path(pdf); out = []
     for x in sorted(pdf.parent.glob('*.pdf')):
         n = x.stem.lower()
         if x != pdf and any(n.startswith(pdf.stem.lower() + ' - ' + w) for w in ('supplement', 'appendix', 'supplementary')): out.append(x)
+    sd = pdf.parent / f'{pdf.stem} - Supplementary'   # the folder find_supp_mat.py fills ("Author - Year - Supplementary - n.pdf"); only its PDFs are read, other files stay as they are
+    if sd.is_dir(): out += sorted(f for f in sd.glob('*.pdf') if not f.name.startswith('.'))
     return out
 
 

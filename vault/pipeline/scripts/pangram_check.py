@@ -31,28 +31,26 @@ import fitz  # PyMuPDF
 from pangram import Pangram
 
 VAULT = Path(__file__).resolve().parents[3]
-PDF_DIR = VAULT / "sysrev" / "dgraph" / "source" / "pdfs"
+PDF_DIR = VAULT / "sysrev" / "dgraph" / "source" / "pdfs" / "seed-papers"
 MODEL = "pangram-4"
 
 # citekey -> (SRC node id, PDF filename)
 TARGETS = {
-    "robertsComparativeStudyChatGPT2023": {"src_id": "SRC-012", "pdf": "Roberts et al. 2023 - Comparative study of ChatGPT and human evaluators.pdf"},
+    "robertsComparativeStudyChatGPT2023": {"src_id": "SRC-012", "pdf": "Roberts et al. - 2023 - Comparative study of ChatGPT and human evaluators on the assessment of medical literature according.pdf"},
     "shahidLiteratureGroundedNoveltyAssessment2025": {"src_id": "SRC-014", "pdf": "Archive - superseded versions/Archive - Shahid et al. - 2025.pdf"},
     "akyonEvaluatingCapabilitiesGenerative2024": {"src_id": "SRC-001", "pdf": "Akyon et al. - 2024 - Evaluating the capabilities of generative AI tools in understanding medical papers Qualitative stud.pdf"},
     "alharbiAutomatedAssessmentReporting2024": {"src_id": "SRC-002", "pdf": "Alharbi and Asiri - 2024 - Automated Assessment of Reporting Completeness in Orthodontic Research Using LLMs An Observational.pdf"},
     "bougieGenerativeAdversarialReviews2024a": {"src_id": "SRC-003", "pdf": "Bougie et al. - 2024 - Generative Adversarial Reviews.pdf"},
     "darcyMARGMultiAgentReview2024": {"src_id": "SRC-004", "pdf": "D'Arcy et al. - 2024 - MARG Multi-Agent Review Generation for Scientific Papers.pdf"},
-    "hasanIntegratingLargeLanguage2024": {"src_id": "SRC-005", "pdf": "Hasan et al_2024_Integrating large language models in systematic reviews.pdf"},
+    "hasanIntegratingLargeLanguage2024": {"src_id": "SRC-005", "pdf": "Hasan et al. - 2024 - Integrating large language models in systematic reviews a framework and case study using ROBINS-I.pdf"},
     "huntington-kleinLLMsActRepositories2024": {"src_id": "SRC-006", "pdf": "Archive - superseded versions/Archive - Huntington-Klein and Murray - 2024.pdf"},
     "idahlOpenReviewerSpecializedLarge2025": {"src_id": "SRC-007", "pdf": "Idahl and Ahmadi - 2025 - OpenReviewer A Specialized LLM.pdf"},
-    "leucutaRiskBiasAssessment2025": {"src_id": "SRC-008", "pdf": "Leucuta et al. 2025 - Risk of Bias Assessment of Diagnositic Accuracy Studies.pdf"},
+    "leucutaRiskBiasAssessment2025": {"src_id": "SRC-008", "pdf": "Leucuta et al. - 2025 - Risk of Bias Assessment of Diagnostic Accuracy Studies Using QUADAS 2 by Large Language Models.pdf"},
     "liangCanLargeLanguage2024a": {"src_id": "SRC-009", "pdf": "Liang et al. - 2024 - Can Large Language Models Provide Useful Feedback on Research Papers A Large-Scale Empirical Analys.pdf"},
     "liuReviewerGPTExploratoryStudy2023": {"src_id": "SRC-010", "pdf": "Liu and Shah - 2023 - ReviewerGPT An Exploratory Study on Using Large Language Models for Paper Reviewing.pdf"},
     "louAAAR10AssessingAIs2025": {"src_id": "SRC-011", "pdf": "Lou et al. - 2025 - AAAR-1.0 Assessing AI's Potential to Assist Resea.pdf"},
     "sarolAssessingCitationIntegrity2024": {"src_id": "SRC-013", "pdf": "Sarol et al. - 2024 - Assessing citation integrity.pdf"},
     "sonWhenAICoScientists2025": {"src_id": "SRC-015", "pdf": "Son et al. - 2025 - When AI Co-Scientists Fail SPOT-a Benchmark for Automated Verification of Scientific Research.pdf"},
-    "sridharanAssessingDecisionMakingCapabilities2024": {"src_id": "SRC-016", "pdf": "Sridharan and Sivaramakrishnan - 2024 - Assessing the Decision-Making Capabilities of AI.pdf"},
-    "sridharanLeveragingArtificialIntelligence2025": {"src_id": "SRC-017", "pdf": "Sridharan and Sivaramakrishnan - 2024 - Leveraging artificial intelligence.pdf"},
     "srinivasanEvaluatingReportingQuality2025a": {"src_id": "SRC-018", "pdf": "Srinivasan et al. - 2025 - Evaluating the reporting quality of 21,041 randomized controlled trial articles.pdf"},
     "thelwallEvaluatingResearchQuality2024": {"src_id": "SRC-019", "pdf": "Archive - superseded versions/Archive - Thelwall - 2024.pdf"},
     "tyserAIDrivenReviewSystems2024": {"src_id": "SRC-020", "pdf": "Tyser et al. - 2024 - AI-Driven Review Systems Evaluating LLMs in Scalable and Bias-Aware Academic Reviews.pdf"},
@@ -62,7 +60,7 @@ TARGETS = {
     "xuCanLLMsIdentify2025": {"src_id": "SRC-024", "pdf": "Archive - superseded versions/Archive - Xu et al. - 2025.pdf"},
     "zhangDetectingReferenceErrors2024": {"src_id": "SRC-025", "pdf": "Zhang and Abernethy - 2024 - Detecting Reference Errors in Scientific Literature with Large Language Models.pdf"},
     "zhangReviewingScientificPapers2025a": {"src_id": "SRC-026", "pdf": "Zhang and Abernethy - 2025 - Reviewing Scientific Papers for Critical Problems With Reasoning LLMs Baseline Approaches and Autom.pdf"},
-    "zhouLLMReliableReviewer2024": {"src_id": "SRC-027", "pdf": "Zhou - Is LLM a Reliable Reviewer A Comprehensive Evalua.pdf"},
+    "zhouLLMReliableReviewer2024": {"src_id": "SRC-027", "pdf": "Zhou et al. - 2024 - Is LLM a Reliable Reviewer A Comprehensive Evaluation of LLM on Automatic Paper Reviewing Tasks.pdf"},
 }
 
 

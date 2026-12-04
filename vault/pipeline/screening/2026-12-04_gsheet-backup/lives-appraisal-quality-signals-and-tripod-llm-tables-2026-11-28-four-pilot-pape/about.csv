@@ -1,0 +1,8 @@
+Key,What it says
+What this is,"The three tables that an SRC page carries, generated for the four pilot papers on 2026-11-28 (12 tabs: Quality appraisal, TRIPOD-LLM and Quality signals for each paper). Nothing here is in the vault or the LIVES app yet."
+Quality appraisal and TRIPOD-LLM,"Rated by the models in the 27 Nov run (one Neon rater with a Sol fallback), not the new two-rater setting. Quotes and printed page numbers are in the Evidence column; S-keys such as [S-07] match across the three tabs of one paper."
+Quality signals,"Quality appraisal (11 rows) and TRIPOD-LLM (8 rows) values are copied unchanged. Prompt Engineering is a rule on TRIPOD 9a and 6c: Level 1 none, Level 2 some, Level 3 extensive. Seven rows were rated by the models. Live-link, FAIR and statistics rows come from scripts."
+Caution,Sample Size Justification still shows the old power-analysis value. Nothing here has been checked by a person.
+Live links,"Links were opened on 2026-11-28 (code, dataset, registration or protocol). A paper with no such link in its main text shows ""No link in the paper""."
+Your columns,"The two yellow columns (JP agrees, JP note) are yours; the script never overwrites them."
+Source,"pipeline/scripts/signals_table_to_gsheet.py; table code src_sections.py (quality_table, tripod_table, signals_table)"

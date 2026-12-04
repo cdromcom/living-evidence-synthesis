@@ -1,0 +1,65 @@
+# Setup (do this first)
+
+Nearly every script in `pipeline/scripts/` assumes the folder layout, accounts, keys and browser settings below. If one of them is missing, scripts fail partway through a run (a missing key stops a batch after it has started; a missing folder makes a script scan nothing). Finish this page before running anything else. Written 2026-12-04 from the setup used on JP's Mac.
+
+## 1. Folder layout
+
+Scripts build paths from your home folder (`Path.home()`), so you can use any user name, but the folders must have these names.
+
+| Folder | Purpose |
+| --- | --- |
+| `~/Documents/living-synthesis/` | The vault: this repo's `vault/` folder. Contains `pipeline/` (code, docs, config) and `sysrev/dgraph/` (discourse-graph pages). Set `LIVES_VAULT` to use another location. |
+| `~/Documents/living-synthesis/sysrev/dgraph/source/pdfs/seed-papers/` | Study report PDFs for the seed papers. |
+| `~/Documents/living-synthesis/sysrev/dgraph/source/pdfs/off-shoot-papers/` | Study report PDFs for papers found by the searches. A folder `<report name> - Supplementary` beside a report holds its supplementary files. |
+| `~/Documents/living-synthesis/sysrev/dgraph/source/pdfs/archived-db2023/` | Reports set aside after screening. Scripts skip this folder. |
+| `~/.cache/lives-bench/` | Working files that are not committed: `screening/` (lists, state, results), `models/`, and the virtual environments `venv-embed`, `venv-howfairis`, `venv-tables`. Safe to rebuild, slow to rebuild. |
+| `~/.config/lives-ai-raters/.env` | API keys, one `NAME=value` per line. Never commit this file. |
+
+PDFs are never committed to the repository. Keep them in the folders above only.
+
+## 2. Software
+
+- Python 3.12 or newer, `pip install -r pipeline/requirements.txt` (PyMuPDF must be version 2.2 with `pymupdf-layout`; version 1.27 finds half as many table values).
+- Screening by embeddings needs its own virtual environment: `python3 -m venv ~/.cache/lives-bench/venv-embed` and `pip install -r pipeline/requirements-screening.txt` (a Mac with 24 GB was used).
+- `gh` (GitHub command line), signed in with `gh auth login`. Supplementary-file downloads from GitHub use it, because anonymous access allows 60 requests an hour.
+- `poppler` (`brew install poppler`) for `pdftoppm`.
+- Run `python3 pipeline/scripts/selftest.py` after installing. It should pass.
+
+## 3. Accounts and keys
+
+Put these in `~/.config/lives-ai-raters/.env`. Only the first block is needed for searching and screening; the rest are needed for rating and quality signals.
+
+| Key | Used for |
+| --- | --- |
+| `OPENALEX_API_KEY`, `UNPAYWALL_EMAIL`, `ARXIV_CONTACT`, `SEMANTIC_SCHOLAR_API_KEY` | Finding papers, open-access PDFs, citation data. The two contact values are your own email address, sent to those services. |
+| `ANTHROPIC_API_KEY` | Screening and extraction with Claude. The pipeline uses the batch interface only. |
+| `OPENAI_API_KEY`, `GEMINI_API_KEY`, `PERPLEXITY_API_KEY`, `LIQUID_API_KEY`, `BASETEN_API_KEY`, `SUBQ_API_KEY`, `TYPESAFE_API_KEY`, `TINKER_API_KEY` | Second and third raters and the decision models. |
+| `PANGRAM_API_KEY` | AI-generated text check. |
+| `SERP_API_Key`, `SCHOLARDATA_API_URL` | Optional search helpers. |
+
+Other accounts: Elicit and Undermind (weekly candidate searches), Google (Drive and Sheets for the review sheets), GitHub (this repository), Zotero (optional, `~/Zotero`).
+
+## 4. Google files
+
+Several scripts contain the Google Sheet and Drive folder ids used by JP's project (the hackathon sheet, the screening sheet, the Drive backup folders). Copy the sheets to your own Drive and replace those ids before running any `*_to_gsheet.py` script, or the scripts write to JP's files and fail on yours. This part is still being cleaned up.
+
+## 5. Mac and browser settings (for `find_supp_mat.py`)
+
+The supplementary-file download opens publisher pages in a browser and clicks download links. It was built and tested with Brave on macOS. Chrome should work with the same settings (the page names differ: `chrome://settings/content/automaticDownloads` instead of `brave://settings/content/automaticDownloads`). Edge or Firefox are untested.
+
+1. Install the Claude in Chrome extension in the browser you will use and sign in.
+2. Turn off "Ask where to save each file before downloading" in the browser's download settings. A Save As window blocks the automation.
+3. Allow automatic downloads for the publisher sites. The file `~/.cache/lives-bench/screening/supp_mat/brave_allowed_download_sites.txt` (created by `find_supp_mat.py`) lists the sites JP allowed (Springer, Nature, Wiley, Elsevier, Cell, MDPI, Frontiers, OUP, Cambridge, JAMA, GitHub, Zenodo, OSF and others). Add each one under Settings, Privacy, Site settings, Automatic downloads.
+4. Downloads land in the last folder you used. Set `~/Downloads` as the download folder; `find_supp_mat.py take N` moves new files into the right supplementary folder by their creation time.
+5. macOS only: the script uses `osascript` to read and close browser tabs, `open -na` to open windows, and the Trash for removed files. On Linux or Windows replace those calls first.
+6. The first time `osascript` talks to the browser, macOS asks for permission. Allow it.
+
+Run `python3 pipeline/scripts/find_supp_mat.py start` and answer its questions; it prints the next step after every command.
+
+## 6. Weekly update (macOS launch agents)
+
+`pipeline/config/edu.lives.candidate-update.plist` runs the weekly candidate update. Copy it to `~/Library/LaunchAgents/` and edit the paths. Skip it if you run the update by hand.
+
+## 7. What is not in this repository
+
+PDFs, API keys, the `~/.cache/lives-bench/` working files, and run folders that JP has not validated yet. Abstracts and labels are included.

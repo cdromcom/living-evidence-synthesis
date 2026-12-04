@@ -1,0 +1,274 @@
+"Vault data (read-only mirror; edit the markdown, not here)",,,,,,,JP accuracy judgment
+ID,Claim,QUE ids,Supporting EVD titles,Key papers,Truth value,Status,Claim accurate?,Notes
+CLM-001,"A structured protocol for integrating LLMs into systematic reviews must specify rationale, model selection, prompt engineering, human verification procedures, and reporting standards","QUE-001
+QUE-004
+QUE-017
+QUE-020
+QUE-021
+QUE-022
+QUE-023
+QUE-025",EVD-027: GPT-4 achieved 61% raw percent agreement with Cochrane reviewers on ROBINS-I overall risk of bias with Kendall coefficient of 0.35,hasanIntegratingLargeLanguage2024,0.5,Reviewed
+CLM-002,Abstracts are the optimal input for LLM-based research quality assessment outperforming full text,QUE-027,"EVD-019: Full text input produced lower Spearman correlations than abstracts for all three ChatGPT models tested
+EVD-040: GPT-4o abstracts achieved Spearman r=0.67 with human quality scores on 51 information science articles the highest reported",thelwallEvaluatingResearchQuality2024,0.5,Reviewed
+CLM-003,AI tools can augment IRB decision-making and improve review efficiency but cannot replace human oversight,"QUE-001
+QUE-004
+QUE-010
+QUE-017
+QUE-021
+QUE-022
+QUE-023
+QUE-025","EVD-003: AI platforms drafted SOPs covering fundamental sections with variations across platforms
+EVD-005: All AI platforms failed to address post-trial herbal medicine access in case study 10
+EVD-006: All four LLMs answered all seven IRB ethics case queries with homogeneous responses
+EVD-007: All four LLMs included fundamental ICD elements for all seven case scenarios
+EVD-055: LLMs performed suboptimally identifying placebo arm suitability and risk mitigation in single prompt
+EVD-061: None of three AI platforms recognized quorum requirement for initial proposal review
+EVD-077: Three AI platforms responded correctly to all 10 IRB case study queries","sridharanAssessingDecisionMakingCapabilities2024
+sridharanLeveragingArtificialIntelligence2025",0.5,Reviewed
+CLM-004,Citation quotation errors are subtle and currently challenging for NLP models to identify automatically,"QUE-006
+QUE-007
+QUE-008
+QUE-009
+QUE-014
+QUE-015
+QUE-016","EVD-001: 39.18% of 3063 annotated biomedical citation instances contained accuracy errors
+EVD-008: Best NLP model MultiVerS top-20 achieved micro-F1 0.59 and macro-F1 0.52 on citation accuracy classification
+EVD-029: GPT-4 achieved F1 0.80 for accurate citations but only 0.09 for not-accurate citations
+EVD-048: Inter-annotator agreement on citation accuracy labels was only kappa 0.18-0.31 in annotation phases 1-2",sarolAssessingCitationIntegrity2024,0.5,Reviewed
+CLM-005,Combining human reviewer knowledge with LLM-generated method summaries improves automated novelty prediction beyond either source alone,QUE-003,"EVD-070: Ours-SciBERT with combined human and LLM knowledge achieved F1=0.83 and accuracy=0.84 on method novelty prediction
+EVD-076: Removing the knowledge-guided module from the novelty prediction model dropped accuracy from 0.84 to 0.74",wuAutomatedNoveltyEvaluationa,0.5,Initial AI draft
+CLM-006,Current LLMs are not yet qualified as reliable automatic reviewers for scientific papers,"QUE-003
+QUE-006
+QUE-007
+QUE-008
+QUE-011
+QUE-013
+QUE-016
+QUE-018
+QUE-026","EVD-015: Claude Opus achieved highest ReviewCritique F1 of 21.99% on AAAR across 11376 review segments
+EVD-025: GPT-3.5 achieved Pearson r=0.651 in predicting review aspect scores when given the human-written review
+EVD-035: GPT-4 RR-MCQ macro accuracy was 0.276 and micro accuracy 0.710 on 196 review-revision multiple choice questions
+EVD-044: Human review weakness diversity ITF-IDF was 7.69 while best LLM GPT-4o scored only 5.95 on AAAR PaperWeakness task
+EVD-064: o3-mini achieved best F1 of 47.98% on AAAR EqInfer barely above the 40% all-positive baseline","zhouLLMReliableReviewer2024
+louAAAR10AssessingAIs2025",0.5,Reviewed
+CLM-007,Current LLMs fall far short of requirements for dependable AI-assisted academic error verification,"QUE-006
+QUE-008
+QUE-014
+QUE-015
+QUE-016","EVD-049: LLM confidence approaches zero across 498 model-instance SPOT evaluations with only 2 full-confidence cases
+EVD-062: o3 achieved 62.6% pass@4 on equation-proof errors while scoring near 0% on figure duplication
+EVD-063: o3 achieved best SPOT performance with 6.1% precision 21.1% recall and 37.8% pass@4",sonWhenAICoScientists2025,0.5,Reviewed
+CLM-008,Expert-annotated in-context examples significantly improve LLM novelty classification accuracy over zero-shot and prompt-optimized baselines,QUE-002,"EVD-004: AI Scientist achieved accuracy 0.47 F1 0.44 kappa 0.05 on same novelty evaluation test set
+EVD-046: Idea Novelty Checker achieved accuracy 0.81 F1 0.79 Cohen kappa 0.59 outperforming baselines on expert-annotated dataset
+EVD-075: Swapping the facet-based RankGPT re-ranker for a general-relevance RankGPT dropped not-novel prediction accuracy from 89.66% to 13.79%",shahidLiteratureGroundedNoveltyAssessment2025,0.5,Reviewed
+CLM-009,Facet-based LLM re-ranking is critical for identifying the most relevant papers for novelty evaluation,"QUE-003
+QUE-007
+QUE-011
+QUE-013
+QUE-015
+QUE-018
+QUE-026","EVD-004: AI Scientist achieved accuracy 0.47 F1 0.44 kappa 0.05 on same novelty evaluation test set
+EVD-046: Idea Novelty Checker achieved accuracy 0.81 F1 0.79 Cohen kappa 0.59 outperforming baselines on expert-annotated dataset
+EVD-075: Swapping the facet-based RankGPT re-ranker for a general-relevance RankGPT dropped not-novel prediction accuracy from 89.66% to 13.79%",shahidLiteratureGroundedNoveltyAssessment2025,0.5,Reviewed
+CLM-010,General-purpose LLMs produce overly positive peer review recommendations that do not reflect human reviewer distributions,"QUE-001
+QUE-004
+QUE-017
+QUE-021
+QUE-022
+QUE-023
+QUE-025","EVD-025: GPT-3.5 achieved Pearson r=0.651 in predicting review aspect scores when given the human-written review
+EVD-035: GPT-4 RR-MCQ macro accuracy was 0.276 and micro accuracy 0.710 on 196 review-revision multiple choice questions
+EVD-067: OpenReviewer average recommendation was 5.4 matching human reviewers while GPT-4o averaged 7.7 on 400 NeurIPS and ICLR papers
+EVD-068: OpenReviewer matched at least one human reviewer recommendation in 55.5% of 400 test papers vs 23.8% for GPT-4o
+EVD-069: OpenReviewer won against GPT-4o in 60% and against Llama-3.1-70B in 76% of LLM-as-judge preference evaluations","idahlOpenReviewerSpecializedLarge2025
+zhouLLMReliableReviewer2024",0.5,Initial AI draft
+CLM-011,Human-AI collaboration outperforms individual LLMs and can match or exceed human rater accuracy for evidence appraisal tasks,QUE-010,"EVD-016: Combined LLMs with consistency approach reached 75-88 percent accuracy for PRISMA while deferring 4-74 percent of ratings
+EVD-032: GPT-4 cost approximately 100x more than Mixtral-8x22B per 100 papers in evidence appraisal
+EVD-043: Human inter-rater reliability dropped from 91 percent on PRISMA to 57 percent on PRECIS-2
+EVD-045: Human-AI collaboration achieved up to 96 percent accuracy for PRISMA and 95 percent for AMSTAR surpassing individual human raters
+EVD-047: Individual LLM accuracy ranged 63-70 percent for PRISMA and 53-74 percent for AMSTAR versus 89 percent for humans
+EVD-060: Median quote similarity with original full text was 99 percent across LLM extracted quotes",woelfleBenchmarkingHumanAICollaboration2024,0.5,Initial AI draft
+CLM-012,LLM performance on structured checklist tasks varies substantially by item type with simpler factual items showing higher agreement than items requiring methodological judgment,"QUE-010
+QUE-012
+QUE-019","EVD-009: ChatGPT achieved perfect agreement with human raters on 3 of 12 PRISMA checklist items for systematic reviews but significant discrepancy on eligibility criteria (p=0.028)
+EVD-010: ChatGPT achieved perfect agreement with human raters on 6 of 17 CONSORT-A RCT checklist items and significant discrepancy on randomization (p=0.001)
+EVD-023: GPT 3.5-turbo achieved the highest correct answer rate of 66.9% on STROBE checklist questions across 39 medical articles
+EVD-024: GPT 4-0613 achieved the lowest correct answer rate of 44.1% among all tested LLMs on STROBE questions
+EVD-053: LLMs demonstrated systematic reasoning errors in QUADAS-2 patient selection domain including misinterpreting consecutive sampling and case-control design
+EVD-056: LLMs showed lowest accuracy on questions about statistical software used and study funding across all models
+EVD-059: Mean correct QUADAS-2 assessment rate across four LLMs was 72.95% with Grok 3 highest at 77.27% and Gemini 2.0 Flash lowest at 67.27%","alharbiAutomatedAssessmentReporting2024
+leucutaRiskBiasAssessment2025
+akyonEvaluatingCapabilitiesGenerative2024",0.5,Initial AI draft
+CLM-013,LLM review quality is comparable to human review quality when provided with sufficient contextual information,"QUE-001
+QUE-004
+QUE-017
+QUE-021
+QUE-022
+QUE-023
+QUE-025","EVD-002: 57.4% of 308 researchers found GPT-4 feedback helpful and 82.4% found it more beneficial than at least some human reviewers
+EVD-030: GPT-4 commented on research implications 7.27x more than humans and on novelty 10.69x less on ICLR papers
+EVD-033: GPT-4 feedback overlapped 30.85% with individual human reviewers on Nature journals comparable to human-human overlap of 28.58%
+EVD-038: GPT-4 Turbo ranked first in human preference for academic review quality with score 0.558
+EVD-051: LLM review recommendation scores exceeded human scores without area-chair context but matched with it
+EVD-052: LLM reviews scored comparably to human reviews on all three expert evaluation criteria
+EVD-072: Pairwise GPT-4 feedback overlap dropped from 30.85% to 0.43% after shuffling confirming paper-specificity","tyserAIDrivenReviewSystems2024
+liangCanLargeLanguage2024a",0.5,Reviewed
+CLM-014,LLM-based peer review agents equipped with memory and persona modules can match or exceed human reviewer quality in providing feedback and predicting paper acceptance,"QUE-001
+QUE-003
+QUE-004
+QUE-011
+QUE-012
+QUE-013
+QUE-017
+QUE-018
+QUE-021
+QUE-022
+QUE-023
+QUE-025
+QUE-026
+QUE-027","EVD-020: GAR achieved a Bradley-Terry preference score of 0.684 outperforming human reviewers at 0.523 in GPT-4 preference evaluation
+EVD-021: GAR achieved a human-likeness score of 3.89 to 4.02 across three datasets significantly outperforming all LLM baselines
+EVD-022: GAR achieved F1 score of 0.66 on ICLR 23 paper acceptance prediction significantly exceeding human baseline of 0.49",bougieGenerativeAdversarialReviews2024a,0.5,Initial AI draft
+CLM-015,LLM-generated scientific feedback is paper-specific and not merely generic boilerplate,QUE-013,"EVD-002: 57.4% of 308 researchers found GPT-4 feedback helpful and 82.4% found it more beneficial than at least some human reviewers
+EVD-030: GPT-4 commented on research implications 7.27x more than humans and on novelty 10.69x less on ICLR papers
+EVD-033: GPT-4 feedback overlapped 30.85% with individual human reviewers on Nature journals comparable to human-human overlap of 28.58%
+EVD-072: Pairwise GPT-4 feedback overlap dropped from 30.85% to 0.43% after shuffling confirming paper-specificity",liangCanLargeLanguage2024a,0.5,Reviewed
+CLM-016,LLMs achieve moderate accuracy on structured quality appraisal tasks but cannot yet substitute for expert human judgment,QUE-010,"EVD-009: ChatGPT achieved perfect agreement with human raters on 3 of 12 PRISMA checklist items for systematic reviews but significant discrepancy on eligibility criteria (p=0.028)
+EVD-010: ChatGPT achieved perfect agreement with human raters on 6 of 17 CONSORT-A RCT checklist items and significant discrepancy on randomization (p=0.001)
+EVD-023: GPT 3.5-turbo achieved the highest correct answer rate of 66.9% on STROBE checklist questions across 39 medical articles
+EVD-024: GPT 4-0613 achieved the lowest correct answer rate of 44.1% among all tested LLMs on STROBE questions
+EVD-027: GPT-4 achieved 61% raw percent agreement with Cochrane reviewers on ROBINS-I overall risk of bias with Kendall coefficient of 0.35
+EVD-053: LLMs demonstrated systematic reasoning errors in QUADAS-2 patient selection domain including misinterpreting consecutive sampling and case-control design
+EVD-056: LLMs showed lowest accuracy on questions about statistical software used and study funding across all models
+EVD-059: Mean correct QUADAS-2 assessment rate across four LLMs was 72.95% with Grok 3 highest at 77.27% and Gemini 2.0 Flash lowest at 67.27%","akyonEvaluatingCapabilitiesGenerative2024
+alharbiAutomatedAssessmentReporting2024
+hasanIntegratingLargeLanguage2024
+leucutaRiskBiasAssessment2025",0.5,Reviewed
+CLM-017,LLMs can achieve state-of-the-art CONSORT compliance assessment performance through zero-shot prompting at scale,"QUE-010
+QUE-012
+QUE-019
+QUE-024","EVD-017: CONSORT compliance varied from 35.16 percent in pharmacology to 63.35 percent in urology-nephrology
+EVD-042: GPT-4o-mini achieved F1 0.85 precision 0.96 on CONSORT-TM outperforming prior state-of-the-art by over 40 percent
+EVD-071: Overall CONSORT compliance rose from 27.3 percent in 1966-1990 to 56.1 percent in 2010-2024 across 21041 RCTs
+EVD-074: Randomization sequence generation reported in only 9.7 percent and allocation concealment in 15.25 percent of RCTs",srinivasanEvaluatingReportingQuality2025a,0.5,Reviewed
+CLM-018,LLMs can assess clinical trial reporting guideline adherence with acceptable accuracy approaching 90%,"QUE-002
+QUE-018
+QUE-019
+QUE-024","EVD-018: Fine-tuned Llama 2 improved from F1=0.63 (64% accuracy) to F1=0.84 (83% accuracy) on CONSORT guideline questions
+EVD-037: GPT-4 Turbo achieved F1=0.89 and 90% accuracy pooled across 9 CONSORT text questions on held-out clinical trial reports
+EVD-039: GPT-4 Vision identified CONSORT flow diagrams with 100% accuracy but detected missing participant details at only 57% accuracy",wrightsonGPTRCTsUsing2025,0.5,Reviewed
+CLM-019,LLMs can help automate appraisal of medical literature for reporting standard compliance,"QUE-010
+QUE-012
+QUE-019
+QUE-020
+QUE-024","EVD-011: ChatGPT and human evaluators differed by mean 4.92% in overall compliance score on CONSORT-A
+EVD-012: ChatGPT diverged most from humans in the conclusion domain with mean difference 0.764 on CONSORT-A
+EVD-013: ChatGPT-human correlation was weakest in intervention and objective CONSORT-A domains r equals 0.02 and 0.06",robertsComparativeStudyChatGPT2023,0.5,Reviewed
+CLM-020,LLMs cannot reliably identify scientific paper limitations at the level of human expert reviewers,"QUE-002
+QUE-003
+QUE-006
+QUE-007
+QUE-008
+QUE-009
+QUE-011
+QUE-012
+QUE-013
+QUE-014
+QUE-015
+QUE-016
+QUE-018
+QUE-025
+QUE-026","EVD-015: Claude Opus achieved highest ReviewCritique F1 of 21.99% on AAAR across 11376 review segments
+EVD-041: GPT-4o identified 52% coarse accuracy on LimitGen-Syn while human experts achieved 86% and MARG reached 68.1%
+EVD-044: Human review weakness diversity ITF-IDF was 7.69 while best LLM GPT-4o scored only 5.95 on AAAR PaperWeakness task
+EVD-064: o3-mini achieved best F1 of 47.98% on AAAR EqInfer barely above the 40% all-positive baseline
+EVD-073: RAG augmentation improved GPT-4o limitation identification coarse accuracy by 12.2 percentage points on LimitGen-Syn","xuCanLLMsIdentify2025
+louAAAR10AssessingAIs2025",0.5,Initial AI draft
+CLM-021,LLMs do not yet serve as reliable repositories of causal knowledge for confounder selection,QUE-005,"EVD-050: LLM confounder designation was highly inconsistent with Cohen kappa as low as 0.13 across prompt variations
+EVD-054: LLMs designated expert-selected confounders in CDP as confounders at similar rates to variables trimmed from causal diagrams",huntington-kleinLLMsActRepositories2024,0.5,Reviewed
+CLM-022,LLMs show promise for targeted reviewing subtasks but are not yet capable of functioning as standalone peer reviewers,QUE-026,"EVD-028: GPT-4 achieved 86.6% majority-vote accuracy on 119 NeurIPS checklist question-paper pairs
+EVD-031: GPT-4 correctly detected errors in 7 of 13 constructed short CS papers
+EVD-034: GPT-4 made errors in 6 of 10 abstract comparison pairs favoring the inferior abstract",liuReviewerGPTExploratoryStudy2023,0.5,Reviewed
+CLM-023,More capable GPT-class LLMs can detect quotation errors in scientific papers without fine-tuning but performance is imperfect and context-dependent,"QUE-003
+QUE-006
+QUE-007
+QUE-008
+QUE-009
+QUE-011
+QUE-012
+QUE-013
+QUE-014
+QUE-015
+QUE-016
+QUE-018
+QUE-026","EVD-026: GPT-3.5 Turbo accuracy on quotation error detection peaked at 68.0% (title only) and dropped with additional context to 54.0%
+EVD-036: GPT-4 Turbo achieved 70.0% overall accuracy on quotation error detection with title plus abstract plus excerpts",zhangDetectingReferenceErrors2024,0.5,Reviewed
+CLM-024,Multi-agent LLM systems produce more specific and helpful scientific paper feedback than single-agent approaches,"QUE-003
+QUE-006
+QUE-007
+QUE-008
+QUE-011
+QUE-012
+QUE-013
+QUE-015
+QUE-016
+QUE-018
+QUE-026","EVD-041: GPT-4o identified 52% coarse accuracy on LimitGen-Syn while human experts achieved 86% and MARG reached 68.1%
+EVD-057: MARG-S generated 3.7 good comments per paper rated by users compared to 1.7 for single-agent GPT-4 baseline
+EVD-058: MARG-S outperformed all baselines by 6.1 recall points in automated evaluation on ARIES corpus
+EVD-073: RAG augmentation improved GPT-4o limitation identification coarse accuracy by 12.2 percentage points on LimitGen-Syn","darcyMARGMultiAgentReview2024
+xuCanLLMsIdentify2025",0.5,Reviewed
+CLM-025,Multiple prompts elicit more complete and nuanced LLM outputs for ethical review tasks than single prompts,"QUE-001
+QUE-004
+QUE-017
+QUE-021
+QUE-022
+QUE-023
+QUE-026","EVD-006: All four LLMs answered all seven IRB ethics case queries with homogeneous responses
+EVD-007: All four LLMs included fundamental ICD elements for all seven case scenarios
+EVD-055: LLMs performed suboptimally identifying placebo arm suitability and risk mitigation in single prompt",sridharanLeveragingArtificialIntelligence2025,0.5,Reviewed
+CLM-026,Proprietary reasoning models substantially outperform open-source models on scientific error detection,"QUE-006
+QUE-008
+QUE-014
+QUE-015
+QUE-016","EVD-049: LLM confidence approaches zero across 498 model-instance SPOT evaluations with only 2 full-confidence cases
+EVD-062: o3 achieved 62.6% pass@4 on equation-proof errors while scoring near 0% on figure duplication
+EVD-063: o3 achieved best SPOT performance with 6.1% precision 21.1% recall and 37.8% pass@4",sonWhenAICoScientists2025,0.5,Reviewed
+CLM-027,RAG augmentation improves LLM limitation identification by grounding generation in domain-relevant literature,QUE-007,"EVD-041: GPT-4o identified 52% coarse accuracy on LimitGen-Syn while human experts achieved 86% and MARG reached 68.1%
+EVD-073: RAG augmentation improved GPT-4o limitation identification coarse accuracy by 12.2 percentage points on LimitGen-Syn",xuCanLLMsIdentify2025,0.5,Reviewed
+CLM-028,RCT reporting quality has improved substantially over decades but critical methodological gaps persist across all disciplines,QUE-024,"EVD-017: CONSORT compliance varied from 35.16 percent in pharmacology to 63.35 percent in urology-nephrology
+EVD-042: GPT-4o-mini achieved F1 0.85 precision 0.96 on CONSORT-TM outperforming prior state-of-the-art by over 40 percent
+EVD-071: Overall CONSORT compliance rose from 27.3 percent in 1966-1990 to 56.1 percent in 2010-2024 across 21041 RCTs
+EVD-074: Randomization sequence generation reported in only 9.7 percent and allocation concealment in 15.25 percent of RCTs",srinivasanEvaluatingReportingQuality2025a,0.5,Reviewed
+CLM-029,Reasoning LLMs substantially outperform non-reasoning models at identifying critical scientific errors in papers and are viable as manuscript quality checkers,"QUE-003
+QUE-006
+QUE-007
+QUE-008
+QUE-011
+QUE-012
+QUE-013
+QUE-014
+QUE-015
+QUE-016
+QUE-018
+QUE-026","EVD-014: Claude 3.7 Sonnet found no problem in 64.9% of test papers and achieved only 11.0% hit rate as a PDF-based scientific quality checker
+EVD-065: o4-mini achieved 38.0% HR@5 as a scientific paper quality checker at a cost of $0.038 per paper versus o3 at $0.064 per paper
+EVD-066: OpenAI o3 achieved the highest hit rate of 48.2% (PDF) and 50.6% (LaTeX) among all reasoning LLMs tested as scientific paper quality checkers",zhangReviewingScientificPapers2025a,0.5,Reviewed
+CLM-030,Specialized fine-tuning on peer review data overcomes LLM tendency toward overly favorable assessments,"QUE-001
+QUE-004
+QUE-017
+QUE-021
+QUE-022
+QUE-023
+QUE-025","EVD-067: OpenReviewer average recommendation was 5.4 matching human reviewers while GPT-4o averaged 7.7 on 400 NeurIPS and ICLR papers
+EVD-068: OpenReviewer matched at least one human reviewer recommendation in 55.5% of 400 test papers vs 23.8% for GPT-4o
+EVD-069: OpenReviewer won against GPT-4o in 60% and against Llama-3.1-70B in 76% of LLM-as-judge preference evaluations",idahlOpenReviewerSpecializedLarge2025,0.5,Reviewed
+CLM-031,Targeted question prompting elicits substantially better LLM performance than open-ended review generation,"QUE-001
+QUE-004
+QUE-017
+QUE-021
+QUE-022
+QUE-023
+QUE-025","EVD-028: GPT-4 achieved 86.6% majority-vote accuracy on 119 NeurIPS checklist question-paper pairs
+EVD-031: GPT-4 correctly detected errors in 7 of 13 constructed short CS papers
+EVD-034: GPT-4 made errors in 6 of 10 abstract comparison pairs favoring the inferior abstract",liuReviewerGPTExploratoryStudy2023,0.5,Reviewed

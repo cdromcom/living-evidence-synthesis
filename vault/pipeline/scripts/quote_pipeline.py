@@ -31,7 +31,7 @@ from pathlib import Path
 import fitz
 
 VAULT = Path(os.environ.get('LIVES_VAULT') or Path(__file__).resolve().parents[2])   # vault root: LIVES_VAULT, else two folders above pipeline/scripts
-PDFS = VAULT / 'sysrev' / 'dgraph' / 'source' / 'pdfs'
+PDFS = VAULT / 'sysrev' / 'dgraph' / 'source' / 'pdfs' / 'seed-papers'
 ATTACH = VAULT / 'sysrev' / 'dgraph' / 'evidence' / 'Attachments'
 
 # Light pastel highlight colours, as RGB tuples in [0, 1].

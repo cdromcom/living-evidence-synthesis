@@ -47,7 +47,7 @@ Goal: a human can follow every step of a run, see each model's work, and add gro
 
 ## Where the sheets live and how they look (JP, 2026-11-26)
 
-**Drive folder** (private; shared only with JP's collaborator, 2026-11-26): `SysRev LLMApp (LIVES)`, with subfolders `01 Screening`, `02 Pipeline review sheets`, `03 AI raters and quality signals`, `04 Vault review`, `05 AAA Benchmarking` (JP's benchmarking sheets; the folder is shared with JP's one collaborator, so it is no longer owner-only), `06 Screenshots` (added 2026-11-27: full-size screenshots in `06 Screenshots/<run>/<paper>/<kind>/`) and `99 Archive (superseded)`.
+**Drive folder** (private; shared only with JP's collaborator): `SysRev LLMApp (LIVES)`, reorganized 2026-12-04 into `01 - Search and Screening`, `02 - Extraction review sheets`, `03 - Appraisal ratings`, `04 - AI-assisted Appraisal benchmarking`, `05 - Screenshots by run` (full-size screenshots in `05 - Screenshots by run/<run>/<paper>/<kind>/`) and `Z - Archive`. Name new files in hyphenated snake case, general to specific (JP, 2026-12-03), for example `lives-extraction-review-2026-11-27-batch02-woelfle-sarol-bougie-tyser`.
 
 **File names** follow one pattern: `LIVES - <Area> - <YYYY-MM-DD> - <what it is>`. Areas: Screening, Pipeline review (add the batch id), Quality signals, AI rater, Vault review, Archive (replaces the area for superseded sheets and says what superseded it).
 
@@ -70,4 +70,4 @@ A new builder calls `polish(ws, jp_from=..., image_cols=...)` after the rows are
 
 ## Update 2026-11-27 (lean model plan, local aim, tables, verification)
 
-Drive layout (checked 2026-11-27): folder `SysRev LLMApp (LIVES)` has 01 Screening, 02 Pipeline review sheets, 03 AI raters and quality signals, 04 Vault review, 05 AAA Benchmarking, 06 Screenshots (added 2026-11-27), 99 Archive. Name new sheets 'LIVES - <Area> - <date> - <what>'. The verification tab has a last column for the bison-1 shadow score (not in any vote). Regenerated sheets lose the LIVES style menu; paste `apps-script/LivesStyle.gs` into the new sheet.
+Drive layout (reorganized 2026-12-04): see the Drive folder paragraph above. The verification tab has a last column for the bison-1 shadow score (not in any vote). Regenerated sheets lose the LIVES style menu; paste `apps-script/LivesStyle.gs` into the new sheet.

@@ -1,0 +1,9 @@
+Verifier,Items scored (not abstained),Share judged correct,Mean score,Agreement with the majority vote,Items with JP ground truth,Accuracy vs JP,"Precision vs JP (of items it passed, how many JP calls correct)","Recall vs JP (of items JP calls correct, how many it passed)","Specificity vs JP (of items JP calls wrong, how many it failed)"
+GPT-6.2 Sol (foundation model),233,0.8583690987,0.8394308943,0.9348837209,0
+Perplexity Decider 1.3 (decision model),484,0.8636363636,0.8206264412,0.9763948498,0
+"Liquid d1.2-ultra, text (decision model)",479,0.891440501,0.8096862679,0.9934924078,0
+"Liquid d1-ultra OLD, text (decision model, replaced)",0,,,,0
+"Liquid d1.2-ultra, reading screenshots (digit and other screenshot checks)",248,0.8427419355,0.7487678886,0.8540772532,0
+"Baseten bison-1, text (decision model)",468,0.8376068376,0.804928148,0.9333333333,0
+Majority vote of the voting models,466,0.9012875536,,1,0
+Mean score of the voting models (pass at 0.5 or more),484,0.882231405,0.8135433884,0.9892703863,0

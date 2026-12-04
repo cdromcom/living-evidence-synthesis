@@ -1,0 +1,43 @@
+Item number,Item,Rating,Evidence,JP agrees (yes/no),JP note
+1,Title,⚠️,"Partly reported. ""Benchmarking Human–AI collaboration for common evidence appraisal tools ... Benchmarking Human–AI collaboration for common evidence appraisal tools"" [S-19]"
+2,Abstract,➖,"Assessed separately under the TRIPOD-LLM abstract extension, not scored here."
+3a,Background: context + rationale,✅,"Fully reported. ""While their potential to facilitate systematic reviews is generally acknowledged, there is an increasing discussion of their limitations and of the need for caution in using these tools ..."" PDF p. 2 [S-20]"
+3b,Background: target population,✅,"Fully reported. ""Finally, we aimed to combine individual human raters with LLMs and to evaluate whether such humaneAI collaboration might outperform a traditional consensus process of multiple human raters ..."" PDF p. 2 [S-21]"
+4,Objectives,✅,"Fully reported. ""Our objectives were to quantify the agreement of 5 individual LLMs with human consensus in the assessment of evidence appraisal tools of different levels of complexity: reporting (PRISMA) ..."" PDF p. 2 [S-22]"
+5a,Data sources,✅,"Fully reported. ""For reporting and methodological rigor, we used human assessments of PRISMA and AMSTAR for 112 systematic reviews and meta-analyses in the field of pediatric surgery (data kindly shared by ..."" PDF p. 2 [S-23]"
+5b,Data points + distribution,✅,"Fully reported. ""Figure 2. Confusion matrices for ‘‘agreement’’ (blue) and ‘‘disagreement’’ (red) with human consensus for the three tools (in rows)."" PDF p. 4 [S-24]"
+5c,Date range of data,❌,Not reported. Neon rates this not-reported with medium confidence (one rater). [S-25]
+5d,Pre-processing / quality checks,⚠️,"Partly reported. ""The 4 other models could only process full text (extracted by us) and no images. While later versions of GPT-4 were also multimodal, the version we used (gpt-4-32k-0613) had no vision ..."" PDF p. 3 [S-26]"
+5e,Missing / imbalanced data,⚠️,"Partly reported. ""Claude-3-Opus could persistently not process 3 of 112 (2.7%) publications for PRISMA and AMSTAR because of the output being blocked by Anthropic’s content filtering policy or being too ..."" PDF p. 8 [S-27]"
+6a,LLM name + version,✅,"Fully reported. ""Table 1. LLMs used: name, context length, timeframe of queries and API used, median cost and response time per publication."" PDF p. 3 [S-28]"
+6b,Development process,✅,"Fully reported. ""We used 4 proprietary LLMs (Anthropic’s Claude-3- Opus and Claude-2 [18,19] and OpenAI’s GPT-4 and GPT-3.5 [20,21]) and 1 open-source LLM (Mistral AI’s Mixtral-8x22B [22]), Table 1."" PDF p. 2 [S-29]"
+6c,Inference settings / prompting,✅,"Fully reported. ""We performed LLM prompts twice (ie, in duplicate for Claude-3-Opus, Claude-2, GPT-4 [only 25% of publications, due to high cost], GPT-3.5, Mixtral-8x22B) and compared the ratings of each of ..."" PDF p. 5 [S-30]"
+6d,Output,✅,"Fully reported. ""API querying, extraction of ratings, fixing minor formatting issues, and quantification of quote accuracy were performed in Python 3.11.4 using the parasail and rapidfuzz libraries [27,28]."" PDF p. 5 [S-31]"
+6e,Classification thresholds,✅,"Fully reported. ""Items where the LLM aligned with the human rater were compared to human consensus. Inconsistent items were considered uncertain and thus ‘‘deferred to a second human rater’’."" PDF p. 5 [S-32]"
+7a,Quality metrics,✅,"Fully reported. ""Our main outcome was agreement with human consensus measured by accuracy (agreement fraction, i.e., the proportion of identical ratings between rater and human consensus) and Cohen’s kappa ..."" PDF p. 3 [S-33]"
+7b,Relevance to downstream use,✅,"Fully reported. ""Approximately onethird of the items would still need to be assessed by a second human rater, but sparing them two-thirds of the items might mean substantial workload reduction. Most models ..."" PDF p. 9 [S-34]"
+7c,Outcome definition,✅,"Fully reported. ""Our main outcome was agreement with human consensus measured by accuracy (agreement fraction, i.e., the proportion of identical ratings between rater and human consensus) and Cohen’s kappa."" PDF p. 3 [S-35]"
+7d,Subjective interpretation,✅,"Fully reported. ""In case human raters 1 and 2 rated differently, they discussed the item and agreed on a consensus on equal terms."" PDF p. 2 [S-36]"
+7e,Comparison,✅,"Fully reported. ""We quantified the agreement between human consensus and (1) individual human raters; (2) individual LLMs; (3) combined LLMs approach; (4) humaneAI collaboration."" PDF p. 1 [S-37]"
+8a,Annotation guidelines,✅,"Fully reported. ""PRIS- MA contains 27 items and AMSTAR 11 items (Supplement), rated as no/yes/not applicable (NA) [1,2]."" PDF p. 2 [S-38]"
+8b,Annotators + IAA,✅,"Fully reported. ""Human inter-rater reliability measured by agreement was 91%, 88%, and 57% and by kappa 0.84, 0.77, nd 0.29 for PRISMA, AMSTAR, and PRECIS-2, respectively."" PDF p. 8 [S-39]"
+8c,Annotator background,✅,"Fully reported. ""Human rater 1 was an experienced systematic-reviewer and metaresearcher. Human rater 2 was either 1 of 2 experienced postgraduate MSc students in epidemiology with special training in ..."" PDF p. 2 [S-40]"
+9a,Prompt design,✅,"Fully reported. ""Details on LLM queries, prompt engineering, and the extraction of ratings and quotes can be found the Supplementary Methods."" PDF p. 3 [S-41]"
+9b,Prompt-development data,❌,Not reported. Neon rates this not-reported with medium confidence (one rater). [S-42]
+10,Summarization,➖,"Not applicable. ""Our objectives were to quantify the agreement of 5 individual LLMs with human consensus in the assessment of evidence appraisal tools of different levels of complexity: reporting (PRISMA) ..."" PDF p. 2 [S-43]"
+11,Instruction tuning / alignment,➖,"Not applicable. ""We used 4 proprietary LLMs (Anthropic’s Claude-3- Opus and Claude-2 [18,19] and OpenAI’s GPT-4 and GPT-3.5 [20,21]) and 1 open-source LLM (Mistral AI’s Mixtral-8x22B [22]), Table 1."" PDF p. 2 [S-44]"
+12,Compute,✅,"Fully reported. ""Mixtral-8x22B was the most affordable model with a median of $1.20 per 100 papers and GPT-4 the most expensive one with a median of $115.00. Model response speeds were ranging from /10 ..."" PDF p. 8 [S-45]"
+13,Ethical approval,❌,Not reported. Neon rates this not-reported with high confidence (one rater). [S-46]
+14a,Funding,✅,"Fully reported. ""Funding: The research activities of RC2NB (Research Center for Clinical Neuroimmunology and Neuroscience Basel) are supported by the University Hospital and the University of Basel and the ..."" PDF p. 1 [S-47]"
+14b,Conflicts of interest,✅,"Fully reported. ""There are no competing interests for any author."" PDF p. 10 [S-48]"
+14c,Protocol,❌,Not reported. Neon rates this not-reported with high confidence (one rater). [S-49]
+14d,Registration,❌,Not reported. Neon rates this not-reported with high confidence (one rater). [S-50]
+14e,Data availability,✅,"Fully reported. ""Codes and data are openly available on GitHub [29]."" PDF p. 5 [S-51]"
+14f,Code availability,✅,"Fully reported. ""Codes and data are openly available on GitHub [29]. All prompt templates are in the Supplement."" PDF p. 5 [S-52]"
+15,Patient/public involvement,❌,Not reported. Neon reported low confidence (not-reported); the fallback rater Sol rates this not-reported. [S-53]
+16a,Flow of data,⚠️,"Partly reported. ""Claude-3-Opus could persistently not process 3 of 112 (2.7%) publications for PRISMA and AMSTAR because of the output being blocked by Anthropic’s content filtering policy or being too ..."" PDF p. 8 [S-54]"
+16b,Characteristics,⚠️,"Partly reported. ""For reporting and methodological rigor, we used human assessments of PRISMA and AMSTAR for 112 systematic reviews and meta-analyses in the field of pediatric surgery (data kindly shared by ..."" PDF p. 2 [S-55]"
+16c,Distribution comparison,➖,"Not applicable. ""We used 4 proprietary LLMs (Anthropic’s Claude-3- Opus and Claude-2 [18,19] and OpenAI’s GPT-4 and GPT-3.5 [20,21]) and 1 open-source LLM (Mistral AI’s Mixtral-8x22B [22]), Table 1."" PDF p. 2 [S-56]"
+16d,N per analysis,✅,"Fully reported. ""(2) Claude-2 0.51 (0.47e0.55) 2116/3024 (70%, 68%e72%) 0.83 (0.80e0.85) 2695/3024 (89%, 87%e91%)"" PDF p. 5 [S-57]"
+17,Performance,per-EVD,Reported per EVD; see each EVD node of this paper.
+18,LLM updating,⚠️,"Partly reported. ""While later versions of GPT-4 were also multimodal, the version we used (gpt-4-32k-0613) had no vision capabilities yet."" PDF p. 3 [S-58]"

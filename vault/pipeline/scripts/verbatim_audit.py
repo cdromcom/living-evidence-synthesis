@@ -16,7 +16,7 @@ from collections import defaultdict
 import fitz
 
 VAULT = Path(os.environ.get('LIVES_VAULT') or Path(__file__).resolve().parents[2])   # vault root: LIVES_VAULT, else two folders above pipeline/scripts
-PDFS = VAULT / 'sysrev' / 'dgraph' / 'source' / 'pdfs'
+PDFS = VAULT / 'sysrev' / 'dgraph' / 'source' / 'pdfs' / 'seed-papers'
 
 import pdf_pages as _pp
 normalize = _pp.norm

@@ -15,7 +15,7 @@ import fitz  # PyMuPDF
 fitz.TOOLS.mupdf_display_errors(False)   # silence harmless MuPDF colour-space warnings
 
 VAULT = Path(os.environ.get('LIVES_VAULT') or Path(__file__).resolve().parents[2])
-PDF_DIR = VAULT / 'sysrev' / 'dgraph' / 'source' / 'pdfs'
+PDF_DIR = VAULT / 'sysrev' / 'dgraph' / 'source' / 'pdfs' / 'seed-papers'
 _FIX = {'¼': '=', '−': '-', '‐': '-', '‑': '-', '‒': '-', '–': '-', '—': '-', 'ﬁ': 'fi', 'ﬂ': 'fl', 'ﬀ': 'ff', 'ﬃ': 'ffi', 'ﬄ': 'ffl'}
 
 

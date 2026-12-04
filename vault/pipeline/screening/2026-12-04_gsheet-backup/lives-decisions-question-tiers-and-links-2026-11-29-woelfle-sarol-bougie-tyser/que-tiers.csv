@@ -1,0 +1,24 @@
+Paper,QUE,Question,Proposed tier,Fills (PICOST) or supports,Reason,Claims,Evidence,Caveats,Flags,JP decision,JP note
+Woelfle 2024,Q-Q1,How closely do LLM appraisals of research reports match human consensus?,primary,"P, I, O",accuracy of LLMs on appraisal against human consensus,6.0,8.0,7.0
+Woelfle 2024,Q-Q2,For which evidence appraisal tasks could human–AI collaboration reduce the work of reaching human consensus?,primary,"P, I, O",speed and effort of reaching consensus,3.0,3.0,7.0
+Woelfle 2024,Q-Q3,How accurately can LLMs evaluate research reports' alignment with reporting guidelines?,primary,"P, I, O",accuracy on one appraisal task,2.0,5.0,8.0
+Woelfle 2024,Q-Q4,How accurately can LLMs evaluate research reports' methodological rigor?,primary,"P, I, O",accuracy on one appraisal task,2.0,5.0,8.0
+Woelfle 2024,Q-Q5,How accurately can LLMs judge how closely clinical trial designs reflect routine care?,primary,"P, I, O",accuracy on one appraisal task,3.0,5.0,8.0
+Woelfle 2024,Q-Q6,How does LLM accuracy change as evidence appraisal tasks get harder?,secondary,"supports Q-Q1, Q-Q3, Q-Q4, Q-Q5",explains the accuracy answers,5.0,10.0,9.0
+Woelfle 2024,Q-Q7,Does combining multiple LLMs improve accuracy in evidence appraisal?,primary,"P, I, O",accuracy of several models combined,1.0,3.0,6.0
+Woelfle 2024,Q-Q8,Can pairing a human rater with an LLM make evidence appraisal more efficient than using two human raters?,primary,"P, I, O",speed and effort of human plus LLM,3.0,3.0,7.0
+Woelfle 2024,Q-Q9 (proposed),"How much do LLMs cost, and how long do they take, when appraising research reports?",primary,"I, O (cost and speed)",The overarching RQ asks about speed and cost; no current question does. Woelfle E-F16 (cost and run time) has no question.,0.0,1.0,0.0,"proposed by Claude, not in the vault"
+Sarol 2024,Q-Q1,How well can NLP models identify citation errors in biomedical research reports?,primary,"P, I, O",accuracy of NLP models on citation checking,2.0,11.0,6.0
+Sarol 2024,Q-Q2,How well can NLP models identify inaccurate citations at scale?,primary,"P, I, O",accuracy of NLP models on citation checking,2.0,11.0,6.0
+Sarol 2024,Q-Q3,How well can NLP models screen research reports for citation errors?,primary,"P, I, O",accuracy of NLP models on citation checking,2.0,11.0,6.0
+Bougie 2024,Q-Q2,How does reviewer expertise affect the quality of LLM-generated peer reviews?,secondary,supports Q-Q3,a factor that explains review quality,0.0,1.0,1.0,no claim
+Bougie 2024,Q-Q3,How do LLM-generated peer reviews compare to human-generated peer reviews in quality?,primary,"P, I, O",quality of AI review against human review,3.0,8.0,6.0
+Bougie 2024,Q-Q4,How accurately can LLMs predict whether conferences will accept research reports?,primary,"P, I, O",accuracy of predicting acceptance,4.0,9.0,6.0
+Bougie 2024,Q-Q6,How fair are human peer reviews of research reports?,secondary,supports Q-Q3,the human baseline the AI is compared with,0.0,1.0,1.0,no claim
+Tyser 2024,Q-Q1,How do LLM-generated peer reviews compare to human-generated peer reviews in quality?,primary,"P, I, O",quality of AI review against human review,2.0,8.0,3.0
+Tyser 2024,Q-Q2,How closely do LLMs agree with human evaluators when ranking peer reviews?,secondary,supports Q-Q1,evaluates the judge of review quality,2.0,5.0,3.0
+Tyser 2024,Q-Q3,How well can LLMs predict which of two LLM-generated reviews people will prefer?,secondary,supports Q-Q1,evaluates the judge of review quality,0.0,0.0,0.0,no evidence; no claim
+Tyser 2024,Q-Q4,How well can LLMs identify errors in research reports?,primary,"P, I, O",accuracy of finding errors,1.0,2.0,2.0
+Tyser 2024,Q-Q5,How closely do LLM review scores match human review scores?,primary,"P, I, O",agreement of review scores,1.0,5.0,3.0
+Tyser 2024,Q-Q6,How well can LLMs review research reports?,primary,"P, I, O",broad accuracy of AI review,3.0,10.0,5.0
+Tyser 2024,Q-Q7,How do users rate LLM-generated peer reviews?,secondary,supports Q-Q1,acceptance by users,1.0,1.0,1.0
