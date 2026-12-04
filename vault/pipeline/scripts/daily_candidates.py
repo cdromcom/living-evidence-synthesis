@@ -7,6 +7,7 @@
   python3 daily_candidates.py ingest RESULT [--query-id ID] [--source elicit|undermind]   RESULT is a search result file (Elicit JSON {"papers": [...]}, or an Undermind text result); new papers are scored and written to rows_<stamp>.json
   python3 daily_candidates.py adddois STAMP FILE           fill DOIs and links into a rows file from an Undermind get_paper_info answer ("[Key] - DOI: ..." lines)
   python3 daily_candidates.py package [--title TITLE]      all rows files that are waiting for a tab (state key waiting_for_tab) become one workbook with one sheet per source tab (rows appended at the bottom of 'Candidates by source: <source>', duplicates as Decision 'duplicate'; the sheet colors them by Decision); prints its path, sha256 and the appends
+  python3 daily_candidates.py pird                         PIRD columns (Sonnet 5.5, batch API; elicit_pird.py) for the waiting Elicit and Undermind rows whose Decision is include; results in pird.json of the state folder; timing and cost go to the run log; may take hours, so the weekly job runs it, not the Claude session
   python3 daily_candidates.py confirm-all                  the packaged rows are in the sheet; they count as sent
   python3 daily_candidates.py status | waiting-for-tab
 
@@ -251,10 +252,48 @@ SOURCE_TAB = {'elicit': 'Elicit and Undermind', 'undermind': 'Elicit and Undermi
 TAB_PREFIX = 'Candidates by source: '   # since 2026-12-04 one tab per source holds every update; the weekly rows are added at the bottom (JP)
 HEADS = json.loads((Path(__file__).resolve().parent.parent / 'config/candidates-by-source-heads.json').read_text(encoding='utf-8'))
 DUP_HEAD = ['Date added', 'Source and search', 'Title', 'DOI', 'Why it is a duplicate', 'First seen', 'Matched record (title start or DOI)']
+PIRD_HEAD = ['P: Population', 'I: Index test (task type first)', 'R: Reference test', 'D: Diagnosis of interest']   # the four last columns of the tab 'Candidates by source: Elicit and Undermind' (AM to AP); filled only for rows with Decision include
+NOTES.update({PIRD_HEAD[0]: 'Population of the PIRD summary: the corpus of manuscripts, proposals or reviews being evaluated, with size, field and year when stated. Written by Claude Sonnet 5.5 (batch API) from the title and abstract only; filled for new rows with Decision include, blank for other rows.',
+              PIRD_HEAD[1]: 'Index test: the AI system, prompt and decision rule under test, starting with the task type (for example error detection, review generation, score prediction). Sonnet 5.5 from title and abstract.',
+              PIRD_HEAD[2]: 'Reference test: the gold standard the AI output is compared with (for example inserted errors, expert adjudication, human reviewer scores). "not stated in the abstract" when the abstract does not say.',
+              PIRD_HEAD[3]: 'Diagnosis of interest: the manuscript defect or review attribute the AI is meant to detect or judge (for example methodological flaws, review helpfulness, novelty).'})
+PIRD_FILE = DIR / 'pird.json'   # {normalized title: {P, I, R, D} or null when it failed twice}
+
+
+def pird_key(r): return CR.norm_title(r[5])
+
+
+def pird_rows():
+    """Candidate rows of the waiting rows files that need PIRD: source elicit or undermind and Decision include (row index 3)."""
+    out = {}
+    for s in load_state()['waiting_for_tab']:
+        d = json.loads((DIR / f'rows_{s}.json').read_text(encoding='utf-8'))
+        if d['summary'].get('source') in ('elicit', 'undermind'):
+            for r in d['rows']:
+                if r[3] == 'include' and pird_key(r): out[pird_key(r)] = r
+    return out
+
+
+def load_pird(): return json.loads(PIRD_FILE.read_text(encoding='utf-8')) if PIRD_FILE.exists() else {}
+
+
+def pird_run():
+    """PIRD for the waiting include rows that have no entry yet (a failure after the retry is stored as null and not tried again). Prints one JSON line (also the run log): papers, ok, failed with examples, batches, cost, start, end."""
+    import elicit_pird as EP
+    with locked(): cache = load_pird(); need = {k: r for k, r in pird_rows().items() if k not in cache}
+    if not need: print(json.dumps({'pird': 0, 'note': 'no new include rows from Elicit or Undermind need PIRD'})); return 0
+    res, st = EP.pird([(k, r[5], r[16]) for k, r in need.items()], job_dir=DIR / 'pird_jobs')
+    with locked():
+        cache = load_pird(); cache.update({k: res.get(k) for k in need}); DIR.mkdir(parents=True, exist_ok=True); PIRD_FILE.write_text(json.dumps(cache, ensure_ascii=False, indent=1), encoding='utf-8')
+    fl = [f'{need[k][5][:50]}: {v}' for k, v in list(st['failed'].items())[:3]]
+    print(json.dumps({'pird': st['n'], 'ok': st['ok'], 'failed': len(st['failed']), 'failed_examples': fl, 'batches': st['batches'], 'cost_usd': st['cost_usd'], 'started': st['started'], 'finished': st['finished'], 'seconds': st['seconds']}, ensure_ascii=False), flush=True)
+    return len(st['failed'])
+
+
 col_letter = lambda i: (chr(64 + i // 26) if i >= 26 else '') + chr(65 + i % 26)
 
 
-def tab_rows(tab, cand, dups, merged_from, seed_hit):
+def tab_rows(tab, cand, dups, merged_from, seed_hit, pird=None):
     """Rows of one source tab in the column layout of that tab (names in config/candidates-by-source-heads.json). Candidate rows keep their Decision; duplicates get Decision 'duplicate' (colored dark gray by the sheet's rule);
     seed papers get the seed label in Decision and in the JP column. Columns the weekly rows do not have (Haiku, Sonnet, ...) stay blank."""
     H = HEADS[tab]; ix = {h: i for i, h in enumerate(H)}; jp = next(i for i, h in enumerate(H) if h.startswith('JP: relevant')); out = []
@@ -263,6 +302,9 @@ def tab_rows(tab, cand, dups, merged_from, seed_hit):
         for h, v in zip(HEAD, r):
             if h in ix: o[ix[h]] = v
         if n in seed_hit: o[ix['Decision']] = o[jp] = SR.SEED_LABEL
+        a = (pird or {}).get(pird_key(r)) if r[3] == 'include' and n not in seed_hit and 'P: Population' in ix else None   # PIRD only for include rows; other rows keep the four cells blank
+        if a:
+            for h, k in zip(PIRD_HEAD, 'PIRD'): o[ix[h]] = a[k]
         o[ix['Merged from tab']] = merged_from; out.append(o)
     for r in dups:
         o = [''] * len(H)
@@ -273,6 +315,9 @@ def tab_rows(tab, cand, dups, merged_from, seed_hit):
 
 
 def package(title=None, since=None):
+    # PIRD is made by `pird` (hours at worst, so not here): rows that still wait for it keep the whole package back
+    with locked(): wait = [k for k in pird_rows() if k not in load_pird()] if not since else []
+    if wait: print(json.dumps({'pird_pending': len(wait), 'appends': [], 'note': 'PIRD is not finished for these Elicit/Undermind include rows; nothing was packaged. The weekly job runs `pird` and starts the session again.'})); return
     """Builds one workbook with one sheet (t1, t2, ...) per source tab that has new rows (header = that tab's header, candidates first, then duplicates with Decision 'duplicate'). With 0 new rows no workbook is made."""
     from openpyxl import Workbook
     st = load_state(); stamps = list(st['waiting_for_tab']); summ = []; groups = {}
@@ -285,7 +330,7 @@ def package(title=None, since=None):
         tab = TAB_PREFIX + tab_; rows, more = dedupe_rows(g['rows']); dups = g['dups'] + more
         if not rows and not dups: continue
         rows.sort(key=lambda r: (ORDER[r[3]], -r[7])); hit = set(SR.seed_matches([r[5] for r in rows], seed_t)); seed_rows += [(tab, r[5]) for i, r in enumerate(rows) if i in hit]
-        before_2023 += sum(1 for r in rows if not SR.year_ok(r[6])); out = tab_rows(tab, rows, dups, title, hit); H = HEADS[tab]
+        before_2023 += sum(1 for r in rows if not SR.year_ok(r[6])); out = tab_rows(tab, rows, dups, title, hit, load_pird()); H = HEADS[tab]
         ws = wb.create_sheet(f't{k}'); ws.append(H)
         for o in out: ws.append(o)
         rows_n += len(rows); dup_n += len(dups)
@@ -323,7 +368,7 @@ def confirm_all():
 
 
 def main(a):
-    cmds = ('plan', 'init', 'ingest', 'screen-pending', 'rescore', 'adddois', 'package', 'confirm-all', 'waiting-for-tab', 'status')
+    cmds = ('plan', 'init', 'ingest', 'screen-pending', 'pird', 'rescore', 'adddois', 'package', 'confirm-all', 'waiting-for-tab', 'status')
     if not a or a[0] not in cmds: print(__doc__); return
     opt = lambda k: (a[a.index(k) + 1] if k in a else None)
     if a[0] == 'plan': print(json.dumps(plan(), ensure_ascii=False))
@@ -331,6 +376,7 @@ def main(a):
     elif a[0] == 'ingest': ingest(a[1], opt('--query-id') or '', opt('--source'))
     elif a[0] == 'rescore': rescore_two_model(a[1:] or None)
     elif a[0] == 'screen-pending': screen_pending(int(opt('--max') or 1000))
+    elif a[0] == 'pird': pird_run()
     elif a[0] == 'adddois': adddois(a[1], a[2])
     elif a[0] == 'package': package(opt('--title'), opt('--since'))
     elif a[0] == 'confirm-all': confirm_all()
