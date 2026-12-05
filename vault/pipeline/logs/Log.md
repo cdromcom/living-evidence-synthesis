@@ -10218,3 +10218,13 @@ JP decided: Zenodo joins the weekly job, the 8,017 matches of the one-time downl
 ## 2026-12-05 (late), find_supp_mat.py reads open-data and closed-data; cloud sync warning
 - find_supp_mat.py now reads off-shoot-papers, off-shoot-papers/open-data and off-shoot-papers/closed-data (scan, names, unzip, next-step); `names` sees all 96 reports as new. Selftest 221 passed, 0 failed.
 - Cloud sync warning added to SETUP.md, Welcome.md, Vault-structure.md and TIPS.md: keep the vault out of iCloud, OneDrive and similar sync, or set the folder to stay downloaded. JP set the vault folder to Keep Downloaded on 2026-12-05; evicted files fell from 14,176 to 12,039 within the hour (still downloading).
+
+## 2026-12-05 (late), vault moved out of iCloud
+- The vault now lives at /Users/ppatel/living-synthesis (not synced). Copied with rsync -a: 89,747 files and 13,023,839,344 bytes in both places, no checksum differences, 81 seconds (00:47:01 to 00:48:22). ~/Documents/living-synthesis is now a symbolic link to the new folder, so old paths still work. The old copy is at ~/old-living-synthesis-2026-12-05 (not synced); move it to the Trash after JP confirms.
+- Selftest through the link: 226 passed, 0 failed. Launchd jobs were not edited; they still use the old path through the link.
+- The repo (private) will also hold sysrev/dgraph/source; not pushed yet (4.6 GB; GitHub file and size limits unchecked).
+
+## 2026-12-05 (late), paths updated after the move; old copies trashed
+- Old copies ~/old-living-synthesis-2026-12-05 and ~/old-living-synthesis-site-2026-12-05 moved to the Trash by JP's instruction.
+- 10 launchd plists (edu.lives.*) now use /Users/ppatel/living-synthesis and were reloaded (backups in pipeline/misc/launchagents-backup-2026-12-05); daily_candidates_run.sh, screen_resume.sh and screen_queue_two.sh use the new path (backups *.pre-newpath). SETUP.md updated. Selftest 226 passed, 0 failed. Other scripts still build ~/Documents/living-synthesis paths and work through the link.
+- sysrev/dgraph/source was not pushed: the repo is public (isPrivate false), .gitignore says never commit copyrighted papers, and one file is over 100 MB.
