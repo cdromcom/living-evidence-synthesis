@@ -1,0 +1,31 @@
+Type of source,Source,Source API / subscription fee,Est. papers per week (low),Est. papers per week (high),Est. cost per week (low),Est. cost per week (high),Est. cost per 52 weeks (low),Est. cost per 52 weeks (high),Where the paper count comes from
+Preprints and working papers,arXiv,"$0 (local snapshot, done once)",0.0,0.0,$0.000,$0.000,$0.00,$0.00,"One-time snapshot already done; from now on OpenAlex covers arXiv (4,564 backfill rows ÷ 205 weeks = 22.3 per week before)"
+,bioRxiv,"$0 (public API, no key)",1.0,1.0,$0.002,$0.002,$0.09,$0.09,203 backfill rows ÷ 205 weeks
+,medRxiv,"$0 (public API, no key)",3.2,3.2,$0.005,$0.005,$0.28,$0.28,648 backfill rows ÷ 205 weeks
+,"Other OSF servers (SocArXiv, OSF Preprints, EdArXiv, MetaArXiv and 5 more)","$0 (public API, no key)",1.3,1.3,$0.002,$0.002,$0.11,$0.11,274 backfill rows ÷ 205 weeks (OSF total 426 minus PsyArXiv 152)
+,PsyArXiv,"$0 (public API, no key)",0.7,0.7,$0.001,$0.001,$0.06,$0.06,152 backfill rows ÷ 205 weeks
+,HAL,"$0 (public API, no key)",3.0,3.0,$0.005,$0.005,$0.26,$0.26,621 backfill rows ÷ 205 weeks
+,Crossref,"$0 (public API, no key)",11.5,11.5,$0.019,$0.019,$1.00,$1.00,"2,350 backfill rows ÷ 205 weeks"
+,Zenodo,"$0 (public API, no key)",229.0,318.0,$0.382,$0.531,$19.89,$27.62,"Matches per week by publication date, weeks 45 to 48 of 2026 in the downloaded data (229 to 318)"
+,NBER,"$0 (public JSON listing, 1 request per second)",26.0,26.0,$0.043,$0.043,$2.26,$2.26,"5,279 papers ÷ 205 weeks"
+,Subtotal,,275.7,364.7,$0.460,$0.609,$23.94,$31.67
+Journals and databases,PubMed,$0 (public API; fee not checked),24.1,24.1,$0.040,$0.040,$2.09,$2.09,"4,950 backfill rows ÷ 205 weeks"
+,Europe PMC,$0 (public API; fee not checked),7.0,7.0,$0.012,$0.012,$0.61,$0.61,"1,427 backfill rows ÷ 205 weeks"
+,OpenAlex (databases 2023+),$0 (free $1 per day budget; $0.91 left when last checked),124.4,124.4,$0.208,$0.208,$10.80,$10.80,"25,505 backfill rows ÷ 205 weeks"
+,Subtotal,,155.5,155.5,$0.260,$0.260,$13.50,$13.50
+Conference proceedings,ACL Anthology,$0 (public bib file; fee not checked),6.6,6.6,$0.011,$0.011,$0.57,$0.57,"1,350 backfill rows ÷ 205 weeks"
+,Subtotal,,6.6,6.6,$0.011,$0.011,$0.57,$0.57
+AI search tools,Elicit,Pro subscription (academic): $49 per month = $588 per year,5.0,15.0,$0.008,$0.025,$0.43,$1.30,my assumption
+,Undermind,Pro subscription (academic): $20 per month = $240 per year,5.0,15.0,$0.008,$0.025,$0.43,$1.30,my assumption
+,Subtotal,Subscriptions: $69 per month = $828 per year,10.0,30.0,$0.017,$0.050,$0.87,$2.61
+Other,MetaROR,$0 (fee not checked),2.0,5.0,$0.003,$0.008,$0.17,$0.43,my assumption
+,Zotero,$0 (fee not checked),0.0,5.0,$0.000,$0.008,$0.00,$0.43,my assumption
+,Subtotal,,2.0,10.0,$0.003,$0.017,$0.17,$0.87
+Screening total,,,449.8,566.8,$0.751,$0.947,$39.06,$49.22,Sonnet 5.5 screening; Perplexity adds pennies and is left out
+"Subscriptions, 12 months",,Elicit Pro + Undermind Pro,,,,,$828.00,$828.00
+12-month total with subscriptions,,,,,,,$867.06,$877.22
+
+Settings (change these),Sonnet 5.5 cost per paper ($),"from the 264-paper NBER smoketest, not yet measured on the full run",$0.00167
+,Elicit Pro per month ($),academic rate,$49
+,Undermind Pro per month ($),academic rate,$20
+,Weeks,,52

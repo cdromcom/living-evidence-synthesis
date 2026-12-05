@@ -1,5 +1,66 @@
 # Answers, 2026-12-05 (night): caching smoke test, API accounts, workflow document, hackathon sheet, unlabelled papers, groups
 
+## 000000000000. metacheck modules compared with LIVES-DP quality signals, plan and estimate for the seed papers (latest)
+Outcome: five of the nine metacheck modules have no equal in LIVES-DP and would add information (code_check, data_check, repo_check, codebook_check, reproducibility_check in static mode). Three duplicate checks LIVES-DP already makes (coi_check, ethics_check, open_practices). One overlaps in part (stat_check). Nothing has been installed or run yet. Cost is about $0 in API money if the optional language-model steps stay off. The time is mostly download time and is not measured.
+
+Counts: the seed-papers folder has 25 main PDFs (E1 2, E3 4, E4 2, H1 3, H2 5, M2 1, M4 8), not 27. Please tell me which two are missing, or confirm 25. Archived quality-signal data in pipeline/provenance/provenance-quality-signals.json covers only 4 papers (for example woelfleBenchmarkingHumanAICollaboration2024). The other older results are in older vault pages and were not read in this check.
+
+| metacheck module | closest LIVES-DP check | overlap | decision |
+|---|---|---|---|
+| coi_check (regex for COI statements) | model-rated Conflicts of Interest signal (coi-disclosure) | same question | skip |
+| ethics_check (regex for ethics, IRB wording) | model-rated Ethical Approval signal (ethical-approval) | same question | skip |
+| open_practices (data, code, materials, preregistration statements; flags "on request") | Transparency, registration, live-links and data-repo items | mostly same | skip; the "on request" flag is the only extra |
+| stat_check (statcheck on APA t and F tests) | stat_checks.py, which has a STATCHECK kind and 17 other error kinds | partial: same idea, different code | run locally only on papers with APA-style tests, as a cross-check |
+| code_check (lint of the code files: absolute paths, setwd, install.packages, missing files) | code_checker.py checks the repository (public, licence, README, dependency files, pinning) but never reads the code | none for code content | run locally |
+| data_check (file types, column summaries, secret-key scan) | data_checker.py and the FAIR items check that data exist and are findable | partial | run locally |
+| repo_check (file listing and ownership judgment, OSF, GitHub, Zenodo, Figshare, Dryad) | repository-check and data-repo-check | partial: LIVES checks existence, not ownership or contents | run locally |
+| reproducibility_check | model-rated Reproducibility row, which reads the text and runs nothing | none for static analysis | run locally in static mode only; execute = TRUE would run downloaded code on this Mac, so not without your approval |
+| codebook_check (codebooks against data columns) | none | none | run locally |
+
+Where the results would go: a local folder outside the vault and the repo (proposed: ~/.cache/lives-bench/metacheck/seed25/) and, if you want, one tab in a Google Sheet. Nothing is written to LIVES pages, node pages or the quality-signal store.
+
+Setup needed (not done):
+1. Install the R package: install.packages("metacheck", repos = c("https://scienceverse.r-universe.dev", "https://cloud.r-project.org")). R 4.6.1 is installed, metacheck is not.
+2. Convert PDFs to text locally. metacheck's default sends PDFs to outside servers first (SURF, then TU/e). To keep manuscripts on this Mac, run GROBID in Docker (image grobid/grobid:0.9.1-crf, port 8070, about 4 GB memory) and call convert(..., method = "grobid", api_url = "http://localhost:8070"). Docker is installed (version 29.4.0). I did not confirm the Docker daemon is running.
+3. repo_check, data_check and code_check download files from the papers' linked repositories (internet, disk space). OSF listings can take up to an hour per project by the package's own documentation.
+
+Estimate for 25 papers (inference, not measured; the package documents no per-module timing):
+- Cost: $0.00 with language-model options off (data_check and codebook_check can use one; codebook_check is capped at 40 calls). If you turn them on, I have not priced them.
+- Setup: 20 to 40 minutes (install, pull the GROBID image, test on one paper).
+- Conversion: a few seconds to about a minute per paper, so about 5 to 25 minutes for 25.
+- Text-only modules (coi_check, ethics_check, open_practices, stat_check): seconds each.
+- Repository modules: only papers that link a repository. From the seed dataset check I would expect fewer than half; 10 to 60 minutes per paper with a large OSF project, a few minutes otherwise. Plan for 1 to 3 hours of wall time, mostly waiting.
+- My working time: about 1 hour to set up, run, and write the sheet tab.
+
+Recommendation: run all nine on 3 papers first (one with a GitHub repo, one with OSF, one with none), look at the output, then run the five non-duplicate modules on the rest. Say go and I will start with the install and the Docker check; I will not run execute = TRUE.
+
+## 00000000000. metacheck R package: recent checks and improvements (latest)
+Source: the package's NEWS.md (raw GitHub file) and function index, read through a web-fetch subagent. Coverage is partial: about 40 percent of NEWS.md was read verbatim; the rest only through a summary. The newest heading is "metacheck 0.4.4" (no date read); the website index shows version 0.4.4.40; r-universe pages show 0.4.1.2 and 0.4.1.8, which look out of date. A complete module list could not be read (the modules page returns 404).
+- 0.4.4: ethics_check (returns "na" for an empty paper list; ethics statement expectation now depends on data source); reproducibility_check (a JAGS/BUGS model saved as .R is no longer run as R); code_check (Git LFS pointers, symbolic links, a "code files not checked" section); data_check (archive handling, a cap of 100,000 files per repository, key-leak warning); coi_check (better conflict-of-interest heading detection); stat_effect_size (Hedges' correction its own category); marginal (tighter pattern for "nearly significant"); stat_check (one-sided tests counted as consistent when the paper says so); repo_check (ownership judged by last change, PsychArchives DOIs resolved, private ResearchBox boxes flagged); ref_replication (no longer suggests a paper cite itself); report tables capped at 100 rows and 100 columns.
+- 0.4.3 (summary only): reproducibility_check honors a clock-time total_timeout; partial eta squared with a subscript no longer read as a p-value.
+- 0.4.2 (summary only): reproducibility_check(recorded_versions = TRUE) and FAIR_repo() added; Docker runs and data_check speed improved.
+- 0.4.1 (summary only): api_key_status(), rbox_files(), rbox_search() added; repo_info_cache() removed; ref_accuracy no longer runs by default.
+- Check names seen in NEWS (not a full list): ethics_check, data_check, code_check, repo_check, reproducibility_check, stat_check, stat_p_exact, stat_p_nonsig, stat_effect_size, marginal, coi_check, prereg_check, ref_replication, ref_retraction, ref_pubpeer, ref_consistency, ref_accuracy, ref_miscitation, codebook_check, power, open_practices, psychds_check, causal_claims.
+- Not checked: whether any of these overlap with the LIVES-DP script-based quality signals; I have not compared them.
+
+## 0000000000. Correction: Cummins and the other OSF papers; sampling frame is a tab (latest)
+- You were right about Cummins 2026. Its Data availability statement says the registration, data, analysis code and RegCheck workflow code are all on OSF (https://osf.io/mxacq). The dataset check calls an OSF link a "registry", which hides data and code held in an OSF project. My last answer wrongly called the rule inconsistent; that part is withdrawn.
+- I read the PDFs of the other OSF-only papers. Jiang 2026 (ELM): the annotated dataset is public on OSF (kznx4), so open-data is right. Shereefdeen 2025: all data on OSF (cyfsm), so open-data is right. Ying 2026: code on GitHub and model outputs on OSF, so open-data is right. Adam 2026: data on GitHub, so open-data is right. Saadi 2026: OSF holds only a registration and the data are "available on request", so closed-data is right.
+- Still open: Okeke 2026 and Zancanaro 2026 have only a supplementary appendix or supplementary data online, with no repository link in the main text. Under your rule they would be closed-data. I have not moved them.
+- Sampling frame: it already is a tab of the hackathon sheet, "Sampling frame (57 open-data)" (7th tab, 57 papers). I corrected the evidence text for Cummins (F28), Jiang ELM (F32), Ying (F36) and Shereefdeen (F54), and the notes in C35 and C44 now say that Thelwall and Yaghi and Yang et al. were moved to Score and decision prediction by me from the titles.
+- Dataset-check caveat to fix later: seed_dataset_checks.py labels an OSF project as "registry" and cannot read data or code inside it. I have not changed the script.
+
+## 000000000. Full check of the rebuilt dataset-check files (latest)
+Files: ~/.cache/lives-bench/screening/seed_dataset/results.json and summary.csv (rebuilt 05:52).
+- Complete: 117 records for the 117 top-level PDFs (25 seed, 54 open-data, 38 closed-data), 0 errors, 0 empty results. Every record has the same 16 core items plus 1 to 174 link items. summary.csv agrees with results.json on all 117 rows.
+- Limits of this scratch run: seed_dataset_checks.py passes no DOI or title, so OpenAlex could not identify 25 to 27 papers. For those, retraction, author track record, self-citation, citations and PubPeer are "unavailable", and DOAJ is unavailable for 65 (preprints and unknown venues). Only the repository, link, FAIR and registration items are meaningful here. The real pipeline passes the resolved DOI, so those items fill in there.
+- Link items: 75 of 117 records have at least one flagged link. Many flags are HTTP 403 and 404 answers from publisher sites that block scripts, so a flag is a prompt to look, not proof that a link is dead.
+- Status meaning: "flag" on code-repo or data-repo means found but not fully verifiable (for example a Hugging Face link, which the checker cannot read, or a data link with no DOI), not "missing".
+- Labels to review (found by this check, not changed by me):
+  - Okeke 2026 and Zancanaro 2026 are in open-data, but the check found no code, data or registration link in the main text of either PDF (only a supplement link). Under your rule (a main-text link to a repository) they belong in closed-data.
+  - Saadi 2026 is in closed-data, and its only link is an OSF study registration. Cummins 2026, Jiang 2026 (ELM) and Shereefdeen 2025 are in open-data with the same kind of link (an OSF registration only). The rule is applied differently to these four papers.
+  - If you decide, I can move the papers and update the sampling frame, the priority CSV and the task counts.
+
 ## 00000000. Missed scheduled jobs are now reminded every hour (latest)
 - Built: config/scheduled_jobs.json (registry), scripts/missed_jobs.py and the launchd job edu.lives.missed-jobs-check, which runs at login and every hour. A registered job that has not completed since its latest scheduled time, is not currently running, and was due 15 or more minutes ago gets a macOS notification every hour until it completes or you run: python3 missed_jobs.py skip JOB_ID. The notification names the job, when it was due, and the command to run it.
 - Registered: the weekly candidate update (Tuesdays 14:00, first on 2026-12-08). daily_candidates_run.sh now writes last_completed.txt when it finishes; that file is how the check knows the job is done.
