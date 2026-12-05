@@ -12,7 +12,7 @@ Nothing here writes to the vault. Outputs go to pipeline/runs/<run>/<paper>/ and
 import collections, concurrent.futures as cf, hashlib, json, os, random, re, sys, time
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import call_logger as cl, llm_batch as L, pdf_pages as pp, decision_models as dm, config as C
+import call_logger as cl, llm_batch as L, pdf_pages as pp, decision_models as dm, config as C, pirdot as PX
 import fitz
 dm.load_env(); cl.load_env()
 
@@ -187,7 +187,7 @@ def final_findings(M, ck):
     for f in ps.get('findings', []):
         f = dict(f); a = adj.get(f['id'])
         if a and a.get('verdict') == 'B' and f['id'] in rc:
-            for k in ('P', 'I', 'C', 'O', 'S', 'T', 'statement', 'numbers', 'spans'):
+            for k in PX.FIELDS + ('statement', 'numbers', 'spans'):
                 if rc[f['id']].get(k): f[k] = rc[f['id']][k]
             f['corrected_by'] = 'Sol (Opus verdict B)'
         if a and a.get('verdict') in ('unsure', 'neither'): f['needs_jp'] = True
@@ -198,7 +198,7 @@ def final_findings(M, ck):
 def card_text(M, ck, part='all'):
     """The extraction card for drafting. part='primary': only the primary findings (these get the three-author debate). part='rest': everything else (secondary and tertiary findings, questions, claims, caveats), drafted once by one model. No caps on any of them (JP, 2026-11-25)."""
     fs, ps = final_findings(M, ck); keep = [f for f in fs if (f.get('tier') == 'primary') == (part == 'primary')] if part != 'all' else fs
-    card = {'project_question_for_context_only_never_write_a_node_for_it': M.m.get('question', ''), 'paper': ps.get('paper'), 'findings': [{k: f.get(k) for k in ('id', 'tier', 'answers_QUE', 'supports', 'section', 'statement', 'P', 'I', 'C', 'O', 'S', 'T', 'numbers', 'spans', 'notes')} for f in keep]}
+    card = {'project_question_for_context_only_never_write_a_node_for_it': M.m.get('question', ''), 'paper': ps.get('paper'), 'findings': [{k: f.get(k) for k in ('id', 'tier', 'answers_QUE', 'supports', 'section', 'statement') + PX.FIELDS + ('numbers', 'spans', 'notes')} for f in keep]}
     if part != 'primary': card.update({'caveats': ps.get('caveats', []), 'claims': ps.get('claims', []), 'questions': ps.get('questions', [])})
     if part == 'rest': card['primary_finding_ids_already_drafted_elsewhere'] = [f['id'] for f in fs if f.get('tier') == 'primary']
     return json.dumps(card, ensure_ascii=False)
@@ -254,7 +254,7 @@ def dm_state(M, f, qs=None):
     qtext = ' | '.join(f"{q['id']}: {q.get('reframed') or q.get('original_wording', '')}" for q in (qs or []) if q.get('id') in (f.get('answers_QUE') or []))
     nums = '; '.join(f"{n.get('label', '')} = {n.get('value', '')}{n.get('unit', '')} ({n.get('table_or_figure', '')}, row {n.get('row', '')}, column {n.get('column', '')}, printed page {n.get('printed_page', '')})" for n in f.get('numbers', []))
     spans = ' | '.join(x.get('text', '') for x in f.get('spans', []))
-    return f"Question(s) this finding answers: {qtext or M.m.get('question', '') or 'not given'}\nFinding ({f.get('tier', '')}): {f.get('statement', '')}\nPICOST: P={f.get('P', '')}; I={f.get('I', '')}; C={f.get('C', '')}; O={f.get('O', '')}; S={f.get('S', '')}; T={f.get('T', '')}\nNumbers: {nums}\nSource span(s): {spans}"
+    return f"Question(s) this finding answers: {qtext or M.m.get('question', '') or 'not given'}\nFinding ({f.get('tier', '')}): {f.get('statement', '')}\nPIRD-OT: P={f.get('P', '')}; I={f.get('I', '')}; R={f.get('R', '')}; D={f.get('D', '')}; O={PX.metrics_text(f)}; T={f.get('T', '')}; context={f.get('context', '')}\nNumbers: {nums}\nSource span(s): {spans}"
 
 
 def dm_questions(M, text_kind='finding', table=True):
@@ -425,7 +425,7 @@ def rework_low_scores(M, data, evd, dm_evd, cn, mode):
     sysr = prompt(RW_PROMPT); reqs = []; items = {}
     for ck, nid, f in low:
         fnd = next((x for x in final_findings(M, ck)[0] if x['id'] == f['node'].get('source_id')), {}); crop = make_crop(M, ck, fnd) if fnd else None; items[f'{ck}__rework__{nid}'] = (ck, nid, f)
-        body = {'evd_statement': f['node'].get('statement', ''), 'quote': f['node'].get('quote', ''), 'tier': f['node'].get('tier'), 'finding': {k: fnd.get(k) for k in ('id', 'statement', 'P', 'I', 'C', 'O', 'S', 'T', 'numbers', 'spans')}, 'decision_model_scores': {**f['dm']['means'], 'lowest_question': min(f['dm']['means'], key=f['dm']['means'].get) if f['dm']['means'] else ''}}
+        body = {'evd_statement': f['node'].get('statement', ''), 'quote': f['node'].get('quote', ''), 'tier': f['node'].get('tier'), 'finding': {k: fnd.get(k) for k in ('id', 'statement') + PX.FIELDS + ('numbers', 'spans')}, 'decision_model_scores': {**f['dm']['means'], 'lowest_question': min(f['dm']['means'], key=f['dm']['means'].get) if f['dm']['means'] else ''}}
         reqs.append(L.Req(f'{ck}__rework__{nid}', RW_MODEL, 'Check this EVD statement and correct errors only:\n' + json.dumps(body, ensure_ascii=False), sysr, None, RW_EFFORT, 8000, images=[crop] if crop else []))   # reasoning tokens count against the budget
     M.m['stage_log'].setdefault('draft_rework', {})['prompt'] = 'pipeline/prompts/' + RW_PROMPT
     res = dispatch(M, 'draft_rework', reqs, mode)

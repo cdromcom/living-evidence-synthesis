@@ -5,14 +5,14 @@ Decision models cannot read images. They see text: the passage, the item, and th
 import collections, concurrent.futures as cf, json, os, re, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import fitz, lives_stages as S, llm_batch as L, pdf_pages as pp, decision_models as dm, config as C
+import fitz, pirdot as PX, lives_stages as S, llm_batch as L, pdf_pages as pp, decision_models as dm, config as C
 
 INS_QUE = 'The question was restyled on purpose. Does the reframed question still ask about what the original wording is about (same topic, methods and outcomes), allowing different phrasing, order and question form?'
 INS_CLM = 'Does the claim keep the meaning of the passage? Different wording is fine. Answer no only if the claim states a fact, number, comparison or degree of certainty that the passage does not support.'
 INS_CVT = 'Does the passage state this limitation or caveat? Different wording is fine. Answer no only if the caveat adds a fact, number or cause that the passage does not support.'
 QS_MAX = S.QS_MAX   # maximum accuracy for quality ratings: all verifiers judge every rating (no cascade)
 R = S.R
-JUDGE = C.role_model(R.get('verify_judge') or R['quote_check']); JUDGE_EFFORT = C.role_effort(R.get('verify_judge') or R['quote_check'], 'low')   # judges items that Neon produced (PICOST slots, quotes, questions, claims, caveats) when the two decision models disagree
+JUDGE = C.role_model(R.get('verify_judge') or R['quote_check']); JUDGE_EFFORT = C.role_effort(R.get('verify_judge') or R['quote_check'], 'low')   # judges items that Neon produced (PIRD-OT slots, quotes, questions, claims, caveats) when the two decision models disagree
 ALT = R.get('verify_judge_alt'); JUDGE_ALT = C.role_model(ALT) if ALT else None; JUDGE_ALT_EFFORT = C.role_effort(ALT, 'medium') if ALT else None   # judges items that the primary judge produced (a Sol fallback rating)
 JUDGE_TOK_GROUP, JUDGE_TOK_ITEM = 5000, 3000   # a reasoning model's thinking counts against the output budget
 EXTRACT = C.role_model(R['extract'])
@@ -20,7 +20,7 @@ NOT_CALLED = 'not called: all decision models agree'
 
 
 def producer_model(it):
-    """The model that produced an item. Everything the extraction made (PICOST slots, quotes, questions, claims, caveats) is Neon's; a quality or TRIPOD rating is its rater's (the one whose key is in the item id)."""
+    """The model that produced an item. Everything the extraction made (PIRD-OT slots, quotes, questions, claims, caveats) is Neon's; a quality or TRIPOD rating is its rater's (the one whose key is in the item id)."""
     if it.get('ntype') == 'QUALITY':
         m = re.search(r'\((\w+)\)$', it.get('nid', '')); keys = {k: mod for k, mod, _ in list(S.RATERS) + list(S.QS_FALLBACK)}
         return keys.get(m.group(1), EXTRACT) if m else EXTRACT
@@ -40,7 +40,7 @@ def judge_for(it): return judge_for_model(producer_model(it))
 def check_judge():
     if JUDGE == EXTRACT: raise ValueError(f"roles.verify_judge ({JUDGE}) is the extraction model: a model must not judge its own extractions")
     if C.role_model(R['quote_check']) == EXTRACT: raise ValueError('roles.quote_check is the extraction model: a model must not read the screenshots of its own quotes')
-SLOTS = {'P': 'Population', 'I': 'Intervention', 'C': 'Comparator', 'O': 'Outcome', 'S': 'Study design', 'T': 'Timeframe'}
+SLOTS = PX.SLOTS   # PIRD-OT (2026-12-04); O is built from the metrics list
 SAME = 'Do TEXT A and TEXT P say exactly the same thing, with the same numbers, names, signs and symbols (ignore spacing, hyphenation and subscript formatting)?'
 
 
@@ -71,10 +71,10 @@ def build_items(M):
         def crop_of(fid, k): c = qdir / f'{fid}_s{k}.png'; return str(c) if c.exists() else None
         for f in ps.get('findings', []):
             pgs = sorted({s.get('pdf_page') for s in f.get('spans', []) if s.get('pdf_page')} | {n.get('pdf_page') for n in f.get('numbers', []) if n.get('pdf_page')})[:2]
-            rec = '\n'.join(f"{SLOTS[k]}: {f.get(k) or 'Not reported'}" for k in SLOTS); passage = pages_text(doc, pgs) or '(no cited page)'; passage += ('\n\n[CONTEXT: page 1 and Methods pages, for population, design and timeframe]\n' + pages_text(doc, methods_pages(doc, exclude=pgs), cap=3000)) if WITH_METHODS else ''; gid = f"{ck}|{f['id']}"
-            groups.append({'gid': gid, 'instruction': 'PICOST: for each slot, is the value supported by the passage?', 'item': rec, 'passage': passage, 'crop': crop_of(f['id'], 1)})
+            rec = '\n'.join(f"{SLOTS[k]}: {PX.slot_text(f, k)}" for k in SLOTS); passage = pages_text(doc, pgs) or '(no cited page)'; passage += ('\n\n[CONTEXT: page 1 and Methods pages, for population, design and timeframe]\n' + pages_text(doc, methods_pages(doc, exclude=pgs), cap=3000)) if WITH_METHODS else ''; gid = f"{ck}|{f['id']}"
+            groups.append({'gid': gid, 'instruction': 'PIRD-OT: for each slot, is the value supported by the passage?', 'item': rec, 'passage': passage, 'crop': crop_of(f['id'], 1)})
             for k in SLOTS:   # one row per slot, so each slot can be judged and benchmarked on its own
-                items.append({'paper': ck, 'ntype': 'PICOST', 'nid': f"{f['id']}: {SLOTS[k]}", 'what': f'{SLOTS[k]} slot supported by the cited pages', 'text': short(f.get(k) or 'Not reported', 400), 'kind': 'slot', 'gid': gid, 'slot': k, 'item': rec, 'passage': passage, 'crop': crop_of(f['id'], 1),
+                items.append({'paper': ck, 'ntype': 'PIRDOT', 'nid': f"{f['id']}: {SLOTS[k]}", 'what': f'{SLOTS[k]} slot supported by the cited pages', 'text': short(PX.slot_text(f, k), 400), 'kind': 'slot', 'gid': gid, 'slot': k, 'item': rec, 'passage': passage, 'crop': crop_of(f['id'], 1),
                               'dm_q': {k: dm.noul(f"Is the {SLOTS[k]} slot value in the record supported by the passage (or correctly marked Not reported)?")}})
             for k, s in enumerate(f.get('spans', []), 1):
                 v = s.get('vision')
@@ -116,7 +116,7 @@ def judge_needed(dm_scores, models=None):
 def stage_verify(M, mode):
     st = M.m['stage_log'].setdefault('verify', {})
     if st.get('status') == 'done': return
-    check_judge(); items, groups = build_items(M); sysv = S.prompt('verify-item-v1.md'); st['prompt'] = 'pipeline/prompts/verify-item-v1.md'; reqs = []
+    check_judge(); items, groups = build_items(M); sysv = S.prompt('verify-item-v2.md'); st['prompt'] = 'pipeline/prompts/verify-item-v2.md'; reqs = []
     for i, it in enumerate(items): it['id'] = f'v{i:04d}'
     def run(it):
         state = it['item'] if it['kind'] == 'precomputed' else f"PASSAGE:\n{it['passage']}\n\nITEM:\n{it['item']}"
@@ -134,7 +134,7 @@ def stage_verify(M, mode):
         if it['kind'] == 'text' and it['id'] in call_ids:
             body = f"INSTRUCTION: {it['instruction']}\n\nITEM:\n{it['item']}\n\nPASSAGE:\n{it['passage']}"
             reqs.append(L.Req(it['id'], judge_for(it)[0], body, sysv, None, judge_for(it)[1], JUDGE_TOK_ITEM, images=[it['crop']] if it.get('crop') else []))
-    res = S.dispatch(M, 'verify_sonnet', reqs, mode); st['sonnet_called_for'] = {'text items': len(call_ids), 'PICOST findings': len(call_gids), 'of text items': sum(1 for it in items if it['kind'] == 'text'), 'of PICOST findings': len({it['gid'] for it in items if it['kind'] == 'slot'})}
+    res = S.dispatch(M, 'verify_sonnet', reqs, mode); st['sonnet_called_for'] = {'text items': len(call_ids), 'PIRD-OT findings': len(call_gids), 'of text items': sum(1 for it in items if it['kind'] == 'text'), 'of PIRD-OT findings': len({it['gid'] for it in items if it['kind'] == 'slot'})}
     for it, r in zip(items, dres):
         it['scores'] = {}; it['reasons'] = {}; it['judge'] = C.role_model(R['quote_check']) if it['kind'] == 'precomputed' else (judge_for_model(EXTRACT)[0] if it['kind'] == 'slot' else judge_for(it)[0])
         if it['kind'] == 'precomputed': it['scores']['sonnet'] = it['sonnet_score']; it['reasons']['sonnet'] = it['sonnet_reason']; it['sonnet_called'] = True   # quote_check stage: roles.quote_check reads every quote screenshot
@@ -180,14 +180,14 @@ def image_question(x, text):
 
 
 def add_image_scores(M):
-    """Second verifier on every item that has a screenshot: Liquid d1.2-ultra looks at the image (JP, 2026-11-26). PICOST slots and QUE rewordings are skipped (the screenshot shows one quote, not the Methods page or the reframing)."""
+    """Second verifier on every item that has a screenshot: Liquid d1.2-ultra looks at the image (JP, 2026-11-26). PIRD-OT slots and QUE rewordings are skipped (the screenshot shows one quote, not the Methods page or the reframing)."""
     f_ = M.dir / 'verification.json'
     if not f_.exists(): return
     items = json.loads(f_.read_text(encoding='utf-8')); todo = []
     for ck in M.m['papers']:
         pass
     for x in items:
-        if x['ntype'] == 'PICOST' or (x['ntype'] == 'QUE' and not x['nid'].endswith(' quote')): continue
+        if x['ntype'] == 'PIRDOT' or (x['ntype'] == 'QUE' and not x['nid'].endswith(' quote')): continue
         crop = x.get('crop')
         if not crop and x['ntype'] in ('QUE', 'CLM', 'CVT'):
             base = x['nid'].split()[0]; d = M.dir / x['paper'] / 'quote_crops'; k = {'Q': 'questions', 'C': 'claims', 'V': 'caveats'}.get(base[0])
@@ -241,7 +241,7 @@ def rerun_liquid_text(M):
     for a, b, sc in zip(fresh, items, res):
         if 'liquid_d1_ultra' not in b: b['liquid_d1_ultra'] = b['scores'].get('liquid')
         b['scores']['liquid'] = sc; b['liquid_model'] = dm.MODELS['liquid']
-        if a['ntype'] != 'PICOST': b['passage'] = short(a.get('passage') or a['item'], 600)
+        if a['ntype'] != 'PIRDOT': b['passage'] = short(a.get('passage') or a['item'], 600)
         revote(b)
     f_.write_text(json.dumps(items, indent=1, ensure_ascii=False, default=str), encoding='utf-8')
     M.m['stage_log'].setdefault('verify_liquid_rerun', {}).update(status='done', model=dm.MODELS['liquid'], scored=sum(1 for r in res if r is not None)); M.save()
@@ -298,12 +298,12 @@ def add_novel_share(M):
 
 
 def rerun_with_new_questions(M, mode='standard'):
-    """Rerun the verifiers (the judge, Perplexity, Liquid d1.2-ultra) on PICOST slots (now with page 1 and the Methods pages) and on CLM, CVT and QUE judgments (now with meaning-based questions: rewording and restyling are fine). The earlier scores are kept in `scores_before_rerun` for comparison."""
+    """Rerun the verifiers (the judge, Perplexity, Liquid d1.2-ultra) on PIRD-OT slots (now with page 1 and the Methods pages) and on CLM, CVT and QUE judgments (now with meaning-based questions: rewording and restyling are fine). The earlier scores are kept in `scores_before_rerun` for comparison."""
     f_ = M.dir / 'verification.json'; items = json.loads(f_.read_text(encoding='utf-8')); fresh, groups = build_items(M)
     assert len(fresh) == len(items)
-    idx = [i for i, (a, b) in enumerate(zip(fresh, items)) if a['ntype'] == 'PICOST' or (a['ntype'] in ('CLM', 'CVT', 'QUE') and not a['nid'].endswith(' quote'))]
+    idx = [i for i, (a, b) in enumerate(zip(fresh, items)) if a['ntype'] == 'PIRDOT' or (a['ntype'] in ('CLM', 'CVT', 'QUE') and not a['nid'].endswith(' quote'))]
     for i in idx: assert (fresh[i]['paper'], fresh[i]['ntype'], fresh[i]['nid']) == (items[i]['paper'], items[i]['ntype'], items[i]['nid'])
-    sysv = S.prompt('verify-item-v1.md'); reqs = []
+    sysv = S.prompt('verify-item-v2.md'); reqs = []
     for g in groups: reqs.append(L.Req('g::' + g['gid'], judge_for_model(EXTRACT)[0], f"INSTRUCTION: {g['instruction']}\n\nITEM:\n{g['item']}\n\nPASSAGE:\n{g['passage']}", sysv, None, judge_for_model(EXTRACT)[1], JUDGE_TOK_GROUP, images=[g['crop']] if g.get('crop') else []))
     for i in idx:
         a = fresh[i]
@@ -324,7 +324,7 @@ def rerun_with_new_questions(M, mode='standard'):
         else:
             j = S.safe_json(res.get(f'v{i:04d}') or L.Res('', False)) or {}; b['scores']['sonnet'] = to_score(j['verdict']) if 'verdict' in j else None; b['reasons']['sonnet'] = j.get('reason', '')
         b['scores'].update({pv: d_.get(pv) for pv in R['decision_models']}); b['what'] = a['what']
-        if a['ntype'] != 'PICOST': b['passage'] = short(a.get('passage') or a['item'], 600)
+        if a['ntype'] != 'PIRDOT': b['passage'] = short(a.get('passage') or a['item'], 600)
         revote(b)
     f_.write_text(json.dumps(items, indent=1, ensure_ascii=False, default=str), encoding='utf-8')
     M.m['stage_log'].setdefault('verify_rerun_methods', {}).update(status='done', items=len(idx)); M.save(); return items
@@ -334,7 +334,7 @@ def rescore_quality(M, mode='standard'):
     """After the quality-signal ratings are rerun: score the new QUALITY items (rating against its quote) with the judge model, Perplexity and Liquid d1.2-ultra, replace the old QUALITY items in verification.json, then read their screenshots with d1.2-ultra (digits)."""
     f_ = M.dir / 'verification.json'; items = json.loads(f_.read_text(encoding='utf-8')) if f_.exists() else []
     fresh, _ = build_items(M); new = [a for a in fresh if a['ntype'] == 'QUALITY']
-    sysv = S.prompt('verify-item-v1.md'); reqs = []
+    sysv = S.prompt('verify-item-v2.md'); reqs = []
     for i, a in enumerate(new): a['id'] = f'q{i:04d}'
     def run(a):
         state = f"PASSAGE:\n{a['passage']}\n\nITEM:\n{a['item']}"; out = {}
