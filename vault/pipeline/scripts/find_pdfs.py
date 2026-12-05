@@ -143,6 +143,10 @@ def collect(a):
     from rapidfuzz import fuzz
     for f in sorted(dl.glob('*.pdf'), key=lambda x: x.stat().st_mtime):
         if f.stat().st_mtime < (out / 'state.csv').stat().st_mtime - 3600 * 12: continue   # only files newer than about half a day before the last run
+        import pdf_kind
+        try: deck, why = pdf_kind.is_slide_deck(f)
+        except Exception: deck, why = False, []
+        if deck: print('skipped, slide deck:', f.name, '(' + '; '.join(why) + ')'); skipped.append(f.name); continue   # JP 2026-12-05
         try: txt, n = pdf_text(f)
         except Exception: continue
         hit = None
