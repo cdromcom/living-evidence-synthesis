@@ -1,5 +1,29 @@
 # Answers, 2026-12-05 (night): caching smoke test, API accounts, workflow document, hackathon sheet, unlabelled papers, groups
 
+## 000. Closed-data PDFs sorted by task type too (latest)
+- off-shoot-papers/closed-data now has one folder per task type, each Supplementary folder beside its paper: E3 4, E4 1, H1 4, H2 10, M1 2, M2 4, M3 7, M4 6, and 1 in closed-data/unlabeled (Collins and Raman 2026, a literature review framework, not research evaluation). That is 39 PDFs.
+- Labels come from the hackathon Papers tab where the paper is listed, otherwise from the title. Check these five: Huang 2025 PaperEval (M2), Jayaram 2026 Google Paper Assistant (M4), Liu 2024 Miscitations (E3), Zhang 2026 FalsiCite (E3), Rajtmajer 2026 replicability (M1). pdf_dirs.py reads closed-data task folders (38 PDFs found; the unlabeled one is skipped).
+- The dataset-check rerun was restarted so it sees the new folders. Not committed or pushed.
+
+## 00. PDFs sorted by task type in seed-papers and open-data (latest)
+- Done: seed-papers (25 PDFs) and off-shoot-papers/open-data (54 PDFs) now have one folder per task type, with each Supplementary folder beside its paper. open-data/unlabeled holds Butters, He and Nazarovets (ignored in Stage II). The papers-by-task symlink folder is deleted.
+- seed-papers counts: E1 2, E3 4, E4 2, H1 3, H2 5, M2 1, M4 8. I assigned these from titles; please check Akyon (H2), Huntington-Klein (E4), Liu and Shah (M4), Lou (M4), Xu (E3).
+- Scripts: new scripts/pdf_dirs.py; 12 scripts patched to read the task folders; selftest 232 passed.
+- My mistake: a test call of seed_dataset_checks.py with --help emptied its results.json and summary.csv in ~/.cache/lives-bench/screening/seed_dataset/. A full rerun (118 PDFs) is running in the background; by_report.csv was not touched.
+- Not committed or pushed.
+
+
+## 0. Cap, Pangram, stop messages, failed papers, groups (latest first)
+- cap_usd raised from 12.0 to 15.0 in config/pipeline.json (JP). Paid helpers not counted in spent_usd stay outside the cap: Pangram, question merge, question tiers, link reasons, caption verify, Liquid image scores, the decision-model calls of the draft check and verification, write_src.py.
+- Pangram already ran automatically in the quality signals export, once per paper. Skill-controls.md said it needed approval per batch; it now says it runs automatically.
+- node_review stop message: it named apply_node_edits.py, which does not exist. It now gives five steps: open the Drafts tab or node_name_review.tsv, fill approve or disapprove and your wording, run node_review.py apply RUN FILE.tsv, check with node_review.py status RUN, then lives_run.py --resume RUN --approve node_review.
+- link_review.py is not broken. Its stop message was unclear. It now gives two routes: link_review.py review RUN in the terminal (Enter keeps, r removes, c changes target, q saves and stops), or fill the three yellow columns of the Links (review) tab and run link_review.py apply RUN SOURCE. Then lives_run.py --resume RUN --approve link_review (refused until every flagged link has a decision).
+- Failed paper on resume: a paper that fails a stage gets a failed note in the manifest, and every later stage and every resume skips it. A resume does not retry it. Two or more failed papers stop the run. To retry, start a new run with only that paper. A paper stopped as "needs JP" (output cut off after every retry) is not counted as failed. A comment in the code claimed the opposite; it is corrected.
+- Groups: Ethics ignored; a second M1 Replication group makes 10 groups on 9 task types (needs JP's confirmation). The 3 unlabeled papers (Butters, He, Nazarovets) are left out of Stage II, leaving 54 papers. Thelwall and Yaghi and Yang et al. were moved to M2 (two papers).
+- Folders by task: ~/living-synthesis/hackathon/papers-by-task/ (symlinks; E3 also has a weave-in-from-review-generation subfolder with Rao 2026 and Zubeldia 2026).
+- selftest: 232 passed, 0 failed. Not committed or pushed yet.
+
+
 ## 1. Caching smoke test: it works
 - Two real requests to claude-sonnet-5-5 with a shared 1.5k-token system prompt (a few cents).
 - Standard mode: both requests read 1,771 cached tokens, no error. The cache was already warm from an aborted attempt a minute earlier.

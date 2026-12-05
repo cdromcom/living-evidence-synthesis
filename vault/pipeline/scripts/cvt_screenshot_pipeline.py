@@ -13,6 +13,7 @@ import re
 import sys
 import unicodedata
 from pathlib import Path
+import sys as _s, pathlib as _p; _s.path.insert(0, str(_p.Path(__file__).resolve().parent)); from pdf_dirs import task_dirs, all_pdfs, find_pdf
 
 import fitz
 
@@ -53,7 +54,7 @@ CITEKEY_TO_PDF_HINT = {
 
 def find_pdf(citekey: str):
     hint = CITEKEY_TO_PDF_HINT.get(citekey, citekey.split('20')[0].lower())
-    matches = [p for p in sorted(PDFS.glob('*.pdf')) if hint.lower() in p.name.lower()]
+    matches = [p for p in all_pdfs(PDFS) if hint.lower() in p.name.lower()]
     return matches[0] if matches else None
 
 

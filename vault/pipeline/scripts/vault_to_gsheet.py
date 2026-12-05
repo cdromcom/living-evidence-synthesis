@@ -35,6 +35,7 @@ output file is overwritten. To refresh the Google Sheet, upload the new .xlsx; J
 judgments live in the Sheet, so upload to a new Sheet or copy them over first.
 """
 import argparse
+import sys as _s, pathlib as _p; _s.path.insert(0, str(_p.Path(__file__).resolve().parent)); from pdf_dirs import task_dirs, all_pdfs, find_pdf
 import datetime as dt
 import glob
 import json
@@ -305,7 +306,7 @@ def main():
             picost[j["evd_id"]] = j
     else:
         print("warning: picost folder not found; PICOST columns left empty", file=sys.stderr)
-    pdfs = sorted(os.listdir(a.pdf_dir)) if os.path.isdir(a.pdf_dir) else []
+    pdfs = [p.name for p in all_pdfs(a.pdf_dir)] if os.path.isdir(a.pdf_dir) else []
     pdfs = [p for p in pdfs if p.lower().endswith(".pdf")]
     if not pdfs:
         print("warning: no PDFs found; PDF file column left empty", file=sys.stderr)

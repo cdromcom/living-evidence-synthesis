@@ -13,6 +13,7 @@ import os
 import json
 import re
 from pathlib import Path
+import sys as _s, pathlib as _p; _s.path.insert(0, str(_p.Path(__file__).resolve().parent)); from pdf_dirs import task_dirs, all_pdfs, find_pdf
 
 import fitz
 fitz.TOOLS.mupdf_display_errors(False)  # PyMuPDF
@@ -84,7 +85,7 @@ def main():
     compiled = {w: re.compile(rf"\b{pat}\b", re.IGNORECASE) for w, pat in WORDS.items()}
     rows = []
     for citekey, pdf_name in PDFS.items():
-        pdf_path = PDF_DIR / pdf_name
+        pdf_path = find_pdf(PDF_DIR, pdf_name) or PDF_DIR / pdf_name
         if not pdf_path.exists():
             import pdf_pages
             pdf_path = pdf_pages.resolve_pdf(citekey) or pdf_path   # file names change when a paper moves to a newer version
