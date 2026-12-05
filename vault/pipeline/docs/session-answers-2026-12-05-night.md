@@ -1,11 +1,41 @@
 # Answers, 2026-12-05 (night): caching smoke test, API accounts, workflow document, hackathon sheet, unlabelled papers, groups
 
+## 000000. Venue tiers for the Pangram order, and embedding models in extraction and rating (latest)
+**Pangram order, with your tier definition**
+- Lower: MDPI, JMIR, Scientific Reports, Cureus, BMJ and variants, less popular journals, niche workshops. Mid: preprints. Upper: all other venues.
+- config/pangram_priority.csv is rebuilt: 8 lower, 34 mid, 12 upper (54 papers). I read the first two pages of each PDF by script.
+- Lower (8): Yang 2026 (MDPI Publications), Abdalla 2023 (MDPI Information), Adam 2026 (JMIR), Cheng 2026 (SAGE Digital Health), Shereefdeen 2025 (SAGE INQUIRY), Lettner 2026 (Adv Clin Exp Med), Okeke 2026 (J Manag Care Spec Pharm), Alvarez 2024 (Scholarly Document Processing workshop).
+- Upper (12): Spiero (J Clin Epidemiol), Ying (npj Digital Medicine), Forero (JAMIA), Nyrhi (eBioMedicine), Thelwall and Yaghi and Bharti (Scientometrics), Zancanaro (European Heart Journal Imaging), Brodeur (PNAS), Javaji (IJCNLP-AACL main), Ko (Findings of EMNLP), Hu (Findings of ACL), Du (EMNLP main).
+- Judgement calls to check: I put the workshop paper (Alvarez) in lower; Okeke and the two SAGE journals count as "less popular journals" by my reading; Zhang 2025, Pataranutaporn 2025 (IZA working paper) and Rao 2026 have no venue stamp and are marked "check" in the mid tier. Papers on arXiv are mid even if a conference later published them.
+- No paper in the 54 came from BMJ, Scientific Reports or Cureus.
+
+**Do embedding models run in extraction and rating? No.**
+- Extraction (Gemini 4 Neon) and the quality ratings (Neon and Opus, with Sol adjudicating) use no embedding model.
+- Embeddings appear in only two places, both local and free: (1) question merging, after extraction and before drafting, where EmbeddingGemma 2 finds candidate question pairs at similarity 0.88 or more, an LLM judges them and you decide; (2) caption_match.py (EmbeddingGemma 2, DNA-VL-STEER-2B and harrier-oss-v1-0.6b) checks that table and figure crops match their captions. lives_run.py does not call caption_match.py; you run it yourself, and the content check shows its flags if its output file exists.
+- The three-embedding screening vote was retired on 2026-12-04 and is not part of a run.
+
 ## 00000. PR 100 merged, Pangram for open-data only, readiness before the restart (latest)
-- PR 100 is merged.
-- Pangram ($25): qs_export.py now runs Pangram only for open-data papers; others get a "not run" row. config/pangram_priority.csv orders the 54 open-data papers: 31 with a preprint-server or review-site stamp first, then 23 others. "Lower-tier venue" is not defined anywhere, so I used the preprint stamp as the guess; edit the CSV if you mean something else.
-- Batch 1 is prepared but not run: config/batch1-proposed-2026-12-05.txt (E1 Mostafa, E3 Brian, H1 Chen, M1 Nguyen, M4 Li). Dry run: expected $11.61 for every stage, worst case $15.85, cap $15. Extraction alone is expected at $2.13 (Neon), $1.86 recheck (Sol), $1.33 adjudicate (Sonnet); draft, checks and quality ratings are rough, unmeasured numbers.
-- Not verified on real papers: PIRD-OT extraction output, find_supp_mat.py, caching savings in a real run, the new stop messages. The first real batch tests all of these.
-- selftest 232 passed. Log.md and Skill-controls.md are updated. A background dataset-check rerun is still running; a restart stops it (it only rebuilds a scratch file).
+PR #100 is merged. The Pangram change and the batch 1 plan are in PR #101, which is not merged.
+
+**Pangram ($25)**
+- Pangram now runs only on papers in off-shoot-papers/open-data, during the quality signals phase. Other papers get a "not run" row.
+- config/pangram_priority.csv orders the 54 open-data papers. The 31 whose first pages carry a preprint-server or review-site stamp (arXiv, medRxiv, OpenReview and similar) come first, then the other 23.
+- "Lower-tier venue" is not defined anywhere in the project, so the stamp is my stand-in. It is a keyword match on the first two pages, not checked by hand. Papers that sit on arXiv but were published elsewhere will rank as lower tier. Edit the CSV if you mean something else.
+- I do not know Pangram's cost per paper, so I cannot say how many of the 54 the $25 covers. I did not check your Pangram balance.
+
+**Batch 1 is prepared and not run**
+- File: config/batch1-proposed-2026-12-05.txt. Five open-data preprints, one per task type: E1 Mostafa, E3 Brian, H1 Chen, M1 Nguyen, M4 Li.
+- Dry run on those five: all stages together are expected to cost $11.61, worst case $15.85, against the $15 cap. Extraction alone is expected at $2.13 (Gemini), $1.86 for the recheck (Sol) and $1.33 for the adjudication (Sonnet). The draft, checks and quality-rating numbers are rough and unmeasured. selftest: 232 passed, 0 failed.
+
+**Are we aligned on a successful run when you wake up?**
+Partly. The code is ready, and the first stop is a human review step.
+- Checked: the dry run works end to end on the five papers and reads the page counts. The notes are in Log.md and Skill-controls.md, including the exact command to start batch 1 and the warning never to unzip the Wahle supplement. All of it is pushed.
+- Never run on a real paper: the PIRD-OT extraction output, find_supp_mat.py, the caching saving in a real run, the new node_review and link_review stop messages, and the Pangram limit to open-data papers. Batch 1 is the first real test of all five, and something may need fixing. I am not promising it runs cleanly on the first try.
+- Balances: Claude at about $31 is the tightest. Batch 1 is expected to fit, but the later stages are the unmeasured part of the estimate.
+
+**Before you restart**
+- A background dataset-check rerun (seed_dataset_checks.py, 117 PDFs) is still running. It only rebuilds scratch files in ~/.cache/lives-bench/screening/seed_dataset/. A restart stops it; I can rerun it afterwards.
+- The scheduled jobs are saved with launchd and should reload at login. I did not verify this.
 
 ## 0000. Are the balances enough, and how many papers with supplementary material? (latest)
 - Short answer: enough for a first batch of 5 and for about 20 to 30 papers in total. Claude (about $31) runs out first. Google and OpenAI cover all 54 papers.

@@ -20,7 +20,7 @@ Part 1 is `Skill.md` (the step-by-step procedure for one paper). This file holds
 | Review stops | you run or resume `lives_run.py` and it stops for a person |
 | Screening before extraction | you decide which candidate papers enter a run |
 | Intake and supplements | new report files arrive (Word or PDF) or supplements are needed |
-| Module Q: Quality signals | automatic after every batch (JP, 2026-11-26); Pangram runs automatically during the quality signals phase, once per paper, for open-data papers only (JP, 2026-12-05, $25 of credits); the order is config/pangram_priority.csv (preprint-stamped papers first, then the others); replaces the per-batch approval of 2026-12-04 |
+| Module Q: Quality signals | automatic after every batch (JP, 2026-11-26); Pangram runs automatically during the quality signals phase, once per paper, for open-data papers only (JP, 2026-12-05, $25 of credits); the order is config/pangram_priority.csv (lower-tier venues first: MDPI, JMIR, Scientific Reports, Cureus, BMJ and variants, less popular journals, niche workshops; then mid-tier preprints; then all other venues); replaces the per-batch approval of 2026-12-04 |
 | Paper identity for Module Q | `citekey_resolver.py`: vault page, arXiv id (DataCite first, then the arXiv API), OpenAlex (with key), Crossref, then a generated key; a person only when author, title and year are all missing (JP, 2026-11-28) |
 
 ## The paper processor (`pipeline/scripts/lives_run.py`)
