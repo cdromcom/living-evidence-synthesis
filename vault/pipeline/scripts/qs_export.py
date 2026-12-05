@@ -55,7 +55,10 @@ def run_code_checks(M, log=print):
             try: items += RP.collect(pdf, key, doi=rm.get('doi') or None, title=rm.get('title') or meta.get('title'), vendors=('OpenAI', 'Anthropic', 'Google', 'Meta', 'Mistral'), first_author=rm.get('first_author') or None, arxiv_id=rm.get('arxiv_id'))
             except Exception as e: err = f'{type(e).__name__}: {e}'; items.append({'id': 'provenance-error', 'label': 'Provenance checks', 'tool': 'run_provenance.py', 'status': 'unavailable', 'result': 'The provenance checks could not run.', 'detail': err[:300], 'url': '', 'checked_utc': now(), 'http_status': None})
         try:   # JP, 2026-11-28: Pangram runs with every Quality Signals run, at most once per paper (a stored result for the same PDF is reused)
-            import ai_writing; items.append(ai_writing.item(pdf, load_store().get('papers', {}).get(key, {}).get('provenance', [])))
+            if 'off-shoot-papers/open-data/' not in str(pdf):   # JP, 2026-12-05: Pangram credits ($25) are for open-data papers only; the order is in config/pangram_priority.csv
+                items.append({'id': 'ai-writing', 'label': 'AI-writing check', 'tool': 'Pangram', 'status': 'unavailable', 'result': 'The AI-writing check was not run: Pangram is applied to open-data papers only.', 'detail': '', 'url': '', 'checked_utc': now(), 'http_status': None, 'response_sha256': None, 'data': {}})
+            else:
+                import ai_writing; items.append(ai_writing.item(pdf, load_store().get('papers', {}).get(key, {}).get('provenance', [])))
         except Exception as e: items.append({'id': 'ai-writing', 'label': 'AI-writing check', 'tool': 'Pangram', 'status': 'unavailable', 'result': 'The AI-writing check could not run.', 'detail': f'{type(e).__name__}: {e}'[:200], 'url': '', 'checked_utc': now(), 'http_status': None, 'response_sha256': None, 'data': {}})
         try: items.append(stat_item(pdf))
         except Exception as e: items.append({'id': 'stat-checks', 'label': 'Statistical accuracy (scripted)', 'tool': 'stat_checks.py', 'status': 'unavailable', 'result': 'The statistics checks could not run.', 'detail': f'{type(e).__name__}: {e}'[:300], 'url': '', 'checked_utc': now(), 'http_status': None})
