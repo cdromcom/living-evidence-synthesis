@@ -75,6 +75,10 @@ A flagged finding is re-extracted blind by Sol; if Sol and Neon disagree on a nu
 - **`--fast`:** standard mode for every stage, with drafting and quality signals running at the same time. About 25 minutes for four papers at about twice the cost.
 - Pilot plan (JP, 2026-11-26): the cap was $6 per batch; `cap_usd` in `pipeline.json` is now **$12.0** (raised 2026-11-27 for the four-paper test of the new model procedure; JP's note there says to revert to 6.0 afterwards; the one-time $13.50 for the last stage of batch02 on 2026-11-28 needed JP's approval). A run may be split into two batches (stages 1 to 5, then 6 and 7 with `--resume RUN_ID --new-batch`), each with its own cap. Standard mode is fine for piloting.
 
+### Prompt caching is on for all runs (JP, 2026-12-05)
+
+Prompt caching is on for every run, batch and standard. For Claude requests, `llm_batch.plan_caching` adds a cache breakpoint on the system prompt and on the PDF whenever two or more requests of the same call share them (for example the quality-signal raters, the drafting, checking and verification stages that repeat one long instruction); a prefix used only once is never marked, because a cache write costs more than a plain read. OpenAI (GPT-6.2 Sol) and Gemini 4 Neon cache repeated prefixes automatically, so the runner only reads back how many tokens were served from the cache. Each stage in the manifest records `cache_read_tokens` and `cache_write_tokens`. Dry-run estimates and the spend cap still use full input prices, so they do not assume any discount. To switch it off, set `"prompt_caching": false` in `pipeline/config/pipeline.json` (this stops the Claude breakpoints; the automatic OpenAI and Gemini caching cannot be turned off from the runner). Effectiveness has not been measured yet; check `cache_read_tokens` after the first real run.
+
 ### Keeping four papers under 30 minutes (target in `pipeline.json`)
 The pilot took over 75 minutes. Most of it was waiting, not working. What helps, roughly in order of payoff:
 1. Use standard mode, which has no queue. Batch mode adds minutes per stage for a 50% discount.
