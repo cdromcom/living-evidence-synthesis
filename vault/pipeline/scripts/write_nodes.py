@@ -8,7 +8,7 @@ An existing non-empty page that this script did not write is never overwritten. 
 import argparse, json, re, shutil, sys
 from datetime import datetime
 from pathlib import Path
-import que_scope as QS, config as C, node_names as N, src_layout as SL, call_logger as cl, write_src as WS, write_overarching_rq as RQ
+import pirdot as PX, que_scope as QS, config as C, node_names as N, src_layout as SL, call_logger as cl, write_src as WS, write_overarching_rq as RQ
 
 VAULT = C.VAULT
 DG = VAULT / 'sysrev' / 'dgraph'
@@ -16,7 +16,7 @@ SRC = DG / 'source'
 ATT = SRC / 'src-attachments'
 FOLDER = N.FOLDER
 KIND = {'EVD': 'evidence', 'QUE': 'question', 'CLM': 'claim', 'CVT': 'caveat'}
-SLOTS = [('P', 'Population'), ('I', 'Intervention'), ('C', 'Comparison'), ('O', 'Outcome'), ('S', 'Study design'), ('T', 'Timeframe')]
+SLOTS = list(PX.SLOTS.items())   # PIRD-OT
 MARK = 'status: "test, not validated"'
 
 
@@ -157,8 +157,8 @@ def build(n, nodes, notes, ck, short, pic, pdf, pdir, run_id, nid, today, dry, c
     if t == 'EVD':
         out += ['## Source', '', src, '', '## Evidence', '', N.node_title(n), ''] + qlines + table_grounding(ck, short, nt)   # the complete evidence statement first (JP, 2026-11-29), then its quote
         if f:
-            what = f"> **Study design:** {f.get('S', '')}.\n>\n> **Outcome measured:** {f.get('O', '')}.\n>\n> **Tools or models:** {f.get('I', '')}."
-            out += ['## Methods Context', '', '> [!info] From the extraction card; the quotes behind these lines are in the extraction sheet, not yet on this page.', '', '### What?', '', what, '', '### How?', '', f"> **Comparison:** {f.get('C', '')}.", '', '### When?', '', f"> **Timeframe:** {f.get('T', '')}.", '', '### Who?', '', f"> **Population:** {f.get('P', '')}.", '']
+            what = f"> **Diagnosis of interest:** {f.get('D', '')}.\n>\n> **Outcome measured:** {PX.metrics_text(f)}.\n>\n> **Index test (AI system):** {f.get('I', '')}."
+            out += ['## Methods Context', '', '> [!info] From the extraction card; the quotes behind these lines are in the extraction sheet, not yet on this page.', '', '### What?', '', what, '', '### How?', '', f"> **Reference test:** {f.get('R', '')}.", '', '### When?', '', f"> **Timeframe:** {f.get('T', '')}.", '', '### Who?', '', f"> **Population:** {f.get('P', '')}.", '']
             nums = f.get('numbers') or []
             out += ['## Other Notes', '', f'> [!info] TRIPOD-LLM item 17 (Performance), EVD-specific. For the other items see [[sysrev/dgraph/source/{ck}#TRIPOD-LLM reporting|the TRIPOD-LLM table of the source page]].', '']
             if nums: out += ['| Measure | Value | Unit | PDF page |', '| --- | --- | --- | --- |'] + [f"| {x.get('label', '')} | {x.get('value', '')} | {x.get('unit', '')} | {x.get('pdf_page', '')} |" for x in nums] + ['']

@@ -96,7 +96,7 @@ end tell'''   # delay: without it the save failed; the name check stops an expor
 
 
 def main(a):
-    dry = '--dry-run' in a; folders = [Path(x).expanduser() for x in a if not x.startswith('--')] or [ROOT / 'seed-papers', ROOT / 'off-shoot-papers']
+    dry = '--dry-run' in a; folders = [Path(x).expanduser() for x in a if not x.startswith('--')] or [ROOT / 'seed-papers', ROOT / 'off-shoot-papers', ROOT / 'off-shoot-papers/open-data', ROOT / 'off-shoot-papers/closed-data']
     todo = []
     for d in folders:
         for p in sorted(d.glob('*.docx')):
@@ -108,9 +108,18 @@ def main(a):
                 (d / 'word-originals').mkdir(exist_ok=True); p.rename(d / 'word-originals' / p.name); log(action='docx to pdf', src=str(p), dst=str(pdf))
                 print(f'  saved {pdf.name[:90]} (Word original in word-originals/)')
             else: print('  FAILED: Microsoft Word could not convert it; open the file in Word and use Save As PDF')
+    import pdf_kind   # first step (JP, 2026-12-05): a slide deck is not a research report; it moves to slide-decks/ in the same folder
+    decks = 0
     for d in folders:
         for p in sorted(d.glob('*.pdf')):
-            if not STD.match(p.name): todo.append((d, p))
+            if STD.match(p.name): continue
+            try: deck, why = pdf_kind.is_slide_deck(p)
+            except Exception: deck, why = False, []
+            if deck:
+                decks += 1; print(('would move to slide-decks/' if dry else 'slide deck, moved to slide-decks/') + f': {p.name[:80]} ({"; ".join(why)})')
+                if not dry: (d / 'slide-decks').mkdir(exist_ok=True); p.rename(d / 'slide-decks' / p.name); log(action='slide deck set aside', src=str(p), reasons=why)
+                continue
+            todo.append((d, p))
     names = {norm(f.stem.split(' - ', 2)[-1])[:40]: f for d in folders for f in d.glob('*.pdf') if STD.match(f.name)}
     renamed = dups = lost = 0
     for d, p in todo:

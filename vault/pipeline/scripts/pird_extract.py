@@ -16,7 +16,7 @@ SRC = C.VAULT / 'sysrev/dgraph/source/pdfs'; EXPECT = C.PIPE['tokens']['expected
 slug = lambda p: re.sub(r'[^A-Za-z0-9]+', '-', Path(p).stem).strip('-')[:48] or 'paper'
 
 def pdfs(args):
-    paths = [Path(a).expanduser() for a in args] or [SRC / 'seed-papers', SRC / 'off-shoot-papers']
+    paths = [Path(a).expanduser() for a in args] or [SRC / 'seed-papers', SRC / 'off-shoot-papers', SRC / 'off-shoot-papers/open-data', SRC / 'off-shoot-papers/closed-data']
     return [f for p in paths for f in ([p] if p.is_file() else sorted(p.glob('*.pdf')))]
 
 def requests(files):

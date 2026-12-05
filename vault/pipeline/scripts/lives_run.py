@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
-"""LIVES batch runner: PDFs in, checked PICOST records out, with a hard limit of max_papers papers per batch (config/pipeline.json; 5 since 2026-12-04, JP) and a review gate (no new batch until JP has reviewed the earlier ones), a spending cap, stop rules and a run manifest (JP, 2026-11-25).
+"""LIVES batch runner: PDFs in, checked PIRD-OT records out, with a hard limit of max_papers papers per batch (config/pipeline.json; 5 since 2026-12-04, JP) and a review gate (no new batch until JP has reviewed the earlier ones), a spending cap, stop rules and a run manifest (JP, 2026-11-25).
 
   python3 lives_run.py PDF [PDF ...] [--mode standard|batch] [--cap 5.55] [--question "..."] [--dry-run]
   python3 lives_run.py --resume RUN_ID              continue a stopped or interrupted run (a submitted batch job is picked up again, not paid twice)
 
 Stages (one request per paper, or per paper with flagged findings, per stage; the whole stage goes out as ONE batch or one parallel standard run):
   0 screening   (RETIRED per JP 2026-12-04: the three-embedding vote, Haiku and Sonnet as the decider are retired; --screen and the prompt for a dataset remain in the code but are not part of a run; screening is screen_core.screen, where Perplexity pplx-decider-v1.3 decides and Sonnet 5.5 is consulted) (JP, 2026-11-30) before the first step the run asks for a dataset (a .xlsx, .csv or Google Sheet with candidate papers and, in a tab named Seeds, example papers; or the vault's own papers as seeds) and screens the candidates and the given PDFs against the seeds with three local embedding models and a majority vote (screen_papers.py); JP reads the result and decides; nothing is dropped. --screen DATASET gives it without the question; --no-screen skips it
-  1 picost      Gemini 4 Neon reads each PDF and returns PICOST records with locators and verbatim spans (prompts/picost-v6.md)
+  1 picost      Gemini 4 Neon reads each PDF and returns PIRD-OT records (P, I, R, D, T, context, metrics) with locators and verbatim spans (prompts/pirdot-v1.md; the stage key and picost.json keep their old names)
   2 spans       local, free: PyMuPDF finds every span, returns bounding boxes, saves highlighted pages, checks that each number is on the page; flags low-confidence,
                 multi-page, scanned and not-found items
-  3 recheck     GPT-6.2 Sol re-extracts the flagged findings independently, without seeing Neon's values (prompts/recheck-v2.md)
+  3 recheck     GPT-6.2 Sol re-extracts the flagged findings independently, without seeing Neon's values (prompts/recheck-v3.md)
   4 adjudicate  roles.adjudicate (Claude Sonnet 5.5 since 2026-11-27) decides, from the PDF, where Neon and Sol disagree (prompts/adjudicate-v2.md)
   5 checks      decision models score every finding (relevancy, fidelity, quote and table grounding); Sol vision on flagged, low-confidence and 10% sampled crops; Opus on rare disputes
   2b qmerge     (JP, 2026-11-28) question_merges.py proposes merges (EmbeddingGemma 2 candidates, a cheap model's judgement); STOP FOR REVIEW question_merges: the run stops before draft until JP has decided each proposal
@@ -35,7 +35,7 @@ import argparse, hashlib, json, os, platform, re, sys, time
 from datetime import datetime, timezone
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import call_logger as cl, llm_batch as L, pdf_pages as pp, lives_stages as S
+import call_logger as cl, llm_batch as L, pdf_pages as pp, lives_stages as S, pirdot as PX
 import fitz
 
 import config as C
@@ -44,7 +44,7 @@ MAX_PAPERS = LIM['max_papers']; CAP = LIM['cap_usd']; OVERRUN = LIM['overrun_fac
 TOK_PER_PAGE = TOK['per_page_input']   # input tokens per PDF page (measured on the 27 seed PDFs and billed calls)
 MAX_FINDINGS = LIM['worst_case_findings_per_paper']   # planning number for output budgets only; there is no cap on findings (JP, 2026-11-25)
 STAGE_MODEL = {'picost': C.ROLES['extract'], 'recheck': C.ROLES['recheck'], 'adjudicate': C.ROLES['adjudicate']}   # roles in pipeline/config/models.json
-STAGE_PROMPT = {'picost': 'pipeline/prompts/picost-v7.md', 'recheck': 'pipeline/prompts/recheck-v2.md', 'adjudicate': 'pipeline/prompts/adjudicate-v2.md'}
+STAGE_PROMPT = {'picost': 'pipeline/prompts/pirdot-v1.md', 'recheck': 'pipeline/prompts/recheck-v3.md', 'adjudicate': 'pipeline/prompts/adjudicate-v2.md'}
 def max_out(stage, n=0):   # n = pages for picost, flagged or disputed findings for recheck and adjudicate
     """Output plus thinking budget (max tokens) per request, from pipeline/config/pipeline.json. Measured on real runs: Neon 27,317 tokens for 10 pages and 12 findings (about 11,000 visible,
     16,000 thinking); Sol about 670 per flagged finding; Opus about 226 per dispute plus a thinking floor (it ran out at 1,450 on one dispute). Beyond 10 pages the picost growth is an extrapolation."""
@@ -190,14 +190,14 @@ def build(stage, M, run):
             for f in ps['findings']:
                 if f['id'] in fl:
                     pages = sorted({s.get('pdf_page') for s in f.get('spans', []) if s.get('pdf_page')} | {n.get('pdf_page') for n in f.get('numbers', []) if n.get('pdf_page')})
-                    lines.append(f"- {f['id']}: outcome: {f.get('O', '')[:200]}; section: {f.get('section', '')}; look at PDF pages {pages}")
+                    lines.append(f"- {f['id']}: metrics: {PX.metrics_text(f)[:200]}; section: {f.get('section', '')}; look at PDF pages {pages}")
             pgs = sorted({s.get('pdf_page') for f in ps['findings'] if f['id'] in fl for s in f.get('spans', [])} | {n.get('pdf_page') for f in ps['findings'] if f['id'] in fl for n in f.get('numbers', [])}); sp, keep = slice_pdf(ex(p['pdf']), pgs, str(run / ck / 'slice_recheck.pdf'))
             reqs.append(L.Req(f'{ck}__recheck', STAGE_MODEL[stage], f"Pages: give every page as the PDF page (position in the file, first page = 1), never a printed page number. {excerpt_note(keep)}\nFindings to extract independently:\n" + '\n'.join(lines), system, sp, 'high', max_out('recheck', len(fl))))
         elif stage == 'adjudicate':
             dis = p.get('disagreements', [])
             if not dis or p.get('stages', {}).get('adjudicate', {}).get('status') == 'done': continue
             ps = {f['id']: f for f in json.loads((run / ck / 'picost.json').read_text())['findings']}; rc = {f['id']: f for f in p.get('recheck', {}).get('findings', [])}
-            blob = json.dumps([{'id': i, 'reader_A': {k: ps[i].get(k) for k in ('statement', 'P', 'I', 'C', 'O', 'numbers', 'spans')}, 'reader_B': rc.get(i)} for i in dis], ensure_ascii=False)
+            blob = json.dumps([{'id': i, 'reader_A': {k: ps[i].get(k) for k in ('statement',) + PX.FIELDS + ('numbers', 'spans')}, 'reader_B': rc.get(i)} for i in dis], ensure_ascii=False)
             pgs = sorted({s.get('pdf_page') for i in dis for s in ps[i].get('spans', [])} | {s.get('pdf_page') for i in dis for s in (rc.get(i) or {}).get('spans', [])}); sp, keep = slice_pdf(ex(p['pdf']), pgs, str(run / ck / 'slice_adjudicate.pdf'))
             reqs.append(L.Req(f'{ck}__adjudicate', STAGE_MODEL[stage], f"Pages: give every page as the PDF page (position in the file, first page = 1), never a printed page number. {excerpt_note(keep)}\nFindings in dispute:\n{blob}", system, sp, 'high', max_out('adjudicate', len(dis))))
     return reqs

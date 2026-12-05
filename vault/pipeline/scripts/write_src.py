@@ -16,7 +16,7 @@ import argparse, collections, hashlib, json, re, sys, time
 from datetime import datetime, timezone
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import src_tools as ST, que_scope as QS, page_labels as PL, citekey_resolver as CR, timing as TM, call_logger as cl, config as C, llm_batch as L, pdf_pages as pp, methods_table_check as M, node_names as N, src_crops as K, src_sections as X, src_layout as SL
+import pirdot as PX, src_tools as ST, que_scope as QS, page_labels as PL, citekey_resolver as CR, timing as TM, call_logger as cl, config as C, llm_batch as L, pdf_pages as pp, methods_table_check as M, node_names as N, src_crops as K, src_sections as X, src_layout as SL
 import fitz
 fitz.TOOLS.mupdf_display_errors(False)
 
@@ -66,7 +66,7 @@ def pdf_pages_text(doc):
 
 
 def slim_finding(f):
-    out = {k: f.get(k) for k in ('id', 'tier', 'answers_QUE', 'supports', 'section', 'statement', 'P', 'I', 'C', 'O', 'S', 'T', 'numbers', 'notes')}
+    out = {k: f.get(k) for k in ('id', 'tier', 'answers_QUE', 'supports', 'section', 'statement') + PX.FIELDS + ('numbers', 'notes')}
     out['spans'] = [{'text': s.get('text'), 'pdf_page': s.get('pdf_page'), 'printed_page': s.get('printed_page')} for s in f.get('spans', [])]
     return out
 
@@ -485,7 +485,7 @@ def writing_rules_check(body):
     """lives_stages.writing_rules on the whole page (no em dash, all-caps words not on the allowed list), loaded lazily because lives_stages loads the decision-model keys."""
     import lives_stages as S
     r = S.writing_rules({'type': 'SRC', 'statement': body}, set())
-    caps_allowed = set(C.PIPE.get('writing', {}).get('caps_allowed', [])) | {'TL', 'DR', 'LLM', 'LLMs', 'PICOST', 'CI', 'SRC', 'EVD', 'QUE', 'CLM', 'CVT', 'PDF', 'RCT', 'AI', 'API', 'TRIPOD', 'PRECIS', 'ROBINS', 'GPT', 'USD', 'OSF'}
+    caps_allowed = set(C.PIPE.get('writing', {}).get('caps_allowed', [])) | {'TL', 'DR', 'LLM', 'LLMs', 'PICOST', 'PIRD', 'OT', 'CI', 'SRC', 'EVD', 'QUE', 'CLM', 'CVT', 'PDF', 'RCT', 'AI', 'API', 'TRIPOD', 'PRECIS', 'ROBINS', 'GPT', 'USD', 'OSF'}
     text = re.sub(r'\[\[[^\]]*\]\]|!\[\[[^\]]*\]\]|`[^`]*`', ' ', body)
     text = '\n'.join(l for l in text.split('\n') if not re.match(r'\s*(?:>\s*)*\|', l))   # table rows copy the paper's own cells verbatim, so a label printed in capitals there is a quotation (JP, 2026-11-28)
     text = re.sub(r'["“][^"”\n]{8,}["”]', ' ', text)   # quoted passages are verbatim too

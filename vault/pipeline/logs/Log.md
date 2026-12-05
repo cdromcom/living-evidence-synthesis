@@ -10209,3 +10209,8 @@ JP decided: Zenodo joins the weekly job, the 8,017 matches of the one-time downl
 - ~/Documents/living-synthesis-site had broken packs from cloud-evicted files; refetched into a new pack, fsck clean.
 - Search log rows 19 and 20 (NBER, SSRN) values and formatting fixed.
 - Finding: extraction, verification and node writing still use PICOST (lives_run.py step 1 uses prompts/picost-v6.md; pird_extract.py is dry-run only). PIRD-OT migration needed before overnight extraction.
+
+## 2026-12-05 (late), PIRD-OT migration, open-data and closed-data folders
+- Extraction step 1, verifier and node writer now use PIRD-OT (prompts/pirdot-v1.md, recheck-v3.md, verify-item-v2.md, sysrev/pirdot/SCHEMA.md 2.0, pirdot.py; lives_run, lives_verify, write_nodes, lives_stages, write_src, about_steps, run_to_gsheet). Legacy PICOST files kept. Selftest 221 passed, 0 failed. No model output exists in the new schema yet. Extraction is on hold until JP says go.
+- tidy_new_papers.py (the dedup and naming script) now sets aside slide decks first (to slide-decks/ in the same folder).
+- The 96 PDFs in off-shoot-papers were sorted by whether the paper links a code or data repository in its main text: 59 to off-shoot-papers/open-data, 37 to off-shoot-papers/closed-data, each with its "- Supplementary" folder (67 folders). Table in the scratchpad (opendata_classification.csv). tidy_new_papers, seed_dataset_checks and pird_extract now also read the two subfolders; find_supp_mat.py still reads only the top level of off-shoot-papers.
