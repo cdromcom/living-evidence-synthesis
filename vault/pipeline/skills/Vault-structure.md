@@ -3,6 +3,9 @@ page_type: reference
 created: 2026-11-24
 ---
 
+
+> **Cloud sync warning (added 2026-12-05).** Keep the vault out of every cloud-sync process (iCloud Drive, OneDrive, Dropbox, Google Drive) or make the sync keep every file on disk. When a sync service is low on space it replaces files with empty stand-ins ("evicted" or "dataless" files). A script that reads one gets 0 bytes or a cut-off file, which broke git packs, PDFs and the selftest on 2026-12-03 to 2026-12-05. Best: put the vault in an unsynced folder (for example `~/lives`) and back it up with git. If it must stay in `~/Documents`: iCloud Drive, right-click the folder in Finder, choose Keep Downloaded (and turn off Optimize Mac Storage); OneDrive, choose Always Keep on This Device; Dropbox, choose Make available offline. Check with `ls -lO FILE` (the flag `dataless` means evicted) and read a file with Python to download it again. Keep Downloaded is a workaround: a service can still pause or fail, so check the count of `dataless` files before a long run.
+
 # Vault structure (moved out of Skill.md on 2026-11-24; tree checked against the folders on 2026-12-04)
 
 Full folder tree and file-format notes for the vault. `Skill.md` keeps a short summary. Update the date above and add a line to `History.md` whenever the tree changes (it changed on 2026-11-25, 2026-11-28, 2026-11-29, 2026-11-30 and 2026-12-04).
