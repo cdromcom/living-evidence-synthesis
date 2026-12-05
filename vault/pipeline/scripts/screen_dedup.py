@@ -5,13 +5,14 @@ Matches: same DOI; same arXiv id; normalized title equal; title similarity >= 0.
 Also matches each record to the 27 seed source pages by DOI or title."""
 import argparse, difflib, json, os, re
 from pathlib import Path
+import sys as _s, pathlib as _p; _s.path.insert(0, str(_p.Path(__file__).resolve().parent)); from pdf_dirs import task_dirs, all_pdfs, find_pdf
 VAULT = Path(os.environ.get('LIVES_VAULT') or Path.home() / 'Documents/living-synthesis')
 def norm(t): return re.sub(r'[^a-z0-9]+', ' ', (t or '').lower()).strip()
 PRE = re.compile(r'arxiv|biorxiv|medrxiv|preprint|ssrn|openreview|research square|techrxiv', re.I)
 def seed_pdf_titles():
     # the seed PDF file names look like "Author et al. - 2024 - Title.pdf"; use the Title part
     out = []
-    for p in sorted((VAULT / 'sysrev/dgraph/source/pdfs/seed-papers').glob('*.pdf')):
+    for p in all_pdfs(VAULT / 'sysrev/dgraph/source/pdfs/seed-papers'):
         parts = p.stem.split(' - ', 2); out.append({'citekey': p.name, 'title': parts[2] if len(parts) == 3 else p.stem, 'doi': ''})
     return out
 def seeds():

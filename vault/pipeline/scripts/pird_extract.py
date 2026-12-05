@@ -11,12 +11,13 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import call_logger as cl, config as C, llm_batch as L, pdf_pages as pp
 import fitz
+import sys as _s, pathlib as _p; _s.path.insert(0, str(_p.Path(__file__).resolve().parent)); from pdf_dirs import task_dirs, all_pdfs, find_pdf
 MODEL = C.role_model(C.ROLES['extract']); PROMPT = C.VAULT / 'pipeline/prompts/pird-ot-v1.md'; OUT = cl.RUNS / 'pird-fulltext'
 SRC = C.VAULT / 'sysrev/dgraph/source/pdfs'; EXPECT = C.PIPE['tokens']['expected_share_used']['picost']
 slug = lambda p: re.sub(r'[^A-Za-z0-9]+', '-', Path(p).stem).strip('-')[:48] or 'paper'
 
 def pdfs(args):
-    paths = [Path(a).expanduser() for a in args] or [SRC / 'seed-papers', SRC / 'off-shoot-papers', SRC / 'off-shoot-papers/open-data', SRC / 'off-shoot-papers/closed-data']
+    paths = [Path(a).expanduser() for a in args] or [d for r in (SRC / 'seed-papers', SRC / 'off-shoot-papers', SRC / 'off-shoot-papers/open-data', SRC / 'off-shoot-papers/closed-data') for d in task_dirs(r)]
     return [f for p in paths for f in ([p] if p.is_file() else sorted(p.glob('*.pdf')))]
 
 def requests(files):

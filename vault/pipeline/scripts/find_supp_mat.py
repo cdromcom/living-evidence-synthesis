@@ -30,9 +30,10 @@ import fetch_pdfs_more as F
 import find_pdfs as FP
 sys.argv = _argv
 
+import sys as _s, pathlib as _p; _s.path.insert(0, str(_p.Path(__file__).resolve().parent)); from pdf_dirs import task_dirs, all_pdfs, find_pdf
 VAULT_PDFS = Path.home() / 'Documents/living-synthesis/sysrev/dgraph/source/pdfs'
 OFFSHOOT = VAULT_PDFS / 'off-shoot-papers'
-OFFSHOOT_DIRS = [OFFSHOOT, OFFSHOOT / 'open-data', OFFSHOOT / 'closed-data']   # since 2026-12-05 the off-shoot reports are sorted into open-data and closed-data; each PDF keeps its '- Supplementary' folder beside it
+OFFSHOOT_DIRS = [d for r in (OFFSHOOT, OFFSHOOT / 'open-data', OFFSHOOT / 'closed-data') for d in task_dirs(r)]   # and, since 2026-12-05, each task-type folder inside them (pdf_dirs.py)   # since 2026-12-05 the off-shoot reports are sorted into open-data and closed-data; each PDF keeps its '- Supplementary' folder beside it
 
 
 def offshoot_pdfs():
@@ -117,7 +118,7 @@ def scan_pdf(path):
 def scan(a):
     import tidy_new_papers; tidy_new_papers.main([])   # first: Word files to PDF, standard names, duplicates (JP, 2026-12-04)
     papers = {p.name: p for p in offshoot_pdfs()}
-    if a.seeds: papers.update({p.name: p for p in sorted(SEED_DIR.glob('*.pdf')) if not re.match(r'(?i)supplement|appendix', parse_name(p)[2])})
+    if a.seeds: papers.update({p.name: p for p in all_pdfs(SEED_DIR) if not re.match(r'(?i)supplement|appendix', parse_name(p)[2])})
     old_rows = [] if a.rescan else [r for r in load_state() if Path(r['pdf']).exists()]
     old_scan = {} if (a.rescan or not (DIR / 'scan.json').exists()) else json.loads((DIR / 'scan.json').read_text())
     known = {r['pdf'] for r in old_rows}
@@ -393,7 +394,7 @@ def status(a):
 # After the downloads are approved: unzip, name everything the same way, read the names.
 
 SEED_DIR = VAULT_PDFS / 'seed-papers'
-ROOTS = [SEED_DIR] + [d for d in OFFSHOOT_DIRS if d.is_dir()]
+ROOTS = task_dirs(SEED_DIR) + [d for d in OFFSHOOT_DIRS if d.is_dir()]
 SUPP_NAME = re.compile(r'^(?P<head>.+?) - (?P<yr>(?:19|20)\d\d|n\.d\.) - Supplementary - (?P<n>\d+)(?P<ext>\.[A-Za-z0-9]+)$')
 RISKY_EXT = {'.exe', '.dll', '.bat', '.cmd', '.scr', '.msi', '.dmg', '.app', '.jar', '.com', '.vbs', '.ps1', '.pkg'}
 JUNK = {'.ds_store', '__macosx', 'thumbs.db'}

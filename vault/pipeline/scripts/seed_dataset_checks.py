@@ -6,9 +6,10 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent / 'provenance'))
 import run_provenance as RP
+import sys as _s, pathlib as _p; _s.path.insert(0, str(_p.Path(__file__).resolve().parent)); from pdf_dirs import task_dirs, all_pdfs, find_pdf
 OUT = Path.home() / '.cache/lives-bench/screening/seed_dataset'; OUT.mkdir(parents=True, exist_ok=True)
 ROOT = Path.home() / 'Documents/living-synthesis/sysrev/dgraph/source/pdfs'
-FOLDERS = [Path(a).expanduser() for a in sys.argv[1:]] or [ROOT / 'seed-papers', ROOT / 'off-shoot-papers', ROOT / 'off-shoot-papers/open-data', ROOT / 'off-shoot-papers/closed-data']
+FOLDERS = [Path(a).expanduser() for a in sys.argv[1:]] or [d for r in (ROOT / 'seed-papers', ROOT / 'off-shoot-papers', ROOT / 'off-shoot-papers/open-data', ROOT / 'off-shoot-papers/closed-data') for d in task_dirs(r)]
 PDFS = {p.name: p for d in FOLDERS for p in sorted(d.glob('*.pdf'))}   # top-level reports only, not supplementary PDFs
 SEEDS = list(PDFS)
 

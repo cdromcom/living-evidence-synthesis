@@ -11,6 +11,7 @@ Printed page = the number printed on the page (the journal page), NOT the positi
 numbers (preprints), the map falls back to the PDF position and marks it source='pdf-position'; record that in the locator."""
 import os, re, sys, unicodedata
 from pathlib import Path
+import sys as _s, pathlib as _p; _s.path.insert(0, str(_p.Path(__file__).resolve().parent)); from pdf_dirs import task_dirs, all_pdfs, find_pdf
 import fitz  # PyMuPDF
 fitz.TOOLS.mupdf_display_errors(False)   # silence harmless MuPDF colour-space warnings
 
@@ -265,7 +266,7 @@ def resolve_pdf(citekey: str):
     author = m.group(1).replace('-', '').lower(); ym = re.search(r'(20\d\d)', ck); year = ym.group(1) if ym else '@@'
     words = {w.lower() for w in re.findall(r'[A-Z][a-z]+', ck)}
     best, score = None, -1
-    for p in PDF_DIR.glob('*.pdf'):
+    for p in all_pdfs(PDF_DIR):
         name = p.stem; first = re.sub(r'[^a-z]', '', re.split(r' et al| and |_| - ', name)[0].lower())
         if not (first.startswith(author) or author.startswith(first)): continue
         sc = (3 if year in name else 0) + 0.2 * sum(w in name.lower() for w in words)

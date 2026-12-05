@@ -26,6 +26,7 @@ import sys
 import time
 from datetime import date
 from pathlib import Path
+import sys as _s, pathlib as _p; _s.path.insert(0, str(_p.Path(__file__).resolve().parent)); from pdf_dirs import task_dirs, all_pdfs, find_pdf
 
 import fitz  # PyMuPDF
 from pangram import Pangram
@@ -100,7 +101,7 @@ def main() -> int:
         items = []
         for citekey in selected:
             meta = TARGETS[citekey]
-            pdf_path = PDF_DIR / meta["pdf"]
+            pdf_path = find_pdf(PDF_DIR, meta["pdf"]) or PDF_DIR / meta["pdf"]
             if not pdf_path.exists():
                 print(f"Missing PDF for {citekey}: {pdf_path}", file=sys.stderr)
                 return 1

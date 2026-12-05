@@ -5,9 +5,10 @@ For each script: exit code, seconds, files it changed in the copy, last output l
 DIR must hold a copy of the vault (the PDF folder may be a symlink); set up by the caller. Network scripts run for real (cents at most)."""
 import argparse, hashlib, os, subprocess, sys, time
 from pathlib import Path
+import sys as _s, pathlib as _p; _s.path.insert(0, str(_p.Path(__file__).resolve().parent)); from pdf_dirs import task_dirs, all_pdfs, find_pdf
 ap = argparse.ArgumentParser(); ap.add_argument('--copy', required=True); ap.add_argument('--out', required=True); ap.add_argument('--only'); ap.add_argument('--graph', default='')
 a = ap.parse_args(); C = Path(a.copy).resolve(); HERE = Path(__file__).resolve().parent
-PDF = next(iter(sorted((C / 'sysrev/dgraph/source/pdfs/seed-papers').glob('Akyon*.pdf'))), None); CK = '@akyonEvaluatingCapabilitiesGenerative2024'
+PDF = next(iter([p for p in all_pdfs(C / 'sysrev/dgraph/source/pdfs/seed-papers') if p.name.startswith('Akyon')]), None); CK = '@akyonEvaluatingCapabilitiesGenerative2024'
 SCR = C / 'pipeline/scripts'; PROV = SCR / 'provenance'; OUT = C / '_smoke_out'; OUT.mkdir(exist_ok=True)
 (OUT / 'q.json').write_text('[{"label":"t","page":9,"opening":"we relied on the expertise","closing":"epidemiology expert doctor"}]')
 T = [('add_tldr_callouts.py', []), ('build_dgraph.py', []), ('count_evds_per_subtask.py', []), ('cvt_screenshot_pipeline.py', []), ('find_redundancies.py', []),

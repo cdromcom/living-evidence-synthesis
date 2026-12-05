@@ -12,6 +12,7 @@ Nothing is deleted except duplicates (to the Trash). A log of every change is ap
 A file that cannot be identified stays where it is and is listed, so JP can name it by hand (then run find_supp_mat.py scan)."""
 import json, os, re, subprocess, sys, time, urllib.parse, urllib.request
 from pathlib import Path
+import sys as _s, pathlib as _p; _s.path.insert(0, str(_p.Path(__file__).resolve().parent)); from pdf_dirs import task_dirs, all_pdfs, find_pdf
 ROOT = Path.home() / 'Documents/living-synthesis/sysrev/dgraph/source/pdfs'
 LOG = Path.home() / '.cache/lives-bench/screening/tidy_log.jsonl'
 STD = re.compile(r'^.+ - (19|20)\d\d - .+\.(pdf|docx)$')
@@ -96,7 +97,7 @@ end tell'''   # delay: without it the save failed; the name check stops an expor
 
 
 def main(a):
-    dry = '--dry-run' in a; folders = [Path(x).expanduser() for x in a if not x.startswith('--')] or [ROOT / 'seed-papers', ROOT / 'off-shoot-papers', ROOT / 'off-shoot-papers/open-data', ROOT / 'off-shoot-papers/closed-data']
+    dry = '--dry-run' in a; folders = [Path(x).expanduser() for x in a if not x.startswith('--')] or [d for r in (ROOT / 'seed-papers', ROOT / 'off-shoot-papers', ROOT / 'off-shoot-papers/open-data', ROOT / 'off-shoot-papers/closed-data') for d in task_dirs(r)]
     todo = []
     for d in folders:
         for p in sorted(d.glob('*.docx')):

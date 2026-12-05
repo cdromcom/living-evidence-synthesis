@@ -231,3 +231,7 @@ Outside the vault: ~/.cache/lives-bench/ (working files, screening state, virtua
 > Wired into `lib/data.ts` (`getDataQualityFair`), a new `DataQualityBadge`
 > in `TopBadges.tsx`, `lib/qualityColumns.ts`, and the graph view's Trust
 > signals filter — same three-places-to-sync pattern as every prior signal.
+
+
+## PDF folders by task type (2026-12-05)
+Inside `sysrev/dgraph/source/pdfs/seed-papers` and `off-shoot-papers/open-data` the report PDFs sit in one folder per task type, named with the task id first (E1-novelty-assessment, E3-error-detection, E4-claim-verification, M1-replication-and-reproducibility, M2-score-and-decision-prediction, M3-plagiarism-and-ai-text-detection, M4-review-generation, H1-reporting-guidelines-and-misreporting, H2-risk-of-bias-and-appraisal). A paper's `- Supplementary` folder sits beside its PDF. Scripts find the PDFs through `scripts/pdf_dirs.py`. `open-data/unlabeled` holds papers without a task type; they are ignored in Stage II.

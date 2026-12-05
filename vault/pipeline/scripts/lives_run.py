@@ -180,7 +180,7 @@ def build(stage, M, run):
     for ck, p in P.items():
         if p.get('failed'): continue
         if stage == 'picost':
-            if 'picost' in p.get('stages', {}): continue   # already extracted (a resume re-runs only the papers that failed)
+            if 'picost' in p.get('stages', {}): continue   # already extracted: a resume skips this paper. A paper marked failed (the line above) is also skipped on every resume; it is not retried (see docs, section Failed paper)
             reqs.append(L.Req(f'{ck}__picost', STAGE_MODEL[stage], f"{q}Pages: give every page as the PDF page (position in the file, first page = 1), never a printed page number. {supp_note(p)}\nExtract the findings now.", system, ex(p['pdf']), M.m.get('extract_effort', 'high'), max_out('picost', p['preflight']['pages'])))
         elif stage == 'recheck':
             fl = [f for f in p.get('flagged', [])]
@@ -363,7 +363,7 @@ def run_stage(stage, M, mode):
     M.event(f"stage {stage}: done, actual ${actual:.3f} (expected ${expected:.3f}); total spent ${M.m['spent_usd']:.2f} of ${M.m['cap_usd']:.2f}")
     if M.m['spent_usd'] > M.m['cap_usd']: raise Halt('spend passed the cap')
     if actual > OVERRUN * expected: raise Halt(f'stage {stage} cost ${actual:.2f}, more than {OVERRUN}x its expected ${expected:.2f}')
-    if len(failed_papers(M)) >= 2: raise Halt('two or more papers failed')
+    if len(failed_papers(M)) >= 2: raise Halt('two or more papers failed. A resume will skip these papers, not retry them. Look at the events in the manifest, fix the cause, and start a new run for the failed papers')
 
 
 def failed_papers(M):
@@ -406,9 +406,9 @@ def halt(M, reason):
 # ---------------------------------------------------------------- stops for human review (JP, 2026-11-28; a "gate" in the code is a stop where the run waits for a person)
 GATE_TEXT = {'question_merges': ('awaiting_question_merges', 'JP decides the question merges before any node is drafted: see {d}/question_merge_proposals.tsv (if the proposal step failed, compare the questions by hand and approve with --approve question_merges). For each group: python3 question_merges.py --decide QM-nn merge [--wording "..."] or --decide QM-nn separate. Then: python3 lives_run.py --resume {r}'),
              'question_tiers': ('awaiting_question_tiers', 'A human expert decides which questions are primary (shown on LIVES, with the evidence, claims and caveats that connect to them) and which are left out: python3 que_tier.py review {r}. The proposed tiers are also in the Drafts tab of the review workbook (columns Question tier and On LIVES). Then: python3 lives_run.py --resume {r} --approve question_tiers'),
-             'link_review': ('awaiting_link_review', 'A human expert reviews the links between nodes, the links flagged by the models first: the tab Links (review) of the review workbook, or {d}/link_review.tsv (columns JP: link decision, JP: new target id, JP: corrected reason). Apply the decisions with: python3 link_review.py apply {r} SOURCE (a file, or the link of the sheet shared by link, with --gid for the tab), or review in the terminal: python3 link_review.py review {r}. Then: python3 lives_run.py --resume {r} --approve link_review'),
+             'link_review': ('awaiting_link_review', 'STOP: a human expert reviews the links between nodes (for example an evidence item that answers a question). Links that Sonnet 5.5 doubted come first. Choose one way: A. In the terminal: python3 link_review.py review {r}  (Enter keeps a link, r removes it, c changes its target, q saves and stops). B. In the sheet: open the tab Links (review) of the review workbook, or the file {d}/link_review.tsv, fill the columns JP: link decision (keep, remove or change), JP: new target id, JP: corrected reason, then run: python3 link_review.py apply {r} SOURCE  (SOURCE is the saved TSV file, or the sheet link, with --gid for the tab). Check progress with: python3 link_review.py status {r}. When every flagged link has a decision, continue with: python3 lives_run.py --resume {r} --approve link_review.'),
              'content_verification': ('awaiting_content_verification', 'JP checks the content of every node that connects to a primary question against the paper before the quality signals run and before any SRC page is drafted (statement, numbers, quote and page, links; the source crops are in {d}/content_verification.html and the sheet is {d}/content_verification.tsv): python3 content_verify.py review {r}  (or fill the TSV and run: python3 content_verify.py apply {r} FILE). Then: python3 lives_run.py --resume {r} --approve content_verification'),
-             'node_review': ('awaiting_node_review', 'A human expert reviews the drafted QUE, CLM, EVD and CVT nodes (the Drafts tab of the review workbook; the decision models and judges have already looked and restyled) before quality signals, verification, SRC pages and node pages. Apply JP\'s edits with apply_node_edits.py, then: python3 lives_run.py --resume {r} --approve node_review')}
+             'node_review': ('awaiting_node_review', 'STOP: a human expert reviews the names of the drafted QUE, CLM, EVD and CVT nodes. The decision models and judges have already checked and restyled them. 1. Open the tab Drafts of the review workbook, or the file {d}/node_name_review.tsv. 2. In the yellow columns write approve or disapprove, and your own wording if you revise a name. 3. Apply the decisions: python3 node_review.py apply {r} FILE.tsv (FILE.tsv is the saved TSV, or the sheet tab downloaded as TSV). 4. Check progress with: python3 node_review.py status {r}. 5. When every node is approved or revised, continue with: python3 lives_run.py --resume {r} --approve node_review. A node that is disapproved without a revision keeps the run stopped.')}
 
 
 def gate_status(M, name): return (M.m.get('gates') or {}).get(name, {}).get('status')
