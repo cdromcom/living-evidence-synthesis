@@ -159,3 +159,39 @@ Add as primary or secondary questions in the next extraction prompt, in this ord
 - **Predictions to compare with the first weeks.** About 30 new NBER papers a week, about $0.05 and about 5 minutes a week. These are predictions; the first Tuesday runs will show the real numbers.
 - **Skim the Perplexity includes and look at ERROR rows.** The tab `Candidates by source: NBER` and every other candidate tab show include (relevance 2 or 3), maybe (1), exclude (0) and ERROR (no answer after one retry). Mark yes or no in the JP columns, also for exclude rows, so recall can be measured on each source.
 - **Six archived reports.** Ding 2025, Fukataki 2025, Mike 2026, Sandstrom and Thelwall 2026, Tran and Nguyen 2025 and Williams 2026 are in `sysrev/dgraph/source/pdfs/archived-excluded-2026-12-04/`; `off-shoot-papers/` has 97 PDFs and `seed-papers/` has 25. The Dataset check of 2026-12-04 covered 111 reports; it was not re-run for the 122 now in the two folders.
+
+## 2026-12-04 (late): preprint servers weekly, arXiv weekly removed
+- **Zenodo backfill.** The one-time Zenodo download (12,379 records, 8,017 matching the 11 queries, `~/.cache/lives-bench/screening/routes/hits_zenodo.json`) was never put in a tab (`route_embed.py` left Zenodo out). The weekly step treats those as already seen. Decide: screen them once (peer reviews, patents and datasets included), or leave them out. The first weekly Zenodo volume looks high (about 180 new matches in a 3-day smoke test).
+- **First weekly run.** `preprint_weekly.py` has only had a fetch-only smoke test; check `~/.cache/lives-bench/screening/daily/log.txt` after Tuesday 2026-12-08 for the lines `<route> boolean v4: ...` and `... fetch: ...`, and that the rows reach `Candidates by source: preprint servers`.
+- **arXiv.** `boolean_search.py` no longer searches arXiv weekly (OpenAlex covers it). Say if you want the arXiv tab to get weekly rows by another route.
+
+## 2026-12-05: Zenodo tab
+- **Validate the new tab** `Candidates by source: Zenodo` (gid 930356069): 88 include, 1,274 maybe, 4,707 exclude, 7 ERROR, 1,941 duplicate rows. Start with Sonnet relevance 2 or 3 (43 papers; list in the scratchpad file `zenodo_includes_and_sonnet2plus.csv`).
+- The Analysis tab tables count whole tabs by name; the new Zenodo tab is not added there yet (not checked what Analysis needs).
+- Weekly Zenodo volume is about 230 to 320 matches a week by publication date (November 2026 download); the first weekly run will show the real number.
+
+## 2026-12-05: recall sample
+- **Label the tab** 'Recall sample (blind) 2026-12-04' (gid 468494592): 446 records, column I (yes/no/unsure) and J (note); a second rater uses K and L later. Then export the tab as CSV and run `python3 pipeline/scripts/recall_estimate.py FILE.csv`.
+- After the NBER (all 2023+) backfill finishes: run `python3 pipeline/scripts/recall_sample.py sample` to add wave 2 for the new NBER records (it keeps your wave 1 sample). Other tabs have no Perplexity values, so they are not in the sample yet.
+
+## 2026-12-05: Zenodo subtype filter, overlap
+- **Zenodo tab rows of dropped subtypes.** 2,965 of the 8,017 backfill records (2,093 of the 6,076 screened rows: 1,472 exclude, 592 maybe, 26 include, 3 ERROR) have a subtype the weekly route now drops (report, no subtype, workingpaper, peerreview, journal, book, other, ...). I did not change the sheet. Decide whether to delete or mark them. 26 of them are includes, for example "One reviewer plus a large language model compared with two reviewers for selecting reviews" (no subtype in Zenodo) and the report "Benchmark Report: Artificial Intelligence Screening Accuracy and Ranking Performance of the Research Gold Screening Tool".
+- **Quarterly full re-run.** First Tuesday of January, April, July and October (first one 2027-01-05). It will run for hours (bioRxiv and medRxiv most); check the `full re-run ... unseen` lines in `daily/log.txt`.
+
+## 0e. New weekly sources, your decision (added 2026-12-05)
+Semantic Scholar, DBLP (titles only), IEEE Xplore and SSRN are wired in `preprint_weekly.py` and OFF (`config/boolean_searches.json`, key `weekly_new_sources`). Counts, costs and overlap are in `pipeline/logs/Log.md` (2026-12-05, new sources). Open: (1) add `IEEE_XPLORE_API_KEY` to `~/.config/lives-ai-raters/.env` or use OpenAlex as the IEEE stand-in; (2) DBLP is blocked by a bot challenge from this computer, so decide whether to download the DBLP XML dump in your browser; (3) say which flags to set to true and whether a one-time backfill should run (costs in the Log); ACM is skipped.
+
+## 0f. Screening prompt and rating system (added 2026-12-04, late evening)
+- **Next year (2027): try re-screening older records with the PIRD-OT prompt** (about $0.0045 per paper; the 38,000 older rows in the eight older tabs now have Perplexity 1.3 values (old prompt, added 2026-12-04, Decision unchanged) but no PIRD-OT values).
+- **Open item: recompute the Cost per paper constant from the first real run.** `screen_core.COST_PER_PAPER` is 0.0045 (measured on 2026-12-05 from Zenodo and NBER batches; refresh after the first real weekly run); the 30-record test measured 0.00303 per record (USD 0.0908 for 30). Replace it with the value in `sonnet_usage.json` of the first real weekly batch.
+
+- **Decide whether to redraw the blind recall sample from the full pool** now that the eight older tabs have Perplexity values (the tab 'Recall sample (blind) 2026-12-04' is unchanged; `recall_sample.py sample` not run). Also review the 10,094 databases rows and 5,000 other rows where Perplexity disagrees with the old Decision (Log.md 2026-12-04).
+
+## 2026-12-05: theses and dissertations, ProQuest, next steps
+- [ ] Decide: build the thesis routes in order (1: count theses already returned by OpenAlex and HAL; 2: OpenAlex `type:dissertation`; 3: DataCite and HAL THESE; then theses.fr, CORE, BASE). New tab would be 'Candidates by source: Theses'. Plan with probe results is in the Claude artifact tab 'Theses and dissertations plan'.
+- [ ] Register the CORE free key (add to `/Users/ppatel/.config/lives-ai-raters/.env`) and ask BASE to register our IP address (or ask Claude to draft both requests).
+- [ ] Ask the UMD library whether UMD has ProQuest TDM Studio. Each Tuesday after the weekly job, a Human Expert checks ProQuest Dissertations and Theses by hand (reminder is written to the job log and shown as a macOS notification).
+- [ ] Label the recall sample: wave 1 (446 records) and wave 2 (450 records); second rater later; then run `recall_estimate.py`.
+- [ ] Check the 522 OpenAlex dissertations against the ingested tabs (the count run was stopped).
+- [ ] Open: the live Zenodo check of the working-paper and no-subtype filter (HTTP 429 collision); 23 unexplained Zenodo backfill records; IEEE Xplore key in the `.env`; DBLP blocked.
+

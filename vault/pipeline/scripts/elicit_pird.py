@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""PIRD columns for the Included rows of the Elicit 2026-11-24 tab (JP, 2026-12-03). Sonnet 5.5, batch API, title + abstract only.
+"""RETIRED per JP 2026-12-05 (old experiment prompt; the screening prompt is config/screen_prompt_pirdot_2026-12-04.txt through screen_core.py). PIRD columns for the Included rows of the Elicit 2026-11-24 tab (JP, 2026-12-03). Sonnet 5.5, batch API, title + abstract only.
   python3 elicit_pird.py submit   builds requests from the tab backup (Decision == include), saves job.json
   python3 elicit_pird.py fetch    waits, writes pird.json {title: {P, I, R, D}}"""
+if __name__ == '__main__' and __import__('os').environ.get('LIVES_RUN_RETIRED') != '1': raise SystemExit('RETIRED old experiment script (JP 2026-12-05): its prompt is not the approved screening prompt. Use scripts/screen_core.py. To run it anyway for a reproduction, set LIVES_RUN_RETIRED=1.')   # added 2026-12-05 so an old prompt is not run by accident
 import csv, json, sys, time
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))

@@ -7,6 +7,7 @@ Title-and-abstract checklist screen with Claude Haiku 5.5 (batch API) for the 4,
   python3 llm_abstract_screen.py submit    submits the batch and stores job.json
   python3 llm_abstract_screen.py wait      polls until the batch ends, then writes answers.jsonl and prints the actual cost
 Same four questions as llm_title_screen.py (ai, research_objects, benchmark, relevance 0 to 3); the model sees the title and the full abstract (no length cut since 2026-12-02; the first run cut 1 abstract of 2,394 characters at 2,000)."""
+if __name__ == '__main__' and __import__('os').environ.get('LIVES_RUN_RETIRED') != '1': raise SystemExit('RETIRED old experiment script (JP 2026-12-05): its prompt is not the approved screening prompt. Use scripts/screen_core.py. To run it anyway for a reproduction, set LIVES_RUN_RETIRED=1.')   # added 2026-12-05 so an old prompt is not run by accident
 import json, os, sys, time
 from pathlib import Path
 import llm_batch as L

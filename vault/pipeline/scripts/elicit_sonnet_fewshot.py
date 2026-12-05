@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Sonnet 5.5 with a reworded prompt (no 'You screen papers' framing) and examples, against JP's labels on the Elicit tab (JP, 2026-12-03).
+"""RETIRED per JP 2026-12-05 (old experiment prompt; the screening prompt is config/screen_prompt_pirdot_2026-12-04.txt through screen_core.py). Sonnet 5.5 with a reworded prompt (no 'You screen papers' framing) and examples, against JP's labels on the Elicit tab (JP, 2026-12-03).
 Variant A: new wording, no examples, all labelled records. Variants B1, B2: new wording plus 5 yes examples (random seed papers: title and one-line summary) and 5 no examples (random Elicit records JP labelled no, 2023 or later: title and one-line summary); the 5 no examples are not scored.
 One-line summaries are written once by Haiku 5.5 and saved in sonnet_examples.json so they can be read and corrected.
   python3 elicit_sonnet_fewshot.py     writes llm_elicit_labels/sonnet_variants.json"""
+if __name__ == '__main__' and __import__('os').environ.get('LIVES_RUN_RETIRED') != '1': raise SystemExit('RETIRED old experiment script (JP 2026-12-05): its prompt is not the approved screening prompt. Use scripts/screen_core.py. To run it anyway for a reproduction, set LIVES_RUN_RETIRED=1.')   # added 2026-12-05 so an old prompt is not run by accident
 import json, os, random, re, sys, time, collections
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent)); os.environ.setdefault('LIVES_LLM_NO_SEEDS', '1')

@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Boolean database searches for the living review (JP, 2026-12-01). Runs without a Claude session.
 
-  python3 boolean_search.py run [--sources pubmed,epmc,acl,arxiv,openalex] [--full] [--max N]
+  python3 boolean_search.py run [--sources pubmed,epmc,acl,openalex[,arxiv]] [--full] [--max N]     (default sources: pubmed, epmc, acl, openalex; arxiv only when named)
         For each source: count the hits of the whole search (from the start date in config/boolean_searches.json to today; English only for PubMed; Europe PMC has no language filter since 2026-12-01 because preprint records carry no language field and the filter dropped every preprint), fetch the records (the first run fetches all; later runs fetch what is new since the
-        last run minus 14 days), drop duplicates (same DOI, same title, or a title that matches by 92% or more; against every earlier source, including Elicit and Undermind), queue the new
+        last run minus 28 days; 14 before 2026-12-05), drop duplicates (same DOI, same title, or a title that matches by 92% or more; against every earlier source, including Elicit and Undermind), queue the new
         records for the screen (python3 daily_candidates.py screen-pending --max N does the screening through screen_core.screen, in resumable chunks: Perplexity Decider 1.3 decides, relevance 2 or 3 include, 1 maybe, 0 exclude, no answer after one retry ERROR; Sonnet 5.5 is consulted in its own columns; the embedding vote is retired). One line per source goes to the search log.
   python3 boolean_search.py counts          only the hit counts of every source (cheap)
   python3 boolean_search.py strings         print the search string of every source
@@ -20,7 +20,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import daily_candidates as DC, fetch_pdfs as FP, config as C
 CFG = json.loads((C.CFG / 'boolean_searches.json').read_text(encoding='utf-8'))
-CACHE = Path.home() / '.cache/lives-bench/boolean'; ORDER = ['pubmed', 'epmc', 'acl', 'arxiv', 'openalex']
+CACHE = Path.home() / '.cache/lives-bench/boolean'; ORDER = ['pubmed', 'epmc', 'acl', 'openalex']   # arXiv is no longer a weekly source (JP, 2026-12-04): the one-time local snapshot is done and the weekly OpenAlex ingest covers arXiv; the arXiv code and `--sources arxiv` stay
 LABEL = {'pubmed': 'PubMed', 'epmc': 'Europe PMC', 'acl': 'ACL Anthology', 'arxiv': 'arXiv', 'openalex': 'OpenAlex'}
 
 
@@ -194,7 +194,7 @@ def run(sources, full=False, maxn=10 ** 9):
     FP.load_env(); st = DC.load_state(); end = date.today().strftime('%Y-%m-%d'); start = CFG['start_date']; B = st.setdefault('boolean', {'last_run': {}, 'log': []}); RESUME.update(B.get('resume', {})); rows_log = []
     plan = {}
     for s in sources:
-        last = B['last_run'].get(s); plan[s] = None if (full or not last or s == 'acl') else (datetime.strptime(last, '%Y-%m-%d') - timedelta(days=14)).strftime('%Y-%m-%d')
+        last = B['last_run'].get(s); plan[s] = None if (full or not last or s == 'acl') else (datetime.strptime(last, '%Y-%m-%d') - timedelta(days=28)).strftime('%Y-%m-%d')
         DEAD[s] = time.time() + BUDGET
     def job(s):
         t0 = time.time()
@@ -206,6 +206,7 @@ def run(sources, full=False, maxn=10 ** 9):
         note = err or NOTE.get(s, ''); since = plan[s]
         if recs and maxn < 10 ** 9: note = f'limited to the first {maxn}'
         noabs = sum(1 for r in recs if not r['abstract'])
+        if full: S_ = DC.load_state()['seen']; print(f'{LABEL[s]} full re-run: {sum(1 for r in recs if not any(k in S_ for k in DC.keys_of(r)))} unseen of {len(recs)} fetched (by DOI or title), counted before queuing', flush=True)
         agg = {'in_result': 0, 'already_seen': 0, 'new': 0, 'include': 0, 'maybe': 0, 'exclude': 0}
         for i in range(0, len(recs), 3000):
             tmp = CACHE / f'{s}_{i}.json'; CACHE.mkdir(parents=True, exist_ok=True); tmp.write_text(json.dumps({'papers': recs[i:i + 3000]}), encoding='utf-8')
@@ -217,7 +218,7 @@ def run(sources, full=False, maxn=10 ** 9):
         rows_log.append(row); B['log'].append(row)
         print(f'{LABEL[s]}: hits {total}, fetched {len(recs)}, duplicates {agg["already_seen"]}, new {agg["new"]} {note} [{secs:.0f}s]', flush=True)
     with DC.locked():
-        st2 = DC.load_state(); B2 = st2.get('boolean', {'last_run': {}, 'log': []}); B2['last_run'].update(B['last_run']); B2['log'] = B2.get('log', []) + rows_log; B2['resume'] = dict(RESUME); st2['boolean'] = B2; DC.save_state(st2)
+        st2 = DC.load_state(); B2 = st2.get('boolean', {'last_run': {}, 'log': []}); B2['last_run'].update(B['last_run']); B2['log'] = B2.get('log', []) + rows_log; B2['resume'] = dict(RESUME); B2['last_full'] = end if (full and set(sources) == set(ORDER)) else B2.get('last_full'); st2['boolean'] = B2; DC.save_state(st2)
     return rows_log
 
 

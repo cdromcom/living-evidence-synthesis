@@ -211,5 +211,12 @@
    "quality scores"
   ]
  },
- "start_date": "2023-01-01"
+ "start_date": "2023-01-01",
+ "weekly_new_sources": {
+  "semanticscholar": false,
+  "dblp": false,
+  "ieee": false,
+  "ssrn": true
+ },
+ "weekly_new_sources_about": "2026-12-05: new weekly routes of preprint_weekly.py (Semantic Scholar bulk search, DBLP titles only, IEEE Xplore API, SSRN through Crossref 10.2139). All OFF until JP approves the first run; a route named here with true joins the weekly run. ACM Digital Library is skipped (JP): no public API, scraping forbidden. Quarterly --full runs never include them unless named."
 }

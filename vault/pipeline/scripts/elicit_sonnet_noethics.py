@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Sonnet 5.5 against JP's Elicit labels with 'research proposals' removed from the list of research outputs (JP, 2026-12-03). Same reworded prompt as variant A of elicit_sonnet_fewshot.py otherwise; all 111 labelled records; batch."""
+"""RETIRED per JP 2026-12-05 (old experiment prompt; the screening prompt is config/screen_prompt_pirdot_2026-12-04.txt through screen_core.py). Sonnet 5.5 against JP's Elicit labels with 'research proposals' removed from the list of research outputs (JP, 2026-12-03). Same reworded prompt as variant A of elicit_sonnet_fewshot.py otherwise; all 111 labelled records; batch."""
+if __name__ == '__main__' and __import__('os').environ.get('LIVES_RUN_RETIRED') != '1': raise SystemExit('RETIRED old experiment script (JP 2026-12-05): its prompt is not the approved screening prompt. Use scripts/screen_core.py. To run it anyway for a reproduction, set LIVES_RUN_RETIRED=1.')   # added 2026-12-05 so an old prompt is not run by accident
 import json, os, sys, time
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent)); os.environ.setdefault('LIVES_LLM_NO_SEEDS', '1')

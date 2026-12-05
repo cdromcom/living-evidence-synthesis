@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""RETIRED per JP 2026-12-04: the three-embedding-model vote, Haiku and Sonnet as the decider are retired. Since 2026-12-04 new candidates are screened by screen_core.screen: the Decision comes from Perplexity pplx-decider-v1.3 only (relevance 2 or 3 include, 1 maybe, 0 exclude, ERROR when Perplexity has no answer after one retry), and Sonnet 5.5 runs in the background in its own columns (consulted; it never sets the Decision). The embedding code stays as score_rows_embedding_retired.
-Candidate papers for the screening sheet (JP, 2026-11-30): new papers from Elicit and Undermind (and the Boolean database searches) are screened by screen_core.screen (Perplexity decides; Sonnet 5.5 is consulted), and the new rows go to the Google Sheet at the bottom of the tab of their source ("Candidates by source: <source>") for the Human Expert to label.
+"""RETIRED per JP 2026-12-04: the three-embedding-model vote and Haiku are retired. Since 2026-12-04 new candidates are screened by screen_core.screen: the Decision comes from Sonnet 5.5 (batch API; relevance 2 or 3 include, 1 maybe, 0 exclude, ERROR when Sonnet has no answer after one retry batch; since the evening of 2026-12-04, PIRD-OT prompt). Perplexity pplx-decider-v1.3 decides only when the estimated Sonnet cost of a run is above USD 10. Rows made before that keep the Perplexity-decided Decision they were given. The embedding code stays as score_rows_embedding_retired.
+Candidate papers for the screening sheet (JP, 2026-11-30): new papers from Elicit and Undermind (and the Boolean database searches) are screened by screen_core.screen (Sonnet 5.5 decides; Perplexity is the fallback decider), and the new rows go to the Google Sheet at the bottom of the tab of their source ("Candidates by source: <source>") for the Human Expert to label.
 (The name says daily because it started as a daily job; the update now runs every Monday at 18:30, and once on 2026-11-30 at 14:00.)
 
   python3 daily_candidates.py plan                         print what to search this cycle as JSON: the Elicit searches (all four slots) and the Undermind searches, with the date to follow monitored Undermind searches from
@@ -11,7 +11,7 @@ Candidate papers for the screening sheet (JP, 2026-11-30): new papers from Elici
   python3 daily_candidates.py confirm-all                  the packaged rows are in the sheet; they count as sent
   python3 daily_candidates.py status | waiting-for-tab
 
-Scoring (screen_core.py): Perplexity Decider 1.3 relevance 0-3 from the prompt in config/screen_prompt_2026-12-04.txt (2 or 3 = include, 1 = maybe, 0 = exclude, no answer after one retry = ERROR); the Votes, Margin and embedding columns are written blank. Papers already seen (same DOI or same normalized title) are dropped.
+Scoring (screen_core.py): Sonnet 5.5 relevance 0-3 from the PIRD-OT prompt in config/screen_prompt_pirdot_2026-12-04.txt (2 or 3 = include, 1 = maybe, 0 = exclude, no answer after one retry batch = ERROR); the six PIRD-OT slots go to the six PIRD-OT columns of new tabs (existing tabs ignore them); the Perplexity column is blank unless Perplexity decided the run (estimate above USD 10) or --also-perplexity was given; the Votes, Margin and embedding columns are written blank. Papers already seen (same DOI or same normalized title) are dropped.
 The tab has every decision (include, maybe, exclude), the full abstract, and the yellow columns JP: relevant? (yes/no) and JP: note; every header has a hover note. The Analysis tab (section E) counts the labels of every candidate tab.
 State: ~/.cache/lives-bench/screening/daily/ (state.json, rows_*.json, cycle_*.xlsx, log.txt). Nothing here changes the vault."""
 import contextlib, csv, fcntl, hashlib, json, os, re, sys
@@ -25,19 +25,19 @@ class RF: process = _rfp; fuzz = _rff
 DIR = Path(os.environ.get('LIVES_CANDIDATE_DIR') or Path.home() / '.cache/lives-bench/screening/daily'); STATE = DIR / 'state.json'   # LIVES_CANDIDATE_DIR: a separate state folder, for a test cycle
 MODELS = [m[0] for m in SP.MODELS]
 HEAD_OLD = ['Date added', 'Run', 'Source and search', 'Decision', 'Votes (of 3)', 'Title', 'Year', 'Margin over thresholds'] + [f'{m} votes similar' for m in MODELS] + ['Nearest seed (majority model)', 'DOI', 'Venue', 'URL', 'Authors', 'Abstract', 'Source id', 'JP: relevant? (yes/no)', 'JP: note']   # the 20 columns of the embedding era; their positions never change
-HEAD = HEAD_OLD + [SCR.PPX] + SCR.SK   # rows files since 2026-12-04: the Perplexity column and the nine Sonnet columns are appended at the end (rows are matched to a tab's columns by name)
+HEAD = HEAD_OLD + [SCR.PPX] + SCR.SK + SCR.PIRD_HEAD   # the six PIRD-OT columns are filled on new tabs only (a tab without them ignores them); rows files since 2026-12-04: the Perplexity column and the nine Sonnet columns are appended at the end (rows are matched to a tab's columns by name)
 NOTES = {'Date added': 'The day this paper first appeared in a search of the candidate update.', 'Run': 'The time of the update run that found it.', 'Source and search': 'Where it came from (Elicit or Undermind) and which search of config/screening_queries.json found it.',
-         'Decision': 'Set from the Perplexity Decider 1.3 relevance (0-3) only: include (light green) = 2 or 3; maybe (light gray) = 1; exclude (light red) = 0; ERROR (orange) = Perplexity gave no answer after one retry. Sonnet 5.5 is consulted in its own columns and never changes the Decision. Filter or sort this column to read them in groups.', 'Votes (of 3)': 'Retired embedding vote (blank for rows since 2026-12-04).', 'Title': 'Title from the source.', 'Year': 'Publication year from the source.',
+         'Decision': 'Rows added from the evening of 2026-12-04 on: set from the Sonnet 5.5 relevance (0-3, PIRD-OT prompt): include (light green) = 2 or 3; maybe (light gray) = 1; exclude (light red) = 0; ERROR (orange) = Sonnet gave no answer after one retry batch. When a run was too costly for Sonnet (estimate above USD 10), it was set from the Perplexity relevance instead. Older rows keep the Decision set from the Perplexity relevance with the earlier prompt. Filter or sort this column to read them in groups.', 'Votes (of 3)': 'Retired embedding vote (blank for rows since 2026-12-04).', 'Title': 'Title from the source.', 'Year': 'Publication year from the source.',
          'Margin over thresholds': 'Retired embedding margin (blank for rows since 2026-12-04).', 'Nearest seed (majority model)': 'The seed paper (a paper of the vault) that most models found nearest to this paper.',
          'DOI': 'DOI from the source (Undermind DOIs are looked up with get_paper_info; blank when none was found).', 'Venue': 'Journal or venue from the source.', 'URL': 'Link: the DOI link, else a link from the source.', 'Authors': 'Authors from the source.',
          'Abstract': 'The full abstract from the source (blank when the source has none; the paper was then screened on its title alone).', 'Source id': 'The identifier of the paper in its source (Elicit id, or Undermind cite key).',
          'JP: relevant? (yes/no)': 'YOUR LABEL (Human Expert): is this paper relevant to the review (yes) or not (no)? This includes excluded and maybe rows: an excluded paper you label yes is a missed paper and counts against recall on the Analysis tab. Leave blank when unsure.', 'JP: note': 'Anything you want to record about this paper.'}
 for _m in MODELS: NOTES[f'{_m} votes similar'] = f"Retired embedding vote of {_m} (blank for rows since 2026-12-04)."
-NOTES[SCR.PPX] = 'Perplexity Decider 1.3 (pplx-decider-v1.3, choice question) read the title and the abstract with the shared prompt config/screen_prompt_2026-12-04.txt: 0 = clearly not eligible, 1 = unlikely, 2 = possible, 3 = likely eligible; ERROR = no answer after one retry. The Decision column is set from this number (2 or 3 include, 1 maybe, 0 exclude).'
-NOTES.update({SCR.SK[0]: 'Consulted second opinion: Claude Sonnet 5.5 (batch API, same prompt) rated the paper 0 to 3. It never sets the Decision. Blank when Sonnet gave no answer.', SCR.SK[1]: 'Sonnet answer (yes / no / unclear).', SCR.SK[2]: 'Sonnet answer (yes / no / unclear).', SCR.SK[3]: 'Sonnet answer (yes / no / unclear).', SCR.SK[4]: 'Sonnet: evaluation experiment, tool or method, benchmark dataset, survey or review, opinion or position, other.', SCR.SK[5]: 'Sonnet: what kind of research output the AI evaluates.', SCR.SK[6]: 'Sonnet answer (yes / no / unclear): does the abstract report a quantitative agreement or accuracy measure against humans or a reference standard?', SCR.SK[7]: 'Retired (Haiku is no longer run); blank.', SCR.SK[8]: "Sonnet's one-sentence reason."})
+NOTES[SCR.PPX] = 'Perplexity Decider 1.3 (pplx-decider-v1.3, choice question) read the title and the abstract: 0 = clearly not eligible, 1 = unlikely, 2 = possible, 3 = likely eligible; ERROR = no answer after one retry. Older rows (before the evening of 2026-12-04, prompt config/screen_prompt_2026-12-04.txt): the Decision is set from this number. Newer rows: blank unless the run was too costly for Sonnet (estimate above USD 10) and Perplexity decided it, or Perplexity was also run on request; the Decision then follows Sonnet when Sonnet ran.'
+NOTES.update({SCR.SK[0]: 'Claude Sonnet 5.5 (batch API, PIRD-OT prompt) rated the paper 0 to 3. For rows added from the evening of 2026-12-04 on this sets the Decision (2 or 3 include, 1 maybe, 0 exclude); for older rows it is a consulted second opinion and never set the Decision. Blank when Sonnet gave no answer or did not run (run too costly for Sonnet).', SCR.SK[1]: 'Sonnet answer (yes / no / unclear).', SCR.SK[2]: 'Sonnet answer (yes / no / unclear).', SCR.SK[3]: 'Sonnet answer (yes / no / unclear).', SCR.SK[4]: 'Sonnet: evaluation experiment, tool or method, benchmark dataset, survey or review, opinion or position, other.', SCR.SK[5]: 'Sonnet: what kind of research output the AI evaluates.', SCR.SK[6]: 'Sonnet answer (yes / no / unclear): does the abstract report a quantitative agreement or accuracy measure against humans or a reference standard?', SCR.SK[7]: 'Retired (Haiku is no longer run); blank.', SCR.SK[8]: "Sonnet's one-sentence reason."})
 FILL = {'include': 'C6EFCE', 'maybe': 'E7E6E6', 'exclude': 'F8CBCB', 'ERROR': 'FFC000'}   # light green, light gray, light red
 ORDER = {'ERROR': -1, 'include': 0, 'maybe': 1, 'exclude': 2}
-PPX_I = HEAD.index(SCR.PPX)
+PPX_I = HEAD.index(SCR.PPX); SK0_I = HEAD.index(SCR.SK[0])
 
 
 @contextlib.contextmanager
@@ -133,7 +133,7 @@ def write_rows(out, stamp, head, rows, summary, need_doi=None, dups=None):
 
 
 def score_rows(new, src, query_id, now):
-    """Screens papers with screen_core.screen (JP, 2026-12-04): Perplexity decides, Sonnet 5.5 is consulted in its own columns. Returns (rows in the shape of HEAD, counts, cite keys that need a DOI). The Sonnet batch job is saved in <state folder>/screen_work/<hash of the source ids>/jobs.json at submit time, so a stopped run waits for the same job."""
+    """Screens papers with screen_core.screen (JP, 2026-12-04, evening): Sonnet 5.5 decides (Perplexity only when the Sonnet estimate is above USD 10); the PIRD-OT slots fill six extra columns. Returns (rows in the shape of HEAD, counts, cite keys that need a DOI). The Sonnet batch job is saved in <state folder>/screen_work/<hash of the source ids>/jobs.json at submit time, so a stopped run waits for the same job."""
     rows = []; cnt = {'include': 0, 'maybe': 0, 'exclude': 0, 'ERROR': 0}; need = []
     if new:
         wd = DIR / 'screen_work' / hashlib.sha1('|'.join(f"{p.get('source_id') or ''}:{p['title']}" for p in new).encode('utf-8')).hexdigest()[:12]
@@ -143,15 +143,15 @@ def score_rows(new, src, query_id, now):
             if isinstance(au, list): au = ', '.join(au)
             au = re.sub(r"^\[|\]$|'", '', str(au)); doi = CR.norm_doi(p.get('doi') or '')
             url = (f'https://doi.org/{doi}' if doi else '') or next(iter(re.findall(r'https?://[^\s\',\]]+', str(p.get('urls') or ''))), '') or str(p.get('fullTextUrl') or '').replace('None', '')
-            row = [now.strftime('%Y-%m-%d'), now.strftime('%H:%M'), f'{src.capitalize()}: {query_id}', r['decision'], '', p['title'].strip(), str(p.get('year') or ''), ''] + [''] * len(MODELS) + ['', doi, str(p.get('venue') or '').replace('None', ''), url, au, ('' if (p.get('abstract') or '') == 'None' else (p.get('abstract') or '')), p.get('source_id') or '', '', '', ('ERROR' if r['perplexity_relevance'] is None else r['perplexity_relevance'])] + SCR.sonnet_columns(r['sonnet'])
+            row = [now.strftime('%Y-%m-%d'), now.strftime('%H:%M'), f'{src.capitalize()}: {query_id}', r['decision'], '', p['title'].strip(), str(p.get('year') or ''), ''] + [''] * len(MODELS) + ['', doi, str(p.get('venue') or '').replace('None', ''), url, au, ('' if (p.get('abstract') or '') == 'None' else (p.get('abstract') or '')), p.get('source_id') or '', '', '', SCR.ppx_cell(r)] + SCR.sonnet_columns(r['sonnet']) + SCR.pird_columns(r)
             assert len(row) == len(HEAD); rows.append(row)
             if src == 'undermind' and not doi and p.get('source_id'): need.append(p['source_id'])
     return rows, cnt, need
 
 
 def sort_key(r):
-    """Within a tab: ERROR rows first, then include, maybe, exclude; inside each, the higher Perplexity relevance first (older rows without it last)."""
-    rel = r[PPX_I] if len(r) > PPX_I and isinstance(r[PPX_I], int) else -1
+    """Within a tab: ERROR rows first, then include, maybe, exclude; inside each, the higher relevance (Sonnet, else Perplexity) first (older rows without it last)."""
+    rel = next((r[i] for i in (SK0_I, PPX_I) if len(r) > i and isinstance(r[i], int)), -1)   # Sonnet relevance (new rows), else Perplexity relevance
     return (ORDER[r[3]], -rel)
 
 
@@ -201,7 +201,7 @@ def _ingest(result, query_id='', source=None, defer=False):
     write_rows(out, stamp, HEAD, rows, {'source': src, 'query': query_id, 'papers_in_result': len(ps), 'already_seen': dup, 'new': len(new), **cnt, **({'deferred': len(new)} if defer else {})}, need, dups)
     st['waiting_for_tab'].append(stamp); st['runs'].append({'stamp': stamp, 'source': src, 'query': query_id, 'in_result': len(ps), 'new': len(new), **cnt}); save_state(st)
     with open(DIR / 'log.txt', 'a', encoding='utf-8') as f: f.write(f"{now.isoformat(timespec='seconds')} {src} {query_id}: {len(ps)} in result, {dup} seen, {len(new)} new (include {cnt['include']}, maybe {cnt['maybe']}, exclude {cnt['exclude']}, ERROR {cnt['ERROR']}); {out.name}\n")
-    print(json.dumps({'rows_file': str(out), 'stamp': stamp, 'source': src, 'in_result': len(ps), 'already_seen': dup, 'new': len(new), 'need_doi_keys': need, **cnt}))
+    res = {'rows_file': str(out), 'stamp': stamp, 'source': src, 'in_result': len(ps), 'already_seen': dup, 'new': len(new), 'need_doi_keys': need, **cnt}; print(json.dumps(res)); return res   # the dict is returned too (preprint_weekly.py runs routes side by side and cannot capture stdout)
 
 
 def screen_pending(n=1000):
@@ -276,7 +276,8 @@ def dedupe_rows(rows):
     return kept, dups
 
 
-SOURCE_TAB = {'elicit': 'Elicit and Undermind', 'undermind': 'Elicit and Undermind', 'pubmed': 'PubMed', 'epmc': 'Europe PMC', 'arxiv': 'arXiv', 'acl': 'databases 2023+', 'openalex': 'databases 2023+'}
+SOURCE_TAB = {'elicit': 'Elicit and Undermind', 'undermind': 'Elicit and Undermind', 'pubmed': 'PubMed', 'epmc': 'Europe PMC', 'arxiv': 'arXiv', 'acl': 'databases 2023+', 'openalex': 'databases 2023+',
+              **{r: 'preprint servers' for r in ('psyarxiv', 'osf', 'crossref', 'biorxiv', 'medrxiv', 'hal')}, 'zenodo': 'Zenodo', 'semanticscholar': 'Semantic Scholar', 'dblp': 'DBLP', 'ieee': 'IEEE Xplore', 'ssrn': 'SSRN'}   # preprint_weekly.py routes (2026-12-04); Zenodo has its own tab (JP, 2026-12-05)
 TAB_PREFIX = 'Candidates by source: '   # since 2026-12-04 one tab per source holds every update; the weekly rows are added at the bottom (JP)
 HEADS = json.loads((Path(__file__).resolve().parent.parent / 'config/candidates-by-source-heads.json').read_text(encoding='utf-8'))
 DUP_HEAD = ['Date added', 'Source and search', 'Title', 'DOI', 'Why it is a duplicate', 'First seen', 'Matched record (title start or DOI)']
@@ -331,7 +332,7 @@ def package(title=None, since=None):
         if s_.get('screened'):
             z = scr.setdefault(s_['source'], [0, 0, 0]); z[0] += s_.get('include', 0); z[1] += s_.get('maybe', 0); z[2] += s_.get('exclude', 0)
     for r in brows:
-        z = scr.get({'PubMed': 'pubmed', 'Europe PMC': 'epmc', 'ACL Anthology': 'acl', 'arXiv': 'arxiv', 'OpenAlex': 'openalex'}.get(r[1], ''), [0, 0, 0]); r[9], r[10], r[11] = r[9] + z[0], r[10] + z[1], r[11] + z[2]
+        z = scr.get({'PubMed': 'pubmed', 'Europe PMC': 'epmc', 'ACL Anthology': 'acl', 'arXiv': 'arxiv', 'OpenAlex': 'openalex', 'PsyArXiv': 'psyarxiv', 'OSF Preprints and other OSF servers': 'osf', 'Crossref preprint prefixes': 'crossref', 'bioRxiv': 'biorxiv', 'medRxiv': 'medrxiv', 'HAL': 'hal', 'Zenodo': 'zenodo', 'Semantic Scholar': 'semanticscholar', 'DBLP': 'dblp', 'IEEE Xplore': 'ieee', 'SSRN': 'ssrn'}.get(r[1], ''), [0, 0, 0]); r[9], r[10], r[11] = r[9] + z[0], r[10] + z[1], r[11] + z[2]
     M = st.get('metaror') or {}; mrows = [list(r) for r in M.get('log', [])[M.get('log_sent', 0):]]   # the weekly MetaROR step (metaror_weekly.py): its rows go to the MetaROR tab, only its Search log rows and the Update log note are written here
     N_ = st.get('nber') or {}; nrows = [list(r) for r in N_.get('log', [])[N_.get('log_sent', 0):]]   # the weekly NBER step (nber_weekly.py), same way
     ai = {}

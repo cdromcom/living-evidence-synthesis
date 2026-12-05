@@ -374,7 +374,8 @@ with _tf.TemporaryDirectory() as _d6:
         except ValueError: _bad6 += 1
     check('link review: a change to an id that is not a node, or to a node of the wrong type, is refused', _bad6 == 2)
 import os, daily_candidates as DC, screen_core as SC
-os.environ['LIVES_OFFLINE'] = '1'   # screen_core refuses any Perplexity or Sonnet call that is not stubbed
+os.environ['LIVES_OFFLINE'] = '1'
+_REAL_APP = SC.APPROVED_FILE; _TMPAPP_DIR = __import__('tempfile').mkdtemp(); SC.APPROVED_FILE = Path(_TMPAPP_DIR) / 'approved_current.json'; SC.APPROVED_FILE.write_text(json.dumps({'approved': [{'sha8': SC.prompt_sha8(), 'file': SC.PROMPT_FILE.name}]}))   # the real PROMPT_FILE (v2) is not approved yet: the stubbed cases use this temporary approved file; the real one is checked once, below   # screen_core refuses any Perplexity or Sonnet call that is not stubbed
 import socket as _sk
 _conn_orig = _sk.socket.connect
 def _no_net(self, *a, **k): raise AssertionError('network access in the selftest')
@@ -384,9 +385,11 @@ for _fn in (lambda: SC.ask_perplexity('x', 'y'), lambda: SC.sonnet_answers([{'ti
     try: _fn(); _unstubbed.append(False)
     except RuntimeError as _e: _unstubbed.append('LIVES_OFFLINE' in str(_e))
 check('screen_core offline guard: an unstubbed Perplexity call or Sonnet batch call is refused before any network access, and a socket connect fails inside the selftest', _unstubbed == [True, True])
-def _fake_screen(papers, wd, L=None, workers=6):   # stands in for screen_core.screen: Perplexity relevance 3 for 'LLM', 1 for 'maybe', else 0; no Sonnet answer for 'maybe'
-    return [{'source_id': p.get('source_id') or '', 'perplexity_relevance': (3 if 'LLM' in p['title'] else 1 if 'maybe' in p['title'] else 0), 'perplexity_error': '', 'decision': SC.decision_of(3 if 'LLM' in p['title'] else 1 if 'maybe' in p['title'] else 0),
-             'sonnet': (None if 'maybe' in p['title'] else {'relevance': 2, 'ai': 'yes', 'research_objects': 'yes', 'benchmark': 'no', 'study_type': 'other', 'output_evaluated': 'none', 'quantitative_agreement': 'no', 'reason': 'x'})} for p in papers]
+def _fake_screen(papers, wd, L=None, workers=6, also_perplexity=None):   # stands in for screen_core.screen (Sonnet decides): relevance 3 for 'LLM', 1 for 'maybe', else 0; Perplexity not run; PIRD-OT slots filled for 'LLM' only
+    _rel = lambda p: 3 if 'LLM' in p['title'] else 1 if 'maybe' in p['title'] else 0
+    return [{'source_id': p.get('source_id') or '', 'decider': 'sonnet', 'relevance': _rel(p), 'perplexity_run': False, 'perplexity_relevance': None, 'perplexity_error': '', 'decision': SC.decision_of(_rel(p)),
+             'pird': ({k: f'slot {k}' for k in SC.SLOTS} if 'LLM' in p['title'] else None),
+             'sonnet': {'relevance': _rel(p), 'ai': 'yes', 'research_objects': 'yes', 'benchmark': 'no', 'study_type': 'other', 'output_evaluated': 'none', 'quantitative_agreement': 'no', 'reason': 'x'}} for p in papers]
 with _tf.TemporaryDirectory() as _d7:
     _o = (DC.DIR, DC.STATE, DC.seeds, SC.screen); DC.DIR = Path(_d7); DC.STATE = DC.DIR / 'state.json'
     DC.seeds = lambda: [{'title': 'Seed A', 'abstract': ''}, {'title': 'Seed B', 'abstract': ''}, {'title': 'Seed C', 'abstract': ''}]
@@ -394,7 +397,7 @@ with _tf.TemporaryDirectory() as _d7:
     _res = DC.DIR / 'res.json'; _full = 'A long abstract. ' * 60   # 1020 characters: the full abstract is kept
     _res.write_text(json.dumps({'papers': [{'title': 'LLM peer review study', 'doi': '10.1/AAA', 'abstract': _full, 'year': '2026', 'elicitId': 'e1'}, {'title': 'Baking bread', 'doi': '', 'abstract': 'y', 'year': '2020', 'elicitId': 'e2'}, {'title': 'llm  Peer review study!', 'doi': '10.1/aaa', 'abstract': 'dup', 'elicitId': 'e3'}]}), encoding='utf-8')
     DC.ingest(str(_res), 'peer-review', 'elicit'); _rf = sorted(DC.DIR.glob('rows_*.json'))[0]; _rows = json.loads(_rf.read_text(encoding='utf-8'))
-    check('candidate update: a paper seen twice in one result is one row; every row has the 30 columns (20 of the embedding era, the Perplexity column, 9 Sonnet columns) and the FULL abstract (no 500-character cut); the source is in the search column', len(_rows['rows']) == 2 and all(len(r) == len(DC.HEAD) == 30 for r in _rows['rows']) and _rows['rows'][0][16] == _full and _rows['rows'][0][2] == 'Elicit: peer-review' and _rows['summary']['new'] == 2, str(_rows['summary']))
+    check('candidate update: a paper seen twice in one result is one row; every row has the 36 columns (20 of the embedding era, the Perplexity column, 9 Sonnet columns, 6 PIRD-OT columns) and the FULL abstract (no 500-character cut); the source is in the search column', len(_rows['rows']) == 2 and all(len(r) == len(DC.HEAD) == 36 for r in _rows['rows']) and _rows['rows'][0][16] == _full and _rows['rows'][0][2] == 'Elicit: peer-review' and _rows['summary']['new'] == 2, str(_rows['summary']))
     _um = DC.DIR / 'um.txt'; _um.write_text("[Smi26] Another LLM peer review paper (2026)\nJournal X, pp. 1-9\nDate: 2026-05-01\nBy A. Smith, B. Jones - 3 citations - 1.0 cit./yr\nPDF \u2713\n\nWe test LLM reviewers on 100 papers.\n[Doe25] Paper with maybe words (2025)\nPreprint\nDate: 2025-01-01\nBy C. Doe - 0 citations - 0 cit./yr\nPDF X\n\nAbstract unavailable\n[Bak20] Baking bread (2020)\nOven Journal\nDate: 2020-02-02\nBy D. Baker - 0 citations - 0 cit./yr\nPDF X\n\nFlour.\n\nPDF symbols - ok\n\nWhen presenting papers in your reply, fetch their DOIs.", encoding='utf-8')
     _k, _ps = DC.read_result(_um)
     check('candidate update: an Undermind text result is parsed into papers (cite key, title, year, venue, authors, abstract; "Abstract unavailable" becomes blank)', _k == 'undermind' and len(_ps) == 3 and _ps[0]['source_id'] == 'Smi26' and _ps[0]['authors'] == 'A. Smith, B. Jones' and _ps[0]['abstract'] == 'We test LLM reviewers on 100 papers.' and _ps[1]['abstract'] == '' and _ps[0]['venue'] == 'Journal X', str(_ps[:1]))
@@ -420,19 +423,38 @@ with _tf.TemporaryDirectory() as _d7:
 import datetime as _dtm, tempfile as _tf2
 _P = lambda t: {'title': t, 'abstract': 'abs', 'source_id': t[:3]}
 with _tf2.TemporaryDirectory() as _dz:
-    _ask0, _son0, _app0 = SC.ask_perplexity, SC.sonnet_answers, SC.APPROVED_FILE; _calls = []
-    SC.ask_perplexity = lambda st, pr: (_calls.append(1), {'A1': (0, None), 'B2': (3, None), 'C3': (None, 'HTTP 500 twice')}[st.split('\n')[0][7:9]])[1]   # A1 -> relevance 0, B2 -> 3, C3 -> no answer
-    SC.sonnet_answers = lambda papers, ids, wd, L=None, prompt=None: {ids[0]: {'relevance': 3, 'ai': 'yes', 'research_objects': 'yes', 'benchmark': 'yes', 'study_type': 'other', 'output_evaluated': 'none', 'quantitative_agreement': 'no', 'reason': 'x'}}   # Sonnet says 3 for the first paper only
+    _ask0, _son0, _app0 = SC.ask_perplexity, SC.sonnet_answers, SC.APPROVED_FILE; _calls = []; _sc = []
+    SC.ask_perplexity = lambda st, pr: (_calls.append(pr), {'A1': (0, None), 'B2': (3, None), 'C3': (None, 'HTTP 500 twice')}[st.split('\n')[0][7:9]])[1]   # A1 -> relevance 0, B2 -> 3, C3 -> no answer
+    _ans = lambda r: {'relevance': r, 'ai': 'yes', 'research_objects': 'yes', 'benchmark': 'yes', 'study_type': 'other', 'output_evaluated': 'none', 'quantitative_agreement': 'no', 'reason': 'x', 'pird': {k: f'{k} text' for k in SC.SLOTS}}
+    SC.sonnet_answers = lambda papers, ids, wd, L=None, prompt=None: (_sc.append(1), {ids[0]: _ans(3), ids[1]: _ans(1)})[1]   # Sonnet: 3 for the first paper, 1 for the second, silent on the third
     try:
-        _ps = [_P('A1 Sonnet says yes, Perplexity says no'), _P('B2 Perplexity yes, Sonnet silent'), _P('C3 Perplexity silent')]
-        _r = SC.screen(_ps, _dz)
-        check('screen_core: the Decision comes from Perplexity only (Sonnet 3 + Perplexity 0 = exclude; Perplexity 3 + no Sonnet answer = include; a missing Sonnet answer is blank, not an error)', [x['decision'] for x in _r][:2] == ['exclude', 'include'] and _r[0]['sonnet']['relevance'] == 3 and _r[1]['sonnet'] is None and SC.sonnet_columns(_r[1]['sonnet']) == [''] * 9, str(_r))
-        check('screen_core: a paper Perplexity could not answer is ERROR for the Decision (no relevance), whatever Sonnet says', _r[2]['decision'] == 'ERROR' and _r[2]['perplexity_relevance'] is None and SC.decision_of(1) == 'maybe' and SC.decision_of(2) == 'include')
+        _ps = [_P('A1 Sonnet says include, Perplexity would say no'), _P('B2 Sonnet says maybe'), _P('C3 Sonnet silent')]
+        _r = SC.screen(_ps, _dz, also_perplexity=False)
+        check('screen_core: the Decision comes from Sonnet (3 include, 1 maybe); Perplexity is not run (no second spend), its columns are blank', [x['decision'] for x in _r][:2] == ['include', 'maybe'] and not _calls and _r[0]['decider'] == 'sonnet' and [SC.ppx_cell(x) for x in _r] == [''] * 3 and SC.sonnet_columns(_r[0]['sonnet'])[0] == 3, str(_r))
+        check('screen_core: a paper Sonnet could not answer (after the retry batch) is ERROR for the Decision; decision_of maps 0 exclude, 1 maybe, 2 and 3 include', _r[2]['decision'] == 'ERROR' and _r[2]['sonnet'] is None and SC.decision_of(0) == 'exclude' and SC.decision_of(1) == 'maybe' and SC.decision_of(2) == 'include' and SC.decision_of(3) == 'include')
+        _pj = [json.loads(l) for l in (Path(_dz) / 'pird.jsonl').read_text(encoding='utf-8').splitlines()]
+        check('screen_core: the six PIRD-OT slots of every record are written to pird.jsonl (blank for the paper without an answer) and passed on in result pird; pird_columns gives the six tab values', len(_pj) == 3 and _pj[0]['P'] == 'P text' and _pj[0]['T'] == 'T text' and _pj[2]['P'] == '' and SC.pird_columns(_r[0]) == [f'{k} text' for k in SC.SLOTS] and SC.pird_columns(_r[2]) == [''] * 6 and len(SC.PIRD_HEAD) == 6 and SC.PIRD_HEAD[0] == 'PIRD-OT: Population')
+        _r2 = SC.screen(_ps[:2], str(Path(_dz) / 'also'), also_perplexity=True)
+        check('screen_core: with also_perplexity, Perplexity runs in its own column and still never changes the Decision (Sonnet 3 + Perplexity 0 stays include)', len(_calls) == 2 and [x['decision'] for x in _r2] == ['include', 'maybe'] and [SC.ppx_cell(x) for x in _r2] == [0, 3], str(_r2))
+        _calls.clear(); _sc.clear(); _c0 = SC.COST_PER_PAPER; SC.COST_PER_PAPER = 1.0; import io as _io, contextlib as _cl; _bf = _io.StringIO()
+        try:
+            with _cl.redirect_stdout(_bf): _r3 = SC.screen(_ps[:2] * 6, str(Path(_dz) / 'big'), also_perplexity=False)   # 12 records x USD 1 = USD 12 > 10
+        finally: SC.COST_PER_PAPER = _c0
+        _lg = (Path(_dz) / 'big' / 'screen_log.txt').read_text(encoding='utf-8')
+        check('screen_core cost guard: an estimate above USD 10 does not submit the Sonnet batch, Perplexity decides (A1 -> 0 exclude, B2 -> 3 include), the Sonnet and PIRD-OT columns stay blank, and the message and the log say so', not _sc and len(_calls) == 12 and _r3[0]['decider'] == 'perplexity' and _r3[0]['decision'] == 'exclude' and _r3[1]['decision'] == 'include' and _r3[0]['sonnet'] is None and 'Sonnet cost estimate $12.00 > $10; Perplexity decides this run' in _bf.getvalue() and 'Perplexity decides this run' in _lg and SC.MAX_SONNET_RUN_USD == 10 and SC.perplexity_prompt() in _calls[0] and 'Step 2.' in _calls[0] and 'Reply with one JSON' not in _calls[0], str(_r3[:2]))
+        check('screen_core: COST_PER_PAPER is the 0.0045 measured value', SC.COST_PER_PAPER == 0.0045)
+        _pz = SC.parse('```json\n  {"P": "  1,200   manuscripts ", "I": "GPT", "R": "humans", "D": "d", "O": "consistency: r 0.4", "T": "2024", "relevance": 2, "ai": "yes", "reason": "ok"}  \n```')
+        check('screen_core: parse reads the eight keys and six slots through a code fence and extra whitespace; a relevance outside 0-3 or no JSON is no answer', _pz and _pz['relevance'] == 2 and _pz['pird']['P'] == '1,200 manuscripts' and _pz['pird']['O'] == 'consistency: r 0.4' and SC.parse('{"relevance": 5}') is None and SC.parse('no json') is None)
         SC.APPROVED_FILE = Path(_dz) / 'approved.json'; SC.APPROVED_FILE.write_text(json.dumps({'approved': [{'sha8': '00000000', 'file': 'other.txt'}]})); _n = len(_calls); _ref = None
         try: SC.screen(_ps, _dz)
         except SystemExit as _e: _ref = str(_e)
         check('screen_core guard: a prompt whose sha8 is not listed in screen_prompt_approved.json is refused before any call', _ref and _ref.startswith('REFUSED') and SC.prompt_sha8() in _ref and len(_calls) == _n)
-        SC.APPROVED_FILE = _app0; check('screen_core guard: the real approved file lists the sha8 of PROMPT_FILE (843ec70a)', SC.prompt_sha8() == '843ec70a' and SC.check_prompt_approved() == '843ec70a')
+        SC.APPROVED_FILE = _app0; _real = [a['sha8'] for a in json.loads(_REAL_APP.read_text())['approved']]; _ref2 = None; SC.APPROVED_FILE = _REAL_APP
+        try: SC.check_prompt_approved()
+        except SystemExit as _e: _ref2 = str(_e)
+        check('screen_core guard: PROMPT_FILE is a byte copy of the v2 candidate (sha8 f81dab15) and is in the real approved file (JP approved 2026-12-05), so live screening is accepted; the old prompt 843ec70a stays approved and its file is kept', SC.PROMPT_FILE.read_bytes() == (SC.PROMPT_FILE.parent / 'screen_prompt_pirdot_v2_candidate_2026-12-05.txt').read_bytes() and SC.prompt_sha8() == 'f81dab15' and 'f81dab15' in _real and _ref2 is None and SC.prompt_sha8(SC.OLD_PROMPT_FILE) == '843ec70a' and SC.check_prompt_approved(SC.OLD_PROMPT_FILE) == '843ec70a'); SC.APPROVED_FILE = _app0
+        _pp = SC.perplexity_prompt(SC.PROMPT_FILE.read_text(encoding='utf-8').strip())
+        check('screen_core: the Perplexity fallback prompt carries the eligibility paragraph with the not-eligible list and the Step 2 rules, and not the reply format', 'Not eligible, give relevance 0' in _pp and 'Step 2.' in _pp and 'Reply with one JSON' not in _pp and 'Step 1.' not in _pp)
     finally: SC.ask_perplexity, SC.sonnet_answers, SC.APPROVED_FILE = _ask0, _son0, _app0
     import decision_models as _dm0
     _d0 = _dm0.decide; _kw = os.environ.pop('LIVES_OFFLINE'); os.environ['PERPLEXITY_API_KEY'] = 'x'; _seq = []
@@ -449,11 +471,13 @@ with _tf2.TemporaryDirectory() as _dz:
         for _tab in DC.HEADS:
             _out = DC.tab_rows(_tab, _cand, _dup, 'weekly', set())
             if not all(len(x) == len(DC.HEADS[_tab]) for x in _out) or DC.HEADS[_tab][-1] != SC.PPX: _bad.append(_tab)
-        check('every candidate tab: each written row (candidate and duplicate) is as wide as that tab header in config/candidates-by-source-heads.json, and the Perplexity column is the last column of all 9 tabs', not _bad and len(DC.HEADS) == 9, str(_bad))
+        check('every candidate tab: each written row (candidate and duplicate) is as wide as that tab header in config/candidates-by-source-heads.json, and the Perplexity column is the last column of all 14 tabs (10 and the four new-source tabs Semantic Scholar, DBLP, IEEE Xplore, SSRN)', not _bad and len(DC.HEADS) == 14, str(_bad))
         _pi = DC.HEADS['Candidates by source: arXiv'].index(SC.PPX); _ro = DC.tab_rows('Candidates by source: arXiv', _cand, [], 'w', set())
-        check('tab rows: the Perplexity relevance lands in the Perplexity column and the Sonnet answer in its own column (Decision unchanged by it)', _ro[0][_pi] == 3 and _ro[0][DC.HEADS['Candidates by source: arXiv'].index('Sonnet 5.5 relevance (0-3)')] == 2 and _ro[1][_pi] == 1 and _ro[1][DC.HEADS['Candidates by source: arXiv'].index('Sonnet 5.5 relevance (0-3)')] == '')
+        check('tab rows: the Sonnet relevance lands in its column and sets the Decision; the Perplexity column is blank (not run); an existing tab without PIRD-OT columns ignores the six slots, a new tab (Semantic Scholar) fills them', _ro[0][_pi] == '' and _ro[0][DC.HEADS['Candidates by source: arXiv'].index('Sonnet 5.5 relevance (0-3)')] == 3 and _ro[0][DC.HEADS['Candidates by source: arXiv'].index('Decision')] == 'include' and _ro[1][DC.HEADS['Candidates by source: arXiv'].index('Decision')] == 'maybe' and not any(h.startswith('PIRD-OT') for h in DC.HEADS['Candidates by source: arXiv']) and [DC.tab_rows('Candidates by source: Semantic Scholar', _cand, [], 'w', set())[0][DC.HEADS['Candidates by source: Semantic Scholar'].index(h)] for h in SC.PIRD_HEAD] == [f'slot {k}' for k in SC.SLOTS])
         _mk = lambda d, v: ['d', 't', 's', d] + [''] * (DC.PPX_I - 4) + [v] + [''] * 9
         _rs = sorted([_mk('exclude', 0), _mk('include', 2), _mk('ERROR', 'ERROR'), _mk('maybe', 1), _mk('include', 3)], key=DC.sort_key)
+        _mk2 = lambda d, v: ['d', 't', 's', d] + [''] * (DC.SK0_I - 4) + [v] + [''] * (len(DC.HEAD) - DC.SK0_I - 1)
+        check('sorting uses the Sonnet relevance when present (include 3 before include 2)', [r[DC.SK0_I] for r in sorted([_mk2('include', 2), _mk2('include', 3)], key=DC.sort_key)] == [3, 2])
         check('ERROR sorting: ERROR rows come first, then include (higher Perplexity relevance first), maybe, exclude; ERROR has a fill color and an order value', [r[3] for r in _rs] == ['ERROR', 'include', 'include', 'maybe', 'exclude'] and [r[DC.PPX_I] for r in _rs][1:3] == [3, 2] and 'ERROR' in DC.FILL and DC.ORDER['ERROR'] < DC.ORDER['include'])
     finally: DC.DIR, DC.STATE, SC.screen = _o8
 check('candidate update: the plan has the four Elicit searches and the Undermind searches with the date to follow monitored searches from', len(DC.plan()['elicit']) in (4, 8) and len(DC.plan()['undermind']['searches']) in (5, 10) and DC.plan()['undermind']['since'])
@@ -552,8 +576,131 @@ with tempfile.TemporaryDirectory() as _nt:
         check('NBER rows: Source id NBER:wNNNNN, DOI 10.3386/wNNNNN, paper number, display date and new-this-week are filled; vote column and Haiku columns are blank', _r0[_h.index('Source id')] == f'NBER:{_wid[0]}' and _r0[_h.index('DOI')] == f'10.3386/{_wid[0]}' and _r0[_h.index('NBER paper number')] == _wid[0] and _r0[_h.index('NBER display date (month and year)')] == 'December 2026' and _r0[_h.index('Appeared in NBER new-this-week list')] in ('yes', 'no') and all(_r0[_h.index(c)] == '' for c in ['Votes (of 3)'] + NB.MW.HK))
         _st = _DCn.load_state(); _n = _st['nber']
         check('NBER state: candidates stored with the date, other listed papers as listed, DOI key on the seen list, one Search log row, one waiting rows file, pending file removed', _n['ids'][_wid[0]] != 'listed' and _n['ids']['w1'] == 'listed' and f'doi:10.3386/{_wid[0]}' in _st['seen'] and len(_n['log']) == 1 and len(_n['waiting']) == 1 and not _pf.exists())
+        # --backfill-rest: selection, --yes guard, resume, state update (fake listing of 30 papers from 2023: w9971..w10000)
+        _st = _DCn.load_state(); _n = _st['nber']; _n['waiting'] = []; _n['log'] = []
+        for _w in range(9971, 10001): _n['ids'][f'w{_w}'] = 'listed'
+        for _w in (9971, 9972, 9973): _n['ids'][f'w{_w}'] = '2026-12-01'   # screened before
+        _n['ids']['w5'] = '2026-12-01'; _DCn.save_state(_st)
+        _all = NB.page_listing(NB.Counter_(), ''); _sel, _sid = NB.select_rest(_all, _n['ids'])
+        check('NBER backfill-rest: only papers whose state value is listed are selected (27 of 30; the 3 screened ones and ids not in state are left alone)', len(_sel) == 27 and not ({'w9971', 'w9972', 'w9973'} & set(_sid)) and set(_sid) == {r['wid'] for r in _sel})
+        _calls.clear(); _r1 = NB.fetch_stage(_DCn.load_state(), datetime.now(), False, False, False, True); _pf2 = NB.latest_pending()
+        check('NBER backfill-rest: without --yes only the listing is read (4 requests), the pending file lists 27 unfetched records and nothing is screened', _r1 is None and len(_calls) == 4 and _pf2 is not None and len(_nj.loads(_pf2.read_text())['recs']) == 27 and not any(r['fetched'] for r in _nj.loads(_pf2.read_text())['recs']) and _nj.loads(_pf2.read_text())['mode'] == 'rest')
+        _pd = _nj.loads(_pf2.read_text()); _pd['approved_fetch'] = True
+        for _r in _pd['recs'][:5]: _r.update(NB.read_page(_r['wid'])); _r['fetched'] = True   # five pages already fetched by a stopped run
+        _pf2.write_text(_nj.dumps(_pd)); _calls.clear(); _pd, _pf2 = NB.finish_fetch(_pd, _pf2)
+        check('NBER backfill-rest: a rerun skips pages already fetched (22 requests for the 22 unfetched of 27)', len(_calls) == 22 and all(r['fetched'] and r['full_abstract'] for r in _pd['recs']))
+        _wd2 = [r['wid'] for r in _pd['recs']]; _fk2 = _FakeL({f'NBER:{w}': 2 for w in _wd2}); _ask2 = SC.ask_perplexity; SC.ask_perplexity = lambda st, pr: (2, None)
+        _out2 = NB.screen_and_write(_pd, _pf2, datetime.now(), L=_fk2); SC.ask_perplexity = _ask2; _st = _DCn.load_state(); _n = _st['nber']; _d3 = _nj.loads(_out2.read_text())
+        _day = datetime.now().strftime('%Y-%m-%d')
+        check('NBER backfill-rest state: the 27 screened ids get today, the 3 earlier ones keep their date, no listed id remains among the 30, other ids unchanged, Search log row and waiting file added, pending removed', all(_n['ids'][w] == _day for w in _wd2) and _n['ids']['w9971'] == '2026-12-01' and not [w for w in _n['ids'] if w.startswith('w99') or w.startswith('w100') if _n['ids'][w] == 'listed'] and _n['ids']['w5'] == '2026-12-01' and len(_n['log']) == 1 and _n['log'][0][8] == 27 and _out2.name in _n['waiting'] and not _pf2.exists() and len(_d3['rows']) == 27 and _d3['summary']['mode'] == 'rest')
         check('NBER: PROMPT_FILE is one constant that exists and its sha256 start has 8 characters', NB.PROMPT_FILE.exists() and len(NB.prompt_sha8()) == 8)
     finally: _DCn.DIR, _DCn.STATE, NB.W, NB.http_get = _old
+# preprint_weekly.py (2026-12-04): incremental weekly step for the preprint servers, with stubbed fetchers (no network, no API)
+import preprint_weekly as PW, boolean_search as _BS
+with _tf.TemporaryDirectory() as _dp:
+    _o = (DC.DIR, DC.STATE, DC.seeds, PW.ROOT, PW.STATE, dict(PW.FETCH)); DC.DIR = Path(_dp) / 'daily'; DC.STATE = DC.DIR / 'state.json'; PW.ROOT = Path(_dp) / 'cache'; PW.STATE = PW.ROOT / 'pw_state.json'; DC.DIR.mkdir(); (PW.ROOT / 'osf').mkdir(parents=True)
+    _rec = lambda i, t, p='psyarxiv', d='2026-12-03': {'id': i, 'provider': p, 'title': t, 'abstract': 'We test large language models on peer review of manuscripts.' if 'review' in t else 'Bread.', 'doi': '', 'date_created': d, 'date_published': d, 'tags': [], 'url': ''}
+    (PW.ROOT / 'osf' / 'psyarxiv.jsonl').write_text(json.dumps(_rec('old11', 'LLM peer review old')) + '\n', encoding='utf-8')   # one record of the one-time download (the id is the first key of each line)
+    PW.FETCH['psyarxiv'] = lambda route, a, e: [_rec('new22', 'Large language models and peer review'), _rec('old11_v2', 'LLM peer review old'), _rec('bread1', 'Baking bread')]
+    PW.FETCH['hal'] = lambda route, a, e: (_ for _ in ()).throw(RuntimeError('HTTP 500 from HAL (stub)'))
+    PW.FETCH['zenodo'] = lambda route, a, e: [{'id': 'zenodo:9', 'provider': 'Zenodo', 'subtype': 'report', 'title': 'LLM peer review report', 'abstract': 'Large language model peer review.', 'doi': '10.5281/zenodo.9', 'date': '2026-12-03', 'authors': 'A B', 'url': 'https://zenodo.org/records/9'}]
+    _res = PW.run(['psyarxiv', 'hal', 'zenodo']); _st = json.loads(PW.STATE.read_text()); _log = (DC.DIR / 'log.txt').read_text(encoding='utf-8'); _pend = [json.loads(l) for l in (DC.DIR / 'pending.jsonl').read_text(encoding='utf-8').splitlines()]
+    check('preprint_weekly: 3 fetched records of PsyArXiv give 2 matches of the 11 queries, 1 of them already in the backfill file (OSF id with _v2 suffix), 1 queued (source psyarxiv, venue PsyArXiv); the title without the AI and review words does not match', _res['psyarxiv']['fetched'] == 3 and _res['psyarxiv']['matched'] == 2 and _res['psyarxiv']['in_backfill'] == 1 and _res['psyarxiv']['new'] == 1 and any(x['src'] == 'psyarxiv' and x['paper']['venue'] == 'PsyArXiv' for x in _pend), str(_res['psyarxiv']))
+    check('preprint_weekly: a failing route (HAL) is logged and does not stop the others; its last-run date is not advanced while the others advance; Zenodo rows carry the record type in the venue', str(_res['hal']).startswith('failed') and 'hal' not in _st['last_run'] and set(_st['last_run']) == {'psyarxiv', 'zenodo'} and any(x['paper']['venue'] == 'Zenodo (report)' for x in _pend) and 'hal boolean v4: failed' in _log)
+    check('preprint_weekly: the daily log has the boolean-style line per route (N in result, S seen, M new) and a fetch line with the backfill skips', 'psyarxiv boolean v4: 1 in result, 0 seen, 1 new' in _log and 'psyarxiv boolean v4 fetch: 3 records fetched' in _log and '1 already in the backfill files' in _log)
+    _res2 = PW.run(['psyarxiv'], since='2026-12-01')
+    check('preprint_weekly: a second run with the same record queues nothing (its id is in the state, so 0 are passed to ingest); --dry changes nothing', _res2['psyarxiv']['to_ingest'] == 0 and _res2['psyarxiv']['new'] == 0 and PW.run(['zenodo'], dry=True)['zenodo']['to_ingest'] == 0 and len((DC.DIR / 'pending.jsonl').read_text().splitlines()) == 2)
+    check('preprint_weekly: the window is the end of the backfill (2026-12-02) minus 28 days on the first run, the last run minus 28 days afterwards, --since as given, and 2023-01-01 for the full re-run', PW.window('osf', {'last_run': {}}, None) == '2026-11-04' and PW.window('osf', {'last_run': {'osf': '2026-12-08'}}, None) == '2026-11-10' and PW.window('osf', {'last_run': {}}, '2026-12-01') == '2026-12-01' and PW.window('osf', {'last_run': {'osf': '2026-12-08'}}, None, True) == '2023-01-01')
+    _srcs = [k for k, v in DC.SOURCE_TAB.items() if v == 'preprint servers']; _rows = [json.loads(l) for l in (DC.DIR / 'pending.jsonl').read_text().splitlines()]
+    check('preprint_weekly: six routes map to the tab "Candidates by source: preprint servers" and zenodo to its own tab "Candidates by source: Zenodo" (DC.SOURCE_TAB), both tabs exist in config/candidates-by-source-heads.json (Zenodo with the 39 columns of the arXiv tab), and every route has a search-log label that package() maps back', sorted(_srcs) == sorted(set(PW.ROUTES) - {'zenodo'}) and DC.SOURCE_TAB['zenodo'] == 'Zenodo' and DC.HEADS[DC.TAB_PREFIX + 'Zenodo'] == DC.HEADS[DC.TAB_PREFIX + 'arXiv'] and len(DC.HEADS[DC.TAB_PREFIX + 'Zenodo']) == 39 and DC.TAB_PREFIX + 'preprint servers' in DC.HEADS and all(v in __import__('inspect').getsource(DC.package) for v in PW.LABEL.values()))
+    # new weekly routes (2026-12-05): Semantic Scholar, DBLP (titles only), IEEE Xplore, SSRN through Crossref; all OFF by default (stubbed fetchers, no network, no API)
+    import os as _os2
+    _cfg = json.loads((PW.HERE.parent / 'config/boolean_searches.json').read_text(encoding='utf-8'))['weekly_new_sources']
+    def _refused():
+        try: PW.run(['semanticscholar']); return False
+        except SystemExit as _e: return 'OFF' in str(_e)
+    check('new sources: only ssrn is true in config/boolean_searches.json (JP 2026-12-05), so the weekly run names ssrn alone and a live run of semanticscholar is refused (only --dry is allowed)', set(_cfg) == set(PW.NEW) and [k for k, v in _cfg.items() if v] == ['ssrn'] and PW.new_enabled() == ['ssrn'] and not set(PW.NEW) & set(PW.ROUTES) and _refused())
+    _ssrn = lambda i, t, a: {'id': 'doi:10.2139/ssrn.%d' % i, 'provider': 'SSRN', 'title': t, 'abstract': a, 'doi': '10.2139/ssrn.%d' % i, 'date': '2026-11-25', 'authors': '', 'url': ''}
+    PW.FETCH['ssrn'] = lambda route, a, e: [_ssrn(1, 'LLM peer review of working papers', 'We test large language models on peer review.'), _ssrn(2, 'Rooftop solar in Jaipur', 'Solar.')]
+    _n0 = len((DC.DIR / 'pending.jsonl').read_text().splitlines()); _rd = PW.run(['ssrn'], dry=True)['ssrn']
+    check('new sources: SSRN stub (Crossref shape) gives 2 fetched and 1 match of the 11 queries; --dry queues nothing and leaves the state alone', _rd['fetched'] == 2 and _rd['matched'] == 1 and _rd['to_ingest'] == 1 and len((DC.DIR / 'pending.jsonl').read_text().splitlines()) == _n0 and 'ssrn' not in json.loads(PW.STATE.read_text())['last_run'])
+    check('new sources: the S2 bulk query joins groups with +, terms with |, and quotes phrases', PW._s2_query('(all:"large language model" OR all:LLM) AND (all:"peer review" OR all:reviewer)') == '("large language model" | LLM) + ("peer review" | reviewer)')
+    _calls = []; _pf, _tk, _env = PW.PF.get, PW._tick, _os2.environ.get('SEMANTIC_SCHOLAR_API_KEY'); _os2.environ['SEMANTIC_SCHOLAR_API_KEY'] = 'test-key-not-real'
+    PW.PF.get = lambda url, data=None, headers=None, tries=6: (_calls.append((url, headers)), {'data': [{'paperId': 'abc', 'title': 'LLM peer review', 'abstract': 'Large language model peer review.', 'externalIds': {'ArXiv': '2601.00001'}, 'venue': 'arXiv', 'year': 2026, 'publicationDate': None}], 'total': 1})[1]; PW._tick = lambda route, sleep: None
+    try: _s2 = PW.f_semanticscholar('semanticscholar', '2026-11-20', '2026-12-04')
+    finally: PW.PF.get, PW._tick = _pf, _tk; (_os2.environ.__setitem__('SEMANTIC_SCHOLAR_API_KEY', _env) if _env is not None else _os2.environ.pop('SEMANTIC_SCHOLAR_API_KEY'))
+    check('new sources: Semantic Scholar fetcher makes one request per query (11), sends the key only in the x-api-key header (not in the URL), asks for the date window as publicationDateOrYear, keeps one record per paperId, turns an arXiv id into the 10.48550 DOI and a missing publication date into the year start', len(_calls) == 11 and all(h == {'x-api-key': 'test-key-not-real'} and 'test-key' not in u and 'publicationDateOrYear=2026-11-20%3A2026-12-04' in u for u, h in _calls) and len(_s2) == 1 and _s2[0]['doi'] == '10.48550/arxiv.2601.00001' and _s2[0]['date'] == '2026-01-01')
+    PW.FETCH['dblp'] = lambda route, a, e: [{'id': 'dblp:conf/x/1', 'provider': 'DBLP', 'title': 'Large language models as peer review assistants', 'abstract': '', 'doi': '10.1/x', 'date': '2026-01-01', 'authors': '', 'url': '', 'subtype': 'NeurIPS'}]
+    _en = PW.new_enabled; PW.new_enabled = lambda: ['dblp']
+    try: _rdb = PW.run(['dblp'])['dblp']
+    finally: PW.new_enabled = _en
+    _pd = [json.loads(l) for l in (DC.DIR / 'pending.jsonl').read_text().splitlines() if '"dblp"' in l]
+    check('new sources: a DBLP record without abstract matches on the title alone, is queued with source dblp, query text "boolean v4 (title only)" and venue "DBLP (NeurIPS)"; DBLP, Semantic Scholar, IEEE Xplore and SSRN each have a 45-column tab (39 of the arXiv tab plus the six PIRD-OT columns after the Sonnet columns; Perplexity stays last) in config/candidates-by-source-heads.json and a SOURCE_TAB entry; ACM has none', _rdb['new'] == 1 and len(_pd) == 1 and _pd[0]['query'] == 'boolean v4 (title only)' and _pd[0]['paper']['venue'] == 'DBLP (NeurIPS)' and all(DC.SOURCE_TAB[k] == v and len(DC.HEADS[DC.TAB_PREFIX + v]) == 45 and DC.HEADS[DC.TAB_PREFIX + v][DC.HEADS[DC.TAB_PREFIX + v].index('Sonnet: reason') + 1] == 'PIRD-OT: Population' and DC.HEADS[DC.TAB_PREFIX + v][-1] == SC.PPX for k, v in (('dblp', 'DBLP'), ('semanticscholar', 'Semantic Scholar'), ('ieee', 'IEEE Xplore'), ('ssrn', 'SSRN'))) and not [k for k in DC.HEADS if 'ACM' in k])
+    import fetch_pdfs as _fp2; _le, _ek = _fp2.load_env, _os2.environ.pop('IEEE_XPLORE_API_KEY', None); _fp2.load_env = lambda: None
+    try: PW.f_ieee('ieee', '2026-11-20', '2026-12-04'); _ie = ''
+    except RuntimeError as _e: _ie = str(_e)
+    finally: _fp2.load_env = _le; (_os2.environ.__setitem__('IEEE_XPLORE_API_KEY', _ek) if _ek is not None else None)
+    check('new sources: the IEEE route without a key fails with a clear message (key name IEEE_XPLORE_API_KEY) before any request', 'IEEE_XPLORE_API_KEY' in _ie)
+    # one-time Zenodo backfill: estimate without --yes sends nothing; with --yes ingest + screen (stub), then the table is sorted by Sonnet relevance
+    (PW.ROOT / 'routes').mkdir(); _hz = [{'title': {101: 'LLM peer review study', 102: 'LLM agents grading manuscripts'}[n], 'abstract': 'x', 'authors': '', 'year': '2026', 'doi': '10.5281/zenodo.%d' % n, 'venue': 'Zenodo', 'urls': 'https://zenodo.org/records/%d' % n, 'elicitId': 'zenodo:%d' % n, 'queries': ['1'], 'date': '2026-01-01'} for n in (101, 102)] + [{'title': 'A maybe paper on reviewing', 'abstract': 'x', 'authors': '', 'year': '2026', 'doi': '', 'venue': 'Zenodo', 'urls': '', 'elicitId': 'zenodo:103', 'queries': ['1'], 'date': '2026-01-01'}]
+    (PW.ROOT / 'routes' / 'hits_zenodo.json').write_text(json.dumps(_hz), encoding='utf-8'); _pn = len((DC.DIR / 'pending.jsonl').read_text().splitlines())
+    _buf = _io.StringIO()
+    with _cx.redirect_stdout(_buf): PW.backfill_zenodo(False, False)
+    check('Zenodo backfill: without --yes it prints the estimate (records, Sonnet and Perplexity cost) and queues nothing', '"records": 3' in _buf.getvalue() and 'sonnet_batch_usd_estimate' in _buf.getvalue() and len((DC.DIR / 'pending.jsonl').read_text().splitlines()) == _pn and not PW.STATE.read_text().count('zenodo_backfill'))
+    _sc0 = SC.screen; SC.screen = _fake_screen
+    with _cx.redirect_stdout(_io.StringIO()): PW.backfill_zenodo(True, False); PW.zenodo_table()
+    SC.screen = _sc0; _wb = _ox.load_workbook(DC.DIR / 'zenodo_tab.xlsx'); _w = _wb.worksheets[0]; _hd = [c.value for c in _w[1]]; _dec = [r[_hd.index('Decision')] for r in _w.iter_rows(min_row=2, values_only=True)]
+    check('Zenodo backfill: three records are screened (2 include, 1 maybe), the table has the 39 columns of the Zenodo tab, includes come before the maybe, the backfill is recorded in the state, and its rows files are not left on waiting_for_tab', len(_hd) == 39 and _dec.count('include') == 2 and _dec[-1] == 'maybe' and json.loads(PW.STATE.read_text())['zenodo_backfill']['queued'] == 3 and not any(json.loads((DC.DIR / f'rows_{x}.json').read_text())['summary'].get('query') == PW.BF_QUERY for x in DC.load_state()['waiting_for_tab']), str(_dec))
+    try: PW.backfill_zenodo(True, False); _twice = False
+    except AssertionError: _twice = True
+    check('Zenodo backfill: a second run with --yes is refused', _twice)
+    # overlap fix of 2026-12-05: union of two dates per route, Zenodo subtype filter and concept grouping, quarterly full re-run
+    import urllib.parse as _up
+    _urls = []; _pg, _og, _pt = PF_get_ = None, None, None
+    import preprint_fetchers as _PFm, osf_preprints_fetch as _OFm
+    _pg, _og, _pt = _PFm.get, _OFm.get, PW._tick; PW._tick = lambda route, sleep: None
+    def _fog(url, tries=6): _urls.append(url); return {'data': [{'id': 'psyarxiv'}], 'links': {}} if 'preprint_providers' in url else {'data': [], 'links': {}}
+    def _fpg(url, data=None, headers=None, tries=6):
+        _urls.append(_up.unquote_plus(url)); return {'message': {'items': [], 'next-cursor': ''}} if 'crossref' in url else {'response': {'docs': []}} if 'archives-ouvertes' in url else {'hits': {'hits': []}}
+    _OFm.get, _PFm.get = _fog, _fpg
+    try:
+        PW.f_osf('psyarxiv', '2026-11-04', '2026-12-08'); PW.f_crossref('crossref', '2026-11-04', '2026-12-08'); PW.f_hal('hal', '2026-11-04', '2026-12-08'); PW.f_zenodo('zenodo', '2026-11-04', '2026-12-08')
+    finally: _OFm.get, _PFm.get = _og, _pg
+    _u = '\n'.join(_urls)
+    check('preprint_weekly union dates: OSF is asked for date_published and date_created, Crossref for posted and created dates, HAL for submittedDate OR producedDate, Zenodo for created OR publication_date', 'date_published' in _u and 'date_created' in _u and 'from-posted-date:2026-11-04' in _u and 'from-created-date:2026-11-04' in _u and 'submittedDate_tdate:[2026-11-04T00:00:00Z TO *] OR producedDate_s:[2026-11-04T00:00:00Z TO *]' in _u and 'created:[2026-11-04 TO 2026-12-08] OR metadata.publication_date:[2026-11-04 TO 2026-12-08]' in _u)
+    _zh = [{'id': 1, 'conceptrecid': 100, 'created': '2026-12-01T00:00:00', 'doi': '', 'links': {}, 'metadata': {'title': 'T1', 'description': 'd', 'publication_date': '2026-12-01', 'creators': [], 'resource_type': {'type': 'publication', 'subtype': 'article'}}}] + [{'id': i, 'conceptrecid': c, 'created': '2026-12-01T00:00:00', 'doi': '', 'links': {}, 'metadata': {'title': 'T%d' % i, 'description': 'd', 'publication_date': '2026-12-01', 'creators': [], 'resource_type': {'type': 'publication', 'subtype': sub}}} for i, c, sub in ((2, 200, 'report'), (3, 100, 'preprint'), (4, 300, 'dissertation'), (5, 500, 'patent'), (6, 600, 'peerreview'), (7, 700, 'conferencepaper'), (8, 800, ''))]
+    _PFm.get = lambda url, data=None, headers=None, tries=6: {'hits': {'hits': _zh}}
+    try: _zr = PW.f_zenodo('zenodo', '2026-11-04', '2026-12-08')
+    finally: _PFm.get = _pg
+    PW._tick = _pt
+    check('preprint_weekly Zenodo: the subtypes article, preprint, dissertation (thesis), conferencepaper, workingpaper and records without a subtype are kept (report, patent and peerreview are dropped); the concept id is carried', sorted(r['id'] for r in _zr) == ['zenodo:1', 'zenodo:3', 'zenodo:4', 'zenodo:7', 'zenodo:8'] and {r['id']: r['concept'] for r in _zr}['zenodo:3'] == '100', str([r['id'] for r in _zr]))
+    (PW.ROOT / 'zenodo').mkdir(exist_ok=True); (PW.ROOT / 'zenodo' / 'concepts.json').write_text(json.dumps({'50': {'concept': '900'}}), encoding='utf-8'); _stz = {}
+    _kept = PW.zenodo_group([('zenodo:1', {'t': 1}, '100', 1), ('zenodo:3', {'t': 3}, '100', 3), ('zenodo:4', {'t': 4}, '300', 4), ('zenodo:51', {'t': 51}, '900', 51)], _stz, True)
+    check('preprint_weekly Zenodo: versions of one concept are one row (the latest version is kept, the other ids are noted in the state); a new version of a concept of the one-time download (concepts.json) is not a new row; a concept seen in an earlier week is not new either', sorted(k for k, p in _kept) == ['zenodo:3', 'zenodo:4'] and _stz['zenodo_concepts']['100'] == ['zenodo:1', 'zenodo:3'] and _stz['zenodo_concepts']['900'] == ['zenodo:51'] and PW.zenodo_group([('zenodo:9', {}, '100', 9)], _stz, True) == [] and _stz['zenodo_concepts']['100'][-1] == 'zenodo:9', str(_stz))
+    _fw = PW.FETCH.copy(); _seen_since = []
+    PW.FETCH.update({r: (lambda route, a, e: (_seen_since.append(a), [])[1]) for r in PW.ROUTES})
+    _bf = _io.StringIO()
+    with _cx.redirect_stdout(_bf): PW.run(full=True)
+    _stf = json.loads(PW.STATE.read_text()); PW.FETCH.clear(); PW.FETCH.update(_fw)
+    check('preprint_weekly --full: every route is fetched from 2023-01-01, each route prints "full re-run ... unseen records ... counted before queuing", the state records last_full, and the log line says full re-run', set(_seen_since) == {'2023-01-01'} and len(_seen_since) == len(PW.ROUTES) and _bf.getvalue().count('full re-run since 2023-01-01') == len(PW.ROUTES) and _stf.get('last_full') == _dtm.date.today().isoformat() and 'full re-run: 0 unseen before queuing' in (DC.DIR / 'log.txt').read_text(encoding='utf-8'), str((_seen_since, _bf.getvalue()[:300], _stf)))
+    import re as _rx2, subprocess as _sp2
+    _sh = (here / 'daily_candidates_run.sh').read_text(encoding='utf-8'); _fl = _rx2.search(r'^FULL="";.*$', _sh, _rx2.M).group(0)
+    _due = lambda d: _sp2.run(['bash', '-c', 'date() { command date -j -f %F ' + d + ' "$@"; }; ' + _fl + '; echo "[$FULL]"'], capture_output=True, text=True).stdout.strip()
+    check('daily_candidates_run.sh: the quarterly full re-run (--full) is due on the first Tuesday of January, April, July and October only (2027-01-05, 2027-04-06, 2027-07-06, 2027-10-05 yes; 2027-01-12, 2027-02-02, 2027-04-09 no; the days 08 and 09 do not break the number test), and the script passes $FULL to boolean_search.py and preprint_weekly.py', [_due(d) for d in ('2027-01-05', '2027-04-06', '2027-07-06', '2027-10-05', '2027-01-12', '2027-02-02', '2027-04-09', '2027-08-03')] == ['[--full]'] * 4 + ['[]'] * 4 and 'boolean_search.py run $FULL' in _sh and 'preprint_weekly.py run $FULL' in _sh)
+    DC.DIR, DC.STATE, DC.seeds, PW.ROOT, PW.STATE = _o[:5]; PW.FETCH.clear(); PW.FETCH.update(_o[5])
+check('weekly job: boolean_search.py no longer searches arXiv by default (--sources arxiv still works); daily_candidates_run.sh runs preprint_weekly.py run after boolean_search and before metaror_weekly.py', 'arxiv' not in _BS.ORDER and 'arxiv' in _BS.FETCH and (lambda t: t.index('boolean_search.py run') < t.index('preprint_weekly.py run') < t.index('metaror_weekly.py run'))((here / 'daily_candidates_run.sh').read_text(encoding='utf-8')))
+import recall_estimate as _RE, recall_sample as _RS
+check('recall check: recall_estimate.py reproduces a synthetic example exactly (eligible total 18, Perplexity include recall 8/18, include-or-maybe recall 14/18, Sonnet rules estimated on the cells that have a Sonnet value, precision 0.8, 4 missed, kappa 0.5), and recall_sample.py puts a record in one stratum only (E, D1, D2, M, I), using Perplexity alone when the Sonnet value is missing', _RE.selftest() and [_RS.stratum_of(p, s) for p, s in ((0, 0), (1, 0), (0, 2), (1, 1), (3, 1), (2, 0), (0, None), (1, None), (3, None))] == ['E', 'D1', 'D2', 'M', 'I', 'D1', 'E', 'M', 'I'])
+import perplexity_backfill_tabs as _PB
+import decision_models as _DMx
+_d0 = (_DMx.decide, _DMx.load_env); _DMx.load_env = lambda *a, **k: None; _calls = []
+def _fake_decide(prov, state, q, **k): _calls.append(state); return {'answers': {'relevance': {'choice': '1' if 'bad' in state else '2'}}, 'usage': {'input_tokens': 10, 'output_tokens': 1}}, None
+_DMx.decide = _fake_decide; import os as _osx; _off = _osx.environ.pop('LIVES_OFFLINE', None)
+with tempfile.TemporaryDirectory() as _td:
+    _o1 = _PB.perplexity_only([{'id': 'a', 'title': 't', 'abstract': 'x'}, {'id': 'b', 'title': 'bad', 'abstract': 'y'}], _td, workers=2); _o2 = _PB.perplexity_only([{'id': 'a', 'title': 't', 'abstract': 'x'}, {'id': 'b', 'title': 'bad', 'abstract': 'y'}, {'id': 'c', 'title': 't', 'abstract': ''}], _td, workers=2)
+_DMx.decide, _DMx.load_env = _d0
+if _off is not None: _osx.environ['LIVES_OFFLINE'] = _off
+check('perplexity_only (catch-up of the older tabs): a stubbed Perplexity answers 2 records without any Sonnet call, a second run skips them (resumable) and answers only the new one, the usage is stored', _o1['a']['relevance'] == 2 and _o1['b']['relevance'] == 1 and len(_calls) == 3 and _o2['c']['relevance'] == 2 and _o2['a']['usage']['input_tokens'] == 10)
 _sk.socket.connect = _conn_orig   # the network guard of this selftest ends here
 print('packages')
 for pkg in ('pymupdf', 'anthropic', 'openai', 'openpyxl', 'pillow', 'requests'):
