@@ -32,6 +32,11 @@ sys.argv = _argv
 
 VAULT_PDFS = Path.home() / 'Documents/living-synthesis/sysrev/dgraph/source/pdfs'
 OFFSHOOT = VAULT_PDFS / 'off-shoot-papers'
+OFFSHOOT_DIRS = [OFFSHOOT, OFFSHOOT / 'open-data', OFFSHOOT / 'closed-data']   # since 2026-12-05 the off-shoot reports are sorted into open-data and closed-data; each PDF keeps its '- Supplementary' folder beside it
+
+
+def offshoot_pdfs():
+    return [p for d in OFFSHOOT_DIRS if d.is_dir() for p in sorted(d.glob('*.pdf'))]
 DIR = Path.home() / '.cache/lives-bench/screening/supp_mat'
 MAX_MB = 60
 FIELDS = ['n', 'pdf', 'DOI', 'Title', 'level', 'terms', 'pages', 'urls', 'status', 'files', 'note']
@@ -111,7 +116,7 @@ def scan_pdf(path):
 
 def scan(a):
     import tidy_new_papers; tidy_new_papers.main([])   # first: Word files to PDF, standard names, duplicates (JP, 2026-12-04)
-    papers = {p.name: p for p in sorted(OFFSHOOT.glob('*.pdf'))}
+    papers = {p.name: p for p in offshoot_pdfs()}
     if a.seeds: papers.update({p.name: p for p in sorted(SEED_DIR.glob('*.pdf')) if not re.match(r'(?i)supplement|appendix', parse_name(p)[2])})
     old_rows = [] if a.rescan else [r for r in load_state() if Path(r['pdf']).exists()]
     old_scan = {} if (a.rescan or not (DIR / 'scan.json').exists()) else json.loads((DIR / 'scan.json').read_text())
@@ -388,7 +393,7 @@ def status(a):
 # After the downloads are approved: unzip, name everything the same way, read the names.
 
 SEED_DIR = VAULT_PDFS / 'seed-papers'
-ROOTS = [SEED_DIR, OFFSHOOT]
+ROOTS = [SEED_DIR] + [d for d in OFFSHOOT_DIRS if d.is_dir()]
 SUPP_NAME = re.compile(r'^(?P<head>.+?) - (?P<yr>(?:19|20)\d\d|n\.d\.) - Supplementary - (?P<n>\d+)(?P<ext>\.[A-Za-z0-9]+)$')
 RISKY_EXT = {'.exe', '.dll', '.bat', '.cmd', '.scr', '.msi', '.dmg', '.app', '.jar', '.com', '.vbs', '.ps1', '.pkg'}
 JUNK = {'.ds_store', '__macosx', 'thumbs.db'}
@@ -550,7 +555,7 @@ def _stage():
 
 def next_step():
     cmd = 'python3 pipeline/scripts/find_supp_mat.py'
-    new = [p for p in OFFSHOOT.glob('*.pdf') if not re.match(r'(?i)supplement|appendix', parse_name(p)[2])]
+    new = [p for p in offshoot_pdfs() if not re.match(r'(?i)supplement|appendix', parse_name(p)[2])]
     known = {r['pdf'] for r in load_state()} if (DIR / 'state.csv').exists() else set()
     n_new = sum(1 for p in new if str(p) not in known)
     rows = load_state() if (DIR / 'state.csv').exists() else []

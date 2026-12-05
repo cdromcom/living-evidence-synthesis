@@ -10,6 +10,9 @@ human_verified: no
 human_check_note: "Written and checked by JP in April 2026; the pipeline, node-type, layout, quality-signal and limitation sections were rewritten by Claude Sonnet 5.5 on 2026-11-25 and are waiting for JP's check."
 ---
 
+
+> **Cloud sync warning (added 2026-12-05).** Keep the vault out of every cloud-sync process (iCloud Drive, OneDrive, Dropbox, Google Drive) or make the sync keep every file on disk. When a sync service is low on space it replaces files with empty stand-ins ("evicted" or "dataless" files). A script that reads one gets 0 bytes or a cut-off file, which broke git packs, PDFs and the selftest on 2026-12-03 to 2026-12-05. Best: put the vault in an unsynced folder (for example `~/lives`) and back it up with git. If it must stay in `~/Documents`: iCloud Drive, right-click the folder in Finder, choose Keep Downloaded (and turn off Optimize Mac Storage); OneDrive, choose Always Keep on This Device; Dropbox, choose Make available offline. Check with `ls -lO FILE` (the flag `dataless` means evicted) and read a file with Python to download it again. Keep Downloaded is a workaround: a service can still pause or fail, so check the count of `dataless` files before a long run.
+
 # 👋 Welcome to the Living Synthesis vault
 
 > [!info] One-line purpose
