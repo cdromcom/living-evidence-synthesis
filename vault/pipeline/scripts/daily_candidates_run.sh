@@ -11,8 +11,14 @@ TITLE="${LIVES_TAB_TITLE:-Weekly update $(date +%Y-%m-%d)}"; [[ "$1" == "--once"
 # The weekly job runs on Tuesdays at 14:00, starting 2026-12-08 (JP, 2026-11-30): the Tuesday of 2026-12-01 is skipped.
 if [[ "$(date +%F)" < "2026-12-08" && "$1" != "--once" ]]; then echo "$(date '+%F %T') skipped: the weekly updates start on 2026-12-08" >> "$LOG"; exit 0; fi
 echo "$(date '+%F %T') start ($TITLE)" >> "$LOG"
-# Boolean database searches (PubMed, Europe PMC, ACL Anthology, arXiv, OpenAlex): no Claude session needed. New records are deduplicated and queued, then screened by screen_core in resumable chunks (what is not screened yet waits for the next week).
-cd "$SCRIPTS" && timeout 3000 python3 boolean_search.py run >> "$LOG" 2>&1
+# Boolean database searches (PubMed, Europe PMC, ACL Anthology, OpenAlex; arXiv left out since 2026-12-04): no Claude session needed. New records are deduplicated and queued, then screened by screen_core in resumable chunks (what is not screened yet waits for the next week).
+# Quarterly full re-run (JP 2026-12-05): on the first Tuesday of January, April, July and October the Boolean sources and the preprint-server routes run over 2023-01-01 to today (--full), so records that were indexed late are found; the dedupe queues and screens only unseen records, and each route prints its unseen count before queuing. Other weeks: only what is new since the last run minus 28 days.
+FULL=""; [[ "$(date +%u)" == 2 && $((10#$(date +%d))) -le 7 && " 01 04 07 10 " == *" $(date +%m) "* ]] && FULL="--full"
+BTIME=3000; PTIME=7200; [[ -n "$FULL" ]] && BTIME=21600 && PTIME=43200 && echo "$(date '+%F %T') quarterly full re-run (--full)" >> "$LOG"
+cd "$SCRIPTS" && timeout $BTIME python3 boolean_search.py run $FULL >> "$LOG" 2>&1
+cd "$SCRIPTS" && timeout 7200 python3 daily_candidates.py screen-pending --max 2000 >> "$LOG" 2>&1
+# Preprint servers (JP approved 2026-12-04: all preprint-server fetches weekly): PsyArXiv, the other OSF servers, Crossref preprint prefixes (EarthArXiv, engrXiv, ChemRxiv, TechRxiv, ScienceOpen, Preprints.org, Research Square, Authorea), bioRxiv, medRxiv, HAL and Zenodo. Only records new since the last run (minus 14 days) are fetched, matched with the same 11 Boolean v4 queries, deduplicated against the one-time download and everything seen, and queued for the tab "Candidates by source: preprint servers"; the screen-pending call after it screens them. A failing route does not stop the others. arXiv is not searched weekly any more (one-time snapshot done; the weekly OpenAlex ingest covers arXiv).
+cd "$SCRIPTS" && timeout $PTIME python3 preprint_weekly.py run $FULL >> "$LOG" 2>&1
 cd "$SCRIPTS" && timeout 7200 python3 daily_candidates.py screen-pending --max 2000 >> "$LOG" 2>&1
 # MetaROR evaluated works (JP, 2026-12-03): new works are read from metaror.org, screened by screen_core (Perplexity decides; Sonnet 5.5 consulted, batch mode) and prepared as rows; the Claude session below appends them to the tab "Candidates by source: MetaROR" (step 7b of the prompt). A run that stops early is resumed by the next call.
 cd "$SCRIPTS" && timeout 7200 python3 metaror_weekly.py run >> "$LOG" 2>&1
@@ -33,4 +39,8 @@ $(cat "$PROMPT")" --model $MODEL --max-turns 80 \
   echo "$(date '+%F %T') rows not sent yet: $LEFT; MetaROR rows not sent yet: $LEFTM; NBER rows not sent yet: $LEFTN" >> "$LOG"
 done
 echo "$(date '+%F %T') end (exit $?)" >> "$LOG"
+# Weekly reminder (JP, 2026-12-05), after every Tuesday routine has finished: ProQuest Dissertations & Theses has no free API, so a Human Expert checks it by hand through TDM Studio (if UMD has it) for new dissertations on AI-assisted research evaluation.
+NOTE="Weekly reminder: all Tuesday routines finished. Human Expert: check ProQuest Dissertations & Theses for new dissertations by hand (TDM Studio); no automated route exists."
+echo "$(date '+%F %T') $NOTE" >> "$LOG"
+[[ "$1" != "--once" ]] && osascript -e "display notification \"Check ProQuest for new dissertations by hand (TDM Studio)\" with title \"LIVES weekly update finished\"" 2>/dev/null
 if [[ "$1" == "--once" ]]; then launchctl bootout "gui/$(id -u)/edu.lives.candidate-update-once" 2>/dev/null; rm -f "$HOME/Library/LaunchAgents/edu.lives.candidate-update-once.plist"; fi

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Weekly NBER step of the candidate update (JP, 2026-12-04): finds NBER working papers from 2023-01-01 on that are not yet in the tab 'Candidates by source: NBER', screens them with screen_core.screen and prepares their rows (JP, 2026-12-04: Perplexity Decider 1.3 decides; Claude Sonnet 5.5, batch mode, is consulted in its own columns). Modeled on metaror_weekly.py.
+"""Weekly NBER step of the candidate update (JP, 2026-12-04): finds NBER working papers from 2023-01-01 on that are not yet in the tab 'Candidates by source: NBER', screens them with screen_core.screen and prepares their rows (JP, 2026-12-04 evening: Claude Sonnet 5.5, batch mode, decides with the PIRD-OT prompt; Perplexity Decider 1.3 only when the run's Sonnet estimate is above USD 10; rows from before keep their Perplexity-decided Decision). Modeled on metaror_weekly.py.
 
-  python3 nber_weekly.py run [--dry] [--backfill-all [--yes]]
+  python3 nber_weekly.py run [--dry] [--backfill-all [--yes]] [--backfill-rest [--yes]]
   python3 nber_weekly.py rows       JSON for the Sheets append (tab title, values, source ids); the columns are the MetaROR columns with the 8 MetaROR columns replaced by the 3 NBER columns
   python3 nber_weekly.py confirm    the rows are in the tab; they count as sent
   python3 nber_weekly.py waiting    rows files not yet in the tab ([] when none)
@@ -16,8 +16,9 @@ Modes
   first run (no state), default: the 8 AI phrases x 10 review phrases of config/screening_queries.json ('nber_keyword_phrases') are searched (each query paged until papers before 2023), hits from 2023 on are fetched. The
       whole 2023+ listing is also paged once (empty query) so that every listed id is in state; without it the weekly stop rule could not tell old unscreened papers from new ones.
   first run with --backfill-all: every working paper from 2023-01-01 on is a record, no keyword filter. The listing is paged first and the estimate (requests, time, Sonnet cost) is printed; the page fetches start only with --yes.
-Screening: screen_core.screen, the prompt in ONE file (screen_core.PROMPT_FILE = config/screen_prompt_2026-12-04.txt). The old --prompt-approved argument is gone: the screening step refuses (REFUSED, no API call, no batch, nothing written, the pending file stays) unless the sha8 of the prompt file is listed in config/screen_prompt_approved.json.
-  Decision from Perplexity only: relevance 2 or 3 include, 1 maybe, 0 exclude, ERROR when Perplexity has no answer after one retry. Sonnet 5.5 (batch API only) is consulted; its jobs are saved in <state>/nber/work_<stamp>/jobs.json at submit time and a missing answer is asked again once in a retry batch (still missing = blank Sonnet columns, not an error).
+  --backfill-rest (state exists; JP, 2026-12-04: all 2023+ working papers screened): the full 2023+ listing is paged (about 106 requests), every paper whose state value is 'listed' (never screened) becomes a record, the estimate (records, page-fetch minutes, Sonnet and Perplexity cost) is printed and the page fetches start only with --yes. Papers already screened (a date in state) and ids not in state are left alone. Resumable: the pending file keeps the fetched pages, a rerun of the same command skips them. Screening and state update are the same as in the weekly mode, so later weekly runs still stop at the first fully known page.
+Screening: screen_core.screen, the prompt in ONE file (screen_core.PROMPT_FILE = config/screen_prompt_pirdot_2026-12-04.txt). The old --prompt-approved argument is gone: the screening step refuses (REFUSED, no API call, no batch, nothing written, the pending file stays) unless the sha8 of the prompt file is listed in config/screen_prompt_approved.json.
+  Decision from Sonnet 5.5 (batch API only): relevance 2 or 3 include, 1 maybe, 0 exclude, ERROR when Sonnet has no answer after one retry batch; its jobs are saved in <state>/nber/work_<stamp>/jobs.json at submit time; the six PIRD-OT slots and the real batch usage are saved in pird.jsonl and sonnet_usage.json there (the NBER tab has no PIRD-OT columns).
 Fetched records wait in <state>/nber/pending_<stamp>.json (the state itself changes only after screening), so a stopped or refused run resumes without new requests for the fetched papers.
 New = source id 'NBER:wNNNNN' not in state['nber']['ids']. DOI key 10.3386/wNNNNN and the normalized title go on the seen list of daily_candidates.py. State: LIVES_CANDIDATE_DIR (default ~/.cache/lives-bench/screening/daily)."""
 import hashlib, html, json, os, re, sys, time, urllib.parse, urllib.request
@@ -41,7 +42,8 @@ TAIL = MW.TAIL
 PPX = SCR.PPX; ROWHEAD = HEAD + [PPX]
 assert DC.HEADS[TAB] == HEAD + TAIL + [PPX]
 W = DC.DIR / 'nber'
-EST_COST_PER_PAPER = 0.00167   # USD (Sonnet batch only; Perplexity adds about 0.00002 per paper), batch: the smoketest of 2026-12-04 (40 abstracts: 42,491 input and 4,894 output tokens, USD 0.066961)
+EST_COST_PER_PAPER = SCR.COST_PER_PAPER   # USD per paper, Sonnet batch (screen_core: an estimate until the first real batch is measured; the old prompt measured 0.00167: 40 abstracts, 42,491 input and 4,894 output tokens, USD 0.066961)
+EST_PPLX_PER_PAPER = 0.00002   # USD, Perplexity decider (about)
 EST_BATCH_SECONDS = 95         # the same smoketest: 40 abstracts, one batch, 95 seconds
 ntitle = MW.ntitle
 _last = [0.0]
@@ -52,10 +54,10 @@ def http_get(url):
     wait = 1.0 - (time.time() - _last[0])
     if wait > 0: time.sleep(wait)
     err = None
-    for _ in range(3):
+    for pause in (3, 10, 30, 60, 120, 300, 300, 300):   # a network outage (laptop asleep, DNS down) of up to about 20 minutes is waited out
         _last[0] = time.time()
         try: return urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': UA}), timeout=40).read().decode('utf-8', 'replace')
-        except Exception as e: err = e; time.sleep(3)
+        except Exception as e: err = e; time.sleep(pause)
     raise RuntimeError(f'{url}: {err}')
 
 
@@ -132,7 +134,7 @@ def nstate(st):
 
 
 def estimate(n_records, n_requests_before):
-    reqs = n_requests_before + n_records; return {'records': n_records, 'page_fetches': n_records, 'requests_total_incl_listing': reqs, 'fetch_minutes': round(n_records / 60, 1), 'sonnet_cost_usd': round(n_records * EST_COST_PER_PAPER, 2), 'sonnet_batch_minutes_if_one_batch': round(max(1.5, EST_BATCH_SECONDS * n_records / 40 / 60), 1)}
+    reqs = n_requests_before + n_records; return {'perplexity_cost_usd': round(n_records * EST_PPLX_PER_PAPER, 2), 'records': n_records, 'page_fetches': n_records, 'requests_total_incl_listing': reqs, 'fetch_minutes': round(n_records / 60, 1), 'sonnet_cost_usd': round(n_records * EST_COST_PER_PAPER, 2), 'sonnet_batch_minutes_if_one_batch': round(max(1.5, EST_BATCH_SECONDS * n_records / 40 / 60), 1)}
 
 
 def latest_pending():
@@ -140,10 +142,14 @@ def latest_pending():
     return fs[-1] if fs else None
 
 
-def fetch_stage(st, now, dry, backfill, yes):
+def fetch_stage(st, now, dry, backfill, yes, rest=False):
     """Everything before screening: listing, page fetches, pending file. Returns (pending dict, pending path) or None."""
     n = st.get('nber'); C = Counter_(); t = {}; t0 = time.time(); stamp = now.strftime('%Y%m%d_%H%M%S'); first = n is None
-    if first:
+    if rest:
+        assert n is not None, '--backfill-rest needs an existing state (use --backfill-all for a first run)'
+        allp = page_listing(C, ''); t['full_listing_seconds'] = round(time.time() - t0); recs, all_ids = select_rest(allp, n['ids']); backfill = True
+        print(f'full listing from {FROM_YEAR}: {len(allp)} working papers, {C.listed} listing requests; {len(recs)} are listed but never screened', flush=True)
+    elif first:
         mr = {}
         if not backfill:
             qs = keyword_queries(); hits = {}
@@ -157,13 +163,19 @@ def fetch_stage(st, now, dry, backfill, yes):
     else:
         known = n['ids']; new = page_listing(C, '', known=known, stop_on_known=True); t['listing_seconds'] = round(time.time() - t0); recs = [listing_to_rec(w, r) for w, r in new.items()]; all_ids = sorted(new)
         print(f'weekly listing: {C.listed} listing requests, {len(recs)} new papers from {FROM_YEAR}', flush=True)
-    pend = {'stamp': stamp, 'mode': 'backfill' if backfill else ('keywords' if first else 'weekly'), 'first_run': first, 'listing_requests': C.listed, 'listed_ids': all_ids, 'approved_fetch': bool(yes or not backfill), 'seconds': t, 'recs': recs}
+    pend = {'stamp': stamp, 'mode': 'rest' if rest else 'backfill' if backfill else ('keywords' if first else 'weekly'), 'first_run': first and not rest, 'listing_requests': C.listed, 'listed_ids': all_ids, 'approved_fetch': bool(yes or not backfill), 'seconds': t, 'recs': recs}
     if dry: print(json.dumps({'dry': True, 'mode': pend['mode'], **estimate(len(recs), C.listed)})); return None
     if not recs and not first: return pend, None
     W.mkdir(parents=True, exist_ok=True); path = W / f'pending_{stamp}.json'; save = lambda: path.write_text(json.dumps(pend, ensure_ascii=False), encoding='utf-8'); save()
     if backfill and not yes:
-        print(json.dumps({'needs_yes': True, 'pending': str(path), **estimate(len(recs), C.listed)})); print('Page fetches not started: run again with --backfill-all --yes to read the', len(recs), 'paper pages.'); return None
+        print(json.dumps({'needs_yes': True, 'pending': str(path), **estimate(len(recs), C.listed)})); print('Page fetches not started: run again with', '--backfill-rest' if rest else '--backfill-all', '--yes to read the', len(recs), 'paper pages.'); return None
     return finish_fetch(pend, path)
+
+
+def select_rest(allp, ids):
+    """Records for --backfill-rest: every listed 2023+ paper whose state value is 'listed' (never screened). Returns (records, their ids)."""
+    recs = [listing_to_rec(w, r) for w, r in sorted(allp.items()) if ids.get(w) == 'listed']
+    return recs, [r['wid'] for r in recs]
 
 
 def finish_fetch(pend, path):
@@ -179,9 +191,9 @@ def screen_and_write(pend, path, now, L=None):
         if any(k in S for k in DC.keys_of(p)): seen_elsewhere += 1
     wd = W / f'work_{stamp}'; wd.mkdir(parents=True, exist_ok=True); res = SCR.screen(papers, wd, L=L)
     rows, cnt = MW.screened_rows(papers, res, now); sa = [z for z in res if z['sonnet']]
-    for x, p in zip(rows, papers): x[2] = SRC.format({'keywords': f'keyword queries, first run, {day}', 'backfill': f'every working paper from {FROM_YEAR}, {day}'}.get(pend['mode'], f'weekly listing, {day}')); x[14] = p['urls']
+    for x, p in zip(rows, papers): x[2] = SRC.format({'keywords': f'keyword queries, first run, {day}', 'backfill': f'every working paper from {FROM_YEAR}, {day}', 'rest': f'every working paper from {FROM_YEAR} not screened before, {day}'}.get(pend['mode'], f'weekly listing, {day}')); x[14] = p['urls']
     full = [MW.full_row(x, z, ex) for x, z, ex in zip(rows, res, exs)]; assert all(len(f) == len(ROWHEAD) for f in full), (len(full[0]), len(ROWHEAD))
-    out = W / f'nber_rows_{stamp}.json'; listed = len(pend['listed_ids']); summ = {'source': 'nber', 'mode': pend['mode'], 'listed': listed, 'new': len(full), **cnt, 'seen_elsewhere': seen_elsewhere, 'sonnet_answers': len(sa), 'perplexity_answers': len(res) - cnt['ERROR']}
+    out = W / f'nber_rows_{stamp}.json'; listed = len(pend['listed_ids']); summ = {'source': 'nber', 'mode': pend['mode'], 'listed': listed, 'new': len(full), **cnt, 'seen_elsewhere': seen_elsewhere, 'sonnet_answers': len(sa), 'decision_answers': len(res) - cnt['ERROR'], 'decider': res[0]['decider'] if res else ''}
     out.write_text(json.dumps({'stamp': stamp, 'summary': summ, 'head': ROWHEAD, 'rows': full}, ensure_ascii=False), encoding='utf-8')
     with DC.locked():
         st = DC.load_state(); n = nstate(st)
@@ -189,26 +201,26 @@ def screen_and_write(pend, path, now, L=None):
         for r, p in zip(recs, papers):
             n['ids'][r['wid']] = day; n['titles'][r['wid']] = ntitle(r['title'])
             for k in DC.keys_of(p): st['seen'].setdefault(k, day)
-        n['waiting'].append(out.name); n['log'] = [x for x in n['log'] if x[0] != day] + [search_row(day, pend['mode'], listed, len(full), cnt, f'{seen_elsewhere} of the new papers already on the seen list by DOI or title (kept); Perplexity answers {len(res) - cnt["ERROR"]} of {len(full)}; Sonnet answers {len(sa)} of {len(full)}')]
+        n['waiting'].append(out.name); n['log'] = [x for x in n['log'] if x[0] != day] + [search_row(day, pend['mode'], listed, len(full), cnt, f'{seen_elsewhere} of the new papers already on the seen list by DOI or title (kept); Decision answers {len(res) - cnt["ERROR"]} of {len(full)}; Sonnet answers {len(sa)} of {len(full)}')]
         DC.save_state(st)
     path.unlink(); (DC.DIR / 'log.txt').open('a', encoding='utf-8').write(f"{now.isoformat(timespec='seconds')} nber: {listed} listed, {len(full)} new (include {cnt['include']}, maybe {cnt['maybe']}, exclude {cnt['exclude']}, ERROR {cnt['ERROR']}); {out.name}\n")
     print(json.dumps({'rows_file': str(out), 'new': len(full), **cnt})); return out
 
 
 def search_row(day, mode, listed, new, cnt, note):
-    how = {'keywords': '8 AI phrases x 10 review phrases (config/screening_queries.json), plus the full 2023+ listing', 'backfill': 'every working paper'}.get(mode, 'weekly listing, newest first')
+    how = {'keywords': '8 AI phrases x 10 review phrases (config/screening_queries.json), plus the full 2023+ listing', 'backfill': 'every working paper', 'rest': 'full 2023+ listing, every paper not screened before'}.get(mode, 'weekly listing, newest first')
     return [day, 'NBER', f'NBER working papers (nber.org API, at most 1 request per second): {how}', f'from {FROM_YEAR}-01-01', '', listed, '', listed - new if mode == 'weekly' else 0, new, cnt.get('include', 0), cnt.get('maybe', 0), cnt.get('exclude', 0), note]
 
 
-def run(dry=False, backfill=False, yes=False):
+def run(dry=False, backfill=False, yes=False, rest=False):
     st = DC.load_state(); now = datetime.now(); pf = latest_pending()
     if pf and not dry:
         pend = json.loads(pf.read_text(encoding='utf-8')); print('resuming the unfinished run', pend['stamp'], flush=True)
-        if not pend.get('approved_fetch') and not yes: sys.exit('the pending backfill needs --backfill-all --yes before its pages are read')
+        if not pend.get('approved_fetch') and not yes: sys.exit('the pending backfill needs --backfill-all or --backfill-rest, with --yes, before its pages are read')
         pend['approved_fetch'] = True
         if any(not r.get('fetched') for r in pend['recs']): pend, pf = finish_fetch(pend, pf)
     else:
-        r = fetch_stage(st, now, dry, backfill, yes)
+        r = fetch_stage(st, now, dry, backfill, yes, rest)
         if r is None: return
         pend, pf = r
         if pf is None:   # weekly check found nothing new: the Search log shows it
@@ -240,7 +252,7 @@ if __name__ == '__main__':
     if not a or a[0] not in ('run', 'rows', 'confirm', 'waiting'): print(__doc__)
     elif a[0] == 'run':
         if '--dry' not in a: W.mkdir(parents=True, exist_ok=True)
-        run('--dry' in a, '--backfill-all' in a, '--yes' in a)
+        run('--dry' in a, '--backfill-all' in a, '--yes' in a, '--backfill-rest' in a)
     elif a[0] == 'rows': rows_out()
     elif a[0] == 'confirm': confirm()
     else: st = DC.load_state(); print(json.dumps([str(W / f) for f in (st.get('nber') or {}).get('waiting', [])]))

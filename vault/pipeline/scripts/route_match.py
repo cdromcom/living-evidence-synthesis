@@ -13,20 +13,31 @@ DOI_PREFIX = {'psyarxiv': '10.31234', 'socarxiv': '10.31235', 'osf': '10.31219',
 NAMES = {'psyarxiv': 'PsyArXiv', 'socarxiv': 'SocArXiv', 'osf': 'OSF Preprints', 'edarxiv': 'EdArXiv', 'metaarxiv': 'MetaArXiv', 'lissa': 'LISSA', 'mediarxiv': 'MediArXiv', 'lawarchive': 'LawArchive', 'thesiscommons': 'Thesis Commons', 'biorxiv': 'bioRxiv', 'medrxiv': 'medRxiv'}
 
 
+def queries():
+    Q = json.loads((Path(__file__).resolve().parent / 'v4_queries.json').read_text(encoding='utf-8')); return {k.split(' ')[0]: [AL.group(g) for g in OA.blocks(s)] for k, (s, c) in Q.items()}
+
+
+def match(route, r, CQ):
+    """The matching of one record (a dict of the fetchers): returns (hit-key, paper dict for the ingest file, date) or None. Also used by preprint_weekly.py."""
+    d = r.get('date') or r.get('date_created') or ''
+    if not r['title'] or d < '2023-01-01': return None
+    text = AL.norm(' '.join([r['title'], r['abstract'], ' '.join(r.get('tags') or [])])); hit = [k for k, gs in CQ.items() if all(g.search(text) for g in gs)]
+    if not hit: return None
+    prov = r['provider']; doi = r.get('doi') or ''
+    if route == 'osf':
+        base = r['id'].rsplit('_v', 1)[0]; doi = doi or (f'{DOI_PREFIX[prov]}/osf.io/{base}' if prov in DOI_PREFIX else ''); url = r.get('url') or f'https://osf.io/{base}'; key = 'osf:' + base; prov = NAMES.get(prov, prov)
+    else: url = r.get('url') or (f'https://doi.org/{doi}' if doi else ''); key = r['id']; prov = NAMES.get(prov.lower(), prov)
+    return key, {'title': r['title'], 'abstract': r['abstract'], 'authors': r.get('authors', ''), 'year': d[:4], 'doi': doi, 'venue': prov + ((' (' + r['subtype'] + ')') if r.get('subtype') else ''), 'urls': url, 'elicitId': r['id'], 'queries': hit, 'date': d}
+
+
 def main(route):
-    Q = json.loads((Path(__file__).resolve().parent / 'v4_queries.json').read_text(encoding='utf-8')); CQ = {k.split(' ')[0]: [AL.group(g) for g in OA.blocks(s)] for k, (s, c) in Q.items()}
+    CQ = queries()
     files = sorted((ROOT / route).glob('*.jsonl')); hits = {}; read = 0; per = collections.Counter(); perall = collections.Counter()
     for f in files:
         for line in open(f, encoding='utf-8'):
-            r = json.loads(line); read += 1; perall[r['provider']] += 1; d = r.get('date') or r.get('date_created') or ''
-            if not r['title'] or d < '2023-01-01': continue
-            text = AL.norm(' '.join([r['title'], r['abstract'], ' '.join(r.get('tags') or [])])); hit = [k for k, gs in CQ.items() if all(g.search(text) for g in gs)]
-            if not hit: continue
-            prov = r['provider']; doi = r.get('doi') or ''
-            if route == 'osf':
-                base = r['id'].rsplit('_v', 1)[0]; doi = doi or (f'{DOI_PREFIX[prov]}/osf.io/{base}' if prov in DOI_PREFIX else ''); url = r.get('url') or f'https://osf.io/{base}'; key = 'osf:' + base; prov = NAMES.get(prov, prov)
-            else: url = r.get('url') or (f'https://doi.org/{doi}' if doi else ''); key = r['id']; prov = NAMES.get(prov.lower(), prov)
-            p = {'title': r['title'], 'abstract': r['abstract'], 'authors': r.get('authors', ''), 'year': d[:4], 'doi': doi, 'venue': prov + ((' (' + r['subtype'] + ')') if r.get('subtype') else ''), 'urls': url, 'elicitId': r['id'], 'queries': hit, 'date': d}
+            r = json.loads(line); read += 1; perall[r['provider']] += 1; m = match(route, r, CQ)
+            if not m: continue
+            key, p = m; d = p['date']
             if key not in hits or (r.get('version') and int(r['version']) > int(hits[key].get('version', 0))) or (route == 'osf' and d > hits[key]['date']): p['version'] = r.get('version') or 0; hits[key] = p
     out = list(hits.values())
     for p in out: p.pop('version', None)

@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """Weekly MetaROR step of the candidate update (JP, 2026-12-03): finds evaluated works on metaror.org that are not yet in the MetaROR tab, screens them like the other sources, and prepares their rows for the tab.
 
-  python3 metaror_weekly.py run [--dry]   lists the works through the public WordPress interface (robots.txt allows it), reads the page of each NEW work only (1 second apart), screens it with screen_core.screen (the shared prompt config/screen_prompt_2026-12-04.txt; JP, 2026-12-04: the Decision comes from Perplexity Decider 1.3 only, relevance 2 or 3 include, 1 maybe, 0 exclude, ERROR when Perplexity has no answer after one retry; Claude Sonnet 5.5, batch mode, job id saved at submit time in <state folder>/metaror/work_<stamp>/jobs.json, is consulted in its own columns and never sets the Decision; a missing Sonnet answer is asked once more, and if still missing its columns stay blank), and writes metaror_rows_<stamp>.json. --dry only counts.
+  python3 metaror_weekly.py run [--dry]   lists the works through the public WordPress interface (robots.txt allows it), reads the page of each NEW work only (1 second apart), screens it with screen_core.screen (the shared prompt config/screen_prompt_pirdot_2026-12-04.txt; JP, 2026-12-04 evening: the Decision comes from Sonnet 5.5 (batch API) with the PIRD-OT prompt: relevance 2 or 3 include, 1 maybe, 0 exclude, ERROR when Sonnet has no answer after one retry batch; Perplexity Decider 1.3 decides only when the Sonnet estimate for the run is above USD 10; rows from before the evening of 2026-12-04 keep their Perplexity-decided Decision; the Sonnet batch job id is saved at submit time in <state folder>/metaror/work_<stamp>/jobs.json; the six PIRD-OT slots are saved in pird.jsonl there, and this tab has no PIRD-OT columns), and writes metaror_rows_<stamp>.json. --dry only counts.
   python3 metaror_weekly.py rows          prints JSON for the Sheets append: the tab title, the values (columns A to AR: A to AO as in the header, then the empty Decision before duplicate, Merged from tab, and the Perplexity Decider 1.3 relevance in AR; JP columns W and X blank), the source ids and the log rows
   python3 metaror_weekly.py confirm       the rows are in the tab; they count as sent
   python3 metaror_weekly.py waiting       list of rows files not yet in the tab ([] when none)
 
 New = a MetaROR wp_id (source id 'MetaROR:<wp_id>') that is not in state['metaror']['ids']. A new version of a work with the same title is a new record; column AO says 'yes' for it. The DOI and title keys of every new record are added to the
 seen list of daily_candidates.py, so Elicit, Undermind and the database searches drop the same paper later; a new record whose DOI or title is already on that list is kept and counted in the Search log note.
-Retired per JP 2026-12-04: the three-embedding vote, Haiku and Sonnet as the decider are no longer steps here (Perplexity decides); the vote and Haiku columns stay in the tab header and are written blank, so the tab keeps its shape. The Perplexity column is the last column of the tab, so no existing column letter changes.
+Retired per JP 2026-12-04: the three-embedding vote and Haiku are no longer steps here (Sonnet 5.5 decides again since the evening of 2026-12-04; older rows keep their Perplexity-decided Decision); the vote and Haiku columns stay in the tab header and are written blank, so the tab keeps its shape. The Perplexity column is the last column of the tab, so no existing column letter changes.
 Same shape as the other candidate tabs: columns A to AG as in route_tab.py (Haiku columns I to L after Margin, Sonnet columns Y to AG), then the 8 MetaROR columns AH to AO, Decision before duplicate and Merged from tab (AP, AQ), then the Perplexity column (AR). JP's validation columns W and X are written blank and only for new rows (the Sheets step appends; it never edits existing rows).
 Idempotent: a second run on the same day finds no new work. A run that stopped in the middle (pending.json) is resumed with the same batch jobs. State: LIVES_CANDIDATE_DIR (default ~/.cache/lives-bench/screening/daily)."""
 import json, os, re, sys, time
@@ -54,12 +54,12 @@ def to_paper(r, same_title):
 
 
 def screen_answers(papers, wd, L=None):
-    """screen_core.screen (JP, 2026-12-04): Perplexity decides, Sonnet 5.5 (batch mode, jobs.json saved at submit time in wd) is consulted. Returns the result dicts in the order of papers."""
+    """screen_core.screen (JP, 2026-12-04 evening): Sonnet 5.5 (batch mode, jobs.json saved at submit time in wd) decides; Perplexity only when the run is too costly for Sonnet. Returns the result dicts in the order of papers."""
     return SCR.screen(papers, wd, L=L)
 
 
 def screened_rows(papers, res, now):
-    """Rows in the shape of daily_candidates.HEAD_OLD (20 columns, the embedding vote blank): the Decision comes from Perplexity (res from screen_core.screen). Returns (rows, counts)."""
+    """Rows in the shape of daily_candidates.HEAD_OLD (20 columns, the embedding vote blank): the Decision comes from the decider of screen_core.screen (res). Returns (rows, counts)."""
     rows = []; cnt = {'include': 0, 'maybe': 0, 'exclude': 0, 'ERROR': 0}
     for p, z in zip(papers, res):
         d = z['decision']; cnt[d] += 1; doi = CR.norm_doi(p.get('doi') or ''); au = p.get('authors') or ''
@@ -68,8 +68,8 @@ def screened_rows(papers, res, now):
 
 
 def full_row(r, z, ex):
-    """One rows-file row: the 20 base columns with the four Haiku columns (blank) after Margin, the nine Sonnet columns (consulted), the extra source columns, and the Perplexity relevance as the LAST element (the tab puts it after Merged from tab)."""
-    return r[:8] + [''] * len(HK) + r[8:] + SCR.sonnet_columns(z['sonnet']) + ex + [('ERROR' if z['perplexity_relevance'] is None else z['perplexity_relevance'])]
+    """One rows-file row: the 20 base columns with the four Haiku columns (blank) after Margin, the nine Sonnet columns, the extra source columns, and the Perplexity relevance as the LAST element (the tab puts it after Merged from tab)."""
+    return r[:8] + [''] * len(HK) + r[8:] + SCR.sonnet_columns(z['sonnet']) + ex + [SCR.ppx_cell(z)]
 
 
 def run(dry=False):
@@ -95,14 +95,14 @@ def run(dry=False):
     rows, cnt = screened_rows(papers, res, now); sa = [z for z in res if z['sonnet']]
     for x in rows: x[2] = SRC.format(day); x[14] = next(p['urls'] for p in papers if p['source_id'] == x[17])
     full = [full_row(x, z, ex) for x, z, ex in zip(rows, res, exs)]; assert all(len(f) == len(ROWHEAD) for f in full)
-    out = W / f'metaror_rows_{stamp}.json'; summ = {'source': 'metaror', 'listed': pend['listed'], 'new': len(full), **cnt, 'seen_elsewhere': seen_elsewhere, 'sonnet_answers': len(sa), 'perplexity_answers': len(res) - cnt['ERROR']}
+    out = W / f'metaror_rows_{stamp}.json'; summ = {'source': 'metaror', 'listed': pend['listed'], 'new': len(full), **cnt, 'seen_elsewhere': seen_elsewhere, 'sonnet_answers': len(sa), 'decision_answers': len(res) - cnt['ERROR'], 'decider': res[0]['decider'] if res else ''}
     out.write_text(json.dumps({'stamp': stamp, 'summary': summ, 'head': ROWHEAD, 'rows': full}, ensure_ascii=False), encoding='utf-8')
     with DC.locked():
         st = DC.load_state(); m = mstate(st)
         for r, p in zip(recs, papers):
             m['ids'][str(r['wp_id'])] = day; m['titles'][str(r['wp_id'])] = ntitle(r['title'])
             for k in DC.keys_of(p) + DC.keys_of({'doi': r['metaror_doi'], 'title': ''}): st['seen'].setdefault(k, day)
-        m['waiting'].append(out.name); m['log'] = [r for r in m['log'] if r[0] != day] + [search_row(day, pend['listed'], len(full), pend['listed'] - len(full), cnt, f'{seen_elsewhere} of the new works already on the seen list by DOI or title (kept); Perplexity answers {len(res) - cnt["ERROR"]} of {len(full)}; Sonnet answers {len(sa)} of {len(full)}')]
+        m['waiting'].append(out.name); m['log'] = [r for r in m['log'] if r[0] != day] + [search_row(day, pend['listed'], len(full), pend['listed'] - len(full), cnt, f'{seen_elsewhere} of the new works already on the seen list by DOI or title (kept); Decision answers {len(res) - cnt["ERROR"]} of {len(full)}; Sonnet answers {len(sa)} of {len(full)}')]
         DC.save_state(st)
     PEND.unlink(); (DC.DIR / 'log.txt').open('a', encoding='utf-8').write(f"{now.isoformat(timespec='seconds')} metaror: {pend['listed']} listed, {len(full)} new (include {cnt['include']}, maybe {cnt['maybe']}, exclude {cnt['exclude']}, ERROR {cnt['ERROR']}); {out.name}\n")
     print(json.dumps({'rows_file': str(out), 'new': len(full), **cnt}))
