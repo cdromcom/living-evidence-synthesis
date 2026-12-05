@@ -39,6 +39,7 @@ $(cat "$PROMPT")" --model $MODEL --max-turns 80 \
   echo "$(date '+%F %T') rows not sent yet: $LEFT; MetaROR rows not sent yet: $LEFTM; NBER rows not sent yet: $LEFTN" >> "$LOG"
 done
 echo "$(date '+%F %T') end (exit $?)" >> "$LOG"
+date '+%F %T' > "$DIR/last_completed.txt"   # completion marker read by missed_jobs.py (JP, 2026-12-05: remind every hour until a missed job has run)
 # Weekly reminder (JP, 2026-12-05), after every Tuesday routine has finished: ProQuest Dissertations & Theses has no free API, so a Human Expert checks it by hand through TDM Studio (if UMD has it) for new dissertations on AI-assisted research evaluation.
 NOTE="Weekly reminder: all Tuesday routines finished. Human Expert: check ProQuest Dissertations & Theses for new dissertations by hand (TDM Studio); no automated route exists."
 echo "$(date '+%F %T') $NOTE" >> "$LOG"
