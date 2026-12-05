@@ -161,7 +161,7 @@ def _dispatch(M, key, reqs, mode, cap_frac=1.0):
     for r in reqs:
         x = res.get(r.id) or L.Res(r.id, False, err='missing'); c = L.cost(r.model, x.tin, x.tout, batch); actual += c
         cl.record(M.m['run_id'], key, r.model, st.get('prompt', 'pipeline/prompts/draft-nodes-v6.md'), provider=L.provider_of(r.model), citekey=r.id.split('__')[0], effort=r.effort, tokens_in=x.tin, tokens_out=x.tout, output_text=x.text or None, notes=f'mode={mode}; cost_usd={c:.4f}; finish={x.finish}; err={x.err}')
-    with M.lock: M.m['spent_usd'] = round(M.m['spent_usd'] + actual, 4); st.update(status='done', actual_usd=round(actual, 4), ended=now()); M.save()
+    with M.lock: M.m['spent_usd'] = round(M.m['spent_usd'] + actual, 4); st.update(status='done', actual_usd=round(actual, 4), ended=now(), cache_read_tokens=sum(x.cache_read for x in res.values()), cache_write_tokens=sum(x.cache_write for x in res.values()), prompt_caching=L.caching_on()); M.save()   # 2026-12-05: provider-reported cache tokens
     M.event(f"stage {key}: done, actual ${actual:.3f} (worst case ${worst:.2f}); total spent ${M.m['spent_usd']:.2f} of ${M.m['cap_usd']:.2f}")
     if M.m['spent_usd'] > M.m['cap_usd']: raise Halt('spend passed the cap')
     return res

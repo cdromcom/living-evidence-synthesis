@@ -32,6 +32,8 @@ class Req:
     max_tokens: int = 16000
     images: list = field(default_factory=list)   # PNG paths (crops), for vision checks
     pdf_uri: str | None = None                  # set by upload_pdfs() when the PDF is sent through the Gemini File API
+    cache_sys: str | None = None                # Anthropic only: TTL ('5m' or '1h') of a cache breakpoint on the system prompt; set by plan_caching()
+    cache_pdf: str | None = None                # Anthropic only: TTL of a cache breakpoint on the PDF block; set by plan_caching()
 
 
 @dataclass
@@ -43,6 +45,8 @@ class Res:
     tout: int = 0
     finish: str = ''
     err: str = ''
+    cache_read: int = 0    # input tokens the provider served from its prompt cache (included in tin for OpenAI and Gemini; added into tin for Anthropic)
+    cache_write: int = 0   # Anthropic only: input tokens written to the cache (included in tin)
 
 
 def provider_of(model):
@@ -65,11 +69,35 @@ def _pdf_b64(p):
 def _safe_id(i): return re.sub(r'[^A-Za-z0-9_-]', '_', i)[:64]
 
 
+# ------------------------------------------------------------------ prompt caching (JP, 2026-12-05)
+def caching_on(): return bool(C.PIPE.get('prompt_caching', True))   # config/pipeline.json "prompt_caching"
+
+
+def plan_caching(reqs):
+    """Marks Anthropic requests whose system prompt, or system prompt plus PDF, is shared by two or more requests of the call. A cache write costs more than a plain read of the input (1.25x for 5 minutes, 2x for 1 hour), so a prefix that is used once is never marked. Groups of 3 or more use the 1-hour cache (the Batches documentation recommends it, because a batch can take longer than 5 minutes)."""
+    if not caching_on(): return reqs
+    a = [r for r in reqs if provider_of(r.model) == 'anthropic']
+    for key, sel in (('sys', lambda r: (r.model, r.system) if r.system else None), ('pdf', lambda r: (r.model, r.system, r.pdf) if r.pdf else None)):
+        groups = {}
+        for r in a:
+            k = sel(r)
+            if k: groups.setdefault(k, []).append(r)
+        for g in groups.values():
+            if len(g) >= 2:
+                for r in g: setattr(r, 'cache_' + key, '1h' if len(g) >= 3 else '5m')
+    return reqs
+
+
+def _cc(ttl): return {'type': 'ephemeral', 'ttl': '1h'} if ttl == '1h' else {'type': 'ephemeral'}
+
+
 # ------------------------------------------------------------------ Anthropic
 def _anthropic_params(r):
-    content = ([{'type': 'document', 'source': {'type': 'base64', 'media_type': 'application/pdf', 'data': _pdf_b64(r.pdf)}}] if r.pdf else []) + [{'type': 'image', 'source': {'type': 'base64', 'media_type': 'image/png', 'data': _pdf_b64(i)}} for i in r.images] + [{'type': 'text', 'text': r.text}]
+    doc = {'type': 'document', 'source': {'type': 'base64', 'media_type': 'application/pdf', 'data': _pdf_b64(r.pdf)}} if r.pdf else None
+    if doc and r.cache_pdf and caching_on(): doc['cache_control'] = _cc(r.cache_pdf)   # the PDF comes first in the user turn, so the prefix is system + PDF
+    content = ([doc] if doc else []) + [{'type': 'image', 'source': {'type': 'base64', 'media_type': 'image/png', 'data': _pdf_b64(i)}} for i in r.images] + [{'type': 'text', 'text': r.text}]
     p = {'model': r.model, 'max_tokens': r.max_tokens, 'messages': [{'role': 'user', 'content': content}]}
-    if r.system: p['system'] = r.system
+    if r.system: p['system'] = [{'type': 'text', 'text': r.system, 'cache_control': _cc(r.cache_sys)}] if (r.cache_sys and caching_on()) else r.system
     if r.effort in ('high', 'medium'): p['thinking'] = {'type': 'adaptive'}
     elif r.effort == 'between_tools': p['thinking'] = {'type': 'between_tools'}   # Sonnet 5.5 rejects 'disabled' (HTTP 400, 2026-12-02)
     elif r.effort == 'none': p['thinking'] = {'type': 'disabled'}   # short classification answers (title screen, 2026-12-01)
@@ -78,7 +106,8 @@ def _anthropic_params(r):
 
 def _anthropic_res(rid, message):
     text = ''.join(b.text for b in message.content if getattr(b, 'type', '') == 'text')
-    return Res(rid, True, text, message.usage.input_tokens, message.usage.output_tokens, str(message.stop_reason))
+    u = message.usage; cr = getattr(u, 'cache_read_input_tokens', 0) or 0; cw = getattr(u, 'cache_creation_input_tokens', 0) or 0
+    return Res(rid, True, text, u.input_tokens + cr + cw, u.output_tokens, str(message.stop_reason), cache_read=cr, cache_write=cw)   # tin counts cached tokens at the full price: the cost and the cap stay conservative (cache reads are cheaper, see the manifest's cache_read_tokens)
 
 
 # ------------------------------------------------------------------ OpenAI (Responses API)
@@ -91,7 +120,7 @@ def _openai_body(r):
 
 def _openai_res(rid, body):
     text = ''.join(c.get('text', '') for o in body.get('output', []) if o.get('type') == 'message' for c in o.get('content', []) if c.get('type') == 'output_text')
-    u = body.get('usage', {}); return Res(rid, body.get('status') == 'completed', text, u.get('input_tokens', 0), u.get('output_tokens', 0), str(body.get('status')), '' if body.get('status') == 'completed' else json.dumps(body.get('incomplete_details') or body.get('error'))[:200])
+    u = body.get('usage', {}); return Res(rid, body.get('status') == 'completed', text, u.get('input_tokens', 0), u.get('output_tokens', 0), str(body.get('status')), '' if body.get('status') == 'completed' else json.dumps(body.get('incomplete_details') or body.get('error'))[:200], cache_read=(u.get('input_tokens_details') or {}).get('cached_tokens', 0) or 0)   # OpenAI caches automatically
 
 
 # ------------------------------------------------------------------ Gemini
@@ -106,7 +135,7 @@ def _gemini_body(r):
 def _gemini_res(rid, resp):
     if 'error' in resp: return Res(rid, False, err=json.dumps(resp['error'])[:200])
     c = (resp.get('candidates') or [{}])[0]; text = ''.join(p.get('text', '') for p in c.get('content', {}).get('parts', []) if not p.get('thought')); u = resp.get('usageMetadata', {})
-    fin = c.get('finishReason', ''); return Res(rid, fin == 'STOP' and bool(text), text, u.get('promptTokenCount', 0), (u.get('candidatesTokenCount') or 0) + (u.get('thoughtsTokenCount') or 0), fin, '' if fin == 'STOP' else f'finishReason {fin}')
+    fin = c.get('finishReason', ''); return Res(rid, fin == 'STOP' and bool(text), text, u.get('promptTokenCount', 0), (u.get('candidatesTokenCount') or 0) + (u.get('thoughtsTokenCount') or 0), fin, '' if fin == 'STOP' else f'finishReason {fin}', cache_read=u.get('cachedContentTokenCount') or 0)   # Gemini 4 caches implicitly
 
 
 def _gemini_call(path, body=None, method='POST'):
@@ -187,6 +216,7 @@ def _tail_count(n):
 def run_standard(reqs, workers=4):
     """Parallel standard calls. Once all but about 10% of the requests have answered, the rest get STRAGGLER_MIN more minutes; a request that is still out then is dropped and marked for human review."""
     for m in {r.model for r in reqs}: C.assert_allowed(m)   # origin policy
+    plan_caching(reqs)
     ex = cf.ThreadPoolExecutor(workers); futs = {r.id: ex.submit(_one, r) for r in reqs}; out = {}; t90 = None
     while len(out) < len(futs):
         for rid, f in futs.items():
@@ -209,7 +239,7 @@ def submit_batch(reqs):
     if pv == 'google':   # Gemini batch refuses more than 65536 output tokens; larger budgets need standard mode
         for r in reqs: r.max_tokens = min(r.max_tokens, 65000)
     if pv == 'anthropic':
-        import anthropic
+        import anthropic; plan_caching(reqs)
         b = anthropic.Anthropic().messages.batches.create(requests=[{'custom_id': ids[r.id], 'params': _anthropic_params(r)} for r in reqs]); job['id'] = b.id
     elif pv == 'openai':
         from openai import OpenAI

@@ -731,6 +731,28 @@ _DMx.decide, _DMx.load_env = _d0
 if _off is not None: _osx.environ['LIVES_OFFLINE'] = _off
 check('perplexity_only (catch-up of the older tabs): a stubbed Perplexity answers 2 records without any Sonnet call, a second run skips them (resumable) and answers only the new one, the usage is stored', _o1['a']['relevance'] == 2 and _o1['b']['relevance'] == 1 and len(_calls) == 3 and _o2['c']['relevance'] == 2 and _o2['a']['usage']['input_tokens'] == 10)
 _sk.socket.connect = _conn_orig   # the network guard of this selftest ends here
+
+# ---- prompt caching (2026-12-05), offline: no request is sent
+import llm_batch as _LC, config as _CC
+_pc0 = _CC.PIPE.get('prompt_caching')
+def _cr(i, pdf, sysm='S' * 50, model='claude-sonnet-5-5'): return _LC.Req(i, model, 't', sysm, pdf)
+_lone = [_cr('a', None, 'A'), _cr('b', None, 'B')]; _grp = [_cr(f'g{i}', None, 'SAME') for i in range(3)]; _pair = [_cr('p1', None, 'PAIR'), _cr('p2', None, 'PAIR')]
+_CC.PIPE['prompt_caching'] = True; _LC.plan_caching(_lone + _grp + _pair)
+check('prompt caching: the config switch is read and defaults to true', _pc0 is True and _LC.caching_on())
+check('prompt caching: a shared system prompt gets cache_control (5m for 2 requests, 1h for 3 or more) and a prompt used once gets none', _LC._anthropic_params(_grp[0])['system'][0]['cache_control'] == {'type': 'ephemeral', 'ttl': '1h'} and _LC._anthropic_params(_pair[0])['system'][0]['cache_control'] == {'type': 'ephemeral'} and isinstance(_LC._anthropic_params(_lone[0])['system'], str))
+import tempfile as _tfc
+with _tfc.NamedTemporaryFile(suffix='.pdf') as _f:
+    _f.write(b'%PDF-1.4 x'); _f.flush(); _pr = [_cr('q1', _f.name), _cr('q2', _f.name)]; _LC.plan_caching(_pr); _blk = _LC._anthropic_params(_pr[0])['messages'][0]['content']
+    check('prompt caching: a PDF shared by two requests carries cache_control on the document block, which comes before the text', _blk[0]['type'] == 'document' and 'cache_control' in _blk[0] and 'cache_control' not in _blk[-1])
+    _CC.PIPE['prompt_caching'] = False; _off = [_cr('o1', _f.name), _cr('o2', _f.name)]; _LC.plan_caching(_off); _po = _LC._anthropic_params(_pr[0])
+    check('prompt caching: with the switch off no request carries cache_control', not _LC.caching_on() and all(r.cache_sys is None and r.cache_pdf is None for r in _off) and isinstance(_po['system'], str) and 'cache_control' not in _po['messages'][0]['content'][0])
+_CC.PIPE['prompt_caching'] = _pc0
+class _U: input_tokens = 10; output_tokens = 5; cache_read_input_tokens = 700; cache_creation_input_tokens = 300
+class _B: type = 'text'; text = 'x'
+class _Mg: content = [_B()]; usage = _U(); stop_reason = 'end_turn'
+_ra = _LC._anthropic_res('r', _Mg()); _ro = _LC._openai_res('r', {'status': 'completed', 'output': [], 'usage': {'input_tokens': 1000, 'output_tokens': 5, 'input_tokens_details': {'cached_tokens': 800}}}); _rg = _LC._gemini_res('r', {'candidates': [{'finishReason': 'STOP', 'content': {'parts': [{'text': 'x'}]}}], 'usageMetadata': {'promptTokenCount': 5000, 'cachedContentTokenCount': 4096, 'candidatesTokenCount': 3}})
+check('prompt caching: cache read and write token counts are read from the Anthropic, OpenAI and Gemini responses (tin stays the full input count)', (_ra.cache_read, _ra.cache_write, _ra.tin) == (700, 300, 1010) and (_ro.cache_read, _ro.tin) == (800, 1000) and (_rg.cache_read, _rg.tin) == (4096, 5000))
+check('prompt caching: the cost estimate does not change (cost() ignores cache fields)', abs(_LC.cost('claude-sonnet-5-5', 1000000, 0) - 2.0) < 1e-9)
 print('packages')
 for pkg in ('pymupdf', 'anthropic', 'openai', 'openpyxl', 'pillow', 'requests'):
     try: print(f'  {pkg} {md.version(pkg)}'); ok += 1
