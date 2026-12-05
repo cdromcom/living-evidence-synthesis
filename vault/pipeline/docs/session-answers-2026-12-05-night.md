@@ -1,5 +1,18 @@
 # Answers, 2026-12-05 (night): caching smoke test, API accounts, workflow document, hackathon sheet, unlabelled papers, groups
 
+## 00000000. Missed scheduled jobs are now reminded every hour (latest)
+- Built: config/scheduled_jobs.json (registry), scripts/missed_jobs.py and the launchd job edu.lives.missed-jobs-check, which runs at login and every hour. A registered job that has not completed since its latest scheduled time, is not currently running, and was due 15 or more minutes ago gets a macOS notification every hour until it completes or you run: python3 missed_jobs.py skip JOB_ID. The notification names the job, when it was due, and the command to run it.
+- Registered: the weekly candidate update (Tuesdays 14:00, first on 2026-12-08). daily_candidates_run.sh now writes last_completed.txt when it finishes; that file is how the check knows the job is done.
+- The reminder does not run the job for you; it reminds, as you asked. If the Mac is off for two Tuesdays, one completion of the update covers both (the update fetches everything new).
+- Tested: the check with simulated times in dry-run mode (before due: nothing; 10 minutes after: waiting; 60 minutes after: would notify; after a completion time: silent), and the launchd job loaded and ran once with exit code 0. Not tested: a real notification from this job, and a real missed Tuesday. The daily 09:00 arXiv notification is itself a reminder and is not registered.
+
+## 0000000. PR 101 merged; scheduled jobs checked (latest)
+- PR #101 is merged (the Pangram venue order, batch 1 proposal, notes). Section 000000 below already holds the venue-tier and embedding answer.
+- Scheduled jobs: "should reload at login" is partly verified. Checked: all 11 edu.lives.* plists in ~/Library/LaunchAgents pass plutil -lint; none is disabled (launchctl print-disabled shows no edu.lives entry); all 11 are loaded now; the three scripts they call (daily_candidates_run.sh, reminder_once.sh, screen_resume.sh) exist at the new path /Users/ppatel/living-synthesis/pipeline/scripts and are executable. Not verified: an actual restart. macOS loads every plist in ~/Library/LaunchAgents at login, which is standard behavior, but I have not tested it here.
+- Two limits to know: (1) a calendar job whose time passes while the Mac is powered off does not run later; if the Mac is asleep it runs on wake. So the weekly candidate update (Tuesdays 14:00, next 2026-12-08) runs only if the Mac is on or asleep at 14:00 then. (2) The dated one-time jobs (reminders of 1, 2 and 4 December, screen-resume of 30 November and 1 December) are past and will not fire again; they are harmless. The only jobs that repeat are the weekly candidate update and the daily 09:00 arXiv reminder (a desktop notification, which needs you logged in).
+- The candidate-update job last ran on 2026-12-01 14:00 with the old path; its launchd counters show 0 runs since the reload, so the new path has not been exercised by launchd.
+- This section is not pushed to GitHub.
+
 ## 000000. Venue tiers for the Pangram order, and embedding models in extraction and rating (latest)
 **Pangram order, with your tier definition**
 - Lower: MDPI, JMIR, Scientific Reports, Cureus, BMJ and variants, less popular journals, niche workshops. Mid: preprints. Upper: all other venues.
