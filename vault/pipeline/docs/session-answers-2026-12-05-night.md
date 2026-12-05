@@ -1,5 +1,20 @@
 # Answers, 2026-12-05 (night): caching smoke test, API accounts, workflow document, hackathon sheet, unlabelled papers, groups
 
+## 00000. PR 100 merged, Pangram for open-data only, readiness before the restart (latest)
+- PR 100 is merged.
+- Pangram ($25): qs_export.py now runs Pangram only for open-data papers; others get a "not run" row. config/pangram_priority.csv orders the 54 open-data papers: 31 with a preprint-server or review-site stamp first, then 23 others. "Lower-tier venue" is not defined anywhere, so I used the preprint stamp as the guess; edit the CSV if you mean something else.
+- Batch 1 is prepared but not run: config/batch1-proposed-2026-12-05.txt (E1 Mostafa, E3 Brian, H1 Chen, M1 Nguyen, M4 Li). Dry run: expected $11.61 for every stage, worst case $15.85, cap $15. Extraction alone is expected at $2.13 (Neon), $1.86 recheck (Sol), $1.33 adjudicate (Sonnet); draft, checks and quality ratings are rough, unmeasured numbers.
+- Not verified on real papers: PIRD-OT extraction output, find_supp_mat.py, caching savings in a real run, the new stop messages. The first real batch tests all of these.
+- selftest 232 passed. Log.md and Skill-controls.md are updated. A background dataset-check rerun is still running; a restart stops it (it only rebuilds a scratch file).
+
+## 0000. Are the balances enough, and how many papers with supplementary material? (latest)
+- Short answer: enough for a first batch of 5 and for about 20 to 30 papers in total. Claude (about $31) runs out first. Google and OpenAI cover all 54 papers.
+- Basis: the three most recent real runs with the older procedure (2026-11-26_batch05, 2026-11-27_batch02 and batch04, in pipeline/runs). The manifests record $2.2 to $2.5 spent per paper in batch mode for every stage counted by the cap. The call logs split the list-price cost per paper as Google $3.0, OpenAI $0.8 to $1.3, Anthropic $0.5 to $4.2 (the $4.2 run included Opus ratings and failure analysis). Batch mode halves list price. These runs did not use PIRD-OT, Neon extraction in its present form, caching or supplementary files, so the figures are a guide, not a measurement.
+- Planning estimate per paper in batch mode (my estimate, not measured): Google $1.5 to 3, OpenAI $0.7 to 1.3, Anthropic $0.8 to 1.5, total about $3 to 5.5 with supplementary files.
+- Papers each balance covers: Anthropic $31 gives about 20 to 40; OpenAI $81.70 gives about 60 to 110; Google's $100 monthly cap gives about 35 to 65. So all 54 papers need a Claude top-up of about $30 to $60, depending on the measured cost.
+- Paid helpers outside the cap (Pangram, Perplexity, Liquid) use their own accounts and are cents per paper.
+- Next step: run batch 1 of 5 papers (cap $15) and read the real spend per provider from the manifest, then recompute. Balances were not checked live; the figures above are the ones you gave.
+
 ## 000. Closed-data PDFs sorted by task type too (latest)
 - off-shoot-papers/closed-data now has one folder per task type, each Supplementary folder beside its paper: E3 4, E4 1, H1 4, H2 10, M1 2, M2 4, M3 7, M4 6, and 1 in closed-data/unlabeled (Collins and Raman 2026, a literature review framework, not research evaluation). That is 39 PDFs.
 - Labels come from the hackathon Papers tab where the paper is listed, otherwise from the title. Check these five: Huang 2025 PaperEval (M2), Jayaram 2026 Google Paper Assistant (M4), Liu 2024 Miscitations (E3), Zhang 2026 FalsiCite (E3), Rajtmajer 2026 replicability (M1). pdf_dirs.py reads closed-data task folders (38 PDFs found; the unlabeled one is skipped).
