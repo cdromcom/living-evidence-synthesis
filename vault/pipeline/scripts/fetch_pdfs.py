@@ -112,6 +112,10 @@ def cmd_adopt(folder, out):
     rows = list(csv.DictReader(open(st, encoding='utf-8'))); todo = [r for r in rows if r['status'].startswith('not open')]; moved = 0
     for p in sorted(Path(folder).expanduser().glob('*.pdf')):
         if (out / p.name).exists(): continue
+        import pdf_kind
+        try: deck, why = pdf_kind.is_slide_deck(p)
+        except Exception: deck, why = False, []
+        if deck: print('skipped, slide deck:', p.name, '(' + '; '.join(why) + ')'); continue   # JP 2026-12-05
         try: txt, mt = pdf_text_and_title(p)
         except Exception: continue
         low = txt.lower(); best = None

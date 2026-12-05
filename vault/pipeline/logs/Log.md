@@ -10202,3 +10202,10 @@ JP decided: Zenodo joins the weekly job, the 8,017 matches of the one-time downl
 - Weekly job end: log line and macOS notification reminding a Human Expert to check ProQuest Dissertations and Theses by hand (TDM Studio); no automated route (no public API).
 - Thesis and dissertation search plan (not built): OpenAlex `type:dissertation` (522 matches of the existing combined query from 2023 on, ingestion not yet checked), DataCite, HAL THESE, theses.fr, CORE (free key), BASE (IP registration), OAI-PMH only if gaps remain; ProQuest and EThOS have no free API. Memory note: API keys are in `/Users/ppatel/.config/lives-ai-raters/.env`.
 - Selftest: 212 passed, 0 failed.
+
+## 2026-12-05, slide-deck check, header notes, site repo repair, Search log fixes
+- New scripts/pdf_kind.py tells a slide deck from a research report (landscape pages, median words per page, presentation program in the PDF metadata, no Abstract or References heading). Wired into fetch_pdfs_more.verify (a deck is rejected and the next download route is tried), fetch_pdfs.cmd_adopt and find_pdfs.collect (a deck dropped in a folder is skipped with its reasons). Trigger: Fazio 2025 was a slide deck. Not yet wired into the vault inventory and naming script, which has not been located.
+- Header notes added to all 12 candidate and recall tabs of the screening spreadsheet.
+- ~/Documents/living-synthesis-site had broken packs from cloud-evicted files; refetched into a new pack, fsck clean.
+- Search log rows 19 and 20 (NBER, SSRN) values and formatting fixed.
+- Finding: extraction, verification and node writing still use PICOST (lives_run.py step 1 uses prompts/picost-v6.md; pird_extract.py is dry-run only). PIRD-OT migration needed before overnight extraction.

@@ -247,6 +247,9 @@ def verify(b, r):
     except Exception: return False, 'PDF does not open'
     n = len(d)
     if not (n > 3 or len(b) > 100_000): return False, f'too small ({n} pages, {len(b)//1000} KB)'
+    import pdf_kind
+    deck, why = pdf_kind.is_slide_deck(d)
+    if deck: d.close(); return False, 'slide deck, not a research report (' + '; '.join(why) + ')'   # JP 2026-12-05
     txt = norm(' '.join(d[i].get_text() for i in range(min(2, n)))); d.close()
     if r['DOI'] and norm(r['DOI']).replace(' ', '') in txt.replace(' ', ''): return True, 'DOI on page 1-2'
     t = norm(r['Title'])

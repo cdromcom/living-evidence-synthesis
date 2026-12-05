@@ -456,6 +456,14 @@ with _tf2.TemporaryDirectory() as _dz:
         _pp = SC.perplexity_prompt(SC.PROMPT_FILE.read_text(encoding='utf-8').strip())
         check('screen_core: the Perplexity fallback prompt carries the eligibility paragraph with the not-eligible list and the Step 2 rules, and not the reply format', 'Not eligible, give relevance 0' in _pp and 'Step 2.' in _pp and 'Reply with one JSON' not in _pp and 'Step 1.' not in _pp)
     finally: SC.ask_perplexity, SC.sonnet_answers, SC.APPROVED_FILE = _ask0, _son0, _app0
+    import pdf_kind as _pk, fitz as _fz, tempfile as _tf
+    with _tf.TemporaryDirectory() as _pd:   # slide-deck check (JP 2026-12-05): synthetic deck and paper, no network
+        _d = _fz.open()
+        for _i in range(6): _d.new_page(width=960, height=540).insert_text((60, 120), f'Slide {_i}\n- point', fontsize=28)
+        _d.set_metadata({'creator': 'Microsoft PowerPoint'}); _d.save(_pd + '/deck.pdf'); _d = _fz.open()
+        for _i in range(6): _d.new_page(width=595, height=842).insert_textbox(_fz.Rect(40, 40, 555, 800), ('Abstract\n' if _i == 0 else '') + ('References\n' if _i == 5 else '') + ' '.join(['word'] * 450), fontsize=9)
+        _d.save(_pd + '/paper.pdf')
+        check('pdf_kind: a landscape, sparse PowerPoint PDF is a slide deck (path and bytes), a dense portrait paper with Abstract and References is not, and a file named Supplementary is never judged', _pk.is_slide_deck(_pd + '/deck.pdf')[0] and _pk.is_slide_deck(open(_pd + '/deck.pdf', 'rb').read())[0] and not _pk.is_slide_deck(_pd + '/paper.pdf')[0] and not _pk.is_slide_deck('X - 2026 - Supplementary - 1.pdf')[0])
     import decision_models as _dm0
     _d0 = _dm0.decide; _kw = os.environ.pop('LIVES_OFFLINE'); os.environ['PERPLEXITY_API_KEY'] = 'x'; _seq = []
     try:

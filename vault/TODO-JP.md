@@ -195,3 +195,17 @@ Semantic Scholar, DBLP (titles only), IEEE Xplore and SSRN are wired in `preprin
 - [ ] Check the 522 OpenAlex dissertations against the ingested tabs (the count run was stopped).
 - [ ] Open: the live Zenodo check of the working-paper and no-subtype filter (HTTP 429 collision); 23 unexplained Zenodo backfill records; IEEE Xplore key in the `.env`; DBLP blocked.
 
+
+## 2026-12-05: small open items for later
+- [ ] Live check of the Zenodo working-paper and no-subtype filter (the test on 2026-12-05 stopped at HTTP 429 while another job ran); 23 Zenodo backfill records of kept subtypes are unexplained (5,052 expected, 5,029 skipped as backfill).
+- [ ] IEEE Xplore key into `/Users/ppatel/.config/lives-ai-raters/.env`; DBLP is blocked (download the dump or drop it); Semantic Scholar, DBLP and IEEE routes stay off.
+- [ ] Decide whether the Zenodo tab gets the six PIRD-OT columns (its head in `config/candidates-by-source-heads.json` has 39 columns and none; only the new Semantic Scholar, DBLP, IEEE and SSRN tabs get them).
+- [ ] Header hover notes (added 2026-12-05 on 12 tabs): check the wording of "Why it is a duplicate", "First seen", "Seen before?" and "Peer reviews on MetaROR" (written without seeing a data row); check header fonts and colors after the copy; save the note text in the repo (it exists only in the sheet) so new tabs get the same notes.
+- [ ] Search log tab: row heights are all 20 px, so long notes are clipped; set widths and heights by the design rules. The SSRN row has no Without-abstract count. Formatting of rows 2 to 20 was made uniform on 2026-12-05 (Google Sans 11, top, wrap, numbers centered).
+- [ ] Two NBER ids still marked 'listed'; Search log row for the first weekly NBER run after 2026-12-08.
+- [ ] `screen_core_test.py` was edited but not run; the Perplexity fallback has never been sent live; `recall_estimate.py` has never run on real labels.
+- [ ] PICOST code is still used in several `lives_*` scripts (PIRD replaces PICOST for extraction).
+- [ ] Check the 522 OpenAlex dissertations (existing combined query, 2023 on) against the ingested tabs; the count run was stopped.
+- [ ] 171 files under `pipeline/runs` and `sysrev/dgraph/source/pdfs` could not be read (cloud-evicted, read failed); list them and fetch again.
+- [ ] Site checkout `~/Documents/living-synthesis-site`: repaired on 2026-12-05 (broken packs moved to `.git/objects/pack-broken-2026-12-05/`, objects refetched, local `main` fast-forwarded). The local branch `cleanup-read-through` was removed because GitHub no longer serves its commit (closed PR #2). Delete `pack-broken-2026-12-05` once nothing is missing.
+- [ ] Artifact tab 'Zenodo and preprint servers', section 2: the note still says the working-paper decision is pending; JP decided to keep both.
